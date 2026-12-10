@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "POWERINDIA",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods — power transmission and grid equipment/solutions",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 7,
+  "brs": 8,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Q1 FY27 order intake at INR 5,096.5 crore; like-for-like growth of 26.1% YoY and 39.7% QoQ",
+      "Revenue from operations up 68.6% YoY to INR 2,493.7 crore, evidencing strong backlog conversion",
+      "Record order book of INR 32,222.1 crore at quarter-end, providing strong revenue visibility",
+      "Material, named wins: first Battery Energy Storage System order; 2 GW Europe wind evacuation (three orders ~INR 1,700 crore); GIS/GIB for a 100 GW solar park; multiple hyperscaler data center orders (incl. 40 × 2500 kVA project in Hyderabad)",
+      "Operational EBITDA up 135.0% YoY to INR 399.9 crore; PBT margin at 15.6% and PAT margin at 11.8%, indicating operating leverage",
+      "Capacity expansion underway: construction started on a new digital manufacturing plant in Karjan, Vadodara (20th facility), strengthening execution capabilities and supply chain"
+    ],
+    "rss": [
+      "Unrealized foreign exchange loss of INR 36.37 crore increased exchange/commodity losses as a share of revenue, pressuring reported profitability",
+      "Management acknowledged margin movement due to product mix in the quarter, indicating some profitability sensitivity to mix",
+      "HVDC projects are back-end loaded with stronger contributions expected later, creating timing/execution risk for near-term revenues",
+      "Commodity exposure partly mitigated: 60%–65% of orders are pass-through, with management stating residual impact is manageable",
+      "No legal, regulatory, governance, or auditor issues were disclosed; finance costs remained broadly stable and gross margin improved sequentially per management"
+    ],
+    "bos": [
+      "Both brokers anchor upside on a record order backlog of ~INR322–322.2b, framing multi‑year revenue visibility rather than a one‑off beat",
+      "Named, dated catalyst: a greenfield HVDC project award expected within the next six months (pipeline highlighted across reports)",
+      "New growth vectors cited with specifics: maiden BESS order (165 MW/330 MWh) and rising data‑center wins improving medium‑term visibility",
+      "Capacity expansion as a tangible driver: Karjan facility under construction with a stated commissioning timeline (target 4QCY28) to lift throughput and margins",
+      "Export momentum corroborated: ~25% mix and a ~INR17b Europe offshore‑wind/HVDC order underscore international demand as a lever",
+      "Both brokers raised estimates/TPs (PL to INR34,026; MO to INR36,000 with +10% potential), but maintain Hold/Neutral, indicating credible catalysts with tempered valuation‑led conviction"
+    ],
+    "brs": [
+      "Most material risk flagged: dependence on recurring HVDC order wins (MO notes strategy assumes at least one major HVDC annually; a miss would weaken visibility and valuation)",
+      "Award‑timing and execution risk on large HVDC/greenfield projects; delays can depress near‑term inflows and backlog conversion (both brokers)",
+      "Working‑capital build and cash‑flow sensitivity tied to capacity expansion and collections; leverage could deteriorate if WC/collections slip (PL risk list)",
+      "BESS margins below portfolio averages at this early stage; localization/scale‑up risk could delay margin convergence (MO)",
+      "Competitive intensity from global entrants and export‑market dependence could pressure pricing/inflows; payments to group entities remain a monitor (MO exhibits/risk factors)",
+      "No governance, fraud, or regulatory enforcement actions cited; broker sentiment is aligned (Hold/Neutral), indicating risks are real but viewed as manageable rather than severe"
+    ],
+    "nps": [
+      "Announced a Rs 2,000 crore investment to build a new Large Power Transformer factory in Vadodara (completion targeted by 2028), a step-change capacity expansion for grid equipment; multiple reports (Jun 12–13, 2026) detail scope, sustainability standards (LEED), and >1,000 jobs",
+      "Q1 FY27 beat: net profit ₹294.2 crore (more than doubled YoY) and revenue ₹2,493.7 crore vs ₹1,478.9 crore; operational EBITDA cited at ₹399.9 crore (16% margin) with Motilal Oswal reporting ₹424 crore and 27% margin, indicating material margin expansion",
+      "Order momentum and visibility: Q1 FY27 order inflows of ₹5,096.5 crore led to a record-high backlog of ₹32,222.1 crore, signaling strong future revenue pipeline",
+      "Positive market/analyst reaction to results: ICICI Securities upgraded to Buy with a ₹40,000 TP; Motilal Oswal raised TP to ₹36,000; shares rose 7–11% intraday on the print",
+      "Financial strength validated: CRISIL reaffirmed ‘AAA/Stable’ for long-term bank facilities and ‘A1+’ for short-term, underscoring balance sheet quality and funding access"
+    ],
+    "nns": [
+      "Policy-driven competitive threat: reports (Jul 3, 2026) that the Indian government allowed four Chinese power equipment makers (TBEA Energy, Nanjing Electric India, New Northeast Electric India, Taikai Electric (India)) to bid on critical power projects, likely intensifying competition and pressuring sector profitability",
+      "Immediate market impact from the above: Hitachi Energy India’s shares fell up to 10% on the news, reflecting investor concern about potential margin compression",
+      "Additional negative-toned coverage on the same day flagged a sector-wide decline (CG Power, GE Vernova, Thermax also down), reinforcing that the competitive-policy shift introduced a real, external headwind even if not company-unique"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": 30,
+      "news": 0
+    },
+    "max_age_days": 30,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERINDIA/concall/Q1FY27/score_6a7fdf958509acd766862933.json",
+      "anchor_date": "2026-08-14T16:24:55.000Z",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7fdf958509acd766862933",
+        "run_name": "POWERINDIA_Q1FY27_6a7fdf958509acd766862933"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERINDIA/broker/Q1FY27/score_149aea6fbe3c071d032d4781_n2.json",
+      "anchor_date": "2026-08-08",
+      "age_days": 30,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "149aea6fbe3c071d032d4781",
+          "856921434d42d4ddeb1de3bb"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERINDIA/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

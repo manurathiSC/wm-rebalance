@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "STARCEMENT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement / building materials",
+  "mgs": 3,
+  "rss": 5,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [],
+  "caps_applied": [
+    "Composite ceiling: worst dimension MGS=3 capped QS at 5.9 (uncapped would be 6.8)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Full-year cement volume growth guidance cut to 8%–9% from 11%–12%, signaling weaker-than-expected growth for FY27",
+      "July volumes declined ~12% due to Assam flooding; management expects Q2 growth to remain muted with only marginal improvement in August",
+      "Clinker sales guidance revised to flat to down 5%–10% for FY27, indicating reduced sales opportunity in the near term",
+      "Per-ton EBITDA compressed to ~INR1,497 from ~INR1,774; Q2 EBITDA/ton guided at ~INR1,400 before a hoped-for H2 recovery",
+      "While the Rajasthan integrated expansion progressed (public hearing done, EC expected by Sep/Oct, on-ground work targeted mid-Oct/Nov), commissioning is 18–20 months away (Q4 FY28/Q1 FY29), limiting near-term growth uplift"
+    ],
+    "rss": [
+      "Profitability pressure acknowledged: EBITDA fell to ~INR203 cr from ~INR230 cr; PAT to ~INR74 cr from ~INR98 cr; EBITDA/ton down to ~INR1,497 from ~INR1,774",
+      "Subsidy/incentive headwind: Assam subsidy framework change reduced expected annual incentive to ~INR115 cr (from ~INR145 cr) and near-term cash inflows by ~INR20–30 cr; GST rate cut impact created ~INR40 cr hit in Q1",
+      "Demand risk: severe flooding in Assam caused ~12% volume decline in July; H1 expected to remain subdued before an H2 pickup",
+      "Structural competition risk: increased clinker sourcing from outside the Northeast expected to pressure clinker sales (guided flat to down 5%–10%)",
+      "Input-cost uncertainty: fuel intensity rose from 1.33 to 1.55 due to fewer FSA rakes and higher spot coal; PP bag costs remain elevated and hard to forecast",
+      "Mitigations articulated but not yet proven: fuel cost expected to ease to ~1.45 from Q2; logistics/efficiency initiatives (Silchar siding by Oct–Nov, wagon tippler at Siliguri, EV deployment) targeted to deliver savings (~INR150/ton from Siliguri sales, plus INR60–70 one-off unwind next quarter); full-year EBITDA/ton guidance maintained at INR1,500–1,600"
+    ],
+    "bos": [
+      "Both brokers reiterate BUY with meaningful upside: ICICI TP INR 251 (+26%) and Axis TP INR 260 (+31%) on CMP ~INR 199, signalling conviction-backed targets",
+      "Specific, dated capacity catalyst: 5 mtpa North India (Rajasthan/Nimbol) greenfield expansion targeted by FY29 with commissioning around Q4FY28/Q1FY29",
+      "Near-term, tangible cost catalysts corroborated by both: Silchar railway siding, Siliguri wagon tippler, and EV routes expected to lower logistics/per‑tonne costs",
+      "Assam incentive receipts/recognition explicitly cited as a catalyst and embedded in valuation (ICICI’s EV/EBITDA-based TP includes incentive NPV treatment)",
+      "Thesis differentiation on cost leadership and premium mix: industry‑top per‑tonne EBITDA (ICICI cites core EBITDA/t INR 1,244 ex‑incentives; Axis cites EBITDA/t guidance Rs 1,500–1,600)",
+      "Cross-broker convergence on H2 demand recovery post floods/elections as a timing trigger, alongside medium‑term downstream levers (RMC/AAC) and potential new grinding units"
+    ],
+    "brs": [
+      "Policy/subsidy risk flagged as material: Assam incentive apportionment reduces near‑term visibility (ICICI) and GST‑related subsidy reduction impact (Axis) — margins and cash flows are sensitive to subsidy normalisation",
+      "Execution and capex‑overrun risk on Rajasthan/Nimbol expansion (project cost ~INR 26–27bn pre‑GST) could strain cash flows; Axis models higher borrowings (FY28E ~Rs 1,286 Cr; Debt/Equity up to 0.32)",
+      "Input‑cost exposure elevated: blended fuel cost rose to ~INR 1.55 per '000 kcal in Q1FY27 (vs ~INR 1.24 in Q4FY26), making margin recovery contingent on fuel normalisation",
+      "Demand/price risk: FY27 volume growth guidance cut to 8–9% (from 10–12%) with H1 weakness from floods/elections; broker models and TPs were revised down post a Q1 miss",
+      "Despite these risks, broker sentiment is aligned on Buy with no governance or enforcement flags, indicating risks are operational/manageable rather than structural or credibility-related"
+    ],
+    "nps": [
+      "Most material positive: Mineral cess exemption effective Aug 22 (article dated 2026-08-27) specifically for Star Cement and its subsidiaries, directly lowering operating costs and boosting profitability",
+      "Strategic resource step: Declared preferred bidder for a mining lease in Assam (2026-06-24), improving long-term raw material security and potential cost control, though final award is pending",
+      "Leadership continuity: Re-appointments of key MDs/Chairman announced (2026-08-07) signal stability; supportive but less material than the cess exemption",
+      "Duplicate reports on the cess exemption and the mining-lease item were treated as single underlying events per the scoring rules"
+    ],
+    "nns": [
+      "No articles entered the negative pool: none had sentiment margin ≤ −0.2 across the window",
+      "June-quarter results coverage (2026-08-07) was neutral/balanced, with no reported miss, dispute, or guidance cut",
+      "No mentions of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, defaults, or operational incidents in any theme_details",
+      "Overall coverage is company-specific and positive (regulatory cost relief, resource security) with no credible, company-specific negative developments reported"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 27,
+      "news": 0
+    },
+    "max_age_days": 27,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/STARCEMENT/concall/Q1FY27/score_6a7e8e184f55f13979cbcc51.json",
+      "anchor_date": "2026-08-13T12:24:06.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e184f55f13979cbcc51",
+        "run_name": "STARCEMENT_Q1FY27_6a7e8e184f55f13979cbcc51"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/STARCEMENT/broker/Q1FY27/score_4abda401205be7369ee4e08e_n2.json",
+      "anchor_date": "2026-08-11",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "4abda401205be7369ee4e08e",
+          "b5b7a1c1ed8f5883adbb393b"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/STARCEMENT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

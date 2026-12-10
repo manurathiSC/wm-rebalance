@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "DIACABS",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / electrical equipment — cables & conductors",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book at INR 3,688 crores (~2x last year’s revenue) with ~INR 2,800 crores scheduled for execution before March and expectation to start next year with 50–60% coverage",
+      "FY27 revenue guidance of INR 4,300–4,500 crores reiterated with delivery momentum (Q1 revenue INR 690 crores, +129% YoY; EBITDA INR 85 crores, +172% YoY; margin 12.3%; PAT +191%)",
+      "Concrete order wins: 1,370-km MV underground cable order for Gujarat (via Rajesh Power) under execution; LOI from a UP distribution utility for high-tension cables",
+      "Data center vertical gaining traction: INR 435 crores orders won; ~INR 750 crores sales expected this year; internal target of >=INR 1,000 crores orders by Mar-2027 and ~20% contribution over current and next year",
+      "Capacity expansion underway/up the value curve: two MV lines under installation; two aluminum corrugation lines to convert 33 kV into 66/132 kV with only ~INR 17 crores capex; LV conversion adding ~42,000 km capacity (~INR 1,880 crores revenue potential) and sixth CCV line targeted for commissioning by Dec-2027",
+      "Balance sheet strengthened via QIP of ~INR 1,640 crores turning net worth positive (~INR 691 crores pro forma) and enabling growth funding while remaining effectively debt-light"
+    ],
+    "rss": [
+      "Monsoon disruption in Gujarat reduced Q1 revenue by ~INR 70–80 crores due to delayed trenching/cabling; Q2 also expected to be partly affected",
+      "Gross margin pressure from timing mismatches and legacy pricing despite back-to-back pass-throughs, indicating near-term margin headwinds until mix/utilization improve",
+      "Cyclical slowdown most visible in MV and project-exposed segments, creating volatility risk until project activity normalizes",
+      "Working-capital and cost inflation risk: management cited potential 20%–30% incremental WC needs if polymer/metal prices spike due to geopolitics; mitigation via vendor/dealer financing and QIP liquidity is still being executed",
+      "Customer concentration: Adani Group >40% of order book currently; plan to reduce to ~20% by year-end indicates mitigation is intended but not yet realized",
+      "Legacy receivables of INR 957 crores under evaluation with only ~INR 300 crores estimated recoverable over 1–18 months, posing cash-flow/credit risk despite a special recovery team",
+      "Auditor qualification resolved and no legal/regulatory enforcement issues acknowledged on the call, but the above operational/financial risks remain material and not fully mitigated"
+    ],
+    "bos": [
+      "no broker score found for DIACABS"
+    ],
+    "brs": [
+      "no broker score found for DIACABS"
+    ],
+    "nps": [
+      "Completed QIP on Jul 29–Aug 3 raising Rs 1,613.97 crore (USD ~168m) via 7.11 crore shares at Rs 227 with marquee investors (e.g., HDFC MF, Goldman Sachs, Mirae, Motilal Oswal), a consummated capital-markets milestone earmarked for expansion and debt reduction (margin ≥ +0.9)",
+      "Major company-specific order win on Jul 6: Rs 4.36 billion power-cable supply for 310 MW data-centre projects in Hyderabad; shares jumped ~10% with >2x 30D volume (margin ≥ +0.95)",
+      "Capacity commissioning on Aug 20: new copper cable manufacturing line in Vadodara with 1,500 MT/month installed capacity, expanding production capability (margin ≥ +0.7)",
+      "Further order traction: Rs 760.6m EHV underground cable order (Sep 4) and Rs 610.4m XLPE cable LOI (Aug 12), plus Rs 1.95b orders reported Aug 11, reinforcing sustained business wins (all margin ≥ +0.8)"
+    ],
+    "nns": [
+      "No articles in the window meet the negative-margin filter (margin ≤ −0.2); coverage is predominantly positive or neutral",
+      "No mentions of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or defaults/bankruptcy in any theme_details",
+      "Neutral June-quarter print (Aug 13) reports results without indicating a miss or adverse development",
+      "Any negative tone present is market-wide or incidental, not company-specific; thus news flow is clean of material negatives"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 17,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 17,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DIACABS/concall/Q1FY27/score_6a891a158509acd766cb11fa.json",
+      "anchor_date": "2026-08-21T16:07:18.000Z",
+      "age_days": 17,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a891a158509acd766cb11fa",
+        "run_name": "DIACABS_Q1FY27_6a891a158509acd766cb11fa"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for DIACABS"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DIACABS/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

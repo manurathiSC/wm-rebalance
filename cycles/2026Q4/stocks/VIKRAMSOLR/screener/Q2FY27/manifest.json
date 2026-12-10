@@ -1,0 +1,16 @@
+{
+  "ticker": "VIKRAMSOLR",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/VIKRAMSOLR/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3b42400f-3d31-431e-a6ae-4e03dfeb2a5a.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23419810/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a5c1241-7184-4050-a7e9-5bc9a321d48f.pdf",
+    "rec": "https://www.vikramsolar.com/wp-content/uploads/2026/08/VSL-Q2-FY27-Earnings-Call-Audio.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

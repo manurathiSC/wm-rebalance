@@ -1,0 +1,37 @@
+{
+  "part": "broker",
+  "ticker": "ACMESOLAR",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-30",
+  "bos": 9,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Both ICICI Securities and Centrum rate Buy with raised target prices (INR 520/506) implying +25%/+22% upside",
+      "Differentiated, specific thesis anchored to BESS scale-up and monetisation — 5.2 GWh commissioned (2.1 GWh in Q2), roadmap to 12 GWh by FY27, with ICICI citing 72% of incremental YoY EBITDA from BESS",
+      "Clear, named catalysts with trigger conditions: further PPA tie-ups (0.8 GW signed in the quarter) to increase locked-in EBITDA; commissioning against FY27 targets; acceleration of BESS commissioning",
+      "Valuation explicitly tied to locked-in EBITDA and contracted portfolio (locked-in portfolio ~7.7 GW; EV/locked-in EBITDA 9.5x–10.5x), with target hikes driven by newly tied PPAs",
+      "Quantified revenue visibility from short-term BESS contracts (locked short-term revenues INR 16bn/15bn for FY27/FY28), corroborated across brokers",
+      "Cross-broker corroboration on the same upside drivers: BESS monetisation, PPA conversions, and timely commissioning; additional potential uplift from regulatory enablers (e.g., curtailment-based charging, improved grid connectivity)"
+    ],
+    "brs": [
+      "Execution and commissioning risk repeatedly flagged, including grid/evacuation connectivity delays that could derail the FY27–FY28 ramp",
+      "Dependence on converting tender pipeline and PPA awards into signed contracts; slippage would weaken EBITDA trajectory and valuation anchored to locked-in portfolio",
+      "Elevated leverage and refinancing risk during expansion — ICICI projects FY27E borrowings of INR 341,205 mn; Centrum’s valuation build assumes net debt of INR 410,592 mn",
+      "Operational underperformance of BESS and battery equipment cost/procurement inflation could compress currently high margins",
+      "Regulatory uncertainty around connectivity allocation and grid readiness; revenue vulnerability to curtailment and market electricity prices",
+      "Despite real risks, broker sentiment is aligned on Buy with no governance/legal flags, indicating risks are viewed as manageable rather than thesis-breaking"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "88c7c93b9626c97079f2fb05",
+      "2baddf5529e7c7ce89081198"
+    ]
+  }
+}

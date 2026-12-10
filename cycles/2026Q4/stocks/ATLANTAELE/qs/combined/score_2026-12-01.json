@@ -1,0 +1,116 @@
+{
+  "part": "combined",
+  "ticker": "ATLANTAELE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods — power T&D equipment (transformers)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book at INR 3,196.97 crores as of 30 Sep 2026, up 54.5% YoY, with inquiry pipeline near INR 19,464 crores",
+      "Secured LOI worth INR 193.92 crores from AP TRANSCO for 12 units of 160 MVA, 220 kV autotransformers",
+      "400 kV order of ~INR 184 crores already in the book and under execution; manufacturing of first 315 MVA, 400 kV transformer commenced on 26 Oct",
+      "First U.S. export order won for a specialty transformer, marking entry into the U.S. market; 12 new customers added in the quarter",
+      "H1 FY27 revenue up 35.5% YoY (to INR 856.4 crores) and Q2 revenue up 23.1% YoY, with EBITDA and PAT growth maintained despite disruptions",
+      "Capacity and capability build-out underway: dedicated IDT facility targeted by end-Q3 FY27 adding ~5,000 MVA and backward-integration capex of ~INR 193–196 crores progressing"
+    ],
+    "rss": [
+      "Weather-related execution disruption deferred ~INR 180 crores of deliveries and spiked inventory to INR 632.9 crores vs INR 364.1 crores at FY26-end; management says ~70% of deferred orders already dispatched with remainder expected in Q3",
+      "Input cost inflation (transformer oil, copper, steel) compressed gross margin to 26.6% (from 30.9%) and EBITDA margin to 15.3% (from 17.3%); ~15% of Q2 revenue from firm-price orders limited pass-through",
+      "Mitigations articulated: only ~10–12% of the order book remains firm-price, expected to be executed in Q3; new quotes issued with price-variation clauses; customer-backed price revisions obtained on legacy affected orders",
+      "Supply-chain/logistics friction (typhoons in China/Japan, container shortages tied to Middle East war) cited as temporary; management indicates recent raw material inventory covers ~one quarter of needs",
+      "Order finalization delays due to commodity volatility acknowledged; management expects some normalization later in the year; no legal/regulatory/governance issues disclosed on the call"
+    ],
+    "bos": [
+      "Named, dated catalyst: successful short-circuit testing and commercial clearance of the 400kV prototype targeted by Dec'26/early 1H to unlock 400kV bidding and order flows",
+      "Conversion of L1 positions expected to drive 2H inflows, supported by a standing order book of ~INR32b and an enquiry pipeline of ~INR195b",
+      "In-house development of 765kV product positioned to restore a higher-margin mix after earlier tie-up delays",
+      "Export ramp and US entry targeted to ~15% of revenue within two years as a margin lever",
+      "Operational levers include commissioning of IDT and backward-integration (tank & radiator) projects and utilisation gains in 2H",
+      "Broker reiterates Buy with TP INR1,980 vs CMP INR1,430 (+38%) on a 32x two-year forward multiple, indicating conviction tied to these milestones"
+    ],
+    "brs": [
+      "Most material risk: delay/failure in 400kV prototype testing/approvals would prevent 400kV tender participation and stall the key order inflow catalyst underpinning the thesis",
+      "765kV commercialization risk persists (partner tie-up stalled; in-house development may slip), jeopardizing the higher-margin mix recovery",
+      "Working-capital and cash-flow strain flagged: finished orders ~INR1.8b deferred due to weather; inventory rose to ~INR6.3b (Sep'26) from ~INR3.6b (Mar'26)",
+      "Margin pressure already evident from firm-price orders and commodity volatility; broker trimmed margin assumptions and notes reliance on price-variation clauses",
+      "Broker explicitly links valuation/TP to milestone execution and applies a 40–45% discount to 765kV peers given delayed output, underscoring execution sensitivity despite a Buy rating"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 29,
+      "news": 0
+    },
+    "max_age_days": 29,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ATLANTAELE/concall/Q2FY27/score_6aef69815fc8280d73ce48c1.json",
+      "anchor_date": "2026-11-06T17:50:09.000Z",
+      "age_days": 25,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aef69815fc8280d73ce48c1",
+        "run_name": "ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ATLANTAELE/broker/Q2FY27/score_76e2eecff624d3bc2ce91fcb_n1.json",
+      "anchor_date": "2026-11-02",
+      "age_days": 29,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "76e2eecff624d3bc2ce91fcb"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ATLANTAELE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-12-02T11:48:31+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

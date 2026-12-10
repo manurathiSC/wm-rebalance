@@ -1,5 +1,7 @@
 ticker: SHYAMMETL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/SHYAMMETL/ppt/Q2FY27/PPT_SHYAMMETL_Q2FY27_744b00579faf9b44511631ba.json", kind: deck, period: "Q2 FY27 / H1 FY27, FY26 comparatives", doc_date: 2026-10-31}
@@ -22,7 +24,7 @@ segments:
   - {name: "Aluminium foil", what_it_does: "Aluminium foil, more than 60% of production exported; 0.018 MMTPA line commissioned Jul-26; Pakuria and Giridih plants", share: "4.7% of revenue", base: "H1 FY27 revenue, consolidated", source: "deck p.42, p.22; concall: Pos_SHYAMMETL_Q2FY27 (bullet 7)"}
   - {name: "Aluminium flat rolled products and battery foil (under construction)", what_it_does: "FRP 0.06 MMTPA (Rs 450 cr, Rs 436 cr incurred); battery foil plant", share: "not_in_this_document (no revenue yet)", base: "n/a", source: "deck p.22, p.29"}
   - {name: "Wagon manufacturing (Ramsarup Industries Ltd, step-down subsidiary, Kharagpur)", what_it_does: "Greenfield wagon plant, 4,800 wagons over Phase I and II; Phase I start expected soon, no date", share: "not_in_this_document (no revenue yet)", base: "n/a", source: "deck p.23, p.26"}
-  - {name: "Phutamura coal block via Alom Solar Pvt Ltd (51%, status see flags)", what_it_does: "Coal block, about 170 Mt estimated reserves, Raigarh Chhattisgarh; mining and production from July 2027; for captive power and steel", share: "none (pre-production)", base: "n/a", source: "deck p.16, p.51; concall: Plan_SHYAMMETL_Q2FY27 (bullets 6-7)"}
+  - {name: "Phutamura coal block via Alom Solar Pvt Ltd (51%)", what_it_does: "Coal block, about 170 Mt estimated reserves, Raigarh Chhattisgarh; mining and production from July 2027; for captive power and steel", share: "none (pre-production)", base: "n/a", source: "deck p.16, p.51; concall: Plan_SHYAMMETL_Q2FY27 (bullets 6-7)"}
   - {name: "Captive power", what_it_does: "467 MW captive now (Sambalpur 248, Jamuria 184, Mangalpur 15, Kharagpur 20); 210 MW captive planned", share: "about 80% of power consumed (H1 FY27)", base: "plant power, H1 FY27", source: "deck p.35, p.30, p.25"}
   - {name: "Renewable power (solar and wind)", what_it_does: "18 MW renewable now (incl. 5.1 MW wind in Maharashtra); 8.90 MWp captive solar commissioned at Jamuria; 87 MW solar planned", share: "not_in_this_document", base: "n/a", source: "deck p.30, p.16, p.25; concall: Pos_SHYAMMETL_Q2FY27 (bullet 8)"}
   - {name: "Maharashtra steel complex (MoU stage)", what_it_does: "Planned 9 MTPA steel complex, Chandrapur, Rs 50,000 cr MoU; first phase 4.5-5 Mt crude steel; 8-10 year plan", share: "none (MoU)", base: "n/a", source: "deck p.16; concall: Plan_SHYAMMETL_Q2FY27 (bullets 13-14, 20)"}
@@ -30,7 +32,7 @@ segments:
 company_leads_with:
   - {fact: "Q2 FY27 revenue from operations Rs 5,960.2 cr, +33.4% YoY, +9.3% QoQ", period: "Q2 FY27", base: consolidated, source: "deck p.39"}
   - {fact: "Q2 FY27 PAT Rs 511.0 cr, +96.2% YoY, +45.7% QoQ; depreciation Rs 110.0 cr vs Rs 264.9 cr in Q1 FY27, after the change to straight-line method", period: "Q2 FY27", base: consolidated, source: "deck p.39; method change deck p.37"}
-  - {fact: "Capex to 30-Sep-26: Rs 4,282 cr incurred of Rs 13,145 cr budget for the pending-project tables (A+E); Rs 8,863 cr still pending, to be spent over 2-3 years from internal accruals", period: "to 30-Sep-26", base: "project budget, not P&L", source: "deck p.29; concall: Plan_SHYAMMETL_Q2FY27 (bullet 8); see flags for the p.25 figure"}
+  - {fact: "Capex to 30-Sep-26: Rs 4,282 cr incurred of Rs 13,145 cr budget for the pending-project tables (A+E); Rs 8,863 cr still pending, to be spent over 2-3 years from internal accruals", period: "to 30-Sep-26", base: "project budget, not P&L", source: "deck p.29; concall: Plan_SHYAMMETL_Q2FY27 (bullet 8)"}
   - {fact: "Carbon steel (flat) volume 81,493 t, +109.7% YoY and +64.5% QoQ", period: "Q2 FY27", base: "company volumes", source: "deck p.41"}
   - {fact: "Phutamura coal block (Alom Solar, 51%): total capex Rs 360 cr, company share about Rs 183.6 cr, incremental EBITDA about Rs 400 cr by FY31; production from July 2027", period: "FY31 (EBITDA)", base: "project", source: "deck p.16, p.51; concall: Plan_SHYAMMETL_Q2FY27 (bullets 6-7)"}
   - {fact: "Odisha stainless expansion Rs 2,700 cr incl. SBQ plant, commissioning by March 2029; management expects about Rs 1,100 cr EBITDA from stainless and about Rs 1,000 cr from SBQ by FY31", period: "FY31 (EBITDA)", base: "project", source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 3); deck p.28, p.34"}
@@ -62,7 +64,7 @@ guidance:
   - {item: "Debt: capex funded by accruals; debt only for working capital; D/E capped at 0.5x", status: given, value: "D/E cap 0.5x", source: "deck p.9, p.12; concall: Pos_SHYAMMETL_Q2FY27 (bullet 6)"}
   - {item: "No intent to raise debt unless necessary; avoid debt for now", status: given, value: null, source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 21)"}
   - {item: "Net debt broadly stable after the ongoing projects", status: given, value: "broadly stable at current levels", source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 25)"}
-  - {item: "EBITDA margin target 14.5-16% over time (base stated as 11-12%, see flags)", status: given, value: "14.5-16%", source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 22)"}
+  - {item: "EBITDA margin target 14.5-16% over time (base stated as 11-12%)", status: given, value: "14.5-16%", source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 22)"}
   - {item: "Phutamura coal production from July 2027", status: given, value: "July 2027", source: "deck p.6, p.51; concall: Plan_SHYAMMETL_Q2FY27 (bullet 6)"}
   - {item: "Odisha stainless commissioning by March 2029", status: given, value: "March 2029", source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 3); concall: Pos_SHYAMMETL_Q2FY27 (bullet 4)"}
   - {item: "Jamuria HR plant commissioning", status: given, value: "2028", source: "concall: Plan_SHYAMMETL_Q2FY27 (bullet 16)"}
@@ -75,10 +77,18 @@ guidance:
   - {item: "Aluminium FRP commissioning", status: given, value: null, source: "deck p.22 (likely soon, no date)"}
   - {item: "Capital allocation 70:20:10 growth, liquidity, dividend", status: given, value: "70:20:10", source: "deck p.12"}
   - {item: "Dividend guidance for FY27 onward", status: not_in_this_document, value: null, source: "deck (whole), concall Pos/Neg/Plan read; FY21-FY26 dividend history only, deck p.10"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm, pe_on_5y_avg_eps]
+  cross_check: [roce]
+  not_used: ["ev_per_tonne (multi-metal, no single tonne)", "pe_ltm alone (flatters at a spread peak; also profit was lifted by a depreciation method change)"]
+  reason: "Multi-metal steel, ferro-alloy and aluminium-foil converter on a growth path; EV/EBITDA and P/E on 5-year average EPS read with ROCE and EBITDA at constant depreciation."
+  follows: "metal/multi_metal_steel note section 4"
+  needs_input: ["roce: not computed by code, no ROCE in valuation_inputs", "ebitda_at_constant_depreciation: Q2 FY27 depreciation method change; not computed by code, restated figures not in valuation_inputs", "net debt: deck company-definition figure vs gross borrowings and large non-current investments (deck p.40, p.45); EV basis to be stated", "no independent broker check in our data (note section 6)"]
 valuation_inputs:
   - {fact: "Market cap Rs 29,578 cr at 30-Sep-26", share_count: "27.91 cr shares (30-Sep-26); no fundraise in pack", source: "deck p.11"}
-  - {fact: "Share price Rs 1,165.00 on 30-Oct-26; market cap at that price on 27.91 cr shares = Rs 32,512 cr (d) 1,165 x 27.91", share_count: "27.91 cr", source: "deck p.10, p.11 (see flags)"}
+  - {fact: "Share price Rs 1,165.00 on 30-Oct-26; market cap at that price on 27.91 cr shares = Rs 32,512 cr (d) 1,165 x 27.91", share_count: "27.91 cr", source: "deck p.10, p.11"}
   - {fact: "Share count cross-check: Q2 FY27 EPS Rs 18.36 on PAT Rs 511.0 cr implies about 27.8 cr shares (d) 511.0 / 18.36", share_count: "about 27.8 cr (Q2 weighted)", source: "deck p.39"}
   - {fact: "Net debt Rs 192 cr (company definition)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.45"}
   - {fact: "Gross borrowings Rs 1,331.9 cr (d) = non-current 81.3 + current 1,250.6", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.40"}
@@ -106,11 +116,4 @@ break_signals:
   - {signal: "Depreciation method changed to straight-line this quarter; deck does not quantify the effect on PAT", source: "deck p.37, p.39"}
 web_facts: []
 flags:
-  - {type: net_debt_bridge, detail: "Net debt Rs 192 cr at Sep-26 (deck p.45) does not reproduce from the Sep-26 balance sheet (deck p.40): borrowings 1,331.9 (d) less cash 22.1, bank balances 10.6 and current investments 22.4 = 1,276.8 (d). Deck p.47 shows cash and cash equivalents Rs 1,115 cr for H1 FY27 against Rs 22.1 cr on p.40. The bridge is not in the pack."}
-  - {type: capex_scope, detail: "p.25 says Rs 9,921 cr incurred since listing against a Rs 18,785 cr plan (53%), of which Rs 6,671 cr capitalised. p.29 gives total A+E budget Rs 13,145 cr and Rs 4,282 cr incurred to 30-Sep-26. Different perimeter or date; both figures kept."}
-  - {type: power_capacity, detail: "Post-expansion captive power: 677 MW (deck p.25 table; p.35 chart) vs 777 MW incl. solar (p.31) vs 782 MW (p.35 text; p.53). The p.35 pie components sum to 782 (d)."}
-  - {type: project_status, detail: "Beneficiation plant (1.5 MTPA) is described as commissioned (deck p.16; concall: Pos_SHYAMMETL_Q2FY27 bullet 7) but p.26 still lists it among projects pending installation, Rs 80 cr incurred of Rs 150 cr budget, Rs 70 cr pending."}
-  - {type: acquisition_status, detail: "Alom Solar 51% (Phutamura): p.16 says 'proposed to acquire'; p.17 says 'newly acquired' coal block; p.51 says mining rights secured through investment; concall: Plan_SHYAMMETL_Q2FY27 bullet 6 says 'proposed acquiring'. Status not settled in the pack."}
-  - {type: market_cap_price_date, detail: "Market cap Rs 29,578 cr is at 30-Sep-26 (deck p.11); share price Rs 1,165 is at 30-Oct-26 (deck p.10). 1,165 x 27.91 cr = Rs 32,512 cr (d). Price implied by the Sep market cap = Rs 1,059.8 (d) 29,578 / 27.91. Dates differ; not reconciled."}
-  - {type: product_sum_fy26, detail: "FY26 column of the FY31 product plan (deck p.51) sums to Rs 18,242 cr (d) vs FY26 total revenue Rs 18,552 cr (deck p.9, p.50). Gap Rs 310 cr. Carbon steel, aluminium and other lines are on the p.51 basis only."}
-  - {type: ebitda_margin_base, detail: "Concall: Plan_SHYAMMETL_Q2FY27 bullet 22 gives current EBITDA margin about 11-12%. Deck p.39 gives Q2 FY27 EBITDA margin 14.4% (d) 857.2 / 5,960.2 and operating EBITDA margin 13.8%. Bases are not stated in the concall."}
+  - {type: net_debt_bridge, detail: "Net debt Rs 192 cr (deck p.45, used) vs Rs 1,277 cr (d) from borrowings 1,331.9 less cash and investments 55.1 on the Sep-26 balance sheet (deck p.40); bridge not in pack"}

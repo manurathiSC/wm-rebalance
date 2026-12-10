@@ -1,0 +1,2082 @@
+# KPI EXTRACTION FORM: FINCABLES
+ticker: FINCABLES
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/FINCABLES.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/FINCABLES/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-24 (24 page markers)
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/OverallSummary_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Pos_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Neg_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Plan_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | electrical_revenue | Electrical Cables revenue | Rs cr | own | deck p.6 | Q2 FY27 | segment (sums to standalone)
+K02 | communication_revenue | Communication Cables revenue | Rs cr | own | deck p.7 | Q2 FY27 | segment
+K03 | communication_ebit | Communication Cables EBIT | Rs cr | own | deck p.7 | Q2 FY27 | segment
+K04 | standalone_ebitda_margin | EBITDA margins (%) | % | own | deck p.10 | Q2 FY27 | standalone
+K05 | standalone_ebit_margin | EBIT margins (%) | % | own | deck p.10 | Q2 FY27 | standalone
+K06 | consolidated_pat | PAT | Rs cr | own | deck p.11, p.19 | Q2 FY27 | consolidated
+K07 | operating_cash_flow | Net cash flow from operating activities | Rs cr | own | deck p.22 | H1 FY27 | not labelled on the page
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | C&W volume growth | as printed | PPT, concall | Q2 FY27 | infra/cables_wires: volume growth (not just value; copper inflates value)
+S02 | mix_institutional_b2c_export | Mix | as printed | PPT | Q2 FY27 | infra/cables_wires: institutional vs B2C; export share
+S03 | ebitda_margin | EBITDA margin | as printed | quarterly_pnl | Q2 FY27 | infra/cables_wires: vs guided band
+S04 | capacity_capex | Capacity and capex | as printed | PPT | Q2 FY27 | infra/cables_wires: capacity added on schedule; utilisation
+S05 | working_capital_days | Working capital | as printed | balance sheet | Q2 FY27 | infra/cables_wires: debtor and inventory days
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_communication_cable_margin | Communication cable margin | given | concall: Plan_FINCABLES_Q2FY27_... items 16 and 21; Neg_FINCABLES_Q2FY27_... item 4 | as stated by the company
+G02 | guidance_broader_segment_margin | Broader segment margin | given | concall: Plan_FINCABLES_Q2FY27_... item 24 | as stated by the company
+G03 | guidance_long_term_margin_range | Long-term margin range | given | concall: Pos_FINCABLES_Q2FY27_... item 9 | as stated by the company
+G04 | guidance_fibre_capacity | Fibre capacity | given | concall: Plan_FINCABLES_Q2FY27_... items 10 and 17; OverallSummary_FINCABLES_Q2FY27_... | as stated by the company
+G05 | guidance_preform_stabilisation | Preform stabilisation | given | concall: Plan_FINCABLES_Q2FY27_... item 4 | as stated by the company
+G06 | guidance_solar_cable_capacity | Solar cable capacity | given | concall: Plan_FINCABLES_Q2FY27_... item 11 | as stated by the company
+G07 | guidance_working_capital | Working capital | given | concall: OverallSummary_FINCABLES_Q2FY27_...; Plan_FINCABLES_Q2FY27_... item 1 | as stated by the company
+G08 | guidance_fy27_ebitda_or_pat | FY27 EBITDA or PAT | not_in_this_document | deck (whole); both concall summaries (no FY27 number) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: FINCABLES
+ticker: FINCABLES
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/FINCABLES/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/OverallSummary_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.txt | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Pos_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Neg_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Plan_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json | concall_summary | Q2FY27 | 2026-11-18
+
+===== FILE: cycles/2026Q4/stocks/FINCABLES/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+                                                                                       
+ 
+Registered Office:  
+ 
+  
+26-27, Mumbai-Pune Road, Pimpri, Pune – 411018. Tel: 020 27506200.  
+Visit us at: www.finolex.com | Email: sales@finolex.com | CIN: L31300MH1967PL016531 
+ 
+ 
+FCL:SEC:SE:26:87 
+ 
+ 
+ 
+ 
+ 
+ 
+                                 13th November, 2026 
+ 
+Corporate Relations Department 
+BSE Limited 
+1st Floor, New Trading Ring 
+Rotunda Building, P J Towers 
+Dalal Street, Fort 
+Mumbai – 400 001 
+ 
+The Manager 
+Listing Department 
+National Stock Exchange of India Ltd 
+`Exchange Plaza’, C-1, Block G, 
+Bandra – Kurla Complex, 
+Bandra (E), Mumbai – 400 051 
+ 
+Scrip Code: 500144 
+Scrip Code: FINCABLES 
+ 
+ 
+Sub.: Investor Presentation - Conference call with Analysts & Investors scheduled on 13th November, 
+2026 
+ 
+Ref.: Regulation 30 (4) read with Clause 15(a) of PART A-PARA A of Schedule III of SEBI (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015. 
+ 
+ 
+Dear Sir/Madam, 
+ 
+ 
+In continuation to our prior intimation dated 6th November, 2026 and in terms of the above referred 
+regulation, please find enclosed a copy of the investor presentation for the quarter ended on 30th 
+September, 2026. 
+ 
+Please note that the said presentation will be uploaded on the website of the Company at 
+https://www.finolex.com/View/Page/Analyst-meeting-presentation. 
+ 
+You are requested to take the same on your records. 
+ 
+Thanking you, 
+ 
+Yours faithfully, 
+For FINOLEX CABLES LIMITED 
+ 
+ 
+ 
+Nirnoy Sur 
+Company Secretary & GM (Legal) 
+Encl.: As Above 
+NIRNOY 
+SUR
+Digitally signed by 
+NIRNOY SUR 
+Date: 2026.11.13 
+13:13:21 +05'30'
+
+--- page 2 ---
+EARNINGS 
+PRESENTATION
+Q2 & H1 - FY27
+
+--- page 3 ---
+2
+Disclaimer
+This presentation has been prepared solely for information purposes and does not constitute an offer,
+invitation or recommendation to buy or sell any securities.
+Certain statements contained herein may be forward-looking in nature and are based on management's
+current expectations, estimates and assumptions. Actual results may differ materially due to various risks and
+uncertainties, including changes in economic conditions, industry demand, competitive intensity, commodity
+prices, foreign exchange rates, regulatory developments, supply chain disruptions, project execution and
+other factors beyond the Company's control.
+The information contained in this presentation is subject to change without notice and should not be relied
+upon as a guarantee of future performance. The Company undertakes no obligation to publicly update or
+revise any forward-looking statements except as required by applicable law. While reasonable care has been
+taken in preparing this presentation, no representation or warranty is made regarding its accuracy,
+completeness or reliability.
+
+--- page 4 ---
+3
+Q2 & H1 FY27 EARNINGS SNAPSHOT
+Strong industry tailwinds driven by 
+Infrastructure thrust, Housing, Urbanisation, 
+Industrial Capex, Renewable Energy Solar 
+projects & Automobiles
+Pricing environment was favorable and Finolex
+has demonstrated an effective pass-through of 
+raw material price increase reflecting its strength 
+in pricing discipline
+Strong performance despite volatility caused by 
+geopolitical issues with revenue growth and 
+margin expansion. 
+Key Highlights
+REVENUE
+EBITDA
+PAT
+143 
+248
+309
+Q2FY26
+Q1FY27
+Q2FY27
+187
+221
+286
+Q2FY26
+Q1FY27
+Q2FY27
+13% - QoQ
+65% - YoY
+25% - QoQ
+116% - YoY
+29% - QoQ
+53% - YoY
+1,376 
+2,013 
+2,269 
+Q2FY26
+Q1FY26
+Q2FY27
+Q2FY27
+H1 FY27
+2,771 
+4,282 
+H1 FY26
+H1 FY27
+274
+557
+H1 FY26
+H1 FY27
+326
+508
+H1 FY26
+H1 FY27
+55% - YoY
+103% - YoY
+56% - YoY
+In Rs. Cr
+
+--- page 5 ---
+4
+REVENUE MIX – BUSINESS SEGMENT
+86%
+10%
+0%
+3%
+Q2FY27
+H1 FY27
+86%
+8%
+1%
+5%
+87%
+9%
+0%
+3%
+86%
+8%
+1%
+5%
+Electrical 
+Cables
+Communication 
+Cables
+Copper Rods
+H1 FY26
+Q2FY26
+*Others segment mainly comprises of Trading of Electrical and other goods
+Others*
+
+--- page 6 ---
+5
+ELECTRICAL 
+CABLES
+REVENUE
+EBIT
+1,188 
+1,767 
+1,960 
+2,393 
+3,728 
+Q2FY26
+Q1FY27
+Q2FY27
+H1FY26
+H1FY27
+129
+182
+217
+247
+399
+Q2FY26
+Q1FY27
+Q2FY27
+H1FY26
+H1FY27
+Effective pass through of raw material prices with pricing and credit
+discipline
+Electrical cables grew significantly in Automobiles, Agriculture,
+Industrial and Solar applications
+62% - YoY
+56% - YoY
+11% - QoQ
+65% - YoY
+19% - QoQ
+68% - YoY
+In Rs. Cr
+
+--- page 7 ---
+6
+COMMUNICATION 
+CABLES
+REVENUE
+EBIT
+106
+176
+230
+215
+406
+Q2FY26
+Q1FY27
+Q2FY27
+H1FY26
+H1FY27
+1.21
+52.52
+68.87
+2.51
+121.39
+Q2FY26
+Q1FY27
+Q2FY27
+H1FY26
+H1FY27
+•
+Demand for Optical Fibre cables, together with better margins
+have resulted in substantial improvement in profitability
+•
+Export demand for Optical Fibre continues along with global
+supply chain challenges
+4736% - YoY
+31% - QoQ
+5592% - YoY
+89% - YoY
+30% - QoQ
+116% - YoY
+In Rs. Cr
+
+--- page 8 ---
+7
+OTHERS*
+REVENUE
+EBIT
+65
+61
+73
+128
+135
+Q2FY26
+Q1FY27
+Q2FY27
+H1FY26
+H1FY27
+1.10
+1.22
+1.54
+2.17
+2.76
+Q2FY26
+Q1FY27
+Q2FY27
+H1FY26
+H1FY27
+27% - YoY
+26% - QoQ
+40% - YoY
+5% - YoY
+20% - QoQ
+12% - YoY
+*Others segment mainly comprises of Trading of Electrical and other goods
+In Rs. Cr
+
+--- page 9 ---
+8
+OTHER KEY FINANCIAL METRICS
+WORKING CAPITAL DAYS
+PROFIT BRIDGE 
+Sep 2025 Vs Sep 2026
+409.29
+306
+-23.77 -13.69
+-9
+-5
+12
+-7
+-16
+652.02
+PBT Sep'25
+Margin
+(Increase)
+Other Income
+Employee
+Cost
+Power Cost
+SCM
+Advt.
+Other
+expense
+Depreciation
+PBT Sep'26
+65
+73
+73
+64
+77
+15
+18
+18
+15
+19
+22
+15
+14
+22
+14
+Q2FY26
+Q1FY26
+Q2FY27
+H1FY26
+H1FY27
+Inventory Days
+Receivable Days
+Payable Day
+
+--- page 10 ---
+9
+STANDALONE INCOME STATEMENT SNAPSHOT
+Note:- EBITDA calculated excluding other income.
+YoY(%)
+H1 FY26
+H1 FY27
+QoQ(%)
+YoY(%)
+Q2 FY26
+Q1 FY27
+Q2 FY27
+Income Statement ( In Rs. Cr)
+54.5%
+2,771 
+4,282 
+12.7%
+64.9%
+1,376 
+2,013 
+2,269 
+Revenue 
+53.9%
+2,235 
+3,440 
+12.1%
+64.6%
+1,105 
+1,622 
+1,818 
+COGS
+57.0%
+536 
+842 
+15.4%
+66.4%
+271 
+391 
+451 
+Gross Profit
+31 bps
+19.4%
+19.7%
+45 bps
+18 bps
+19.7%
+19.4%
+19.9%
+Gross Profit Margins (%)
+13.9%
+99 
+112 
+2.4%
+13.2%
+50 
+55 
+57 
+Employee Cost
+5.6%
+164 
+173 
+-3.0%
+9.6%
+78 
+88 
+85 
+Other Operating Expenses
+8.7%
+262 
+285 
+-0.9%
+11.0%
+128 
+143 
+142 
+Total Operating Expenses
+103.3%
+274 
+557 
+24.7%
+115.9%
+143 
+248 
+309 
+EBITDA
+312 bps
+9.9%
+13.0%
+131 bps
+322 bps
+10.4%
+12.3%
+13.6%
+EBITDA Margins (%)
+-14.5%
+164 
+140 
+72.2%
+-19.3%
+110 
+51 
+89 
+Other Income
+59.2%
+28 
+44 
+5.0%
+61.2%
+14 
+22 
+23 
+Depreciation
+59.2%
+410 
+653 
+35.1%
+57.0%
+239 
+278 
+375 
+EBIT
+45 bps
+14.8%
+15.3%
+274 bps
+-83 bps
+17.4%
+13.8%
+16.5%
+EBIT Margins (%)
+23.3%
+0.86 
+1.06 
+35.6%
+38.6%
+0.44
+0.45 
+0.61 
+Finance Cost
+59.3%
+409 
+652 
+35.1%
+57.1%
+239 
+277 
+375 
+PBT
+72.8%
+84 
+144 
+57.4%
+71.0%
+52 
+56 
+88 
+Tax
+55.9%
+326 
+508 
+29.4%
+53.2%
+187 
+221 
+286 
+PAT
+10 bps
+11.8%
+11.9%
+163 bps
+-97 bps
+13.6%
+11.0%
+12.6%
+PAT Margins (%)
+55.8%
+21.30
+33.19
+29.4%
+53.2%
+12.22
+14.47
+18.72
+EPS
+
+--- page 11 ---
+10
+CONSOLIDATED INCOME STATEMENT SNAPSHOT
+Note:- EBITDA calculated excluding other income.
+YoY(%)
+H1 FY26
+H1 FY27
+QoQ(%)
+YoY(%)
+Q2 FY26
+Q1 FY27
+Q2 FY27
+Income Statement ( In Rs. Cr)
+54.5%
+2,771 
+4,282 
+12.7%
+64.9%
+1,376 
+2,013 
+2,269 
+Revenue 
+53.9%
+2,235 
+3,440 
+12.1%
+64.6%
+1,105 
+1,622 
+1,818 
+COGS
+57.0%
+536 
+842 
+15.4%
+66.4%
+271 
+391 
+451 
+Gross Profit
+31 bps
+19.4%
+19.7%
+45 bps
+18 bps
+19.7%
+19.4%
+19.9%
+Gross Profit Margins (%)
+13.9%
+99 
+112 
+2.4%
+13.2%
+50 
+55 
+57 
+Employee Cost
+11.7%
+156 
+175 
+-9.1%
+9.7%
+76 
+91 
+83 
+Other Operating Expenses
+12.6%
+255 
+287 
+-4.7%
+11.1%
+126 
+147 
+140 
+Total Operating Expenses
+97.3%
+281 
+555 
+27.5%
+114.5%
+145 
+244 
+311 
+EBITDA
+281 bps
+10.2%
+13.0%
+158 bps
+317 bps
+10.5%
+12.1%
+13.7%
+EBITDA Margins (%)
+-7.3%
+92 
+85 
+-35.1%
+-10.8%
+37 
+51 
+33 
+Other Income
+59.2%
+28 
+44 
+5.0%
+61.2%
+14 
+22 
+23 
+Depreciation
+72.6%
+345 
+596 
+17.5%
+91.1%
+169 
+274 
+322 
+EBIT
+146 bps
+12.5%
+13.9%
+57 bps
+194 bps
+12.2%
+13.6%
+14.2%
+EBIT Margins (%)
+23.3%
+0.86
+1.06
+35.6%
+38.6%
+0.44
+0.45
+0.61
+Finance Cost
+72.7%
+344 
+595 
+17.4%
+91.2%
+168 
+274 
+321 
+PBT before Share of Net Profit of an Associate & JV
+18.3%
+64 
+76 
+-13.6%
+-7.5%
+38 
+41 
+35 
+Share of Net Profit of an Associate & JV
+64.2%
+409 
+671 
+13.4%
+73.0%
+206 
+314 
+357 
+PBT post Share of Net Profit of an Associate & JV
+78.6%
+83 
+149 
+28.0%
+92.2%
+44 
+65 
+84 
+Tax
+60.5%
+325 
+522 
+9.6%
+67.8%
+163 
+249 
+273 
+PAT
+45 bps
+11.7%
+12.2%
+-34 bps
+20 bps
+11.8%
+12.4%
+12.0%
+PAT Margins (%)
+60.5%
+21.27
+34.13
+9.6%
+67.9%
+10.63
+16.28
+17.85
+EPS (In Rs.)
+
+--- page 12 ---
+11
+SHAREHOLDING SNAPSHOT
+35.9%
+16.9%
+9.6%
+37.6%
+Promoters
+DII
+FII
+Others
+Q2 FY27
+
+--- page 13 ---
+12
+COMPELLING INVESTMENT CASE
+A market-leading brand built on quality, safety and resilience—trusted 
+by customers and positioned for long-term growth.
+Diversified manufacturer with a comprehensive 
+product portfolio across electrical wires & cables, 
+telecom cables, lighting, electrical accessories, 
+switchgear, appliances and smart home solutions
+A well-diversified pan-India distribution footprint 
+focused on the FMEG sector, combining deeper 
+market penetration with geographic expansion, 
+supported by investments in modern mother 
+warehouses such as the Bengaluru facility
+Established Brand
+Extensive Product Portfolio
+Wide Distribution Network
+Advanced Manufacturing Capabilities
+Backward Integration
+Strategic Technology Tie-ups
+Strong backward integration with in-house manufacturing
+of compounds, copper rods, glass fibres, and critical raw
+materials, ensuring supply security, pricing discipline,
+consistent quality, and improved manufacturing efficiency
+for high-quality, cost-effective products
+Harnessing
+advanced
+technologies
+and
+partnerships with leading technology providers to
+constantly
+upgrade
+product
+and
+process
+competencies
+and
+develop
+next-generation
+innovative solutions
+Five world-class, strategically located manufacturing facilities
+equipped with state-of-the-art technology, with ongoing capacity
+expansion to meet rising demand and enhance operational
+efficiency
+Sound Financial Profile
+Robust financial performance and a net zero debt balance sheet 
+position the company to pursue growth opportunities and deliver 
+sustained value to stakeholders
+12
+
+--- page 14 ---
+13
+ANNEXURES
+
+--- page 15 ---
+14
+CORPORATE 
+OVERVIEW 
+IN
+•
+To manufacture and supply JFTC to DoT amongst the Indian private 
+sector 
+•
+To manufacture auto cables
+•
+To launch FRLS wires and cables
+•
+To manufacture multistrand wires
+•
+To manufacture LAN cables with UL verification
+•
+To manufacture aerial cable designs
+•
+To manufacture co-axial cables  using the physical foam process
+•
+To adopt backward integration, encompassing the entire value chain
+•
+To manufacture power cables up to 500 kV through Joint Venture
+INDIA
+Pioneering India's Cable & Wire Industry
+1,631
+Employee Strength
+1958
+Establishment
+October, 1983
+Listed on exchanges
+23.9%
+Market share in organised  
+Wire industry
+5
+World-class 
+Manufacturing Units
+28 States 8 Union 
+Territories
+Strong domestic presence
+~5,000
+Channel Partners
+~2,15,000
+Retailers
+26
+Presence in Depots
+~800
+Distributors
+AA+/Stable 
+(Reaffirmed)
+Crisil Long Term Rating
+
+--- page 16 ---
+15
+MANUFACTURING CAPABILITIES 
+Products Manufactured 
+Speaker cables and winding 
+wire for pump-set industry
+Pimpri, Pune, Maharashtra
+Products Manufactured 
+All electrical wires | optic fibre cables | wires for automobile | solar | industrial & agricultural applications | all 
+communication and LT & HT power cables
+Urse, Pune, Maharashtra
+Products Manufactured 
+Electrical wires for construction | 
+wires for automobiles | switches | 
+switchgear | agricultural application
+Roorkee, Uttarakhand
+Products Manufactured
+Electrical wires | optic fibre cables | 
+co-axial cables | jelly-filled telephone | 
+conduits along with its accessories
+Verna, Goa
+Products Manufactured
+Copper rods
+Ponda, Goa
+
+--- page 17 ---
+16
+DIVERSE PRODUCT PORTFOLIO 
+Wires & Cables
+Power Cables
+Communication Cables
+Switchgear
+Conduits Fittings
+Lighting Products
+Water Heater
+Fans
+Accessories
+Optic Fibre Cables
+
+--- page 18 ---
+17
+STANDALONE INCOME STATEMENT
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+FY21
+Income Statement
+4,282 
+6,321
+5,319
+5,014
+4,481
+3,768
+2,768
+Revenue 
+3,440 
+5,150
+4,292
+3,948
+3,544
+2,966
+2,051
+COGS
+842 
+1,171
+1,027
+1,066
+937
+802
+717
+Gross Profit
+19.7%
+18.5%
+19.3%
+21.3%
+20.9%
+21.3%
+25.9%
+Gross Profit Margins (%)
+112 
+203
+185
+177
+163
+146
+138
+Employee Cost
+173 
+338
+328
+308
+278
+241
+224
+Other Operating Expenses
+285 
+541
+513
+485
+441
+387
+362
+Total Operating Expenses
+557 
+630
+514
+581
+496
+415
+355
+EBITDA
+13.0%
+10.0%
+9.7%
+11.6%
+11.1%
+11.0%
+12.8%
+EBITDA Margins (%)
+140 
+238
+248
+218
+198
+152
+77
+Other Income
+44 
+59
+47
+44
+46
+39
+39
+Depreciation
+653 
+809
+715
+755
+647
+528
+393
+EBIT
+15.3%
+12.8%
+13.4%
+15.1%
+14.4%
+14.0%
+14.2%
+EBIT Margins (%)
+1.06
+1.75
+1.67
+2.03
+1.24
+1.52
+0.76
+Finance Cost
+652 
+807
+714
+753
+646
+527
+392
+PBT
+144 
+184
+169
+181
+144
+122
+109
+Tax
+508 
+623
+544
+572
+502
+405
+283
+PAT
+11.9%
+9.9%
+10.2%
+11.4%
+11.2%
+10.7%
+10.2%
+PAT Margins (%)
+33.19
+40.73
+35.60
+37.37
+32.81
+26.46
+18.50
+EPS
+Note:- EBITDA calculated excluding other income.
+In Rs. Cr
+
+--- page 19 ---
+18
+CONSOLIDATED INCOME STATEMENT
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+FY21
+Income Statement
+4,282 
+6,321
+5,319
+5,014
+4,481
+3,768
+2,768
+Revenue 
+3,440 
+5,150
+4,292
+3,948
+3,544
+2,966
+2,051
+COGS
+842 
+1,171
+1,027
+1,066
+937
+802
+717
+Gross Profit
+19.7%
+18.5%
+19.3%
+21.3%
+20.9%
+21.3%
+25.9%
+Gross Profit Margins (%)
+112 
+203
+185
+177
+163
+146
+138
+Employee Cost
+175 
+349
+301
+301
+265
+227
+209
+Other Operating Expenses
+287 
+552
+486
+478
+427
+373
+346
+Total Operating Expenses
+555 
+620
+541
+588
+509
+429
+370
+EBITDA
+13.0%
+9.8%
+10.2%
+11.7%
+11.4%
+11.4%
+13.4%
+EBITDA Margins (%)
+85 
+166
+197
+175
+118
+71
+77
+Other Income
+44 
+59
+47
+44
+46
+39
+39
+Depreciation
+596 
+726
+692
+720
+581
+461
+408
+EBIT
+13.9%
+11.5%
+13.0%
+14.4%
+13.0%
+12.2%
+14.7%
+EBIT Margins (%)
+1.06
+1.75
+1.67
+2.03
+1.24
+1.52
+0.76
+Finance Cost
+595 
+724
+690
+718
+579
+460
+407
+PBT (Before share of Net Profit of Associate & JV)
+76 
+205
+232
+146
+70
+327
+223
+Share of Net Profit of an Associate & JV
+671 
+929
+922
+864
+649
+787
+631
+PBT post Share of Net Profit of an Associate & JV
+149 
+215
+222
+212
+145
+187
+169
+Tax
+522 
+714
+701
+652
+504
+599
+461
+PAT
+12.2%
+11.3%
+13.2%
+13.0%
+11.2%
+15.9%
+16.7%
+PAT Margins (%)
+34.13
+46.67
+45.82
+42.61
+32.97
+39.18
+30.17
+EPS
+Note:- EBITDA calculated excluding other income.
+In Rs. Cr
+
+--- page 20 ---
+19
+STANDALONE BALANCE SHEET
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+EQUITY & LIABILITIES 
+30.59
+30.59
+30.59
+30.59
+30.59
+30.59
+Equity Share Capital
+5,452.17
+5,068.02
+4,568.52
+4,175.29
+3,679.05
+3,233.20
+Other Equity
+5,482.76
+5,098.61
+4,599.11
+4,205.88
+3,709.64
+3,263.79
+Total Equity
+Non Current Liabilities
+a)Financial Liabilities
+0.79
+0.79
+0.80
+0.81
+0.25
+0.28
+1. Borrowings NC
+20.06
+13.29
+14.52
+13.79
+9.79
+6.34
+2. Lease Liabilities NC
+14.90
+16.27
+13.22
+11.83
+10.45
+9.98
+b)Provisions
+123.61
+103.54
+81.90
+59.44
+33.06
+26.14
+c)Deferred Tax Liabilities (Net)
+159.36
+133.89
+110.44
+85.87
+53.55
+42.74
+Total Non Current Liabilities
+Current Liabilities
+a)Financial Liabilities
+0.07
+0.07
+0.07
+0.07
+0.03
+0.03
+1. Borrowings
+6.56
+4.99
+4.60
+3.39
+3.54
+2.14
+2. Lease Liabilities NC
+3. Trade Payables
+39.61
+41.20
+35.66
+25.61
+19.30
+16.29
+a. Total outstanding dues of   
+micro enterprises and small 
+enterprises
+206.91
+180.70
+206.06
+208.60
+189.40
+173.76
+b. Total Outstanding dues of 
+creditors other than micro 
+enterprise and small enterprise
+159.31
+36.38
+5.03
+4.52
+4.60
+4.29
+4. Other Financial Liabilities
+101.77
+94.31
+63.82
+52.86
+57.20
+68.02
+b)Other Current Liabilities
+6.99
+9.56
+8.01
+7.75
+7.06
+5.08
+c)Provisions
+89.29
+52.40
+37.76
+33.32
+38.95
+24.04
+d)Current Tax Liabilities (net)
+610.51
+419.61
+361.01
+336.12
+320.08
+293.65
+Total Current Liabilities
+6,252.63
+5,652.11
+5,070.56
+4,627.87
+4,083.27
+3,600.18
+Total Equity & Liabilities
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+ASSETS
+Non Current Assets
+887.80
+831.42
+565.5
+427.93
+421.75
+369.66
+a)Property, Plant and Equipment
+89.15
+105.20
+209.94
+167.51
+21.04
+86.77
+b)Capital Work-in-Progress
+1.79
+0.83
+0.94
+1.19
+1.43
+0.27
+c)Intangible Assets
+1.05
+1.84
+0.54
+-
+-
+-
+d)Intangible Assets under 
+development
+23.70
+15.69
+16.98
+15.38
+11.77
+10.25
+e)Right of use Asset
+f)Financial Assets
+309.31
+262.76
+174.56
+186.56
+196.31
+201.53
+i) Investment in Associate and 
+Joint Ventures
+603.02
+719.55
+181.14
+210.21
+170.67
+91.60
+ii) Other Investments
+7.68
+141.81
+58.74
+5.83
+4.54
+4.33
+iii) Other Financial Assets
+19.12
+19.12
+19.08
+17.21
+20.78
+19.14
+g)Non-Current Tax Assets (net)
+33.80
+21.92
+59.02
+47.89
+23.40
+19.37
+h)Other Non-Current Assets
+1,976.42
+2,120.14
+1,286.44
+1,079.71
+871.69
+802.92
+Total Non Current Assets
+Current Assets
+1,483.21
+1,023.17
+717.03
+576.33
+674.62
+653.11
+a)Inventories
+b)Financial Assets
+1,814.65
+1,875.27
+2,414.38
+2,179.61
+1345.75
+827.32
+1.Investments
+450.65
+370.08
+242.56
+177.47
+217.76
+177.15
+2. Trade Receivables
+93.15
+163.13
+90.13
+93.08
+67.41
+32.39
+3. Cash and Cash Equivalents
+9.84
+4.99
+55.34
+4.91
+5.94
+5.55
+4. Other Bank Balances
+308.20
+26.01
+223.14
+475.74
+877.55
+1057.14
+5. Other Financial Assets
+116.51
+69.32
+41.54
+41.02
+22.55
+44.60
+c) Other Current Assets
+4,276.21
+3,531.97
+3,784.12
+3,548.16
+3,211.58
+2,797.26
+Total Current Assets
+6,252.63
+5,652.11
+5,070.56
+4,627.87
+4,083.27
+3,600.18
+Total Assets
+In Rs. Cr
+
+--- page 21 ---
+20
+CONSOLIDATED BALANCE SHEET
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+EQUITY & LIABILITIES 
+30.59
+30.59
+30.59
+30.59
+30.59
+30.59
+Equity Share Capital
+6,453.39
+6,055.29
+5,464.66
+4,915.27
+4,339.77
+3,891.47
+Other Equity
+6,483.98
+6,085.88
+5,495.25
+4,945.86
+4,370.36
+3,922.06
+Total Equity
+Non Current Liabilities
+a)Financial Liabilities
+0.79
+0.79
+0.80
+0.81
+0.25
+0.28
+1. Borrowings NC
+20.06
+13.29
+14.52
+13.79
+9.79
+6.34
+2. Lease Liabilities NC
+14.90
+16.27
+13.22
+11.83
+10.45
+9.98
+b)Provisions
+478.94
+454.12
+401.74
+326.75
+269.52
+261.73
+c)Deferred Tax Liabilities (Net)
+514.69
+484.47
+430.28
+353.18
+290.01
+278.33
+Total Non Current Liabilities
+Current Liabilities
+a)Financial Liabilities
+0.07
+0.07
+0.07
+0.07
+0.03
+0.03
+1. Borrowings
+6.56
+4.99
+4.60
+3.39
+3.54
+2.14
+2. Lease Liabilities NC
+3. Trade Payables
+39.61
+41.20
+35.66
+25.61
+19.30
+16.29
+a. Total outstanding dues 
+of   micro enterprises and small 
+enterprises
+206.91
+180.70
+206.06
+208.60
+189.40
+173.76
+b. Total Outstanding dues of 
+creditors other than micro 
+enterprise and small enterprise
+159.31
+36.38
+5.03
+4.52
+4.60
+4.29
+4. Other Financial Liabilities
+101.77
+94.31
+63.82
+52.86
+57.20
+68.02
+b)Other Current Liabilities
+6.99
+9.56
+8.01
+7.75
+7.06
+5.08
+c)Provisions
+89.29
+52.40
+37.76
+33.32
+38.95
+24.04
+d)Current Tax Liabilities (net)
+610.51
+419.61
+361.01
+336.12
+320.08
+293.65
+Total Current Liabilities
+7,609.18
+6,989.96
+6,286.54
+5,635.16
+4,980.45
+4,494.04
+Total Equity & Liabilities
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+ASSETS
+Non Current Assets
+887.80
+831.42
+565.5
+427.93
+421.75
+369.66
+a)Property, Plant and Equipment
+89.15
+105.20
+209.94
+167.51
+21.04
+86.77
+b)Capital Work-in-Progress
+1.79
+0.83
+0.94
+1.19
+1.43
+0.27
+c)Intangible Assets
+1.05
+1.84
+0.54
+-
+-
+-
+d)Intangible Assets under 
+development
+23.70
+15.69
+16.98
+15.38
+11.77
+10.25
+e)Right of use Asset
+f)Financial Assets
+1,665.86
+1,600.61
+1,390.54
+1,193.85
+1,093.49
+1095.39
+i) Investment in Associate and 
+Joint
+Ventures
+603.02
+719.55
+181.14
+210.21
+170.67
+91.60
+ii) Other Investments
+7.68
+141.81
+58.74
+5.83
+4.54
+4.33
+iii) Other Financial Assets
+19.12
+19.12
+19.08
+17.21
+20.78
+19.14
+g)Non-Current Tax Assets (net)
+33.80
+21.92
+59.02
+47.89
+23.40
+19.37
+h)Other Non-Current Assets
+3,332.97
+3,457.99
+2,502.42
+2,087.00
+1,768.87
+1,696.78
+Total Non Current Assets
+Current Assets
+1,483.21
+1,023.17
+717.03
+576.33
+674.62
+653.11
+a)Inventories
+b)Financial Assets
+1,814.65
+1,875.27
+2,414.38
+2,179.61
+1,345.75
+827.32
+1.Investments
+450.65
+370.08
+242.56
+177.47
+217.76
+177.15
+2. Trade Receivables
+93.15
+163.13
+90.13
+93.08
+67.41
+32.39
+3. Cash and Cash Equivalents
+9.84
+4.99
+55.34
+4.91
+5.94
+5.55
+4. Other Bank Balances
+308.20
+26.01
+223.14
+475.74
+877.55
+1,057.14
+5. Other Financial Assets
+116.51
+69.32
+41.54
+41.02
+22.55
+44.60
+c) Other Current Assets
+4,276.21
+3,531.97
+3,784.12
+3,548.16
+3,211.58
+2,797.26
+Total Current Assets
+7,609.18
+6,989.96
+6,286.54
+5,635.16
+4,980.45
+4,494.04
+Total Assets
+In Rs. Cr
+
+--- page 22 ---
+21
+CASH FLOW STATEMENT
+H1 FY27
+FY26
+FY25
+FY24
+FY23
+FY22
+FY21
+Particulars
+-106.05
+49.08
+207.25
+576.90
+356.31
+473.05
+114.37
+Net Cash Flow from Operating Activities
+40.03
+152.83
+-82.09
+-439.57
+-224.64
+-378.34
+-859.46
+Net cash flow from/ (used in) Investing activities
+-3.96
+-128.91
+-128.11
+-111.66
+-96.65
+-86.92
+-86.33
+Net cash flow from/ (used in) Financing activities
+-69.98
+73.00
+-2.95
+25.67
+35.02
+7.79
+-831.42
+Net Increase / (Decrease) in cash and cash equivalents
+In Rs. Cr
+
+--- page 23 ---
+22
+KEY FINANCIAL METRICS
+3,922 
+4,370 
+4,946 
+5,495 
+6,086 
+6,484 
+FY22
+FY23
+FY24
+FY25
+FY26
+H1 FY27
+32
+67
+93
+90
+163
+93
+FY22
+FY23
+FY24
+FY25
+FY26
+H1 FY27
+Net Worth
+Cash & Cash Equivalents
+16.3%
+12.2%
+14.0%
+13.4%
+12.3%
+8.6%
+FY22
+FY23
+FY24
+FY25
+FY26
+H1 FY27
+11.8%
+13.3%
+14.6%
+12.6%
+11.9%
+9.2%
+FY22
+FY23
+FY24
+FY25
+FY26
+H1 FY27
+0.00008 
+0.00006 
+0.00018 
+0.00016 
+0.00014 
+0.00013 
+FY22
+FY23
+FY24
+FY25
+FY26
+H1 FY27
+ROE(%)
+ROCE(%)
+Debt to Equity (x)
+All the ratios are on the basis of consolidated numbers
+
+--- page 24 ---
+2323
+THANK YOU
+Dentsu One – Investor Relations
+Pratik Patil 
+pratik.patil@dentsu.com
+Pranay Premkumar 
+pranay.premkumar@dentsu.com
++91 9920766560
+Parth Raorane
+parth.raorane@dentsu.com
++91 8104398831
+FINOLEX CABLES LIMITED
++91-20-27506963
+
+===== FILE: cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/OverallSummary_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.txt (concall_summary) =====
+Management described a very strong quarter, with revenue rising nearly 65% year on year and EBIT margin improving to 13.5% from 10.4% a year ago. Performance was broad-based, led by communication cables, where revenue nearly doubled to INR230 crore and EBIT surged to INR69 crore on higher volumes and better optic fiber cable margins, while electrical cables remained the largest contributor and grew about 65% year on year with margins steady. The company also pointed to healthy export demand, with overseas fiber sales already reaching Malaysia, Europe and the U.S., and to continued capacity expansion in optical fiber, where volumes rose about 30% sequentially and expanded fiber capacity of about 8 million kilometers is expected by year-end. Management also acknowledged some near-term tension: the preform plant is still stabilizing and running at about half utilization, data center pricing remains unclear because hyperscaler demand has not yet meaningfully ramped, and operating cash flow was pressured by deliberate inventory buildup and higher copper costs. Near term, management expects working-capital pressure to normalize in the second half and the fiber ramp to contribute toward the end of the quarter or early next quarter.
+
+===== FILE: cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Pos_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json (concall_summary) =====
+- Strong Revenue Growth and Margin Expansion: The company delivered a very strong quarter and half year, with revenue rising nearly 65% year on year in Q2 and 55% in H1, while EBITDA more than doubled in the quarter. Margins improved meaningfully, with standalone EBITDA margin expanding to 13.6% and H1 margin reaching 13%, supported by operating leverage and better profitability in communication cables. Profitability also strengthened sharply, as PBT and PAT grew materially year on year and sequentially, showing that growth is translating into higher earnings quality.
+- Broad-Based Segment Momentum: Growth was not concentrated in a single line but was supported by broad strength across the portfolio. Electrical cables remained the largest contributor and still delivered about 65% revenue growth, while communication cables nearly doubled and became a major earnings driver. Other product lines also performed well, including strong volume gains in agri, solar, auto, industrials, and fiber-optic cables, indicating healthy demand across multiple end markets and a favorable mix shift toward faster-growing businesses.
+- Communication Cables as a Standout Profit Engine: The communication cable business posted exceptional growth and profitability improvement, with revenue more than doubling year on year and segment EBIT surging from a negligible base to a meaningful profit contribution. The business benefited from higher volumes, including exports and telecom demand, as well as improved optic fiber cable margins. This segment is emerging as a key incremental growth and margin driver for the company.
+- Healthy Balance Sheet and Financial Flexibility: The company maintained a conservatively positioned balance sheet with net zero debt, strong net worth, and about INR2,000 crore of cash and liquid investments. This provides substantial financial flexibility to fund growth initiatives, capacity expansion, and working-capital needs without balance-sheet stress. Even with temporary operating cash flow pressure from inventory build, the underlying financial position remains robust and supportive of future execution.
+- Capacity Expansion to Support Future Growth: The company is actively expanding fiber, preform, cable, and solar cable capacity, with most of the funding already spent and completion expected within seven to eight months. The planned end-state includes about 8 million kilometers of fiber capacity, 4 million kilometers of preform equivalent, and 12 million to 15 million kilometers of cabling capacity. Solar cable capacity is also being doubled to 10,000 km per month from April, positioning the business to capture rising demand in telecom and renewable energy applications.
+- Demand-Backed Growth and Strong Order Visibility: Near-term demand conditions remain favorable, with growth primarily volume-led across key businesses and supported by exports, telecom recovery, and material off-take under major contracts. Management indicated that order book visibility extends for roughly another quarter and a half, providing solid revenue coverage already in hand. This suggests the company enters the next periods with good commercial momentum and reduced execution uncertainty.
+- Export Opportunity and Strengthening Overseas Pipeline: Overseas demand for optical fiber remains strong, with global players reportedly booked through the end of 2027 and additional buyers facing higher prices if they have not secured allocations. The company is already supplying Malaysia, Europe, and the U.S., and export revenue contributed meaningfully to communication cables in the quarter. Rising inquiry activity and a strengthening export pipeline indicate continued opportunity for international growth.
+- Backward Integration and Supply-Chain Advantages: The planned preform integration is a constructive strategic move that should reduce reliance on third-party suppliers, improve supply-chain control, and increase flexibility in telecom and BharatNet tender pricing. Management also expects the integration to capture more value internally and support margin accretion over time. In a tight market environment, this should strengthen the company’s competitiveness and improve its ability to serve demand efficiently.
+- Product Quality and Sustainable Margin Support: The company views product quality as a core competitive advantage, with customers willing to pay a premium for its offerings. Management believes margins have been resilient and sees 11% to 11.5% as a sustainable long-term range, even after periods of stronger quarterly performance. This indicates a durable competitive position that can support profitability through cycles.
+
+===== FILE: cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Neg_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json (concall_summary) =====
+- Working Capital Drag and Inventory Buildup: The company experienced negative operating cash flow in the period, with H1 operating cash flow at INR106 crore negative due entirely to working-capital absorption. The main driver was a sizable inventory buildup, including about INR460 crore of inventory accumulation and additional stock purchases advanced into September to support October casting requirements. Management expects this reversal eventually, but the current pattern highlights a near-term cash conversion drag and elevated inventory exposure, with quarter-end inventory also running slightly above normal levels.
+- Preform Ramp-Up and Capacity Stabilization Risk: The newly added preform operations are still not fully stabilized and are operating at only about half effective utilization. Management indicated that utilization should improve only gradually as training, process familiarity, and recipe changes take hold. This means the backward-integration benefit is not yet fully realized and near-term efficiency, output consistency, and margin contribution from the new capacity remain constrained by the ramp-up phase.
+- Rising Competitive Intensity and Potential Pricing Pressure: The competitive environment is becoming more challenging, with a new large competitor entering the market and management explicitly noting its financial strength and the need to monitor its impact over a full quarter. In addition, recent BharatNet tender cycles have seen more EPC participation and aggressively low pricing, signaling a tougher bidding backdrop. Management also warned that an industry-wide price war would hurt all participants, implying that future pricing power and margins could come under pressure if competition remains aggressive.
+- Margin Normalization After an Elevated Pricing Cycle: Current margins in communication cables are unusually strong but are expected to normalize lower over time. Management said the present 30% margin environment is temporary and likely unsustainable, with communication cable margins already elevated by a sharp rise in fiber prices over the past 6 to 8 months. As supply conditions ease and market pricing rebalances, margins are expected to revert toward the mid-teens, creating a clear downside risk to profitability from the current peak levels.
+- Commodity Price Downside and Inventory Revaluation Risk: A sharp decline in commodity prices would force selling prices lower and pressure margins on stock already held by the company. Management noted that even a roughly 10% move in commodities such as copper could prompt a market-wide price correction, while the company would also face inventory revaluation losses on existing holdings. Because inventory is maintained at relatively high levels, the business is exposed to both lower realization prices and near-term mark-to-market pressure if commodity prices soften materially.
+- Uncertain Duration of Current High-Price Environment: Management expects the current favorable pricing environment to normalize at some point, but the timing is highly uncertain and could shift quickly with market sentiment or supply-chain adjustments. Although demand remains healthy, the company acknowledged that competitors and customers are working to make supply chains more resilient, which should eventually restore more normal pricing. This creates a future risk that the current windfall conditions fade sooner or more abruptly than expected, reducing revenue and margin support.
+
+===== FILE: cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Plan_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json (concall_summary) =====
+planned_actions:
+  - ["H1 operating cash flow was negative INR106 crore due entirely to working capital adjustments, including an inventory buildup of INR460 crore that management said was a conscious move to secure supplies; management expects this to normalize in the second half."]
+  - ["Very high fiber-count data center cables, including requirements as high as 13,000 fibers, are being discussed in the U.S. and Europe, but management said such demand has not yet emerged in India."]
+  - ["Fiber draw capacity is fully utilized, and the expanded capacity should begin contributing by the end of the quarter or early next quarter, while the preform plant remains in stabilization with effective usage around half and utilization expected to improve as training and recipe familiarity increase."]
+  - ["Management expects most of the preform stabilization work to be completed by year-end or shortly afterward, which should allow the preform operation to ramp up further."]
+  - ["Future pricing and margins remain tied to input-cost trends, especially gases and helium, with lower selling prices possible if commodity pressures ease and current pricing likely to persist if volatility continues."]
+  - ["Expanded fiber capacity is estimated at about 8 million kilometers per year, implying roughly INR960 crore of annual revenue at INR1,200 per kilometer if sold entirely as fiber, with a fiber-and-cable mix potentially yielding 15%–20% more due to value addition."]
+  - ["Management remains watchful of the new competitive environment and commodity trends, noting UltraTech’s financial strength and the possibility that market intensity could influence future actions."]
+  - ["Going forward, the company expects market intensity and commodity behavior to influence the actions it may need to take, indicating a cautious stance on the operating environment."]
+  - ["The company reiterated its fiber-related expansion program, targeting fiber capacity of about 8 million kilometers, preform equivalent of 4 million kilometers, and cable capacity of 12 million to 15 million kilometers within seven to eight months."]
+  - ["Fiber, preform, and cable expansion is underway, with most of the funding already spent and completion expected in seven to eight months; the planned end capacity is about 8 million kilometers of fiber, 4 million kilometers of preform equivalent, and 12 million to 15 million kilometers of cabling capacity."]
+  - ["Solar cable capacity is being doubled, with equipment already on order and installation expected over the next couple of months so that capacity rises from about 5,000 km per month to 10,000 km per month from April."]
+  - ["The company expects the Indian market to remain large enough for several participants, with potential consolidation among smaller or non-listed players over time."]
+  - ["Management expects industry consolidation over time, with non-listed and smaller players potentially merging or exiting, and believes India can ultimately support about 5-6 major participants; it said the company has its plans in place despite uncertainty around market growth over the next five years."]
+  - ["Management reiterated that inorganic growth remains under consideration, but not in the wire business because it does not want to dilute the brand; any acquisition-led expansion would be focused on non-wire areas."]
+  - ["Management sees potential acquisition opportunities in non-wire and non-cable products and is holding cash to capitalize on such opportunities if they emerge."]
+  - ["Communication cables EBIT margins are near 30% because fiber prices rose sharply over the last 6-8 months, but management expects these margins to be short-lived and normalize to the mid-teens over the longer term."]
+  - ["Fiber capacity is being expanded to 8 million kilometers by year-end, while an additional 4 million kilometers is installed and under testing but not yet handed over."]
+  - ["Backward integration into preform is expected to reduce dependence on third-party suppliers, improve supply-chain flexibility, and help the company bid more competitively in telecom and BharatNet tenders, with margins expected to be accretive."]
+  - ["Access to preform is expected to reduce reliance on third-party suppliers and improve supply chain management, while also giving the company more flexibility to bid on telecom and BharatNet tenders at aggressive prices if needed; management expects margins to be accretive."]
+  - ["Management indicated that the current margin level should not be sustained for a long time, explicitly stating that 30% margins are unlikely to persist indefinitely and that normalization is expected at some point."]
+  - ["The timing of margin tapering remains uncertain, with management saying it could happen tomorrow, in three months, or in six months depending on opportunity-specific conditions and broader supply-chain resilience."]
+  - ["Management expects supply-chain rebalancing to gradually restore pricing to more normal levels once global supply chains become resilient enough to meet demand without strain."]
+  - ["Overseas demand for optical fiber remains strong, with major global lines booked through the end of 2027 and customers without secured allocations needing to pay higher prices; management said inquiries continue to increase versus both the last quarter and this quarter."]
+  - ["Margin guidance for the broader segment remains conservative at roughly mid-teens, with management saying it is difficult to determine whether profitability will be above or below 15% because it depends on design-driven value addition, global capacity availability when hyperscalers scale in India, and the eventual mix between fiber, preform, and DC cables."]

@@ -1,0 +1,2321 @@
+# KPI EXTRACTION FORM: RVNL
+ticker: RVNL
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/RVNL.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/RVNL/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-31 (31 page markers)
+- cycles/2026Q4/stocks/RVNL/screener/Q2FY27/transcript_Nov_2026.txt (concall_transcript) pages 1-13 (13 page markers)
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | order_book | Total order book | Rs Cr | own | deck p.5, p.19, p.20; concall: transcript_Nov_2026.txt p.4 | 30 Sep 2026 | not stated | SHARED (infra/rail_govt): Order book
+K02 | order_inflow_h1 | Order inflow H1 FY27 (standalone) | Rs Cr | own | deck p.20; concall: transcript_Nov_2026.txt p.4 | H1 FY27 | standalone
+K03 | revenue_consol | Revenue from operations | Rs Cr | own | deck p.6, p.22, p.23 | Q2 FY27 | consolidated
+K04 | ebitda_consol | EBITDA (PBT + D&A + finance cost - other income, per deck footnote) | Rs Cr | own | deck p.6 | Q2 FY27 | consolidated
+K05 | pat_consol | Net profit after tax | Rs Cr | own | deck p.22, p.23 | Q2 FY27 | consolidated
+K06 | other_income_consol | Other income | Rs Cr | own | deck p.22, p.23 | H1 FY27 | consolidated
+K07 | cfo_consol | Cash flow from operating activity | Rs Cr | own | deck p.26 | H1 FY27 | consolidated
+K08 | building_works_share | Building works contribution to revenue from operations | % | own | concall: transcript_Nov_2026.txt p.5 | H1 FY27 | not stated
+K09 | nomination_share | Nomination vs competitive bidding mix | % | own | deck p.20; concall: transcript_Nov_2026.txt p.7 | order book (deck) / H1 inflow (call, 41% PMC nomination) | not stated
+K10 | cash_consol | Cash and cash equivalents (closing) | Rs Cr | own | deck p.26 | 30 Sep 2026 | consolidated
+K11 | net_worth_consol | Net worth (equity) | Rs Cr | own | deck p.5, p.25 | 30 Sep 2026 | consolidated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S02 | execution | Execution | as printed | PPT, concall | Q2 FY27 | infra/rail_govt: revenue vs guide; wagon/coach deliveries
+S03 | ebitda_margin | Margin | as printed | quarterly_pnl | Q2 FY27 | infra/rail_govt: EBITDA margin vs history
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_top_line_revenue_growth_fy27 | Top-line revenue growth FY27 | given | concall: transcript_Nov_2026.txt p.4, p.8, p.9, p.12 | as stated by the company
+G02 | guidance_bottom_line_pat_growth_fy27 | Bottom-line (PAT) growth FY27 | given | concall: transcript_Nov_2026.txt p.4 | as stated by the company
+G03 | guidance_work_orders_fy27_in_addition_to_existing | Work orders FY27 (in addition to existing order book) | given | concall: transcript_Nov_2026.txt p.4, p.10 | as stated by the company
+G04 | guidance_margin_core_ebitda_excluding_other_incom | Margin (core EBITDA, excluding other income) | given | concall: transcript_Nov_2026.txt p.9 | as stated by the company
+G05 | guidance_quarterly_weighting | Quarterly weighting | given | concall: transcript_Nov_2026.txt p.8, p.12, p.13 | as stated by the company
+G06 | guidance_vande_bharat_sleeper_first_prototype | Vande Bharat sleeper first prototype | given | concall: transcript_Nov_2026.txt p.7; deck p.17 | as stated by the company
+G07 | guidance_rishikesh_karnaprayag_completion | Rishikesh-Karnaprayag completion | given | deck p.16 | as stated by the company
+G08 | guidance_international_orders_serbia_israel_metro | International orders (Serbia, Israel Metro) | given | concall: transcript_Nov_2026.txt p.10 | as stated by the company
+G09 | guidance_capex | Capex | not_in_this_document | deck (whole), concall (whole) read; no capex figure found | as stated by the company
+G10 | guidance_dividend | Dividend | not_in_this_document | deck (whole), concall (whole) read | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: RVNL
+ticker: RVNL
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/RVNL/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/RVNL/screener/Q2FY27/transcript_Nov_2026.txt | concall_transcript | Q2FY27 | 2026-11 (screener call month)
+
+===== FILE: cycles/2026Q4/stocks/RVNL/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+Regd. Office: World Trade Center, Tower A, 6th to 9th Floor, Nauroji Nagar, New Delhi- 110029 
+Phone: +91-11-26738299, Fax: +91-11-26182957, E-mail: info@rvnl.org, Web: www.rvnl.org 
+ 
+ 
+RVNL/SECY/STEX/2026                                   
+           18.11.2026 
+National Stock Exchange of India Ltd. 
+Exchange Plaza,  
+Plot no. C/1, G Block,  
+Bandra-Kurla Complex,  
+Bandra (East), Mumbai - 400051 
+Scrip: RVNL 
+ 
+नेशनल ːॉक एƛचŐज ऑफ इंिडया िलिमटेड 
+एƛचŐज ɘाज़ा, 
+ɘॉट नं. सी/1, जी ɰॉक, 
+बांūा-कुलाŊ कॉ̱ ɘेƛ, 
+बांūा (पूव), मुंबई - 400051 
+İˌप: RVNL 
+BSE Ltd. 
+Department of Corporate Service, 
+Phiroze Jeejeebhoy Towers, 
+Dalal Street, 
+Mumbai- 400001 
+Scrip: 542649 
+ 
+बीएसई िलिमटेड 
+कॉपŖरेट सेवा िवभाग, 
+िफ़रोज़ जीजीभॉय टावसŊ, 
+दलाल ːŌ ीट, 
+मुंबई- 400001 
+İˌप: 542649 
+ 
+Sub:   Presentation on Unaudited Financial Results for quarter and half year ended 
+30th September, 2026 
+ 
+िवषय: 30 िसतंबर, 2026 को समाɑ ितमाही और छमाही के िलए अलेखापरीिƗत िवȅीय पįरणामों पर 
+Ůˑुित 
+ 
+Dear Sir/ Madam, 
+िŮय महोदय/महोदया, 
+ 
+Please find enclosed Presentation on Unaudited Financial Results for the second 
+quarter (Q2) and half year ended 30th September, 2026. 
+ 
+कृपया उपरोƅ जानकारी को įरकॉडŊ पर लŐ। 
+ 
+धɊवाद, 
+भवदीय, 
+रेल िवकास िनगम िलिमटेड की ओर से 
+ 
+ 
+ 
+(कʙना दूबे) 
+कंपनी सिचव एवं अनुपालन अिधकारी                
+KALPANA 
+DUBEY
+Digitally signed by 
+KALPANA DUBEY 
+Date: 2026.11.18 
+13:12:38 +05'30'
+
+--- page 2 ---
+1
+Q2FY27 INVESTOR PRESENTATION
+Evolution of Excellence 
+From National Railway Lifeline to Global Infrastructure Powerhouse
+NSE:  RVNL          BSE: 542649
+RAIL VIKAS NIGAM LIMITED
+
+--- page 3 ---
+Safe Harbour
+•
+This presentation is issued by RVNL Limited (the “Company”) for general information purposes only, without regard to specific objectives, suitability, financial situations and needs of any particular person and does not 
+constitute any recommendation or form part of any offer or invitation or inducement to sell or issue, or any solicitation of any offer to purchase or subscribe for, any securities of the Company, nor shall it or any part of it 
+or the fact of its distribution form the basis of, or be relied on in connection with, any contract or commitment therefor. This presentation does not solicit any action based on the material contained herein. Nothing in this 
+presentation is intended by the Company to be construed as legal, accounting or tax advice.
+•
+This presentation has been prepared by the Company based upon information available in the public domain. This presentation has not been approved and will not or may not be reviewed or approved by any statutory or 
+regulatory authority in India or by any Stock Exchange in India. This presentation may include statements which may constitute forward-looking statements. The actual results could differ materially from those projected 
+in any such forward-looking statements because of various factors. The Company assumes no responsibility to publicly amend, modify or revise any forward-looking statements, on the basis of any subsequent 
+developments, information or events, or otherwise.
+•
+This presentation contains certain forward-looking statements relating to the business, financial performance, strategy and results of the Company and/or the industry in which it operates. Forward-looking statements are 
+statements concerning future circumstances and results, and any other statements that are not historical facts, sometimes identified by the words "believes", "expects", "predicts", "intends", "projects", "plans", 
+"estimates", "aims", "foresees", "anticipates", "targets", and similar expressions. The forward-looking statements, including those cited from third party sources, contained in this presentation are based on numerous 
+assumptions and are uncertain and subject to risks. A multitude of factors including, but not limited to, changes in demand, competition and technology, can cause actual events, performance or results to differ 
+significantly from any anticipated development. Neither the Company nor its affiliates or advisors or representatives nor any of its or their parent or subsidiary undertakings or any such person's officers or employees 
+guarantees that the assumptions underlying such forward-looking statements are free from errors nor does either accept any responsibility for the future accuracy of the forward-looking statements contained in this 
+Presentation or the actual occurrence of the forecasted developments. Forward-looking statements speak only as of the date of this presentation. As a result, the Company expressly disclaims any obligation or 
+undertaking to release any update or revisions to any forward-looking statements in this presentation as a result of any change in expectations or any change in events, conditions, assumptions or circumstances on which 
+these forward-looking statements are based.
+•
+The information contained in these materials has not been independently verified. None of the Company, its Directors, Promoter or affiliates, nor any of its or their respective employees, advisers or representatives or any 
+other person accepts any responsibility or liability whatsoever, whether arising in tort, contract or otherwise, for any errors, omissions or inaccuracies in such information or opinions or for any loss, cost or damage 
+suffered or incurred howsoever arising, directly or indirectly, from any use of this document or its contents or otherwise in connection with this document, and makes no representation or warranty, express or implied, for 
+the contents of this document including its accuracy, fairness, completeness or verification or for any other statement made or purported to be made by any of them, or on behalf of them, and nothing in this document 
+or at this presentation shall be relied upon as a promise or representation in this respect, whether as to the past or the future. Past performance is not a guide for future performance. The information contained in this 
+presentation is current, and if not stated otherwise, made as of the date of this presentation. The Company undertake no obligation to update or revise any information in this presentation as a result of new information, 
+future events or otherwise. Any person/ party intending to provide finance/ invest in the shares/ businesses of the Company shall do so after seeking their own professional advice and after carrying out their own due 
+diligence procedure to ensure that they are making an informed decision.
+•
+No person is authorized to give any information or to make any representation not contained in or inconsistent with this presentation and if given or made, such information or representation must not be relied upon as 
+having been authorized by any person. Failure to comply with this restriction may constitute a violation of the applicable securities laws. This presentation is not an offer to sell or a solicitation of any offer to buy the 
+securities of the Company in any jurisdiction where such offer or sale would be unlawful. 
+2
+
+--- page 4 ---
+RVNL at a Glance [4-5]
+Proven Track Record [6-8]
+Diversification / Globalization [9-10]
+Projects Overview [14-19]
+Industry Tailwind [20]
+Financials Highlights [21-26]
+Environmental, Social & Governance [27-29]
+Business Strategy [10-13]
+I
+II
+III
+V
+VI
+VII
+VIII
+IV
+Table Of Content
+3
+
+--- page 5 ---
+Delivering Nation-Building Infrastructure
+2003
+Incorporated — 23-year execution track 
+record
+Navratna
+CPSE status since May 2023 (Mini-Ratna since 
+2013)
+₹4,700.96 Cr
+Q2FY27 consolidated revenue
+₹90,099 Cr
+Order book, 30 Sep’26 — ~4.1x FY26 revenue
+₹10,101.88 Cr
+Consolidated net worth H1FY27, +5.7% YoY
+72.84%
+Government of India shareholding
+Credit Rating:
+CARE AAA (Stable) CARE A1+
+4 Countries
+Active international presence
+17,000+
+km of Railway Infrastructure Completed
+158
+Mega-Projects Handed Over
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+4
+
+--- page 6 ---
+Market Leadership, Quantified
+Every line moved up on consolidated basis — Q2FY27 vs Q1FY27
+₹4,700.96 Cr
+REVENUE FROM OPERATIONS
++9% QoQ
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+( Q1FY27 )
+₹4,321.23 Cr
+( Q2FY27 )
+EBITDA
+₹190.78 Cr
+₹294.41 Cr
+( Q1FY27 )
+( Q2FY27 )
++54% QoQ
+PROFIT BEFORE TAX
+₹223.54 Cr
+₹325.45 Cr
+( Q1FY27 )
+( Q2FY27 )
++46% QoQ
+PAT MARGIN
+3.69%
+5.40%
+( Q1FY27 )
+( Q2FY27 )
++171 bps QoQ
+PROFIT AFTER TAX
+₹159.52 Cr
+₹253.71 Cr
+( Q1FY27 )
+( Q2FY27 )
++59% QoQ
+EBITDA = PBT + Depreciation + Finance cost – Other Income; PAT margin = PAT ÷ Revenue from operations
+5
+
+--- page 7 ---
+Corporate Milestones
+2002 – 03
+Envisioned & incorporated  —  
+Envisioned in PM Vajpayee's 2002 
+Independence 
+Day 
+address; 
+incorporated 24 Jan 2003 to drive 
+the National Rail Vikas Yojana
+2012–13
+2019–20
+2021–22
+2023–24
+2024–25
+2025–26
+Public markets  —  Listed on 
+NSE & BSE via IPO; upgraded 
+to Schedule 'A' CPSE
+Navratna status  —  Elevated 
+to Navratna CPSE — India's 
+highest tier of operational and 
+financial autonomy for a PSU
+New leadership, new scale  —  
+Saleem Ahmad takes charge as 
+CMD (Dec 2025); Q1FY27 order 
+book ₹93,492 Cr
+Scale and status  —  Crossed 
+₹5,000 Cr annual revenue, 
+entered metro rail; attained 
+Mini-Ratna status (Sept 2013)
+First Bidding Project – Indore 
+Metro 
+Diversification deepens  —  Entered  
+Solar and Renewables, Hydro and 
+irrigation, 
+Power 
+Transmission, 
+Rolling 
+stock 
+Manufacturing, 
+Highways and Ports
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+2022–23
+First global step  —  Won the 
+Maldives UTF Harbour project — 
+first international foray; entered 
+BharatNet digital infrastructure
+6
+
+--- page 8 ---
+Marquee Clientele
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+7
+
+--- page 9 ---
+Beyond Rail: A Multi-Sector Infrastructure Platform
+Eight verticals spanning transport, energy and communications
+Railways
+•
+Doubling Capacity
+•
+New Construction,
+•
+Gauge Conversion Stations
+•
+Electrification
+•
+Signaling 
+Energy & Sustainability
+•
+Solar 
+•
+Battery Storage 
+•
+Carbon Reduction 
+•
+Railway Electrification
+Highways
+Manufacturing & Logistics
+•
+Rolling Stock 
+•
+Workshops 
+•
+Multi-Modal Logistics Parks
+Ports 
+Communications
+•
+Telecom 
+•
+BharatNet 
+•
+Fibre Optic Networks
+Urban Transport
+Hydro & Irrigation 
+•
+Bridges 
+•
+Tunnels
+•
+Stations 
+•
+HAM & BOT Projects 
+•
+Metro
+•
+Suburban Transport
+•
+Buildings
+•
+Station Redevelopment 
+•
+Hydro Power
+•
+Irrigation
+•
+Harbours
+•
+Port Connectivity
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalization
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+8
+
+--- page 10 ---
+Everywhere the Track Runs
+22 states in India I 4 countries I One playbook
+Maldives
+Rwanda
+Uzbekistan
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Oman
+Maldives
+UTF Harbour
+Port and marine works · RVNL's 
+first overseas project
+Uzbekistan
+250 MW Nur Bukhara solar PV
+Renewable energy · delivered 
+through a JV entity
+Rwanda
+Transmission network
+Power transmission · East Africa
+Oman
+RVNL Infra Middle East
+Overseas subsidiary · Middle East
+4
+Countries
+2
+Continents
+3
+Sectors: Ports, Solar, Transmission
+9
+
+--- page 11 ---
+The Paradigm Shift
+Competitively won, sector-diversified, globally deployed
+• Source of Business: Nomination Basis 
+(Dependent on Ministry of Railways).
+• Sector Focus: Pure Railway Infrastructure.
+• Geographic Footprint: Domestic only.
+Pre-2021 Model
+• Source of Business: Competitive Open 
+Bidding.
+• Sector Focus: Diversified (Metros, 
+Highways, Solar, Ports, BharatNet).
+• Geographic Footprint: Global 
+(#LocalRailInfra to #GlobalRailInfra).
+Post-2021 Model
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+10
+
+--- page 12 ---
+End to End Project Delivery
+Five stages executed in-house
+RVNL undertakes the full cycle of project development—from concept to commissioning.
+1. Concept
+Fast-track project 
+conceptualization.
+2. Design & 
+Estimate
+Delegated authority 
+for sanctioning 
+estimates within 
+prescribed limits.
+3. Contracting
+Multilateral Funding 
+compliant procedures 
+attracting India's best 
+infra companies.
+4. Execution
+Concurrent project 
+management 
+without dependency 
+on Zonal Railways for 
+drawing approvals.
+5. Commissioning
+Final handover for 
+commercial 
+operations.
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+11
+
+--- page 13 ---
+A Platform, Not a Company
+9 subsidiaries, 10 JVs, one manufacturing crown jewel
+Subsidiaries
+•
+HSRC Infra Services
+•
+Masakani Paradeep Road Vikas
+•
+Sabbavaram Sheelanagar Road Dev. 
+•
+RVNL Infra Middle East (Oman)
+•
+RVNL Middle East Contracting (Dubai)
+•
+Rail Vikas Nigam Co. Ltd (Saudi Arabia, OPC)
+•
+Rail Vikas Nigam LLC (Uzbekistan)
+•
+RVNL-DTCPL JV
+•
+Salasar RVNL JV 
+RVNL Infra South Africa: closure approved by the Board, 25 
+July 2026, as part of active portfolio rationalisation
+Joint Ventures 
+•
+Kutch Railway Co.
+•
+Haridaspur Paradip Railway Co.
+•
+Krishnapatnam Railway Co. (KRCL)
+•
+Bharuch Dahej Railway Co.
+•
+Angul Sukinda Railway
+•
+Chennai MMLP
+•
+Bangalore MMLP
+•
+Chatra Expressways
+•
+Shimla Bypass Kaithlighat Shakral
+•
+JGPL-RVNL EPC
+Kyrgyzindustry-RVNL JV (Central Asia): closure approved by the 
+Board, 25 May 2026
+Strategic Associate
+•
+Kinet Railway Solutions Ltd — the manufacturing 
+platform for RVNL's 120-train, ₹14,400 Cr Vande 
+Bharat sleeper coach programme, in partnership 
+with Russia's TMH
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+•
+Multi-Modal Logistics Parks (MMLPs) — Newly 
+incorporated SPVs in Chennai, Bengaluru to create 
+integrated freight hubs
+•
+Global Solar Infrastructure — Jakson Green JV 
+(49% RVNL equity) establishing massive solar grids. 
+250 MW in Uzbekistan; 450 MW in Tabarjal, Saudi 
+Arabia
+•
+Highways & Roadways — Expanding civil 
+capabilities with new subsidiaries like Masakani 
+Paradeep Road Vikas and Sabbavaram Sheelanagar 
+Road Development
+Emerging Verticals
+12
+
+--- page 14 ---
+A Unique Combination of Strengths
+Government Trust:
+Backed by the Ministry of 
+Railways; legacy of delivering 
+158 mega-projects; Navratna 
+status
+Capital Leverage:
+SPV creation capability unlocking 
+vast infrastructure capital with 
+minimal sovereign equity.
+Private Sector Efficiency:
+Open bidding agility; Multilateral 
+funding compliant contracting; 
+permanent, highly-skilled technical 
+cadre without complete reliance on 
+deputations.
+14 Consecutive Years of 'Excellent' Rating by the Department of Public Enterprises (DPE).
+For RVNL, excellence is a prevailing attitude, not an exception.
+Sovereign trust and private-sector speed rarely share a balance sheet
+The RVNL
+Advantage
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+13
+
+--- page 15 ---
+Gazipur Bridge
+Sabarmati Railway Electrification 
+Kazipet coach factory Workshop
+Photos of all key Projects
+Cable Stayed Bridge, Barddhaman
+Solar Uzbekistan
+Rishikesh Karnaprayag
+IPS ROOM S&T
+New Pamban Bridge
+Chambal Bridge
+Vijayawada-Gudurw
+Metro Station
+Maldives
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+14
+
+--- page 16 ---
+Executing Strategic Infrastructure at Scale
+Flagship Megaprojects Powering Future Growth
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Rishikesh–Karnaprayag Rail Link
+79% complete
+Value: ₹37,000 Cr
+Scope: 125 km Himalayan line, ~85% 
+underground
+Status: India's most technically 
+challenging rail project; completion due 
+Dec 2028
+Vande Bharat Manufacturing
+Prototype due by June 27
+Value: ₹14,400 Cr
+Scope: 120 Vande Bharat Sleeper 
+trainsets at Latur, via JV Kinet with 
+Russia's TMH
+Status: First prototype due in June 
+2027; 35-year maintenance 
+commitment
+Bharat Net
+10% complete
+Value: ₹13,236 Cr, RVNL's largest non-
+railway order
+Scope: 82,607 km optical fibre for 
+BSNL's Middle Mile network, UP East 
+and West
+Status: Execution pace improving; 10-
+year maintenance commitment
+Dallirajhara–Rowghat New Line
+Commissioned · June 2026
+Value: ₹1,881 Cr
+Scope: 95 km new line through LWE-
+affected Chhattisgarh
+Status: Goods traffic since 17 June 
+2026; passenger approval awaited
+15
+
+--- page 17 ---
+Vande Bharat and BharatNet add decades of O&M income
+35-year and 10-year maintenance commitments keep revenue flowing after construction ends
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Vande Bharat Sleeper
+₹8,640 Cr
+RVNL share of ₹14,400 Cr
+June 2027
+First prototype rollout
+35 years
+O&M commitment
+BharatNet Middle Mile, UP East & West
+₹13,236 Cr
+Total project value
+82,607 km
+Optical fiber cable
+10 years
+O&M lifecycle
+Planned train-set deliveries, by year after approval
+Physical progress, FY26
+10%
+• DBOM mandate from BSNL, awarded FY25
+• ₹20 Cr pre-bid spend on consultancy and surveys secured a decade of annuity-
+style revenue
+• Won against established telecom firms, RVNL's first large mandate outside rail
+• O&M phase needs less capital and gives steadier margins than EPC work
+10 sets
+16 sets
+20 sets
+24 sets
+25 sets
+25 sets
+Year 1
+Year 2
+Year 3
+Year 4
+Year 5
+Year 6
+Lifecycle income: with the 35-year Vande Bharat O&M and BharatNet gives RVNL 
+recurring revenue that offsets cyclical project-based civil work
+16
+
+--- page 18 ---
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+95 km Dallirajhara–Rowghat line commissioned
+RVNL delivered the ₹1,881 Cr line through LWE-affected Chhattisgarh; goods traffic began 17 June 2026
+Rowghat Station, the final stop on the new line
+95 km
+Dallirajhara to Rowghat, fully commissioned
+₹1,881 Cr
+Project investment
+99%
+Physical progress (97% financial)
+17 Jun 2026
+Goods traffic and loading began
+Built in a Left Wing Extremism (LWE) zone
+• Entire 95 km alignment ran through LWE-affected territory, facing sabotage and 
+torched machinery
+• Lives lost: security personnel martyred and labourers killed in attacks by LWE 
+groups
+• 6-hour working day: daytime-only work, after daily route sanitisation by 
+SSB/CRPF
+• 300+ days lost in four years to bandhs, general elections and VIP movements
+• Armed escort for every truck, crane and rail convoy to the worksite
+What RVNL built
+16 + 240
+Major and minor bridges
+115.4 TKM
+Track electrified
+107
+Signals, plus 161 track circuits
+17
+
+--- page 19 ---
+Order Wins and Revenue Visibility
+NMDC Ltd – 
+•
+Construction of residential towers at the 
+Bacheli complex
+•
+Refurbishment of the permanent way for 
+NMDC sidings and mobile equipment tracks 
+at Kirandul and Bacheli in Chhattisgarh
+Manufacturing, supply and commissioning 
+of IGBT based complete propulsion system
+Government of Goa: To act as the 
+Project Executing Agency for 
+various infrastructure projects
+Texmaco Rail & Engineering 
+Limited: To collaborate on rolling 
+stock manufacturing, maintenance, 
+and technology-driven innovations
+Order Book Breakup
+Particulars
+FY25
+FY26
+Opening Order Book
+91,806
+87,582
+Total Orders Received
+23,561
+5,777
+Closing Order Book compared to
+FY26 Revenue
+~4.1x 
+Order book up ~6% YoY, providing multi-year revenue visibility
+~ ₹3,869 Cr
+Recent Order Wins in H1FY27
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Strategic Collaboration 
+Total Bid Pipeline as on Q2FY27
+₹37,400 Cr 
+(₹ In Crore)
+Total Order book as on Q2FY27
+₹90,099 Cr 
+Various Indian Railway Project
+•
+Roadbed, bridges and allied works for the 
+Indian Railways
+~ ₹1,953 Cr
+SJVN 
+•
+Permanent railway siding for the 1,320 
+MW Buxar Thermal Power Project, Bihar
+~ ₹903 Cr
+18
+
+--- page 20 ---
+A Balanced Sourcing Mix
+Nomination and competitive bidding contributing roughly in equal measure
+56,816
+12,224
+6,994
+5,346
+3,044
+3,876
+1,799
+Railways
+Signaling
+Building, port and other
+Metros
+Highway
+Power & Transmission
+Hydro & Irrigation
+Order Book Break-up by Segment (₹ In Crore)
+~41 : 59
+Nomination vs. competitive bidding mix
+₹7,132 Cr
+H1FY27 standalone order inflow
+~4
+Years of work already won 
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+19
+
+--- page 21 ---
+A Nation Rebuilding Its Backbone
+Policy-backed pipeline, national footprint, proven capacity to bid
+~ ₹27 Lakh Cr +
+India's logistics market
+Among the world's largest logistics 
+markets
+69,000+ Rkm
+4th-largest rail network
+25,000 train services daily
+45%
+NRP* 2030 freight modal share target
+NRP is aimed at increasing Share of 
+Railways in Freight to 45%
+₹3 Lakh Cr+
+Bids RVNL has contested  till H1FY27
+~₹1,953 Cr worth contract’s won though 
+bidding and ~ ₹ 4,777 Cr through 
+nomination in H1FY27
+POLICY TAILWINDS CREATING THE PIPELINE
+PM Gati Shakti
+National Master Plan for multimodal 
+infrastructure coordination
+National Logistics Policy
+Cutting logistics cost and lifting ease of 
+doing business
+National Rail Plan 2030
+Electrification, multi-tracking, 160 kmph 
+corridors
+Net-Zero by 2030
+Indian Railways' decarbonisation 
+commitment
+WHERE RVNL IS POSITIONED TO CAPTURE IT
+17,000+ km
+Rail infrastructure already commissioned
+158
+Projects completed since 2003
+29 PIUs
+Across 23 locations, plus Maldives & 
+Dubai
+₹2 lakh Cr
+Project expenditure till 31 Mar 2026
+*National Rail Plan 
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+20
+
+--- page 22 ---
+The Earnings Story
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+(₹ In Crore)
+H1FY27
+H1FY26
+Y-o-Y %
+H1FY27
+H1FY26
+Y-o-Y %
+(a) Revenue from Operations
+8,966.08
+8,859.89
+1.20%
+9,022.19
+9,031.75
+(0.11%)
+(b) Other Income
+307.18
+404.51
+(24.06%)
+275.98
+438.57
+(37.07%)
+Total Income
+9,273.26
+9,264.40
+0.10%
+9,298.17
+9,470.32
+(1.82%)
+(a) Expense of Operation
+8,178.36
+8,352.69
+(2.09%)
+8,171.40
+8,514.36
+(4.03%)
+(b) Cost of Material Consumed
+196.92
+-
+-
+208.40
+-
+-
+(c) Employee Benefits Expenses
+104.10
+100.06
+4.04%
+106.23
+102.65
+3.49%
+(d) Finance Costs
+188.50
+214.43
+(12.09%)
+191.33
+214.82
+(10.93%)
+(e) Depreciation and Amortisation Expenses
+20.79
+17.71
+17.39%
+20.85
+17.78
+17.27%
+(f) Other Expenses
+84.56
+110.53
+(23.50%)
+87.56
+138.31
+(36.69%)
+Total Expenses
+8,773.23
+8,795.42
+(0.25%)
+8,785.77
+8,987.92
+(2.25%)
+Profit before Exceptional Items & Tax
+500.03
+468.98
+6.62%
+512.40
+482.40
+6.22%
+Share of Profit/(Loss) of JVs/Associate
+-
+-
+-
+36.59
+33.40
+9.55%
+Exceptional Items (Net)
+-
+-
+-
+-
+-
+-
+Profit before Tax
+500.03
+468.98
+6.62%
+548.99
+515.80
+6.43%
+Tax Expense
+(a) Current Tax
+119.61
+120.61
+(0.83%)
+125.61
+126.50
+(0.70%)
+(b) Adjustment of tax relating to earlier periods
+1.80
+-
+-
+1.80
+-
+-
+(c) Deferred Tax
+8.34
+24.41
+(65.83%)
+8.35
+24.42
+(65.81%)
+Total Tax Expenses
+129.75
+145.02
+(10.53%)
+135.76
+150.92
+(10.05%)
+Net Profit after Tax
+370.28
+323.96
+14.30%
+413.23
+364.88
+13.25%
+Particulars
+Standalone
+Consolidated
+21
+
+--- page 23 ---
+The Earnings Story
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+(₹ In Crore)
+Q2FY27
+Q1FY27
+Q-o-Q %
+Q2FY27
+Q1FY27
+Q-o-Q %
+(a) Revenue from Operations
+4,663.27
+4,302.81
+8.38%
+4,700.96
+4,321.23
+8.79%
+(b) Other Income
+154.74
+152.44
+1.51%
+134.92
+141.06
+(4.35%)
+Total Income
+4,818.01
+4,455.25
+8.14%
+4,835.88
+4,462.29
+8.37%
+(a) Expense of Operation
+4,198.62
+3,979.74
+5.50%
+4,188.38
+3,983.02
+5.16%
+(b) Cost of Material Consumed
+134.11
+62.81
+113.52%
+145.59
+62.81
+131.79%
+(c) Employee Benefits Expenses
+51.02
+53.08
+(3.88%)
+51.89
+54.34
+(4.51%)
+(d) Finance Costs
+91.56
+96.94
+(5.55%)
+93.45
+97.88
+(4.53%)
+(e) Depreciation and Amortisation Expenses
+10.40
+10.39
+0.10%
+10.43
+10.42
+0.10%
+(f) Other Expenses
+49.13
+35.43
+38.67%
+51.12
+36.44
+40.29%
+Total Expenses
+4,534.84
+4,238.39
+6.99%
+4,540.86
+4,244.91
+6.97%
+Profit before Exceptional Items & Tax
+283.17
+216.86
+30.58%
+295.02
+217.38
+35.72%
+Share of Profit/(Loss) of JVs/Associate
+-
+-
+-
+30.43
+6.16
+393.99%
+Exceptional Items (Net)
+-
+-
+-
+-
+-
+-
+Profit before Tax
+283.17
+216.86
+30.58%
+325.45
+223.54
+45.59%
+Tax Expense
+(a) Current Tax
+63.31
+56.30
+12.45%
+66.53
+59.08
+12.61%
+(b) Adjustment of tax relating to earlier periods
+-
+1.80
+(100.00%)
+-
+1.80
+(100.00%)
+(c) Deferred Tax
+5.20
+3.14
+65.61%
+5.21
+3.14
+65.92%
+Total Tax Expenses
+68.51
+61.24
+11.87%
+71.74
+64.02
+12.06%
+Net Profit after Tax
+214.66
+155.62
+37.94%
+253.71
+159.52
+59.05%
+Particulars
+Standalone
+Consolidated
+22
+
+--- page 24 ---
+The Balance Sheet (Standalone)
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+(₹ In Crore)
+I. Assets
+H1FY27
+H1FY26
+FY26
+1. Non-Current Assets
+6,789.10
+7,452.39
+7,367.22
+(a) PPE, CWIP, Investment Property, Intangible 
+Assets, RoUs
+989.51
+1,007.03
+1,024.70
+(b) Financial Assets
+5,753.64
+6,423.54
+6,321.65
+(c) Deferred Tax Assets (Net)
+11.97
+21.25
+20.64
+(d) Other Non-Current Assets
+33.98
+0.57
+0.23
+2. Current Assets
+14,101.21
+10,935.31
+13,221.05
+(a) Inventories
+100.56
+-
+118.46
+(b) Financial Assets
+11,178.78
+7,483.49
+10,262.50
+(c) Current Tax Assets (Net)
+78.30
+134.86
+63.32
+(d) Other Current Assets
+2,743.57
+3,316.96
+2,776.77
+Total Assets
+20,890.31
+18,387.70
+20,588.27
+II. Equity and Liabilities
+H1FY27
+H1FY26
+FY26
+1. Equity
+9,086.02
+8,587.98
+8,862.82
+(a) Equity Share Capital
+2,085.02
+2,085.02
+2,085.02
+(b) Other Equity
+7,001.00
+6,502.96
+6,777.80
+2. Liabilities
+11,804.29
+9,799.72
+11,725.45
+(i) Non-Current Liabilities
+4,109.65
+4,702.89
+4,716.75
+(a) Financial Liabilities
+4,025.51
+4,621.37
+4,627.54
+(b) Other Non-Current Liabilities incl. 
+Provisions
+84.14
+81.52
+89.21
+(ii) Current Liabilities
+7,694.64
+5,096.83
+7,008.70
+(a) Financial Liabilities
+5,567.12
+2,942.11
+4,652.24
+(b) Other Current Liabilities incl. Provisions & 
+Current Tax Liabilities
+2,127.52
+2,154.72
+2,356.46
+Total Equity and Liabilities
+20,890.31
+18,387.70
+20,588.27
+23
+
+--- page 25 ---
+The Balance Sheet (Consolidated)
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+(₹ In Crore)
+I. Assets
+H1FY27
+H1FY26
+FY26
+1. Non-Current Assets
+7,563.36
+8,239.36
+8,144.48
+(a) PPE, CWIP, Investment Property, Intangible 
+Assets, RoUs
+989.68
+1,007.30
+1,024.92
+(b) Financial Assets
+6,527.23
+7,209.00
+7,098.19
+(c) Deferred Tax Assets (Net)
+12.20
+21.42
+20.87
+(d) Other Non-Current Assets
+34.25
+1.64
+0.50
+2. Current Assets
+14,545.74
+11,511.20
+13,574.77
+(a) Inventories
+100.56
+-
+118.46
+(b) Financial Assets
+11,513.22
+7,745.67
+10,527.89
+(c) Current Tax Assets (Net)
+86.87
+141.94
+69.42
+(d) Other Current Assets
+2,845.09
+3,623.59
+2,859.00
+Total Assets
+22,109.10
+19,750.56
+21,719.25
+II. Equity and Liabilities
+H1FY27
+H1FY26
+FY26
+1. Equity
+10,101.88
+9,558.35
+9,835.36
+(a) Equity Share Capital
+2,085.02
+2,085.02
+2,085.02
+(b) Other Equity
+8,016.86
+7,473.33
+7,750.34
+2. Liabilities
+12,007.22
+10,192.21
+11,883.89
+(i) Non-Current Liabilities
+4,244.02
+4,750.14
+4,758.12
+(a) Financial Liabilities
+4,156.08
+4,662.77
+4,669.43
+(b) Other Non-Current Liabilities incl. 
+Provisions
+87.94
+87.37
+88.69
+(ii) Current Liabilities
+7,763.20
+5,442.07
+7,125.77
+(a) Financial Liabilities
+5,589.47
+3,156.52
+4,671.48
+(b) Other Current Liabilities incl. Provisions & 
+Current Tax Liabilities
+2,173.73
+2,285.55
+2,454.29
+Total Equity and Liabilities
+22,109.10
+19,750.56
+21,719.25
+24
+
+--- page 26 ---
+Cash Flow Statement
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+(₹ In Crore)
+H1FY27
+H1FY26
+Mar-26
+H1FY27
+H1FY26
+Mar-26
+Cash flow from Operating activity 
+670.02
+(1,111.99)
+(1,943.80)
+589.39
+(1,254.83)
+(1,915.08)
+Cash flow from Investing activity 
+641.49
+528.09
+998.92
+611.13
+610.24
+967.66
+Cash flow from Financing activity 
+(1,159.28)
+(1,434.30)
+(1,651.97)
+(1,068.09) (1,364.70)
+(1,623.54)
+Effects of Exchange Differences on trnnslatiun of Foreign 
+Currency Cash and Cash Equivalents
+6.31
+6.29
+(0.19)
+2.35
+(8.57)
+(0.19)
+Net Increase/ {Decrease) in Cash & Cash Equivalent
+158.54
+(2,011.91)
+(2,597.04)
+134.78
+(2,017.86)
+(2,571.15)
+Cash & Cash Equivalent (Opening)
+447.76
+3,044.80
+3,044.80
+556.32
+3,127.47
+3,127.47
+Cash & Cash Equivalent (Closing) 
+606.29
+1,032.89
+447.76
+691.1
+1,109.61
+556.32
+Cash and Cash Equivalents 
+On Current Account
+456.29
+1,032.89
+197.76
+540.4
+1,109.61
+297.13
+On term Deposit Account (Maturity less than 3 Months)
+150
+-
+250
+150.7
+-
+259.19
+Closing Balance 
+606.29
+1,032.89
+447.76
+691.10
+1,109.61
+556.32
+Particulars
+Standalone
+Consolidated
+25
+
+--- page 27 ---
+Strength Beneath the Growth 
+Debt-Equity Ratio (Standalone)
+0.56
+(Improved from 0.62)
+Current Ratio
+1.87
+(1.91 at FY26 year-end)
+Net Profit Margin
+4.58%
+(Solid operational delivery)
+Return on Net Worth (Annualized)
+8.29%
+(High capital efficiency)
+No liability on RVNL to serve IRFC debt; debt servicing passes cleanly through RVNL books funded by 
+Ministry of Railways, shielding the Statement of Profit & Loss.
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Numbers for H1FY27.
+(Consolidated)
+26
+
+--- page 28 ---
+Rewiring Operations for Zero-Emission Transit
+Environmental Intensity
+Building the Backbone of Sustainable Freight & Hubs
+Executing 300 MW hybrid renewable energy 
+projects across Bihar, Jharkhand, and Karnataka.
+Implementing comprehensive waste 
+management systems at all developed stations
+Developing green corridors for freight transport 
+for zero emission transit 
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+27
+
+--- page 29 ---
+Uplifting Lives, Strengthening Our Workforce
+Beyond Business: Creating Lasting Social Impact
+Women Entrepreneurs: Helping women 
+entrepreneurs to build livelihood 
+Employees welfare: healthcare  Facilities which 
+includes Cancer screening and treatment for TB 
+Elimination 
+100% Trained Employees covered across 18 
+skilling & governance programs
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Social Responsibilities
+28
+
+--- page 30 ---
+Governance at the Helm: Board & Leadership
+An experienced Board steering RVNL through its transformation
+Shri Mritunjay Pratap Singh
+Director (Operations)
+IRSE officer (1991-batch) with extensive experience delivering over 1,500 km of major railway infrastructure projects. Educated at premier institutions including IIT Roorkee, IIT 
+Delhi, and London Business School, he has held key executive positions across Indian Railways and RVNL, including serving as CEO of High Speed Rail Corporation and sitting on 
+multiple SPV board
+Shri Amit Tandon
+Director (Projects)
+IRSE officer (1995-batch) and Delhi College of Engineering alumnus with over 25 years of civil engineering experience in railway and metro infrastructure. He currently serves as 
+the Principal Executive Director at RVNL in Kolkata, where he oversees major metro systems, highway bridges, and track work projects.
+Smt. Anupam Ban
+Director (Personnel)
+IRPS officer with 28 years of experience managing human resources across Indian Railways, its regional divisions, and infrastructure PSUs. An alumna of the University of 
+Lucknow holding a BA and an MBA in HR and served as Executive Director of Human Resources at Rail Vikas Nigam Limited (RVNL) since 2019.
+Shri Saleem Ahmad
+Chairman & Managing Director
+Civil engineer (Jamia Millia Islamia, 1990) with 33+ years in infrastructure execution — formerly Director (Projects) at NBCC India, and Executive Director (Civil) at Delhi Metro 
+Rail Corporation for over two decades.
+RVNL at a Glance
+Industry Tailwind
+Projects Overview
+Business Strategy
+Diversification / 
+Globalisation
+Proven Track 
+Record
+Financials 
+Highlights
+Environmental,
+Social, Governance
+Smt. Neeti Sarkar
+Director (Finance) (Additional Charge)
+IRAS officer (1994 Batch), She recently completed a successful tenure as DRM, Nanded. Earlier, she served as Chief Executive Officer (CEO) & Project Director (PD) of NATRIP       
+Under DHI and also served as Director (Broadcast Content) in the Ministry of Information & Broadcasting (MOIB). 
+29
+
+--- page 31 ---
+30
+FOR FURTHER INFORMATION, PLEASE CONTACT
+Rail Vikas Nigam Limited
+Q2FY27 Investor Presentation
+ir.advisory@choiceconnect.in
+THANK YOU!
+
+===== FILE: cycles/2026Q4/stocks/RVNL/screener/Q2FY27/transcript_Nov_2026.txt (concall_transcript) =====
+--- page 1 ---
+ 
+ 
+ 
+Regd. Office: World Trade Center, Tower A, 6th to 9th Floor, Nauroji Nagar, New Delhi- 110029 
+Phone: +91-11-26738299, Fax: +91-11-26182957, E-mail: info@rvnl.org, Web: www.rvnl.org 
+ 
+ 
+ 
+  RVNL/SECY/STEX/2026                               
+ 
+ 
+ 
+                                    20.11.2026 
+National Stock Exchange of India Ltd. 
+Exchange Plaza,  
+Plot no. C/1, G Block,  
+Bandra-Kurla Complex,  
+Bandra (East), Mumbai - 400051 
+Scrip: RVNL 
+ 
+नेशनल ːॉक एƛचŐज ऑफ इंिडया िलिमटेड 
+एƛचŐज ɘाज़ा, 
+ɘॉट नं. सी/1, जी ɰॉक, 
+बांūा-कुलाŊ कॉ̱ ɘेƛ, 
+बांūा (पूव), मुंबई - 400051 
+İˌप: RVNL 
+BSE Ltd. 
+Department of Corporate Service, 
+Phiroze Jeejeebhoy Towers, 
+Dalal Street, 
+Mumbai- 400001 
+Scrip: 542649 
+ 
+बीएसई िलिमटेड 
+कॉपŖरेट सेवा िवभाग, 
+िफ़रोज़ जीजीभॉय टावसŊ, 
+दलाल ːŌ ीट, 
+मुंबई- 400001 
+İˌप: 542649 
+ 
+Sub: 
+Transcript of Conference Call with Investors  
+िवषय:            िनवेशकों के साथ कॉ̢ ůŐ स कॉल का Ůितलेख 
+ 
+Ref: 
+Regulation 30 of the SEBI (LODR) Regulations, 2015 
+संदभŊ:          सेबी (एलओडीआर) िविनयम, 2015 का िविनयम 30 
+  
+Dear Sir/Madam,  
+िŮय महोदय/महोदया, 
+ 
+This is in continuation to our letter dated 17.11.2026 regarding uploading of the Audio Recording of 
+Conference Call with Investors/Analysts/Institutions on the website of the Company. Transcript of the 
+said Conference Call is attached herewith. 
+यह हमारे 17.11.2026 के उस पğ के ͧ सलͧ सले मɅ है, िजसमɅ इÛवेèटस[/एनाͧ लèɪस/संèथानɉ के साथ 
+कॉÛĥɅ स कॉल कȧ ऑͫ डयो ǐरकॉͫ डɍग कंपनी कȧ वेबसाइट पर अपलोड करने के बारे मɅ बताया गया था। उस 
+कॉÛĥɅ स कॉल का Ěांसͩ ĐÜट इसके साथ संलÊन है। 
+Transcript of the audio call is available on the website at the below link: 
+ऑͫ डयो कॉल का Ěांसͩ ĐÜट नीचे Ǒदए गए ͧ लंक पर वेबसाइट पर उपलÞध है: 
+https://rvnl.org/RVNL_cms/uploads/ScheduleOfAnalystsResult/transcriptq2concall.pdf  
+ 
+कृɗा उपरोƅ जानकारी को įरकॉडŊ पर लŐ I 
+ 
+धɊवाद,  
+ 
+भवदीय, 
+रेल िवकास िनगम िलिमटेड की ओर से 
+ 
+ 
+ 
+ 
+(कʙना दूबे) 
+कंपनी सिचव एवं अनुपालन अिधकारी                  
+KALPANA 
+DUBEY
+Digitally signed by 
+KALPANA DUBEY 
+Date: 2026.11.20 
+13:53:49 +05'30'
+
+--- page 2 ---
+ 
+1 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+ 
+ 
+ 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+Event Date/Time 
+: 17/11/2026, 16.00 Hrs IST 
+Event Duration 
+: 40 mins 10 sec 
+ 
+CORPORATE PARTICIPANTS: 
+ 
+Mr. Saleem Ahmad Chairman and Managing Director 
+Ms. Anupam Ban Director (Personnel) 
+Mr. Mritunjay Pratap Singh Director (Operations) 
+Ms. Neeti Sarkar Director (Finance) 
+Mr. Amit Tandon Director (Projects) 
+Mr. Chandan Kumar Verma Chief Financial Officer 
+Ms. Nirmiti Bohra Choice Connect Pvt Ltd.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- page 3 ---
+ 
+2 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+ 
+Nirmiti Bohra 
+Good evening, everyone. I'm Nirmiti Bohra from Choice Connect Investor Relations Agency. On behalf of 
+Rail Vikas Nigam Limited, it is my pleasure to welcome you all to the Q2 and H1 FY27 Earnings Conference 
+Call. Joining us on the call today from the management team are Mr. Saleem Ahmad, Chairman & 
+Managing Director; Ms. Anupam Ban, Director (Personnel); Mr. Mritunjay Pratap Singh, Director 
+(Operations); Ms. Neeti Sarkar, Director (Finance); Mr. Amit Tandon, Director (Projects); and Mr. Chandan 
+Kumar Verma, CFO.  
+We will begin today's call with opening remarks from the management, following which we will open the 
+floor for Q&A. Before we begin, I would like to remind everyone that certain statements made during this 
+call may be forward-looking in nature. These statements are based on management's current 
+expectations and are subject to risks and uncertainties that could cause actual results to differ materially 
+from those expressed or implied. RVNL undertakes no obligation to publicly update or revise any forward-
+looking statements based on subsequent events or developments. 
+With that, I would like to hand over the call to Mr. Saleem Ahmad to deliver his opening remarks. Thank 
+you, and over to you, sir. 
+Saleem Ahmad 
+Good evening, everyone. I extend a warm welcome to all of you to RVNL's Q2 FY 2026-27 earnings call. It 
+is my pleasure to have you with us as we share our performance and key developments for the quarter. 
+RVNL remains dedicated to contributing to the country's infrastructure ambitions by delivering quality, 
+sustainable projects even as we broaden our order book across transmission, roads and highways, ports 
+and harbours, metros, solar energy, and international markets. This well-diversified business mix 
+strengthens our resilience, widens our avenues for growth and sets RVNL up for durable, long-term value 
+creation. 
+Q2 of FY27 has delivered a strong sequential improvement in profitability for RVNL, with consolidated PAT 
+rising by about 59% over the preceding quarter and healthy growth in half-year profitability. Our attention 
+remains firmly on building on this momentum and moving our key projects forward. The underlying 
+strength of our business remains intact, backed by a solid order book, a robust pipeline of projects and a 
+sustained emphasis on operational efficiency. 
+Alongside this, we continue to actively explore fresh business avenues across the broader infrastructure 
+space. Given the government's sustained thrust on railways and infrastructure development, we see 
+considerable headroom for growth in real estate, ports and hydro, highways and sustainable 
+infrastructure. 
+We are confident that execution will pick up further pace in the quarters ahead and that RVNL is well 
+placed to maintain its growth trajectory and deliver long-term value to all our stakeholders. The company 
+
+--- page 4 ---
+ 
+3 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+is targeting work orders of around INR 25,000 crore during the year, in addition to the existing order book, 
+out of which approximately INR 7,132 crore has already been received during H1 FY27. 
+Further, the company expects its top-line revenue to grow by around 10%, while the bottom line is 
+projected to increase by approximately 8-10%, reflecting continued business momentum and a positive 
+growth outlook. I'm pleased to share that our order book continues to remain strong and diversified, 
+providing healthy multi-year execution visibility for the company. During the half-year ended September 
+2026, the order inflow stood at INR 7,132 crore. 
+As on September 30, 2026, the company's total order book stood at an impressive INR 90,099 crore. The 
+order book is primarily driven by railways with INR 56,816 crore, followed by signaling and 
+telecommunication at INR 12,224 crore, building works at INR 6,504 crore, metros at INR 5,346 crore, 
+power and transmission at INR 3,876 crore, ports, roads, and highways at INR 3,534 crore, hydro and 
+irrigation projects at INR 1,237 crore, and other works at INR 562 crore. 
+The growth and movement in the order book was supported by new railway and multi-sector 
+infrastructure work awarded to RVNL, steady execution leading to revenue recognition and our 
+disciplined, margin-focused, selective bidding strategy. This strong and well-balanced order book 
+positions the company confidently for sustained growth in the coming years. The company also 
+demonstrated improved execution pace in Q2. 
+On a consolidated basis, revenue from operations stood at INR 4,700 crore, higher by 8.79% over Q1 FY27, 
+reflecting steady execution momentum and improved project activity during the quarter. For the half year, 
+consolidated revenue from operations stood at INR 9,022 crore. On a standalone basis, turnover for the 
+quarter stood at INR 4,663.27 crore, a change of 5.5% YoY. Profitability improved significantly on a 
+sequential basis.  
+Consolidated PBT increased to INR 325 crore from INR 223 crore in Q1 FY27, a growth of 45.59%, while 
+consolidated PAT rose to INR 253.7 crore from INR 159.52 crore, a sequential growth of 59.04%. 
+On a YoY basis, consolidated PAT was higher by 10.06% over INR 230.52 crore in Q2 FY26. Consolidated 
+earnings per share improved to INR 1.20 from INR 0.76 in the preceding quarter. Consolidated EBITDA 
+stood at INR 294 crore with an EBITDA margin of 6.26% as compared to INR 190.78 crore and 4.4% in Q1. 
+Standalone performance followed a similar trend; standalone PAT stood at INR 214 crore, higher by 9.46% 
+YoY over INR 196 crore in Q2 FY26, and by 37.94% over INR 155.62 crore in Q1FY27. 
+Standalone EBITDA stood at INR 230 crore with an EBITDA margin of 4.94% as compared to INR 171 crore 
+and 3.99% in Q1 FY27. For the half-year ended September 30, 2026, consolidated PAT stood at INR 413 
+crore as against INR 364 crore in H1 FY26, registering growth of 13.25% while consolidated PBT increased 
+by 6.43% to INR 548 crore from INR 515.8 crore. 
+Consolidated total comprehensive income rose by 19.28% to INR 417.53 crore. On a standalone basis, H1 
+PAT stood at INR 370 crore, higher by 14.29% over INR 323.96 crore in H1 FY26. A noteworthy 
+achievement during the half year has been a substantial improvement in our cash generation. 
+
+--- page 5 ---
+ 
+4 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+Consolidated cash flow from operating activities stood at a positive INR 589 crore in H1 FY27, compared 
+with a negative INR 1,250 crore in H1 FY26. Our financial foundation has strengthened further with 
+consolidated total liquidity increasing to INR 10,181 crore as on September 30, 2026 from INR 9835.36 
+crore as on March 31, 2026, and cash and cash equivalents rising to INR 691 crore from INR 556 crore. 
+Overall, the results highlight robust execution, a strong sequential improvement in profitability and good 
+revenue visibility for the company.  
+Margins remain an important area of focus that we will continue to track closely going forward. Building 
+works contributed 33.53% to total revenue from operations during H1 FY27, showing an increase of 11% 
+from the previous year. 
+I would also like to highlight the progress of major projects undertaken by RVNL. We have started work 
+on the NMDC contract. The total value of contract is INR 6,504 crore, of which INR 3,869 crore has been 
+received during H1 FY27. The BharatNet project, awarded by Bharat Sanchar Nigam Limited, is an INR 
+13,236 crore initiative to provide high-speed broadband connectivity in rural and remote areas through 
+82,607 kilometers of OSP infrastructure under the DBOM model.  
+RVNL has made significant progress in project execution with work now progressing at a good pace across 
+various locations, and we are expecting good revenue and profit margins this year. 
+The Vande Bharat sleeper train set, an INR 14,400 crore project with 35-year maintenance arrangements, 
+is being executed by Kinet Railway, an SPV of RVNL. The project is progressing at a steady pace. The first 
+prototype train set is targeted for launch in Q1 of '27. The SPV has also received the Bronze A' Design 
+Award 2026 in Italy for excellence in mobility and transportation design. Our Rishikesh-Karnaprayag Rail 
+Project, a project of national importance in Uttarakhand, is being developed at a cost of INR 37,119 crore. 
+The 125-kilometer project has achieved 79% overall progress with around 97% tunnel excavation 
+completed. Targeted for completion by December 2029, the project will improve access to the Himalayan 
+region, support the Char Dham pilgrimage corridor, strengthen border connectivity, boost tourism and 
+local economies, and significantly reduce travel time in the region.  
+Performance of our joint ventures and subsidiaries remained encouraging. During H1 FY26-27, our 
+subsidiaries contributed INR 56.11 crore to consolidated revenue and INR 6.36 crore to PAT, while the 
+company’s share of profit from joint ventures and associates stood at INR 36.59 crore. Additionally, 
+dividend income received from JVs and subsidiaries stood at INR 21.34 crore during H1, which contributed 
+positively to the company’s consolidated profitability. 
+During the quarter, employee productivity showed improvement, with revenue from operations per 
+employee increasing from INR 9.6 crore to INR 10.22 crore on a QoQ basis. This growth reflects enhanced 
+operational efficiency and better utilization of human resources. In conclusion, RVNL remains fully 
+committed to disciplined execution and steady operational performance, backed by a strong and 
+diversified order book.  
+
+--- page 6 ---
+ 
+5 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+With the monsoon season behind us, our priority in the second half of the year will be to pick up the 
+execution speed, maintain margin discipline, and convert our healthy pipeline of L1 positions and LOAs 
+into active projects. We also continue to explore fresh opportunities in broader infrastructure segments 
+and international markets. 
+With long-term national infrastructure growth on our side, RVNL is well placed to deliver sustainable value 
+in the quarters ahead. On behalf of the management team, I thank you all for your continued trust, 
+guidance, and support. Thank you. Over to you. 
+Moderator 
+Ladies and gentlemen, we will now begin the question-and-answer session. If you have a question, please 
+press * and 1 on your telephone keypad, and wait for your turn to ask the question. If you would like to 
+withdraw your request, you may do so by pressing * and 1 again. The first question comes from the line 
+of Mr. Vivek Nayak, an Individual Investor. Please go ahead, sir. 
+Vivek Nayak 
+Sir, in the past, we had a lot of international projects in ports, harbors, etc. What is the status there? Why 
+are we not moving ahead with them? Thank you. 
+Saleem Ahmad 
+Vivek, thank you for asking the question. I would like to inform stakeholders that, in international markets, 
+our works are presently ongoing in the Maldives, Saudi Arabia, and Rwanda. We are focused on securing 
+more work in Ghana and other African countries. We are bidding aggressively in the international market 
+and expect to get some good orders soon. 
+Recently, we have also been shortlisted in Serbia. Only today, we received a communication that we have 
+qualified in Serbia, and we have also qualified for the Israel Metro. We are also the lowest bidder (L1) for 
+a work in Sierra Leone, which is a grant project of around INR 220 crore. 
+So, basically, our focus remains on the international market. Works are in the pipeline, and we expect to 
+get a few orders soon. Thank you. 
+Moderator 
+Thank you, sir. The next question comes from the line of Abhishek Leekha from Neste Wealth LLP. Please 
+go ahead, sir. 
+Abhishek Leekha  
+Yes. Hi, sir. Thank you for the opportunity. Could you give me an update on the readiness of the Vande 
+Bharat project, because it's already been delayed quite a number of times? And now the prototype 
+timeline is given as December '26. 
+
+--- page 7 ---
+ 
+6 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+How should we take it from here? And how confident are you that this will be the final deadline, with no 
+more slippages from here on? This is my first question, and then I'll take the next one. 
+Saleem Ahmad 
+Abhishek, Vande Bharat is quite a complex and new project for RVNL, and we are executing this project 
+with our Russian partners. They are quite experienced in the production or manufacturing of rolling stock. 
+There were some teething troubles initially, and the issue was regarding the approvals from the concerned 
+department, and those issues have been resolved. 
+Manufacturing is now in progress at our Latur factory in Marathwada, and we are hopeful that either in 
+the first quarter or, at the latest, by the second quarter, we will be able to deliver the first prototype. 
+Definitely, there's a delay, but I think this delay is only for the first prototype. Once it is delivered and fully 
+tested, we are hopeful that we'll maintain the timelines given for the entire contract. Thank you. 
+Abhishek Leekha  
+That means the December '26 deadline is maintained, and we'll deliver the first prototype, and that will 
+get tested. Once it is tested, things will probably move on, correct? 
+Saleem Ahmad 
+As I mentioned in my speech also, it is Q1 of '27. So, between March and June '27, we expect to be able 
+to deliver it, i.e., by Q1 of the next year. 
+Saleem Ahmad 
+We'll deliver it between March and June '27. 
+Abhishek Leekha  
+You also mentioned the order win ratio in bidding. What is the order win percentage as of today? Because 
+the majority of the orders are coming through nomination, not through bidding. 
+Saleem Ahmad 
+I think it's a mix of both. The bucket includes a PMC contract on nomination basis of almost INR 3,800 
+crore from NMDC. 
+And the total order inflow is INR 7,500 crore. So it is almost 55:45; 41% is from PMC nomination and and 
+59% is competitive from.  
+We are bidding aggressively now. And a lot of bidding has been done by us. So, we are expecting good 
+works out of bidding in the coming quarters. 
+Abhishek Leekha  
+
+--- page 8 ---
+ 
+7 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+Because we were at around INR 93,000 crore in Q1, and now we are at INR 90,000 crore, the execution in 
+Q2 has not been fully replenished in the order book. That was my concern regarding future orders and 
+the win rate. 
+Saleem Ahmad 
+As you can see, Q2 was slightly held back because of the monsoon season. But in the other quarters, we 
+expect good progress, which you will hopefully see. And regarding the win rate on bidding projects, it is 
+good. We are winning almost 7-10% of the contracts. The win ratio is more than 7-10%, which is not bad. 
+Abhishek Leekha  
+You mentioned that you are maintaining the 10% guidance on revenue and profitability. Q2 was a little 
+slow, but profitability was okay. So, are we on track to deliver 10% overall growth rate in terms of revenue 
+and profitability for the year? 
+Saleem Ahmad 
+So, if you see our H1 results, we are up by almost 9% QoQ. H1 to H1, if you compare, we are up by almost 
+9%. So, we are maintaining 9-10%, and we are hoping to improve in Q3 and Q4.  
+These are the quarters where maximum execution takes place. Q2 has been held back by the monsoon 
+and by the geopolitical situation and its effects. But in Q3 and Q4, you will definitely see much better 
+results. 
+Abhishek Leekha  
+And one last question: taking the cash position as of today, is it okay for a large balance sheet to have 
+somewhere around INR 500-100 crore of cash? Is that enough liquidity? And what is our endeavor for 
+how RVNL can grow exponentially from here on because India needs a lot of infrastructure players, and 
+you being one of the dominant players, there can be a lot of depth.  
+And over the last five years, we see that we have been maintaining a number of around INR 20,000-odd 
+crore. We have not been able to increase significantly in terms of revenue. So what kind of effort or game 
+plan is there so that next year we can grow at a much higher rate and sustain those growth rates in the 
+future? 
+Saleem Ahmad 
+No. As I emphasized in my speech also, this year we are targeting growth of around 10-15% in our top 
+line, and similarly, in the bottom line, we are expecting an increase of around 10%. So we are hopeful to 
+maintain it. And as I pointed out in the speech also, there are a lot of avenues available because a lot of 
+railway and highway works are coming up where we are bidding, and we are hopeful of getting a lot of 
+work from there. Our focus is also on the international market. 
+
+--- page 9 ---
+ 
+8 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+As I told you, we have been shortlisted in Serbia and Israel, and we are pitching for others, which I cannot 
+disclose right now, to get good works. 
+Abhishek Leekha  
+Thank you. Thank you, Mr. Ahmad, for the detailed response. I appreciate it. Thank you. 
+Moderator 
+Thank you, sir. Ladies and gentlemen, if you have any questions, please press * and 1 on your telephone 
+keypad. The next question comes from the line of Mr. Vishal Periwal from PL Capital. Please go ahead, sir. 
+Vishal Periwal 
+Yes, sir. Thanks for the opportunity. The first is on the revenue side. If I compare the first half of 2027 with 
+the first half of 2026, revenue is largely flattish. I think there has been hardly any growth. 
+But you mentioned that, on a full-year basis, we will do a 10% sort of number. So I think in the second 
+half, we have to do much better. Is it fair to understand that, to deliver 10%-plus growth for FY27? 
+Saleem Ahmad 
+Yes, you're right. Our H1 revenue is almost 1.2% compared to last year. But Q3 and Q4 are when we 
+execute most of the work, because maximum revenue will come from Q3 and Q4, and we are hopeful of 
+maintaining 10-15% growth in revenue. 
+Vishal Periwal 
+In the second half, 10-15% sort of number. Okay, sir. 
+Saleem Ahmad 
+Yes. 
+Vishal Periwal 
+And second, I think the margins this quarter have been very good. I think we have touched almost 5.6% 
+in this quarter. So, is there any one-off? And how exactly do you see the margin trajectory moving on a 
+full-year basis for us? 
+Saleem Ahmad 
+It will definitely improve. We are targeting 6-7% margin, and we are hopeful to achieve that. In the next 
+quarter, we will do much better. 
+Vishal Periwal 
+Sir, when you say 6-7% margin, is that including other income, and how exactly do you work that out, sir? 
+ 
+
+--- page 10 ---
+ 
+9 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+Saleem Ahmad 
+No. Without other income, it's core EBITDA or core margins, I would say. 
+Vishal Periwal 
+Perfect. Got it, sir. And another question, in terms of the PPT that you have shared. If you look at it, order 
+inflow for us is yet to pick up, I mean, in terms of the first-half numbers. 
+You briefly mentioned the two orders, Serbia and Israel. So is it fair to say that these will probably come 
+through this year? And what could be the size of these orders for Serbia and the Israel one? 
+Saleem Ahmad 
+No. Till now, we have received orders of almost INR 7,600 crore in H1. And our target is around INR 20,000-
+25,000 crore. So we are sure that we'll get these orders soon. And in Serbia and Israel, we have just been 
+prequalified, so these orders will definitely not materialize this year. Maybe we will get these orders next 
+year. But this year, among the other orders that we are following and that are in the pipeline, we are sure 
+we will definitely get some. 
+Vishal Periwal 
+And, sir, what is the size of these orders, Israel and Serbia separately? Can you guide? 
+Saleem Ahmad 
+No. There are eight packages in the Israel Metro, and each package is about INR 20,000 crore. So we are 
+going ahead with our partner. So our part will be around INR 10,000 crore if we get that order. And Serbia 
+is INR 12,000 crore. We are going with our joint venture 
+Vishal Periwal 
+Sure. Got it, sir. I think that's all from my side. And thank you, sir, for answering and giving your perspective 
+on various aspects. Thank you. 
+Moderator 
+Thank you, sir. The next question comes from the line of Mr. Rushank Mody from Choice Institutional 
+Equities. Please go ahead, sir. 
+Rushank Mody  
+Thank you for the opportunity, sir. I just have a couple of questions. So firstly, we have closed down the 
+South African subsidiary, and we are also winding up the Kyrgyz JV. So is the company stepping back from 
+these markets? And if so, which countries are now in focus? 
+ 
+ 
+
+--- page 11 ---
+ 
+10 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+Mr. Mritunjay Pratap Singh 
+We are not closing down the international JVs. In fact, where the work has been completed in Saudi Arabia 
+or Uzbekistan, we are searching for more orders, and we are not closing down the JVs there. In fact, we 
+are on the path to opening new JVs in new geographies such as Serbia or Romania.  
+We are bidding for projects. Kyrgyzstan is a non-starter, so we have decided to close it down because 
+there was no clarity on further orders from Kyrgyzstan. The same applies to South Africa, because we 
+were not progressing on the South Africa front, but, obviously, in other African countries, we are on the 
+path of getting more projects. So, there will be openings in Ghana or  
+Saleem Ahmad 
+But till now, we have closed only two subsidiaries, which were in Kyrgyzstan and South Africa. Otherwise, 
+all JVs or subsidiaries are in place. And as I earlier briefed, we are hoping to get a small order of around 
+INR 220 crore in Sierra Leone, where we are the L1, and we are focusing on the African market. So 
+whenever need arises, we will open more offices and subsidiaries in those countries as per the 
+requirement. Thank you. 
+Rushank Mody  
+So one more question. How large could the defense and the strategic logistics opportunity be for our 
+company compared to the existing business? 
+Mr. Mritunjay Pratap Singh 
+The logistics sector of the country is growing in every field, be it railways, roads or multimodal logistics 
+parks, because we have an ambitious target to bring down logistics costs in the country. So the logistics 
+sector is bound to grow, and it will spur many opportunities, not only in railways but also in associated 
+sectors such as highways and even waterways. So, we are focused on getting projects in these areas. 
+Saleem Ahmad 
+We are already part of multimodal logistics parks in Chennai and Bangalore. We are infusing some equity 
+with other stakeholders. So, we are part of it. 
+Rushank Mody  
+Thank you so much. 
+Moderator 
+Thank you, sir. We have a follow-up question from Mr. Abhishek Leekha from Neste Wealth LLP. Please 
+go ahead, sir. 
+Abhishek Leekha  
+
+--- page 12 ---
+ 
+11 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+Yeah. Thank you for the opportunity. Sir, my question is, we did a revenue of INR 9,022 crore in this half 
+year, and last year was INR 9,031 crore. The revenue has been somewhat down. 
+Now, in order to achieve 10% growth on INR 20,412 crore, we will have to do at least INR 6,700 crore per 
+quarter, against an average of INR 5,690 crore in the last two quarters of last year. 
+Saleem Ahmad 
+No. Definitely, we are down by only 0.11%, and this was because of a project closure in KSA. So that is a 
+marginal decrease. But overall, if you see, our operational revenue is increasing on a standalone basis 
+also, and we are hopeful that in Q3 and Q4, we'll definitely perform better and achieve our target of 10% 
+increase. 
+Abhishek Leekha  
+That means the average of the last two quarters of last year is around INR 5,690 crore. In order to maintain 
+a 10% overall growth rate, will we do INR 6,700 crore per quarter? 
+Saleem Ahmad 
+In total, we will do around the same INR 13,000 crore. Our total target is INR 22,000 crore, which we are 
+targeting. So, we are hopeful to achieve it. 
+Abhishek Leekha  
+That means 10% growth comes to around INR 22,500 crore. So, that means you will approximately achieve 
+that crore?  
+Saleem Ahmad 
+Yes, we'll do the maximum in Q4; we will also do well in Q3, and with Q3 and Q4 combined, we will 
+achieve that. 
+ Mr. Mritunjay Pratap Singh 
+If we look at last year's trend also, the first two quarters contributed around 40% of annual revenue, and 
+the balance 60% came in Q3 and Q4. So, if we maintain that, then we'll reach around -- as the CMD has 
+said, it will be around INR 22,500-23,000 crore. 
+Abhishek Leekha  
+Yeah. Thank you so much. 
+Saleem Ahmad 
+In addition, NMDC works are picking up, for which orders of almost INR 3,000 crore have been issued. 
+LOAs have been issued, so work is starting on the ground. Similarly, other works from the railways are 
+being awarded. This month, we are hopeful of being awarded works of almost INR 4,000 crore. Then 
+
+--- page 13 ---
+ 
+12 
+Rail Vikas Nigam Limited 
+Q2 FY 2026-27 Conference Call 
+ 
+17.11.2026 
+another work of INR 2,500 crore from NMDC will be awarded in another two months. So works of almost 
+INR 10,000 crore are expected to be awarded in the next one or two months.  
+Abhishek Leekha  
+And, sir, anything on the defense side? 
+Saleem Ahmad 
+Defense? 
+Abhishek Leekha  
+Yes. Last quarter, you mentioned that the company is exploring some defense opportunities. 
+Saleem Ahmad 
+Yes. That is in the pipeline, so I cannot reveal the details. That process is going on, and we are hoping that 
+some EOI will come in the market, and we'll be able to bid for that   
+Abhishek Leekha  
+Would that be within this financial year? 
+Saleem Ahmad 
+Yes. We are expecting. 
+Abhishek Leekha  
+Yes. Thank you so much. 
+Moderator 
+Thank you, sir. There are no further questions. Ladies and gentlemen, this concludes the conference for 
+today. On behalf of Rail Vikas Nigam Limited, we thank you for your participation and for using Door 
+Sabha's conference call service. You may disconnect your lines now. Thank you, and have a pleasant 
+evening. 
+ 
+ 
+ 
+Note:  1. This document has been edited to improve readability 
+ 
+ 
+ 
+2. Blanks in this transcript represent inaudible or incomprehensible words

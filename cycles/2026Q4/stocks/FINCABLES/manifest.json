@@ -1,0 +1,138 @@
+{
+ "ticker": "FINCABLES",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 4,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/FINCABLES/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/FINCABLES/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/FINCABLES/combined/score_2026-09-07.json",
+   "bytes": 6966,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/FINCABLES/combined/score_2026-12-01.json",
+   "bytes": 5476,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/FINCABLES/concall/Q2FY27/score_6afe6f92513529a3b5061688.json",
+   "bytes": 2245,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/Clusters_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 5447,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/Exec_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 3612,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/Main_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 352484,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/Neg_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 3743,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/OverallSummary_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.txt",
+   "bytes": 1244,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/Plan_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 7078,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/Pos_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 5063,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q2FY27/TTMetaData_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json",
+   "bytes": 296,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/Clusters_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 5892,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/Exec_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 6103,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/Main_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 474072,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/Neg_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 3763,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/OverallSummary_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.txt",
+   "bytes": 1258,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/Plan_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 5467,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/Pos_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 4833,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/FINCABLES/Q1FY27/TTMetaData_FINCABLES_Q1FY27_6a8525958509acd766ab52cc.json",
+   "bytes": 296,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/FINCABLES/Q1FY27/Main_FINCABLES_Q1FY27_2f9b02b34f20fb7887c50890.json",
+   "bytes": 56617,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/FINCABLES/Q1FY27/Metadata_FINCABLES_Q1FY27_2f9b02b34f20fb7887c50890.json",
+   "bytes": 384,
+   "status": "downloaded"
+  }
+ ]
+}

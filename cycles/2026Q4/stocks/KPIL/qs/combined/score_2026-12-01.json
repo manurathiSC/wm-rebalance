@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "KPIL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 7,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for KPIL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for KPIL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Both brokers on Buy with target prices of Rs1,750 (Mirae) and Rs1,600 (Systematix; raised from Rs1,400) and explicit valuation anchors (~16x/14x FY27E/FY28E P/E at Mirae; 18x FY28 at Systematix).",
+      "Specific catalyst set: upgraded FY27 order inflow guidance to Rs350–360bn (from Rs300bn) and strong YTD inflows of ~Rs239–240bn corroborated across both notes.",
+      "Large order book cited consistently (Rs718bn/Rs71,846cr as of Q2FY27) providing multi‑year revenue visibility and underpinning earnings upgrades on conversion.",
+      "Execution of large Middle East projects, including Saudi Aramco, highlighted as a near‑term profit driver; approvals across 4–5 geographies to unlock international revenue.",
+      "Balance‑sheet improvement as an upside enabler: near‑zero net debt (Rs720mn) and Linjemontage IPO proceeds (~Rs6.5bn) supporting a re‑rating narrative.",
+      "Additional rerating angle noted by Mirae: potential reduction in promoter pledge and improved JV/subsidiary performance."
+    ],
+    "brs": [
+      "Systematix explicitly flags near‑term inflow and execution risk in the Middle East and dependence on conversion of maiden orders/geography approvals; failure undermines forecasts.",
+      "Working‑capital/receivables risk is material: Water receivables ~Rs15bn; brokers warn debt could rise in the next six months if WC or capex needs step up (despite current net debt of Rs720mn).",
+      "Cost pass‑through sensitivity: freight cost inflation with reliance on client reimbursement to protect margins.",
+      "Mirae highlights slow tendering and supply‑side constraints that could affect execution, and ties the investment case to delivery on large order pipeline and JV/sub performance.",
+      "Despite these risks, broker sentiment is aligned on Buy with raised/affirmed TPs, and no governance/regulatory issues are flagged — pointing to real but manageable operational/financial risks rather than structural ones."
+    ],
+    "nps": [
+      "Subsidiary listing completed: Linjemontage i Grästorp AB successfully listed on Nasdaq Stockholm; KPIL to receive gross proceeds of SEK 711.5 million while retaining a 65.9% stake, a notable capital-markets milestone and value unlock (first Indian company to list a foreign subsidiary on this exchange)",
+      "Major order win in oil & gas estimated at over INR 40 billion, a company-specific, material addition to the order book",
+      "Letter of Award secured for an EPC gas pipeline project in the UAE, reinforcing international execution capabilities",
+      "Additional large, named order wins in the window: INR 26.10 billion (Nov 16), INR 23.49 billion (Oct 21), and INR 22.25 billion (Oct 13), strengthening revenue visibility",
+      "Favorable arbitration awards for the KEPL JV against NHAI, implying cash inflows and resolution of disputes"
+    ],
+    "nns": [
+      "Tax penalty assessed at INR 67.6 million (Oct 29) — a formal, company-specific monetary penalty that clears the negative margin filter",
+      "Another tax penalty disclosed at INR 10.5 million (Oct 9), reinforcing the presence of tax-related headwinds in the window (most severe item remains the INR 67.6 million penalty)",
+      "No news items indicate CBI/SEBI/ED/IT raids, fraud/accounting irregularities, major defaults, or bankruptcy — thus no auto-cap triggers",
+      "Context: reported September-quarter consolidated net profit was INR 2.89 billion, indicating the largest penalty (~INR 67.6 million) is modest relative to earnings and likely a bounded, non-core impact"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 22,
+      "news": 0
+    },
+    "max_age_days": 22,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for KPIL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KPIL/broker/Q2FY27/score_1dbe963cb0677fb3cc98507b_n2.json",
+      "anchor_date": "2026-11-09",
+      "age_days": 22,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "1dbe963cb0677fb3cc98507b",
+          "b2df2eb4a3d6ae1969b1ad89"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KPIL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

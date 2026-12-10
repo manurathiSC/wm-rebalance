@@ -1,0 +1,77 @@
+ticker: TRANSRAILL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TRANSRAILL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (investor presentation; cover letter dated 3-Nov-2026)", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/TRANSRAILL/concall/Q2FY27/OverallSummary_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/TRANSRAILL/concall/Q2FY27/Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/TRANSRAILL/concall/Q2FY27/Neg_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/TRANSRAILL/concall/Q2FY27/Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Core Power T&D EPC (transmission lines, substations, cabling, rural electrification) fits order_book_contractor and is 85-90% of the revenue mix by management's stated target. Captive manufacturing of towers and conductors (product revenue about 2% today) and the new 49% solar IPP stake do not fit an EPC label."
+template_fit_source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json (85-90% core, product 2%); deck p.17, p.23, p.29"
+segments:
+  - {name: "Power T&D EPC (transmission lines up to 1200 kV, AIS/GIS substations up to 400 kV, HVDC, underground cabling, rural electrification)", what_it_does: "Turnkey EPC for power grid projects in India and abroad; the core of the business", share: "85-90% of revenue mix (target stated by management); 93% of un-executed order book", base: "revenue mix: management target; order book: 30-Sep-26", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json; deck p.15; deck p.17"}
+  - {name: "HTLS reconductoring (within Power T&D EPC)", what_it_does: "Grid upgrades that raise line capacity by about 30% on existing corridors using HTLS conductors; five jobs awarded in India", share: "not_in_this_document (no revenue figure)", base: "n/a", source: "deck p.11 (new orders Rs 777 cr added in reconductoring); concall: Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {name: "International projects (within Power T&D EPC)", what_it_does: "Overseas EPC and supply: 20+ active projects overseas; Bangladesh, Nepal, Africa (28+ countries presence), early US and Australia orders", share: "38% (deck p.15 split shown beside the H1 inflow and bid pipeline; label order not clear)", base: "order inflow and bid pipeline, H1 FY27", source: "deck p.15; deck p.18; deck p.12"}
+  - {name: "Civil construction", what_it_does: "Civil works alongside T&D projects", share: "4% of un-executed order book; 3% of H1 FY27 inflow", base: "order book 30-Sep-26; inflow H1 FY27", source: "deck p.15; deck p.17"}
+  - {name: "Railways", what_it_does: "Traction OHE and rail electrification; 167 Tkm of 25 kV AC traction OHE completed for Southern Railway in H1 FY27", share: "2% of un-executed order book", base: "order book 30-Sep-26", source: "deck p.15; deck p.12"}
+  - {name: "Poles and lighting", what_it_does: "High masts, street poles, luminaires, stadium lighting, distribution poles", share: "1% of un-executed order book; 8% of H1 FY27 inflow", base: "order book 30-Sep-26; inflow H1 FY27", source: "deck p.15; deck p.17"}
+  - {name: "Solar EPC", what_it_does: "Grid-scale and C&I solar EPC", share: "not_in_this_document", base: "n/a", source: "deck p.17"}
+  - {name: "Manufacturing: towers, conductors, monopoles", what_it_does: "Captive supply to EPC projects plus select exports; towers and conductors are 60-65% of project cost", share: "product revenue about 2% today, target 5% then toward 7%", base: "standalone product revenue (management wording)", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json; deck p.23"}
+  - {name: "Solar IPP: 49% stake in SPV with Onix Renewable Limited (about 990 MW AC portfolio, Maharashtra PM-KUSUM Component C)", what_it_does: "Owns a share of a solar generation portfolio sold to MSEDCL under a 25-year PPA at Rs 3.10/unit fixed; company may move to up to 100% subject to terms", share: "not_in_this_document (no revenue yet; project value Rs 3,900 cr)", base: "n/a", source: "deck p.29; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {name: "GACTEL (acquisition; integration underway)", what_it_does: "Acquired business; the pack does not say what it does, its price, its stake or its revenue", share: "not_in_this_document", base: "n/a", source: "deck p.11"}
+company_leads_with:
+  - {fact: "H1 FY27 cash flow from operations Rs 435 cr vs Rs 29 cr in H1 FY26 (about 15x) (d) 435 / 29 = 15.0", period: "H1 FY27 vs H1 FY26", base: "consolidated", source: "deck p.14 (Rs 435 cr); concall: Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json (Rs 29 cr prior year)"}
+  - {fact: "Solar IPP entry: proposed 49% stake in an SPV for about 990 MW (AC) of solar; project value Rs 3,900 cr, about 1.0x H1 FY27 revenue (d) 3,900 / 3,792; board approved 19-Oct-2026, subject to approvals; about Rs 500 cr equity over the next year, debt already secured", period: "approved 19-Oct-2026", base: "project level (SPV)", source: "deck p.29; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {fact: "Revenue from operations Rs 2,056 cr, +32% YoY and +18% QoQ (record quarter); EBITDA Rs 238 cr, +28% YoY; EBITDA margin 11.6% vs 11.9% a year ago", period: "Q2 FY27", base: "consolidated", source: "deck p.13; deck p.10"}
+  - {fact: "Order book Rs 14,218 cr at 30-Sep-26, plus Rs 1,747 cr of new orders declared in Oct-26; H1 FY27 inflow Rs 1,638 cr", period: "30-Sep-26; Oct-26", base: "company order book", source: "deck p.15; deck p.11"}
+  - {fact: "HTLS reconductoring: new orders Rs 777 cr added in reconductoring projects; management sees potential above Rs 10,000 cr over the next 12 months (opportunity size, not a target)", period: "H1 FY27 to Oct-26", base: "company", source: "deck p.11; concall: Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {fact: "PAT Rs 104 cr, +12% YoY but -4% QoQ from Rs 108 cr; tax Rs 54 cr vs Rs 33 cr a year ago; management calls part of the tax charge one-off", period: "Q2 FY27", base: "consolidated", source: "deck p.13; concall: OverallSummary_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.txt"}
+  - {fact: "FY27 guidance: revenue growth 20-22% (H1 FY27 achieved 18%, 'on track'); EBITDA margin 11% (H1 FY27 11.6%)", period: "FY27E; H1 FY27", base: "consolidated", source: "deck p.7; deck p.3 (consolidated basis)"}
+kpis:
+  - {id: revenue_q, name_in_document: "Revenue from operations (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.13; deck p.10", kind: own, latest: {value: 2056, period: "Q2 FY27", base: "consolidated", source: "deck p.13"}}
+  - {id: ebitda_margin_q, name_in_document: "EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 11.6, period: "Q2 FY27", base: "consolidated", source: "deck p.13"}}
+  - {id: pat_q, name_in_document: "Profit after tax (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 104, period: "Q2 FY27", base: "consolidated; PAT margin 5.0% (d) 104 / 2,056", source: "deck p.13"}}
+  - {id: effective_tax_q, name_in_document: "Effective tax rate (%), derived", unit: "%", disclosed: no, where: "(d) from deck p.13 tax and PBT", kind: own, latest: {value: 34.2, period: "Q2 FY27", base: "consolidated; (d) 54 / 158", source: "deck p.13"}}
+  - {id: order_book, name_in_document: "Un-executed order book (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.15; deck p.7 (FY26 value)", kind: own, latest: {value: 14218, period: "30-Sep-26", base: "company", source: "deck p.15"}}
+  - {id: order_inflow_h1, name_in_document: "Order intake H1 (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.11; deck p.15", kind: own, latest: {value: 1638, period: "H1 FY27", base: "company", source: "deck p.15"}}
+  - {id: tower_capacity, name_in_document: "Tower capacity (MTPA)", unit: "MTPA", disclosed: yes, where: "deck p.11; deck p.23; deck p.24", kind: own, latest: {value: 184400, period: "H1 FY27", base: "company", source: "deck p.23"}}
+  - {id: conductor_capacity, name_in_document: "Conductor capacity (KMPA)", unit: "KMPA", disclosed: yes, where: "deck p.11; deck p.23; deck p.24 (deck p.8 says 40,500)", kind: own, latest: {value: 40800, period: "H1 FY27", base: "company", source: "deck p.23"}}
+  - {id: cfo_h1, name_in_document: "Cash flow from operations, H1 (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.14; concall: Pos file (prior year)", kind: own, latest: {value: 435, period: "H1 FY27", base: "consolidated", source: "deck p.14"}}
+  - {id: net_debt, name_in_document: "Net debt (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 143, period: "H1 FY27 (30-Sep-26)", base: "consolidated", source: "deck p.14"}}
+  - {id: debt_equity, name_in_document: "Debt / equity (x)", unit: "x", disclosed: yes, where: "deck p.6; deck p.14", kind: own, latest: {value: 0.31, period: "H1 FY27 (30-Sep-26)", base: "consolidated", source: "deck p.6"}}
+  - {id: roce, name_in_document: "ROCE (%)", unit: "%", disclosed: yes, where: "deck p.6; deck p.14", kind: own, latest: {value: 25.1, period: "H1 FY27", base: "consolidated", source: "deck p.14"}}
+  - {id: working_capital_days, name_in_document: "Working capital (days)", unit: "days", disclosed: yes, where: "deck p.14; concall: Overall file", kind: own, latest: {value: 82, period: "H1 FY27", base: "consolidated", source: "deck p.14"}}
+  - {id: current_ratio, name_in_document: "Current ratio (x)", unit: "x", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 1.32, period: "30-Sep-26", base: "consolidated", source: "deck p.6"}}
+guidance:
+  - {item: "Revenue growth FY27E (perimeter: consolidated)", status: given, value: "20-22% (deck guidance column); H1 FY27 achieved 18%; concall says on track", source: "deck p.7; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "EBITDA margin FY27E (perimeter: consolidated)", status: given, value: "11% (deck guidance column); H1 FY27 11.6%; concall: above 11% in coming years", source: "deck p.7; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "Growth trajectory (perimeter: consolidated)", status: given, value: "about 20% a year for at least three years; about Rs 12,000 cr revenue in FY29 described as achievable", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "Tax rate and PAT margin (perimeter: consolidated)", status: given, value: "tax to normalise to 25-26%; PAT margin to recover to 5.5-6.0%", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "Order intake (perimeter: company, India and overseas)", status: given, value: "above Rs 10,000 cr a year, with a healthy book-to-bill; peak order book about Rs 16,000 cr", source: "concall: Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "Tower and conductor capacity (perimeter: manufacturing, company)", status: given, value: "towers 200,000 MTPA and conductors 49,500 KMPA by end FY27 (balance capex)", source: "deck p.23; deck p.24 (footnote FY27*); concall: Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "Solar IPP build-out (perimeter: SPV, 990 MW AC portfolio)", status: given, value: "about 400 MW targeted by March or April (year not stated in summary); full commissioning by March 2028", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json; deck p.29"}
+  - {item: "Domestic / international mix (perimeter: company)", status: given, value: "moves toward 60% domestic and 40% international over 2-3 years", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "BESS QIP timing (perimeter: company)", status: given, value: "not finalised; may take at least six more months", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {item: "Capex FY27 and FY28 total (perimeter: consolidated)", status: not_in_this_document, value: null, source: "deck (whole); concall summaries do not give a capex figure"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Q2 FY27 revenue Rs 2,056 cr, EBITDA Rs 238 cr, PAT Rs 104 cr; H1 FY27 revenue Rs 3,792 cr, EBITDA Rs 441 cr, PAT Rs 212 cr", period: "Q2 FY27; H1 FY27", base: "consolidated", source: "deck p.13"}
+  - {fact: "Net debt Rs 143 cr; debt/equity 0.31x", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.14; deck p.6"}
+  - {fact: "Share count: Q2 EPS basic Rs 7.74 with PAT Rs 104 cr implies about 13.4 cr shares (d) 104 / 7.74", share_count: "about 13.4 cr (implied); no fundraise completed in the pack; BESS QIP not finalised (concall)", source: "deck p.13; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {fact: "Solar IPP: 49% stake in SPV (option to go to 100%); project value Rs 3,900 cr; about Rs 500 cr equity over the next year; substantial debt already secured; 25-year PPA at Rs 3.10/unit fixed with MSEDCL", base: "SPV (project level)", source: "deck p.29; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {fact: "Core Power T&D EPC is 85-90% of revenue mix (management target); no segment revenue figure in the pack", base: "consolidated, target mix", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {fact: "GACTEL acquisition: price, stake, revenue and profit not in this pack", base: "n/a", source: "deck p.11 (acquisition named, no figures)"}
+  - {fact: "Order book Rs 14,218 cr at 30-Sep-26; H1 FY27 inflow Rs 1,638 cr; orders of Rs 1,747 cr declared in Oct-26", balance_sheet_date: "30-Sep-26", base: "company", source: "deck p.15; deck p.11"}
+break_signals:
+  - {signal: "Order book fell from Rs 16,313 cr (FY26) to Rs 14,218 cr (30-Sep-26) (d) -12.8%; H1 revenue Rs 3,792 cr exceeded H1 inflow Rs 1,638 cr", source: "deck p.7 (FY26 chart value); deck p.15"}
+  - {signal: "Effective tax rate 34% in Q2 vs about 25% in Q1 (d) Q2 54 / 158; Q1 36 / 144", source: "deck p.13"}
+  - {signal: "Interest Rs 73 cr in Q2 vs Rs 56 cr in Q1 (d) +30% QoQ, +22% YoY; company links it to working-capital-funded limits", source: "deck p.13; concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {signal: "PAT fell QoQ (Rs 108 cr to Rs 104 cr) while revenue rose 18% QoQ", source: "deck p.13"}
+  - {signal: "Receivables over six months old increased; management expects improvement next quarter", source: "concall: Neg_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+  - {signal: "Management's order intake target is above Rs 10,000 cr a year; H1 inflow was Rs 1,638 cr, so H2 needs about Rs 8,400 cr+ (d) 10,000 - 1,638", source: "concall: Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json; deck p.15"}
+  - {signal: "Solar IPP will add leverage to a balance sheet described as under-levered; equity of about Rs 500 cr to come from internal accruals over the next year", source: "concall: Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json"}
+web_facts: []
+flags: []

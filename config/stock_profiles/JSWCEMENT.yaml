@@ -1,0 +1,81 @@
+ticker: JSWCEMENT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/JSWCEMENT/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/JSWCEMENT/concall/Q2FY27/OverallSummary_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/JSWCEMENT/concall/Q2FY27/Pos_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/JSWCEMENT/concall/Q2FY27/Neg_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/JSWCEMENT/concall/Q2FY27/Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Cement, GGBS and clinker are commodity converters. The RMC (ready-mix concrete) business is newly set up with minimal margin so far, and the UAE clinker unit is a JV; both sit outside the label."
+template_fit_source: "deck p.9, p.26; concall: Neg_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json"
+segments:
+  - {name: "Cement (grey; trade and non-trade)", what_it_does: "grey cement sold through trade and non-trade channels; trade ratio 52% in Q2 FY27", share: "55% of FY26 product mix (read by label order)", base: "FY26 product mix", source: "deck p.9"}
+  - {name: "GGBS (ground granulated blast-furnace slag)", what_it_does: "slag cement; 84% all-India market share in FY26; slag from JSW Steel plants under multi-year supply contracts", share: "41% of FY26 product mix (read by label order); 1.47 mn t in Q2 FY27 = 37% of Q2 volume (d) 1.47 / 3.93", base: "FY26 product mix; Q2 FY27 volume", source: "deck p.7, p.9, p.11, p.12, p.25"}
+  - {name: "Clinker", what_it_does: "clinker for own grinding; 9.74 MTPA clinker capacity in 4 units; clinker factor 58% in Q2 FY27", share: "3% of FY26 product mix (read by label order)", base: "FY26 product mix", source: "deck p.7, p.9, p.24"}
+  - {name: "RMC (ready-mix concrete)", what_it_does: "newly established ready-mix business in early ramp-up; minimal margin because volume does not yet cover fixed cost", share: "not_in_this_document", base: "n/a", source: "deck p.26 (increased RMC revenues); concall: Neg_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json (ramp-up)"}
+  - {name: "JSW FZC, UAE (JV, clinker)", what_it_does: "2.31 MTPA clinker unit in Fujairah, held through a JV; 1.65 MTPA grinding unit under construction", share: "not_in_this_document", base: "n/a", source: "deck p.9 footnote 1; deck p.18"}
+  - {name: "Shiva Cement (listed subsidiary, East)", what_it_does: "1.32 MTPA clinker unit in the East; scheme of arrangement to amalgamate it into JSW Cement announced in Q2 FY27", share: "not_in_this_document", base: "n/a", source: "deck p.9; deck p.24"}
+  - {name: "North region: Nagaur integrated unit", what_it_does: "3.3 MTPA clinker; 1.0 MTPA grinding added 6 Oct 2026, total grinding 3.5 MTPA, 2.5 MTPA more under engineering; North reached EBITDA breakeven in Q2 FY27", share: "not_in_this_document", base: "n/a", source: "deck p.9, p.17, p.24; concall: Overall_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.txt"}
+  - {name: "Green power (wind and WHRS, captive)", what_it_does: "167 MW green capacity added to the plant network; share of green power in plant energy about 41% in Q2 FY27", share: "41% green share of power (Q2 FY27)", base: "power mix, India operations", source: "deck p.19, p.24, p.27"}
+  - {name: "JSW Group businesses (steel, power, ports, paints, motors, B2B commerce, sports, realty)", what_it_does: "group context only; not part of JSW Cement", share: "not_in_this_document", base: "n/a", source: "deck p.4"}
+company_leads_with:
+  - {fact: "Net debt Rs 4,287 cr at 30 Sep 2026, up Rs 1,056 cr from Rs 3,231 cr a year earlier (d) 4,287 - 3,231; net debt to TTM EBITDA 3.26x", period: "Q2 FY27 (30 Sep 2026)", base: consolidated, source: "deck p.33"}
+  - {fact: "Nagaur Rs 650 cr incentive (RIPS): to be recognised as revenue only after the entitlement certificate; next authority meeting expected the month after the call", period: "expected after Q2 FY27", base: "Nagaur unit; consolidated effect not stated", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {fact: "Cement volume 2.29 mn t, +39.5% YoY (d) 2.29 / 1.64; total volume 3.93 mn t, +26.1% YoY; GGBS 1.47 mn t, +6.5% YoY", period: "Q2 FY27", base: "consolidated; total excludes JSW FZC clinker", source: "deck p.24, p.25"}
+  - {fact: "Operating EBITDA Rs 708/t, down from Rs 860/t a year earlier (d) 708 / 860 - 1 = -18%; Rs 277.8 cr, +3.9% YoY; ex-North Rs 821/t", period: "Q2 FY27", base: consolidated, source: "deck p.24, p.30"}
+  - {fact: "Blended fuel cost Rs 1.84/MCal vs Rs 1.50 a year earlier (d) +23%; management expects about Rs 2.10/MCal in Q3 FY27", period: "Q2 FY27; Q3 FY27 expected", base: "India operations", source: "deck p.27; concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {fact: "Nagaur: 1.0 MTPA grinding unit commissioned 6 Oct 2026, total Nagaur grinding 3.5 MTPA, 6.0 MTPA after the 2.5 MTPA unit; North EBITDA breakeven in Q2 FY27", period: "Q2 FY27; commissioned 6 Oct 2026", base: "North region", source: "deck p.17, p.24"}
+  - {fact: "Approved capacity plan: grinding 25.1 to 43.3 MTPA and clinker 9.7 to 13.0 MTPA; potential 68.3 MTPA grinding and 29.5 MTPA clinker", period: "H1 FY27 status", base: "company, India and UAE", source: "deck p.15, p.16"}
+memory_draft_check: []
+kpis:
+  - {id: cement_volume, name_in_document: "Cement Volume Sold", unit: "mn t", disclosed: yes, where: "deck p.24, p.25", kind: own, latest: {value: 2.29, period: "Q2 FY27", base: consolidated, source: "deck p.25"}}
+  - {id: ggbs_volume, name_in_document: "GGBS Volume Sold", unit: "mn t", disclosed: yes, where: "deck p.24, p.25", kind: own, latest: {value: 1.47, period: "Q2 FY27", base: consolidated, source: "deck p.25"}}
+  - {id: total_volume, name_in_document: "Total Volume Sold (cement, GGBS, clinker; excl. JSW FZC clinker)", unit: "mn t", disclosed: yes, where: "deck p.24, p.25", kind: own, latest: {value: 3.93, period: "Q2 FY27", base: consolidated, source: "deck p.25"}}
+  - {id: revenue, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.24, p.26, p.32", kind: own, latest: {value: 1912.1, period: "Q2 FY27", base: consolidated, source: "deck p.26"}}
+  - {id: cement_realisation, name_in_document: "Cement Realisation (gross less GST less discount)", unit: "Rs/t", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 4781, period: "Q2 FY27", base: consolidated, source: "deck p.26"}}
+  - {id: ggbs_realisation, name_in_document: "GGBS Realisation", unit: "Rs/t", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 3749, period: "Q2 FY27", base: consolidated, source: "deck p.26"}}
+  - {id: op_ebitda_per_t, name_in_document: "Operating EBITDA (Rs/t)", unit: "Rs/t", disclosed: yes, where: "deck p.24, p.30", kind: own, latest: {value: 708, period: "Q2 FY27", base: consolidated, source: "deck p.30"}}
+  - {id: op_ebitda, name_in_document: "Operating EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.24, p.30, p.32", kind: own, latest: {value: 277.8, period: "Q2 FY27", base: consolidated, source: "deck p.30"}}
+  - {id: net_debt, name_in_document: "Net Debt", unit: "Rs cr", disclosed: yes, where: "deck p.24, p.33", kind: own, latest: {value: 4287, period: "30 Sep 2026", base: consolidated, source: "deck p.33"}}
+  - {id: net_debt_ebitda, name_in_document: "Net Debt/EBITDA (TTM)", unit: "x", disclosed: yes, where: "deck p.33", kind: own, latest: {value: 3.26, period: "30 Sep 2026", base: consolidated, source: "deck p.33"}}
+  - {id: fuel_cost, name_in_document: "Average Fuel Consumption Cost", unit: "Rs/MCal", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 1.84, period: "Q2 FY27", base: "India operations", source: "deck p.27"}}
+  - {id: green_capacity, name_in_document: "Green Power Capacity", unit: "MW", disclosed: yes, where: "deck p.19, p.24", kind: own, latest: {value: 167, period: "Q2 FY27", base: company, source: "deck p.24"}}
+  - {id: trade_ratio, name_in_document: "Cement Trade Ratio", unit: "%", disclosed: yes, where: "deck p.24, p.25", kind: own, latest: {value: 52, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+  - {id: clinker_factor, name_in_document: "Clinker Factor", unit: "%", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 58, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+guidance:
+  - {item: "Cement volume growth", status: given, value: "high-teens % growth in cement volumes versus last year; perimeter not stated", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "GGBS volume growth", status: given, value: "high-single-digit % growth for FY27; perimeter not stated (GGBS volume)", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "Capex", status: given, value: "FY27 Rs 2,300 cr and FY28 Rs 2,000 cr, unchanged; actual FY27 spend expected Rs 2,200-2,300 cr; perimeter not stated", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions; concall: OverallSummary_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.txt"}
+  - {item: "Capacity", status: given, value: "approved growth to 43.3 MTPA grinding and 13.0 MTPA clinker (deck); the concall calls it 43.5 MTPA and says about Rs 7,500 cr is still needed; deck figure used; perimeter: company incl. UAE JV per deck chart", source: "deck p.15, p.16; concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "Expansion timing", status: given, value: "Nagaur 2.5 MTPA grinding ready Q4 FY28; Fujairah targeted Q1 FY28; Dolvi first 2 MTPA about 20-21 months from Jan 2027; Vijayanagar work from Dec 2026, about 1.5 years to commission; perimeter: named projects", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "North EBITDA", status: given, value: "rise to about INR650-700 in Q4 FY27 (unit not stated in the summary); perimeter: North region", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "North cost savings", status: given, value: "about INR550-600/t lower production cost in H2 FY27 from OLBC, WHRS and AFR; perimeter: North (Nagaur)", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "Fuel cost", status: given, value: "Q3 FY27 fuel cost near Rs 2.10/MCal with stock through Dec and Jan; Q4 depends on markets; perimeter not stated", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "Leverage", status: given, value: "net debt to EBITDA to stay below 3x; about 3x for another year; perimeter not stated", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "GGBS next tranche", status: given, value: "second 2 MTPA GGBS phase deferred until first 2 MTPA reaches 65-70% utilisation; FY28 GGBS growth to moderate to high-single-digit; perimeter: GGBS", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {item: "RMC revenue FY27", status: none_stated_by_company, value: null, source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions (company not giving a FY27 RMC forecast)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap about US$1.7 bn as at 30 Oct 2026 (company figure; not in Rs in this document)", share_count: "not stated", source: "deck p.4 footnote 3"}
+  - {fact: "Net debt Rs 4,287 cr; cash and cash equivalents Rs 159 cr; implied gross borrowings Rs 4,446 cr (d) 4,287 + 159", balance_sheet_date: "30 Sep 2026 (Q2 FY27)", base: consolidated, source: "deck p.33"}
+  - {fact: "Net debt/equity 0.63x at 30 Sep 2026", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.33"}
+  - {fact: "IPO primary issue Rs 1,600 cr in FY26 (the company's own history line)", share_count: "not stated", source: "deck p.8"}
+  - {fact: "Shiva Cement amalgamation into JSW Cement announced in Q2 FY27; share-exchange ratio and Shiva financials not in this document", source: "deck p.24"}
+  - {fact: "UAE JV (JSW FZC): 2.31 MTPA clinker; revenue, profit and stake not in this document", source: "deck p.9 footnote 1"}
+  - {fact: "Nagaur Rs 650 cr incentive, not yet recognised as revenue (entitlement certificate pending)", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {fact: "Capex plan: Rs 2,300 cr FY27 and Rs 2,000 cr FY28; about Rs 7,500 cr cumulative still needed for the approved expansion", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {fact: "Q2 FY27 consolidated: revenue Rs 1,912.1 cr; operating EBITDA Rs 277.8 cr; PAT Rs 77.6 cr. H1 FY27 PAT Rs 231.1 cr", base: consolidated, source: "deck p.24, p.32"}
+break_signals:
+  - {signal: "Operating EBITDA per ton Rs 708 vs Rs 860 a year earlier (-18%) and Rs 784 in Q1 FY27 (d) -10% QoQ", source: "deck p.30"}
+  - {signal: "Blended fuel Rs 1.84/MCal in Q2 vs Rs 1.80 in Q1 and Rs 1.50 a year earlier; Q3 guided near Rs 2.10", source: "deck p.27; concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {signal: "Cement realisation Rs 4,781/t, -3.4% QoQ from Rs 4,951/t; GGBS realisation Rs 3,749/t, -1.5% QoQ", source: "deck p.26"}
+  - {signal: "Net debt Rs 4,287 cr vs Rs 3,856 cr in Q1 FY27 and Rs 3,231 cr a year earlier; cash Rs 159 cr vs Rs 958 cr a year earlier", source: "deck p.33"}
+  - {signal: "Geographic mix: East volume about +20% and South about +13%, with lower-priced regions diluting realisation", source: "concall: Neg_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json"}
+  - {signal: "GGBS growth to slow in FY28 (high-single-digit) before slag from Dolvi and Vijayanagar arrives; second GGBS phase deferred", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {signal: "Trade payables elevated (no figure in this pack); management expects them to fall once Rajasthan generates cash, late Q4 FY27 or early Q1 FY28", source: "concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json planned_actions"}
+  - {signal: "RMC business still at minimal margin; company not giving an FY27 RMC forecast", source: "concall: Neg_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json; concall: Plan_JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b.json"}
+web_facts: []
+flags: []

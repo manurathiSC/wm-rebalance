@@ -1,5 +1,7 @@
 ticker: WELCORP
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/WELCORP/ppt/Q2FY27/PPT_WELCORP_Q2FY27_91732c832b4eaecbda3d9bb5.json", kind: deck, period: "Q2 FY27 / H1 FY27 (Investor Day 2026 deck; FY23-FY26 history; FY27E/FY27-30 targets)", doc_date: unknown}
@@ -43,7 +45,7 @@ kpis:
   - {id: nwc_days, name_in_document: "Net Working Capital (days)", unit: "days", disclosed: yes, where: "deck p.45", kind: own, latest: {value: -49, period: "H1 FY27", base: "not stated", source: "deck p.45"}}
   - {id: capex_h1, name_in_document: "Capex (approx.)", unit: "Rs cr", disclosed: yes, where: "concall OverallSummary", kind: own, latest: {value: 1500, period: "H1 FY27 (approx.)", base: "not stated", source: "concall: OverallSummary_WELCORP_Q2FY27"}}
   - {id: order_book, name_in_document: "Global order book (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.43", kind: own, latest: {value: 50000, period: "Sep-26", base: "not stated (USD 5.2 bn per deck)", source: "deck p.43"}}
-  - {id: line_pipe_capacity, name_in_document: "Line-pipe capacity (MN MT)", unit: "MN MTPA", disclosed: yes, where: "deck p.28", kind: own, latest: {value: "~3 (headline)", period: "current plus marked post-commissioning", base: "n/a", source: "deck p.28 (row sum 3.5, see flags)"}}
+  - {id: line_pipe_capacity, name_in_document: "Line-pipe capacity (MN MT)", unit: "MN MTPA", disclosed: yes, where: "deck p.28", kind: own, latest: {value: "~3 (headline)", period: "current plus marked post-commissioning", base: "n/a", source: "deck p.28 (row sum 3.5)"}}
   - {id: us_booked_through, name_in_document: "USA capacity booked till", unit: "year", disclosed: yes, where: "deck p.32; concall Pos", kind: own, latest: {value: "FY29", period: "Sep-26", base: "US operations", source: "deck p.32"}}
 guidance:
   - {item: "FY27 EBITDA", status: given, value: "Rs 2,850 cr (FY27 guidance bar); concall says the company expects to remain near it and would be pleased to exceed it", source: "deck p.47; concall: Plan_WELCORP (guidance)"}
@@ -54,7 +56,20 @@ guidance:
   - {item: "Capacity commissioning", status: given, value: "US and Saudi capacity on stream in the next financial year; US debottleneck completion by March 2028", source: "concall: Plan_WELCORP (planned_actions)"}
   - {item: "Domestic DI volumes", status: given, value: "expected to fall materially (no figure given)", source: "concall: Plan_WELCORP; Neg_WELCORP"}
   - {item: "Dividend and buyback", status: not_in_this_document, value: null, source: "concall: Plan_WELCORP says cash deployment mix and timing are not yet specified"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm, order_book_cover]
+  cross_check: [pe_on_5y_avg_eps]
+  not_used: ["ev_per_tonne (made to order, no single tonne price)", "pe_ltm alone (trailing EPS includes a one-off gain at the Saudi associate)"]
+  reason: "Made-to-order line-pipe and specialty maker across several countries whose large order book has not yet turned into earnings; valued by part with order-book cover beside EV/EBITDA."
+  follows: "metal/pipes_tubes note section 4 (SOTP: US line pipe, India, associates)"
+  sotp_parts:
+    - {part: "USA line-pipe operations (Little Rock)", method: "ev_ebitda on order-book-backed earnings", input: "not_in_profile (no US segment EBITDA); order book (deck p.43)"}
+    - {part: "India (line pipes, DI pipes, specialty, Sintex)", method: "ev_ebitda", input: "not_in_profile (no India segment EBITDA)"}
+    - {part: "KSA (EPIC) and Jordan JV, associates", method: "market or book value of stake, or P/E on share of profit", input: "not_in_profile (ownership split not stated, deck p.28, p.33; Jordan JV 50% per concall Plan)"}
+    - {part: "Welspun ENTERPRISES and Welspun LIVING (sister listed entities)", method: "market value of stake if held", input: "not_in_profile (link to WELCORP not stated, deck p.11-13, p.56)"}
+  needs_input: ["order_book_cover: order book is in valuation_inputs (deck p.43), metric not computed by code; needs a revenue base for cover years", "SOTP parts: per-part EBITDA, net debt and stake percentages not in profile", "net cash perimeter: deck figure (p.45) vs group figure; perimeter not stated, use the deck number the profile names", "mcap: no WELCORP-only figure in the pack; code uses workbook figure", "operating cash flow is inflated by a one-off working-capital release; EBITDA definition includes other income (note section 6)"]
 valuation_inputs:
   - {fact: "Net cash Rs 3,887 cr at Sep-26 (deck chart shows -3,887 in Sep-26; concall says net cash INR 3,887 cr). The perimeter (WELCORP standalone or consolidated) is not stated", balance_sheet_date: "Sep-26 (H1 FY27)", base: "not stated", source: "deck p.45; concall: OverallSummary_WELCORP_Q2FY27"}
   - {fact: "Market cap: no WELCORP-only figure in the pack. Deck p.13 shows Rs 100,000 cr+ at Sep-26 as the sum of WCL, WLL and WEL", share_count: "not_in_document", source: "deck p.13"}
@@ -75,8 +90,4 @@ break_signals:
   - {signal: "Hydrogen pipeline opportunity has slowed materially versus two years ago", source: "concall: Neg_WELCORP (Hydrogen Opportunity Has Slowed Materially)"}
 web_facts: []
 flags:
-  - {type: perimeter_mismatch, detail: "Net debt (Rs cr). Mar-26: group -598 (deck p.12) vs WCL -1,627 (deck p.45). Sep-26: group -3,439 (deck p.12) vs WCL -3,887 (deck p.45; concall net cash 3,887). Deck p.12 has no perimeter note. Both figures are kept with their pages and not reconciled."}
-  - {type: capacity_total, detail: "Line-pipe headline ~3 MN MT (deck p.28) vs row sum (d) India 1.3 + USA 1.0 + KSA 0.5 + KSA 0.35 + Jordan 0.35 = 3.5 MN MTPA. Rows marked * are post-commissioning; the headline may exclude them."}
-  - {type: jordan_contract_vs_mou, detail: "Deck p.35 says 'Firm Contract in hand for 450-KM Aqaba-Amman Water Desalination Project'. Concall Plan says the Jordan project is supported by 'a firm MOU with Jordanian project developers and the government'. Concall Pos says 'a firm MOU and an existing order'. Not clear whether these describe the same item."}
-  - {type: segment_name_in_concall, detail: "Concall Plan refers to a 'fintech business' (premiumisation, R&D, digital, breakeven). No fintech business appears in the deck. The description fits Sintex premium water storage; not named as a segment here."}
-  - {type: margin_mismatch_ENTERPRISES, detail: "Welspun ENTERPRISES FY26 EBITDA margin 22.8% (deck p.55 chart; p.57 'Displayed') vs EBITDA Rs 845 cr / revenue Rs 3,615 cr = 23.4% (d) from deck p.56."}
+  - {type: perimeter_mismatch, detail: "Net cash Sep-26: group Rs 3,439 cr (deck p.12) vs Welspun Corp Ltd Rs 3,887 cr (deck p.45, used in net_cash); Mar-26 group Rs 598 cr vs WCL Rs 1,627 cr."}

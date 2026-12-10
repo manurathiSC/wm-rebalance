@@ -1,5 +1,7 @@
 ticker: NATIONALUM
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/NATIONALUM.txt", kind: input_pack, period: "Q2 FY27", doc_date: 2026-12-10}
@@ -59,7 +61,7 @@ guidance:
   - {item: "5th stream refinery start", status: given, value: "integrated trials and production late December or early January; 3 to 5 month ramp to 100% of rated capacity; full utilisation mostly next year", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (5th stream bullet)"}
   - {item: "Capex FY27", status: given, value: "above Rs 1,800 cr; about Rs 800 cr spent in H1", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (full-year capex bullet)"}
   - {item: "Cash at FY27 year-end", status: given, value: "about Rs 12,000 cr", source: "concall: Pos_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Strengthened Balance Sheet bullet); OverallSummary file"}
-  - {item: "Captive coal production FY27", status: given, value: "4.8 mt (last year about 4.0 mt per one bullet; see flags); environmental clearance expected in 2 to 3 months", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Utkal coal bullets)"}
+  - {item: "Captive coal production FY27", status: given, value: "4.8 mt (last year about 4.0 mt per one bullet); environmental clearance expected in 2 to 3 months", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Utkal coal bullets)"}
   - {item: "Smelter (Angul) timetable", status: given, value: "land by Feb or Mar 2027; groundwork Jan or Feb 2028; mechanical completion Dec 2030; commissioning Q1 2031; one to three month delay vs Ministry of Mines timeline", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (smelter bullets)"}
   - {item: "Smelter and power capex", status: given, value: "smelter Rs 17,000 to 18,000 cr; combined package about Rs 25,000 cr; capex Rs 5,000 to 8,000 cr across FY27 to FY31; power JV capex material from FY28-29", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (smelter and power plant bullets)"}
   - {item: "Pottangi timing", status: given, value: "access resolved in 2 to 3 months (management); conveyor in about 2 to 2.5 years, about 18 km, about Rs 1,000 cr", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Pottangi bullets)"}
@@ -69,10 +71,18 @@ guidance:
   - {item: "Aluminium hedging", status: given, value: "none at present; may be revisited after 5th stream commissioning", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (hedging bullet)"}
   - {item: "Panchpatmali and South Block lease", status: given, value: "renewal expected automatic for PSU; additional royalty may apply", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Panchpatmali and South Block bullets)"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (pp.1-18) and concall files read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a margin peak; LTM EPS sits far above the 5-year average)", "ev_per_tonne (not meaningful for an integrated bauxite-to-metal chain with a large net cash position and projects under way)"]
+  reason: "Integrated aluminium producer earning an LME-linked spread; net cash is netted in EV."
+  follows: "metal/aluminium note section 4 (EV/EBITDA with net cash netted, P/E on 5-year average EPS). Cash balance and borrowings are not in the pack, so the net cash in code comes from the Mar-26 freeze. Metal rules M1-M7 and D2 (metal_tracker/PLAN.md) are open; none changes the method."
+  needs_input: ["ev_ebitda_ttm: current cash and borrowings not in valuation_inputs (balance_sheet_date not in documents); EV uses Mar-26 net debt from the freeze", "share count and market price not in profile (code uses workbook market cap)"]
 valuation_inputs:
   - {fact: "Q2 FY27 PAT Rs 1,835 cr; Q1 FY27 Rs 2,002 cr; H1 FY27 Rs 3,837 cr (d) 1,835 + 2,002 = 3,837", base: "not labelled", period: "Q2 FY27; H1 FY27", source: "deck p.7; concall: Pos_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Record Half-Year bullet)"}
-  - {fact: "H1 FY27 PBT Rs 5,160 cr; EBITDA Rs 5,539 cr; revenue Rs 11,143 cr as stated in concall (see flags for basis)", base: "not labelled", period: "H1 FY27", source: "concall: Pos_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Record Half-Year bullet)"}
+  - {fact: "H1 FY27 PBT Rs 5,160 cr; EBITDA Rs 5,539 cr; revenue Rs 11,143 cr as stated in concall", base: "not labelled", period: "H1 FY27", source: "concall: Pos_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Record Half-Year bullet)"}
   - {fact: "FY25-26 revenue from operations Rs 17,843 cr; PAT Rs 5,816 cr; PBT Rs 7,767 cr", base: "not labelled", period: "FY25-26", source: "deck p.7"}
   - {fact: "Finance cost Rs 10 cr in each of Q1 and Q2 FY27; borrowings, net debt and balance sheet not in this pack", balance_sheet_date: "not in documents", source: "deck p.7; borrowings not in deck or concall files read"}
   - {fact: "Government of India holds 51.28% (Navratna CPSE)", source: "deck p.5"}
@@ -92,8 +102,4 @@ break_signals:
   - {signal: "Smelter and power programme adds depreciation and capex Rs 5,000 to 8,000 cr over FY27 to FY31; hedging none at present", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (smelter bullet; hedging bullet); Neg_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Long-Term Cost Inflation bullet)"}
 web_facts: []
 flags:
-  - {type: basis_mismatch, detail: "H1 FY27 revenue Rs 11,143 cr (concall Pos_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json, Record Half-Year bullet) equals total income (deck p.7: Q1 5,475 + Q2 5,667 = 11,142), not revenue from operations (deck p.7: Q1 5,302 + Q2 5,419 = 10,721) (d)"}
-  - {type: concall_conflict, detail: "Captive coal FY27: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json says 'Utkal coal mine ... 4.8 million tons this year, matching last year's 4.8 million tons', but another bullet in the same file says captive coal production reaches 4.8 mt 'versus about 4.0 million tons last year'. Deck p.6 gives FY25-26 coal production 4,000 kt"}
-  - {type: concall_conflict, detail: "Alumina price: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json expects realised prices of 'around $370 to $380 per tonne' (spot realisation bullet), while Neg_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json and Plan (alumina surplus bullet) say export prices are unlikely to move much above USD 350/t"}
-  - {type: capacity_mismatch, detail: "Refinery nameplate: deck p.5 'Refinery 2.1 mtpa' vs deck p.6 FY25-26 alumina hydrate production 2,300 kt and Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json 'current four-stream setup running at about 2.3 million tons'"}
-  - {type: capacity_mismatch, detail: "Smelter nameplate: deck p.5 'Smelter 0.46 mtpa' vs deck p.6 FY25-26 metal production 472 kt (d 472 / 460 = 103%)"}
+  - {type: concall_conflict, detail: "Alumina realisation: about USD 370-380/t (concall Plan, spot realisation bullet) vs export prices unlikely to move much above USD 350/t (concall Neg and Plan, surplus bullet)"}

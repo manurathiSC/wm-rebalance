@@ -1,0 +1,16 @@
+{
+  "ticker": "TITAGARH",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/TITAGARH/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.titagarh.in/storage/report/actual/earnings-on-call-transcript-q2-and-h1fy27.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23413863/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d41d7602-0274-43a7-939b-b410bcb34063.pdf",
+    "rec": "https://www.titagarh.in/storage/report/actual/audio-recording-for-earnings-call-q2-and-h1fy27_13.11.2026.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

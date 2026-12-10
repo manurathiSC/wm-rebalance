@@ -1,0 +1,109 @@
+{
+  "part": "combined",
+  "ticker": "BHEL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 2,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 2
+  },
+  "qs": 3.9,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "NNS capped at 3: CBI enforcement action (FIR against BHEL officials over missing silver at Gurugram solar cell plant) reported in news theme_details",
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions",
+    "Composite ceiling: worst dimension NNS=2 capped QS at 3.9 (uncapped would be 6.5)"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for BHEL"
+    ],
+    "rss": [
+      "no concall score found for BHEL"
+    ],
+    "bos": [
+      "Cross-broker thesis convergence on monetising a very large backlog (~INR 2.6tn; Joindre: Rs 2,575,710 mn as of 30-Sep-26; Nuvama: INR2.6tn) as the core upside driver",
+      "Execution-led margin recovery evidenced by Q2FY27 prints (revenue INR93,004 mn; EBITDA margin 11.0%; PAT ~INR8.1–8.2 bn) supporting operating leverage and higher profitability",
+      "Specific catalysts cited: sustained execution of large client-linked orders (including Adani-linked), revival in thermal capex to support inflows, and mix shift toward higher-margin Industry orders (Nuvama, PL)",
+      "Diversification catalysts named with identifiable initiatives: JV with Titagarh for Vande Bharat maintenance, KAVACH execution, CIL–BHEL coal gasification JV, alkaline/PEM electrolyser tie-ups, HVDC/defence, plus ~INR5bn HEEP-Haridwar capex (Joindre, PL)",
+      "Improving collections/working-capital and stronger milestone-based cash conversion flagged as reinforcing the earnings upcycle (Joindre, Nuvama)",
+      "Ratings lean positive with two Buys and 12M targets above CMP (Joindre TP 520 vs CMP 434; Nuvama TP 540 vs CMP 464), indicating upside conviction anchored to the execution/backlog thesis"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: dependence on revival/continuity of thermal project ordering; delays or minimal thermal ordering would impair revenue visibility and profitability (Nuvama risk factors; PL caution)",
+      "Working-capital/debtors risk explicitly highlighted — inability to reduce debtors or weaker collections would raise WC, pressure profitability and free cash flow (Nuvama, Joindre, PL monitorables)",
+      "Execution slippage risk on large projects could slow backlog-to-revenue conversion and reverse recent margin gains (Joindre risk factors; PL execution emphasis)",
+      "Order intake volatility evidenced by PL: Q2 order intake decreased ~81.8% YoY to ~INR40bn, underscoring sensitivity of near-term visibility to fresh inflows",
+      "Some sentiment divergence present (PL Reduce, TP INR426 vs CMP 464) on valuation/execution sustainability even as others are Buy, indicating non-trivial but manageable risk profile without governance or regulatory flags"
+    ],
+    "nps": [
+      "Significant orders from Adani Power: four projects, each with two 800 MW units; per-project value estimated at ₹50–70 billion, implying an aggregate ₹200–280 billion order win — a quantified, company-specific catalyst clearing the +0.2 margin filter (positive 0.9, negative 0.0)",
+      "Power Grid Corporation order: Notification of Award for two synchronous condensers (+300/−200 MVAR) at Kalyanpur, Gujarat, valued at ₹600–900 crore with full scope (design to commissioning) and 35-month execution; stock rose ~3.5% on announcement (duplicate articles deduped as one event)",
+      "Q2 FY27 outperformance: net profit up ~119–120% YoY to ~₹810–821 crore; revenue up ~24% to ~₹9,300–9,553 crore; EBITDA margin ~11% with broker upgrades/positive outlook — reinforces the positive trajectory (secondary to the large order win)",
+      "Tax demand of ₹2.07 billion (FY23) dropped by Adjudication Authority, removing a direct liability — a discrete, company-specific financial positive",
+      "Board-approved ₹500 crore capacity expansion for thermal/nuclear at HEEP-Haridwar and a 35-year maintenance JV with Titagarh Rail for Vande Bharat trainsets — concrete growth/operations positives supporting execution (secondary items)"
+    ],
+    "nns": [
+      "CBI filed an FIR naming two BHEL officials over disappearance of 31.65 kg of silver (~₹71 lakh) at the Gurugram solar cell plant, citing criminal conspiracy and misconduct under IPC/Prevention of Corruption Act — a formal enforcement action within the window",
+      "The CBI report highlights internal-control failures (no physical verification since 2019, missing records, contradictory statements), making it a company-specific governance concern",
+      "Additional negatives are present but less severe: KIE’s valuation/sustainability concerns; 85% YoY decline in fresh order inflows flagged in coverage; and a ₹65 crore equity infusion to keep the NBPPL JV as a going concern",
+      "Share-price volatility/profit-booking and sector competition commentary are market-level/industry-wide and not comparable in severity to the enforcement item"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 46,
+      "news": 0
+    },
+    "max_age_days": 46,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for BHEL"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BHEL/broker/Q2FY27/score_6390e5c1b8b904be614582c9_n3.json",
+      "anchor_date": "2026-10-16",
+      "age_days": 46,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "6390e5c1b8b904be614582c9",
+          "5c5b78044ec365029516c0e7",
+          "8cc8c936daa881de91dc3bb6"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BHEL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

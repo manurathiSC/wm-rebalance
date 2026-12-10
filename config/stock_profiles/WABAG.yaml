@@ -1,0 +1,76 @@
+ticker: WABAG
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/WABAG/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-05}   # deck p.1 letter dated 05 Nov 2026; pack header says 2026-11
+  - {path: "cycles/2026Q4/stocks/WABAG/concall/Q2FY27/OverallSummary_WABAG_Q2FY27_6afbcca1513529a3b50617c5.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-16}
+  - {path: "cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Pos_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-16}
+  - {path: "cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Neg_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-16}
+  - {path: "cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Plan_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-16}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "EPC (water treatment and desalination contracts) is 82% of H1 FY27 segment revenue and fits the label. O&M is 18% and is a recurring service stream. HAM and BOOT projects are a small owner-operator exposure with net borrowing Rs 1,081 mn (d)."
+template_fit_source: "deck p.25 (EPC Rs 15,381 mn, O&M Rs 3,301 mn of Rs 18,682 mn); deck p.18 (HAM net borrowing)"
+segments:
+  - {name: "EPC (engineering, procurement and construction; water and wastewater, desalination)", what_it_does: "design, procure, build and commission plants; municipal Rs 11,988 mn and industrial Rs 3,393 mn in H1 FY27; revenue up 22% YoY (H1 FY26 Rs 12,570 mn)", share: "82.3% of H1 FY27 segment revenue (d) 15,381 / 18,682", base: "H1 FY27 segment total Rs 18,682 mn", source: "deck p.25; deck p.28"}
+  - {name: "O&M (operations and maintenance of plants)", what_it_does: "recurring service; municipal Rs 2,734 mn and industrial Rs 567 mn; revenue up 13% YoY (H1 FY26 Rs 2,919 mn); O&M backlog Rs 6,510 cr (d) 65,098 mn", share: "17.7% of H1 FY27 segment revenue (d) 3,301 / 18,682", base: "H1 FY27 segment total Rs 18,682 mn", source: "deck p.25; deck p.27; deck p.30; concall: Pos_WABAG_Q2FY27 (O&M backlog Rs 6,500 cr)"}
+  - {name: "Subsidiaries (consolidated less standalone)", what_it_does: "subsidiaries are not named in the deck; H1 FY27 revenue Rs 2,999 mn (d) 18,870 - 15,871 and H1 FY27 PAT Rs 260 mn (d) 1,947 - 1,687 (both from the consolidated and standalone P&L)", share: "15.9% of H1 FY27 consolidated revenue (d) 2,999 / 18,870", base: "consolidated H1 FY27", source: "deck p.19; deck p.20"}
+  - {name: "International projects (Middle East, Europe, Africa, Nepal, Sri Lanka, Malaysia and others)", what_it_does: "international share of H1 FY27 revenue; order book Rs 89,498 mn outside India; Kuwait SWRO (272 MLD) and Vienna WTP (86 MLD) in the H1 order intake", share: "53.9% of H1 FY27 segment revenue (d) 10,070 / 18,682", base: "H1 FY27 segment total Rs 18,682 mn", source: "deck p.25; deck p.30; deck p.29; concall: Pos_WABAG_Q2FY27 (Middle East, Europe, Africa, Nepal)"}
+  - {name: "HAM projects (hybrid annuity, e.g. Namami Gange Kolkata)", what_it_does: "owner-operator exposure on HAM contracts; HAM net borrowing Rs 1,081 mn (d) 11,442 - 10,361", share: "not_in_document (no HAM revenue or profit figure)", base: "n/a", source: "deck p.6 (footnote); deck p.18; deck p.12 (Namami Gange HAM project)"}
+  - {name: "Desalination (product line within EPC; named in orders)", what_it_does: "largest order-book theme: Saudi Yanbu 300 MLD (Mega), Kuwait Doha 272 MLD SWRO (Mega, DBO), RIL Jamnagar 201 MLD SWRO plus 72 MLD remineralisation (Mega, EP), CMWSSB Perur 400 MLD (Mega)", share: "not_in_document (no split by product)", base: "n/a", source: "deck p.31; deck p.29; deck p.12; concall: Plan_WABAG_Q2FY27 (Yanbu)"}
+  - {name: "Biogas to CBG (compressed biogas) and waste-to-energy", what_it_does: "tie-up with Peak Sustainability Ventures for 100 CBG plants; Bio-gas upgradation BOT order from one Indian client, mobilisation started; waste-to-energy named as a sustainability target", share: "not_in_document", base: "n/a", source: "deck p.15; deck p.11"}
+  - {name: "Sunrise sectors: semiconductor, data centre, PV solar and green hydrogen water solutions", what_it_does: "dedicated team and vertical (concall); mega desalination order from the PV solar sector and an UPW, ETP and ZLD order for a solar cell plant (deck, not separately sized); modular projects, 12-15 month execution for smaller tickets", share: "not_in_document", base: "n/a", source: "deck p.15; concall: Plan_WABAG_Q2FY27 (sunrise sectors, 12-15 months)"}
+  - {name: "Blue Seed (start-up investment initiative)", what_it_does: "first investment committed to Nimble Vision (IoT water infrastructure); exploring further start-up investments", share: "not_in_document", base: "n/a", source: "deck p.15"}
+  - {name: "Digital and AI operations (pilots)", what_it_does: "AI operations and decision support at Koyambedu TTRO and Bahrain AMAS plant; AI NRW reduction pilot at GNN TTRO; no revenue or capex figure", share: "not_in_document", base: "n/a", source: "deck p.15; concall: Plan_WABAG_Q2FY27 (AI knowledge platforms)"}
+company_leads_with:
+  - {fact: "H1 FY27 order intake Rs 5,191 cr excluding framework orders (deck); the two Mega orders were RIL Jamnagar (201 MLD SWRO plus 72 MLD remineralisation) and MEWRE Kuwait (272 MLD SWRO, debut in Kuwait); 51% of intake outside India (d) 26,713 / 51,908", period: "H1 FY27", base: "not stated", source: "deck p.6; deck p.29; concall: OverallSummary_WABAG_Q2FY27 (intake above Rs 5,200 cr, rounded)"}
+  - {fact: "Order book Rs 20,207 cr, first time above Rs 20,000 cr; up about Rs 3,859 cr in H1 (d) 20,207 - 16,348 (opening per deck p.30)", period: "H1 FY27", base: "not stated", source: "deck p.5; deck p.30; concall: OverallSummary_WABAG_Q2FY27"}
+  - {fact: "H1 revenue Rs 18,870 mn, +20.3% (+Rs 3,185 mn); Q2 revenue Rs 10,002 mn, +19.9%", period: "H1 FY27 and Q2 FY27", base: consolidated, source: "deck p.6; deck p.19"}
+  - {fact: "H1 EBITDA Rs 2,608 mn, +20.7% (+Rs 447 mn); margin 13.8% (H1 FY26 13.8%, flat); this EBITDA includes a forex gain of Rs 570 mn (H1 FY26: Rs 176 mn)", period: "H1 FY27", base: consolidated, source: "deck p.19; deck p.6"}
+  - {fact: "H1 PAT Rs 1,947 mn, +29.3% (+Rs 441 mn); Q2 PAT Rs 1,046 mn, +23.3%; PAT margin 10.3%", period: "H1 FY27", base: consolidated, source: "deck p.19; deck p.6"}
+  - {fact: "O&M revenue Rs 3,301 mn, +13% (+Rs 382 mn (d)); O&M share of segment revenue 17.7% against a medium-term target of 20%", period: "H1 FY27", base: "segment (group)", source: "deck p.25; deck p.27; deck p.17; concall: Plan_WABAG_Q2FY27 (20% target)"}
+  - {fact: "Net cash excluding HAM Rs 11,442 mn (Rs 10,361 mn including HAM); net cash positive for the 15th consecutive quarter", period: "30 Sep 2026 (H1 FY27)", base: "not stated", source: "deck p.6; deck p.18; deck p.5"}
+kpis:
+  - {id: order_book_cr, name_in_document: "Closing backlog (Rs cr) (EPC and O&M)", unit: "Rs cr", disclosed: yes, where: "deck p.6; deck p.30; deck p.5", kind: own, latest: {value: 20207, period: "H1 FY27 (30 Sep 2026 assumed; page has no date)", base: "not stated", source: "deck p.30"}}
+  - {id: order_intake_h1_cr, name_in_document: "Order intake (Rs cr, excl framework)", unit: "Rs cr", disclosed: yes, where: "deck p.6; deck p.29", kind: own, latest: {value: 5191, period: "H1 FY27", base: "not stated", source: "deck p.29"}}
+  - {id: revenue_h1_mn, name_in_document: "Revenue from operations (Rs mn)", unit: "Rs mn", disclosed: yes, where: "deck p.6; deck p.19", kind: own, latest: {value: 18870, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: ebitda_margin_h1, name_in_document: "EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.6; deck p.19", kind: own, latest: {value: 13.8, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: ebitda_margin_q2, name_in_document: "EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 14.5, period: "Q2 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: pat_margin_h1, name_in_document: "PAT margin (%)", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 10.3, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: nwc_days, name_in_document: "NWC days", unit: "days", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 101, period: "H1 FY27", base: "not stated", source: "deck p.6"}}
+  - {id: roce, name_in_document: "RoCE (%)", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 20.5, period: "H1 FY27", base: "not stated", source: "deck p.6"}}
+  - {id: roe, name_in_document: "RoE (%)", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 16.3, period: "H1 FY27", base: "not stated", source: "deck p.6"}}
+  - {id: net_cash_excl_ham_mn, name_in_document: "Net cash excl HAM (Rs mn)", unit: "Rs mn", disclosed: yes, where: "deck p.6; deck p.18", kind: own, latest: {value: 11442, period: "H1 FY27", base: "not stated", source: "deck p.18"}}
+  - {id: international_share_h1, name_in_document: "Revenue by geography: International (%)", unit: "%", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 53.9, period: "H1 FY27", base: "segment total", source: "deck p.25 (d) 10,070 / 18,682"}}
+guidance:
+  - {item: "Revenue CAGR (3-5 years)", status: given, value: "15-20%", source: "deck p.17; concall: Plan_WABAG_Q2FY27 (reaffirmed); perimeter not stated"}
+  - {item: "EBITDA margin (medium term)", status: given, value: "13-15%", source: "deck p.17; concall: Plan_WABAG_Q2FY27; perimeter not stated"}
+  - {item: "RoCE and RoE (medium term)", status: given, value: "RoCE above 20%; RoE above 15%", source: "deck p.17; concall: Plan_WABAG_Q2FY27; perimeter not stated"}
+  - {item: "O&M share of revenue", status: given, value: "20% of total revenue (from 17.7% in H1 FY27)", source: "deck p.17; concall: Plan_WABAG_Q2FY27; perimeter: group"}
+  - {item: "Pre-tax operating cash flow, current fiscal year", status: given, value: "at least Rs 500-600 cr", source: "concall: Plan_WABAG_Q2FY27; perimeter: consolidated (as stated in concall)"}
+  - {item: "EP share of new orders", status: given, value: "20-30% of orders from EP projects", source: "concall: Plan_WABAG_Q2FY27; perimeter: order intake"}
+  - {item: "Net cash", status: given, value: "sustained net cash positive", source: "deck p.17; concall: Plan_WABAG_Q2FY27; perimeter not stated"}
+  - {item: "Al Haer sewage treatment plant (Middle East)", status: given, value: "commissioning Q4 FY27", source: "concall: Plan_WABAG_Q2FY27; perimeter: single project"}
+  - {item: "Nepal multilateral projects", status: given, value: "liquid stream commissioning by end of FY27; civil concreting about 70%", source: "concall: Plan_WABAG_Q2FY27; perimeter: Nepal projects"}
+  - {item: "Bangladesh project", status: given, value: "about six months delay, no margin impact, payments on time", source: "concall: Plan_WABAG_Q2FY27; perimeter: single project"}
+  - {item: "Indosol (India) projects", status: given, value: "remaining 100 acres to be secured in about a quarter; 1 GW project near commissioning", source: "concall: Plan_WABAG_Q2FY27; perimeter: Indosol projects"}
+  - {item: "Wriddhi 2.0 (next five-year strategy)", status: given, value: "to be unveiled at the investor meet in May 2027", source: "concall: Plan_WABAG_Q2FY27; perimeter: group"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market capitalisation Rs 12,854 cr at closing price Rs 2,061 (30 Sep 2026); (d) check 6,23,54,776 x 2,061 = Rs 12,851 cr, within rounding", share_count: "6,23,54,776 as on 30 Sep 2026; no fundraise shown in the pack", source: "deck p.23"}
+  - {fact: "Cash and bank balances (consolidated) Rs 12,172 mn; borrowings (consolidated) Rs 1,821 mn; net cash (d) 10,351 mn; deck states 10,361 mn incl. HAM", balance_sheet_date: "H1 FY27 (30 Sep 2026 assumed)", base: consolidated, source: "deck p.21; deck p.6"}
+  - {fact: "Net cash excl HAM Rs 11,442 mn; cash balance excl HAM and HAM net borrowing shown on the slide", balance_sheet_date: "H1 FY27 (30 Sep 2026 assumed)", base: "not stated", source: "deck p.18"}
+  - {fact: "Total equity (net worth) Rs 27,553 mn consolidated (FY26 Rs 25,737 mn); standalone Rs 22,582 mn (FY26 Rs 21,082 mn)", balance_sheet_date: "H1 FY27", base: "consolidated and standalone", source: "deck p.21"}
+  - {fact: "Trade receivables Rs 25,807 mn (FY26 Rs 25,236 mn); trade payables Rs 11,863 mn (FY26 Rs 12,622 mn)", balance_sheet_date: "H1 FY27", base: consolidated, source: "deck p.21"}
+  - {fact: "Order book Rs 20,207 cr, about 4x annual revenue per concall; O&M backlog Rs 6,510 cr (d) 65,098 mn", source: "deck p.30; deck p.17; concall: OverallSummary_WABAG_Q2FY27"}
+  - {fact: "Shareholding as on 30 Sep 2026: promoters 19.03%, strategic investor 8.00%, foreign institutions 18.75%, domestic institutions 5.87%, non-institutions 48.35%", source: "deck p.23"}
+  - {fact: "Operating cash flow H1 FY27 Rs 2,246 mn consolidated (FY26 Rs 2,067 mn); standalone Rs 1,912 mn", balance_sheet_date: "H1 FY27", base: "consolidated and standalone", source: "deck p.22"}
+  - {fact: "No broker target price, consensus or share count after any fundraise in the pack", source: "not in pack"}
+break_signals:
+  - {signal: "Middle East shipment delays from logistics and commodity volatility; if no improvement in 3-6 months, air freight or longer routes for critical equipment (cost up)", source: "concall: Neg_WABAG_Q2FY27 (Middle East logistics)"}
+  - {signal: "Middle East conversion slowing: governments deferring investment decisions, and water tenders shifting to PPP structures", source: "concall: Neg_WABAG_Q2FY27 (tender activity)"}
+  - {signal: "Trade receivables up Rs 571 mn and trade payables down Rs 759 mn since FY26 (d) (consolidated, H1 FY27 vs FY26)", source: "deck p.21"}
+  - {signal: "Forex gain inside EBITDA: H1 FY27 Rs 570 mn (21.9% of EBITDA (d) 570 / 2,608); ex-forex EBITDA Rs 2,038 mn, margin 10.8% vs 12.7% in H1 FY26 (d) 1,985 / 15,685", source: "deck p.19"}
+  - {signal: "Subsidiaries carry the lower margin: standalone H1 FY27 EBITDA margin 14.3% vs consolidated 13.8%; implied subsidiary EBITDA Rs 339 mn on Rs 2,999 mn revenue, about 11.3% (d) 2,608 - 2,269 = 339; 339 / 2,999", source: "deck p.19; deck p.20"}
+web_facts: []
+flags: []

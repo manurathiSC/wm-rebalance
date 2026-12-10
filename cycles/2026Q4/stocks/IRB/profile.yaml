@@ -1,0 +1,58 @@
+ticker: IRB
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/IRB/concall/Q2FY27/OverallSummary_IRB_Q2FY27_6af75279513529a3b579cfea.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/IRB/concall/Q2FY27/Pos_IRB_Q2FY27_6af75279513529a3b579cfea.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/IRB/concall/Q2FY27/Neg_IRB_Q2FY27_6af75279513529a3b579cfea.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/IRB/concall/Q2FY27/Plan_IRB_Q2FY27_6af75279513529a3b579cfea.json", kind: concall_summary, period: "Q2 FY27 (plans)", doc_date: 2026-11-13}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "Toll assets held through InvITs fit contracted_cash_flow (tolls are listed under that label). The O&M operator business and the two HAM projects still on balance sheet are contractor-type activities, with no revenue split given in the pack. holding_company is set because value sits in InvIT stakes (Private InvIT 51%; Public InvIT stake % not stated)."
+template_fit_source: "concall: Pos file (51% stake; asset transfer); concall: Plan file (HAM projects, O&M)"
+holding_company: true
+segments:
+  - {name: "Private InvIT (IRB holds 51%)", what_it_does: "toll road assets held in the Private InvIT; distributions to IRB", share: "not_in_document (no revenue figure in pack)", base: "n/a", source: "concall: Pos file (51% stake; Q2 distribution)"}
+  - {name: "Public InvIT (IRB stake % not stated)", what_it_does: "receives transferred highway assets (two operational assets, EV Rs 4,605 cr) and makes distributions", share: "not_in_document (IRB stake not stated)", base: "n/a", source: "concall: Pos file; concall: Overall file"}
+  - {name: "O&M operations (operation and maintenance for InvIT and third-party roads)", what_it_does: "O&M operator; O&M order book expanded by the asset transfer; 20% O&M margin guided", share: "not_in_document", base: "n/a", source: "concall: Pos file; concall: Plan file"}
+  - {name: "HAM projects on balance sheet (two remaining)", what_it_does: "two hybrid-annuity projects nearing completion in about six months, then eligible for transfer to the Public InvIT", share: "not_in_document", base: "n/a", source: "concall: Plan file"}
+  - {name: "BOT toll projects (new bids)", what_it_does: "new BOT bids approached selectively; easy opportunities said to be exhausted", share: "not_in_document (no new bids won in the quarter per pack)", base: "n/a", source: "concall: Neg file; concall: Plan file"}
+  - {name: "TOT bids (sector; IRB participation not stated)", what_it_does: "three TOT bids awarded; next tranche expected soon, likely done before Mar 2027", share: "not_in_document (IRB share not stated)", base: "n/a", source: "concall: Pos file; concall: Plan file"}
+company_leads_with:
+  - {fact: "Asset transfer from Private InvIT to Public InvIT: two operational highway assets at enterprise value Rs 4,605 cr; Rs 2,000 cr equity raised; about Rs 2,744 cr equity consideration to the Private InvIT", period: "Q2 FY27 (transaction)", base: "not stated", source: "concall: Overall file; concall: Pos file (asset monetisation)"}
+  - {fact: "Private InvIT Q2 FY27 distribution about Rs 231 cr; IRB's 51% share about Rs 118 cr (d 231 x 0.51 = 117.8) vs Rs 26 cr a year earlier (about 4.5x)", period: "Q2 FY27 vs Q2 FY26", base: "Private InvIT (IRB 51%)", source: "concall: Pos file"}
+  - {fact: "Toll revenue across Private and Public InvITs up about 24% YoY; average daily toll collections of Private InvIT Rs 13.1 cr vs Rs 9.2 cr", period: "Q2 FY27 vs Q2 FY26", base: "InvIT toll revenue", source: "concall: Overall file; concall: Pos file"}
+  - {fact: "Public InvIT distribution expected to IRB about Rs 43 cr vs Rs 32 cr (about +35%)", period: "Q2 FY27 vs Q2 FY26", base: "Public InvIT (IRB stake not stated)", source: "concall: Pos file"}
+  - {fact: "EBITDA up 13% YoY to Rs 1,102 cr; finance costs down 14% to Rs 388 cr; PBT up 48% and PAT up 85% (PAT value not stated)", period: "Q2 FY27 vs Q2 FY26", base: "perimeter not stated in the concall summary", source: "concall: Pos file"}
+  - {fact: "Target: asset base from about Rs 94,000 cr to Rs 1,40,000 cr by 2030; net debt-free by FY30", period: "to 2030 / FY30", base: "asset base (InvIT and BOT)", source: "concall: Overall file; concall: Plan file"}
+  - {fact: "Three pending TOT bids awarded; process restarted after NHAI backstop mechanism for the MLFF framework", period: "since Q2 FY27", base: "sector", source: "concall: Pos file; concall: Plan file"}
+memory_draft_check: []
+kpis:
+  - {id: toll_revenue_growth, name_in_document: "Toll revenue, Private and Public InvITs", unit: "% YoY", disclosed: yes, where: "concall only", kind: own, latest: {value: 24, period: "Q2 FY27", base: "Private and Public InvITs", source: "concall: Overall file"}}
+  - {id: private_invit_adtc, name_in_document: "Average daily toll collections, Private InvIT", unit: "INR cr per day", disclosed: yes, where: "concall only", kind: own, latest: {value: 13.1, period: "Q2 FY27", base: "Private InvIT", source: "concall: Pos file"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "INR cr", disclosed: yes, where: "concall only", kind: own, latest: {value: 1102, period: "Q2 FY27", base: "perimeter not stated", source: "concall: Pos file"}}
+  - {id: finance_cost, name_in_document: "Finance costs", unit: "INR cr", disclosed: yes, where: "concall only", kind: own, latest: {value: 388, period: "Q2 FY27", base: "perimeter not stated", source: "concall: Pos file"}}
+  - {id: depreciation, name_in_document: "Depreciation", unit: "INR cr", disclosed: yes, where: "concall only (Neg file)", kind: own, latest: {value: 329, period: "Q2 FY27", base: "perimeter not stated", source: "concall: Neg file"}}
+  - {id: asset_base, name_in_document: "Asset base", unit: "INR cr", disclosed: yes, where: "concall only", kind: own, latest: {value: 94000, period: "as at Q2 FY27 (approx.)", base: "not stated", source: "concall: Pos file"}}
+guidance:
+  - {item: "Asset base by 2030", status: given, value: "Rs 1,40,000 cr (from about Rs 94,000 cr); about 49% growth (d 140 / 94)", perimeter: "asset base; perimeter not stated", source: "concall: Overall file; concall: Plan file"}
+  - {item: "Net debt-free", status: given, value: "by FY30", perimeter: "not stated", source: "concall: Overall file; concall: Plan file"}
+  - {item: "O&M margin", status: given, value: "20%", perimeter: "O&M business", source: "concall: Plan file; concall: Pos file"}
+  - {item: "ROE and cash ROE target", status: given, value: "ROE 8-14% by FY32; cash ROE 8-14% (horizon differs between files)", perimeter: "not stated", source: "concall: Pos file; concall: Plan file"}
+  - {item: "Project revenue growth", status: given, value: "10-12% CAGR", perimeter: "project revenues; perimeter not stated", source: "concall: Plan file"}
+  - {item: "New opportunities from capital recycling", status: given, value: "about Rs 8,000 cr", perimeter: "not stated", source: "concall: Overall file; concall: Plan file"}
+  - {item: "Interest cost", status: given, value: "to keep declining quarter on quarter (qualitative)", perimeter: "not stated", source: "concall: Plan file"}
+  - {item: "Full-year FY27 EBITDA or PAT", status: not_in_this_document, value: null, perimeter: "n/a", source: "concall summaries read; no figure found"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Private InvIT Q2 FY27 distribution about Rs 231 cr; IRB 51% share about Rs 118 cr (d)", period: "Q2 FY27", base: "Private InvIT", source: "concall: Pos file"}
+  - {fact: "Public InvIT distribution to IRB about Rs 43 cr (Q2 FY27, expected) vs Rs 32 cr", period: "Q2 FY27", base: "Public InvIT (stake % not stated)", source: "concall: Pos file; concall: Overall file"}
+  - {fact: "Asset monetisation transaction: EV Rs 4,605 cr; Rs 2,000 cr equity raised; Rs 2,744 cr equity consideration to Private InvIT", period: "Q2 FY27", base: "not stated", source: "concall: Pos file; concall: Overall file"}
+  - {fact: "Asset base about Rs 94,000 cr, average concession life about 20 years", period: "as at Q2 FY27 (approx.)", base: "not stated", source: "concall: Pos file"}
+break_signals:
+  - {signal: "Depreciation up 26% YoY to Rs 329 cr from Rs 262 cr", source: "concall: Neg file"}
+  - {signal: "Easy BOT toll opportunities largely exhausted; future bids more complex and selective", source: "concall: Neg file; concall: Plan file"}
+  - {signal: "Part of the PAT rise (+85%) comes from lower interest after asset transfers, repayments and refinancing, not only operating growth", source: "concall: Pos file (profitability bullet)"}
+  - {signal: "Growth depends on asset monetisation and InvIT transfers rather than new BOT wins; two HAM projects must complete before transfer", source: "concall: Plan file"}
+web_facts: []
+flags: []

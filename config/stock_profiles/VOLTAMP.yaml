@@ -1,0 +1,53 @@
+ticker: VOLTAMP
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/VOLTAMP/broker/Q2FY27/Main_VOLTAMP_Q2FY27_d37ec367f6834e1462471c30.json", kind: broker, period: "Q2 FY27 (quarter to 30 Sep 2026); FY23 to FY28E financial tables", doc_date: 2026-11-20}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Transformer manufacturing for utilities, renewables, industrial and data-centre buyers fits equipment_upcycle. The broker attributes the margin squeeze to raw-material and energy cost pass-through and new competitors, which behaves like commodity_converter. No deck or concall in the pack, so the segment split is not available."
+template_fit_source: "broker p.1 (summary, demand and margin commentary)"
+segments:
+  - {name: "Transformers (single reported business)", what_it_does: "Power and distribution transformers sold to renewables, industrial, data-centre, real-estate, hospital, hotel and utility buyers; broker says private customers prefer it for timely delivery", share: "not_in_document (broker gives no product or segment split); consolidated net sales Rs 6,842 mn in Q2 FY27", base: "consolidated, Q2 FY27", source: "broker p.1 (demand commentary), p.2 (net sales)"}
+  - {name: "Jarod plant (new capacity, within transformers)", what_it_does: "Capacity addition expected to come on stream from Q3 FY27; broker expects it to add 6,000 MVA a year", share: "6,000 MVA a year = about 32% of Q2 FY27 volume annualised (d) 6,000 / (4,733 x 4)", base: "annualised Q2 FY27 sales volume of 4,733 MVA", source: "broker p.1 (Jarod plant, sales volume)"}
+  - {name: "Treasury and other income (not an operating business, within reported PBT)", what_it_does: "Other income on the investment book, which sits outside the operating business", share: "Rs 79 mn in Q2 FY27 (about 7% of PBT, d 79 / 1,095); Rs 416 mn in Q1 FY27", base: "consolidated, quarterly", source: "broker p.2 (other income, PBT); broker p.3 (investments)"}
+company_leads_with:
+  - {fact: "Net sales up 41.8% YoY to Rs 6,842 mn in Q2 FY27 (Rs 4,826 mn a year earlier); sales volume up 28% to 4,733 MVA, so revenue per MVA rose about 11% (d) implied Q2 FY26 volume 4,733 / 1.28 = 3,698 MVA", period: "Q2 FY27", base: "consolidated", source: "broker p.2 (quarterly snapshot); broker p.1 (volume)"}
+  - {fact: "Gross margin down 540 bps YoY to 23.9%; EBITDA margin down to 15.5% from 19.4% (-393 bps)", period: "Q2 FY27 vs Q2 FY26", base: "consolidated", source: "broker p.1 (gross margin); broker p.2 (EBITDA margin)"}
+  - {fact: "Other income Rs 79 mn in Q2 FY27 vs Rs 416 mn in Q1 FY27 (-81% QoQ) and Rs 148 mn in Q2 FY26 (-46% YoY); PAT growth of 7.9% is EBITDA-led (EBITDA +13.1%)", period: "Q2 FY27", base: "consolidated", source: "broker p.2 (other income, PAT, EBITDA)"}
+  - {fact: "EBITDA per MVA down 11% YoY on competition, energy costs and inflation", period: "Q2 FY27", base: "consolidated, per MVA", source: "broker p.1 (demand update)"}
+  - {fact: "Adjusted PAT Rs 851 mn, +7.9% YoY and -6.7% QoQ", period: "Q2 FY27", base: "consolidated", source: "broker p.2 (quarterly snapshot)"}
+  - {fact: "Jarod plant expected to come on stream from Q3 FY27, adding 6,000 MVA a year (broker's expectation, no company statement in pack)", period: "from Q3 FY27", base: "capacity", source: "broker p.1 (demand update)"}
+memory_draft_check: []
+kpis:
+  - {id: net_sales, name_in_document: "Net sales (quarterly)", unit: "INR mn", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 6842, period: "Q2 FY27", base: "consolidated", source: "broker p.2"}}
+  - {id: sales_volume, name_in_document: "Sales volume", unit: "MVA", disclosed: yes, where: "broker p.1", kind: own, latest: {value: 4733, period: "Q2 FY27", base: "company", source: "broker p.1"}}
+  - {id: ebitda_q, name_in_document: "EBITDA (quarterly)", unit: "INR mn", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 1058, period: "Q2 FY27", base: "consolidated", source: "broker p.2"}}
+  - {id: ebitda_margin_q, name_in_document: "EBITDA margin (quarterly)", unit: "%", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 15.5, period: "Q2 FY27", base: "consolidated", source: "broker p.2"}}
+  - {id: gross_margin_q, name_in_document: "Gross margin (quarterly)", unit: "%", disclosed: yes, where: "broker p.1", kind: own, latest: {value: 23.9, period: "Q2 FY27", base: "consolidated, 1 less raw material cost to sales", source: "broker p.1"}}
+  - {id: adj_pat_q, name_in_document: "Adjusted PAT (quarterly)", unit: "INR mn", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 851, period: "Q2 FY27", base: "consolidated", source: "broker p.2"}}
+  - {id: dividend_per_share, name_in_document: "Dividend per share", unit: "INR", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 100, period: "FY26 (March year-end)", base: "company; source line on table reads Company, IDBI Capital", source: "broker p.3"}}
+  - {id: receivable_days, name_in_document: "Receivable days", unit: "days", disclosed: yes, where: "broker p.4", kind: own, latest: {value: 46, period: "FY26 (March year-end)", base: "on net sales", source: "broker p.4"}}
+  - {id: inventory_days, name_in_document: "Inventory days", unit: "days", disclosed: yes, where: "broker p.4", kind: own, latest: {value: 66, period: "FY26 (March year-end)", base: "on net sales", source: "broker p.4"}}
+  - {id: roe, name_in_document: "RoE", unit: "%", disclosed: yes, where: "broker p.1, p.4", kind: own, latest: {value: 18.1, period: "FY26 (March year-end)", base: "consolidated", source: "broker p.1"}}
+guidance:
+  - {item: "Company guidance (volume, margin, capex, Jarod timing)", status: not_in_this_document, value: null, perimeter: "not stated; no deck and no concall in the pack", source: "broker p.1 (summary only)"}
+  - {item: "Jarod plant start", status: not_in_this_document, value: "Broker expects it to come on stream from Q3 FY27, adding 6,000 MVA a year", perimeter: "broker expectation, not company guidance", source: "broker p.1"}
+  - {item: "Broker forecasts (not company guidance)", status: not_in_this_document, value: "FY27E net sales Rs 25,866 mn, EBITDA Rs 3,880 mn (15.0%); FY28E net sales Rs 29,022 mn, EBITDA Rs 4,353 mn (15.0%)", perimeter: "consolidated, IDBI Capital estimates", source: "broker p.3"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Broker target price Rs 10,501 (IDBI Capital, dated 20 Nov 2026); previous target price not given in the pack", source: "broker p.1 (dated 20 Nov 2026)"}
+  - {fact: "Market price Rs 9,644 (CMP at the report); market cap Rs 97,572 mn; shares outstanding 10 mn (broker key stock data); (d) 97,572 / 9,644 = 10.1 mn shares", share_count: "about 10.1 mn shares; no share issue in the pack", source: "broker p.1"}
+  - {fact: "Balance sheet FY26: total debt nil; cash and bank Rs 1,015 mn; investments Rs 9,675 mn; other current assets Rs 460 mn; shareholders' funds Rs 17,918 mn", balance_sheet_date: "31 Mar 2026 (FY26 actual)", base: "consolidated", source: "broker p.3"}
+  - {fact: "Investments Rs 9,675 mn in FY26 equal the FY27E and FY28E values; the FY26 figure ties to total assets (d) 2,254 + 9,675 + 158 + 8,093 = 20,180", balance_sheet_date: "31 Mar 2026", base: "consolidated", source: "broker p.3"}
+  - {fact: "Capex: FY26 Rs 1,249 mn (actual); broker estimates FY27E Rs 550 mn and FY28E Rs 800 mn; split by project not in the pack, so Jarod capex is not separated", source: "broker p.4 (cash flow)"}
+  - {fact: "Jarod plant (own capacity project): 6,000 MVA a year from Q3 FY27; capex amount not in the pack", source: "broker p.1"}
+break_signals:
+  - {signal: "Gross margin 23.9% in Q2 FY27, down 540 bps YoY; the broker expects margins to moderate further over FY27 and FY28 as competitors add capacity", source: "broker p.1"}
+  - {signal: "EBITDA per MVA down 11% YoY while volume rose 28%", source: "broker p.1"}
+  - {signal: "Other income fell to Rs 79 mn in Q2 from Rs 416 mn in Q1 FY27; any further fall makes PAT depend on operating margin", source: "broker p.2"}
+  - {signal: "Receivable days 46 in FY26 (from 55 in FY25); broker forecasts 60 in FY27E, a 14-day build (d) 60 - 46; working capital is a stated risk", source: "broker p.4"}
+  - {signal: "Inventory days 66 in FY26 vs 45 in FY25", source: "broker p.4"}
+  - {signal: "FY26 operating cash flow Rs 4,700 mn includes Rs 2,697 mn of 'other operating activities' that the pack does not explain", source: "broker p.4"}
+web_facts: []
+flags: []

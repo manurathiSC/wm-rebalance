@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "FINCABLES",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Electrical & communication cables (industrial manufacturing)",
+  "mgs": 8,
+  "rss": 4,
+  "bos": 8,
+  "brs": 6,
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.3,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 4
+  },
+  "qs": 6.3,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Delivered a step-up in performance: revenue ₹2,013 cr (+44% YoY), PBT ₹277 cr (+62% YoY), PAT ₹221 cr (+59% YoY); margins improved to 13.4% PBT and 10.7% PAT",
+      "Core electrical cables grew 47% to ₹1,767 cr on volume-led demand (auto, battery, flexible wire, solar, agri) with cost pass-through — evidence of healthy underlying demand",
+      "Executed backward integration and capacity ramp: preform production has commenced and draw tower expansion accelerated directly to 8 mn f-km with readiness by end-Q2/September",
+      "Export engine inflecting: ~₹50 cr exports in Q1 nearly matched prior full-year exports; shipped fiber and cables to US/Europe including data center/non-standard designs with a dedicated export team",
+      "Communication cables up 62% to ₹176 cr with strong AI/data-center demand; management guides to sustained double-digit margins in cables and ~10.5% sustainable domestic electrical cable margins"
+    ],
+    "rss": [
+      "Copper rod plant was shut due to LPG availability restrictions, causing revenue to collapse to ₹8 cr from ₹403 cr YoY — a crystallized, material operational hit bounded to the rod segment",
+      "FMEG output was constrained by commercial LPG shortages and PVC availability/pricing during peak season, implying lost sales opportunity and execution risk in that segment",
+      "Critical fiber inputs (germanium tetrachloride, preforms) remain restricted with long lead times; the company consumed all available preforms in the quarter and is relying on external sourcing while the new preform plant stabilizes",
+      "Suppliers have terminated some contracts midterm and repriced, highlighting procurement disruption; management is on daily monitoring and ad hoc procurement, indicating ongoing supply risk",
+      "Raw material volatility (elevated copper, helium, preform-related inputs) makes margin outlook uncertain; communication cable margins ~30% flagged as unsustainable and expected to normalize"
+    ],
+    "bos": [
+      "Named, dated catalyst: OFC draw-capacity ramp to 8mn km by Q2FY27 as a concrete milestone supporting growth",
+      "Commissioning and stabilization of an in-house preform plant to secure captive fibre feed is central to the upside thesis",
+      "Demand-side catalyst tied to data-centre/AI and export-led fibre demand explicitly highlighted",
+      "Premium/E-Beam product ramp and sustained copper-cost pass-through cited as levers for margin expansion (management guidance 11–12%)",
+      "Recent performance momentum supports the thesis (Revenue +44% YoY, EBITDA +90% YoY, margin 12.3%)",
+      "Accumulate rating with +17% upside and a SOTP framework (core business plus Finolex Industries stake) underscores a structured upside case"
+    ],
+    "brs": [
+      "Core thesis explicitly contingent on timely preform stabilization and OFC capacity ramp; any delay would materially weaken margin recovery and earnings trajectory",
+      "Execution/stabilisation risks around the new preform plant and draw-capacity timelines identified as critical to capturing fibre demand",
+      "Valuation sensitivity to fibre ASPs and capacity realization flagged; SOTP target would compress if fibre pricing or ramp falters",
+      "Operational and macro exposures: copper/fibre input-price volatility and example of LPG-led disruption risking temporary plant shutdowns",
+      "Working-capital and capex-utilisation risks could impair FCF and leverage if inventory/receivables don't normalize post-ramp",
+      "Rating is Accumulate (not Buy), indicating measured conviction given these execution and valuation risks"
+    ],
+    "nps": [
+      "Q1 FY27 results were company-specific and strong: revenue ₹2,013 crore (+44% YoY), EBITDA ₹244 crore (+79% YoY) with 12.1% margin, and PAT ₹249 crore (+53% YoY)",
+      "Market reaction underscores materiality: share price jumped ~30% in two days, hitting a 52-week high of ₹1,375 and rebounding ~96% from its 52-week low",
+      "Additional company-specific positive: management outlook targets sustained double-digit growth in core electrical cables by FY27 and FMEG revenue rising from ₹2.7 bn (FY26) to ₹4 bn (FY27), with shares up 4.1% on the update",
+      "Sector-outlook articles were positive but largely generic; the score is anchored by the concrete earnings beat and guidance"
+    ],
+    "nns": [
+      "China extended anti-dumping duties on Indian single-mode optical fibre for five years from Aug 13; Finolex Cables is named with a 30.6% duty rate on its exports to China",
+      "This is a formal trade action with multi-year impact, making it a severe, company-specific negative for the optical fibre export line",
+      "The issue appears bounded to a specific product/geography (single-mode fibre exports to China) rather than the core domestic electrical wires business, aligning with a 3–4 severity band",
+      "Other items noting operational headwinds (copper/LPG/PNG constraints) were mixed in sentiment and did not drive the NNS per the margin filter"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": 17,
+      "news": 0
+    },
+    "max_age_days": 20,
+    "concall_minus_broker_days": -3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/FINCABLES/concall/Q1FY27/score_6a8525958509acd766ab52cc.json",
+      "anchor_date": "2026-08-18T15:12:55.000Z",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8525958509acd766ab52cc",
+        "run_name": "FINCABLES_Q1FY27_6a8525958509acd766ab52cc"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/FINCABLES/broker/Q1FY27/score_2f9b02b34f20fb7887c50890_n1.json",
+      "anchor_date": "2026-08-21",
+      "age_days": 17,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "2f9b02b34f20fb7887c50890"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/FINCABLES/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

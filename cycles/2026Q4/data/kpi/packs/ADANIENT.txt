@@ -1,0 +1,108 @@
+# KPI EXTRACTION FORM: ADANIENT
+ticker: ADANIENT
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/ADANIENT.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/OverallSummary_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Neg_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | ebitda_consolidated | EBITDA (record half-year) | INR cr | own | concall: Pos and Overall summary | H1 FY27 (up 56% YoY) | consolidated
+K02 | total_income | Total income | INR cr | own | concall: Pos | H1 FY27 (up 62% YoY) | consolidated
+K03 | pbt_continuing | Profit before tax (continuing) | INR cr | own | concall: Pos | H1 FY27 (up 45% YoY) | consolidated, continuing operations
+K04 | airport_ebitda | Adani Airport Holdings EBITDA (record first half) | INR cr | own | concall: Overall and Pos | H1 FY27 (record) | Adani Airport Holdings
+K05 | airport_traffic | Passenger traffic | mn passengers | own | concall: Pos | Q2 FY27 | airport platform
+K06 | dc_operational_mw | Data-centre operational capacity | MW | own | concall: Pos and Plan | as of Nov 2026 (Plan says about 95 MW) | data centre platform
+K07 | dc_contracted_gw | Cumulative contracted data-centre capacity | GW | own | concall: Pos | as of Nov 2026 (above 1.2 GW after a new 240 MW contract) | data centre platform
+K08 | copper_volume | Copper sales volume | KT | own | concall: Pos | period not stated in summary (Q2 or H1) | copper business
+K09 | copper_utilisation | Copper plant utilisation | % | own | concall: Pos and Plan | Q2 FY27 | copper plant
+K10 | solar_module_capacity | Solar module capacity | GW | own | concall: Pos | Nov 2026 (expansion completed) | Adani Solar
+K11 | domestic_module_sales_growth | Domestic module sales growth YoY | % | own | concall: Pos | Q2 FY27 or H1 (not stated) | Adani Solar
+K12 | wind_turbine_sales_growth | Wind turbine sales growth YoY | % | own | concall: Pos | Q2 FY27 or H1 (not stated) | wind business
+K13 | digital_share_non_aero | Digital share of airport non-aero transactions | % | own | concall: Overall and Pos | Nov 2026 (nearly 25 per cent) | airport non-aero
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | dc_capacity_mw | DC capacity | as printed | PPT, concall | Q2 FY27 | ai_dc/dc_platforms: MW operational / under construction / planned; additions vs the stated plan
+S02 | dc_contracted_mw | Contracted / pre-leased capacity | as printed | PPT, concall, news | Q2 FY27 | ai_dc/dc_platforms: MW contracted or leased; named hyperscaler or enterprise customers
+S03 | dc_revenue_ebitda | DC revenue / EBITDA | as printed | PPT | Q2 FY27 | ai_dc/dc_platforms: DC segment revenue and EBITDA where disclosed; rent per MW
+S04 | dc_capex_funding | Capex and funding | as printed | PPT, concall | Q2 FY27 | ai_dc/dc_platforms: capex per MW; funding (equity, JV, debt)
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_data_centre_operational_capacity | Data-centre operational capacity | given | concall: Overall; Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G02 | guidance_data_centre_capex_funding | Data-centre capex funding | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G03 | guidance_navi_mumbai_airport_traffic | Navi Mumbai airport traffic | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G04 | guidance_airport_city_side_development | Airport city-side development | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G05 | guidance_airport_terminals | Airport terminals | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G06 | guidance_solar_cell_capacity | Solar cell capacity | given | concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G07 | guidance_ingot_wafer_capacity | Ingot-wafer capacity | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G08 | guidance_anil_module_volumes | ANIL module volumes | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G09 | guidance_copper_utilisation | Copper utilisation | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G10 | guidance_mining_services_volumes | Mining services volumes | given | concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G11 | guidance_capex_run_rate | Capex run rate | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G12 | guidance_mundra_pvc_commissioning | Mundra PVC commissioning | given | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+G13 | guidance_toll_income | Toll income | none_stated_by_company | concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: ADANIENT
+ticker: ADANIENT
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: concall only
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/OverallSummary_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.txt | concall_summary | Q2FY27 | 2026-11-03
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | concall_summary | Q2FY27 | 2026-11-03
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Neg_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | concall_summary | Q2FY27 | 2026-11-03
+- cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json | concall_summary | Q2FY27 | 2026-11-03
+MISSING: deck and broker report for Q2FY27
+
+===== FILE: cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/OverallSummary_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.txt (concall_summary) =====
+Management framed the half as one of strong operational momentum and validation of its long-term build-out strategy, highlighted by a credit rating upgrade to AA/stable and record half-year EBITDA of INR 11,958 crores. The company said performance reflected improving asset maturity, the ramp-up of newly commissioned solar module capacity, and solid contributions from airports, data centers, renewables and resources. Airports were a major bright spot, with Adani Airport Holdings delivering record first-half EBITDA of INR 3,275 crores despite elevated fuel prices and airspace disturbances, while passenger traffic, revenue and EBITDA rose sharply in the quarter and Navi Mumbai began international operations. Management also pointed to growing non-aero monetization, with nearly 25% of transactions digital. At the same time, it stressed that airport expansion will stay capital intensive through 2029-30, with large projects underway across several cities. In data centers, the company reiterated 120 to 150 MW by FY27 and close to 500 MW thereafter, saying economics remain broadly stable despite capex inflation. Solar, wind and mining businesses were described as fully booked or supported by strong profitability, and management expects continued execution on capacity additions.
+
+===== FILE: cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (concall_summary) =====
+- Credit Upgrade and Earnings Milestone: Adani Enterprises received a credit rating upgrade to AA/stable, the highest long-term rating in its history, which management linked to disciplined capital allocation and fiscal prudence. The company also reported an all-time high half-year EBITDA of INR 11,958 crores, reinforcing that the business is increasingly realizing value from investments made over recent years as it moves from build-out toward value realization. The results suggest stronger financial credibility and improving profitability momentum across the platform.
+- Broad-Based Portfolio Growth and Asset Maturity: The company delivered sharp year-over-year growth in consolidated performance, with total income rising 62% to INR 71,569 crores, EBITDA increasing 56% to INR 11,958 crores, and continuing profit before tax growing 45% to INR 3,297 crores. Management attributed this to higher asset maturity, stronger operating fundamentals, and ramp-up of newly commissioned capacities across the portfolio. The performance indicates that multiple businesses are scaling successfully and contributing more meaningfully to earnings.
+- Airport Platform Expansion and Monetization: The airport business showed strong operational and financial momentum, with H1 EBITDA reaching a record INR 3,275 crores and Q2 traffic reaching 21.3 million passengers. Revenue and EBITDA rose sharply as aero and non-aero streams both expanded, supported by network additions, new routes, and new airlines. Navi Mumbai International Airport began commercial international operations and is already building a meaningful route pipeline, while management expects continued ramp-up toward full capacity over the next few years, supporting further growth in the aviation platform.
+- Data Center Scale-Up with Execution Readiness: The data center platform is positioned for substantial expansion, with a new 240 MW hyperscale contract lifting cumulative contracted capacity above 1.2 GW and current operational capacity already at 94.6 MW. Management expects the business to scale to 120-150 MW by exit FY27 and then toward nearly 500 MW over the following 12 to 18 months, at which point customer billing is expected to begin on a much larger base. Confidence in execution is supported by the fact that most required land has already been secured or is near completion, and a large portion of capacity is already tied up through implementation stages.
+- Solar and Wind Manufacturing Capacity Buildout: The new energy manufacturing platform continues to strengthen, with Adani Solar completing its module expansion to 10 GW and remaining on track to add 6 GW of solar cell capacity by year-end. Domestic module sales rose 35% year over year, showing strong local demand absorption, while wind turbine sales increased 25% year over year, confirming improving momentum in the wind business. Management also noted that the solar and wind order books are fully booked, providing strong visibility for near-term utilization and growth.
+- Copper Ramp-Up and Supply Chain Resilience: The copper business showed clear operational improvement, with sales volume rising to 80.6 KT, utilization increasing to 64%, and revenue and EBITDA both improving materially. Management expects utilization to rise further to 80% to 85% by year-end, which should lift volumes and profitability. Importantly, raw material procurement has remained uninterrupted because long-term contracts cover a substantial portion of requirements, giving the business resilience against market tightness and supporting continued ramp-up.
+- Roads and Mining Contribution Strengthening: The roads portfolio is increasingly showing up in reported results through both annuity and toll income, indicating the business is moving into a more mature earnings phase. EBITDA improved sequentially in the first half, and traffic-driven toll income is expected to strengthen further as newer assets such as Ganga Expressway ramp up. In mining services, volumes are expected to improve over the remaining quarters, with full-year volumes guided to be at least 10% to 15% above last year, pointing to a favorable second-half outlook.
+- Airport Non-Aero and Ancillary Revenue Growth: Non-aeronautical revenue is benefiting from a stronger commercial strategy that combines digital engagement, premium retail, lounge expansion, and the early contribution from Navi Mumbai and ground handling. Digital penetration has risen to nearly 25% of non-aero transactions, helping improve average spend per passenger and overall monetization. The addition of newer recurring revenue streams should continue to support growth as the airport platform matures.
+- Long-Duration Project Pipeline Across Infrastructure and Industry: The company has a substantial pipeline of projects under active development, including airport city-side assets, Phase 2 of Navi Mumbai airport, and large-scale data center and manufacturing projects. Construction planning is already underway for several initiatives, with design work, contractor onboarding, and land readiness in place for key developments. This strong pipeline supports visibility for multi-year growth as projects move from planning to commissioning and eventual monetization.
+- Large-Scale PVC Project Progress: The Mundra PVC project is a major long-term industrial opportunity, with a 1 MMTPA plant under construction and approximately INR 26,000 crore of capex. About 60% of the project spend and construction work has already been completed, indicating strong execution progress. The project is expected to begin commissioning in the next fiscal year, which should add another meaningful growth platform once stabilization is achieved.
+
+===== FILE: cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Neg_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (concall_summary) =====
+- Coal Trading Visibility Remains Weak: Coal trading remains a key area of uncertainty because management describes it as largely market-driven and explicitly says it is difficult to forecast the outlook amid the coal shortage situation in India. This indicates limited visibility over near-term performance and a dependence on external market conditions rather than controllable demand drivers.
+
+===== FILE: cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (concall_summary) =====
+planned_actions:
+  - Adani New Energy Ecosystem is being developed as an end-to-end integrated platform for manufacturing solar modules and wind equipment, with Adani Solar and Adani Wind positioned among global industry leaders.
+  - Navi Mumbai International Airport is expected to exit the next financial year at full capacity of 20 million passengers, including 5 million international and 15 million domestic passengers, and to reach a 5 million-per-quarter run rate by Q1 2028, supported by 19 international routes announced in total including one already existing route.
+  - The data center business is expected to reach 120 to 150 MW of operational capacity by the end of FY27 and nearly 500 MW over the following 12 to 18 months, with billing to customers beginning as the remaining projects come online and capex expected to be funded through a roughly 20/80 to 30/70 equity-debt structure.
+  - Going forward, toll income should rise as traffic increases and roads reach optimal utilization, particularly across newly commissioned toll roads such as Ganga Expressway, although revenue may remain variable under Ind AS service concession accounting.
+  - Management will include operational EBITDA disclosure for the roads business in future presentations and will also share the figures on calls.
+  - Phase 2 of Navi Mumbai airport is underway, with the international consultant already onboarded, design work in progress, a DC contractor being finalized, and actual construction set to start in November.
+  - Basic engineering work has begun on the balance ingot-wafer capacity, with the remaining capacity expected to be added by 2028 in line with ALMM policy.
+  - Phase 1 of the city-side development is targeted to go live at Ahmedabad by October 2029 and at Mumbai and Navi Mumbai by March 2030.
+  - The proposed Jabil partnership is intended to be a new and separate business from AdaniConneX, centered on manufacturing AI racks and related equipment in an Indian facility, and management expects to finalize definitive agreements over the next few months.
+  - Major aeronautical capex is underway, including a new Terminal 2 at Navi Mumbai, redevelopment of Terminal 1 at MIAL starting from Q1 next year, an integrated terminal at Ahmedabad, minor capacity additions at Terminal 2 in MIAL, additional capacity at Trivandrum, and a new terminal at Jaipur, with these heavy capex items expected to remain work in progress through 2029-30 and Ahmedabad’s terminal planned for completion by October 2030.
+  - Management expects its data center projects to be completed as planned and as envisaged, indicating confidence in the timing and delivery of the buildout.
+  - Data center capacity is expected to increase from the current 95 MW to 125-150 MW by FY27 and reach 500 MW over the next 18 months, while the company expects toll project ramp-up to catch up over the next two quarters after being slightly behind plan due to the rainy season and floods in northern India.
+  - ANIL’s newly commissioned module capacity is expected to support roughly 2 GW of volumes in the next quarter, with that level serving as the going-forward run rate as new capacity comes online.
+  - As cell capacity is commissioned toward the back end of the financial year, DCR content should rise, boosting rooftop sales, while OCR capacity is expected to be used meaningfully for captive demand over the next two quarters.
+  - Mining Services and IRM are expected to improve over the remaining two quarters, with Mining Services projected to finish at least 10% to 15% above last year.
+  - Management reiterated a capex run rate of around INR 35,000 crore to INR 40,000 crore over the next couple of years, with airports, data centers and PVC expected to account for most of the investment.
+  - Plant utilization in copper is expected to increase from 64% in Q2 to about 80% to 85% by the end of the current financial year, which should increase absolute output and slightly improve operating margins, while the long-term margin expectation remains around 4% to 6%.
+  - The redevelopment or demolition of Terminal 1 at Mumbai airport is still scheduled to begin in April 2027, and final airline transition talks are expected to be concluded within about a month, with any temporary non-participation by a small number of airlines expected to have almost no effect on total passenger volumes.
+  - Higher capex per MW is being reflected in pricing for new project sign-ups to protect ROCE, while rates remain broadly stable versus earlier quarters.
+  - Management has not yet publicly disclosed data center financials, but plans to provide disclosure later in the year, including the managed services and O&M breakup, with most revenue and EBITDA expected to come from a lease-rental structure backed by hyperscaler off-take.
+  - About 50% to 60% of copper procurement has been tied up on a long-term basis, with another 20% contracted short term, and the plant is expected to run at 80% to 85% utilization by year-end.
+  - The PVC project at Mundra is being built as a 1 MMTPA facility with a total capex of about INR 26,000 crore, roughly 60% of the project spend and construction already completed, with the first phase expected to commission in the next fiscal year and full stabilization expected over the following 6 to 9 months before full numbers start to come through.

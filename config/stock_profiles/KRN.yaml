@@ -1,8 +1,10 @@
 ticker: KRN
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
-  - {path: "cycles/2026Q4/stocks/KRN/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (p.2 header reads Q1 FY27, see flags)", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/KRN/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-30}
   - {path: "cycles/2026Q4/stocks/KRN/screener/Q2FY27/transcript_Oct_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-30}
 business_type: equipment_upcycle
 template_fit: partly_fits
@@ -52,9 +54,20 @@ guidance:
   - {item: "Government incentives (PLI, RIPS)", status: given, value: "eligible; booked only after firm government certificate, not in other income yet (mgmt)", source: "concall: transcript_Oct_2026.txt p.6"}
   - {item: "Capex plan", status: not_in_this_document, value: null, source: "deck (whole), concall read; no capex amount stated"}
   - {item: "Bangalore facility size and cost", status: not_in_this_document, value: null, source: "concall: transcript_Oct_2026.txt p.11 names the plan only"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, dc_order_growth]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (default)"]
+  reason: "Equipment maker in a data-centre and HVAC capacity upcycle: earnings against the 5-year average read with data-centre order growth; part of margin is raw-material pass-through with a lag, so check margin beside the multiple."
+  follows: "ai_dc/cooling note section 4 (equipment_upcycle default kept); no sotp, data-centre cooling is a product use inside one business, not a reported segment"
+  needs_input:
+    - "dc_order_growth: only data-centre revenue (Q2 FY27 Rs 116 cr, H1 about Rs 180 cr, concall) is in valuation_inputs; no order book or history, metric not computed by code"
+    - "net debt at 30-Sep-26 not in pack (deck has FY24-FY26 only); code uses FY-end, before the QIP"
+    - "revenue split by product and new-customer revenue: not disclosed, management to mail"
 valuation_inputs:
-  - {fact: "Share price Rs 1,207.50; market capitalisation Rs 7,904.11 cr; 52-week high-low Rs 1,687.00 / 589.80", share_count: "6,54,58,486 (deck p.33); date of count not stated on p.33, see flags", source: "deck p.33"}
+  - {fact: "Share price Rs 1,207.50; market capitalisation Rs 7,904.11 cr; 52-week high-low Rs 1,687.00 / 589.80", share_count: "6,54,58,486 (deck p.33); date of count not stated on p.33", source: "deck p.33"}
   - {fact: "Market cap check (d) 65,458,486 x 1,207.50 = Rs 7,904.11 cr", share_count: "6,54,58,486", source: "deck p.33"}
   - {fact: "Borrowings: current 187.10 + non-current 0.21 = 187.31 cr (d); lease liabilities nil", balance_sheet_date: "31-Mar-26 (FY26, before the QIP referred to in concall)", base: consolidated, source: "deck p.32"}
   - {fact: "Cash and bank balance Rs 46.44 cr", balance_sheet_date: "31-Mar-26 (FY26, before the QIP referred to in concall)", base: consolidated, source: "deck p.32"}
@@ -75,8 +88,4 @@ break_signals:
   - {signal: "Copper tube supply under BIS rules: imports of the IGT tube capped at 50 per cent of last year for domestic use (mgmt); export advance licence used", source: "concall: transcript_Oct_2026.txt p.9, p.13"}
   - {signal: "Export share 22.01 per cent of H1 FY27 revenue vs about 16 per cent in H1 FY26 (shift toward export)", source: "deck p.29; concall: transcript_Oct_2026.txt p.3"}
 web_facts: []
-flags:
-  - {type: cash_bridge_mismatch, detail: "Net change in cash FY26 -0.28 cr (deck p.31); cash and bank balance fell from 151.16 cr (FY25) to 46.44 cr (FY26), a change of -104.72 cr (d) (deck p.32). FY25: net change -0.04 cr (deck p.31) vs 16.00 cr (FY24) to 151.16 cr (FY25), +135.16 cr (d) (deck p.32). The pack does not reconcile these."}
-  - {type: share_count_vs_equity_capital, detail: "Shares outstanding 6,54,58,486 (deck p.33) vs FY26 equity share capital Rs 62.16 cr at face value Rs 10 = 6,21,60,000 shares (d) (deck p.32, 31-Mar-26). Gap about 33 lakh shares; concall p.6 mentions QIP money but the pack has no QIP size or date. Per-share and market-cap figures need the same count as the balance-sheet date used for net debt."}
-  - {type: export_guide_mismatch, detail: "Analyst cites an export guide of Rs 400 cr (concall p.5); mgmt says the guide was Rs 200 cr and now about Rs 250 cr (concall p.4, p.5)."}
-  - {type: period_label, detail: "Deck p.2 header reads 'Investor Presentation | Q1 FY27'; pp.3-33 read 'Q2 & H1 FY27'. Figures here are taken from the Q2/H1 pages (p.26-p.28)."}
+flags: []

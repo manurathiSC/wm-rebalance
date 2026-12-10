@@ -1,0 +1,88 @@
+ticker: JKLAKSHMI
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/JKLAKSHMI/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/OverallSummary_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-09}
+  - {path: "cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Pos_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json", kind: concall_summary, period: "Q2 FY27 / H2 FY27 outlook", doc_date: 2026-11-09}
+  - {path: "cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Neg_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-09}
+  - {path: "cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Plan_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json", kind: concall_summary, period: "Q2 FY27 / FY27 to FY29 plan", doc_date: 2026-11-09}
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "Grey cement is named in the commodity_converter list. Margin is the spread between realisation and fuel, power and freight costs. Captive power (252 MW) and capacity projects sit inside the same business. No part of the business falls outside the template."
+template_fit_source: "deck p.5-6 (industry), p.8 (capacity), p.19 (captive power), p.22 (fuel), p.24 (EBITDA)"
+segments:
+  - {name: "Grey cement (single reporting business; all revenue)", what_it_does: "cement and clinker sold in trade and non-trade channels, bulk and bag, depot and direct, rail and road; installed capacity 18.0 MTPA", share: "100% of revenue (the deck reports one segment); Q2 mix: trade 58% / non-trade 42%; bag 82% / bulk 18%; direct 76% / depot 24%; road 93% / rail 7%", base: "Q2 FY27 sales", source: "deck p.17 (sales mix), deck p.21 (revenue Rs 1,617 cr), deck p.8 (capacity)"}
+  - {name: "Captive and green power (within grey cement)", what_it_does: "waste-heat recovery 45 MW, solar 129 MW, wind 4 MW (178 MW green); thermal power plant 74 MW; 252 MW captive in total; renewables 48% of Q2 power mix", share: "not_in_document as revenue; green 178 MW (d) 45 + 129 + 4; total captive 252 MW (d) 178 + 74", base: "n/a", source: "deck p.19"}
+  - {name: "Durg expansion (Chhattisgarh)", what_it_does: "2.3 MT clinker and 1.6 MT cement line, target March 2028; more than half of civil work done, about 20-25% of fabrication done; about Rs 1,000 cr of the current-year capex", share: "capacity 1.6 MT cement (not revenue); East zone rises 3.5 to 6.6 MT by FY28P (d) 6.6 - 3.5 = 3.1 MT", base: "n/a", source: "deck p.9-12 (status); deck p.8 (zone table); concall: Plan_JKLAKSHMI_Q2FY27 (clinker, Rs 1,000 cr)"}
+  - {name: "Madhubani expansion", what_it_does: "multi-compartment silo and plant; all clearances in place, piling about 80% complete; target March 2028", share: "capacity 1.5 MT (not revenue); the deck zone table shows a new Central 1.5 MT from FY28P (Madhubani's zone not labelled)", base: "n/a", source: "deck p.13-14 (status), deck p.8 (Central 1.5); concall: Plan_JKLAKSHMI_Q2FY27"}
+  - {name: "Mejia (West Bengal) plant: third East project", what_it_does: "replaces Patratu; selected for available land and clearances; part of the 4.6 MT East expansion", share: "capacity 1.5 MT (not revenue)", base: "n/a", source: "concall: Plan_JKLAKSHMI_Q2FY27 (East expansion, Mejia); Pos file"}
+  - {name: "Prayagraj (status only; capacity not stated)", what_it_does: "all clearances including environmental approval secured; boundary wall done; equipment ordered; contractors mobilised; described as progressing to March 2028 (not in the deck or the 4.6 MT list)", share: "not_in_document", base: "n/a", source: "concall: Pos_JKLAKSHMI_Q2FY27 (East projects); Plan_JKLAKSHMI_Q2FY27 (Prayagraj status)"}
+  - {name: "Northeast expansion (four mines in the region; new plant)", what_it_does: "planned plant for the Northeast with four mines; future supply point for North Bengal and Bihar over 7-10 years; commissioning around March 2029; equipment ordering under way", share: "capex about Rs 1,800 cr; capacity not stated in the documents", base: "n/a", source: "concall: Plan_JKLAKSHMI_Q2FY27 (Northeast); Pos file (four mines)"}
+  - {name: "Kutch and Nagaur land (land acquisition)", what_it_does: "land acquisition in Kutch and Nagaur is part of the current-year capex; Kutch is named as the next planned capacity addition", share: "not_in_document (no area or capacity)", base: "n/a", source: "concall: Plan_JKLAKSHMI_Q2FY27 (capex split; Kutch next addition)"}
+  - {name: "Surat (already expanded)", what_it_does: "named as already expanded; no figures in the documents", share: "not_in_document", base: "n/a", source: "concall: Plan_JKLAKSHMI_Q2FY27 (Surat)"}
+  - {name: "Patratu project (dropped)", what_it_does: "dropped after land acquisition delays and higher costs under the Chota Nagpur Tenancy Act; capacity moved to Mejia and other eastern sites", share: "nil (dropped)", base: "n/a", source: "concall: Neg_JKLAKSHMI_Q2FY27; Plan_JKLAKSHMI_Q2FY27"}
+company_leads_with:
+  - {fact: "EBITDA Rs 154 cr in Q2 FY27, -40% QoQ (-Rs 105 cr (d) from 259) and -26% YoY (-Rs 54 cr (d) from 208); EBITDA per tonne Rs 517 vs Rs 719 in Q1 and Rs 732 a year ago", period: "Q2 FY27", base: "company; EBITDA excludes other income", source: "deck p.24"}
+  - {fact: "Fuel cost Rs 1.82 per K.Cal vs Rs 1.65 in Q1 (+10%) and Rs 1.54 a year ago (+18% (d)); the main driver of the EBITDA fall; deck unit is Rs per K.Cal, concall summaries call it per 1,000 kcal", period: "Q2 FY27", base: "company", source: "deck p.22; concall: Neg_JKLAKSHMI_Q2FY27 (fuel)"}
+  - {fact: "Net debt Rs 2,027 cr at 30 Sep 2026, up Rs 761 cr (d) from Rs 1,266 cr at 31 Mar 2026; net debt/EBITDA 2.31x vs 1.12x", period: "30 Sep 2026 vs 31 Mar 2026", base: "basis (consolidated or standalone) not stated on the debt page", source: "deck p.26; deck p.27"}
+  - {fact: "Revenue Rs 1,617 cr, -15% QoQ (-Rs 288 cr (d)) and +6% YoY (+Rs 85 cr (d)); the QoQ fall is seasonal and volume-led", period: "Q2 FY27", base: "company", source: "deck p.21 (revenue); deck p.25 (net sales)"}
+  - {fact: "PAT Rs 21 cr, -80% QoQ (-Rs 86 cr (d) from 107) and -74% YoY (from 82); EPS Rs 1.68 vs Rs 8.60 in Q1", period: "Q2 FY27", base: "company", source: "deck p.25"}
+  - {fact: "FY30 capacity target cut to 25 MT from 30 MT (-5 MT, -17% (d)) to protect the balance sheet; deck zone table shows 25.1 MT in FY30P", period: "FY30", base: "company total capacity", source: "concall: Plan_JKLAKSHMI_Q2FY27 (target cut); deck p.8 (FY30P 25.1)"}
+  - {fact: "Volume 29.83 lakh tonnes in Q2 FY27: +5% YoY, -17% QoQ; capacity utilisation 62% (-14 pp QoQ, -3 pp YoY); the deck uses percentage points for these changes", period: "Q2 FY27", base: "company", source: "deck p.15; deck p.16"}
+  - {fact: "East expansion of 4.6 MT (Durg 1.6, Madhubani 1.5, Mejia 1.5) lifts installed capacity from 18.0 MT to 22.6 MT by FY28P, with Durg and Madhubani on track for March 2028", period: "FY28", base: "company total capacity", source: "concall: Plan_JKLAKSHMI_Q2FY27 (4.6 MT split); deck p.8 (18.0 to 22.6); deck p.9-14 (status)"}
+memory_draft_check: []
+kpis:
+  - {id: volume_lakh_t, name_in_document: "Sales volume (lakh tonnes)", unit: "lakh t", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 29.83, period: "Q2 FY27", base: company, source: "deck p.15"}}
+  - {id: capacity_utilisation, name_in_document: "Capacity utilisation (total annual cement capacity 18.0 MT)", unit: "%", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 62, period: "Q2 FY27 (Q1 FY27: 76; Q2 FY26: 65)", base: company, source: "deck p.16"}}
+  - {id: realisation, name_in_document: "Sales realisation", unit: "Rs/MT", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 4885, period: "Q2 FY27 (flat YoY, +1% QoQ)", base: company, source: "deck p.21"}}
+  - {id: revenue, name_in_document: "Revenue (net sales)", unit: "Rs cr", disclosed: yes, where: "deck p.21; deck p.25", kind: own, latest: {value: 1617, period: "Q2 FY27", base: company, source: "deck p.25"}}
+  - {id: ebitda, name_in_document: "EBITDA (excluding other income)", unit: "Rs cr", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 154, period: "Q2 FY27", base: company, source: "deck p.24"}}
+  - {id: ebitda_per_t, name_in_document: "EBITDA per tonne", unit: "Rs/t", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 517, period: "Q2 FY27", base: company, source: "deck p.24"}}
+  - {id: pbidt, name_in_document: "PBIDT (incl. other income)", unit: "Rs cr", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 164, period: "Q2 FY27", base: company, source: "deck p.25"}}
+  - {id: fuel_cost, name_in_document: "Fuel cost", unit: "Rs per K.Cal (summaries: per 1,000 kcal)", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 1.82, period: "Q2 FY27 (Q2 FY26: 1.54)", base: company, source: "deck p.22"}}
+  - {id: lead_distance, name_in_document: "Lead distance", unit: "km", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 363, period: "Q2 FY27 (Q2 FY26: 395)", base: company, source: "deck p.22"}}
+  - {id: power_consumption, name_in_document: "Power consumption", unit: "kWh/MT", disclosed: yes, where: "deck p.23", kind: own, latest: {value: 72, period: "Q2 FY27 (Q2 FY26: 70)", base: company, source: "deck p.23"}}
+  - {id: renewable_share, name_in_document: "Green power (% of power mix)", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 48, period: "Q2 FY27 (Q1 FY27: 49; Q2 FY26: 46)", base: company, source: "deck p.19"}}
+  - {id: premium_share, name_in_document: "Premium product share", unit: "%", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 27, period: "Q2 FY27 (Q1: 24; Q2 FY26: 26)", base: company, source: "deck p.18"}}
+  - {id: trade_share, name_in_document: "Trade sales share", unit: "%", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 58, period: "Q2 FY27 (Q1: 59; Q2 FY26: 53)", base: company, source: "deck p.18"}}
+  - {id: net_debt, name_in_document: "Net debt", unit: "Rs cr", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 2027, period: "30 Sep 2026 (31 Mar 2026: 1,266)", base: "not stated", source: "deck p.26"}}
+  - {id: net_debt_ebitda, name_in_document: "Net debt / EBITDA", unit: "x", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 2.31, period: "30 Sep 2026 (31 Mar 2026: 1.12)", base: "not stated", source: "deck p.27"}}
+  - {id: capacity_mta, name_in_document: "Grey cement capacity", unit: "MTPA", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 18.0, period: "FY26 and FY27; FY28P 22.6; FY29P 23.6; FY30P 25.1", base: company, source: "deck p.8"}}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Revenue Rs 1,617 cr and EBITDA Rs 154 cr in Q2 FY27 (Q1 FY27 EBITDA Rs 259 cr); the deck gives no H1 FY27 revenue or EBITDA total", period: "Q2 FY27", base: company, source: "deck p.21; deck p.24"}
+  - {fact: "Net debt Rs 2,027 cr = gross Rs 2,638 cr less cash Rs 611 cr at 30 Sep 2026 (d); at 31 Mar 2026 net debt Rs 1,266 cr = gross Rs 2,491 cr less cash Rs 1,225 cr (d)", balance_sheet_date: "30 Sep 2026; 31 Mar 2026", base: "not stated on the debt page", source: "deck p.26"}
+  - {fact: "Implied TTM EBITDA about Rs 878 cr at 30 Sep 2026 (d) 2,027 / 2.31; implied equity about Rs 3,975 cr (d) 2,027 / 0.51 (net debt/equity 0.51x)", balance_sheet_date: "30 Sep 2026", base: "derived from deck ratios", source: "deck p.27 (ratios, arithmetic (d))"}
+  - {fact: "EPS Rs 1.68 (Q2 FY27), Rs 8.60 (Q1 FY27), Rs 6.63 (Q2 FY26); PAT Rs 21 cr, Rs 107 cr, Rs 82 cr; share count not in the deck, implied about 12.4 crore shares (d) 21 / 1.68; 107 / 8.60; 82 / 6.63", period: "Q2 FY27; Q1 FY27; Q2 FY26", base: "company PAT (basis not labelled on page)", source: "deck p.25"}
+  - {fact: "Market capitalisation and share price are not in the documents", period: "n/a", base: "n/a", source: "gap: no price or market-cap page in the deck"}
+  - {fact: "Capex plan: about Rs 1,500 cr this year (unchanged), about Rs 2,000 cr in each of the next two years; Northeast plant about Rs 1,800 cr", period: "FY27; FY28; FY29", base: "perimeter not stated", source: "concall: Plan_JKLAKSHMI_Q2FY27 (capex plan; Northeast capex)"}
+  - {fact: "Installed capacity 18.0 MTPA (FY26 and FY27), 22.6 MTPA (FY28P), 23.6 (FY29P), 25.1 (FY30P)", period: "FY26-FY30", base: company, source: "deck p.8"}
+  - {fact: "Captive power 252 MW: green 178 MW (WHR 45, solar 129, wind 4) and thermal 74 MW (d)", period: "Q2 FY27", base: company, source: "deck p.19"}
+  - {fact: "Industry: about 710 MTPA base, utilisation about 70%, 42-50 MT to be added in FY27; industry demand about 8% in FY27; H1 FY27 volume +8-9%", period: "FY27; H1 FY27", base: "India industry (not company)", source: "deck p.6"}
+guidance:
+  - {item: "Current-year capex", status: given, value: "about Rs 1,500 cr (unchanged); about Rs 1,000 cr for Durg", perimeter: "perimeter not stated", source: "concall: Plan_JKLAKSHMI_Q2FY27 (capex plan)"}
+  - {item: "Capex FY28 and FY29", status: given, value: "about Rs 2,000 cr each year", perimeter: "perimeter not stated", source: "concall: Plan_JKLAKSHMI_Q2FY27 (capex plan)"}
+  - {item: "Installed capacity FY30", status: given, value: "25 MT (cut from 30 MT); FY30P in deck 25.1 MT", perimeter: "company total", source: "concall: Plan_JKLAKSHMI_Q2FY27 (FY30 target); deck p.8"}
+  - {item: "Net debt / EBITDA", status: given, value: "ceiling 3.5x; expected to peak at about 2.5x by year-end", perimeter: "perimeter not stated", source: "concall: Plan_JKLAKSHMI_Q2FY27; Pos file (peak 2.5)"}
+  - {item: "EBITDA recovery", status: given, value: "'over INR700' (unit unclear: see flags)", perimeter: "perimeter not stated", source: "concall: Plan_JKLAKSHMI_Q2FY27; Pos file (EBITDA of over INR700 crore)"}
+  - {item: "Volume growth H2 FY27", status: given, value: "about 7-8%, in line with industry; catch up with industry in the next six months", perimeter: "company", source: "concall: Plan_JKLAKSHMI_Q2FY27; Pos file"}
+  - {item: "Cement price increases", status: given, value: "about Rs 10 per unit in November (realisation in October already up about Rs 10 vs Q2 average) and Rs 10-15 in December; unit (bag or tonne) not stated", perimeter: "company", source: "concall: Plan_JKLAKSHMI_Q2FY27; Overall summary"}
+  - {item: "Fuel cost", status: given, value: "Q3 FY27 about Rs 2 or slightly above per 1,000 kcal; Q4 Rs 2.15-2.2 if current conditions persist", perimeter: "company", source: "concall: Plan_JKLAKSHMI_Q2FY27; Neg file"}
+  - {item: "Premium share", status: given, value: "27-28% near term; aspiration 30%", perimeter: "company", source: "concall: Plan_JKLAKSHMI_Q2FY27; deck p.18 (27% actual)"}
+  - {item: "Renewable share of power", status: given, value: "48% to 49%; captive solar partly contributing from Q4 (Udaipur, Durg, Sirohi)", perimeter: "company", source: "concall: Plan_JKLAKSHMI_Q2FY27"}
+  - {item: "Working capital", status: given, value: "first-half working capital released in H2", perimeter: "company", source: "concall: Plan_JKLAKSHMI_Q2FY27"}
+  - {item: "Northeast commissioning", status: given, value: "around March 2029", perimeter: "Northeast project", source: "concall: Plan_JKLAKSHMI_Q2FY27"}
+  - {item: "Durg, Madhubani commissioning", status: given, value: "March 2028", perimeter: "project", source: "concall: Plan_JKLAKSHMI_Q2FY27; deck p.8-14"}
+  - {item: "Mejia and Prayagraj timing", status: not_in_this_document, value: null, perimeter: "project", source: "concall: Plan_JKLAKSHMI_Q2FY27 (no date for Mejia); Pos file (Prayagraj to March 2028)"}
+break_signals:
+  - {signal: "Fuel cost Rs 1.82 per K.Cal, up 18% YoY; company guides to about Rs 2 in Q3 and Rs 2.15-2.2 in Q4 if conditions persist", source: "deck p.22; concall: Neg_JKLAKSHMI_Q2FY27; Plan_JKLAKSHMI_Q2FY27"}
+  - {signal: "EBITDA per tonne Rs 517, -29% YoY; the price rise since late September is not yet in Q2 realisation (Rs 4,885/t, flat YoY)", source: "deck p.24; deck p.21"}
+  - {signal: "Capacity utilisation 62%, the lowest of the three quarters shown (Q2 FY26: 65%, Q1 FY27: 76%)", source: "deck p.16"}
+  - {signal: "Net debt up 60% since March (Rs 1,266 cr to Rs 2,027 cr) and net debt/EBITDA 2.31x, heading to about 2.5x; repo rate raised 25 bp to 5.50% on 7 Oct 2026", source: "deck p.26; deck p.27; deck p.5; concall: Plan_JKLAKSHMI_Q2FY27"}
+  - {signal: "Industry supply: 42-50 MT to be added in FY27 against about 70% utilisation; pricing relies on the H2 recovery", source: "deck p.6"}
+  - {signal: "Power cost up to Rs 6.24 per unit in Q2 from Rs 5.52 in Q1 (concall claim; not in deck); domestic coal auction prices reported up over 200% (concall claim; not in deck)", source: "concall: Neg_JKLAKSHMI_Q2FY27"}
+  - {signal: "Expansion execution: Patratu dropped after land and regulatory delays in Jharkhand", source: "concall: Neg_JKLAKSHMI_Q2FY27; Plan_JKLAKSHMI_Q2FY27"}
+web_facts: []
+flags:
+  - {type: unit_conflict, detail: "EBITDA recovery 'over INR700': Plan gives no unit, Pos says crore; deck Q2 FY27 EBITDA is Rs 154 cr (p.24), Rs 517 per tonne."}

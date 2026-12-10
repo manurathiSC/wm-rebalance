@@ -1,0 +1,15 @@
+{
+  "ticker": "SHREECEM",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/SHREECEM/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65ec122e-79bb-4512-b4be-6d63212bebcf.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23346821/",
+    "rec": "https://www.shreecement.com/uploads/investors_con_call/10047176.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

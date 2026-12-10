@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "JSWCEMENT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement / building materials",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 6,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered strong volume growth: total sales volume +15% YoY to 3.81 MT; cement volumes +27% YoY to 2.34 MT in Q1 FY27",
+      "Pricing tailwind evidenced: cement realizations at INR 4,951/ton, up 6% QoQ; base cement realizations ex-North up 5.5% QoQ",
+      "North India ramp gaining traction: average utilization ~55% in Q1 and ~68% in June; management targets EBITDA breakeven by end-September",
+      "Near-term cost/efficiency additions slated: WHRS, OLBC, AFR co-processing at Nagaur to commission in coming weeks; additional 1 MT grinding capacity on track for end-Q2",
+      "Renewables push executed: added 56 MW wind in Q1, taking green energy share to 30%; guided to 60%+ green energy share from Q3 onward",
+      "Visibility from project pipeline: approvals for >29 large infrastructure projects in the quarter to support non-trade cement and GGBS demand",
+      "FY27 outlook signalled: management guides high-teens overall company growth including North and GGBS"
+    ],
+    "rss": [
+      "Margin pressure materialized: operating EBITDA down 7.5% YoY to INR 299 crore; EBITDA/ton at INR 784 amid higher fuel and packing costs",
+      "Fuel-cost spike quantified: blended fuel cost increased to INR 1.80/Mcal from INR 1.49/Mcal QoQ; management expects elevated costs near term with easing only from Q3",
+      "Regional profitability gap: South described as subdued with a ~INR 600–700/ton profitability gap versus other plants, dragging consolidated results",
+      "Execution/incentive timing risk: WHRS/OLBC/AFR not yet operational; limestone still moved by road; North incentive unrecognized pending eligibility certificate and further capex capitalization",
+      "Leverage and capex intensity: net debt INR 3,856 crore; net debt/EBITDA 2.95x; capex guided ~INR 2,300 crore in FY27 and ~INR 2,000 crore next year, limiting flexibility",
+      "Mitigations exist but are not yet proven: plans to raise domestic fuel share, logistics efficiencies, and near-term commissioning; North breakeven targeted by Q2 but dependent on utilization ramp"
+    ],
+    "bos": [
+      "Cross-broker thesis converges on Nagaur ramp-up plus efficiency projects (WHRS/OLBC/AFR) as the core upside driver that can structurally lower P&F costs and lift EBITDA",
+      "Specific, dated triggers: North operations targeted to reach EBITDA breakeven by Sep'26 and an additional 1.0mtpa grinding capacity at Nagaur slated for commissioning by end-2QFY27 (MOFSL)",
+      "Evidence of execution progress supports the catalyst: Nagaur utilization improved from ~55% to ~68% by Jun'26 and blended NSR reached INR4,977/t (both brokers)",
+      "Additional catalysts cited include incentive recognition post-eligibility approvals, realization/brand premiumization narrowing the gap vs A-category brands, and RMC scale-up to bolster captive demand and mix (both brokers)",
+      "Valuation frameworks acknowledge upside contingent on these milestones (e.g., 14x FY28E EV/EBITDA at MOFSL; PL Accumulate with TP INR139 vs CMP INR130), indicating a defined, monitorable path to re-rating and earnings recovery"
+    ],
+    "brs": [
+      "Leverage/capex risk flagged as material: MOFSL projects net debt rising to ~INR64.2b by FY28 (vs ~INR35.8b FY26) with a net debt/EBITDA ceiling target of <3x; failure to execute could pressure cash flows and valuation multiples",
+      "Execution risk on North ramp and cost projects: both brokers warn that delays in commissioning WHRS/OLBC/AFR and achieving utilization would defer margin recovery and breakeven, undermining earnings and potentially estimates/ratings",
+      "Regulatory/approval dependency: PL cites environmental clearance delays (e.g., Punjab/Mansa EC) and MOFSL notes incentive recognition timing; slippage would weaken cash generation and delay deleveraging",
+      "Input cost and near-term margin pressure are real: power & fuel costs/t rose to INR801 (c.25% YoY) and EBITDA/t declined to INR784 in 1QFY27, compressing profitability (both brokers)",
+      "Broker sentiment shows cautious divergence (PL Accumulate TP INR139 vs MOFSL Neutral TP INR146), indicating risks are weighted meaningfully, though not governance or fraud-related"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": 23,
+      "news": 0
+    },
+    "max_age_days": 23,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWCEMENT/concall/Q1FY27/score_6a8677158509acd7663d8ded.json",
+      "anchor_date": "2026-08-19T20:05:27.000Z",
+      "age_days": 19,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8677158509acd7663d8ded",
+        "run_name": "JSWCEMENT_Q1FY27_6a8677158509acd7663d8ded"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWCEMENT/broker/Q1FY27/score_f8869e92aace7b8870222f1b_n2.json",
+      "anchor_date": "2026-08-15",
+      "age_days": 23,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "f8869e92aace7b8870222f1b",
+          "a1802aeaec6eb920bb2078ea"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWCEMENT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:14+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

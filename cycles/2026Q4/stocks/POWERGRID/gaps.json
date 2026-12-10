@@ -1,44 +1,30 @@
 [
  {
   "ticker": "POWERGRID",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "POWERGRID",
+  "field": "kpi:dpu",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "POWERGRID",
+  "field": "kpi:leverage",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "POWERGRID",
   "field": "ppt_s3",
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "POWERGRID",
-  "field": "kpi:Capex and capitalisation",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "POWERGRID",
-  "field": "kpi:Project wins (TBCB)",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "POWERGRID",
-  "field": "kpi:System availability",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "POWERGRID",
-  "field": "kpi:DPU (InvIT)",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "POWERGRID",
-  "field": "kpi:Leverage",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

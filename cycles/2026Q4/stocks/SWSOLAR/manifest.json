@@ -1,0 +1,127 @@
+{
+ "ticker": "SWSOLAR",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 10,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/SWSOLAR/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/SWSOLAR/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/SWSOLAR/combined/score_2026-09-07.json",
+   "bytes": 7525,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/Clusters_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 6449,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/Exec_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 5611,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/Main_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 550799,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/Neg_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 4607,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/OverallSummary_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.txt",
+   "bytes": 1048,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 8584,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/Pos_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 6519,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q2FY27/TTMetaData_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json",
+   "bytes": 294,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/Clusters_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 5520,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/Exec_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 4074,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/Main_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 520331,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/Neg_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 4151,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/OverallSummary_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.txt",
+   "bytes": 1115,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/Plan_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 6621,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/Pos_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 5423,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/SWSOLAR/Q1FY27/TTMetaData_SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec.json",
+   "bytes": 294,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/SWSOLAR/Q1FY27/Main_SWSOLAR_Q1FY27_ad2ac719e417ed460aa5aae2.json",
+   "bytes": 89374,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/SWSOLAR/Q1FY27/Metadata_SWSOLAR_Q1FY27_ad2ac719e417ed460aa5aae2.json",
+   "bytes": 388,
+   "status": "downloaded"
+  }
+ ]
+}

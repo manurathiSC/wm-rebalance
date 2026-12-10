@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "NBCC",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / EPC / real estate redevelopment (construction/PMC)",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Standalone order book disclosed at INR 1,12,000 crore (consolidated INR 1,26,000 crore), reinforcing multi-year execution visibility",
+      "Delivered execution: Q2 FY27 standalone revenue up 38% YoY to INR 2,890 crore; EBITDA up 154% to INR 219 crore with margin ~8%",
+      "Material conversion evidence: 7 GPRA e-auction of 8.8 lakh sq ft generated INR 5,191 crore of sale value; all 22 Amrapali Phase I projects completed and Phase II underway",
+      "Credible new wins and inflows: Q2 new business INR 3,600 crore including RBI Amaravati (INR 800 crore) and Seychelles housing (INR 600 crore); H1 tender awards INR 3,200 crore",
+      "Guidance and pipeline: FY27 standalone revenue guidance of INR 13,000–14,000 crore reaffirmed; FY27 order inflow guidance of INR 50,000–60,000 crore and INR 15,000–16,000 crore expected awards over next two quarters",
+      "Ancillary earnings streams scaling: ~INR 100 crore marketing fee in H1 with guidance of ~INR 250 crore next year; land monetization with ~INR 433 crore revenue expected this quarter and IBBI land valuation ~INR 1,600 crore vs carrying ~INR 720 crore"
+    ],
+    "rss": [
+      "Primary risk acknowledged: intermittent construction stoppages in Delhi due to air-quality restrictions causing localized execution delays",
+      "Management framed the disruption as region-specific with projects outside Delhi continuing normally, containing the impact",
+      "Timing risks acknowledged on select items (e.g., MAHAPREIT delayed by funding/approvals; election-related tender delay at Rajasthan Mandapam) but with expectations to proceed in coming quarters",
+      "Diversified state and PSU pipeline (West Bengal, Bihar, J&K, HPCL, ONGC, Mumbai Port Trust) reduces concentration to Delhi-specific execution risk",
+      "No legal, regulatory enforcement, accounting, or governance issues were acknowledged on the call"
+    ],
+    "bos": [
+      "no broker score for NBCC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NBCC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "2026-11-02: Patna redevelopment MoU for four projects with a tentative project cost of INR 20 billion; NBCC to earn 6% PMC fees plus 1.25% marketing fee — a large, company-specific pipeline addition clearing the +0.2 margin filter",
+      "2026-11-12: West Bengal redevelopment MoU (College Street area and Chinatown at Tangra with KMDA) on a deposit-work basis with a 5% agency fee — concrete, named projects with defined commercial terms; margin ≥ +0.2",
+      "2026-11-02: Confirmed project wins including Maharana Pratap Tourist Circuit (Haldighati, Rajasthan), along with an INR 1.68 billion order and additional INR 705 million work orders — credible, company-specific order intake (margin ≥ +0.2)",
+      "2026-11-19: New business order worth INR 848.7 million — incremental but tangible order flow (margin ≥ +0.2)",
+      "2026-09-15: New orders totaling INR 1.45 billion — further reinforcement of order momentum (margin ≥ +0.2); duplicate articles on the same events were treated as one underlying item"
+    ],
+    "nns": [
+      "No articles in the window have margin ≤ −0.2 — the negative-sentiment candidate pool is empty",
+      "2026-11-16: Supreme Court ruling references an earlier NBCC-linked precedent but reports no current adverse action, liability, or penalty for NBCC; neutral tone",
+      "2026-11-05: Q2 results coverage is neutral-to-positive and does not report a miss, guidance cut, or dispute",
+      "Across all items, no enforcement, fraud, default, or bankruptcy events are reported — no auto-cap triggers"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 21,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 21,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NBCC/concall/Q2FY27/score_6af686a0513529a3b5f835d8.json",
+      "anchor_date": "2026-11-10T15:20:48.000Z",
+      "age_days": 21,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af686a0513529a3b5f835d8",
+        "run_name": "NBCC_Q2FY27_6af686a0513529a3b5f835d8"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NBCC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NBCC/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+ticker: POWERICA
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/POWERICA/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (FY26 and FY25 in the financial pages); deck pp.1-18 are the exchange filing and annexures, pp.19-61 the investor release and presentation", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/POWERICA/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-16}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Generator sets (80.6% of H1 FY27 revenue) are an equipment maker with an order book; wind IPP (11.4%) is a 25-year PPA asset owner, and wind EPC/O&M for balance of plant (8.0%) is a contractor. The equipment label fits the largest part only."
+template_fit_source: "deck p.19"
+segments:
+  - {name: "Generator set business (parent line)", what_it_does: "DG sets 7.5-3,750 kVA powered by Cummins engines; MSLG 3,000-10,000 kVA with HD Hyundai; allied products", share: "80.6% of H1 FY27 revenue (H1 FY26 80.5%)", base: "consolidated H1 FY27 revenue Rs 1,627.7 cr", source: "deck p.19; deck p.35"}
+  - {name: "  > DG sets powered by Cummins", what_it_does: "standard DG sets; data-centre orders sit inside this line", share: "69.7% of H1 FY27 revenue (H1 FY26 63.6%)", base: "consolidated H1 FY27", source: "deck p.19; deck p.28"}
+  - {name: "  > MSLG with HD Hyundai", what_it_does: "medium-speed large generators, non-exclusive association, project-led; execution delayed by the Middle East situation", share: "1.0% of H1 FY27 revenue (H1 FY26 5.1%); Rs 16 cr vs Rs 74 cr", base: "consolidated H1", source: "deck p.19; concall: transcript_Nov_2026.txt p.5"}
+  - {name: "  > Allied business", what_it_does: "Schneider PRISMA control panels and switchboards (EcoXpert partner); EMI shelters and MIL DG sets for defence (DRDO approvals)", share: "9.9% of H1 FY27 revenue (H1 FY26 11.8%)", base: "consolidated H1", source: "deck p.19; deck p.45"}
+  - {name: "Wind power business (parent line)", what_it_does: "owned wind IPP, plus EPC and O&M for balance of plant (BoP) for wind projects, own and third-party", share: "19.4% of H1 FY27 revenue (H1 FY26 19.5%)", base: "consolidated H1", source: "deck p.19"}
+  - {name: "  > Wind IPP (owned)", what_it_does: "12 operating projects in Gujarat, 330.85 MW, 25-year PPAs with GUVNL and SECI", share: "11.4% of H1 FY27 revenue (H1 FY26 8.6%)", base: "consolidated H1", source: "deck p.19; deck p.48"}
+  - {name: "  > Wind EPC and O&M for BoP (third-party and own)", what_it_does: "EPC for BoP: 12 projects, 450.40 MW; O&M for BoP: 10 projects, 296.50 MW; 2 sites under construction for other IPPs (435.60 MW incl. EPC)", share: "8.0% of H1 FY27 revenue (H1 FY26 10.9%)", base: "consolidated H1", source: "deck p.19; deck p.49"}
+  - {name: "Windstride Power Pvt Ltd", what_it_does: "subsidiary; 49% being sold to GE Renewable R&D India Pvt Ltd, 51% retained; no turnover in FY26; business not described", share: "not_in_document (nil turnover FY26)", base: "n/a", source: "deck p.1 item 3; deck p.18 (Annexure C)"}
+  - {name: "Platino Automotive Pvt Ltd", what_it_does: "associate; retrofit emission control devices (RECDs) for existing DG sets; ARAI and ICAT certified", share: "50% stake; FY26 revenue Rs 95.1 cr, EBITDA Rs 30.1 cr", base: "Platino standalone, FY26", source: "deck p.35; deck p.46"}
+  - {name: "Fuji-Kailash Energy Pvt Ltd (OCR reads Fuii-Kailash)", what_it_does: "associate; business not described", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "Powerica Renewable Infra Pvt Ltd", what_it_does: "subsidiary; business not described", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "Paramount Windfarms Pvt Ltd", what_it_does: "subsidiary; business not described (name suggests wind)", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "Vartaman Wind Energy Pvt Ltd", what_it_does: "subsidiary; business not described (name suggests wind)", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "Whisperwind Renewable Pvt Ltd", what_it_does: "subsidiary; business not described", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "Windfusion Renewable Pvt Ltd", what_it_does: "subsidiary; business not described", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "Powerica Power Systems (FZE)", what_it_does: "subsidiary; business not described", share: "not_in_document", base: "n/a", source: "deck p.10 (Annexure I)"}
+  - {name: "GE Renewable R&D India joint development (adjacent venture)", what_it_does: "joint development agreement for up to 2,000 MW wind-solar hybrid in Gujarat (2024); management says a joint announcement is coming", share: "not_in_document", base: "n/a", source: "deck p.38; concall: transcript_Nov_2026.txt p.14"}
+  - {name: "Solar land and transmission services (adjacent)", what_it_does: "land aggregation for a 150 MW and a 50 MW solar project; 7.2 km 400 kV line and 220/400 kV substation under development", share: "not_in_document", base: "n/a", source: "deck p.49"}
+company_leads_with:
+  - {fact: "Wind: 250 MW of additional projects won in reverse auctions (three projects: two GUVNL, one SECI; work started on the 100 MW GUVNL project, machines arriving). (d) 250 / 330.85 = +76% on the operating base", period: "since the deck (Nov-26)", base: "wind IPP", source: "concall: transcript_Nov_2026.txt p.8"}
+  - {fact: "Cummins DG order book INR 1,950 cr as of Oct-26, up 14.7% from INR 1,700 cr at Jul-26 (+INR 250 cr); data-centre share INR 1,200 cr = 61.5% of the book (d) 1,200 / 1,950", period: "as of Oct-26", base: "Cummins-powered DG sets", source: "deck p.28; concall: transcript_Nov_2026.txt p.3"}
+  - {fact: "MSLG revenue H1 FY27 Rs 16 cr vs Rs 74 cr in H1 FY26, (d) -78%; project execution delayed by the Middle East situation and a Saudi attack; management expects restart in one to two months", period: "H1 FY27", base: "MSLG (Hyundai), consolidated", source: "concall: transcript_Nov_2026.txt p.5; concall: transcript_Nov_2026.txt p.6; concall: transcript_Nov_2026.txt p.12"}
+  - {fact: "Q2 FY27 consolidated revenue Rs 847.6 cr, +1.9% YoY; deck calls it the highest ever quarterly revenue. Driver: Cummins genset business up 14% YoY in Q2 (management). PAT Rs 70.9 cr, -15.6% YoY; reported EBITDA Rs 128.4 cr, -2.8% YoY", period: "Q2 FY27", base: "consolidated", source: "deck p.19; deck p.27; deck p.30; concall: transcript_Nov_2026.txt p.5"}
+  - {fact: "Generator set segment EBITDA margin: H1 FY27 6.5% vs 10.1% H1 FY26; Q2 FY27 7.4% vs Q1 FY27 5.6% (+180 bps QoQ), attributed to earlier price revisions", period: "H1 FY27 and Q2 FY27", base: "generator set segment", source: "deck p.19; deck p.20; deck p.27"}
+  - {fact: "Steel prices up again since the start of Q3 FY27, with further supplier hikes announced; copper and aluminium also rising; management plans further calibrated price hikes this quarter and says margins stay under pressure near term", period: "Q3 FY27", base: "generator set business", source: "concall: transcript_Nov_2026.txt p.4; deck p.21"}
+  - {fact: "Allied business H1 FY27 9.9% of revenue vs 11.8% H1 FY26: (d) Rs 161 cr vs Rs 171 cr, -5.7%; management is deliberately slowing defence orders; Schneider PRISMA growing", period: "H1 FY27", base: "consolidated", source: "deck p.19; concall: transcript_Nov_2026.txt p.12"}
+kpis:
+  - {id: dg_order_book, name_in_document: "Order book for DG sets powered by Cummins", unit: "INR cr", disclosed: yes, where: "deck p.28; concall p.3", kind: own, latest: {value: 1950, period: "as of Oct-26", base: "Cummins-powered DG sets", source: "deck p.28"}}
+  - {id: dc_order_book, name_in_document: "Data centre order book within the Cummins DG order book", unit: "INR cr", disclosed: yes, where: "deck p.28; concall p.3", kind: own, latest: {value: 1200, period: "as of Oct-26", base: "Cummins-powered DG sets", source: "deck p.28"}}
+  - {id: wind_operating_mw, name_in_document: "Operating wind IPP portfolio", unit: "MW", disclosed: yes, where: "deck p.35; deck p.48", kind: own, latest: {value: 330.85, period: "Nov-26 (12 projects)", base: "owned IPP", source: "deck p.48"}}
+  - {id: revenue_quarter, name_in_document: "Revenue from operations", unit: "INR cr", disclosed: yes, where: "deck p.19; deck p.30", kind: own, latest: {value: 847.6, period: "Q2 FY27", base: "consolidated", source: "deck p.30"}}
+  - {id: reported_ebitda_margin, name_in_document: "Reported EBITDA margin", unit: "%", disclosed: yes, where: "deck p.19; deck p.30", kind: own, latest: {value: 15.2, period: "Q2 FY27", base: "consolidated", source: "deck p.19"}}
+  - {id: gross_margin, name_in_document: "Gross profit margin (revenue less cost of goods sold)", unit: "%", disclosed: yes, where: "deck p.19; deck p.30", kind: own, latest: {value: 35.1, period: "Q2 FY27", base: "consolidated", source: "deck p.19"}}
+  - {id: genset_ebitda_margin, name_in_document: "Segmental EBITDA margin, generator set", unit: "%", disclosed: yes, where: "deck p.19; deck p.20; deck p.27; concall p.5", kind: own, latest: {value: 6.5, period: "H1 FY27", base: "generator set segment", source: "deck p.19"}}
+  - {id: wind_ebitda_margin, name_in_document: "Segmental EBITDA margin, wind power", unit: "%", disclosed: yes, where: "deck p.19; deck p.27", kind: own, latest: {value: 47.4, period: "H1 FY27", base: "wind power segment", source: "deck p.19"}}
+  - {id: mslg_share, name_in_document: "MSLG contribution to revenue", unit: "% of revenue", disclosed: yes, where: "deck p.19; concall p.5", kind: own, latest: {value: 1.0, period: "H1 FY27", base: "consolidated", source: "deck p.19"}}
+  - {id: allied_share, name_in_document: "Allied business contribution to revenue", unit: "% of revenue", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 9.9, period: "H1 FY27", base: "consolidated", source: "deck p.19"}}
+  - {id: wind_epc_bop_share, name_in_document: "EPC and O&M for BoP contribution to revenue", unit: "% of revenue", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 8.0, period: "H1 FY27", base: "consolidated", source: "deck p.19"}}
+  - {id: cfo_h1, name_in_document: "Net cash from operating activities", unit: "INR cr", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 120.6, period: "H1 FY27", base: "consolidated", source: "deck p.32"}}
+  - {id: net_cash, name_in_document: "Net cash position (company definition: borrowings less cash and other bank balances)", unit: "INR cr", disclosed: yes, where: "deck p.30; deck p.55", kind: own, latest: {value: 181, period: "30-Sep-26", base: "consolidated", source: "deck p.30"}}
+  - {id: top10_customer_share, name_in_document: "Top 10 customers as % of revenue from operations", unit: "%", disclosed: yes, where: "deck p.42", kind: own, latest: {value: 27.6, period: "FY26", base: "consolidated", source: "deck p.42"}}
+guidance:
+  - {item: "Revenue growth FY27", status: given, value: "double-digit % growth (no number)", perimeter: "perimeter not stated", source: "deck p.21; concall: transcript_Nov_2026.txt p.4"}
+  - {item: "Generator set steady-state EBITDA margin", status: given, value: "about 9%", perimeter: "generator set business, consolidated basis (as the company stated it)", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Wind IPP steady-state EBITDA margin", status: given, value: "60-65% blended, average 62% (p.9); blended 62-65% (p.13); new projects 82-85%", perimeter: "wind IPP, old and new projects blended", source: "concall: transcript_Nov_2026.txt p.9; concall: transcript_Nov_2026.txt p.13"}
+  - {item: "Wind EPC steady-state margin", status: given, value: "about 10%", perimeter: "wind EPC for BoP", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Wind IPP capacity", status: given, value: "330 MW to 638 MW in about two and a half years (first phase, bids already secured); then 100-150 MW a year; ambition up to 1 GW", perimeter: "owned wind IPP", source: "concall: transcript_Nov_2026.txt p.4; concall: transcript_Nov_2026.txt p.13"}
+  - {item: "Debt funding of wind expansion", status: given, value: "about 70% debt for the first phase", perimeter: "wind IPP projects", source: "concall: transcript_Nov_2026.txt p.13"}
+  - {item: "Price revisions, genset", status: given, value: "further calibrated price hikes in the current quarter (no number)", perimeter: "generator set business", source: "concall: transcript_Nov_2026.txt p.4"}
+  - {item: "Execution of Cummins DG order book", status: given, value: "INR 1,950 cr expected to execute over 12-18 months (concall); deck: data-centre orders 6-18 months, other orders a week to 12 months", perimeter: "Cummins-powered DG sets", source: "concall: transcript_Nov_2026.txt p.4; deck p.28"}
+  - {item: "MSLG project restart", status: given, value: "start expected in about one to two months, depending on the Middle East situation", perimeter: "MSLG (Hyundai)", source: "concall: transcript_Nov_2026.txt p.12"}
+  - {item: "Data-centre share of H2 execution", status: none_stated_by_company, value: null, perimeter: "Cummins-powered DG sets", source: "concall: transcript_Nov_2026.txt p.6 (management declined to quantify)"}
+  - {item: "Timing of genset margin normalisation", status: none_stated_by_company, value: null, perimeter: "generator set business", source: "concall: transcript_Nov_2026.txt p.10 (depends on pass-on lag; no date)"}
+  - {item: "DG manufacturing capacity (units p.a.)", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck p.36 (capacity chart; figures not legible in the pack); no capacity figure in concall"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Paid-up equity Rs 63.28 cr at Rs 5 face value = 12.66 crore shares (d) 63.28 / 5; listed 2 Apr 2026", share_count: "post-IPO, 12.66 cr (d)", balance_sheet_date: "30-Sep-26", source: "deck p.31; deck p.7 note 4"}
+  - {fact: "IPO at Rs 395 per share (employees Rs 358); fresh issue 1,77,26,477 shares (Rs 700 cr); offer for sale 1,01,26,581 shares (Rs 400 cr)", source: "deck p.7 note 4"}
+  - {fact: "Net cash Rs 181.0 cr (d) = borrowings 27.4 (non-current 2.1 + current 25.3) less cash 90.0 and other bank balances 118.4; lease liabilities 18.8 excluded", base: "consolidated", balance_sheet_date: "30-Sep-26 (post-IPO)", source: "deck p.31; deck p.30 (text); deck p.55 (definition)"}
+  - {fact: "Net cash Rs 402.8 cr (d) on the same definition: borrowings 558.3 less cash 80.9 and other bank balances 880.1", base: "consolidated", balance_sheet_date: "31-Mar-26 (pre-IPO)", source: "deck p.31 (Mar-26 column)"}
+  - {fact: "Investments Sep-26: current Rs 331.2 cr; non-current Rs 223.7 cr, of which equity-method associates Rs 45.9 cr and other Rs 177.8 cr (d)", base: "consolidated", balance_sheet_date: "30-Sep-26", source: "deck p.31; deck p.12"}
+  - {fact: "Non-controlling interest Rs 18.3 cr; total equity Rs 2,143.3 cr", base: "consolidated", balance_sheet_date: "30-Sep-26", source: "deck p.31"}
+  - {fact: "IPO net proceeds Rs 661.51 cr (gross Rs 700 cr less Rs 38.49 cr issue costs); Rs 554.30 cr used by 30-Sep-26 (Rs 525 cr debt prepayment, Rs 29.30 cr general corporate purposes); Rs 107.21 cr unutilised, of which Rs 107.20 cr in fixed deposits", base: "IPO proceeds, consolidated", source: "deck p.14 note 5; deck p.16 (Annexure B)"}
+  - {fact: "Generator set segment, H1 FY27: revenue Rs 1,313.8 cr; segment result Rs 90.3 cr (pre-tax, before corporate items; EBITDA not given); segment assets Rs 1,245.4 cr; segment liabilities Rs 717.8 cr", base: "segment, consolidated, Sep-26", source: "deck p.15 (Annexure I)"}
+  - {fact: "Wind power segment, H1 FY27: revenue Rs 315.8 cr; segment result Rs 78.1 cr (pre-tax, before corporate items; EBITDA not given); segment assets Rs 1,540.2 cr; segment liabilities Rs 232.0 cr", base: "segment, consolidated, Sep-26", source: "deck p.15 (Annexure I)"}
+  - {fact: "Allied business, H1 FY27: about Rs 161 cr (d) = 9.9% x 1,627.7; H1 FY26 about Rs 171 cr (d) = 11.8% x 1,447.4; above 5% of revenue", base: "consolidated", source: "deck p.19"}
+  - {fact: "Wind EPC for BoP, H1 FY27: about Rs 130 cr (d) = 8.0% x 1,627.7; wind IPP about Rs 186 cr (d) = 11.4% x 1,627.7", base: "consolidated", source: "deck p.19"}
+  - {fact: "Platino (50% associate): FY26 revenue Rs 95.1 cr, EBITDA Rs 30.1 cr (FY25 Rs 75.9 cr and Rs 26.1 cr)", base: "Platino standalone", source: "deck p.46; deck p.35"}
+  - {fact: "Windstride: 49% sold for Rs 2,11,54,525 (Rs 2.12 cr), implying about Rs 4.3 cr for 100% (d) 2.12 / 0.49; no turnover FY26; share purchase agreement within 6 months", base: "subsidiary, standalone", source: "deck p.18 (Annexure C, items a, b, d)"}
+  - {fact: "Wind IPP: 330.85 MW operating; tariff range Rs 2.4-4.19/kWh; 25-year PPAs (one 4.80 MW project 20 years)", source: "deck p.48"}
+  - {fact: "FY26 consolidated: revenue Rs 3,011.5 cr; reported EBITDA Rs 386.3 cr; PBT Rs 287.1 cr; current tax Rs 60.8 cr; deferred tax credit Rs 51.0 cr; PAT Rs 277.3 cr", base: "consolidated, FY26", source: "deck p.11 (FY26 column); deck p.52"}
+break_signals:
+  - {signal: "Operating cash flow H1 FY27 Rs 120.6 cr vs Rs 219.7 cr H1 FY26, (d) -45%; change in working capital Rs (86.2) cr vs +Rs 31.3 cr", source: "deck p.32"}
+  - {signal: "Inventories Rs 405.2 cr at 30-Sep-26 vs Rs 321.0 cr at 31-Mar-26, (d) +26%", source: "deck p.31"}
+  - {signal: "Gross margin Q2 FY27 35.1% vs 38.6% in Q2 FY26, (d) -350 bps", source: "deck p.19"}
+  - {signal: "Generator set EBITDA margin H1 FY27 6.5% vs 10.1% H1 FY26, (d) -360 bps", source: "deck p.19; deck p.27"}
+  - {signal: "MSLG revenue H1 FY27 Rs 16 cr vs Rs 74 cr, (d) -78%; project delays from the Middle East situation", source: "concall: transcript_Nov_2026.txt p.5; concall: transcript_Nov_2026.txt p.12"}
+  - {signal: "Steel and copper inflation again in Q3 FY27; management says the pass-on lag has lengthened and margins stay under pressure near term", source: "concall: transcript_Nov_2026.txt p.4; concall: transcript_Nov_2026.txt p.10; deck p.21"}
+  - {signal: "Data-centre concentration: INR 1,200 cr of the INR 1,950 cr order book, (d) 61.5%; top 10 customers 27.6% of FY26 revenue vs 13.32% in FY23", source: "deck p.28; deck p.42"}
+  - {signal: "FY26 PAT includes a deferred tax credit of Rs 51.0 cr; PAT before that credit about Rs 226 cr, (d) 287.13 - 60.83", source: "deck p.11"}
+  - {signal: "Net cash fell from Rs 402.8 cr (31-Mar-26) to Rs 181.0 cr (30-Sep-26) on the company definition; over the same period investments rose about Rs 152 cr, (d) and CWIP rose about Rs 103 cr, (d)", source: "deck p.31"}
+  - {signal: "Allied business H1 revenue down about 5.7%, (d); defence orders deliberately slowed; analyst question put it at -6%", source: "deck p.19; concall: transcript_Nov_2026.txt p.12"}
+web_facts: []
+flags: []

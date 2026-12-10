@@ -1,0 +1,82 @@
+ticker: SHREECEM
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  # no deck for Q2 FY27 in the pack: the latest broker report (Systematix, 26-Oct-26) is the company-facts source, with the concall summaries
+  - {path: "cycles/2026Q4/stocks/SHREECEM/broker/Q2FY27/Main_SHREECEM_Q2FY27_1f344925db3d8676a8e3c984.json", kind: broker, period: "Q2 FY27 / H1 FY27 (standalone unless stated); FY26 and FY27E-FY28E", doc_date: 2026-10-26}
+  - {path: "cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/OverallSummary_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "Cement is the core business (India plus the UAE subsidiary Union Cement). Ready-mix (Rs 129 cr in Q2, concall) and captive green power are small adjacent lines with no full revenue split in the pack. The UAE platform is cement, not a different business type."
+template_fit_source: "broker p.1-p.3; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"
+segments:
+  - {name: "Cement, India (trade, non-trade, grey and blended)", what_it_does: "cement sales in India; Q2 volume 9.31 mt, +17.8% YoY; trade 61% of Q2 volume", share: "not_in_document (no segment revenue split in pack)", base: "n/a", source: "broker p.3; broker p.2; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {name: "Blended cement (nested under India cement)", what_it_does: "about 58% of Q2 volumes vs about 68% a year earlier (concall)", share: "58% of Q2 volume (concall)", base: "Q2 FY27 volume", source: "concall: Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {name: "Premium products (nested under India cement)", what_it_does: "premium 28.7% of trade volumes vs 21.1% a year ago; target 40%", share: "28.7% of trade volume", base: "Q2 FY27 trade volume", source: "broker p.1; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {name: "UAE cement (Union Cement Company, subsidiary)", what_it_does: "capacity 7 mtpa after 3 mtpa mill commissioned in Q2; H1 volume about 2.1 mt; FY27 about 4-5 mt; can take 2-3 years to reach maximum sales", share: "not_in_document", base: "n/a", source: "broker p.1; broker p.2; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {name: "Ready-mix concrete (RMC)", what_it_does: "35 plants (28 with captive units); volume 2.73 lakh cu m, +153% YoY; revenue Rs 129 cr, +182% YoY; EBITDA positive", share: "about 2.5% of Q2 revenue (d) 129 / 5,110 = 2.5%; base unclear (broker revenue line, standalone or not stated)", base: "Q2 FY27 revenue (broker Exhibit 1, Rs 51.1 bn)", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.3"}
+  - {name: "Captive green power", what_it_does: "667 MW green power capacity; about 80 MW more planned; green electricity 65.2% of consumption", share: "not_in_document", base: "n/a", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {name: "Meghalaya greenfield integrated plant (under construction)", what_it_does: "integrated cement plant; commissioning in the quarter ending 31-Mar-28; workforce mobilised, contractors on site", share: "not_in_document (not yet operating)", base: "n/a", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.2"}
+  - {name: "China sourcing (experiment, nested under cost actions)", what_it_does: "sourcing cement spares and project equipment from China; office being opened in China", share: "not_in_document", base: "n/a", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {name: "EV pilots (mining equipment, clinker and cement transport)", what_it_does: "early testing; a few more quarters needed to judge performance and returns", share: "not_in_document", base: "n/a", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+company_leads_with:
+  - {fact: "Power and fuel cost Rs 1,747/t in Q2, +32.8% YoY (+Rs 431/t); landed fuel Rs 2.09/kcal vs Rs 1.66 a year ago (+26%); pet coke share cut to 11% from 66%", period: "Q2 FY27 vs Q2 FY26", base: "standalone (broker Exhibit 1)", source: "broker p.3; broker p.2"}
+  - {fact: "EBITDA per tonne Rs 912, -15.3% YoY; EBITDA Rs 8.5 bn, flat YoY (-0.2%); margin 16.6% vs 19.8%", period: "Q2 FY27 vs Q2 FY26", base: "standalone (broker Exhibit 1)", source: "broker p.3; broker p.1"}
+  - {fact: "India sales volume 9.31 mt, +17.8% YoY; consolidated volume 10.52 mt, +14% YoY (includes UAE)", period: "Q2 FY27", base: "India (9.31) and consolidated (10.52)", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.1"}
+  - {fact: "UAE: 3 mtpa cement mill commissioned in Q2; Union Cement capacity now 7 mtpa, from 4 mtpa before (d) 3 / 4 = +75%", period: "Q2 FY27", base: "UAE subsidiary", source: "broker p.1; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {fact: "Premium products 28.7% of trade volumes vs 21.1% a year ago (+7.6 pp); company target 40%", period: "Q2 FY27", base: "trade volume", source: "broker p.1; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {fact: "Ready-mix: volume +153% YoY to 2.73 lakh cu m; revenue +182% to Rs 129 cr; 35 plants", period: "Q2 FY27", base: "RMC business", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {fact: "Blended realisation Rs 5,486/t, +0.7% YoY and +2.3% QoQ; October prices above September", period: "Q2 FY27", base: "standalone (broker Exhibit 1)", source: "broker p.3; broker p.2"}
+memory_draft_check: []
+kpis:
+  - {id: india_volume, name_in_document: "Sales volume (India)", unit: "mt", disclosed: yes, where: "broker p.3 (Exhibit 1, 2); concall Pos", kind: own, latest: {value: 9.31, period: "Q2 FY27", base: "India", source: "broker p.3; Q2 FY26 7.90; -11.2% QoQ"}}
+  - {id: consolidated_volume, name_in_document: "Consolidated volume", unit: "mt", disclosed: yes, where: "broker p.1; concall Pos", kind: own, latest: {value: 10.52, period: "Q2 FY27", base: consolidated, source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.1 (+14%)"}}
+  - {id: blended_realisation, name_in_document: "Blended realisation", unit: "Rs/t", disclosed: yes, where: "broker p.3 (Exhibit 1, 3)", kind: own, latest: {value: 5486, period: "Q2 FY27", base: standalone, source: "broker p.3; Q1 FY27 5,360; Q2 FY26 5,447"}}
+  - {id: ebitda_per_t, name_in_document: "Blended EBITDA", unit: "Rs/t", disclosed: yes, where: "broker p.3 (Exhibit 1, 4)", kind: own, latest: {value: 912, period: "Q2 FY27", base: standalone, source: "broker p.3; Q1 FY27 1,024; Q2 FY26 1,078"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 16.6, period: "Q2 FY27", base: standalone, source: "broker p.3; Q2 FY26 19.8%"}}
+  - {id: power_fuel_pt, name_in_document: "Power and fuel cost", unit: "Rs/t", disclosed: yes, where: "broker p.3 (Exhibit 1, 5)", kind: own, latest: {value: 1747, period: "Q2 FY27", base: standalone, source: "broker p.3; Q2 FY26 1,316; Q1 FY27 1,412"}}
+  - {id: freight_pt, name_in_document: "Freight cost", unit: "Rs/t", disclosed: yes, where: "broker p.3 (Exhibit 1, 6)", kind: own, latest: {value: 1097, period: "Q2 FY27", base: standalone, source: "broker p.3; Q2 FY26 1,193; -8.1% YoY"}}
+  - {id: landed_fuel, name_in_document: "Landed fuel cost", unit: "Rs/kcal", disclosed: yes, where: "broker p.2; concall Neg", kind: own, latest: {value: 2.09, period: "Q2 FY27", base: "not stated", source: "broker p.2; Q2 FY26 1.66; Q1 FY27 1.95"}}
+  - {id: pet_coke_share, name_in_document: "Pet coke share of fuel mix", unit: "%", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 11, period: "Q2 FY27", base: "not stated", source: "broker p.2; 66% a year earlier"}}
+  - {id: capacity_utilisation, name_in_document: "Capacity utilisation", unit: "%", disclosed: yes, where: "broker p.3 (Exhibit 1)", kind: own, latest: {value: 49, period: "Q2 FY27", base: "not stated", source: "broker p.3; Q1 FY27 60%; Q2 FY26 46%"}}
+  - {id: trade_share_volume, name_in_document: "Trade share of volume", unit: "%", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 61, period: "Q2 FY27", base: "volume", source: "broker p.2"}}
+  - {id: tsr, name_in_document: "Thermal substitution rate", unit: "%", disclosed: yes, where: "concall Pos, Plan", kind: own, latest: {value: 5, period: "Q2 FY27 (approx.)", base: "not stated", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (cost benefit clearer at 6-8%)"}}
+  - {id: green_electricity_share, name_in_document: "Green electricity share of consumption", unit: "%", disclosed: yes, where: "concall Pos", kind: own, latest: {value: 65.2, period: "Q2 FY27", base: "not stated", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}}
+guidance:
+  - {item: "FY27 full-year volume", status: given, value: "40-41 mt, with the upper end possible", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated"}
+  - {item: "Installed capacity", status: given, value: "80 mt (concall: short-term); broker: over the next 2-3 years", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.1; perimeter not stated"}
+  - {item: "Meghalaya plant commissioning", status: given, value: "quarter ending 31-Mar-28 (broker: Q4FY28)", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.2; perimeter: this plant"}
+  - {item: "Landed fuel cost next quarter", status: given, value: "Rs 2.15-2.20/kcal (concall plan says about 2.20)", source: "broker p.2; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated"}
+  - {item: "Q3 cost and realisation direction", status: given, value: "Q3 costs broadly in line with Q2; Q3 realisations expected better than Q2; Q3 and Q4 reasonably better or similar to Q2", source: "broker p.2; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated"}
+  - {item: "Capex", status: given, value: "FY27 Rs 16-17 bn (Rs 9 bn spent in H1); H2 Rs 700-800 cr after H1 Rs 895 cr", source: "broker p.1; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated"}
+  - {item: "Effective tax rate FY27", status: given, value: "about 31-32% (old tax regime)", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated; conflicts with broker FY27E, see flags"}
+  - {item: "UAE volume FY27", status: given, value: "about 4-5 mt (H1 about 2.1 mt)", source: "broker p.1; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter: UAE subsidiary"}
+  - {item: "Renewable capacity", status: given, value: "about 80 MW added on the 667 MW base", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated"}
+  - {item: "Premium share", status: given, value: "target 40% of trade volumes (broker); exceed 40% over the next few years (concall)", source: "broker p.1; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter: trade premium share, base as stated"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Share price CMP Rs 22,735; market cap Rs 822 bn; equity shares 36 mn (face value Rs 10)", source: "broker p.1 (report date 26-Oct-26)", basis_note: "share count as stated by broker; no company share count in pack", date: 2026-10-26}
+  - {fact: "Broker target price Rs 28,245 (previous Rs 29,185), report date 26-Oct-26", source: "broker p.1", date: 2026-10-26}
+  - {fact: "Net debt/(cash) per broker's EV bridge: Rs (139) bn, i.e. net cash Rs 139 bn; broker basis and date not stated", source: "broker p.5 (Exhibit 12)", date: 2026-10-26}
+  - {fact: "Consolidated net cash per company: Rs 8,168 cr at group level; date and basis not stated in the concall summary", source: "concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json", balance_sheet_date: "not stated"}
+  - {fact: "Standalone balance sheet 31-Mar-26: cash and bank Rs 1,838 mn; loan funds Rs 15,932 mn; investments Rs 140,884 mn; net worth Rs 225,116 mn", source: "broker p.7", balance_sheet_date: "31-Mar-26", base: standalone}
+  - {fact: "Standalone FY26 revenue Rs 193,105 mn; EBITDA Rs 41,912 mn; reported PAT Rs 17,063 mn", source: "broker p.7", base: standalone, period: FY26}
+  - {fact: "Broker estimates (not company guidance): FY27E revenue Rs 235,910 mn; EBITDA Rs 44,931 mn; PAT Rs 20,199 mn. FY28E revenue Rs 265,099 mn; EBITDA Rs 56,842 mn; PAT Rs 27,099 mn", source: "broker p.7; broker p.5 (change in estimates)", base: standalone, period: "FY27E-FY28E (broker estimates)"}
+  - {fact: "Q2 revenue Rs 51.1 bn (+18.7% YoY), EBITDA Rs 8.5 bn, PAT Rs 2.1 bn (reported and recurring)", source: "broker p.3", base: standalone, period: "Q2 FY27"}
+  - {fact: "Capex: Rs 16-17 bn planned for FY27, of which Rs 9 bn spent in H1", source: "broker p.1; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json", period: FY27}
+break_signals:
+  - {signal: "Power and fuel cost Rs 1,747/t, +23.8% QoQ and +32.8% YoY; fuel cost to rise again next quarter", source: "broker p.3; broker p.2"}
+  - {signal: "EBITDA per tonne Rs 912, -10.9% QoQ and -15.3% YoY", source: "broker p.3"}
+  - {signal: "Capacity utilisation 49% in Q2 vs 60% in Q1", source: "broker p.3"}
+  - {signal: "Sequential volume -11.2% (9.31 mt vs 10.49 mt); the company says the quarter was seasonally soft, with a weak monsoon", source: "broker p.3; concall: Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {signal: "Trade receivables up about Rs 300 cr in the quarter", source: "concall: Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {signal: "Clinker production up 33% vs Sep-25; stock build expected to be absorbed over two quarters", source: "concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {signal: "Freight savings (Rs 1,097/t, -8% YoY) described by management as not one-off, but sustainability not yet established", source: "broker p.2; broker p.3; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+  - {signal: "Positive: October prices above September; thermal substitution up from about 2% to about 5%", source: "broker p.2; concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json"}
+web_facts: []
+flags:
+  - {type: conflict_net_cash, detail: "Net cash: Rs 8,168 cr (concall Pos, group level, date not stated) vs Rs 13,900 cr (broker p.5 Exhibit 12, basis and date not stated); both listed in valuation_inputs."}
+  - {type: conflict_tax_rate, detail: "FY27 effective tax rate: about 31-32% (concall Plan, old regime) vs 18.4% (broker p.7 FY27E; Q2 ETR 46.1% on broker p.3)."}

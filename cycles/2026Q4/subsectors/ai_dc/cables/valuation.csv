@@ -1,0 +1,78 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,mcap_cr,member,58629.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,mcap_cr,member,21270.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cables,KEI,KEI Industries Ltd,held,,mcap_cr,member,36058.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,mcap_cr,member,114404.0,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,net_debt_cr,member,87.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1665.08 Rs cr at 2026-09-30 not used
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,net_debt_cr,member,2417.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 648.06 Rs cr at 2026-09-30 not used
+ai_dc,cables,KEI,KEI Industries Ltd,held,,net_debt_cr,member,-1279.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 717.88 Rs cr at 2026-09-30 not used
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,net_debt_cr,member,-49.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 4851.73 Rs cr at 2026-09-30 not used
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,ebitda_ttm_cr,member,2427.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/APARINDS/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ebitda_ttm_cr,member,193.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,cables,KEI,KEI Industries Ltd,held,,ebitda_ttm_cr,member,1475.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/KEI/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,ebitda_ttm_cr,member,4685.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/POLYCAB/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,ev_cr,member,58716.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ev_cr,member,23687.8,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,cables,KEI,KEI Industries Ltd,held,,ev_cr,member,34779.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,ev_cr,member,114354.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,ev_ebitda_ttm,member,24.19,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ev_ebitda_ttm,member,122.71,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,cables,KEI,KEI Industries Ltd,held,,ev_ebitda_ttm,member,23.58,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,ev_ebitda_ttm,member,24.41,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,pe_ltm,member,42.5744,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pe_ltm,member,76.8819,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cables,KEI,KEI Industries Ltd,held,,pe_ltm,member,34.1539,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,pe_ltm,member,36.2478,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,pe_on_5y_avg_eps,member,77.69,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 180.2107 (DB freeze 2026-12-04)
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pe_on_5y_avg_eps,member,573.85,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.6198 (DB freeze 2026-12-04)
+ai_dc,cables,KEI,KEI Industries Ltd,held,,pe_on_5y_avg_eps,member,57.22,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 65.8873 (DB freeze 2026-12-04)
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,pe_on_5y_avg_eps,member,66.59,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 113.9888 (DB freeze 2026-12-04)
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,ltm_vs_5y_avg_eps,member,1.935,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 180.2107 (DB freeze 2026-12-04)
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ltm_vs_5y_avg_eps,member,8.184,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.6198 (DB freeze 2026-12-04)
+ai_dc,cables,KEI,KEI Industries Ltd,held,,ltm_vs_5y_avg_eps,member,1.675,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 65.8873 (DB freeze 2026-12-04)
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,ltm_vs_5y_avg_eps,member,1.841,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 113.9888 (DB freeze 2026-12-04)
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,pb,member,10.8706,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pb,member,,x,not_found,,,no,,,,no pb_derived and no screener page
+ai_dc,cables,KEI,KEI Industries Ltd,held,,pb,member,5.4102,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,pb,member,9.5269,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,dividend_yield,member,0.38,%,ok,,,yes,screener,stocks/APARINDS/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+ai_dc,cables,KEI,KEI Industries Ltd,held,,dividend_yield,member,0.12,%,ok,,,yes,screener,stocks/KEI/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,dividend_yield,member,0.61,%,ok,,,yes,screener,stocks/POLYCAB/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,cables,APARINDS,APAR Industries Limited,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,cables,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,cables,KEI,KEI Industries Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,cables,POLYCAB,Polycab India Limited,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,cables,MEDIAN,,,,mcap_cr,median,47343.85,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,mcap_cr,min,21270.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,mcap_cr,max,114404.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,net_debt_cr,median,19.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,net_debt_cr,min,-1279.1,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,net_debt_cr,max,2417.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,ebitda_ttm_cr,median,1951.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,ebitda_ttm_cr,min,193.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,ebitda_ttm_cr,max,4685.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,ev_cr,median,46748.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,ev_cr,min,23687.8,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,ev_cr,max,114354.6,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,ev_ebitda_ttm,median,24.3,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,ev_ebitda_ttm,min,23.58,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,ev_ebitda_ttm,max,122.71,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,pe_ltm,median,39.41,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,pe_ltm,min,34.15,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,pe_ltm,max,76.88,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,pe_on_5y_avg_eps,median,72.14,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,pe_on_5y_avg_eps,min,57.22,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,pe_on_5y_avg_eps,max,573.85,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.89,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,ltm_vs_5y_avg_eps,min,1.68,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,ltm_vs_5y_avg_eps,max,8.18,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,pb,median,9.53,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,pb,min,5.41,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,pb,max,10.87,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,dividend_yield,median,0.38,%,ok,3,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,dividend_yield,min,0.12,%,ok,3,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,dividend_yield,max,0.61,%,ok,3,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MEDIAN,,,,pe_median,median,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MIN,,,,pe_median,min,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,cables,MAX,,,,pe_median,max,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"

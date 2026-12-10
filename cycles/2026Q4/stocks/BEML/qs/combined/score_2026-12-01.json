@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "BEML",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 8,
+  "nps": 10,
+  "nns": 9,
+  "qs_weighted": 8.8,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 8
+  },
+  "qs": 8.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for BEML in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for BEML in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "ICICI Direct rates BEML Buy with Target ₹2765 vs CMP ₹1990 (+39%), anchoring valuation on FY28E earnings — clear upside stance",
+      "Specific growth engine: shift to Rail & Metro with a large closing order book of ~₹21,388 crore (Sep 30, 2026) underpinning multi‑year revenue visibility",
+      "Named, near‑term catalysts: H2 margin recovery from higher‑margin orders and improved execution; conversion of large rail & metro tender pipeline into executable orders",
+      "Quantified pipeline and triggers: participation in metro rolling‑stock tenders of ~₹6,000 crore plus ₹3,000–4,000 crore commuter opportunities; management targets ~₹20,000 crore total FY27 order inflows",
+      "Exports as incremental driver with milestones: export order book ~$120m, L1 ~$25m, targeted to ~$200m by FY27‑end, reinforcing medium‑term upside",
+      "Upward guidance inflection: management expects FY27 full‑year growth to exceed 35% (earlier 30%), with modelled EBITDA rising from ₹299 crore (FY26) to ₹942 crore (FY28E) and EPS to ₹69 — supporting re‑rating potential"
+    ],
+    "brs": [
+      "Most material broker‑flagged risk is execution/timely order conversion — thesis explicitly conditional on converting backlog and achieving higher‑margin mix; otherwise FY28E multiple would overstate value",
+      "Working‑capital and cash‑flow volatility highlighted as a constraint on financial flexibility, indicating operational sensitivity even amid growth",
+      "Near‑term margin pressure from higher material costs, product mix, and timing of long‑lead item execution flagged as a real but manageable headwind",
+      "Dependence on winning and executing large metro/rail tenders and defence orders underscores order‑win/concentration risk typical of project businesses",
+      "No governance, fraud, or regulatory enforcement actions mentioned by the broker in risk_factors or themes — risks are operational rather than structural",
+      "Broker sentiment remains positive (Buy, +39% potential), indicating risks are weighed but considered manageable rather than thesis‑breaking"
+    ],
+    "nps": [
+      "Sep 22, 2026: Largest-ever single order of Rs 5,400 crore from NHSRCL for MAHSR B28 high-speed trainsets (supply and maintenance) — a thesis-changing, company-specific contract with clear execution scope; articles carry margin ≥ +0.2",
+      "Coverage states order book jumps to ~Rs 22,000 crore (~5x TTM revenue), indicating a step-change in backlog and visibility tied to the same order",
+      "Multiple Nov 1–4, 2026 reports show active indigenous bullet train manufacturing at BEML’s Bengaluru facility (minister review, squeeze test, systems like HVAC/couplers) — corroborates capability and momentum on the HSR program linked to the order",
+      "Nov 30, 2026: Additional LoA from Coal India for 190T mining dumpers worth Rs 3.2 billion (company-specific order win; margin ≥ +0.2) — supportive but not required for the top score",
+      "Sep 2 and Oct 9, 2026: Further orders (Rs 1.81 billion Vande Bharat trainsets; Rs 755.8 million export/maintenance) and a 60-ton electric mining truck launch — incremental positives reinforcing the core thesis-reset from the HSR win"
+    ],
+    "nns": [
+      "No news items report SEBI/CBI/ED/IT enforcement, fraud/accounting issues, defaults, or bankruptcy within the window — no auto-cap triggers",
+      "Nov 13, 2026 article notes a share-price pullback after a 52-week high but pairs it with a bullish ICICI Direct view and 39% upside — a market move, not an operational or regulatory negative",
+      "Across the set, there are no company-specific reports of missed guidance, customer disputes, executive exits, or adverse regulatory orders",
+      "Overall negative tone in the window is minimal and not tied to any substantive company-specific setback, supporting a high NNS score"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 22,
+      "news": 0
+    },
+    "max_age_days": 22,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for BEML in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BEML/broker/Q2FY27/score_2934cffe70f5c106716c90d6_n1.json",
+      "anchor_date": "2026-11-09",
+      "age_days": 22,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "2934cffe70f5c106716c90d6"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BEML/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

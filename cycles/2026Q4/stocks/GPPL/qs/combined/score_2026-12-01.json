@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "GPPL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 7
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for GPPL"
+    ],
+    "rss": [
+      "no concall score found for GPPL"
+    ],
+    "bos": [
+      "no broker score found for GPPL"
+    ],
+    "brs": [
+      "no broker score found for GPPL"
+    ],
+    "nps": [
+      "Government approval: The Ministry of Ports, Shipping and Waterways extended GPPL’s permission to handle EXIM of petroleum products at Pipavav under Rule 16(1) of the Petroleum Rules, 2002, remaining valid until the PESO clearance expires — a company-specific regulatory green light that preserves a key operating segment (2026-10-22).",
+      "The above regulatory extension is directly tied to GPPL’s operations (petroleum cargo handling) and is presented as in the public interest, indicating continuity of volumes/revenue potential in that segment rather than generic sector chatter.",
+      "Financials and payout: For the September quarter, GPPL reported revenue from operations of ₹3.39 billion and net profit of ₹1.53 billion, alongside a ₹3/share dividend declaration (2026-11-04), underscoring profitability and shareholder return.",
+      "Deduplication note: Multiple articles repeat the same petroleum EXIM extension and the same quarterly results/dividend; they are treated as one underlying positive development each."
+    ],
+    "nns": [
+      "No articles in the window carry a negative margin (≤ −0.2); coverage is neutral-to-positive, with no company-specific adverse events reported.",
+      "There is no mention of enforcement actions (CBI/SEBI/ED/IT), fraud/accounting issues, defaults, or bankruptcies in any theme_name or theme_details.",
+      "Operational data (Q2 container throughput of 192,000 TEUs) is neutral and not framed as a miss or decline.",
+      "Given the absence of any company-specific negative developments in the covered period, the news flow reads clean."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for GPPL"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for GPPL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GPPL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

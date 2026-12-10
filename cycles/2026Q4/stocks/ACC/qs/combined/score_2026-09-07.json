@@ -1,0 +1,116 @@
+{
+  "part": "combined",
+  "ticker": "ACC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement / building materials",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 4,
+  "brs": 6,
+  "nps": 5,
+  "nns": 6,
+  "qs_weighted": 5.5,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 4
+  },
+  "qs": 5.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Capacity expansion on track with installed capacity expected to reach 119 MT by year-end; ~10.2 MT in the pipeline and trial runs started at Dahej (1.2 MT) with multiple projects commissioned/in trial (Salai Banwa, Bhatinda, Jodhpur, Kalamboli, Warisaliganj)",
+      "July trade volumes already up 8% YoY; management reaffirmed ~8% full-year growth target with trade mix expected to remain >75%",
+      "Mix upgrade delivered: trade sales rose to 78% (from 74%) and premium products to 34% of trade, supporting revenue quality and earnings",
+      "Operational momentum evidenced by EBITDA margin expansion to 16.7% (+331 bps) and EBITDA/ton of INR931 alongside net operating cost reduced to INR4,241/ton, slightly better than full-year target of INR4,250/ton",
+      "Renewable power ramp (973 MW green, 228 MW WHRS) cut unit power cost to ~INR4.9/kWh; clear medium-term plan to 60% green share by FY28 and 8–10 MT annual organic additions from FY28"
+    ],
+    "rss": [
+      "Major project delays: Maratha clinker line slipped further to FY28 and Mundra pushed ~18–24 months (implying ~2029), deferring capacity-driven growth and cost benefits",
+      "Management flagged escalation risk from higher imported fuel and freight costs tied to West Asia disruptions, with potential for further Q2 cost pressure if escalation continues",
+      "Volumes declined 7% YoY (trade −2%, non-trade −21%) due to severe external disruptions (diesel availability, packing bag shortages, geopolitical tensions)",
+      "Underutilization at ~65% and temporary plant suspensions (about six months downtime; ~3.5 MT annual capacity affected) reduce near-term operating leverage",
+      "Profitability headwinds in adjacencies: RMC EBITDA margin fell to ~7% from ~14–15% in prior quarters; ancillary fly ash sales down to ~INR15 crore vs ~INR50 crore QoQ, limiting non-core support to earnings",
+      "Mitigations (trade-led mix, curtailing low/negative-EBITDA volumes, inventory buffers for clinker/coal, long-term fly ash ties, renewable/logistics savings) are in progress but not yet a fully proven offset to the above risks"
+    ],
+    "bos": [
+      "Broker rating is Neutral with TP INR1,270 vs CMP INR1,341 (−5% downside), indicating limited upside conviction",
+      "Key positive specific catalysts cited but mid/long-dated: SEBI NOC for ACC–ACEM amalgamation (NCLT application filed; completion expected during FY27)",
+      "Project timing catalysts are pushed out: Kalamboli 1.0 mtpa commercial commissioning only in 2QFY28; Salai Banwa 2.4 mtpa still in trial operations",
+      "Thesis explicitly contingent on realization recovery and cost normalisation; absent these, valuation case “would weaken materially”",
+      "Earnings miss and material cuts to FY27E/FY28E EBITDA reduce near-term confidence despite named catalysts"
+    ],
+    "brs": [
+      "Worst risk flagged: if realizations and fuel/logistics costs do not ease, “the valuation multiple and earnings trajectory … will be untenable” with further estimate cuts",
+      "Operational cost pressures are acute: EBITDA/t fell to INR404 with elevated fuel (INR1.67/kcal) and higher freight compressing margins",
+      "Execution/timing risk on capacity additions (Salai Banwa trial runs; Kalamboli commissioning only in 2QFY28) could delay scale/margin recovery",
+      "Demand softness expected near term (seasonal monsoon, geopolitical/input-cost volatility), weighing on volumes and pricing",
+      "Cash-flow volatility and funding sensitivity highlighted: FY26 CFO −INR11,745m and FCF −INR25,046m with low closing cash (INR4,791m), increasing reliance on operating recovery",
+      "No governance or regulatory enforcement actions flagged by the broker; risks are operational/macro rather than structural"
+    ],
+    "nps": [
+      "ACC announced a company-specific move: acquisition of a 26% stake in Amplus Andhra Power Pvt Ltd for USD 0.55 million (INR 53.1 million) in cash on 2026-07-28; credible but very small in scale for a large cement player, implying limited near-term impact",
+      "HSBC research (2026-06-17) cited easing cost inflation (softer crude and PP bag prices) and stable demand; ACC is mentioned but this is a sector-wide tailwind rather than an idiosyncratic catalyst",
+      "Crude price slump piece (2026-06-15) noted ACC’s stock up 1.8% on lower oil; this is a macro/sector effect benefiting most cement makers, not a company-specific development",
+      "‘North American Chemical Industry…’ article (2026-06-09) refers to the American Chemistry Council (ACC) and not ACC Ltd; excluded as non-company-specific"
+    ],
+    "nns": [
+      "SEBI administrative warning letter to ACC disclosed on 2026-08-05 regarding a lapse in capturing information on insiders with UPSI — a company-specific compliance shortfall tied to insider trading regulations",
+      "The item is a warning/advisory with no reported fine, raid, prosecution, or operational restriction, indicating a moderate, contained issue rather than a severe enforcement action",
+      "No other company-specific negative developments appear in the window; remaining coverage is positive or sector-generic, so this single item anchors the negative read without indicating systemic stress"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 35,
+      "broker": 45,
+      "news": 0
+    },
+    "max_age_days": 45,
+    "concall_minus_broker_days": 10
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ACC/concall/Q1FY27/score_6a715f124e7abff3c6ea10fd.json",
+      "anchor_date": "2026-08-03T19:58:36.000Z",
+      "age_days": 35,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a715f124e7abff3c6ea10fd",
+        "run_name": "ACC_Q1FY27_6a715f124e7abff3c6ea10fd"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ACC/broker/Q1FY27/score_397c1fff11eb34afb8b6e1cf_n1.json",
+      "anchor_date": "2026-07-24",
+      "age_days": 45,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "397c1fff11eb34afb8b6e1cf"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ACC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

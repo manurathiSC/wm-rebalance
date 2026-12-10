@@ -1,5 +1,7 @@
 ticker: JSWSTEEL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/JSWSTEEL/ppt/Q2FY27/PPT_JSWSTEEL_Q2FY27_b5eb78a62109e62e9aed5f2a.json", kind: deck, period: "Q2 FY27 / H1 FY27, FY26 PF and reported comparatives", doc_date: 2026-10-23}
@@ -58,7 +60,7 @@ guidance:
   - {item: "Consolidated FY27 volumes: production 29.75 mt, sales 28.6 mt", status: given, value: "production 29.75 mt; sales 28.6 mt", source: "deck p.28"}
   - {item: "FY27 capex Rs 22,000-24,000 cr", status: given, value: "Rs 22,000-24,000 cr", source: "deck p.40; concall: Plan_JSWSTEEL_Q2FY27 (bullet 4)"}
   - {item: "India capacity target 62 mt by FY32 (plus JVs)", status: given, value: "62 mt India, 16 mt JVs by FY32E", source: "deck p.9"}
-  - {item: "India capacity goal 78 mt by 2032 (basis differs from deck, see flags)", status: given, value: "78 mt", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 5); concall: Pos_JSWSTEEL_Q2FY27 (bullet 4)"}
+  - {item: "India capacity goal by FY32 (deck basis; JVs add 16 mt)", status: given, value: "62 mt", source: "deck p.9"}
   - {item: "Approved capacity 64.8 mt FY31E, 79.5 mt FY32E (group incl. USA and JVs)", status: given, value: "64.8 mt FY31E; 79.5 mt FY32E", source: "deck p.9"}
   - {item: "JSW JFE JV expansion of 5 mtpa to 9.5 mt total by FY31", status: given, value: "9.5 mt by FY31", source: "deck p.9; concall: Plan_JSWSTEEL_Q2FY27 (bullet 13)"}
   - {item: "Utkal phase-2 (5 mtpa) approved, total site 10 mt; Phase-1 commissioning Q3 FY30 and Q1 FY31", status: given, value: "Q3 FY30 / Q1 FY31", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 6); deck p.41"}
@@ -78,11 +80,19 @@ guidance:
   - {item: "JV peak net debt modelled through a calibrated simulation; JV debt to decline progressively", status: given, value: null, source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 25)"}
   - {item: "Dividend policy", status: not_in_this_document, value: null, source: "deck (whole); concall Pos/Neg/Plan read"}
   - {item: "Quantified EBITDA or margin guidance for FY27", status: not_in_this_document, value: null, source: "deck (whole); concall Pos/Neg/Plan read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a spread peak; FY26 reported profit included a large exceptional gain)"]
+  reason: "Integrated Indian steelmaker earning a spread on ore and coal; EV/EBITDA on a mid-cycle view with capacity and earnings-normalisation cross-checks."
+  follows: "metal/integrated_steel note section 4 (mid-cycle or forward EBITDA basis is the note's choice; code computes TTM only)"
+  needs_input: ["ev_per_tonne: installed capacity not in valuation_inputs (only capex mix), metric not computed by code", "mid-cycle or forward EBITDA: code computes TTM only", "net debt: deck figure (30-Sep-26) vs DB FY-end figure in the code metric; use deck number", "reported vs pro-forma profit: FY26 exceptional gain distorts pe_ltm; use pe_on_5y_avg_eps with that in mind", "JSW JFE Steel and JVs (equity-accounted): value of the JV stakes not in profile, check if a separate part is needed"]
 valuation_inputs:
   - {fact: "Net debt Rs 44,482 cr at 30-Sep-26; cash Rs 21,768 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.37"}
   - {fact: "Net debt Rs 46,157 cr at 30-Jun-26; Rs 79,153 cr at 30-Sep-25", balance_sheet_date: "30-Jun-26 / 30-Sep-25", base: consolidated, source: "deck p.37"}
-  - {fact: "Company LTM leverage 1.28x implies LTM EBITDA of about Rs 34,750 cr (d) 44,482 / 1.28; LTM from deck p.33 gives Rs 32,955 cr reported (d) and Rs 33,967 cr adjusted (d)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.33, p.37 (see flags)"}
+  - {fact: "Company LTM leverage 1.28x implies LTM EBITDA of about Rs 34,750 cr (d) 44,482 / 1.28; LTM from deck p.33 gives Rs 32,955 cr reported (d) and Rs 33,967 cr adjusted (d)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.33, p.37"}
   - {fact: "Q2 FY27 PAT Rs 5,359 cr, of which JV share Rs 292 cr; H1 FY27 PAT Rs 10,055 cr, JV share Rs 194 cr", period: "Q2 / H1 FY27", base: consolidated, source: "deck p.33"}
   - {fact: "Diluted EPS Rs 21.59 for Q2 FY27 implies about 248.2 cr shares (d) 5,359 / 21.59; Rs 40.61 for H1", share_count: "about 248.2 cr (Q2, diluted, implied)", source: "deck p.33 (d)"}
   - {fact: "FY26 PF PAT Rs 8,575 cr vs reported Rs 25,508 cr; reported includes exceptional gain Rs 17,359 cr; PF exceptional Rs (611) cr", period: "FY26", base: "PF vs reported consolidated", source: "deck p.33"}
@@ -107,10 +117,4 @@ break_signals:
   - {signal: "Scheduled maintenance at Texas plate and pipe mill and shutdown effects at overseas units", source: "concall: Neg_JSWSTEEL_Q2FY27 (bullet 5)"}
   - {signal: "Standalone Q2 FY27 PAT 3,396 cr vs Q2 FY26 2,417 cr; consolidated depends on JV share and finance cost; interest cost down 29% YoY", source: "deck p.34, p.48"}
 web_facts: []
-flags:
-  - {type: net_debt_ebitda_base, detail: "Company states ND/EBITDA 1.28x (LTM) on net debt Rs 44,482 cr, implying LTM EBITDA of about Rs 34,750 cr (d). From deck p.33 (FY26 PF + H1 FY27 - H1 FY26 PF) LTM is Rs 32,955 cr reported (d) and Rs 33,967 cr adjusted (d). The base of the 1.28x is not shown in the pack."}
-  - {type: deleveraging_amount, detail: "Deck p.38 says deleveraging of about Rs 37,000 cr completed. Deck p.37 shows net debt down Rs 34,671 cr (d) from Rs 79,153 cr at 30-Sep-25 and Rs 1,675 cr (d) from 30-Jun-26. Concall Pos bullet 6 says gross debt fell by more than Rs 29,000 cr in H1. The Rs 37,000 cr base is not stated."}
-  - {type: capex_plan_total, detail: "Deck p.40: total programme Rs 1,59,538 cr (incl. Rs 96,888 cr carry-forward); balance to be spent Rs 1,48,402 cr. Concall Plan bullet 14 says the total plan rose from Rs 1.3 lakh cr to Rs 1.48 lakh cr. The concall figure equals the deck balance, not the deck total. Basis not reconciled."}
-  - {type: capacity_goal_basis, detail: "Deck p.9: India capacity 62 mt by FY32 (+ JVs, 16 mt). Concall Plan bullet 5 and Pos bullet 4: '78 mt India capacity goal by 2032'. 62 + 16 = 78 (d) only if JVs are included; deck p.9 also says 5.5 mt expansion at JJSL while deck p.5 and concall say 5 mtpa."}
-  - {type: utkal_phase_naming, detail: "Deck p.5 and p.40 call the 5 mtpa Utkal project 'Phase-II' (Rs 16,150 cr announced at Q2). Deck p.41 calls it 'Phase-I 5 mtpa greenfield' with two 8 mtpa pellet plants, BF and HSM by Q3 FY30. Concall Plan bullet 6 says Phase-2 approved, Phase-1 under construction, total site 10 mt."}
-  - {type: standalone_q2_fy26_volumes, detail: "Deck p.47 (standalone, restated) shows Q2 FY26 crude steel production and steel sales both 5.81 mt; other Q2 FY26 volume figures in deck p.25 and p.28 are on a different basis. Worth confirming the restated base before use."}
+flags: []

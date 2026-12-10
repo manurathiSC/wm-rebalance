@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "IRBINVIT",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 7
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for IRBINVIT"
+    ],
+    "rss": [
+      "no concall score found for IRBINVIT"
+    ],
+    "bos": [
+      "no broker score found for IRBINVIT"
+    ],
+    "brs": [
+      "no broker score found for IRBINVIT"
+    ],
+    "nps": [
+      "IRB InvIT Fund launched an Rs18bn (US$188m) QIP of new units at Rs63, a 3.1% discount to prior close — a material, company-specific capital-raising event",
+      "Proceeds earmarked for strategic acquisitions and repayment of existing debt, directly supporting growth and balance-sheet strengthening",
+      "Placement includes an upsize option of Rs2bn, indicating potential additional firepower for expansion",
+      "Credible execution signaled by named lead managers/bookrunners (CLSA, Kotak, Motilal Oswal)",
+      "Article carries a strong positive sentiment margin (0.75 − 0.10 = +0.65), clearly qualifying for the positive pool"
+    ],
+    "nns": [
+      "No articles in the window report company-specific negatives such as disputes, missed milestones, or adverse regulatory actions",
+      "No enforcement/fraud/default/bankruptcy keywords (CBI/IT/SEBI/ED, fraud, default) appear in the coverage; thus no auto-cap triggers",
+      "The only covered item is a positive-leaning QIP launch (margin +0.65) aimed at growth and deleveraging, not a stress event",
+      "No mixed or negative-margin items (≤ −0.2) are present in the news set for this period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for IRBINVIT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for IRBINVIT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRBINVIT/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

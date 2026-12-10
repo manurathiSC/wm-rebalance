@@ -1,0 +1,98 @@
+{
+ "ticker": "ABB",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 6,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 9,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/ABB/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/ABB/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/ABB/combined/score_2026-09-07.json",
+   "bytes": 5239,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ABB/combined/score_2026-12-01.json",
+   "bytes": 5540,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ABB/broker/Q2FY27/score_15f97992e88fe4c0ad53863b_n3.json",
+   "bytes": 2362,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q2FY27/Main_ABB_Q2FY27_15f97992e88fe4c0ad53863b.json",
+   "bytes": 40927,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q2FY27/Main_ABB_Q2FY27_cd4290b1ce645150d9ef6456.json",
+   "bytes": 71217,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q2FY27/Main_ABB_Q2FY27_eccfcd54c8e7172eb13e9406.json",
+   "bytes": 43754,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q2FY27/Metadata_ABB_Q2FY27_15f97992e88fe4c0ad53863b.json",
+   "bytes": 355,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q2FY27/Metadata_ABB_Q2FY27_cd4290b1ce645150d9ef6456.json",
+   "bytes": 380,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q2FY27/Metadata_ABB_Q2FY27_eccfcd54c8e7172eb13e9406.json",
+   "bytes": 365,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q1FY27/Main_ABB_Q1FY27_b7089b3c7227cc937c371712.json",
+   "bytes": 70539,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q1FY27/Main_ABB_Q1FY27_ea92ec7197a10eceff7d62c7.json",
+   "bytes": 100233,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q1FY27/Metadata_ABB_Q1FY27_b7089b3c7227cc937c371712.json",
+   "bytes": 380,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ABB/Q1FY27/Metadata_ABB_Q1FY27_ea92ec7197a10eceff7d62c7.json",
+   "bytes": 374,
+   "status": "downloaded"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "ticker": "FINCABLES",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/FINCABLES/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abffc053-55e6-4df4-9fa1-85cfc5d3cc35.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23413097/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a8becd18-34ce-4439-8cda-e4fbb5971a65.pdf",
+    "rec": "https://www.finolex.com/UploadedAudio/Qtr2.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

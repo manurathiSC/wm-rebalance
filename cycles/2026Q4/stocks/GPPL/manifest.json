@@ -1,0 +1,46 @@
+{
+ "ticker": "GPPL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "db_broker_docs": 0,
+  "news": 3,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/GPPL/Q2FY27/ empty",
+  "broker: S3 folder aiBrokerReport_output/GPPL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/GPPL/Q2FY27/ empty",
+  "concall: DB fallback rows 0",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/GPPL/combined/score_2026-09-07.json",
+   "bytes": 3071,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/GPPL/combined/score_2026-12-01.json",
+   "bytes": 3173,
+   "status": "kept/downloaded"
+  }
+ ]
+}

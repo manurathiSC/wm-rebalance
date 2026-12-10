@@ -1,0 +1,17 @@
+{"ticker": "INDIGRID", "verdict": "fail", "checked_numbers": 34,
+ "issues": [
+  {"check": 1, "where": "Story, risk (c): \"NAV: Rs 138.5, sensitive to the risk-free rate (mgmt cites 6.8 to 7.2%)\"",
+   "problem": "The 6.8% to 7.2% risk-free range is attributed to management, but it comes from an analyst's question. Management only gave the split of the NAV fall (about 50% risk-free rate, 25-30% tax rate).",
+   "evidence": "transcript_Nov_2026.txt p.8: the analyst (Deep) says \"it is due to increase in the risk-free rate from 6.8% to 7.2%\" and cites it from the PPT; Harsh Shah replies only with the 50% and 25-30% split. Deck p.14 says only \"upward revision of the risk free rate\", with no numbers. The pack profile (section A, nav_per_unit fact) also says \"analyst cites\".",
+   "fix": "Write \"analyst cites 6.8 to 7.2% (call p.8; not confirmed by mgmt)\", or drop the range."},
+  {"check": 2, "where": "KPI table: `operational_revenue` G, `solar_cuf` G; `avg_cost_of_debt` A, `ebitda_to_interest` A, `units_outstanding` A",
+   "problem": "mark_rule_default gives G only for \"met or beat guidance, or improving YoY and QoQ\". Operational revenue and solar CUF are marked G on a year-ago comparison alone (+8.4%; 22% vs 20.9%), with no guidance and no prior-quarter value in the pack (card says \"Last quarter not in pack\"). The three A marks have no guidance, no comparator and no trend (card says \"No guidance or comparator in pack\"); `units_outstanding` is called a \"dilution flag, not a performance mark\" but still gets a mark. A mark with no basis should be n/d or marked on the evidence the rule asks for.",
+   "evidence": "config/sectors/infra.yaml mark_rule_default: G = guidance met or improving YoY and QoQ; A = in line or mixed; \"Marks are against the company's own guidance and trend\". Deck p.6 and p.11 give only Q2 FY26 vs Q2 FY27. Q1 FY27 operational revenue and CUF are not in B. This does not change the call: none of these are core KPIs.",
+   "fix": "Mark operational_revenue and solar_cuf A (or n/d for the missing QoQ), mark avg_cost_of_debt, ebitda_to_interest and units_outstanding n/d (no basis) or state the basis for the mark, and keep the stated gap."}
+ ],
+ "flags": [
+  {"check": 10, "where": "What the price assumes: implied unit price Rs 195.9 (d 18,663 / 95.26) and the price/NAV and yield figures built on it",
+   "note": "The card's own derived figures are not in section C. They combine a market cap dated 2026-12-09 with a unit count at 30-Sep-26 and a NAV at 30-Sep-26. The card says the unit price is not in the pack and shows the dates. The arithmetic checks (1.41x, 8.4%). Section-C numbers themselves match: mcap 18,663, TTM EBITDA 3,336, P/E 31.2, P/B 2.78, dividend yield 6.85, EV/EBITDA and pe_median not_found. The method is printed as \"proposed\" (section C says PROPOSED). Valuation is not used as a mark or as the reason for the call."},
+  {"check": 10, "where": "Return since the last rebalance: \"the three sub-sector peers returned -2.5%\"",
+   "note": "This is a peer comparison on the card (cards do not compare with peers). It comes from pack s.3, so it is a number with a source, but it is peer context."}
+ ]}

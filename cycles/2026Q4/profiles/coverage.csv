@@ -1,133 +1,133 @@
 ticker,group,portfolios,deck,broker_count,concall,transcript_tokens,news,input_plan,latest_broker,deck_source,scope
-ABB,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-ACC,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-ACMESOLAR,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-ADANIENSOL,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+ABB,can_add,Infra:eligible;AI&DC:eligible,yes,3,transcript only,14405,yes,deck+concall,ICICI Direct Research,screener,infra_aidc
+ACC,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Choice Institutional Equities,screener,infra_aidc
+ACMESOLAR,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Centrum Broking,screener,infra_aidc
+ADANIENSOL,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 ADANIENT,can_add,AI&DC:eligible,no,0,summary,,yes,concall only,,,infra_aidc
-ADANIGREEN,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+ADANIGREEN,can_add,Infra:eligible,no,0,summary,,yes,concall only,,,infra_aidc
 ADANIPORTS,holding,Infra:held,no,3,summary,,yes,broker+concall,Emkay Global Financial Services Ltd.,,infra_aidc
-ADANIPOWER,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-AHLUCONT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-AMBUJACEM,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+ADANIPOWER,can_add,Infra:eligible,yes,1,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
+AHLUCONT,can_add,Infra:eligible,yes,3,summary,,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
+AMBUJACEM,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Choice Institutional Equities,screener,infra_aidc
 ANANTRAJ,holding,AI&DC:held,yes,0,none,,yes,deck only,,s3,infra_aidc
 APARINDS,holding,Infra:held;AI&DC:eligible,yes,1,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
 APLAPOLLO,holding,Metal:held,yes,10,summary,,yes,deck+concall,Mirae Asset Sharekhan,"screener (S3 deck was transaction deck, re-fetched 10-Dec)",now
-ATLANTAELE,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+ATLANTAELE,can_add,Infra:eligible,yes,1,summary,,yes,deck+concall,Motilal Oswal Financial Services,screener,infra_aidc
 BAGMANE,holding,Realty:held,yes,0,transcript,10807,yes,deck+concall,,screener/company site (re-fetched 10-Dec),now
 BBOX,holding,AI&DC:held,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
-BEML,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+BEML,can_add,Infra:eligible,yes,1,none,,yes,deck only,ICICI Direct,screener,infra_aidc
 BHARTIARTL,holding,AI&DC:held,no,1,summary,,yes,broker+concall,ICICI Direct,,infra_aidc
-BHEL,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+BHEL,can_add,Infra:eligible,yes,3,none,,yes,deck only,Joindre Capital Services Ltd.,screener,infra_aidc
 BIRET,holding,Realty:held,yes,0,none,,yes,deck only,,s3,now
 BIRLACORPN,can_add,Infra:eligible,no,2,summary,,yes,broker+concall,Axis Direct,,infra_aidc
 BLUESTARCO,holding,AI&DC:held,yes,2,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
 BRIGADE,holding,Realty:held,yes,1,summary,,yes,deck+concall,PL Capital,s3,now
-CAPINVIT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+CAPINVIT,can_add,Infra:eligible,yes,0,transcript only,7202,yes,deck+concall,,screener,infra_aidc
 CEIGALL,can_add,Infra:override,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
-CEMPRO,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-CESC,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+CEMPRO,can_add,Infra:eligible,yes,1,summary,,yes,deck+concall,ICICI Securities,screener,infra_aidc
+CESC,can_add,Infra:eligible,yes,2,none,,yes,deck only,ICICI Securities,screener,infra_aidc
 CGPOWER,holding,Infra:held;AI&DC:held,no,2,summary,,yes,broker+concall,Motilal Oswal Financial Services,,infra_aidc
-CUBEINVIT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+CUBEINVIT,can_add,Infra:eligible,yes,0,transcript only,8304,yes,deck+concall,,screener,infra_aidc
 CUMMINSIND,holding,Infra:eligible;AI&DC:held,no,4,transcript,11742,yes,broker+concall,Mirae Asset Sharekhan,,infra_aidc
-DALBHARAT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-DIACABS,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
+DALBHARAT,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Axis Securities,screener,infra_aidc
+DIACABS,can_add,Infra:eligible;AI&DC:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 DLF,holding,Realty:held,yes,1,summary,,yes,deck+concall,ICICI Securities,s3,now
-ELECON,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+ELECON,can_add,Infra:eligible,yes,1,summary,,yes,deck+concall,Axis Direct,screener,infra_aidc
 EMBASSY,holding,Realty:held,yes,0,transcript,9142,yes,deck+concall,,s3,now
-EMMVEE,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-ENGINERSIN,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+EMMVEE,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+ENGINERSIN,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
 ENRIN,holding,Infra:held,yes,0,transcript,12975,yes,deck+concall,,screener,infra_aidc
 ESDS,can_add,AI&DC:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
-FINCABLES,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-GMRAIRPORT,can_add,Infra:override,,,,,,NOT PULLED,,,infra_aidc
+FINCABLES,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+GMRAIRPORT,can_add,Infra:override,no,2,summary,,yes,broker+concall,Emkay Global Financial Services Ltd.,,infra_aidc
 GODREJPROP,holding,Realty:held,yes,3,summary,,yes,deck+concall,Systematix Shares and Stocks (India) Limited,s3,now
-GPPL,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+GPPL,can_add,Infra:eligible,yes,0,transcript only,8389,yes,deck+concall,,screener,infra_aidc
 GRASIM,can_add,Infra:eligible,yes,3,summary,,yes,deck+concall,Mirae Asset Sharekhan,screener,infra_aidc
-GRINFRA,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+GRINFRA,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 GVT&D,holding,Infra:eligible;AI&DC:held,yes,2,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
-HFCL,can_add,AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
+HFCL,can_add,AI&DC:override,yes,2,summary,,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
 HINDALCO,holding,Metal:held,yes,4,summary,,yes,deck+concall,ICICI Direct,s3,now
-INDIACEM,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+INDIACEM,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 INDIGRID,holding,Infra:held,yes,0,transcript,9721,yes,deck+concall,,screener,infra_aidc
-INDUSINVIT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-INDUSTOWER,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-INOXGREEN,can_add,Infra:override;AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
-INOXWIND,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-IRB,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-IRBINVIT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+INDUSINVIT,can_add,Infra:eligible,no,0,none,,yes,NONE → web search,,,infra_aidc
+INDUSTOWER,can_add,Infra:eligible,no,1,summary,,yes,broker+concall,Motilal Oswal Financial Services,,infra_aidc
+INOXGREEN,can_add,Infra:override;AI&DC:override,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+INOXWIND,can_add,Infra:eligible;AI&DC:eligible,yes,2,summary,,yes,deck+concall,JM Financial Institutional Securities Limited,screener,infra_aidc
+IRB,can_add,Infra:eligible,no,0,summary,,yes,concall only,,,infra_aidc
+IRBINVIT,can_add,Infra:eligible,no,0,none,,yes,NONE → web search,,,infra_aidc
 JINDALSTEL,holding,Metal:held,yes,3,summary,,yes,deck+concall,Systematix Shares and Stocks (India) Limited,s3,now
-JKCEMENT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-JKLAKSHMI,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+JKCEMENT,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Axis Direct,screener,infra_aidc
+JKLAKSHMI,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Axis Direct,screener,infra_aidc
 JSL,holding,Metal:held,yes,3,summary,,yes,deck+concall,Systematix Shares and Stocks (India) Limited,s3,now
-JSWCEMENT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+JSWCEMENT,can_add,Infra:eligible,yes,1,summary,,yes,deck+concall,PL Capital,screener,infra_aidc
 JSWINFRA,holding,Infra:held,yes,2,summary,,yes,deck+concall,PL Capital,screener,infra_aidc
 JSWSTEEL,holding,Metal:held,yes,2,summary,,yes,deck+concall,Systematix Shares and Stocks (India) Limited,s3,now
-KEC,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
+KEC,can_add,Infra:eligible;AI&DC:eligible,yes,2,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
 KEI,holding,Infra:held;AI&DC:held,yes,3,summary,,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
-KIRLOSENG,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-KPIL,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+KIRLOSENG,can_add,Infra:eligible;AI&DC:eligible,yes,1,summary,,yes,deck+concall,IDBI Capital,screener,infra_aidc
+KPIL,can_add,Infra:eligible,yes,2,transcript only,13655,yes,deck+concall,Systematix Shares and Stocks (India) Limited,screener,infra_aidc
 KRN,holding,AI&DC:held,yes,0,transcript,11503,yes,deck+concall,,screener,infra_aidc
 KRT,holding,Realty:held,yes,0,none,,yes,deck only,,s3,now
-LODHA,can_add,AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
+LODHA,can_add,AI&DC:override,yes,2,summary,,yes,deck+concall,Mirae Asset Sharekhan,s3,infra_aidc
 LT,holding,Infra:held;AI&DC:eligible,yes,3,summary,,yes,deck+concall,Motilal Oswal,screener,infra_aidc
-LTTS,can_add,AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-MARINE,can_add,AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
+LTTS,can_add,AI&DC:eligible,yes,3,summary,,yes,deck+concall,Mirae Asset Sharekhan,screener,infra_aidc
+MARINE,can_add,AI&DC:override,yes,0,none,,yes,deck only,,screener,infra_aidc
 MINDSPACE,holding,Realty:held,yes,0,transcript,10964,yes,deck+concall,,screener/company site (re-fetched 10-Dec),now
 MOIL,holding,Metal:held,yes,1,transcript,16829,yes,deck+concall,Systematix Shares and Stocks (India) Limited,s3,now
 NATIONALUM,holding,Metal:held,yes,2,summary,,yes,deck+concall,Axis Direct,s3,now
-NBCC,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+NBCC,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 NCC,holding,Infra:held,yes,1,summary,,yes,deck+concall,ICICI Direct,screener,infra_aidc
 NETWEB,holding,AI&DC:held,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
-NHPC,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+NHPC,can_add,Infra:eligible,no,1,summary,,yes,broker+concall,ICICI Securities,,infra_aidc
 NMDC,holding,Metal:held,yes,3,none,,yes,deck only,Systematix,s3,now
 NTPC,holding,Infra:held,yes,4,summary,,yes,deck+concall,Mirae Asset Sharekhan,screener,infra_aidc
-NUVOCO,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+NUVOCO,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 NXST,holding,Realty:held,yes,0,transcript,8666,yes,deck+concall,,screener/company site (re-fetched 10-Dec),now
-PGINVIT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+PGINVIT,can_add,Infra:eligible,yes,0,transcript only,9692,yes,deck+concall,,screener,infra_aidc
 PHOENIXLTD,holding,Realty:held,yes,2,summary,,yes,deck+concall,Nuvama Institutional Equities,s3,now
 POLYCAB,holding,Infra:held;AI&DC:eligible,yes,3,summary,,yes,deck+concall,Motilal Oswal,screener,infra_aidc
 POWERGRID,holding,Infra:held,yes,2,summary,,yes,deck+concall,ICICI Securities,screener,infra_aidc
-POWERICA,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-POWERINDIA,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-POWERMECH,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-PREMIERENE,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+POWERICA,can_add,Infra:eligible;AI&DC:eligible,yes,0,transcript only,9819,yes,deck+concall,,screener,infra_aidc
+POWERINDIA,can_add,Infra:eligible;AI&DC:eligible,yes,3,summary,,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
+POWERMECH,can_add,Infra:eligible;AI&DC:eligible,yes,0,transcript only,14271,yes,deck+concall,,screener,infra_aidc
+PREMIERENE,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 PRESTIGE,holding,Realty:held,yes,5,transcript,9234,yes,deck+concall,Axis Securities,s3,now
-QPOWER,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-RAILTEL,can_add,AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
-RAMCOCEM,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-RELIANCE,can_add,AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
+QPOWER,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+RAILTEL,can_add,AI&DC:override,no,1,summary,,yes,broker+concall,ICICI Securities,,infra_aidc
+RAMCOCEM,can_add,Infra:eligible,yes,1,none,,yes,deck only,Mirae Asset Sharekhan,screener,infra_aidc
+RELIANCE,can_add,AI&DC:eligible,yes,1,summary,,yes,deck+concall,Emkay Global Financial Services Ltd.,screener,infra_aidc
 RITES,can_add,Infra:override,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
-RRKABEL,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-RVNL,can_add,Infra:override,,,,,,NOT PULLED,,,infra_aidc
-SAATVIKGL,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
+RRKABEL,can_add,Infra:eligible,yes,3,summary,,yes,deck+concall,PL Capital (Prabhudas Lilladher),screener,infra_aidc
+RVNL,can_add,Infra:override,yes,1,transcript only,7263,yes,deck+concall,PL Capital,screener,infra_aidc
+SAATVIKGL,can_add,Infra:eligible;AI&DC:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
 SAIL,holding,Metal:held,yes,3,summary,,yes,deck+concall,ICICI Securities,s3,now
 SCHNEIDER,holding,Infra:eligible;AI&DC:held,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
-SHILCTECH,can_add,Infra:override;AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
-SHREECEM,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+SHILCTECH,can_add,Infra:override;AI&DC:override,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+SHREECEM,can_add,Infra:eligible,no,1,summary,,yes,broker+concall,Systematix Shares and Stocks (India) Limited,,infra_aidc
 SHYAMMETL,holding,Metal:held,yes,0,summary,,yes,deck+concall,,s3,now
 SIEMENS,holding,Infra:held;AI&DC:held,yes,3,transcript,14518,yes,deck+concall,Emkay Global Financial Services Ltd.,screener,infra_aidc
 SOBHA,holding,Realty:held,yes,3,none,,yes,deck only,Nuvama Institutional Equities,s3,now
-STARCEMENT,can_add,Infra:override,,,,,,NOT PULLED,,,infra_aidc
-STLTECH,can_add,AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
-SUZLON,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-SWSOLAR,can_add,Infra:override;AI&DC:override,,,,,,NOT PULLED,,,infra_aidc
-TARIL,can_add,Infra:override,,,,,,NOT PULLED,,,infra_aidc
-TATACOMM,can_add,AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-TATAPOWER,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
+STARCEMENT,can_add,Infra:override,yes,1,summary,,yes,deck+concall,ICICI Securities,screener,infra_aidc
+STLTECH,can_add,AI&DC:override,yes,1,summary,,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
+SUZLON,can_add,Infra:eligible;AI&DC:eligible,no,3,summary,,yes,broker+concall,Centrum Broking,,infra_aidc
+SWSOLAR,can_add,Infra:override;AI&DC:override,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+TARIL,can_add,Infra:override,yes,1,summary,,yes,deck+concall,ICICI Direct,screener,infra_aidc
+TATACOMM,can_add,AI&DC:eligible,yes,2,summary,,yes,deck+concall,Centrum Broking,screener,infra_aidc
+TATAPOWER,can_add,Infra:eligible;AI&DC:eligible,yes,2,summary,,yes,deck+concall,Motilal Oswal,screener,infra_aidc
 TATASTEEL,holding,Metal:held,yes,8,summary,,yes,deck+concall,PL Capital,"screener (S3 deck was transaction deck, re-fetched 10-Dec)",now
 TDPOWERSYS,holding,Infra:eligible;AI&DC:held,yes,0,transcript,10848,yes,deck+concall,,screener,infra_aidc
 TECHNOE,holding,Infra:held;AI&DC:held,yes,0,none,,yes,deck only,,screener,infra_aidc
-TEXRAIL,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-THERMAX,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-TITAGARH,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-TORNTPOWER,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-TRANSRAILL,can_add,Infra:override,,,,,,NOT PULLED,,,infra_aidc
-TRITURBINE,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+TEXRAIL,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+THERMAX,can_add,Infra:eligible,yes,2,transcript only,14731,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
+TITAGARH,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,ICICI Securities,screener,infra_aidc
+TORNTPOWER,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+TRANSRAILL,can_add,Infra:override,yes,0,summary,,yes,deck+concall,,screener,infra_aidc
+TRITURBINE,can_add,Infra:eligible,yes,2,summary,,yes,deck+concall,Centrum Broking,screener,infra_aidc
 ULTRACEMCO,holding,Infra:held,yes,2,summary,,yes,deck+concall,Axis Direct,screener,infra_aidc
-VIKRAMSOLR,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-VOLTAMP,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
-VOLTAS,can_add,AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-WAAREEENER,can_add,Infra:eligible;AI&DC:eligible,,,,,,NOT PULLED,,,infra_aidc
-WABAG,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+VIKRAMSOLR,can_add,Infra:eligible,yes,1,transcript only,10068,yes,deck+concall,PL Capital,screener,infra_aidc
+VOLTAMP,can_add,Infra:eligible,no,2,none,,yes,broker only,IDBI Capital,,infra_aidc
+VOLTAS,can_add,AI&DC:eligible,yes,1,summary,,yes,deck+concall,Nuvama Institutional Equities,screener,infra_aidc
+WAAREEENER,can_add,Infra:eligible;AI&DC:eligible,yes,2,summary,,yes,deck+concall,PL Capital,screener,infra_aidc
+WABAG,can_add,Infra:eligible,yes,8,summary,,yes,deck+concall,Axis Direct,screener,infra_aidc
 WELCORP,holding,Metal:held,yes,1,summary,,yes,deck+concall,Systematix Shares and Stocks (India) Limited,s3,now
-WELENT,can_add,Infra:eligible,,,,,,NOT PULLED,,,infra_aidc
+WELENT,can_add,Infra:eligible,yes,0,summary,,yes,deck+concall,,screener,infra_aidc

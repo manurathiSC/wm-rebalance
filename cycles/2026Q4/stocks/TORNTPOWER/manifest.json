@@ -1,0 +1,128 @@
+{
+ "ticker": "TORNTPOWER",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 22,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/TORNTPOWER/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/TORNTPOWER/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/TORNTPOWER/combined/score_2026-09-07.json",
+   "bytes": 5851,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/TORNTPOWER/combined/score_2026-12-01.json",
+   "bytes": 5827,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/TORNTPOWER/concall/Q2FY27/score_6af5351a513529a3b5fb775c.json",
+   "bytes": 2895,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/Clusters_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 6575,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/Exec_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 6137,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/Main_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 345226,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/Neg_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 3433,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/OverallSummary_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.txt",
+   "bytes": 1226,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/Plan_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 3142,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/Pos_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 4474,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q2FY27/TTMetaData_TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c.json",
+   "bytes": 297,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/Clusters_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 5361,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/Exec_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 4491,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/Main_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 324352,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/Neg_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 4807,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/OverallSummary_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.txt",
+   "bytes": 1161,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/Plan_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 3764,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/Pos_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 4286,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TORNTPOWER/Q1FY27/TTMetaData_TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665.json",
+   "bytes": 297,
+   "status": "downloaded"
+  }
+ ]
+}

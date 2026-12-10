@@ -1,0 +1,97 @@
+{
+  "part": "combined",
+  "ticker": "SAATVIKGL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / renewables — solar manufacturing",
+  "mgs": 7,
+  "rss": 5,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 6.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 6.0,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Confirmed order book of about 6.35 GW (~INR 8,200 crores), equating to ~132% of current operational module capacity and typical 12–18 month execution visibility",
+      "Incremental wins post-quarter: INR 138 crore domestic module order in July 2026 and ~INR 400 crores of additional orders on 11 Aug 2026 for execution by Mar 2027",
+      "Odisha Phase 1 nearing operationalization: module line in testing/trial runs; cell line tools installed with utilities complete and ALMM-2 inspection planned for Sept 2026",
+      "Management expects cell production to start by Q3 with ~3-month ramp and ~80% utilization by Q4, guiding to a high-double-digit uplift to EBITDA and net profit in H2",
+      "FY27 guidance reaffirmed despite a soft quarter: 3.5–4 GW sales, ~INR 6,000 crores revenue, and ~12% EBITDA margin"
+    ],
+    "rss": [
+      "Sharp operating deterioration in Q1 FY27: production 408 MW (vs 935 MW in Q4 FY26) and sales 334 MW (vs 1,050 MW), with revenue down to INR 5,110m (vs INR 16,077m QoQ) and EBITDA/PAT also declining",
+      "Execution delays and weaker conversion as customers deferred procurement amid regulatory/tariff uncertainty and force majeure-related disruptions",
+      "Margin pressure from crowded module markets and elevated commodity, freight, logistics, and FX costs with limited pass-through ability",
+      "Elevated leverage tied to expansion: current debt ~INR 1,250 crores; peak net debt projected at INR 2,200–2,400 crores against total planned capex of ~INR 3,500 crores",
+      "Mitigation is prospective (cell ramp and integration-led margin improvement expected in H2) rather than already evidenced; no legal/regulatory enforcement or governance issues acknowledged"
+    ],
+    "bos": [
+      "no broker score for SAATVIKGL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for SAATVIKGL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 20,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SAATVIKGL/concall/Q1FY27/score_6a8525958509acd766ab559a.json",
+      "anchor_date": "2026-08-18T18:18:21.000Z",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8525958509acd766ab559a",
+        "run_name": "SAATVIKGL_Q1FY27_6a8525958509acd766ab559a"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for SAATVIKGL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SAATVIKGL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:21+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

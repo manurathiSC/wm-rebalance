@@ -1,55 +1,127 @@
-ticker,error,files,qs_combined,qs_concall_Q2FY27,qs_broker_Q2FY27,concall_Q2FY27,concall_Q1FY27,broker_Q2FY27,broker_Q1FY27,ppt_Q2FY27,ppt_Q1FY27,broker_UNKNOWN,db_broker_docs,news,comments,gaps,db_concall_Q2FY27
-ADANIENT,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,0,90,0,broker: S3 folder aiBrokerReport_output/ADANIENT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/ADANIENT/Q2FY27/ empty; broker: DB fallback docs 0,
-ADANIPORTS,,43,"['2026-09-07', '2026-12-01']",2,1,16,8,6,6,0,0,2,,36,0,ppt: S3 folder aiPPT_output/ADANIPORTS/Q2FY27/ empty,
+ticker,error,files,qs_combined,qs_concall_Q2FY27,qs_broker_Q2FY27,concall_Q2FY27,concall_Q1FY27,broker_Q2FY27,broker_Q1FY27,ppt_Q2FY27,ppt_Q1FY27,broker_UNKNOWN,db_concall_Q2FY27,news,comments,gaps,db_broker_docs
+ABB,,13,"['2026-09-07', '2026-12-01']",0,1,0,0,6,4,0,0,0,0,9,0,concall: S3 folder aiConcall_output/ABB/Q2FY27/ empty; ppt: S3 folder aiPPT_output/ABB/Q2FY27/ empty; concall: DB fallback rows 0,
+ACC,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,10,0,ppt: S3 folder aiPPT_output/ACC/Q2FY27/ empty,
+ACMESOLAR,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,31,0,ppt: S3 folder aiPPT_output/ACMESOLAR/Q2FY27/ empty,
+ADANIENSOL,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,,27,0,broker: S3 folder aiBrokerReport_output/ADANIENSOL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/ADANIENSOL/Q2FY27/ empty; broker: DB fallback docs 0,0
+ADANIGREEN,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,22,0,broker: S3 folder aiBrokerReport_output/ADANIGREEN/Q2FY27/ empty; ppt: S3 folder aiPPT_output/ADANIGREEN/Q2FY27/ empty; broker: DB fallback docs 0,0
+ADANIPORTS,,43,"['2026-09-07', '2026-12-01']",2,1,16,8,6,6,0,0,2,,39,0,ppt: S3 folder aiPPT_output/ADANIPORTS/Q2FY27/ empty,
+ADANIPOWER,,22,"['2026-09-07', '2026-12-01']",1,1,8,8,2,0,0,0,0,,27,0,ppt: S3 folder aiPPT_output/ADANIPOWER/Q2FY27/ empty,
+AHLUCONT,,27,['2026-09-07'],0,0,8,8,6,4,0,0,0,,4,0,ppt: S3 folder aiPPT_output/AHLUCONT/Q2FY27/ empty,
+AMBUJACEM,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,11,0,ppt: S3 folder aiPPT_output/AMBUJACEM/Q2FY27/ empty,
 ANANTRAJ,,8,"['2026-09-07', '2026-12-01']",0,0,0,0,0,4,2,0,0,0,6,2,concall: S3 folder aiConcall_output/ANANTRAJ/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/ANANTRAJ/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
 APARINDS,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,0,0,0,,6,0,ppt: S3 folder aiPPT_output/APARINDS/Q2FY27/ empty,
-APLAPOLLO,,48,"['2026-09-07', '2026-12-01']",1,1,8,8,20,6,2,0,0,,24,2,,
+APLAPOLLO,,48,"['2026-09-07', '2026-12-01']",1,1,8,8,20,6,2,0,0,,27,2,,
+ATLANTAELE,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,2,2,0,0,0,,0,0,ppt: S3 folder aiPPT_output/ATLANTAELE/Q2FY27/ empty,
 BAGMANE,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,2,0,0,0,0,concall: S3 folder aiConcall_output/BAGMANE/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/BAGMANE/Q2FY27/ empty; ppt: S3 folder aiPPT_output/BAGMANE/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-BBOX,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,0,3,0,broker: S3 folder aiBrokerReport_output/BBOX/Q2FY27/ empty; ppt: S3 folder aiPPT_output/BBOX/Q2FY27/ empty; broker: DB fallback docs 0,
-BHARTIARTL,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,0,0,0,,73,0,ppt: S3 folder aiPPT_output/BHARTIARTL/Q2FY27/ empty,
+BBOX,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,3,0,broker: S3 folder aiBrokerReport_output/BBOX/Q2FY27/ empty; ppt: S3 folder aiPPT_output/BBOX/Q2FY27/ empty; broker: DB fallback docs 0,0
+BEML,,15,"['2026-09-07', '2026-12-01']",0,1,0,8,2,2,0,0,0,0,17,0,concall: S3 folder aiConcall_output/BEML/Q2FY27/ empty; ppt: S3 folder aiPPT_output/BEML/Q2FY27/ empty; concall: DB fallback rows 0,
+BHARTIARTL,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,0,0,0,,74,0,ppt: S3 folder aiPPT_output/BHARTIARTL/Q2FY27/ empty,
+BHEL,,13,"['2026-09-07', '2026-12-01']",0,1,0,0,6,4,0,0,0,0,16,0,concall: S3 folder aiConcall_output/BHEL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/BHEL/Q2FY27/ empty; concall: DB fallback rows 0,
 BIRET,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,2,0,0,0,3,0,concall: S3 folder aiConcall_output/BIRET/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/BIRET/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
 BLUESTARCO,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,6,1,ppt: S3 folder aiPPT_output/BLUESTARCO/Q2FY27/ empty,
 BRIGADE,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,2,6,2,0,0,,14,1,,
+CAPINVIT,,1,['2026-09-07'],0,0,0,0,0,0,0,0,0,0,2,0,concall: S3 folder aiConcall_output/CAPINVIT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/CAPINVIT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/CAPINVIT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+CEMPRO,,22,"['2026-09-07', '2026-12-01']",1,1,8,8,2,0,0,0,0,,0,0,ppt: S3 folder aiPPT_output/CEMPRO/Q2FY27/ empty,
+CESC,,9,"['2026-09-07', '2026-12-01']",0,1,0,0,4,2,0,0,0,0,6,0,concall: S3 folder aiConcall_output/CESC/Q2FY27/ empty; ppt: S3 folder aiPPT_output/CESC/Q2FY27/ empty; concall: DB fallback rows 0,
 CGPOWER,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,7,0,ppt: S3 folder aiPPT_output/CGPOWER/Q2FY27/ empty,
-CUMMINSIND,,25,"['2026-09-07', '2026-12-01']",0,1,0,8,8,6,0,0,0,,17,1,concall: S3 folder aiConcall_output/CUMMINSIND/Q2FY27/ empty; ppt: S3 folder aiPPT_output/CUMMINSIND/Q2FY27/ empty; concall: DB fallback rows 0,0
+CUBEINVIT,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,5,0,concall: S3 folder aiConcall_output/CUBEINVIT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/CUBEINVIT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/CUBEINVIT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+CUMMINSIND,,25,"['2026-09-07', '2026-12-01']",0,1,0,8,8,6,0,0,0,0,19,1,concall: S3 folder aiConcall_output/CUMMINSIND/Q2FY27/ empty; ppt: S3 folder aiPPT_output/CUMMINSIND/Q2FY27/ empty; concall: DB fallback rows 0,
+DALBHARAT,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,6,0,0,0,,7,0,ppt: S3 folder aiPPT_output/DALBHARAT/Q2FY27/ empty,
+DIACABS,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,8,0,broker: S3 folder aiBrokerReport_output/DIACABS/Q2FY27/ empty; ppt: S3 folder aiPPT_output/DIACABS/Q2FY27/ empty; broker: DB fallback docs 0,0
 DLF,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,2,0,0,,15,1,,
+ELECON,,16,"['2026-09-07', '2026-12-01']",1,1,8,0,2,2,0,0,0,,7,0,ppt: S3 folder aiPPT_output/ELECON/Q2FY27/ empty,
 EMBASSY,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,2,0,0,0,10,0,concall: S3 folder aiConcall_output/EMBASSY/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/EMBASSY/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-ENRIN,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,2,0,0,0,1,0,0,concall: S3 folder aiConcall_output/ENRIN/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/ENRIN/Q2FY27/ empty; ppt: S3 folder aiPPT_output/ENRIN/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 1,0
-GMRP&UI,,1,['2026-09-07'],0,0,0,0,0,0,0,0,0,0,1,0,concall: S3 folder aiConcall_output/GMRP&UI/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/GMRP&UI/Q2FY27/ empty; ppt: S3 folder aiPPT_output/GMRP&UI/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-GODREJPROP,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,6,2,2,0,0,,19,0,,
-GRASIM,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,0,0,0,,10,0,ppt: S3 folder aiPPT_output/GRASIM/Q2FY27/ empty,
+EMMVEE,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,0,0,broker: S3 folder aiBrokerReport_output/EMMVEE/Q2FY27/ empty; ppt: S3 folder aiPPT_output/EMMVEE/Q2FY27/ empty; broker: DB fallback docs 0,0
+ENGINERSIN,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,9,0,ppt: S3 folder aiPPT_output/ENGINERSIN/Q2FY27/ empty,
+ENRIN,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,2,0,0,0,0,0,0,concall: S3 folder aiConcall_output/ENRIN/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/ENRIN/Q2FY27/ empty; ppt: S3 folder aiPPT_output/ENRIN/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 1,1
+FINCABLES,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,,4,0,broker: S3 folder aiBrokerReport_output/FINCABLES/Q2FY27/ empty; ppt: S3 folder aiPPT_output/FINCABLES/Q2FY27/ empty; broker: DB fallback docs 0,0
+GMRAIRPORT,,18,"['2026-09-07', '2026-12-01']",1,1,8,0,4,2,0,0,0,,11,0,ppt: S3 folder aiPPT_output/GMRAIRPORT/Q2FY27/ empty,
+GODREJPROP,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,6,2,2,0,0,,24,0,,
+GPPL,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,3,0,concall: S3 folder aiConcall_output/GPPL/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/GPPL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/GPPL/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+GRINFRA,,23,"['2026-09-07', '2026-12-01']",1,0,8,8,0,4,0,0,0,,4,0,broker: S3 folder aiBrokerReport_output/GRINFRA/Q2FY27/ empty; ppt: S3 folder aiPPT_output/GRINFRA/Q2FY27/ empty; broker: DB fallback docs 0,0
 GVT&D,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,2,0,ppt: S3 folder aiPPT_output/GVT&D/Q2FY27/ empty,
+HFCL,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,4,0,0,0,0,,23,0,ppt: S3 folder aiPPT_output/HFCL/Q2FY27/ empty,
 HINDALCO,,40,"['2026-09-07', '2026-12-01']",1,1,8,8,8,8,2,0,2,,28,2,,
+INDIACEM,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,,9,0,broker: S3 folder aiBrokerReport_output/INDIACEM/Q2FY27/ empty; ppt: S3 folder aiPPT_output/INDIACEM/Q2FY27/ empty; broker: DB fallback docs 0,0
 INDIGRID,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,2,0,concall: S3 folder aiConcall_output/INDIGRID/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/INDIGRID/Q2FY27/ empty; ppt: S3 folder aiPPT_output/INDIGRID/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+INDUSINVIT,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,0,0,concall: S3 folder aiConcall_output/INDUSINVIT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/INDUSINVIT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/INDUSINVIT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+INDUSTOWER,,22,"['2026-09-07', '2026-12-01']",1,1,8,8,2,0,0,0,0,,12,0,ppt: S3 folder aiPPT_output/INDUSTOWER/Q2FY27/ empty,
+INOXGREEN,,17,['2026-09-07'],0,0,8,8,0,0,0,0,0,,3,0,broker: S3 folder aiBrokerReport_output/INOXGREEN/Q2FY27/ empty; ppt: S3 folder aiPPT_output/INOXGREEN/Q2FY27/ empty; broker: DB fallback docs 0,0
+INOXWIND,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,9,0,ppt: S3 folder aiPPT_output/INOXWIND/Q2FY27/ empty,
+IRB,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,,10,0,broker: S3 folder aiBrokerReport_output/IRB/Q2FY27/ empty; ppt: S3 folder aiPPT_output/IRB/Q2FY27/ empty; broker: DB fallback docs 0,0
+IRBINVIT,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,1,0,concall: S3 folder aiConcall_output/IRBINVIT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/IRBINVIT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/IRBINVIT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
 JINDALSTEL,,34,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,2,0,2,,0,2,,
+JKCEMENT,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,9,0,ppt: S3 folder aiPPT_output/JKCEMENT/Q2FY27/ empty,
+JKLAKSHMI,,27,['2026-09-07'],0,0,8,8,4,6,0,0,0,,2,0,ppt: S3 folder aiPPT_output/JKLAKSHMI/Q2FY27/ empty,
 JSL,,36,"['2026-09-07', '2026-12-01']",1,1,8,8,6,6,2,0,2,,13,2,,
-JSWINFRA,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,5,0,ppt: S3 folder aiPPT_output/JSWINFRA/Q2FY27/ empty,
-JSWSTEEL,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,2,0,0,,36,2,,
+JSWCEMENT,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,0,0,2,,0,0,ppt: S3 folder aiPPT_output/JSWCEMENT/Q2FY27/ empty,
+JSWINFRA,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,7,0,ppt: S3 folder aiPPT_output/JSWINFRA/Q2FY27/ empty,
+JSWSTEEL,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,2,0,0,,38,2,,
+KEC,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,6,0,ppt: S3 folder aiPPT_output/KEC/Q2FY27/ empty,
 KEI,,32,"['2026-09-07', '2026-12-01']",1,1,8,8,6,6,0,0,0,,7,1,ppt: S3 folder aiPPT_output/KEI/Q2FY27/ empty,
+KIRLOSENG,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,2,2,0,0,0,,8,1,ppt: S3 folder aiPPT_output/KIRLOSENG/Q2FY27/ empty,
+KPIL,,21,"['2026-09-07', '2026-12-01']",0,1,0,8,4,6,0,0,0,0,20,0,concall: S3 folder aiConcall_output/KPIL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/KPIL/Q2FY27/ empty; concall: DB fallback rows 0,
 KRN,,1,['2026-09-07'],0,0,0,0,0,0,0,0,0,0,1,0,concall: S3 folder aiConcall_output/KRN/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/KRN/Q2FY27/ empty; ppt: S3 folder aiPPT_output/KRN/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-KRT,,6,"['2026-09-07', '2026-12-01']",0,0,0,0,0,2,2,0,0,1,0,0,concall: S3 folder aiConcall_output/KRT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/KRT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 1,0
-LT,,34,"['2026-09-07', '2026-12-01']",1,1,8,8,6,8,0,0,0,,47,0,ppt: S3 folder aiPPT_output/LT/Q2FY27/ empty,
+KRT,,6,"['2026-09-07', '2026-12-01']",0,0,0,0,0,2,2,0,0,0,0,0,concall: S3 folder aiConcall_output/KRT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/KRT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 1,1
+LODHA,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,2,0,0,,0,1,,
+LT,,34,"['2026-09-07', '2026-12-01']",1,1,8,8,6,8,0,0,0,,49,0,ppt: S3 folder aiPPT_output/LT/Q2FY27/ empty,
+LTTS,,34,"['2026-09-07', '2026-12-01']",1,1,8,8,6,8,0,0,0,,17,0,ppt: S3 folder aiPPT_output/LTTS/Q2FY27/ empty,
+MARINE,,1,['2026-09-07'],0,0,0,0,0,0,0,0,0,0,10,0,concall: S3 folder aiConcall_output/MARINE/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/MARINE/Q2FY27/ empty; ppt: S3 folder aiPPT_output/MARINE/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
 MINDSPACE,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,2,0,0,5,0,concall: S3 folder aiConcall_output/MINDSPACE/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/MINDSPACE/Q2FY27/ empty; ppt: S3 folder aiPPT_output/MINDSPACE/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-MOIL,,7,['2026-09-07'],0,0,0,0,2,2,2,0,0,,5,2,concall: S3 folder aiConcall_output/MOIL/Q2FY27/ empty; concall: DB fallback rows 0,0
+MOIL,,7,['2026-09-07'],0,0,0,0,2,2,2,0,0,0,5,2,concall: S3 folder aiConcall_output/MOIL/Q2FY27/ empty; concall: DB fallback rows 0,
 NATIONALUM,,32,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,2,0,2,,16,2,,
+NBCC,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,12,0,broker: S3 folder aiBrokerReport_output/NBCC/Q2FY27/ empty; ppt: S3 folder aiPPT_output/NBCC/Q2FY27/ empty; broker: DB fallback docs 0,0
 NCC,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,2,2,0,0,0,,16,0,ppt: S3 folder aiPPT_output/NCC/Q2FY27/ empty,
-NETWEB,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,0,15,0,broker: S3 folder aiBrokerReport_output/NETWEB/Q2FY27/ empty; ppt: S3 folder aiPPT_output/NETWEB/Q2FY27/ empty; broker: DB fallback docs 0,
-NMDC,,15,"['2026-09-07', '2026-12-01']",0,1,0,0,6,4,2,0,0,,17,2,concall: S3 folder aiConcall_output/NMDC/Q2FY27/ empty; concall: DB fallback rows 0,0
+NETWEB,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,,15,0,broker: S3 folder aiBrokerReport_output/NETWEB/Q2FY27/ empty; ppt: S3 folder aiPPT_output/NETWEB/Q2FY27/ empty; broker: DB fallback docs 0,0
+NHPC,,14,"['2026-09-07', '2026-12-01']",1,1,8,0,2,0,0,0,0,,11,0,ppt: S3 folder aiPPT_output/NHPC/Q2FY27/ empty,
+NMDC,,15,"['2026-09-07', '2026-12-01']",0,1,0,0,6,4,2,0,0,0,17,2,concall: S3 folder aiConcall_output/NMDC/Q2FY27/ empty; concall: DB fallback rows 0,
 NTPC,,34,"['2026-09-07', '2026-12-01']",1,1,8,8,8,6,0,0,0,,48,0,ppt: S3 folder aiPPT_output/NTPC/Q2FY27/ empty,
+NUVOCO,,23,"['2026-09-07', '2026-12-01']",1,0,8,8,0,4,0,0,0,,5,0,broker: S3 folder aiBrokerReport_output/NUVOCO/Q2FY27/ empty; ppt: S3 folder aiPPT_output/NUVOCO/Q2FY27/ empty; broker: DB fallback docs 0,0
 NXST,,4,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,2,0,0,0,6,0,concall: S3 folder aiConcall_output/NXST/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/NXST/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-PHOENIXLTD,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,2,0,0,,6,3,,
+PGINVIT,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,0,0,concall: S3 folder aiConcall_output/PGINVIT/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/PGINVIT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/PGINVIT/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+PHOENIXLTD,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,2,0,0,,9,3,,
 POLYCAB,,34,"['2026-09-07', '2026-12-01']",1,1,8,8,6,8,0,0,0,,10,0,ppt: S3 folder aiPPT_output/POLYCAB/Q2FY27/ empty,
-POWERGRID,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,6,0,0,0,,34,0,ppt: S3 folder aiPPT_output/POWERGRID/Q2FY27/ empty,
-PRESTIGE,,29,"['2026-09-07', '2026-12-01']",0,1,0,8,10,6,2,0,0,,22,1,concall: S3 folder aiConcall_output/PRESTIGE/Q2FY27/ empty; concall: DB fallback rows 0,0
-RITES,,25,"['2026-09-07', '2026-12-01']",1,0,8,8,0,6,0,0,0,0,11,0,broker: S3 folder aiBrokerReport_output/RITES/Q2FY27/ empty; ppt: S3 folder aiPPT_output/RITES/Q2FY27/ empty; broker: DB fallback docs 0,
-SAIL,,32,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,2,0,0,,14,2,,
-SCHNEIDER,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,0,8,0,broker: S3 folder aiBrokerReport_output/SCHNEIDER/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SCHNEIDER/Q2FY27/ empty; broker: DB fallback docs 0,
-SHYAMMETL,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,2,0,0,0,6,2,broker: S3 folder aiBrokerReport_output/SHYAMMETL/Q2FY27/ empty; broker: DB fallback docs 0,
-SIEMENS,,13,"['2026-09-07', '2026-12-01']",0,1,0,0,6,4,0,0,0,,10,2,concall: S3 folder aiConcall_output/SIEMENS/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SIEMENS/Q2FY27/ empty; concall: DB fallback rows 0,0
-SOBHA,,27,"['2026-09-07', '2026-12-01']",0,1,0,8,6,6,2,0,2,,8,1,concall: S3 folder aiConcall_output/SOBHA/Q2FY27/ empty; concall: DB fallback rows 0,0
-TATASTEEL,,44,"['2026-09-07', '2026-12-01']",1,1,8,8,16,6,2,0,0,,73,2,,
+POWERGRID,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,6,0,0,0,,36,0,ppt: S3 folder aiPPT_output/POWERGRID/Q2FY27/ empty,
+POWERICA,,9,['2026-09-07'],0,0,0,8,0,0,0,0,0,0,0,0,concall: S3 folder aiConcall_output/POWERICA/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/POWERICA/Q2FY27/ empty; ppt: S3 folder aiPPT_output/POWERICA/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+POWERINDIA,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,0,0,0,,7,0,ppt: S3 folder aiPPT_output/POWERINDIA/Q2FY27/ empty,
+POWERMECH,,12,"['2026-09-07', '2026-12-01']",0,0,0,8,0,2,0,0,0,0,7,0,concall: S3 folder aiConcall_output/POWERMECH/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/POWERMECH/Q2FY27/ empty; ppt: S3 folder aiPPT_output/POWERMECH/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
+PREMIERENE,,25,"['2026-09-07', '2026-12-01']",1,0,8,8,0,6,0,0,0,,9,0,broker: S3 folder aiBrokerReport_output/PREMIERENE/Q2FY27/ empty; ppt: S3 folder aiPPT_output/PREMIERENE/Q2FY27/ empty; broker: DB fallback docs 0,0
+PRESTIGE,,29,"['2026-09-07', '2026-12-01']",0,1,0,8,10,6,2,0,0,0,22,1,concall: S3 folder aiConcall_output/PRESTIGE/Q2FY27/ empty; concall: DB fallback rows 0,
+QPOWER,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,2,0,0,0,,5,0,broker: S3 folder aiBrokerReport_output/QPOWER/Q2FY27/ empty; ppt: S3 folder aiPPT_output/QPOWER/Q2FY27/ empty; broker: DB fallback docs 0,0
+RAILTEL,,22,"['2026-09-07', '2026-12-01']",1,1,8,8,2,0,0,0,0,,15,0,ppt: S3 folder aiPPT_output/RAILTEL/Q2FY27/ empty,
+RAMCOCEM,,7,"['2026-09-07', '2026-12-01']",0,1,0,0,2,2,0,0,0,0,1,0,concall: S3 folder aiConcall_output/RAMCOCEM/Q2FY27/ empty; ppt: S3 folder aiPPT_output/RAMCOCEM/Q2FY27/ empty; concall: DB fallback rows 0,
+RELIANCE,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,2,0,0,0,2,,242,0,ppt: S3 folder aiPPT_output/RELIANCE/Q2FY27/ empty,
+RRKABEL,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,0,0,0,,9,0,ppt: S3 folder aiPPT_output/RRKABEL/Q2FY27/ empty,
+RVNL,,13,"['2026-09-07', '2026-12-01']",0,1,0,8,2,0,0,0,0,0,18,0,concall: S3 folder aiConcall_output/RVNL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/RVNL/Q2FY27/ empty; concall: DB fallback rows 0,
+SAATVIKGL,,17,['2026-09-07'],0,0,8,8,0,0,0,0,0,,0,0,broker: S3 folder aiBrokerReport_output/SAATVIKGL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SAATVIKGL/Q2FY27/ empty; broker: DB fallback docs 0,0
+SAIL,,32,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,2,0,0,,15,2,,
+SCHNEIDER,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,8,0,broker: S3 folder aiBrokerReport_output/SCHNEIDER/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SCHNEIDER/Q2FY27/ empty; broker: DB fallback docs 0,0
+SHILCTECH,,17,['2026-09-07'],0,0,8,8,0,0,0,0,0,,0,0,broker: S3 folder aiBrokerReport_output/SHILCTECH/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SHILCTECH/Q2FY27/ empty; broker: DB fallback docs 0,0
+SHREECEM,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,0,0,0,,3,0,ppt: S3 folder aiPPT_output/SHREECEM/Q2FY27/ empty,
+SHYAMMETL,,21,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,2,0,0,,6,2,broker: S3 folder aiBrokerReport_output/SHYAMMETL/Q2FY27/ empty; broker: DB fallback docs 0,0
+SIEMENS,,13,"['2026-09-07', '2026-12-01']",0,1,0,0,6,4,0,0,0,0,10,2,concall: S3 folder aiConcall_output/SIEMENS/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SIEMENS/Q2FY27/ empty; concall: DB fallback rows 0,
+SOBHA,,27,"['2026-09-07', '2026-12-01']",0,1,0,8,6,6,2,0,2,0,8,1,concall: S3 folder aiConcall_output/SOBHA/Q2FY27/ empty; concall: DB fallback rows 0,
+STARCEMENT,,23,['2026-09-07'],0,0,8,8,2,4,0,0,0,,3,0,ppt: S3 folder aiPPT_output/STARCEMENT/Q2FY27/ empty,
+STLTECH,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,2,2,0,0,0,,13,1,ppt: S3 folder aiPPT_output/STLTECH/Q2FY27/ empty,
+SUZLON,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,6,4,0,0,0,,29,0,ppt: S3 folder aiPPT_output/SUZLON/Q2FY27/ empty,
+SWSOLAR,,19,['2026-09-07'],0,0,8,8,0,2,0,0,0,,10,0,broker: S3 folder aiBrokerReport_output/SWSOLAR/Q2FY27/ empty; ppt: S3 folder aiPPT_output/SWSOLAR/Q2FY27/ empty; broker: DB fallback docs 0,0
+TARIL,,22,"['2026-09-07', '2026-12-01']",1,1,8,8,2,0,0,0,0,,11,0,ppt: S3 folder aiPPT_output/TARIL/Q2FY27/ empty,
+TATACOMM,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,19,0,ppt: S3 folder aiPPT_output/TATACOMM/Q2FY27/ empty,
+TATAPOWER,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,6,0,0,0,,39,0,ppt: S3 folder aiPPT_output/TATAPOWER/Q2FY27/ empty,
+TATASTEEL,,44,"['2026-09-07', '2026-12-01']",1,1,8,8,16,6,2,0,0,,76,2,,
 TDPOWERSYS,,12,"['2026-09-07', '2026-12-01']",0,0,0,8,0,2,0,0,0,0,10,0,concall: S3 folder aiConcall_output/TDPOWERSYS/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/TDPOWERSYS/Q2FY27/ empty; ppt: S3 folder aiPPT_output/TDPOWERSYS/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
 TECHNOE,,2,"['2026-09-07', '2026-12-01']",0,0,0,0,0,0,0,0,0,0,3,0,concall: S3 folder aiConcall_output/TECHNOE/Q2FY27/ empty; broker: S3 folder aiBrokerReport_output/TECHNOE/Q2FY27/ empty; ppt: S3 folder aiPPT_output/TECHNOE/Q2FY27/ empty; concall: DB fallback rows 0; broker: DB fallback docs 0,0
-ULTRACEMCO,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,6,0,0,0,,18,0,ppt: S3 folder aiPPT_output/ULTRACEMCO/Q2FY27/ empty,
-WAAREERTL,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,0,0,0,broker: S3 folder aiBrokerReport_output/WAAREERTL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/WAAREERTL/Q2FY27/ empty; broker: DB fallback docs 0,
+TEXRAIL,,17,['2026-09-07'],0,0,8,8,0,0,0,0,0,,10,0,broker: S3 folder aiBrokerReport_output/TEXRAIL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/TEXRAIL/Q2FY27/ empty; broker: DB fallback docs 0,0
+THERMAX,,19,"['2026-09-07', '2026-12-01']",0,1,0,8,4,4,0,0,0,0,11,0,concall: S3 folder aiConcall_output/THERMAX/Q2FY27/ empty; ppt: S3 folder aiPPT_output/THERMAX/Q2FY27/ empty; concall: DB fallback rows 0,
+TITAGARH,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,9,0,ppt: S3 folder aiPPT_output/TITAGARH/Q2FY27/ empty,
+TORNTPOWER,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,22,0,broker: S3 folder aiBrokerReport_output/TORNTPOWER/Q2FY27/ empty; ppt: S3 folder aiPPT_output/TORNTPOWER/Q2FY27/ empty; broker: DB fallback docs 0,0
+TRANSRAILL,,17,['2026-09-07'],0,0,8,8,0,0,0,0,0,,14,0,broker: S3 folder aiBrokerReport_output/TRANSRAILL/Q2FY27/ empty; ppt: S3 folder aiPPT_output/TRANSRAILL/Q2FY27/ empty; broker: DB fallback docs 0,0
+TRITURBINE,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,4,4,0,0,0,,1,0,ppt: S3 folder aiPPT_output/TRITURBINE/Q2FY27/ empty,
+ULTRACEMCO,,30,"['2026-09-07', '2026-12-01']",1,1,8,8,4,6,0,0,0,,19,0,ppt: S3 folder aiPPT_output/ULTRACEMCO/Q2FY27/ empty,
+VIKRAMSOLR,,13,['2026-09-07'],0,0,0,8,2,2,0,0,0,0,0,0,concall: S3 folder aiConcall_output/VIKRAMSOLR/Q2FY27/ empty; ppt: S3 folder aiPPT_output/VIKRAMSOLR/Q2FY27/ empty; concall: DB fallback rows 0,
+VOLTAMP,,11,"['2026-09-07', '2026-12-01']",0,1,0,0,4,4,0,0,0,0,1,0,concall: S3 folder aiConcall_output/VOLTAMP/Q2FY27/ empty; ppt: S3 folder aiPPT_output/VOLTAMP/Q2FY27/ empty; concall: DB fallback rows 0,
+VOLTAS,,24,"['2026-09-07', '2026-12-01']",1,1,8,8,2,2,0,0,0,,38,0,ppt: S3 folder aiPPT_output/VOLTAS/Q2FY27/ empty,
+WAAREEENER,,26,"['2026-09-07', '2026-12-01']",1,1,8,8,4,2,0,0,0,,35,0,ppt: S3 folder aiPPT_output/WAAREEENER/Q2FY27/ empty,
+WABAG,,42,"['2026-09-07', '2026-12-01']",1,1,8,8,16,6,0,0,0,,12,0,ppt: S3 folder aiPPT_output/WABAG/Q2FY27/ empty,
 WELCORP,,28,"['2026-09-07', '2026-12-01']",1,1,8,8,2,4,2,0,0,,27,2,,
+WELENT,,19,"['2026-09-07', '2026-12-01']",1,0,8,8,0,0,0,0,0,,5,0,broker: S3 folder aiBrokerReport_output/WELENT/Q2FY27/ empty; ppt: S3 folder aiPPT_output/WELENT/Q2FY27/ empty; broker: DB fallback docs 0,0

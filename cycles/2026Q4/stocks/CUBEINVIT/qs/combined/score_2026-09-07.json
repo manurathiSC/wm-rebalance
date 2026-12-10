@@ -1,0 +1,88 @@
+{
+  "part": "combined",
+  "ticker": "CUBEINVIT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 9.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 9
+  },
+  "qs": 9.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for CUBEINVIT"
+    ],
+    "rss": [
+      "no concall score found for CUBEINVIT"
+    ],
+    "bos": [
+      "no broker score found for CUBEINVIT"
+    ],
+    "brs": [
+      "no broker score found for CUBEINVIT"
+    ],
+    "nps": [
+      "Public listing and market debut on NSE/BSE (July 31, 2026) as the first InvIT to transition from private to public; the offer was oversubscribed >9x, materially enhancing liquidity and access to capital — a landmark, thesis-shaping capital-markets milestone",
+      "CRISIL reaffirmed top-tier ratings (AAA/Stable on long-term instruments; A1+ on CP) and assigned a new AAA NCD of Rs 6,000 million, reinforcing strong credit quality that supports future growth",
+      "Binding agreements to acquire four additional road assets with combined enterprise value > Rs 7,000 crore, plus ROFO on three more — a concrete, material expansion pipeline",
+      "Successful long-tenor fundraising: Rs 6.37 billion 12-year AAA-rated bonds at a 7.3925% coupon with HDFC Bank as anchor investor, evidencing deep debt market access at attractive terms",
+      "Secured ~Rs 1,250 crore from five strategic investors ahead of the listing at up to ~Rs 152 per unit, validating demand and valuation prior to the IPO/OFS",
+      "Multiple near-identical articles on allotment/pricing/listing were deduplicated; scoring anchored on the standout listing/oversubscription event rather than repeated coverage"
+    ],
+    "nns": [
+      "No articles met the negative-margin filter (margin ≤ -0.2); the NNS candidate pool is empty",
+      "No news of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting irregularities, defaults, or bankruptcy within the window",
+      "Mentions of a small FPO/IPO pricing discount to prior close reflect routine market mechanics, not a company-specific adverse development",
+      "Overall coverage is dominated by positive capital-markets milestones (oversubscribed offering, successful public listing, AAA ratings) with no offsetting negative incidents reported"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for CUBEINVIT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for CUBEINVIT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUBEINVIT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

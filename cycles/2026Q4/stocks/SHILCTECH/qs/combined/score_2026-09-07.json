@@ -1,0 +1,99 @@
+{
+  "part": "combined",
+  "ticker": "SHILCTECH",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / electrical equipment (transformers)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 6.5,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at close to Rs. 500 crore, with Q2 fully booked and most deliveries concentrated in Q2–Q3 (some spillover to Q4)",
+      "FY27 revenue guidance reiterated (on track for Rs. 800 crore) and management said EBITDA should not be an issue; Q2 and Q3 expected to be stronger than Q1",
+      "Existing 7,500 MVA capacity expected to run near full utilization in FY27, signaling strong underlying demand conversion",
+      "Phase-3 capacity addition of ~6,500 MVA on track for April 2027 commissioning; civil foundation completed, PEB/utility work progressing, equipment ordered",
+      "Additional 4.5 acres of land acquired for further expansion beyond Phase-3, indicating multi-year growth intent",
+      "Current orders being executed at prevailing raw material prices, supporting recovery in margins and delivery against guidance"
+    ],
+    "rss": [
+      "Export disruption from West Asia crisis and sharply higher freight/container costs led customers to defer orders and buy minimum volumes across multiple regions",
+      "Management quantified shipment delays deferring ~Rs. 30–35 crore of revenue for the quarter",
+      "Plant underutilization at ~60–65% in Q1, reflecting execution shortfall and inability to fully offset exports with domestic volumes due to 10–16 week lead times",
+      "Delayed domestic pass-through of higher raw material costs (only ~50–60% passed through on Q4/Q1 orders) pressured gross margins for two quarters",
+      "Profitability remains sensitive to export mix; heavier domestic mix could mean margins below historical levels if export normalization lags",
+      "Mitigations articulated but still developing: pivot to domestic orders underway, current order book priced at prevailing raw material costs, and management expects stronger Q2/Q3"
+    ],
+    "bos": [
+      "no broker score found for SHILCTECH"
+    ],
+    "brs": [
+      "no broker score found for SHILCTECH"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 19,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHILCTECH/concall/Q1FY27/score_6a8677168509acd7663db171.json",
+      "anchor_date": "2026-08-19T15:27:28.000Z",
+      "age_days": 19,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8677168509acd7663db171",
+        "run_name": "SHILCTECH_Q1FY27_6a8677168509acd7663db171"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for SHILCTECH"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHILCTECH/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:22+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

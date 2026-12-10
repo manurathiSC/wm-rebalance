@@ -1,0 +1,68 @@
+ticker: MARINE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/MARINE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half year ended 30-Sep-2026)", doc_date: 2026-11-23}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Industrial solutions (LV/MV switchgear, busways, EV chargers, EMS/IBMS) are equipment in a capex upcycle (data centres, industry). Defence & Marine (about 35% of Q2 FY27 revenue) is naval and shipbuilding packages won by tender, a systems-integration business, not a volume equipment maker. VTMS/TITAN software is a separate product type."
+template_fit_source: "deck p.19, p.25, p.27, p.28, p.35"
+segments:
+  - {name: "Industrial solutions", what_it_does: "LV and MV switchgear, busway systems, BLOKSET LV switchboards (Schneider Electric licence), EMS and IBMS; customers in data centres, pharma, auto, oil and gas, metals, high-rise buildings", share: "64.9% of Q2 FY27 revenue (d) 263 / 405; 63.1% of H1 FY27 (d) 419 / 664", base: "Q2 FY27 and H1 FY27 revenue, consolidated", source: "deck p.9, p.19, p.33"}
+  - {name: "Data-centre solutions (within Industrial)", what_it_does: "Power and bus-duct systems for data centres; PTUs for data centres made at the new Goa plant; repeat orders from named developers (Princeton Digital, Digital Edge, STT, DXDC)", share: "not_in_document (87% of order backlog is Industry; data centres are its lead driver)", base: "order backlog", source: "deck p.5, p.7, p.10, p.33"}
+  - {name: "Shore Conversion Systems (within Industrial)", what_it_does: "Products made at the new Goa plant (sixth manufacturing facility)", share: "not_in_document", base: "n/a", source: "deck p.5, p.7"}
+  - {name: "EV charging (Bijlify)", what_it_does: "In-house AC and DC chargers (3.3 kW to 240 kW), Bijlify app and CPMS, OCPP compliant, turnkey installation; pan-India service network", share: "not_in_document", base: "n/a", source: "deck p.19, p.40"}
+  - {name: "Semiconductor and green-field electronics projects (within Industrial)", what_it_does: "LV and MV panels and automation for electronics and semiconductor plants; named as a growth segment with its own leader", share: "not_in_document", base: "n/a", source: "deck p.5, p.17, p.33"}
+  - {name: "Defence & Marine solutions", what_it_does: "Electrical and automation packages for the Indian Navy, Indian Coast Guard, shipyards (GSL, CSL, GRSE, HSL) and commercial ships (bulk, tankers, passenger, offshore); about 50% share of the naval segment (company claim)", share: "35.1% of Q2 FY27 revenue (d) 142 / 405; 36.9% of H1 FY27 (d) 245 / 664", base: "Q2 FY27 and H1 FY27 revenue, consolidated", source: "deck p.9, p.19, p.25, p.26"}
+  - {name: "Defence & Marine: commercial marine (nested under Defence & Marine)", what_it_does: "Turnkey electrical packages for bulk carriers, tankers, passenger vessels, battery-electric ferries and tugs (Green Port programme); Marine revenue +16% YoY in Q2 FY27", share: "not_in_document (inside the Defence & Marine figure)", base: "n/a", source: "deck p.7, p.24"}
+  - {name: "Vessel traffic management (TITAN Sentinel, TITAN AVIPS) and TITAN MDA software", what_it_does: "VTS and VTMIS for ports, plus maritime domain awareness software; mandated for all Indian ports (company claim); VTMIS delivered in the Philippines", share: "not_in_document", base: "n/a", source: "deck p.19, p.36, p.37; segment placement not stated "}
+company_leads_with:
+  - {fact: "Q2 FY27 order inflow Rs 2,059 cr (chairman) takes the order book to Rs 3,514 cr at 30-Sep-2026, up 386% YoY; Industry is Rs 3,065 cr (87%), led by data centres. Revenue visibility stated as 6-30 months. (Roll-forward does not match)", period: "Q2 FY27 / 30-Sep-2026", base: "consolidated", source: "deck p.5, p.6, p.7; backlog split deck p.35"}
+  - {fact: "Industrial revenue Q2 FY27 Rs 263 cr vs Rs 100 cr, up 164% YoY (company says +164%, chart gives +163%); Industry now 65% of Q2 revenue (d) 263 / 405", period: "Q2 FY27", base: "consolidated", source: "deck p.7, p.9"}
+  - {fact: "Defence & Marine backlog fell to Rs 449 cr at 30-Sep-2026 from Rs 699.4 cr at 30-Jun-2026, down 36% in the quarter (d) 449.0 / 699.4 - 1; Q2 revenue Rs 142 cr", period: "Q2 FY27", base: "consolidated, Defence & Marine segment", source: "deck p.28, p.9"}
+  - {fact: "Q2 FY27 revenue Rs 405 cr, up 82% YoY; H1 FY27 Rs 664 cr, up 71% YoY. EBITDA (incl. other income) Rs 53 cr, up 78%; PBT Rs 43 cr, up 93%; PAT Rs 32 cr, up 93%", period: "Q2 FY27 / H1 FY27", base: "consolidated", source: "deck p.5, p.6, p.11"}
+  - {fact: "Sixth manufacturing facility inaugurated at Goa (PTUs for data centres and Shore Conversion Systems); management expects it to triple overall manufacturing capacity (no date given)", period: "Q2 FY27 (inaugurated)", base: "company", source: "deck p.5, p.7"}
+  - {fact: "Trade receivables rose to Rs 544.9 cr at 30-Sep-2026 from Rs 427.7 cr at 31-Mar-2026, up 27% in six months (d) 544.9 / 427.7 - 1; H1 operating cash flow Rs 30.8 cr after a Rs 45.1 cr working-capital outflow", period: "H1 FY27 (balance sheet 30-Sep-2026)", base: "consolidated", source: "deck p.12, p.13"}
+memory_draft_check: []
+kpis:
+  - {id: revenue, name_in_document: "Revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.6, p.9, p.35 (chart)", kind: own, latest: {value: 405, period: "Q2 FY27", base: consolidated, source: "deck p.6"}}
+  - {id: revenue_h1, name_in_document: "Revenue from operations (half year)", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.9", kind: own, latest: {value: 664, period: "H1 FY27", base: consolidated, source: "deck p.6"}}
+  - {id: total_income, name_in_document: "Total income", unit: "Rs cr", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 408.2, period: "Q2 FY27", base: "consolidated, incl. other income", source: "deck p.11"}}
+  - {id: ebitda, name_in_document: "EBITDA (includes other income)", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 53.1, period: "Q2 FY27", base: consolidated, source: "deck p.11"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 13.0, period: "Q2 FY27", base: "on total income", source: "deck p.11"}}
+  - {id: pat, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 32.1, period: "Q2 FY27", base: consolidated, source: "deck p.11"}}
+  - {id: gp_margin, name_in_document: "Gross profit margin", unit: "%", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 24.2, period: "Q2 FY27", base: "on total income", source: "deck p.11"}}
+  - {id: order_book, name_in_document: "Order backlog", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.10, p.28, p.35", kind: own, latest: {value: 3514, period: "30-Sep-2026", base: consolidated, source: "deck p.6 (d) 3,064.9 + 449.0 = 3,514"}}
+  - {id: order_book_industry, name_in_document: "Order backlog, Industrial solutions", unit: "Rs cr", disclosed: yes, where: "deck p.35", kind: own, latest: {value: 3064.9, period: "30-Sep-2026", base: "Industrial segment", source: "deck p.35"}}
+  - {id: order_book_defence, name_in_document: "Order backlog, Defence & Marine", unit: "Rs cr", disclosed: yes, where: "deck p.28", kind: own, latest: {value: 449.0, period: "30-Sep-2026", base: "Defence & Marine segment", source: "deck p.28"}}
+  - {id: order_inflow, name_in_document: "Order inflow", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.7", kind: own, latest: {value: 2059, period: "Q2 FY27", base: consolidated, source: "deck p.5 (chairman); roll-forward gives about 1,846"}}
+  - {id: industrial_revenue, name_in_document: "Industrial solutions revenue", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.9", kind: own, latest: {value: 263, period: "Q2 FY27", base: "Industrial segment", source: "deck p.9"}}
+  - {id: defence_marine_revenue, name_in_document: "Defence & Marine revenue", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.9", kind: own, latest: {value: 142, period: "Q2 FY27", base: "Defence & Marine segment", source: "deck p.9"}}
+  - {id: eps, name_in_document: "EPS (not annualised)", unit: "Rs", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 3.51, period: "Q2 FY27", base: consolidated, source: "deck p.11"}}
+  - {id: receivables, name_in_document: "Trade receivables", unit: "Rs cr", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 544.9, period: "30-Sep-2026", base: consolidated, source: "deck p.12"}}
+  - {id: employees, name_in_document: "Employees", unit: "count", disclosed: yes, where: "deck p.15", kind: own, latest: {value: "1,200+", period: "not dated", base: n/a, source: "deck p.15"}}
+guidance:
+  - {item: "Revenue growth FY27", status: none_stated_by_company, value: null, perimeter: "consolidated", source: "deck p.5 (chairman: 'expect to deliver continued growth'; no number)"}
+  - {item: "Manufacturing capacity", status: given, value: "about 3x overall manufacturing capacity (chairman, no date)", perimeter: "company, incl. Goa plant", source: "deck p.5, p.7"}
+  - {item: "Order visibility", status: given, value: "6-30 months revenue visibility from backlog Rs 3,514 cr (company view, not a forecast)", perimeter: "consolidated backlog", source: "deck p.5, p.6"}
+  - {item: "EBITDA or margin FY27", status: none_stated_by_company, value: null, perimeter: "consolidated", source: "deck (whole deck read)"}
+  - {item: "Capex FY27", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole deck read)"}
+  - {item: "Call guidance (any item)", status: not_in_this_document, value: null, perimeter: "not stated", source: "concall MISSING for Q2 FY27 (pack: deck only); not read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net cash excluding leases at 30-Sep-2026: borrowings Rs 16.0 cr long-term + Rs 51.2 cr short-term = Rs 67.2 cr, less cash Rs 9.2 cr and other bank balances Rs 129.4 cr = Rs 138.6 cr; net cash Rs 71.4 cr (d)", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.12, p.13"}
+  - {fact: "Lease liabilities at 30-Sep-2026: long-term Rs 20.8 cr + short-term Rs 15.4 cr = Rs 36.2 cr (d); including leases, net cash Rs 35.2 cr (d) 71.4 - 36.2. Right-of-use assets rose to Rs 28.6 cr from Rs 6.1 cr (deck does not explain the jump)", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.12"}
+  - {fact: "Net cash at 31-Mar-2026 (d) borrowings Rs 84.2 cr less cash and bank balances Rs 148.1 cr = net cash Rs 63.9 cr; deck chart shows net debt of Rs -64 cr", balance_sheet_date: "31-Mar-2026", base: consolidated, source: "deck p.12, p.46"}
+  - {fact: "Total equity Rs 548.1 cr (equity share capital Rs 28.0 cr, other equity Rs 510.8 cr, non-controlling interest Rs 9.4 cr)", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.12"}
+  - {fact: "Share count not stated in the deck; EPS rows imply different counts. No price in the pack, so no market value", share_count: "not stated", source: "deck p.11"}
+  - {fact: "Operating cash flow: FY26 Rs -16.1 cr; FY25 Rs +55.4 cr; H1 FY27 Rs +30.8 cr (H1 FY26 Rs +28.3 cr)", base: consolidated, source: "deck p.50, p.13"}
+  - {fact: "Order backlog split: Industrial Rs 3,064.9 cr (87%), Defence & Marine Rs 449.0 cr (13%) at 30-Sep-2026; total 9.9x the Rs 356 cr backlog of 31-Mar-2022", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.6, p.10, p.28, p.35"}
+  - {fact: "Defence & Marine is about 35% of Q2 FY27 revenue; the Indian Navy naval procurement pipeline is quoted by the company as Rs 2.35 lakh cr through 2035 (company claim, no source date)", source: "deck p.9, p.26"}
+break_signals:
+  - {signal: "Defence & Marine backlog down 36% in Q2 (Rs 699.4 cr to Rs 449.0 cr) while Q2 revenue was Rs 142 cr; implied net Defence & Marine order inflow about minus Rs 108 cr (d) 449.0 - 699.4 + 142", source: "deck p.28, p.9"}
+  - {signal: "Operating cash flow negative in FY26 (Rs -16.1 cr) despite PAT Rs 58.6 cr; working-capital outflow of Rs 45.1 cr in H1 FY27", source: "deck p.50, p.48, p.13"}
+  - {signal: "Trade receivables up 27% in six months to Rs 544.9 cr (Mar-26: Rs 427.7 cr)", source: "deck p.12"}
+  - {signal: "Lease liabilities up from Rs 2.4 cr to Rs 20.8 cr (long-term) and right-of-use assets up from Rs 6.1 cr to Rs 28.6 cr in six months; no explanation in the deck", source: "deck p.12"}
+  - {signal: "Industrial order inflow implied by backlog roll-forward: 3,064.9 - 1,373.5 (Jun-26) + 263 = about Rs 1,954 cr in Q2 (d); company total inflow Rs 2,059 cr", source: "deck p.35, p.9, p.5"}
+web_facts: []
+flags: []

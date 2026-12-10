@@ -1,0 +1,13 @@
+{
+  "ticker": "RAMCOCEM",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/RAMCOCEM/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8241738a-0d19-449f-ad89-36a0aa7bcdae.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

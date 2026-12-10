@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "PREMIERENE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "capital goods / renewables — solar PV manufacturing and BESS",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Commissioning of a 7 GW TOPCon cell line at Naidupeta with trial runs underway; existing cell plants at record utilization — tangible capacity step-up already delivered",
+      "New cell and module orders of INR 4,001 crores, taking the consolidated order book to INR 16,260 crores (transformers INR 330 crores) — solid forward revenue visibility",
+      "Additional 5.6 GW module line commissioned, enabling greater captive cell consumption and reduced merchant sales — strengthens integration and margin potential",
+      "Naidupeta utilization targeted to ramp from ~25%–30% in December to ~70% by March, with commissioning activity to accelerate over the next six months — near-term operational uplift signposted",
+      "Q2 performance backed by delivery: revenue up 38.2% YoY to INR 2,656 crores, EBITDA up 17.8% to INR 760 crores, PAT up 30.8% to INR 462 crores",
+      "Transformer capacity ramp initiated (4 GVA commissioning, type tests completed except EHV) with multi-year volume growth indicated — added adjacencies scaling up"
+    ],
+    "rss": [
+      "Most material risk: non-DCR pricing decline from ~INR 14–15 last year to ~INR 12.5, alongside higher aluminum, copper, and polymer film costs — explicit margin compression in non-DCR and module assembly",
+      "War-linked supply-chain disruption (shipping delays, port congestion) has driven raw-material inventory build and working-capital pressure; management guides normalization by March but it remains a near-term drag",
+      "Regulatory uncertainty on possible restrictions for wafer/ingot equipment sourcing from China — project-planning risk for wafer expansion until rules are clarified; mitigation partial (Naidupeta cell-line equipment already installed)",
+      "Ramp-up/commissioning phase implies elevated depreciation (~INR 600 crores for the year) and interest costs over the next two quarters — ongoing earnings headwind until full commercialization",
+      "Management indicates competitive intensity is rising, with standalone module players at a disadvantage without backward integration — sectoral pressure acknowledged even for scaled players",
+      "No legal, regulatory enforcement, or governance issues acknowledged on the call — risks are operational/execution and margin-related rather than structural"
+    ],
+    "bos": [
+      "no broker score for PREMIERENE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for PREMIERENE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Commissioning of a 7 GW N-type TOPCon G12R solar cell plant at Naidupeta (INR 32.93 billion capex), completed on time and within budget — described as India's largest solar cell facility, taking total solar cell capacity to 10.6 GW and module capacity to 11.1 GW (2026-09-21)",
+      "Board-approved INR 59.47 billion budget to build a new 10 GW ingot and wafer facility in Andhra Pradesh, signaling significant backward-integration expansion (2026-11-04)",
+      "Binding JV/definitive JV with RCT (RCT Energy India / RCT Nexor) to establish a 12 GWh BESS manufacturing facility in Telangana, with 6 GWh targeted by FY27–28, marking diversification into energy storage (2026-09-11 to 2026-10-16)",
+      "Q2 results: revenue from operations INR 26,318.5 million and consolidated net profit INR 4,580.2 million, indicating profitable scale (2026-11-04)",
+      "New orders worth INR 40.01 billion secured in Q2 FY27, evidencing commercial traction aligned with capacity ramp (2026-10-09)",
+      "Strategic 10% stake in Germany’s RCT Space GmbH to access space-grade solar technologies and set up an India R&D center; ability to produce space-grade cells on existing PERC/TOPCon lines (2026-11-30)"
+    ],
+    "nns": [
+      "No articles met the negative-margin filter (margin ≤ −0.2); the entire set was strongly positive-leaning",
+      "No company-specific enforcement actions, fraud/accounting allegations, defaults, or bankruptcies were reported in the window",
+      "Coverage focused on capacity commissioning, capex plans, JV announcements, order wins, and profits — none indicate a company-specific adverse development",
+      "Duplicate items were republications of positive developments (BESS JV, 7 GW commissioning), not separate negative events"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 20,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PREMIERENE/concall/Q2FY27/score_6af68696513529a3b5f7b849.json",
+      "anchor_date": "2026-11-11T17:01:06.000Z",
+      "age_days": 20,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af68696513529a3b5f7b849",
+        "run_name": "PREMIERENE_Q2FY27_6af68696513529a3b5f7b849"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for PREMIERENE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PREMIERENE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

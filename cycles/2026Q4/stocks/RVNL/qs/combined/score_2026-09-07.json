@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "RVNL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / EPC / infrastructure — rail and multi-sector projects",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.8,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book at ₹93,492 crore as of June 30, 2026 with ~₹40,000 crore under execution, providing multi-year revenue visibility",
+      "Q1 order inflows of ₹5,417 crore; FY27 business development target of ₹20,000–25,000 crore reinforces pipeline strength",
+      "Large, long-duration projects: BharatNet award of ~₹13,000 crore (3-year rollout + 10-year maintenance) expected to contribute revenue this year",
+      "Vande Bharat program: delivery of 120 sets starting December with 35-year maintenance arrangement, adding durable revenue with positive margins",
+      "Execution delivered: standalone revenue up 9.62% YoY to ₹4,300 crore; consolidated up 10.55% YoY to ₹4,321 crore; EBITDA nearly doubled (standalone ₹171 crore vs ₹81 crore) with margin expansion",
+      "Margin mix levers articulated: overseas bids targeting 15–20% margins and a planned 50:50 mix between railway management and bidding work; FY27 guidance maintained at ~15% top-line and 15–20% bottom-line growth"
+    ],
+    "rss": [
+      "Management acknowledged ongoing headwinds from labor shortages, geopolitical conditions, and delayed client payments impacting execution and collections",
+      "Working capital and execution efficiency are already affected, indicating a real operational risk",
+      "Mitigations in place: railway receivables ~₹2,500 crore with bills generally paid within 30 days and monthly collections supporting cash flow",
+      "BharatNet issues improving: execution now at full pace in UP West/East; payment issues with BSNL being resolved and some payments already received",
+      "Liquidity buffer: operations funded from internal resources; no near-term external debt planned; working-capital lines available at 5.5%–5.9% if needed",
+      "Risk containment: provisioning for the onerous project completed with no further loss provisions anticipated; no legal/regulatory/governance issues disclosed on the call"
+    ],
+    "bos": [
+      "no broker score found for RVNL"
+    ],
+    "brs": [
+      "no broker score found for RVNL"
+    ],
+    "nps": [
+      "A 2,977 crore (Rs 29.77 billion) contract from NMDC cited on 2026-07-28 (“Multiple Recent Contract Wins”) is a large, company-specific order that materially strengthens RVNL’s project pipeline.",
+      "On 2026-09-04, RVNL emerged L1 for an East Coast Railway project of ~Rs 4.05–4.06 billion and also received another significant order worth Rs 9.03 billion, with shares up ~2.33% on the news — clear, named order inflows.",
+      "On 2026-07-28, RVNL secured a Rs 3.59 billion EPC contract from East Central Railway (Sitamarhi–Raxaul doubling, 1,095 days), reinforcing near-term execution visibility.",
+      "On 2026-08-20, RVNL received a Letter of Acceptance from East Coast Railway for Rs 1.61 billion, adding to confirmed backlog.",
+      "Deduplication applied: near-identical repeats of the Rs 4.05b East Coast L1 and the Rs 1.61b LOA were treated as single underlying events; awarding-out contracts (e.g., to HFCL/GPT) were considered supportive of execution but not primary order wins for RVNL."
+    ],
+    "nns": [
+      "2026-08-14: Himachal Pradesh High Court took suo motu cognizance of an electrician’s death by electrocution, issuing notices to HPSEBL and RVNL/JV over apparent safety lapses; case listed for 23 Sept — a serious, company-specific legal and safety incident, albeit localized.",
+      "2026-06-23: Labour dispute resolution camp at RVNL’s Chandigarh office settled 10 of 14 wage cases and sensitized management on statutory obligations — indicates compliance lapses that required official intervention, though partly resolved.",
+      "2026-07-28 article noted steep share declines (e.g., 38% YTD, 66% off ATH) amid weak earnings concerns — market commentary adds negative tone but is less material than the court-notice incident.",
+      "No CBI/SEBI/ED enforcement, fraud/accounting allegations, or default/bankruptcy reported in the window; thus no auto-cap applies and the severity is bounded to a specific incident rather than enterprise-wide."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 20,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RVNL/concall/Q1FY27/score_6a8525988509acd766aba7e6.json",
+      "anchor_date": "2026-08-18T14:24:13.000Z",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8525988509acd766aba7e6",
+        "run_name": "RVNL_Q1FY27_6a8525988509acd766aba7e6"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for RVNL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RVNL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

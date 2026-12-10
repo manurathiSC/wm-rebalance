@@ -2,10 +2,199 @@
 
 **Gaps this cycle:** broker (none this quarter); ppt_s3 (filled from screener.in PDF (raw text))
 
-**Netweb Technologies India Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/NETWEB/`.
+**Netweb Technologies India Ltd**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/NETWEB/`.
 
 - **ai_dc** (SCNM_0027): held, start weight 6.89%; sub-sector **compute_it** (from universe.csv)
 - **ai_dc candidate status: held.** HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/NETWEB.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+
+```yaml
+ticker: NETWEB
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/NETWEB.txt", kind: input_pack, period: "Q2 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/NETWEB/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (results quarter ended 30 Sep 2026)", doc_date: 2026-10-24}
+  - {path: "cycles/2026Q4/stocks/NETWEB/concall/Q2FY27/OverallSummary_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/NETWEB/concall/Q2FY27/Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/NETWEB/concall/Q2FY27/Neg_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/NETWEB/concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json", kind: concall_summary, period: "Q2 FY27 / FY27 outlook", doc_date: 2026-10-29}
+business_type: compute_systems_integration
+template_fit: fits
+template_fit_reason: "Designs and manufactures high-end computing systems in India: AI systems (GPU), HPC/supercomputing, private cloud and HCI, storage. All revenue lines are systems or their deployment. Software services, spares and others are about 5% of H1 FY27 revenue (d)."
+template_fit_source: "deck p.6, p.10 (H1 revenue breakdown), p.5; concall Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (AI-led demand bullet)"
+segments:
+  - {name: "AI Systems (GPU-based AI systems, OEM partnership with NVIDIA and AMD)", what_it_does: "AI systems built on latest GPU architectures, designed and manufactured in India", share: "58.4% of Q2 FY27 revenue (Rs 7,731 Mn of Rs 13,233 Mn); 59.9% of H1 FY27 revenue (Rs 12,836 Mn of Rs 21,430 Mn)", base: "Q2 FY27 and H1 FY27 revenue from operations", source: "deck p.5, p.10 (d for 7,731 / 13,233 = 58.4%; 12,836 / 21,430 = 59.9%)"}
+  - {name: "High-performance computing (supercomputing) systems", what_it_does: "Purpose-built HPC systems and clusters; National Supercomputing Mission 2.0 is a key demand driver", share: "Rs 2,482 Mn in Q2 FY27; H1 FY27 share 17.4% or 17.7% (label-to-number mapping on deck p.10 not recoverable from the extracted text)", base: "Q2 FY27 revenue; H1 FY27 revenue", source: "deck p.5 (Q2 amount); deck p.10 (H1 shares); concall Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (NSM 2.0 bullet)"}
+  - {name: "Private cloud and hyperconverged infrastructure (HCI) (Tyrone Skylus)", what_it_does: "Indigenous private cloud and HCI stack as an alternative to public cloud, for sovereignty and localisation needs", share: "Rs 2,448 Mn in Q2 FY27; H1 FY27 share 17.4% or 17.7% (see HPC line on mapping)", base: "Q2 FY27 revenue; H1 FY27 revenue", source: "deck p.5 (Q2 amount); deck p.10 (H1 shares); deck p.14 (strategy)"}
+  - {name: "Data centre servers, HPS (high-performance storage) solutions, software services, spares and others", what_it_does: "Storage solutions (unified, parallel file system), data centre servers, software and services", share: "about 5.0% of H1 FY27 revenue (d) 100 - 59.9 - 17.4 - 17.7", base: "H1 FY27 revenue", source: "deck p.10 (d)"}
+  - {name: "Taiwan subsidiary (wholly owned R&D entity, new)", what_it_does: "R&D centre in Taiwan to access local engineering talent and deepen hardware design", share: "not_in_this_document", base: "n/a", source: "concall: Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Future Growth Optionality bullet); Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Taiwan subsidiary bullet)"}
+  - {name: "Vera Rubin systems (product in development)", what_it_does: "New GPU system generation; design under way; first system expected to be installed at the facility soon", share: "not_in_this_document", base: "n/a", source: "concall: Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Future Growth Optionality bullet); Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Vera Rubin bullet)"}
+  - {name: "Physical AI and quantum computing (R&D)", what_it_does: "Early-stage R&D: quantum simulators and emulators on classical HPC; physical AI stack. Management declined to give monetisation timing or size", share: "not_in_this_document", base: "n/a", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (physical AI bullet; last bullet)"}
+  - {name: "Banking and BFSI vertical (new customers SBI and IDFC First Bank)", what_it_does: "Expansion into banking as a long-term vertical, driven by data localisation needs", share: "not_in_this_document", base: "n/a", source: "concall: Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Customer Diversification bullet); Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (BFSI bullet)"}
+company_leads_with:
+  - {fact: "Q2 FY27 revenue from operations Rs 13,233 Mn, up 335.7% YoY and 61.4% QoQ; H1 FY27 Rs 21,430 Mn, up 254.2% YoY", period: "Q2 FY27; H1 FY27", base: "not labelled in deck p.7 and p.11", source: "deck p.5, p.7, p.11"}
+  - {fact: "AI Systems Rs 7,731 Mn, 58.4% of Q2 revenue, up 1,068.1% YoY", period: "Q2 FY27", base: "revenue from operations", source: "deck p.5"}
+  - {fact: "Order book Rs 26,290 Mn plus L1 Rs 6,525 Mn; pipeline Rs 1,11,518 Mn", period: "30 Sep 2026", base: "company-reported visibility", source: "deck p.5, p.15"}
+  - {fact: "First capital raise since listing: QIP net proceeds Rs 12,000 Mn; Rs 7,744 Mn utilised and Rs 4,256 Mn unutilised at 30 Sep 2026", period: "30 Sep 2026", base: "QIP use of proceeds", source: "deck p.5, p.21"}
+  - {fact: "Q2 FY27 operating EBITDA Rs 1,973 Mn at 14.9% margin; PAT Rs 1,367 Mn at 10.2% margin", period: "Q2 FY27", base: "not labelled", source: "deck p.5, p.7, p.11"}
+  - {fact: "H1 FY27 PAT Rs 2,220 Mn, already above FY26 PAT of Rs 2,058 Mn", period: "H1 FY27 vs FY26", base: "not labelled", source: "deck p.5, p.11"}
+  - {fact: "Management reaffirmed FY27 revenue target of Rs 4,000 cr and a 30 to 40% CAGR ambition for 2 to 3 years", period: "FY27; next 2 to 3 years", base: "company revenue", source: "concall: OverallSummary_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.txt; Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (full-year target and CAGR bullets)"}
+  - {fact: "Cash conversion cycle 94 days at Sep 2026, up from 84 at Mar 2026, from inventory built for the order book", period: "Sep 2026 vs Mar 2026", base: "not labelled", source: "deck p.20; concall: Neg_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Working Capital bullet)"}
+kpis:
+  - {id: revenue_from_operations, name_in_document: "Revenue from operations", unit: "Rs Mn", disclosed: yes, where: "deck p.7, p.11", kind: own, latest: {value: 13233, period: "Q2 FY27", base: "not labelled", source: "deck p.11"}}
+  - {id: op_ebitda_margin, name_in_document: "Operating EBITDA margin", unit: "%", disclosed: yes, where: "deck p.7, p.11", kind: own, latest: {value: 14.9, period: "Q2 FY27 (H1 FY27: 15.1%)", base: "not labelled", source: "deck p.11"}}
+  - {id: pat, name_in_document: "Profit after tax", unit: "Rs Mn", disclosed: yes, where: "deck p.7, p.11", kind: own, latest: {value: 1367, period: "Q2 FY27 (H1 FY27: 2,220)", base: "not labelled", source: "deck p.11"}}
+  - {id: pat_margin, name_in_document: "PAT margin", unit: "%", disclosed: yes, where: "deck p.7, p.11", kind: own, latest: {value: 10.2, period: "Q2 FY27 (H1 FY27: 10.3%)", base: "on total income", source: "deck p.11 (footnote 3)"}}
+  - {id: ai_systems_revenue, name_in_document: "AI Systems revenue", unit: "Rs Mn", disclosed: yes, where: "deck p.5, p.10", kind: own, latest: {value: 7731, period: "Q2 FY27 (H1 FY27: 12,836)", base: "revenue from operations", source: "deck p.5; H1 amount deck p.10"}}
+  - {id: order_book, name_in_document: "Order book", unit: "Rs Mn", disclosed: yes, where: "deck p.5, p.15", kind: own, latest: {value: 26290, period: "30 Sep 2026", base: "company-defined", source: "deck p.15"}}
+  - {id: l1_position, name_in_document: "L1 position", unit: "Rs Mn", disclosed: yes, where: "deck p.5, p.15", kind: own, latest: {value: 6525, period: "30 Sep 2026", base: "company-defined", source: "deck p.15"}}
+  - {id: pipeline, name_in_document: "Pipeline", unit: "Rs Mn", disclosed: yes, where: "deck p.5, p.15", kind: own, latest: {value: 111518, period: "30 Sep 2026", base: "company-defined", source: "deck p.15"}}
+  - {id: net_cash_debt, name_in_document: "Net debt (negative = net cash)", unit: "Rs Mn", disclosed: yes, where: "deck p.12 (definition footnote 5)", kind: own, latest: {value: -136, period: "30 Sep 2026", base: "not labelled", source: "deck p.12; (d) borrowings 3,213 + leases 115 - free cash 3,464 = -136"}}
+  - {id: total_borrowings, name_in_document: "Total borrowings", unit: "Rs Mn", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 3213, period: "30 Sep 2026 (Mar 2026: 2,717)", base: "not labelled", source: "deck p.12"}}
+  - {id: cash_conversion_cycle, name_in_document: "Cash conversion cycle (days)", unit: "days", disclosed: yes, where: "deck p.12, p.20", kind: own, latest: {value: 94, period: "Sep 2026 (Mar 2026: 84)", base: "not labelled", source: "deck p.20; (d) receivable 62 + inventory 117 - payable 85 = 94"}}
+  - {id: inventory_days, name_in_document: "Inventory days", unit: "days", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 117, period: "Sep 2026 (Mar 2026: 86)", base: "not labelled", source: "deck p.20"}}
+  - {id: top10_customer_share, name_in_document: "Customer concentration, top 10", unit: "% of revenue from operations", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 85.2, period: "H1 FY27 (FY26: 76.4%)", base: "revenue from operations, excludes other operating revenue", source: "deck p.13"}}
+  - {id: top5_customer_share, name_in_document: "Customer concentration, top 5", unit: "% of revenue from operations", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 76.5, period: "H1 FY27 (FY26: 62.2%)", base: "revenue from operations, excludes other operating revenue", source: "deck p.13"}}
+  - {id: repeat_customer_revenue, name_in_document: "Revenue from repeat customers", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 94.4, period: "H1 FY27 (FY26: 75.6%)", base: "revenue from operations", source: "deck p.13"}}
+  - {id: new_customers_onboarded, name_in_document: "New customers onboarded", unit: "count", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 49, period: "H1 FY27 (FY24 171, FY25 147, FY26 131)", base: "not labelled", source: "deck p.13; (d) 171 + 147 + 131 + 49 = 498"}}
+  - {id: roce_annualised, name_in_document: "ROCE (annualised)", unit: "%", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 38.6, period: "Sep 2026 (annualised)", base: "company-defined", source: "deck p.6, p.12 (footnote 10)"}}
+  - {id: roe_annualised, name_in_document: "ROE (annualised)", unit: "%", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 31.4, period: "Sep 2026 (annualised)", base: "company-defined", source: "deck p.6, p.12 (footnote 9)"}}
+guidance:
+  - {item: "FY27 revenue", status: given, value: "Rs 4,000 cr for FY27, reaffirmed; H2 to be judged on order book, not quarter-on-quarter; (d) H1 Rs 2,143 cr, so H2 needs about Rs 1,857 cr (below H1)", source: "concall: Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Long-Term Revenue Guidance bullet); Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (full-year target bullet); deck p.11 (H1 revenue)"}
+  - {item: "Growth ambition", status: given, value: "30% to 40% CAGR over the next 2 to 3 years (management ambition)", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (CAGR bullet); Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Long-Term Revenue Guidance bullet)"}
+  - {item: "Working capital cycle", status: given, value: "cash conversion cycle expected in 90 to 110 day range", source: "concall: Neg_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Working Capital bullet); Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (working capital bullet)"}
+  - {item: "Pipeline conversion", status: given, value: "about 60%, gradual; pipeline above Rs 10,000 cr replenishing", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (pipeline conversion bullet); Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (pipeline conversion ratio)"}
+  - {item: "Vera Rubin commercial sales", status: given, value: "to begin in January (year not stated)", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Vera Rubin bullet); Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Future Growth Optionality bullet)"}
+  - {item: "National Supercomputing Mission 2.0", status: given, value: "aim to capture potentially more than half of the programme outlay over five years (management aim)", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (NSM 2.0 bullet)"}
+  - {item: "C-DAC India AI GPU empanelment RFP", status: given, value: "expected to add pipeline; opportunity could extend beyond the initial 10,000 GPU target (management view)", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (C-DAC bullet)"}
+  - {item: "Server roadmap", status: given, value: "supports business and new products for the next 2 to 3 years", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (server roadmap bullet)"}
+  - {item: "Physical AI and quantum monetisation", status: none_stated_by_company, value: "management declined to give monetisation timing or size", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (physical AI bullet)"}
+  - {item: "Capex plan", status: not_in_this_document, value: null, source: "deck (pp.1-22) and concall files read; neither gives a capex figure"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (pp.1-22) and concall files read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, receivable_days, roce]
+  not_used: ["pb (asset-light, book value is not the earning base)", "ev_ebitda_ttm alone (net cash and working capital swing it)"]
+  reason: "GPU and HPC systems maker with lumpy orders and heavy working capital; earnings read against the 5-year average with the order book, which matters more because the 5-year base is short and low."
+  follows: "ai_dc/compute_it note section 4 (default kept)"
+  needs_input:
+    - "order_book_cover: order book Rs 26,290 Mn and L1 Rs 6,525 Mn at 30-Sep-26 (deck p.15) are in valuation_inputs, metric not yet computed by code"
+    - "receivable_days: not in valuation_inputs, not computed by code"
+    - "roce: not in valuation_inputs, not computed by code"
+    - "post-QIP net cash at 30-Sep-26 (deck p.12) vs FY-end net debt used by code"
+    - "pe_on_5y_avg_eps is very wide for this stock and weak as an anchor; manager to confirm it stays primary (LTM vs 5-year average EPS is the alternative read)"
+valuation_inputs:
+  - {fact: "H1 FY27 revenue Rs 21,430 Mn; operating EBITDA Rs 3,230 Mn; PAT Rs 2,220 Mn; FY26 revenue Rs 21,836 Mn, PAT Rs 2,058 Mn", base: "not labelled", period: "H1 FY27; FY26", source: "deck p.11"}
+  - {fact: "Equity share capital Rs 119 Mn and other equity Rs 20,923 Mn; net worth Rs 21,041 Mn at 30 Sep 2026 (d) 119 + 20,923 = 21,042, rounding", balance_sheet_date: "30 Sep 2026 (post-QIP)", base: "not labelled", source: "deck p.12"}
+  - {fact: "Net debt (net cash) Rs -136 Mn: borrowings Rs 3,213 Mn, lease liabilities Rs 115 Mn, free cash Rs 3,464 Mn (d) 3,213 + 115 - 3,464 = -136", balance_sheet_date: "30 Sep 2026 (post-QIP)", base: "not labelled", source: "deck p.12"}
+  - {fact: "Diluted EPS (annualised) Rs 23.54 for Q2 FY27; Rs 38.60 for H1 FY27 (annualised per deck footnote)", base: "not labelled", period: "Q2 FY27; H1 FY27", source: "deck p.11"}
+  - {fact: "Share count and market price: not in this pack", source: "deck and concall files read; neither gives share count or price"}
+  - {fact: "QIP: Rs 12,000 Mn net proceeds (first raise since listing in July 2023); working capital Rs 9,705 Mn, GCP Rs 1,995 Mn, issue expenses Rs 300 Mn (d) totals Rs 12,000 Mn", balance_sheet_date: "30 Sep 2026 use of proceeds", source: "deck p.5, p.21"}
+  - {fact: "Order book Rs 26,290 Mn and L1 Rs 6,525 Mn at 30 Sep 2026; pipeline Rs 1,11,518 Mn", source: "deck p.15"}
+break_signals:
+  - {signal: "Cash conversion cycle 94 days (Sep 2026) vs 84 (Mar 2026) and 73 (Mar 2025); management expects 90 to 110 days", source: "deck p.20; concall: Neg_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Working Capital bullet)"}
+  - {signal: "Inventory days 117 at Sep 2026 vs 86 at Mar 2026; receivable days fell to 62", source: "deck p.20"}
+  - {signal: "Customer concentration up: top 10 customers 85.2% of H1 FY27 revenue (FY26 76.4%); top 5 76.5% (FY26 62.2%)", source: "deck p.13"}
+  - {signal: "AI Systems dependence: 58.4% of Q2 revenue and 59.9% of H1 revenue", source: "deck p.5, p.10"}
+  - {signal: "Borrowings up to Rs 3,213 Mn from Rs 2,717 Mn at Mar 2026 while QIP cash is being used for working capital (Rs 7,667 Mn of Rs 9,705 Mn working capital allocation used)", source: "deck p.12, p.21"}
+  - {signal: "FY27 target implies H2 revenue of about Rs 1,857 cr, below H1 Rs 2,143 cr (d) 4,000 - 2,143", source: "concall: Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Long-Term Revenue Guidance bullet); deck p.11"}
+  - {signal: "Pipeline conversion about 60%; order book growth depends on conversion of pipeline and L1", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (pipeline conversion bullet)"}
+  - {signal: "New products and timing: Vera Rubin commercial sales targeted January; physical AI and quantum at early stage with no timing or size", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Vera Rubin bullet; physical AI bullet)"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for NETWEB (`cycles/2026Q4/data/kpi/kpi_values.csv`, 48 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 1323 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 197 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 15 | % | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 13 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 24 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 4 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 183 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 137 | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 22.99 | Rs | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 63.89 | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 282.223 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 1133.69 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 365.883 | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 64.16 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue_from_operations |  | Q2 FY27 | 13,233 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.7 | 2026-10-24 | extract | ok |  |
+| op_ebitda_margin |  | Q2 FY27 | 14.9% | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.7 | 2026-10-24 | extract | ok | operating EBITDA margin |
+| pat |  | Q2 FY27 | 1,367 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.7 | 2026-10-24 | extract | ok |  |
+| pat_margin |  | Q2 FY27 | 10.2% | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.7 | 2026-10-24 | extract | ok | on total income (annexure note 3) |
+| ai_systems_revenue |  | Q2 FY27 | 7,731 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.5 | 2026-10-24 | extract | ok | 58.4% of revenue from operations |
+| order_book | yes | 30 Sep 2026 | 26,290 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10-24 | extract | ok | SHARED; company-defined |
+| l1_position |  | 30 Sep 2026 | 6,525 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10-24 | extract | ok | company-defined |
+| pipeline |  | 30 Sep 2026 | 111,518 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10-24 | extract | ok | company-defined |
+| net_cash_debt |  | 30 Sep 2026 | (136) | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-24 | extract | ok | brackets = net cash (negative net debt) |
+| total_borrowings |  | 30 Sep 2026 | 3,213 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-24 | extract | ok | Mar 2026: 2,717 |
+| cash_conversion_cycle |  | Sep 2026 | 94 | days | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-24 | extract | ok | Mar 2026: 84 |
+| inventory_days |  | Sep 2026 | 117 | days | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.20 | 2026-10-24 | extract | ok | Mar 2026: 86 |
+| top10_customer_share |  | H1 FY27 | 85.2% | % of revenue fro | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.13 | 2026-10-24 | extract | ok | FY26: 76.4% |
+| top5_customer_share |  | H1 FY27 | 76.5% | % of revenue fro | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.13 | 2026-10-24 | extract | ok | FY26: 62.2% |
+| repeat_customer_revenue |  | H1 FY27 | 94.4% | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.13 | 2026-10-24 | extract | ok | FY26: 75.6% |
+| new_customers_onboarded |  | H1 FY27 | 49 | count | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.13 | 2026-10-24 | extract | ok | concall Pos file says 449 new customers in first half; deck figure used |
+| roce_annualised |  | Sep 2026 (annualised) | 38.6% | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-24 | extract | ok | company-defined |
+| roe_annualised |  | Sep 2026 (annualised) | 31.4% | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-24 | extract | ok | company-defined |
+| ai_gpu_revenue | yes | Q2 FY27 | 7,731 | Rs Mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.5 | 2026-10-24 | extract | ok | AI Systems revenue; no GPU capacity figure printed |
+| gross_ebitda_margin | yes | Q2 FY27 | 14.9% | as printed | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.7 | 2026-10-24 | extract | ok | operating EBITDA margin; no gross margin printed |
+| receivable_days_concentration | yes | Q2 FY27 | 62 | days | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.20 | 2026-10-24 | extract | ok | receivable days at Sep 2026; top-5 share H1 FY27 76.5% is on K14 |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_fy27_revenue | INR4,000 crores | FY27 | concall/Q2FY27/OverallSummary_NETWEB_Q2FY27_6ae411a061c4c8ff | 2026-10-29 | ok | reaffirmed; H1 FY27 revenue 21,430 Mn (deck p.11) |
+| guidance_growth_ambition | continues to target 30% to 40% CAGR over the next two to three years | next two to three years | concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.j | 2026-10-29 | ok |  |
+| guidance_working_capital_cycle | 90 to 110 day range |  | concall/Q2FY27/Neg_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.js | 2026-10-29 | ok | cash conversion cycle; expected to stay elevated |
+| guidance_pipeline_conversion | pipeline conversion to remain gradual at roughly 60% |  | concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.j | 2026-10-29 | ok |  |
+| guidance_vera_rubin_commercial_sales | plans to begin commercial sales by January | by January | concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.j | 2026-10-29 | ok |  |
+| guidance_national_supercomputing_mission_2_0 | aiming to capture potentially more than half of the program’s outlay over the five-year rollout | five-year rollout | concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.j | 2026-10-29 | ok |  |
+| guidance_c_dac_india_ai_gpu_empanelment_rfp | the opportunity could extend beyond the initial 10,000 GPU target |  | concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.j | 2026-10-29 | ok |  |
+| guidance_server_roadmap | the current server roadmap should support the business and new product introductions for the next 2 to 3 years | next 2 to 3 years | concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.j | 2026-10-29 | ok |  |
+| guidance_physical_ai_and_quantum_monetisation | not given |  |  | 2026-10-29 | not_disclosed | company declined to give monetisation timing or size (Plan file) |
+| guidance_capex_plan | not given |  |  | 2026-10-29 | not_disclosed | searched deck and concall |
+| guidance_dividend | not given |  |  | 2026-10-29 | not_disclosed | searched deck and concall |
+
+**Profile may be stale** (fetch agent, 2026-10-29): new 100% wholly owned Taiwan R&D subsidiary for hardware design; not in profile lines (source concall/Q2FY27/Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['pe_on_5y_avg_eps', 'order_book_cover']; cross-check: ['ev_ebitda_ttm', 'receivable_days', 'roce']; not used: ['pb (asset-light, book value is not the earning base)', 'ev_ebitda_ttm alone (net cash and working capital swing it)']
+- reason: GPU and HPC systems maker with lumpy orders and heavy working capital; earnings read against the 5-year average with the order book, which matters more because the 5-year base is short and low.; follows: ai_dc/compute_it note section 4 (default kept); needs input: ['order_book_cover: order book Rs 26,290 Mn and L1 Rs 6,525 Mn at 30-Sep-26 (deck p.15) are in valuation_inputs, metric not yet computed by code', 'receivable_days: not in valuation_inputs, not computed by code', 'roce: not in valuation_inputs, not computed by code', 'post-QIP net cash at 30-Sep-26 (deck p.12) vs FY-end net debt used by code', 'pe_on_5y_avg_eps is very wide for this stock and weak as an anchor; manager to confirm it stays primary (LTM vs 5-year average EPS is the alternative read)']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 25132.6 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | -317.9 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 1133.69 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 513.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/NETWEB/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 24814.8 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 48.37 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 68.6904 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 254.03 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 16.6428 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 3.839 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 16.6428 (DB freeze 2026-12-04) |
+| pb | 34.7473 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.07 | % | ok | screener | stocks/NETWEB/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+| pe_median | 44.0397 | x | ok | workbook | stock_master.csv pe_median | 2026-12-02 | GICS industry group: Technology Hardware & Equipment |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
 
 ## 1. Model workbook (input of record)
 
@@ -198,12 +387,13 @@ Not in S3. PPT text from screener.in: `stocks/NETWEB/screener/Q2FY27/ppt_Oct_202
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **AI systems / GPU revenue** (ai_dc / compute_it): AI/HPC systems revenue; GPU capacity (E2E). Source: PPT, concall
-- **Order book** (ai_dc / compute_it): order book incl. government AI mission orders. Source: PPT
-- **Gross / EBITDA margin** (ai_dc / compute_it): hardware pass-through lowers margins; track the trend. Source: quarterly_pnl
-- **Receivables and concentration** (ai_dc / compute_it): debtor days; top-customer share. Source: balance sheet, concall
+- **AI systems / GPU revenue** (`ai_gpu_revenue`, shared; ai_dc / compute_it): AI/HPC systems revenue; GPU capacity (E2E). row in B: 7,731 Rs Mn (Q2 FY27, ok)
+- **Order book** (`order_book`, shared; ai_dc / compute_it): order book incl. government AI mission orders. row in B: 26,290 Rs Mn (30 Sep 2026, ok)
+- **Gross / EBITDA margin** (`gross_ebitda_margin`, shared; ai_dc / compute_it): hardware pass-through lowers margins; track the trend. row in B: 14.9% as printed (Q2 FY27, ok)
+- **Receivables and concentration** (`receivable_days_concentration`, shared; ai_dc / compute_it): debtor days; top-customer share. row in B: 62 days (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

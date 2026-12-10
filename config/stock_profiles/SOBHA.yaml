@@ -1,5 +1,7 @@
 ticker: SOBHA
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 review: "sonnet spot check 2026-12-10, fixes applied"
 built_on: 2026-12-10
 sources_used:
@@ -9,7 +11,7 @@ template_fit: partly_fits
 template_fit_reason: "Residential and commercial sales (H1 RE revenue Rs 18.56 bn, 79% of total income (d) 18,558 / 23,474) fit the realty developer template, valued on NAV. Contractual and manufacturing (Rs 3.96 bn H1, 17% (d)) is a construction-contracting and building-products business. Commercial rental (SOBHA City Mall, 1 SOBHA, Arcadia; NOI Rs 138 mn in Q2) is a rent_owner part with its own yield-based value; its share of revenue is not split."
 template_fit_source: "deck p.24 (revenue lines); deck p.26 (contracts); deck p.27 (rental portfolio)"
 segments:
-  - {name: "Real estate: residential and commercial sales (own and joint-development projects)", what_it_does: "Sells apartments, villas, plots and office space in Bangalore, NCR (Gurgaon and Greater Noida), Kerala, Tamil Nadu, Pune, Mumbai, Hyderabad, GIFT City", share: "H1 FY27 RE revenue Rs 18,558 mn = 79.1% of total income (d) 18,558 / 23,474; sales value Rs 58.62 bn, SOBHA share Rs 48.74 bn (83.1%)", base: "H1 FY27; P&L header 'SOBHA' (base label not stated)", source: "deck p.24, p.6, p.10 (p.23 shows RE revenue Rs 18.59 bn: see flags)"}
+  - {name: "Real estate: residential and commercial sales (own and joint-development projects)", what_it_does: "Sells apartments, villas, plots and office space in Bangalore, NCR (Gurgaon and Greater Noida), Kerala, Tamil Nadu, Pune, Mumbai, Hyderabad, GIFT City", share: "H1 FY27 RE revenue Rs 18,558 mn = 79.1% of total income (d) 18,558 / 23,474; sales value Rs 58.62 bn, SOBHA share Rs 48.74 bn (83.1%)", base: "H1 FY27; P&L header 'SOBHA' (base label not stated)", source: "deck p.24, p.6, p.10"}
   - {name: "Joint-development and revenue-sharing projects", what_it_does: "Projects where a partner shares the economics; SOBHA share of saleable area 52.93 mn sft of 54.83 mn sft total", share: "SOBHA share of developable land 78.8% (deck); JD partner payments Rs 6,037 mn in H1 FY27", base: "H1 FY27 cash flow; land bank", source: "deck p.14, p.16, p.20"}
   - {name: "Contractual and manufacturing (contracts, glazing and metal, interiors, mattresses and metercube, concrete products)", what_it_does: "Civil contracts (Karle SEZ 2.54 mn sft, Jana Seva Trust Param 0.52 mn sft, Bangalore) and manufacturing and retail", share: "Rs 3,962 mn H1 FY27 = 16.9% of total income (d) 3,962 / 23,474; contracts Rs 1.87 bn, manufacturing and retail Rs 2.09 bn", base: "H1 FY27", source: "deck p.24, p.26"}
   - {name: "Commercial rental portfolio", what_it_does: "Operating: SOBHA City Mall Thrissur (322,977 sft; SOBHA share 280,820 sft), 1 SOBHA Bangalore (231,240 sft; share 157,317 sft), SOBHA Arcadia Bangalore (30,902 sft, 100%). Ongoing: Altus, Strada, Metropolis, Rivana, Inizio retail (303,003 sft leasable). Forthcoming: ICG office and retail Gurgaon (962,296 sft)", share: "NOI Rs 138 mn in Q2 FY27; share of revenue not stated", base: "Q2 FY27 NOI; leasable area per property", source: "deck p.27"}
@@ -26,7 +28,7 @@ company_leads_with:
   - {fact: "Net cash of Rs 3.22 bn at 30 Sep 2026 (gross debt Rs 15.05 bn, cash Rs 18.27 bn); credit rating AA- (Ind-RA Positive, ICRA Stable)", period: "30 Sep 2026", base: "not labelled on p.6; balance sheet on p.25 is consolidated", source: "deck p.6, p.22"}
 kpis:
   - {id: total_income_h1, name_in_document: "Total Revenue (= total income, includes other income)", unit: "Rs mn", disclosed: yes, where: "deck p.6, p.23, p.24", kind: own, latest: {value: 23474, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
-  - {id: re_revenue_h1, name_in_document: "Real Estate Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.23 (Rs 18.59 bn), p.24", kind: own, latest: {value: 18558, period: "H1 FY27", base: "not labelled", source: "deck p.24"}, alt_value: {value: 18590, source: "deck p.23 (see flags)"}}
+  - {id: re_revenue_h1, name_in_document: "Real Estate Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.23 (Rs 18.59 bn), p.24", kind: own, latest: {value: 18558, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
   - {id: cm_revenue_h1, name_in_document: "Contractual & Manufacturing Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.24, p.26", kind: own, latest: {value: 3962, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
   - {id: other_income_h1, name_in_document: "Other Income", unit: "Rs mn", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 953, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
   - {id: ebitda_h1, name_in_document: "EBITDA", unit: "Rs mn", disclosed: yes, where: "deck p.23, p.24", kind: own, latest: {value: 2485, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
@@ -64,7 +66,15 @@ guidance:
   - {item: "Forthcoming launches", status: given, value: "20.42 mn sft to launch over 6-8 quarters; sale potential Rs 313.53 bn", source: "deck p.13, p.15"}
   - {item: "Annual delivery rate", status: given, value: "7 mn sft (developable area, average of last decade; not a forecast)", source: "deck p.4"}
   - {item: "Capex / land spend", status: not_in_this_document, value: null, source: "deck p.18 (H1 actuals only)"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, presales_vs_guide]
+  cross_check: [pb, net_debt_cr]
+  not_used: ["pe_ltm (revenue booked on completion, so earnings lag pre-sales)", "ev_ebitda_ttm (inventory distorts EBITDA)"]
+  reason: "Residential developer, mainly its own share of joint-development projects, with a net cash balance sheet; NAV and pre-sales lead."
+  follows: "realty/residential_developers note section 4. Contracts, manufacturing and rental are small beside development, so no sum of the parts; manager to confirm at S1 if the contractual and manufacturing segment is above the 5% bar."
+  needs_input: ["nav: company NAV not computed by code; not in valuation_inputs", "presales_vs_guide: from deck/concall, not computed by code", "sotp: contractual and manufacturing revenue share is not quantified in the profile, so the 5% test cannot be run"]
 valuation_inputs:
   - {fact: "Net cash Rs 3.22 bn (net debt (3.22)); gross debt Rs 15.05 bn; cash Rs 18.27 bn; average interest cost 7.75%", balance_sheet_date: "30 Sep 2026", base: "not labelled on p.6; balance sheet p.25 is consolidated", source: "deck p.6, p.22"}
   - {fact: "Net debt history (Rs bn): FY23 16.40, FY24 12.62, FY25 (6.30), FY26 (8.08), H1 FY27 (3.22)", balance_sheet_date: "FY23 to 30 Sep 2026 (March year-end)", base: "not labelled", source: "deck p.22"}
@@ -88,8 +98,4 @@ break_signals:
   - {signal: "OC for 7 towers or wings (1.4 mn sft) awaited, delaying possession and recognition", source: "deck p.12"}
   - {signal: "Commercial rental NOI Rs 138 mn in Q2 FY27, against a pipeline of 303,003 sft ongoing and 962,296 sft forthcoming (ICG, tentative)", source: "deck p.27"}
 web_facts: []
-flags:
-  - {type: total_mismatch, detail: "Completed area: 156.45 mn sft completed (deck p.4; p.3 says 156 mn sft completed development area) vs completed developed area 96.31 mn sft and completed SBA 69.58 mn sft (deck p.13). Completed projects saleable area 22.09 mn sft (deck p.14, scope not stated). The scope difference is not explained in the pack. tried (a)-(d)"}
-  - {type: total_mismatch, detail: "Net operational cash flow H1 change: stated (19.1)% YoY (deck p.18) vs (d) 7,545 / 9,085 - 1 = -16.9% (deck p.20 values Rs 7,545 mn and Rs 9,085 mn; deck p.18 chart 7.55 and 9.09)"}
-  - {type: total_mismatch, detail: "RE revenue H1 FY27: Rs 18.59 bn (deck p.23) vs Rs 18,558 mn (deck p.24); (d) 18,558 + 3,962 + 953 = 23,473, which ties to total income 23,474, so p.23 is off by Rs 0.03 bn. Deck p.6 and p.23 call Rs 23.47 bn 'Total Revenue' although it includes Rs 953 mn other income (deck p.24)"}
-  - {type: total_mismatch, detail: "Contracts growth: stated +4.5% YoY (deck p.26) vs (d) 1.87 / 1.77 - 1 = +5.6% from the table values in the same slide (deck p.26, Rs bn); outside rounding (range +5.1% to +6.2%). tried (a)-(d)"}
+flags: []

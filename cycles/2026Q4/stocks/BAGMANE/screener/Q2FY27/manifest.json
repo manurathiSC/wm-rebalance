@@ -5,37 +5,10 @@
   "entry": {
     "period": "Nov 2026",
     "period_dt": "2026-11-01",
-    "ppt": "https://www.bagmanereit.com/media/filer_public/a5/73/a573ad3a-d9dd-4de9-ae81-0723f3e48d31/bagmane_reit_-_earnings_update.pdf",
-    "transcript": "https://www.bagmanereit.com/media/filer_public/32/68/3268778d-a834-4132-96f7-95381aec48a9/bagmane_prime_office_reit_-_q2fy27_-_earnings_call_transcript.pdf"
-  },
-  "documents": {
-    "ppt": {
-      "file": "ppt_Nov_2026.pdf",
-      "url": "https://www.bagmanereit.com/media/filer_public/a5/73/a573ad3a-d9dd-4de9-ae81-0723f3e48d31/bagmane_reit_-_earnings_update.pdf",
-      "source": "bagmanereit.com investor resources (screener has no ppt for Nov 2026): Investor Presentation Q2 FY27, filed 2 Nov 2026"
-    },
-    "transcript": {
-      "file": "transcript_Nov_2026.pdf",
-      "url": "https://www.bagmanereit.com/media/filer_public/32/68/3268778d-a834-4132-96f7-95381aec48a9/bagmane_prime_office_reit_-_q2fy27_-_earnings_call_transcript.pdf",
-      "source": "bagmanereit.com investor resources (screener lists only recording/AI summary): Q2 FY27 earnings call transcript, 3 Nov 2026"
-    }
+    "ai_summary": "https://www.screener.in/concalls/summary/23358640/",
+    "rec": "https://www.bagmanereit.com/media/filer_public/5f/5d/5f5d0a39-2765-4e76-b555-7dcb86556e8a/10048774_1.mp3"
   },
   "pulled_on": "2026-12-10",
-  "why": "one-off replacement/fill, manager request 2026-12-10: results deck for Q2 FY27 (S3 deck wrong or missing)",
-  "s3_deck_not_used": null,
-  "rule": "screener/REIT-site fill; screener deck takes priority in profile_pack over the S3 deck; text checked for Q2 FY27 / 30 Sep 2026",
-  "replaced_manifest": {
-    "ticker": "BAGMANE",
-    "results_quarter": "Q2FY27",
-    "screener_page": "https://www.screener.in/company/BAGMANE/consolidated/",
-    "entry": {
-      "period": "Nov 2026",
-      "period_dt": "2026-11-01",
-      "ai_summary": "https://www.screener.in/concalls/summary/23358640/",
-      "rec": "https://www.bagmanereit.com/media/filer_public/5f/5d/5f5d0a39-2765-4e76-b555-7dcb86556e8a/10048774_1.mp3"
-    },
-    "pulled_on": "2026-12-09",
-    "why": "S3 concall MISSING, S3 ppt MISSING",
-    "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
-  }
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
 }

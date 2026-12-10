@@ -1,0 +1,86 @@
+ticker: LTTS
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/LTTS/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half year ended 30-Sep-2026); press release and investor release", doc_date: 2026-10-19}
+  - {path: "cycles/2026Q4/stocks/LTTS/concall/Q2FY27/OverallSummary_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-25}
+  - {path: "cycles/2026Q4/stocks/LTTS/concall/Q2FY27/Pos_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-25}
+  - {path: "cycles/2026Q4/stocks/LTTS/concall/Q2FY27/Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-25}
+  - {path: "cycles/2026Q4/stocks/LTTS/concall/Q2FY27/Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-25}
+business_type: compute_systems_integration
+template_fit: partly_fits
+template_fit_reason: "LTTS is an engineering services (ER&D) firm: time and material 64.4% and fixed price 35.6% of Q2 FY27 revenue (deck p.13). No label describes a services firm. Nearest label is compute_systems_integration. It does not fit: the pack shows no hardware or systems sales, and value comes from people and utilisation, not from an order book or systems."
+template_fit_source: "deck p.13, p.9, p.12"
+segments:
+  - {name: "Mobility", what_it_does: "Engineering and digital services for auto, aerospace, rail, trucks and off-highway; Auto Europe is inside this segment and is weak", share: "32.3% of Q2 FY27 revenue (USD basis)", base: "Q2 FY27 revenue, USD; consolidated", source: "deck p.12"}
+  - {name: "Auto Europe (nested under Mobility)", what_it_does: "European automotive programmes; down, management expects recovery next year", share: "not_in_document", base: "n/a", source: "concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json (planned_actions)"}
+  - {name: "Sustainability", what_it_does: "Engineering and digital services for oil and gas, chemicals and other process industries; four end-market clusters after reorganisation; digital twin and AI solutions; includes Industrial Products", share: "38.0% of Q2 FY27 revenue (USD basis); concall summary says 30%", base: "Q2 FY27 revenue, USD; consolidated", source: "deck p.12; concall: OverallSummary_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.txt and Pos_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {name: "Tech", what_it_does: "Hi-tech and medical programmes, plus technology services; the medical programme ramped down; Tech is muted in Q3 and Medical weak in Q3 (management)", share: "29.7% of Q2 FY27 revenue (USD basis)", base: "Q2 FY27 revenue, USD; consolidated", source: "deck p.12; concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json (planned_actions); Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {name: "Engineering Intelligence (EI) platform and EI-led revenue (overlay across Mobility, Sustainability and Tech)", what_it_does: "EIOne platform of 100+ solutions; partnerships with NVIDIA, Anthropic, Databricks and hyperscalers; EI Lab with NVIDIA; annualised EI-led revenue USD 120 mn", share: "about 9.5% of Q2 revenue (d) 120/4 = 30.0 of 317.1", base: "Q2 FY27 USD revenue; annualised run-rate", source: "deck p.2, p.7; concall: Pos_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json (AI-led share not in deck)"}
+  - {name: "Data Center Engineering business line", what_it_does: "Physical infrastructure, control-plane software, billing, observability, AI ops and agentic layers for data centres; early traction with electrical OEMs and HVAC companies; new tech infrastructure win", share: "not_in_document", base: "n/a", source: "concall: Pos_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; deck p.7 (scaled data centre and AI infrastructure offerings)"}
+  - {name: "Systems and Platforms (acquired with Intelliswift)", what_it_does: "Business acquired with Intelliswift; management expects it to accelerate growth from Q4 FY27", share: "not_in_document", base: "n/a", source: "concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json (planned_actions)"}
+  - {name: "SWC business (divested; now discontinued operations)", what_it_does: "Business disinvested in Q2 FY27; gain of Rs 1,650 mn booked", share: "not_in_document (Q2 FY27 net income from discontinued operations Rs 36 mn)", base: "n/a", source: "deck p.2, p.9, p.11 (asset held for sale Rs 9,871 mn at 31-Mar-2026)"}
+  - {name: "LTTS FARM (startup engagement platform)", what_it_does: "Platform to commercialise deep-tech startups through EI-led collaboration; launched in Q2 FY27", share: "not_in_document", base: "n/a", source: "deck p.15"}
+company_leads_with:
+  - {fact: "Net income Rs 5,482 mn (+66.8% YoY, +53.7% QoQ) includes a one-time gain of Rs 1,650 mn from the SWC disinvestment. Excluding the gain, net income is Rs 3,832 mn (d) 5,482 - 1,650, +16.6% YoY on Rs 3,287 mn (d). Continuing-operations net income Rs 3,796 mn, +19.7% YoY", period: "Q2 FY27", base: "consolidated", source: "deck p.2, p.9"}
+  - {fact: "Interim dividend Rs 20 per share, record date 27-Oct-2026: about Rs 2,122 mn in total (d) 20 x 106.1 mn shares (share count derived, see valuation_inputs)", period: "Q2 FY27 (declared)", base: "per share", source: "deck p.2, p.6"}
+  - {fact: "EBIT margin 16.3%, up 220 bps YoY and 60 bps QoQ; management says the mid-16% aspiration was reached ahead of schedule. EBIT Rs 4,966 mn, +29.8% YoY", period: "Q2 FY27", base: "consolidated, continuing", source: "deck p.6, p.9, p.7"}
+  - {fact: "Large-deal TCV above USD 200 mn in Q2, AI-related above 50% of it; the largest deal is USD 75 mn; concall summary gives USD 203 mn", period: "Q2 FY27", base: "TCV", source: "deck p.2, p.8; concall: OverallSummary_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.txt"}
+  - {fact: "Revenue Rs 30,404 mn, +12.1% YoY and +3.4% QoQ; USD 317.1 mn, +3.3% YoY and +4.8% YoY in constant currency; QoQ constant currency +2.7%", period: "Q2 FY27", base: "consolidated", source: "deck p.2, p.6, p.12"}
+  - {fact: "EI-led revenue annualised at USD 120 mn (about 9.5% of Q2 revenue, (d) 120/4 = 30.0 of 317.1); AI patent filings above 250; total patents 1,808", period: "Q2 FY27", base: "annualised run-rate", source: "deck p.2, p.3, p.7"}
+  - {fact: "Tech down 8.5% YoY and 0.9% QoQ in USD; Europe down 3.9% YoY (share 17.7% vs 19.0%); the decline is in Medical and Hi-Tech per management", period: "Q2 FY27", base: "USD, consolidated", source: "deck p.12; concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {fact: "Wage hike from Q3 FY27 for all employees: margin impact of about 50-80 bps, margin still expected in the mid-16% range (number appears only in the concall summary files)", period: "Q3 FY27 onward", base: "EBIT margin", source: "concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+memory_draft_check: []
+kpis:
+  - {id: revenue_inr, name_in_document: "Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.2, p.6, p.9", kind: own, latest: {value: 30404, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: revenue_usd, name_in_document: "Revenue (USD)", unit: "USD mn", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 317.1, period: "Q2 FY27", base: consolidated, source: "deck p.12"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs mn", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 5858, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 19.3, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ebit, name_in_document: "EBIT", unit: "Rs mn", disclosed: yes, where: "deck p.6, p.9", kind: own, latest: {value: 4966, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ebit_margin, name_in_document: "EBIT margin", unit: "%", disclosed: yes, where: "deck p.6, p.9", kind: own, latest: {value: 16.3, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: gross_margin, name_in_document: "Gross margin", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 32.4, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: net_income_continuing, name_in_document: "Net income from continuing operations", unit: "Rs mn", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 3796, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: net_income, name_in_document: "Net income (incl. discontinued and one-time gain)", unit: "Rs mn", disclosed: yes, where: "deck p.2, p.9", kind: own, latest: {value: 5482, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: other_income, name_in_document: "Other income, net", unit: "Rs mn", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 170, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: eps_continuing_basic, name_in_document: "EPS basic, continuing operations", unit: "Rs", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 35.78, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: cash_and_investments, name_in_document: "Cash and cash equivalents plus investments (d)", unit: "Rs mn", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 41748, period: "30-Sep-2026", base: consolidated, source: "deck p.11 (d) 14,401 + 27,347"}}
+  - {id: fcf_ytd, name_in_document: "Free cash flow, YTD", unit: "Rs mn", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 7896, period: "H1 FY27 (YTD)", base: "continuing operations", source: "deck p.11"}}
+  - {id: operating_cash_flow_ytd, name_in_document: "Net cash from operating activities, YTD", unit: "Rs mn", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 8545, period: "H1 FY27 (YTD)", base: consolidated, source: "deck p.11"}}
+  - {id: tcv_q2, name_in_document: "Large-deal TCV", unit: "USD mn", disclosed: yes, where: "deck p.2, p.8", kind: own, latest: {value: 200, period: "Q2 FY27", base: "TCV, floor (USD 200+ mn)", source: "deck p.2; concall gives 203 (OverallSummary file)"}}
+  - {id: active_clients, name_in_document: "Number of active clients", unit: "count", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 430, period: "Q2 FY27", base: n/a, source: "deck p.13"}}
+  - {id: clients_10m_plus, name_in_document: "Clients USD 10 mn+ (LTM)", unit: "count", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 29, period: "Q2 FY27 (LTM)", base: "LTM revenue", source: "deck p.13 (30 in Q2 FY26)"}}
+  - {id: headcount, name_in_document: "Total headcount", unit: "count", disclosed: yes, where: "deck p.3, p.14", kind: own, latest: {value: 24035, period: "30-Sep-2026", base: n/a, source: "deck p.14"}}
+  - {id: attrition, name_in_document: "Voluntary attrition (LTM)", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 14.7, period: "Q2 FY27 (LTM)", base: n/a, source: "deck p.14"}}
+  - {id: fixed_price_share, name_in_document: "Fixed price share of revenue", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 35.6, period: "Q2 FY27", base: consolidated, source: "deck p.13"}}
+  - {id: top10_clients, name_in_document: "Top 10 clients share of revenue (LTM)", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 26.7, period: "Q2 FY27 (LTM)", base: "LTM revenue", source: "deck p.14"}}
+  - {id: dso_concall, name_in_document: "DSO (concall summary only)", unit: "days", disclosed: partly, where: "concall: Pos_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json", kind: own, latest: {value: 78, period: "Q2 FY27", base: "not stated", source: "concall: Pos file; not reproducible from the deck (see gaps)"}}
+guidance:
+  - {item: "Revenue CAGR aspiration", status: given, value: "13-15% revenue CAGR; deck says over the next five years, concall Plan says 3-5 years", perimeter: "LTTS consolidated (continuing operations)", source: "deck p.2, p.4; concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {item: "EBIT margin aspiration", status: given, value: "16-17%; mid-16% held in the near term", perimeter: "LTTS consolidated EBIT margin", source: "deck p.2, p.4; concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {item: "H2 FY27 vs H1", status: given, value: "H2 better than H1 on a sequential and YoY basis (qualitative, no figure)", perimeter: "LTTS consolidated", source: "deck p.2, p.4; concall: OverallSummary_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.txt"}
+  - {item: "Wage hike margin impact", status: given, value: "about 50-80 bps from Q3 FY27 (summary files only)", perimeter: "EBIT margin", source: "concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {item: "Effective tax rate", status: given, value: "26-26.5% (summary file only); deck gives Q2 (d) 1,334 / (4,966 + 170) = 26.0%", perimeter: "continuing operations", source: "concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; deck p.9, p.10"}
+  - {item: "Deal-win pace", status: given, value: "about USD 200 mn per quarter, plus USD 100 mn carried into Q3-Q4 (summary file only)", perimeter: "TCV", source: "concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; Pos_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {item: "Quarter-level guidance", status: none_stated_by_company, value: null, perimeter: "LTTS", source: "concall: Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json (company avoids quarter-level guidance)"}
+  - {item: "Capex FY27", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole deck read); concall summaries (no capex line)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Shareholders' funds Rs 70,810 mn (Rs 7,081 cr) at 30-Sep-2026, up from Rs 64,727 mn at 31-Mar-2026; non-controlling interest Rs 206 mn", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.11"}
+  - {fact: "Cash and cash equivalents Rs 14,401 mn plus investments Rs 27,347 mn = Rs 41,748 mn (d) at 30-Sep-2026; at 31-Mar-2026 Rs 16,505 mn plus Rs 18,965 mn = Rs 35,470 mn (d)", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.11"}
+  - {fact: "The balance sheet shows no borrowings line (d: total liabilities Rs 103,707 mn = funds 70,810 + other current 26,432 + other non-current 6,259 + minority 206). Net cash is therefore about Rs 41,748 mn (d); lease liabilities are not shown separately", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.11"}
+  - {fact: "Share count not stated in the deck. EPS-implied count (d): continuing basic EPS Rs 35.78 on net income from continuing Rs 3,796 mn = 106.1 mn; total EPS Rs 51.67 on Rs 5,482 mn = 106.1 mn", share_count: "about 106.1 mn (derived, not stated)", source: "deck p.9, p.10"}
+  - {fact: "Sustainability revenue USD 120.5 mn (d) 38.0% x 317.1 in Q2 FY27; largest segment (share basis)", base: "USD, Q2 FY27", source: "deck p.12"}
+  - {fact: "Mobility revenue USD 102.4 mn (d) 32.3% x 317.1 in Q2 FY27; up 4.7% YoY (USD)", base: "USD, Q2 FY27", source: "deck p.12"}
+  - {fact: "Tech revenue USD 94.2 mn (d) 29.7% x 317.1 in Q2 FY27; down 8.5% YoY (USD); its share fell from 33.5% a year ago", base: "USD, Q2 FY27", source: "deck p.12"}
+  - {fact: "SWC disinvestment: one-time gain Rs 1,650 mn in Q2 FY27; asset held for sale Rs 9,871 mn and liabilities held for sale Rs 6,641 mn at 31-Mar-2026, nil at 30-Sep-2026. Sale proceeds are not in the pack", base: "consolidated", source: "deck p.9, p.11"}
+  - {fact: "Free cash flow YTD FY27 Rs 7,896 mn = 108% of continuing net income YTD (d) 7,896 / (3,518 + 3,796); FY26 free cash flow Rs 12,802 mn; FY26 operating cash flow Rs 14,551 mn", base: "consolidated", source: "deck p.11"}
+  - {fact: "Interim dividend Rs 20 per share (total about Rs 2,122 mn (d) at 106.1 mn shares)", source: "deck p.2, p.6"}
+break_signals:
+  - {signal: "Tech share down to 29.7% from 33.5% a year ago; Tech revenue down 8.5% YoY in USD; medical programme ramp-down with follow-on work delayed (management)", source: "deck p.12; concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {signal: "Europe revenue down 3.9% YoY in USD (d) 17.7% x 317.1 = 56.1 vs 19.0% x 306.9 = 58.3; Auto Europe weak", source: "deck p.12; concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {signal: "Wage hike in Q3 FY27: margin pressure of about 50-80 bps (summary files only; not in the deck)", source: "concall: Neg_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json; Plan_LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2.json"}
+  - {signal: "Unbilled revenue up 19% (Rs 4,997 mn to Rs 5,931 mn) while trade receivables fell 11% (Rs 23,764 mn to Rs 21,052 mn) in six months; receivables plus unbilled down 6%", source: "deck p.11"}
+  - {signal: "Clients above USD 10 mn fell to 29 from 30 a year ago; USD 30 mn+ clients 6 vs 7", source: "deck p.13"}
+  - {signal: "Revenue growth ex-SWC remains single-digit in USD: +3.3% YoY in USD, +4.8% in constant currency; Q2 FY27 USD growth is below the 13-15% CAGR aspiration", source: "deck p.2, p.6, p.12"}
+web_facts: []
+flags: []

@@ -1,0 +1,69 @@
+ticker: INDIACEM
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/INDIACEM/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated after inter-company elimination)", doc_date: 2026-10-17}
+  - {path: "cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/OverallSummary_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt", kind: concall_summary, period: "Q2 FY27 (parent UltraTech call; see flags)", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json", kind: concall_summary, period: "Q2 FY27 (parent UltraTech call; see flags)", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Neg_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json", kind: concall_summary, period: "Q2 FY27 (parent UltraTech call; see flags)", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json", kind: concall_summary, period: "Q2 FY27 (parent UltraTech call; see flags)", doc_date: 2026-10-27}
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "India Cements is cement only in the deck. The concall covers the parent UltraTech group (wires and cables, UBS network, group capacity); those are excluded from this profile and listed on a separate line."
+template_fit_source: "deck p.2, p.5, p.7; concall Pos and Plan"
+segments:
+  - {name: "Cement (India Cements: Sankar Nagar, Sankari, Chilamkur, Dalavoi, Yerraguntla, Vishnupuram, Malkapur, Banswara, Chennai)", what_it_does: "Domestic cement. Q2 FY27 volume 2.83 Mt (+16.2% YoY); net realisation Rs 3,798/t; operating EBITDA Rs 510/t. The deck labels volume MTPA, but the figures are for the quarter (Rs 144 cr / 2.83 Mt = Rs 509/t, d)", share: "no segment split in deck; cement is the only business shown", base: "Q2 FY27 standalone-style consolidated (after inter-company elimination)", source: "deck p.5, p.9, p.17"}
+  - {name: "Cement capacity expansion (within cement)", what_it_does: "14.45 Mtpa (FY25) to 17.55 Mtpa (FY28), +3.10 Mtpa: Dalavoi +0.40, Banswara +0.90, Chennai +1.80. Deck p.6 gives 2.8 Mtpa expansion", share: "not_in_document (capacity, not revenue)", base: "Mtpa capacity", source: "deck p.7 (roadmap table), deck p.6"}
+  - {name: "Plant upgrades (within cement): 4/5-stage to 6-stage preheaters, cooler upgrades, process optimisation", what_it_does: "Rs 2,000 cr investment approved; about Rs 1,728 cr committed to Sep-26; upgrades continue in Q3 and Q4; shutdown effects in Q2 cost lines", share: "not_in_document", base: "investment, Rs cr", source: "deck p.6; deck p.16 (shutdown note in other costs)"}
+  - {name: "Captive power: renewable energy (263 MW per deck) and waste heat recovery (24 MW WHRS)", what_it_does: "Renewable power rose to 24.7% of power mix (from 7.1%) at Rs 4.86/kWh; WHRS 6.6% (from 5.9%) at Rs 0.03/kWh; captive thermal fell to 5.6% (from 23.8%)", share: "power mix, not revenue: RE + WHRS 31.3% of Q2 FY27 power (d) 24.7 + 6.6", base: "Q2 FY27 power mix (kWh)", source: "deck p.6, p.13, p.21"}
+  - {name: "UltraTech Cement Ltd (parent; India Cements is its subsidiary). Not India Cements: Ultravolt wires and cables; UBS retail network (about 6,500 stores); parent cement capacity 204.7 Mt", what_it_does: "Named in the concall only. These are parent businesses and figures; they are kept off this profile's numbers. Ultravolt: production and sales started, customer response described as strong, board-approved capex beyond Rs 1,800 cr not in place", share: "not India Cements (parent group)", base: "parent group, not India Cements", source: "deck p.2 (subsidiary of UltraTech); concall Pos (Ultravolt, UBS, capacity) and Plan (Ultravolt capex)"}
+company_leads_with:
+  - {fact: "Operating EBITDA Rs 144 cr, +78% YoY (from Rs 81 cr) (d); operating EBITDA Rs 510/t, +Rs 177/t YoY. Reported EBITDA Rs 148 cr, +34% YoY, held back by other income falling to Rs 4 cr from Rs 29 cr", period: "Q2 FY27", base: "consolidated after inter-company elimination", source: "deck p.5, p.17"}
+  - {fact: "Fuel cost Rs 1,143/t, +Rs 139/t (+14%) YoY and +9% QoQ; the largest cost increase; fuel is 34% of total costs per tonne", period: "Q2 FY27", base: "India Cements", source: "deck p.12, p.11"}
+  - {fact: "Other costs Rs 582/t, -Rs 116/t (-17%) YoY, from brand transition in marketing and operating leverage; packing Rs 241/t, +37% YoY", period: "Q2 FY27", base: "India Cements", source: "deck p.16, p.15"}
+  - {fact: "Power cost Rs 527/t vs Rs 615/t (-14%) YoY; renewable power 24.7% of mix (from 7.1%), captive thermal 5.6% (from 23.8%).", period: "Q2 FY27 vs Q2 FY26", base: "India Cements", source: "deck p.13, p.11"}
+  - {fact: "Volume 2.83 Mt, +16.2% YoY (about +0.40 Mt, d); net realisation Rs 3,798/t, +1.0% YoY (d) and -1.3% QoQ", period: "Q2 FY27", base: "India Cements domestic", source: "deck p.5, p.9"}
+  - {fact: "Net debt Rs 1,591 cr at 30-Sep-26, up Rs 320 cr from Rs 1,271 cr at Mar-26 (+25%, d); deck gives no leverage ratio", period: "Sep-26", base: "consolidated", source: "deck p.19"}
+memory_draft_check: []
+kpis:
+  - {id: domestic_volume, name_in_document: "Domestic cement volume (labelled MTPA; quarterly figure)", unit: "Mt", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 2.83, period: "Q2 FY27 (+16.2% YoY)", base: "India Cements domestic", source: "deck p.5"}}
+  - {id: net_realisation, name_in_document: "Sales realisation net of logistics cost (domestic)", unit: "Rs/t", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 3798, period: "Q2 FY27 (Q2 FY26: 3,761; QoQ comparator labelled Q1FY26 in deck)", base: "India Cements domestic", source: "deck p.9"}}
+  - {id: operating_ebitda_per_t, name_in_document: "Operating EBITDA/t", unit: "Rs/t", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 510, period: "Q2 FY27 (+Rs 177/t YoY)", base: "India Cements", source: "deck p.5"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.17", kind: own, latest: {value: 148, period: "Q2 FY27 (Q2 FY26: 110; Q1 FY27: 159)", base: "consolidated", source: "deck p.17"}}
+  - {id: pat_before_exceptional, name_in_document: "PAT (before exceptional items)", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.18", kind: own, latest: {value: 39, period: "Q2 FY27 (Q2 FY26: 15; Q1 FY27: 52)", base: "consolidated", source: "deck p.18"}}
+  - {id: raw_material_per_t, name_in_document: "Raw material cost", unit: "Rs/t", disclosed: yes, where: "deck p.14, p.11", kind: own, latest: {value: 890, period: "Q2 FY27 (-6% YoY, +0.3% QoQ)", base: "India Cements", source: "deck p.14"}}
+  - {id: fuel_per_t, name_in_document: "Fuel cost", unit: "Rs/t", disclosed: yes, where: "deck p.12, p.11", kind: own, latest: {value: 1143, period: "Q2 FY27 (+14% YoY)", base: "India Cements", source: "deck p.12"}}
+  - {id: power_per_t, name_in_document: "Power cost", unit: "Rs/t", disclosed: yes, where: "deck p.13, p.11", kind: own, latest: {value: 527, period: "Q2 FY27 (Q2 FY26: 615)", base: "India Cements", source: "deck p.13"}}
+  - {id: renewable_power_share, name_in_document: "Renewable energy share of power mix", unit: "%", disclosed: yes, where: "deck p.13, p.21", kind: own, latest: {value: 24.7, period: "Q2 FY27 (Q2 FY26: 7.1)", base: "India Cements", source: "deck p.13"}}
+  - {id: clinker_conversion, name_in_document: "Clinker conversion", unit: "x", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 1.55, period: "Q2 FY27 (Q2 FY26: 1.45)", base: "India Cements", source: "deck p.21 (label order read from chart text; not fully certain)"}}
+  - {id: net_debt, name_in_document: "Net debt", unit: "Rs cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 1591, period: "30-Sep-26 (Mar-26: 1,271)", base: "consolidated", source: "deck p.19"}}
+  - {id: installed_capacity, name_in_document: "Cement capacity", unit: "Mtpa", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 14.45, period: "FY25 (target 17.55 by FY28)", base: "India Cements plants", source: "deck p.7"}}
+guidance:
+  - {item: "EBITDA per tonne, India Cements: exit-March 2028 target", status: given, value: "Rs 1,400/t (reaffirmed)", perimeter: "India Cements (named in concall)", source: "concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (EBITDA/t target bullet); concall: Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (March 2028 target)"}
+  - {item: "Kiln shutdowns and upgrades at India Cements (WHRS coolers, higher preheater): Jan-Mar 2028 quarter strong", status: given, value: "significant cost improvement; no figure", perimeter: "India Cements", source: "concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (kiln shutdown bullet)"}
+  - {item: "Capacity by FY28", status: given, value: "17.55 Mtpa (from 14.45 Mtpa)", perimeter: "India Cements plants", source: "deck p.7 (deck p.6 says 2.8 Mtpa expansion)"}
+  - {item: "Green power (RE + WHRS) share of power, FY29", status: given, value: "from 6% to 80% by FY29", perimeter: "India Cements", source: "deck p.22 (ESG roadmap)"}
+  - {item: "Cement prices and EBITDA per tonne over next two quarters", status: given, value: "EBITDA/t higher YoY in next two quarters; Q3 run-rate materially better; no India Cements figure", perimeter: "perimeter not stated (concall is the parent call)", source: "concall: Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (pricing bullet); concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (EBITDA/t bullet)"}
+  - {item: "Fuel cost", status: given, value: "about Rs 2.2 per kcal in Q3 and Q4 (from 2.1 to 2.2); deck fuel rate Rs 2.15/kcal in Q2 FY27", perimeter: "perimeter not stated", source: "concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (fuel bullet); deck p.12"}
+  - {item: "Net debt / EBITDA below 1x by March", status: given, value: "below 1x by March", perimeter: "perimeter not stated; concall is the parent call (India Cements H1 figures give about 2.6x, d; see flags)", source: "concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (leverage bullet)"}
+  - {item: "Capex FY27", status: given, value: "about Rs 10,000 cr full year", perimeter: "parent group (concall), not India Cements", source: "concall: Overall_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt"}
+  - {item: "India Cements capex FY27 (own)", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole); concall gives group figures only"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net debt Rs 1,591 cr (Mar-26: Rs 1,271 cr); shareholders' fund incl. minority Rs 10,189 cr; deferred tax liability Rs 617 cr; net working capital Rs 128 cr; non-current investments Rs 94 cr", balance_sheet_date: "30-Sep-26 (Mar-26 comparative)", base: "consolidated after inter-company elimination", source: "deck p.19"}
+  - {fact: "Net fixed assets incl. assets held for sale Rs 12,175 cr, which include revaluation reserves of Rs 5,294 cr (deck footnote)", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.19 (footnote ^)"}
+  - {fact: "Q2 FY27 P&L: revenue Rs 1,142 cr (Q2 FY26: 1,117); operating EBITDA Rs 144 cr (81); other income Rs 4 cr (29); EBITDA Rs 148 cr (110); finance cost Rs 24 cr (25); D&A Rs 72 cr (74); tax Rs 13 cr (-4); PAT before exceptional Rs 39 cr (15); PAT Rs 39 cr (9)", base: "consolidated", source: "deck p.17, p.18"}
+  - {fact: "H1 FY27 (d): EBITDA Rs 307 cr (Q1 159 + Q2 148); PAT before exceptional Rs 91 cr (52 + 39)", base: "consolidated", source: "deck p.10 (d)"}
+  - {fact: "Upgrade programme: Rs 2,000 cr investment approved; about Rs 1,728 cr committed to Sep-26; cement capacity 14.45 Mtpa to 17.55 Mtpa by FY28 (new 3.10 Mtpa per roadmap)", base: "India Cements", source: "deck p.6, p.7"}
+  - {fact: "Tamil Nadu levy related to India Cements already booked; management expects no reversal or relief; amount not in pack", base: "India Cements", source: "concall: Neg_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (one-time cost bullet)"}
+  - {fact: "Ownership: subsidiary of UltraTech Cement Ltd; stake percentage not in pack. Share count and market cap: not in pack", source: "deck p.2; gap"}
+break_signals:
+  - {signal: "Reported PAT before exceptional Rs 39 cr vs Rs 52 cr in Q1 FY27 (-25% QoQ)", source: "deck p.10"}
+  - {signal: "EBITDA Rs 148 cr vs Rs 159 cr in Q1 FY27 (-7% QoQ), with other income at Rs 4 cr", source: "deck p.10, p.17"}
+  - {signal: "Fuel cost Rs 1,143/t, +9% QoQ and +14% YoY; concall says fuel stays near Rs 2.2/kcal in Q3 and Q4", source: "deck p.12; concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (fuel bullet)"}
+  - {signal: "Net debt up Rs 320 cr in six months to Rs 1,591 cr", source: "deck p.19"}
+  - {signal: "Logistics cost in the P&L fell to Rs 40 cr from Rs 198 cr while revenue rose 2%; reason not given", source: "deck p.17"}
+  - {signal: "Monsoon disruption: East utilisation about 60% and prices down; the concall does not say whether this is India Cements or the parent (perimeter not stated)", source: "concall: Neg_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (monsoon bullet)"}
+web_facts: []
+flags:
+  - {type: perimeter, detail: "The four concall summaries are UltraTech (parent) group calls, not India Cements (e.g. volume +13.8% concall vs +16.2% deck p.5; capacity 204.7 Mt concall vs 14.45 Mtpa deck p.7); parent figures are kept off this profile's numbers."}

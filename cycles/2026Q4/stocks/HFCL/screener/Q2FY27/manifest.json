@@ -1,0 +1,13 @@
+{
+  "ticker": "HFCL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/HFCL/consolidated/",
+  "entry": {
+    "period": "Dec 2026",
+    "period_dt": "2026-12-01",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ebfdf1ee-4cd4-455b-9fff-da283d10cf1e.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

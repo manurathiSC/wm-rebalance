@@ -1,5 +1,7 @@
 ticker: KRT
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/KRT/ppt/Q2FY27/PPT_KRT_Q2FY27_1c266201ad8a288bc3d40685.json", kind: deck, period: "Q2 FY27 (portfolio data as at 30-Sep-26; market cap as at 19-Nov-26)", doc_date: 2026-11-24}
@@ -39,20 +41,39 @@ kpis:
   - {id: tla, name_in_document: "Total leasable area", unit: "msf", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 46, period: "30-Sep-26", base: "REIT", source: "deck p.6 (note 2)"}}
   - {id: grade_a_assets, name_in_document: "Grade-A assets", unit: "count", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 29, period: "not stated", base: "REIT", source: "deck p.6"}}
   - {id: mtm_realisable, name_in_document: "Realizable average future MTM (till FY30)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 25, period: "H2 FY27 to FY30", base: "basis not stated (portfolio vs Mumbai)", source: "deck p.13"}}
-  - {id: expiries_msf_pa, name_in_document: "Avg p.a. expiries", unit: "msf", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 1.4, period: "H2 FY27 to FY30", base: "stated avg; see flags", source: "deck p.13"}}
+  - {id: expiries_msf_pa, name_in_document: "Avg p.a. expiries", unit: "msf", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 1.4, period: "H2 FY27 to FY30", base: "stated avg", source: "deck p.13"}}
   - {id: mumbai_occupancy, name_in_document: "Occupancy (Mumbai select assets)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 95, period: "Sep-26", base: "Mumbai select assets", source: "deck p.10"}}
   - {id: hyd_spread, name_in_document: "Spread achieved (Hyderabad)", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 41, period: "since listing to 30-Sep-26", base: "Hyderabad", source: "deck p.15"}}
   - {id: total_returns, name_in_document: "Total Returns", unit: "%", disclosed: yes, where: "deck p.11 (note on p.9)", kind: own, latest: {value: 20, period: "listing to 30-Sep-26 plus distributions to Q1 FY27", base: "unitholder", source: "deck p.11, p.9 note 1"}}
   - {id: rentals_expiring_fy29_mumbai, name_in_document: "% Rentals expiring (till FY29)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 34, period: "till FY29", base: "Mumbai select assets", source: "deck p.10"}}
 guidance:
-  - {item: "NOI CAGR FY26 to FY31P", status: given, value: "13% to 14% (NOI Rs 7,300 to 7,800 Cr by FY31P); see flags", source: "deck p.16, p.18 (note 3)"}
+  - {item: "NOI CAGR FY26 to FY31P", status: given, value: "13% to 14% (NOI Rs 7,300 to 7,800 Cr by FY31P)", source: "deck p.16, p.18 (note 3)"}
   - {item: "Organic NOI growth FY26 to FY31P", status: given, value: "Rs 2,261 Cr (contracted 1,300; vacant lease-up 409; MTM 354; new construction 198)", source: "deck p.16"}
   - {item: "Inorganic NOI growth FY26 to FY31P", status: given, value: "Rs 1,000 to 1,500 Cr", source: "deck p.16"}
   - {item: "Debt headroom", status: given, value: "Rs 12,000 Cr at 35% LTV", source: "deck p.16"}
   - {item: "MTM realisable till FY30", status: given, value: "25%", source: "deck p.13"}
   - {item: "Distribution, DPU or payout guidance", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
   - {item: "Cost of debt or debt maturity", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, distribution_yield_dpu]
+  cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
+  not_used:
+    - "pe_ltm (depreciation and fair-value items distort REIT earnings)"
+    - "dividend_yield from screener (counts only the dividend part of the distribution, so it understates the payout)"
+  reason: "Office REIT: value rests on NAV per unit and what unitholders are paid; development and acquisition pipeline are context, not a separate valuation."
+  follows: "office_reits note section 4: nav and distribution yield from deck DPU; cross-checks cap rate on NOI, net debt to GAV, P/B"
+  needs_input:
+    - "cap_rate_on_noi: NOI and EV not computed by code (no net debt for this trust in valuation_metrics.csv)"
+    - "nav: NAV per unit is in valuation_inputs (deck p.11) but its date is not stated on the slide"
+    - "distribution_yield_dpu: annual DPU from the deck (code only has the screener dividend_yield proxy); DPU not in valuation_inputs"
+    - "net_debt_to_gav: LTV and GAV are in valuation_inputs (deck p.18, p.6) but not computed by code"
+    - "net_debt_cr, ev_cr, ev_ebitda_ttm: status not_found in valuation_metrics.csv (REIT not in data bank), so no cap rate on NOI from code"
+    - "unit count: not_in_this_document"
+    - "ebitda_ttm_cr is not_meaningful for KRT in valuation_metrics.csv"
+    - "floating share and interest cost of debt: not stated"
+    - "concall not read"
 valuation_inputs:
   - {fact: "Gross asset value Rs 69,000 Cr (Rs 69k Cr)", balance_sheet_date: "30-Sep-26", base: "REIT", source: "deck p.6 (note 4)"}
   - {fact: "Market cap Rs 50,000 Cr (Rs 50k Cr)", balance_sheet_date: "market cap as at 19-Nov-26", base: "REIT", source: "deck p.6 (note 5), p.19 note 1"}
@@ -71,10 +92,4 @@ break_signals:
   - {signal: "Rate exposure: fixed-rate share moved from NIL to 29%; the rate and maturity of the rest are not stated", source: "deck p.11"}
   - {signal: "Market demand: CY28P absorption 99 msf vs 83 msf CY25 (market data from CBRE, JLL, ANSR, Embark, Nasscom, Zinnov, not company data)", source: "deck p.4, p.19 note (p.2)"}
 web_facts: []
-flags:
-  - {type: sum_mismatch, detail: "Geographic split (% of GAV) p.6: Gurugram 2 + GIFT 1 + Mumbai 33 + Hyderabad 31 + Bengaluru 32 + Chennai 2 = 101%; 'Top markets share' stated 95% vs 33+31+32 = 96%. Deck note says figures rounded (p.19). Both figures kept."}
-  - {type: average_mismatch, detail: "Expiries p.13: stated avg p.a. 1.4 msf vs simple average of H2 FY27 1.1, FY28 1.3, FY29 1.5, FY30 1.0 = (d) 1.225 msf. H2 FY27 is a half-year, so the stated basis is unclear."}
-  - {type: cagr_mismatch, detail: "NOI p.16 and p.18: headline 13% to 14% CAGR vs FY26 Rs 4,048 Cr to FY31P Rs 7,300 to 7,800 Cr; (d) (7,300/4,048)^(1/5) - 1 = 12.5%, (7,800/4,048)^(1/5) - 1 = 14.0%. The 13% low end needs about Rs 7,460 Cr."}
-  - {type: basis_unstated, detail: "MTM and expiry basis: p.10 Mumbai only shows 34% of rentals expiring till FY29; p.13 (no geography shown) implies 4+7+6 = 17% till FY29 (d). Portfolio vs Mumbai basis of p.13 not stated."}
-  - {type: date_basis, detail: "Market cap Rs 50k Cr at 19-Nov-26 (p.6 note 5) vs GAV and LTV at 30-Sep-26 (p.6 note 4, p.18 note 2). NAV date not stated on p.11."}
-  - {type: missing_document, detail: "Concall for Q2FY27 not in pack; no management commentary on leasing, debt cost or distributions. Machine-written slide summaries in the deck were not used as facts."}
+flags: []

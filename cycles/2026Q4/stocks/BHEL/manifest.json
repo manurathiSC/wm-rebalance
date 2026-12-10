@@ -1,0 +1,98 @@
+{
+ "ticker": "BHEL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 6,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 16,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/BHEL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/BHEL/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/BHEL/combined/score_2026-09-07.json",
+   "bytes": 5445,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/BHEL/combined/score_2026-12-01.json",
+   "bytes": 6441,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/BHEL/broker/Q2FY27/score_6390e5c1b8b904be614582c9_n3.json",
+   "bytes": 2642,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q2FY27/Main_BHEL_Q2FY27_5c5b78044ec365029516c0e7.json",
+   "bytes": 58376,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q2FY27/Main_BHEL_Q2FY27_6390e5c1b8b904be614582c9.json",
+   "bytes": 44910,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q2FY27/Main_BHEL_Q2FY27_8cc8c936daa881de91dc3bb6.json",
+   "bytes": 58942,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q2FY27/Metadata_BHEL_Q2FY27_5c5b78044ec365029516c0e7.json",
+   "bytes": 382,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q2FY27/Metadata_BHEL_Q2FY27_6390e5c1b8b904be614582c9.json",
+   "bytes": 367,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q2FY27/Metadata_BHEL_Q2FY27_8cc8c936daa881de91dc3bb6.json",
+   "bytes": 378,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q1FY27/Main_BHEL_Q1FY27_a7a6bc074f837b6cdb6a4bf7.json",
+   "bytes": 37618,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q1FY27/Main_BHEL_Q1FY27_fd831338a6c1abb0b67f2b9a.json",
+   "bytes": 58104,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q1FY27/Metadata_BHEL_Q1FY27_a7a6bc074f837b6cdb6a4bf7.json",
+   "bytes": 369,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/BHEL/Q1FY27/Metadata_BHEL_Q1FY27_fd831338a6c1abb0b67f2b9a.json",
+   "bytes": 378,
+   "status": "downloaded"
+  }
+ ]
+}

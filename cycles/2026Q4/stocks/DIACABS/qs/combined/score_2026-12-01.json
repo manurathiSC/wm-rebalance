@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "DIACABS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods — electrical equipment (cables & conductors)",
+  "mgs": 9,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered first INR 1,000 crore quarter: Q2 FY27 revenue INR 1,032 cr, up 135% YoY and 50% QoQ; EBITDA INR 133 cr (12.9% margin) and PAT INR 108 cr",
+      "H1 FY27 revenue INR 1,722 cr (~90% of FY26 full-year) and H1 PAT INR 166 cr already above FY26 full-year profit, indicating a step-change in earnings scale",
+      "Data-centre cables emerged as a new growth engine with INR 242 cr in Q2 (INR 240 cr in September alone) and current-year DC revenue guided to ~INR 750 cr with orders in hand",
+      "Strong visibility: firm order book INR 3,735 cr at quoted value (~INR 4,300 cr at current prices) with H1 inflows INR 2,217 cr (book-to-bill 1.29x) and management expecting inflows to accelerate in H2",
+      "Balance sheet reset post July QIP: net worth positive at INR 764 cr; moved from net debt to net cash of INR 572 cr; exited NCLT by prepaying the resolution plan a year early, enabling fresh credit lines and execution capacity",
+      "Credible execution and wins in higher-value segments: MV/EHV cables and AL59 conductors led growth; cited large orders including a ~INR 974 cr AL59 order for an 800 kV HVDC line and repeat EHV supply to GETCO",
+      "Capacity and capability build-out underway: sixth CCV line ordered with accelerated delivery; polymer backward-integration designed and expected to add ~3.5% to EBITDA, supporting sustained margin and scale"
+    ],
+    "rss": [
+      "Legacy receivables pool of INR 957 cr with uncertain recovery; management confident on ~INR 300 cr and INR 116 cr acknowledged by customers, but the remainder subject to reconciliation/arbitration over ~24 months",
+      "Commodity pass-through timing risk: ~30-day lag on metal price adjustments can move margins by ~1% when prices fall, temporarily compressing contribution/EBITDA",
+      "Competitive intensity and pricing undercut in MV/EHV cable markets flagged by management, posing ongoing pressure on realizations",
+      "Policy/geopolitical dependence in core infrastructure end-markets acknowledged, which could delay orders/execution if adverse conditions emerge",
+      "Mitigations cited but not fully de-risked: contract price variation clauses protect absolute contribution per ton; shift to higher-value mix and planned polymer integration to bolster margins; strengthened balance sheet (net cash) reduces financial stress"
+    ],
+    "bos": [
+      "no broker score found for DIACABS"
+    ],
+    "brs": [
+      "no broker score found for DIACABS"
+    ],
+    "nps": [
+      "Early NCLT insolvency exit (2026-09-15): company redeemed INR 19.0 billion of bonds and prepaid INR 5.01 billion, regaining eligibility for credit ratings and market access; stock rose ~5% on the news",
+      "Large, named order from Adani Energy Solutions (2026-11-25): INR 4.88 billion for 6,659.66 km of AL-59 conductors — concrete, company-specific revenue visibility",
+      "Further order flow reinforcing momentum: INR 2.63 billion order (2026-09-17); INR 1.79 billion LoA for MV/LV underground cables (2026-09-15); INR 1.16 billion UG cable order for Gujarat (2026-09-21); INR 760.6 million 66 kV EHV order (~293 km) (2026-09-03/04)",
+      "Capacity expansion commitments: INR 1.70 billion capex for an integrated polymer complex at Vadodara (2026-11-03) and INR 250 million CCV line enabling up to 132 kV cable production (2026-10-22)",
+      "Profitability marker: Q2 consolidated net profit of INR 1,078.8 million reported (2026-11-03)"
+    ],
+    "nns": [
+      "No items met the NNS margin filter (margin ≤ −0.2); the only governance-related item — CFO change (2026-10-19) — carried a neutral margin (~0.0) and read as administrative",
+      "No news reported enforcement actions (SEBI/CBI/ED/IT), fraud/accounting allegations, major defaults, or bankruptcy within the window",
+      "Multiple articles were duplicates of positive themes (order wins, capex, insolvency exit), and none introduced company-specific negative developments",
+      "Overall coverage is company-specific and favorable (order wins, capacity expansion, profitability, early insolvency exit), leaving no substantive negative to weigh"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DIACABS/concall/Q2FY27/score_6af5351b513529a3b5fb8155.json",
+      "anchor_date": "2026-11-07T20:24:05.000Z",
+      "age_days": 24,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af5351b513529a3b5fb8155",
+        "run_name": "DIACABS_Q2FY27_6af5351b513529a3b5fb8155"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for DIACABS"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DIACABS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

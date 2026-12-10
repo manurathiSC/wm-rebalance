@@ -1,0 +1,90 @@
+ticker: WAAREEENER
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/WAAREEENER/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-28}   # deck p.1 letter dated 28 Oct 2026; pack header says 2026-11
+  - {path: "cycles/2026Q4/stocks/WAAREEENER/concall/Q2FY27/OverallSummary_WAAREEENER_Q2FY27_6aecc67abf0d3c9c4245012d.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/WAAREEENER/concall/Q2FY27/Pos_WAAREEENER_Q2FY27_6aecc67abf0d3c9c4245012d.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/WAAREEENER/concall/Q2FY27/Neg_WAAREEENER_Q2FY27_6aecc67abf0d3c9c4245012d.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/WAAREEENER/concall/Q2FY27/Plan_WAAREEENER_Q2FY27_6aecc67abf0d3c9c4245012d.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+business_type: policy_protected_manufacturer
+template_fit: partly_fits
+template_fit_reason: "Solar modules under ALMM and duties fit the label and are most of revenue. EPC, O&M and T&D (12.5% of Q2 revenue) is a contractor. Retail is a distribution channel with no label. BESS, inverters, transformers and electrolysers have little or no revenue yet."
+template_fit_source: "deck p.56 (Q2 revenue mix); deck p.48 (ALMM and duties)"
+segments:
+  - {name: "Solar modules, India (WEL plants; Indosolar Ltd listed as subsidiary)", what_it_does: "modules for retail, utility and C&I; India module installed 24.2 GW, effective 24.2 GW; Q2 output 2.7 GW", share: "not_in_document (modules sit inside the channel split)", base: "n/a", source: "deck p.10; deck p.55; deck p.43"}
+  - {name: "Retail (solar kits, rooftop, retail channel)", what_it_does: "channel of 775+ exclusive retail centres and about 3,000 distribution points; modules are over 92% of retail revenue; feeder-level kit and inverter data portal launched in Q2", share: "46.1% of Q2 FY27 revenue (H1 FY27: 37.2%)", base: "consolidated", source: "deck p.56; deck p.7; deck p.25; concall: Pos_WAAREEENER_Q2FY27 (775 centres); concall: Plan_WAAREEENER_Q2FY27 (92%)"}
+  - {name: "Utility, IPP and C&I", what_it_does: "utility-scale and C&I module supply", share: "22.9% of Q2 FY27 revenue (H1 FY27: 30.6%)", base: "consolidated", source: "deck p.56"}
+  - {name: "Overseas (parent of the two sub-lines in what_it_does)", what_it_does: "Export-India: Rs 89.2 cr in Q2 (1.2% of revenue (d) 89.2 / 7,517.7), vs Rs 2,142.0 cr a year ago. Domestic-US (Waaree Solar Americas Inc): Rs 1,299.5 cr in Q2 (17.3% of revenue (d) 1,299.5 / 7,517.7), vs Rs 731.7 cr. Middle East module supply (Waaree Energies Middle East FZE) is named in the group chart with no separate figure", share: "18.5% of Q2 FY27 revenue; Rs 1,388.7 cr (Q2 FY26: Rs 2,874.7 cr)", base: "consolidated", source: "deck p.56; deck p.7; deck p.43"}
+  - {name: "EPC, O&M and T&D (solar EPC incl. WRTL and Waaree Forever; T&D via APSPL)", what_it_does: "solar EPC and O&M (Waaree Forever Energies; Waaree Renewable Technologies Ltd, listed subsidiary, runs solar EPC); T&D through Associated Power Structures Pvt Ltd (APSPL), 55% stake acquisition; unexecuted EPC order book Rs 3,300 cr incl. T&D Rs 2,200 cr+", share: "12.5% of Q2 FY27 revenue (H1 FY27: 10.5%)", base: "consolidated", source: "deck p.56; deck p.31; deck p.18 (footnote # 55% APSPL); deck p.42 (WRTL)"}
+  - {name: "Solar cells, India (Unn, Gujarat and other sites)", what_it_does: "5.4 GW installed cell capacity; 10 GW Unn expansion for FY2027 (concall: 5 GW Q3 and 5 GW Q4, total 15.4 GW); cell utilisation 81% in Q2 (annualised)", share: "not_in_document", base: "n/a", source: "deck p.10; deck p.19 (Unn 10 GW FY2027); deck p.23; concall: Plan_WAAREEENER_Q2FY27 (10 GW cell expansion)"}
+  - {name: "Ingots and wafers (10 GW, Nagpur)", what_it_does: "planned ingot-wafer plant, not operating; timing FY2028 in deck, about September 2027 for commercial production in concall", share: "n/a (not operating)", base: "n/a", source: "deck p.19 (Nagpur, FY2028); concall: Plan_WAAREEENER_Q2FY27 (about September 2027)"}
+  - {name: "Polysilicon (100k TPA, Oman; strategic investment)", what_it_does: "strategic investment through United Solar Holding (Oman); deck facility table marks the plant Operational", share: "not_in_document", base: "n/a", source: "deck p.19; deck p.17 footnote (1)"}
+  - {name: "Solar glass (Waaree Green Glass Pvt Ltd)", what_it_does: "2,500 TPD plant for glass used in modules; planned capex Rs 3,900 cr; go-live in FY29; about Rs 360 cr already spent (land and early works)", share: "not_in_document", base: "n/a", source: "deck p.30; deck p.19 (FY2029); concall: Plan_WAAREEENER_Q2FY27 (about Rs 360 cr spent)"}
+  - {name: "BESS (Rola, Gujarat: cells, packs, containers)", what_it_does: "Phase I 3.5 GWh cell and 5.15 GWh pack and container by FY27; Phase II 16.5 GWh cell by FY29; 20 GWh total; capex about Rs 10,000 cr; about Rs 1,000 cr equity raised to date", share: "not_in_document (no revenue yet; concall peak revenue Rs 4,000-5,000 cr for Phase I)", base: "n/a", source: "deck p.26; deck p.19; concall: Plan_WAAREEENER_Q2FY27 (Phase I peak revenue)"}
+  - {name: "Inverters (Sarodhi, Gujarat)", what_it_does: "string inverters 3 kW to 350 kW; 4.15 GW capacity after 1.10 GW added in Q2; capex about Rs 180 cr", share: "not_in_document", base: "n/a", source: "deck p.27; deck p.11"}
+  - {name: "Transformers (Alwar, Rajasthan)", what_it_does: "9,530 MVA current; 20,000 MVA planned by FY27 (9.5 GVA plus 10.5 GVA); capex about Rs 192 cr; order book Rs 333 cr", share: "not_in_document", base: "n/a", source: "deck p.28; deck p.19"}
+  - {name: "Electrolysers (Dungri, Gujarat) and green hydrogen", what_it_does: "1 GW alkaline electrolyser by FY27; capex about Rs 676 cr; India order book about Rs 214.8 cr", share: "not_in_document", base: "n/a", source: "deck p.29; deck p.19"}
+  - {name: "Green ammonia, e-methanol and sustainable aviation fuel (named adjacent)", what_it_does: "named in the business list and in the concall; SECI green ammonia offtake of 670k TPA is cited; no capacity or revenue figure for Waaree in the pack", share: "not_in_document", base: "n/a", source: "deck p.36; deck p.48; concall: Pos_WAAREEENER_Q2FY27"}
+  - {name: "Renewable power infrastructure (project development and IPP)", what_it_does: "PPA portfolio 1,778 MW solar and 2,800 MWh BESS (incl. 700 MW solar and 2,800 MWh BESS LOA in Q2); pipeline 11.58 GW; Rs 3,250+ cr committed; Neemuch solar park 118.8 MW of 170 MW commissioned", share: "not_in_document", base: "n/a", source: "deck p.11; deck p.32; deck p.16"}
+  - {name: "Smart meters (Nashik)", what_it_does: "6 lakh units per year, operational", share: "not_in_document", base: "n/a", source: "deck p.19"}
+  - {name: "Aluminium business (named)", what_it_does: "named business with its own CEO; no revenue or capacity figure in the pack", share: "not_in_document", base: "n/a", source: "deck p.41"}
+  - {name: "EMS, electronics manufacturing services (named)", what_it_does: "named business with its own President; no revenue or capacity figure in the pack", share: "not_in_document", base: "n/a", source: "deck p.41"}
+company_leads_with:
+  - {fact: "H1 FY27 operating cash flow Rs 3,483.6 cr vs Rs 574.7 cr in H1 FY26 (+Rs 2,908.9 cr (d) 3,483.6 - 574.7; +506%)", period: "H1 FY27", base: consolidated, source: "deck p.14; deck p.57"}
+  - {fact: "Retail revenue Rs 3,464 cr in Q2 vs Rs 982 cr a year ago (+Rs 2,482 cr, +252.9%); 46.1% of revenue vs 16.2%", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.7; deck p.56"}
+  - {fact: "Order book about Rs 59,200 cr (as on 26 Oct 2026), down from about Rs 61,000 cr+ at Q1 FY27 (about -Rs 1,800 cr (d)); after more than 3 GW of export orders were discontinued (concall)", period: "Q2 FY27", base: "not stated", source: "deck p.6; deck p.56; concall: OverallSummary_WAAREEENER_Q2FY27 (more than 3 GW discontinued)"}
+  - {fact: "Overseas revenue Rs 1,389 cr vs Rs 2,875 cr (-Rs 1,486 cr, -51.7% (d)); Export-India Rs 89 cr vs Rs 2,142 cr; Domestic-US Rs 1,300 cr vs Rs 732 cr", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.7; deck p.56"}
+  - {fact: "Operating EBITDA Rs 1,335 cr, -5.1% YoY; margin 17.8% vs 23.2% (-5.4 pp); PAT Rs 754 cr, -14.2% YoY", period: "Q2 FY27", base: consolidated, source: "deck p.13; deck p.57"}
+  - {fact: "India module utilisation 45% in Q2 (2.7 GW output on 24.2 GW installed, annualised) vs 50% in Q1; concall ties it to ALMM II supply replanning and a six-month shift to non-DCR sourcing", period: "Q2 FY27", base: "India module capacity", source: "deck p.55; deck p.10; concall: Neg_WAAREEENER_Q2FY27 (ALMM II replanning)"}
+  - {fact: "FY27 operating EBITDA guidance Rs 7,000-7,700 cr reaffirmed; H1 actual Rs 2,775 cr is 36-40% of it (d) 2,775 / 7,700 = 36%, 2,775 / 7,000 = 39.6%", period: "FY27", base: "perimeter not stated", source: "deck p.11; deck p.13"}
+kpis:
+  - {id: retail_share, name_in_document: "Diversified revenue mix: Retail (% of revenue)", unit: "%", disclosed: yes, where: "deck p.56; deck p.7 (Rs cr)", kind: own, latest: {value: 46.1, period: "Q2 FY27", base: consolidated, source: "deck p.56"}}
+  - {id: overseas_revenue_cr, name_in_document: "Overseas revenue break-up (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.56; deck p.7", kind: own, latest: {value: 1388.7, period: "Q2 FY27", base: consolidated, source: "deck p.56"}}
+  - {id: export_share_order_book, name_in_document: "Geographical order mix: Export-India (%)", unit: "%", disclosed: yes, where: "deck p.56", kind: own, latest: {value: 7.5, period: "Q2 FY27", base: "order book", source: "deck p.56"}}
+  - {id: order_book_cr, name_in_document: "Total order book (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.6; deck p.9; deck p.56", kind: own, latest: {value: 59200, period: "as on 26 Oct 2026", base: "not stated", source: "deck p.6 (see flags: deck p.9 gives 61.5K)"}}
+  - {id: module_utilisation_india, name_in_document: "Module capacity utilisation, India (quarters annualised)", unit: "%", disclosed: yes, where: "deck p.10; deck p.55", kind: own, latest: {value: 45, period: "Q2 FY27", base: "India module capacity", source: "deck p.55"}}
+  - {id: cell_utilisation_india, name_in_document: "Cell capacity utilisation, India (quarters annualised)", unit: "%", disclosed: yes, where: "deck p.10; deck p.55", kind: own, latest: {value: 81, period: "Q2 FY27", base: "India cell capacity", source: "deck p.55"}}
+  - {id: us_module_utilisation, name_in_document: "Module capacity utilisation, USA (quarters annualised)", unit: "%", disclosed: yes, where: "deck p.55", kind: own, latest: {value: 71, period: "Q2 FY27", base: "US module capacity", source: "deck p.55"}}
+  - {id: op_ebitda_margin, name_in_document: "Operating EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.13; deck p.6", kind: own, latest: {value: 17.8, period: "Q2 FY27", base: consolidated, source: "deck p.13"}}
+  - {id: net_cash_cr, name_in_document: "Net debt (negative = net cash) (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.6", kind: own, latest: {value: -3224, period: "30 Sep 2026 (unaudited)", base: consolidated, source: "deck p.6"}}
+  - {id: op_cash_flow_cr, name_in_document: "Net cash from operating activities (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.14; deck p.57", kind: own, latest: {value: 3483.56, period: "H1 FY27", base: consolidated, source: "deck p.14"}}
+guidance:
+  - {item: "FY27 operating EBITDA", status: given, value: "Rs 7,000-7,700 cr", source: "deck p.11 (reaffirmed); concall: Pos_WAAREEENER_Q2FY27 (reaffirmed); perimeter not stated"}
+  - {item: "H2 share of FY27 operating EBITDA", status: given, value: "about 55-60% of full-year guidance", source: "concall: Plan_WAAREEENER_Q2FY27; perimeter not stated"}
+  - {item: "FY27 retail revenue", status: given, value: "Rs 10,000 cr+ (deck, annualised); Rs 10,000-11,000 cr (concall)", source: "deck p.8; concall: Pos_WAAREEENER_Q2FY27; perimeter: retail channel, not stated as group-wide"}
+  - {item: "Revenue ambition (long term, not dated)", status: given, value: "Rs 1 lakh crore; Rs 90,000-1,00,000 cr at about 75% utilisation over 4-5 years", source: "concall: Plan_WAAREEENER_Q2FY27; concall: Pos_WAAREEENER_Q2FY27; perimeter not stated"}
+  - {item: "US module capacity", status: given, value: "4.8 GW by March 2027 (1.6 GW operational in Q3 FY27)", source: "deck p.35; concall: Plan_WAAREEENER_Q2FY27; perimeter: Waaree Solar Americas Inc (US)"}
+  - {item: "India cell capacity", status: given, value: "15.4 GW by FY27 (10 GW Unn expansion: 5 GW Q3, 5 GW Q4)", source: "deck p.23; deck p.19; concall: Plan_WAAREEENER_Q2FY27; perimeter: India"}
+  - {item: "BESS capacity", status: given, value: "20 GWh by FY29 (Phase I 3.5 GWh cell and 5.15 GWh pack by FY27; Phase II 16.5 GWh cell by FY29)", source: "deck p.26; deck p.19; perimeter: Rola, Gujarat plant"}
+  - {item: "Transformer capacity", status: given, value: "20,000 MVA by FY27", source: "deck p.28; deck p.19; perimeter: Alwar plants"}
+  - {item: "Electrolyser capacity", status: given, value: "1 GW by FY27", source: "deck p.29; perimeter: Dungri plant"}
+  - {item: "Ingot-wafer and glass timing", status: given, value: "Ingot-wafer 10 GW: FY2028 (deck), about Sep 2027 (concall); glass 2,500 TPD: FY2029", source: "deck p.19; concall: Plan_WAAREEENER_Q2FY27; perimeter: plants named"}
+  - {item: "Balance capex phasing", status: given, value: "FY27 30%, FY28 40%, FY29 30%; total capex Rs 30,000+ cr (deployed about 35%, under execution about 28%, planned about 37%)", source: "deck p.17; deck p.16; perimeter: Waaree Energies post completion of committed capex"}
+  - {item: "Revenue mix in the newer businesses", status: given, value: "newer businesses 15-20% of revenue now, 30-35% in 2-3 years; pure-play solar 50-60% in the long run", source: "concall: Plan_WAAREEENER_Q2FY27; perimeter: group"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net cash Rs 3,224 cr (net debt Rs -3,224 cr) as on 30 Sep 2026, unaudited", base: consolidated, source: "deck p.6"}
+  - {fact: "Networth Rs 16,020 cr as on 30 Sep 2026 (deck p.6) vs shareholders' fund Rs 17,300.35 cr at H1 FY27 (deck p.14); see flags", base: consolidated, source: "deck p.6; deck p.14"}
+  - {fact: "Total capex about Rs 30,000+ cr: deployed about 35%, under execution about 28%, planned about 37%", source: "deck p.16"}
+  - {fact: "Balance capex phasing FY27 30%, FY28 40%, FY29 30%; asset allocation Solar 51%, Services 14%, BESS 31%, Others 4%", source: "deck p.17"}
+  - {fact: "Installed capacity: module India 24.2 GW; cell India 5.4 GW; module US 1.6 GW (4.8 GW by Mar 2027); inverter 4.15 GW; transformer 9,530 MVA (20,000 MVA by FY27)", source: "deck p.10; deck p.55; deck p.35; deck p.27; deck p.28"}
+  - {fact: "Renewable power infrastructure: committed outlay Rs 3,250+ cr (commitment includes debt, equity and guarantees); APSPL (T&D) investment about Rs 1,225 cr", source: "deck p.32 (footnote *); deck p.16"}
+  - {fact: "APSPL (Associated Power Structures Pvt Ltd): 55% stake acquisition; no revenue or profit for APSPL in the pack", source: "deck p.18 (footnote #)"}
+  - {fact: "Waaree Renewable Technologies Ltd (listed): stake shown as 64%* in group chart; footnote says board approved increase to 75.10%; the chart does not clearly map each percentage to its entity", source: "deck p.43"}
+  - {fact: "Electrolysers: capex about Rs 676 cr for 1 GW, India order book about Rs 214.8 cr. Transformers: capex about Rs 192 cr, order book Rs 333 cr. Inverters: capex about Rs 180 cr", source: "deck p.29; deck p.28; deck p.27"}
+  - {fact: "Solar glass: planned capex Rs 3,900 cr for 2,500 TPD; about Rs 360 cr spent (concall)", source: "deck p.30; concall: Plan_WAAREEENER_Q2FY27"}
+  - {fact: "Order book Rs 59,200 cr (as on 26 Oct 2026); unexecuted EPC order book Rs 3,300 cr incl. T&D Rs 2,200 cr+", source: "deck p.6; deck p.31"}
+break_signals:
+  - {signal: "Module price correction: forward DCR utility price 17.5-18.5 cents per W and retail 20-21 cents per W; utility margin spread only 1-1.25 cents per W", source: "concall: Neg_WAAREEENER_Q2FY27 (forward pricing and spread)"}
+  - {signal: "Q2 operating EBITDA margin 17.8% vs 23.2% a year earlier; PAT Rs 754 cr, -14.2% YoY", source: "deck p.13"}
+  - {signal: "Export orders: export share of order book 7.5% in Q2 vs 24.0% in Q1; Export-India revenue Rs 89 cr vs Rs 2,142 cr", source: "deck p.56"}
+  - {signal: "India module utilisation 45% in Q2 vs 50% in Q1", source: "deck p.55"}
+  - {signal: "Subsidiary (T&D mix) blended EBITDA margin about 14-15%, below the standalone renewable EPC mix", source: "concall: Neg_WAAREEENER_Q2FY27 (subsidiary margin)"}
+  - {signal: "US realisation today 26-27 cents per W; imported module landed price expected to rise to about 44 cents after Section 232", source: "concall: Plan_WAAREEENER_Q2FY27; concall: Neg_WAAREEENER_Q2FY27"}
+  - {signal: "Operating cash flow H1 Rs 3,484 cr vs PAT Rs 1,646 cr (cash conversion above 1 in H1; watch whether it reverts)", source: "deck p.14; deck p.13"}
+  - {signal: "Industry solar cell base about 40 GW expected to rise to about 60 GW within two quarters (management view)", source: "concall: Plan_WAAREEENER_Q2FY27"}
+web_facts: []
+flags:
+  - {type: order_book_mismatch, detail: "Order book Rs 59,200 cr (deck p.6) vs Rs 61.5K cr (deck p.9 bridge), both as on 26 Oct 2026."}
+  - {type: networth_mismatch, detail: "Networth Rs 16,020 cr (deck p.6) vs shareholders' fund Rs 17,300.35 cr (deck p.14), both at 30 Sep 2026."}

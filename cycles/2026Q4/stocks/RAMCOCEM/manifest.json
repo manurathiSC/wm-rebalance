@@ -1,0 +1,68 @@
+{
+ "ticker": "RAMCOCEM",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 2,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 1,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/RAMCOCEM/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/RAMCOCEM/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/RAMCOCEM/combined/score_2026-09-07.json",
+   "bytes": 5163,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/RAMCOCEM/combined/score_2026-12-01.json",
+   "bytes": 4628,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/RAMCOCEM/broker/Q2FY27/score_6a8fd7e3f5e436a4619983d4_n1.json",
+   "bytes": 1992,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RAMCOCEM/Q2FY27/Main_RAMCOCEM_Q2FY27_6a8fd7e3f5e436a4619983d4.json",
+   "bytes": 41342,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RAMCOCEM/Q2FY27/Metadata_RAMCOCEM_Q2FY27_6a8fd7e3f5e436a4619983d4.json",
+   "bytes": 376,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RAMCOCEM/Q1FY27/Main_RAMCOCEM_Q1FY27_225bb85e42bf140b325095e5.json",
+   "bytes": 47470,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RAMCOCEM/Q1FY27/Metadata_RAMCOCEM_Q1FY27_225bb85e42bf140b325095e5.json",
+   "bytes": 363,
+   "status": "downloaded"
+  }
+ ]
+}

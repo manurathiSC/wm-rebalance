@@ -1,12 +1,14 @@
 ticker: JSL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/JSL/ppt/Q2FY27/PPT_JSL_Q2FY27_0101457d323172d6671a2eb8.json", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated)", doc_date: 2026-10-22}
   - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
   - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Pos_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
   - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
-  - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27 (guidance labelled FY26, see flags)", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27 (guidance labelled FY26)", doc_date: 2026-10-28}
 business_type: commodity_converter
 template_fit: partly_fits
 template_fit_reason: "Stainless melting, hot and cold rolling and long products are a metal spread on nickel and ferrochrome inputs (commodity_converter). The Indonesia nickel business named in the concall is a mining and smelting asset that the pack does not quantify."
@@ -25,7 +27,7 @@ segments:
   - {name: "JFE Steel technical assistance agreement", what_it_does: "paid services partnership, fee not disclosed; focus on 400-series grades and efficiency", share: "not_in_this_document", base: "n/a", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (JFE bullets); deck p.5"}
 company_leads_with:
   - {fact: "Q2 FY27 revenue Rs 12,874 cr, +18% YoY and +14% QoQ; EBITDA Rs 1,433 cr, +3% YoY; PAT Rs 898 cr, +11% YoY", period: "Q2 FY27", base: consolidated, source: "deck p.4, p.12"}
-  - {fact: "Full-year volume growth guidance cut to 4% to 6% from 7% to 9%; EBITDA/t guidance raised to Rs 20,000-22,000 from Rs 18,000-20,000", period: "FY27 (see flags on label)", base: consolidated, source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
+  - {fact: "Full-year volume growth guidance cut to 4% to 6% from 7% to 9%; EBITDA/t guidance raised to Rs 20,000-22,000 from Rs 18,000-20,000", period: "FY27", base: consolidated, source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
   - {fact: "Imports after the suspension of the QCO; anti-dumping decision delayed. Management expects a decision by 31 Dec 2026, with the DGTR review extended to 28 Mar 2027", period: "Q2 FY27 call", base: "n/a", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Import Dumping); Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (anti-dumping bullet)"}
   - {fact: "Scheme of amalgamation merges JUSL, CSL, JSL-SSL and RVPL into JSL; tax benefit Rs 100-125 cr after NCLT approval, approval expected in about 12 months", period: "Q2 FY27 call", base: "n/a", source: "deck p.14, p.15; concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (merger bullet)"}
   - {fact: "European duty-free quota cut: sellable volume to Europe from about 12,000 t to 5,500-6,000 t; exports 11% of Q2 FY27 volume", period: "Q2 FY27", base: "volume", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Export Contraction); deck p.6"}
@@ -61,14 +63,22 @@ guidance:
   - {item: "Maharashtra project timing", status: given, value: "clearer plans in another one to two quarters", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
   - {item: "Quarterly EBITDA or margin", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
   - {item: "Indonesia nickel volumes or profit", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ebitda_per_tonne_two_quarter_avg]
+  not_used: ["ev_per_tonne against carbon steel peers (stainless is not comparable per tonne)", "pe_ltm alone (flatters at a spread peak)"]
+  reason: "Stainless converter earning a spread on nickel and chrome; EV/EBITDA with EBITDA per tonne over two quarters, because one quarter is distorted by the nickel lag."
+  follows: "metal/stainless_steel note section 4"
+  needs_input: ["ebitda_per_tonne_two_quarter_avg: not computed by code; volume and EBITDA per tonne are in the deck (p.7), two quarters need assembling", "net debt: deck figure (30-Sep-26) covers bank and FI loans only, total debt is higher; the company's own guidance differs, unexplained; state the basis", "sotp check: Indonesia nickel business, Maharashtra downstream project and Spain operations have no revenue share or capex figure in profile; cannot say whether a SOTP part is needed (manager to decide)"]
 valuation_inputs:
   - {fact: "Net debt Rs 3,121 cr at 30-Sep-26 (bank and FI loans only); total debt Rs 6,975 cr, cash and bank Rs 3,854 cr", base: consolidated, balance_sheet_date: "30-Sep-26", source: "deck p.8, p.13"}
   - {fact: "Net worth Rs 21,281 cr at Sep'26, including non-controlling interest", base: consolidated, balance_sheet_date: "30-Sep-26", source: "deck p.8"}
   - {fact: "Share count and market cap: not in the documents read", source: "deck (whole); concall files (whole)"}
   - {fact: "Brought-forward losses of about Rs 400-500 cr; tax benefit Rs 100-125 cr after NCLT approval", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (merger bullet)"}
   - {fact: "JSL holds CSL 46% directly; Evergreat Singapore (100% JSL) holds 54%; all other amalgamating entities 100% JSL", source: "deck p.15"}
-  - {fact: "Capex guidance Rs 2,400-2,600 cr (FY27 per concall, see flags); the split by project is not in the pack", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {fact: "Capex guidance Rs 2,400-2,600 cr (FY27 per concall); the split by project is not in the pack", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
   - {fact: "Maharashtra project: no capex or revenue figure in the pack", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
   - {fact: "FY26 annual turnover Rs 42,955 cr (USD 4.86 bn); melt capacity 4.2 million tonnes", source: "deck p.18"}
   - {fact: "Credit ratings: long-term AA+ (Stable), short-term A1+ (CARE)", source: "deck p.5, p.13"}
@@ -82,9 +92,4 @@ break_signals:
   - {signal: "Nickel average USD 16,573/t in Q2 FY27 vs USD 15,015 in Q2 FY26 (+10.4%) (d) 16,573 / 15,015 = 1.104", source: "deck p.16"}
   - {signal: "Export share 11% of Q2 FY27 volume vs 9% in Q2 FY26; domestic 89%", source: "deck p.6"}
 web_facts: []
-flags:
-  - {type: period_label, detail: "Plan file says 'For FY26' for the volume, EBITDA/t, capex and net debt guidance. The results quarter is Q2 FY27 and OverallSummary says 'full-year'. Read as FY27; not confirmed in the pack. concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
-  - {type: guidance_vs_actual, detail: "Net debt guidance Rs 2,500-2,800 cr (concall Plan) vs net debt Rs 3,121 cr at 30-Sep-26 (deck p.13). The pack does not say whether the range is a year-end figure."}
-  - {type: date_conflict, detail: "Concall doc date 2026-10-28 (pack header) vs deck p.10 concall invite for Friday 23 Oct 2026, 15:00 IST. Period is the same; the date needs checking."}
-  - {type: rounding, detail: "Deck p.13 Sep'26 total debt 4,839 + 2,135 = 6,974 (d) vs 6,975 stated; Mar'26 net debt 6,242 - 3,203 = 3,039 (d) vs 3,040 stated."}
-  - {type: rounding, detail: "Deck p.12 H1 FY27 revenue 24,152 vs Q2 12,874 + Q1 11,279 = 24,153 (d); H1 PAT 1,666 vs 898 + 769 = 1,667 (d)."}
+flags: []

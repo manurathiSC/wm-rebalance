@@ -1,0 +1,97 @@
+{
+ "ticker": "VIKRAMSOLR",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 2,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 0,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/VIKRAMSOLR/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/VIKRAMSOLR/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/VIKRAMSOLR/combined/score_2026-09-07.json",
+   "bytes": 6022,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/Clusters_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 5543,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/Exec_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 4003,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/Main_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 556087,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/Neg_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 3595,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/OverallSummary_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.txt",
+   "bytes": 1252,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/Plan_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 13092,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/Pos_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 5805,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/VIKRAMSOLR/Q1FY27/TTMetaData_VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f.json",
+   "bytes": 298,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VIKRAMSOLR/Q2FY27/Main_VIKRAMSOLR_Q2FY27_aa50c5488e592e32b755350f.json",
+   "bytes": 57983,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VIKRAMSOLR/Q2FY27/Metadata_VIKRAMSOLR_Q2FY27_aa50c5488e592e32b755350f.json",
+   "bytes": 371,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VIKRAMSOLR/Q1FY27/Main_VIKRAMSOLR_Q1FY27_ef1867c0488b6b5b9acb7bff.json",
+   "bytes": 55647,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VIKRAMSOLR/Q1FY27/Metadata_VIKRAMSOLR_Q1FY27_ef1867c0488b6b5b9acb7bff.json",
+   "bytes": 400,
+   "status": "downloaded"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "part": "combined",
+  "ticker": "CEMPRO",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / EPC / infra",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Material step-up in business visibility: Q1 FY27 order inflow of Rs. 8,519 crores plus July/L1 lifts new order visibility to ~Rs. 10,756 crores, a near-term, evidenced win",
+      "Backlog (work-in-hand) at ~Rs. 31,000 crores vs historical Rs. 18,000–20,000 crores, indicating a structurally larger execution base",
+      "FY27 order inflow target of ~Rs. 25,000 crores with ~Rs. 8,000 crores already secured; pipeline of ~Rs. 90,000 crores supports forward momentum",
+      "Revenue scale-up delivered: quarterly execution increased to ~Rs. 2,700 crores from ~Rs. 700 crores 2–3 years ago, evidencing execution capacity growth",
+      "Growth guidance reiterated at ~25% for FY27 and FY28 with explicit H2 ramp as mobilized projects start contributing; expansion into data centers (320–400 MW under execution) and other adjacencies broadens addressable market"
+    ],
+    "rss": [
+      "Execution delay on large projects is acknowledged and material: ~Rs. 10,000–12,000 crores of orders still in design/mobilization; Vadhvan contributed zero production, pressuring near-term billing",
+      "Management guides to a softer Q2 and recovery in Q3/Q4 as projects ramp, indicating risk is near term and operational but not yet fully mitigated",
+      "Bangladesh transmission project impacted by monsoon river conditions and deep-water foundation challenges, pushing completion to Sep–Oct and adding timing uncertainty",
+      "Structural labor availability constraints and competitive tendering pressure acknowledged, potentially affecting mobilization and win rates (hit ratio eased to ~15%)",
+      "Margin variability risk from geopolitical/supply chain disruptions noted, though management states costs remain within provisions and Abu Dhabi work is progressing with contingencies; no legal/regulatory or governance issues disclosed"
+    ],
+    "bos": [
+      "no broker score found for CEMPRO"
+    ],
+    "brs": [
+      "no broker score found for CEMPRO"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 34,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 34,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CEMPRO/concall/Q1FY27/score_6a72b0924e7abff3c60399dd.json",
+      "anchor_date": "2026-08-04T16:29:19.000Z",
+      "age_days": 34,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a72b0924e7abff3c60399dd",
+        "run_name": "CEMPRO_Q1FY27_6a72b0924e7abff3c60399dd"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for CEMPRO"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CEMPRO/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:13+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

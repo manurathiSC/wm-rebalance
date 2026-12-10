@@ -1,0 +1,78 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,mcap_cr,member,357234.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,mcap_cr,member,16091.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,mcap_cr,member,129120.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,mcap_cr,member,1872091.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,net_debt_cr,member,87057.0,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 25615.19 Rs cr at 2026-09-30 not used
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,net_debt_cr,member,-1545.7,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 2150.39 Rs cr at 2026-09-30 not used
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,net_debt_cr,member,1114.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 10711.0 Rs cr at 2026-09-30 not used
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,net_debt_cr,member,96666.0,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 327997.0 Rs cr at 2026-09-30 not used
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,ebitda_ttm_cr,member,17901.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/ADANIENT/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,ebitda_ttm_cr,member,718.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/ANANTRAJ/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ebitda_ttm_cr,member,4575.5,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,ebitda_ttm_cr,member,121342.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,ev_cr,member,444291.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,ev_cr,member,14546.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ev_cr,member,130235.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,ev_cr,member,1968757.4,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,ev_ebitda_ttm,member,24.82,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,ev_ebitda_ttm,member,20.26,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ev_ebitda_ttm,member,28.46,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,ev_ebitda_ttm,member,16.22,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,pe_ltm,member,62.2563,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,pe_ltm,member,26.8405,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pe_ltm,member,29.6835,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,pe_ltm,member,22.7998,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,pe_on_5y_avg_eps,member,69.07,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 38.2086 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,pe_on_5y_avg_eps,member,52.26,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 8.5568 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pe_on_5y_avg_eps,member,60.11,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 21.4904 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,pe_on_5y_avg_eps,member,27.18,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 50.9064 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,ltm_vs_5y_avg_eps,member,0.542,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 38.2086 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,ltm_vs_5y_avg_eps,member,1.963,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 8.5568 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ltm_vs_5y_avg_eps,member,2.022,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 21.4904 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.192,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 50.9064 (DB freeze 2026-12-04)
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,pb,member,4.4143,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,pb,member,2.7799,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pb,member,5.5449,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,pb,member,2.0708,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,dividend_yield,member,0.05,%,ok,,,yes,screener,stocks/ADANIENT/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,dividend_yield,member,0.22,%,ok,,,yes,screener,stocks/ANANTRAJ/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+ai_dc,dc_platforms,ADANIENT,Adani Enterprises Limited,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,dc_platforms,ANANTRAJ,Anant Raj Ltd,held,,pe_median,member,23.6302,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Real Estate Management & Development
+ai_dc,dc_platforms,LODHA,Lodha Developers Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pe_median,member,23.6302,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Real Estate Management & Development
+ai_dc,dc_platforms,RELIANCE,Reliance Industries Ltd,eligible,,pe_median,member,18.6446,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Energy
+ai_dc,dc_platforms,MEDIAN,,,,mcap_cr,median,243177.35,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,mcap_cr,min,16091.9,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,mcap_cr,max,1872091.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,net_debt_cr,median,44085.9,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,net_debt_cr,min,-1545.7,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,net_debt_cr,max,96666.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,ebitda_ttm_cr,median,11238.25,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,ebitda_ttm_cr,min,718.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,ebitda_ttm_cr,max,121342.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,ev_cr,median,287263.25,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,ev_cr,min,14546.2,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,ev_cr,max,1968757.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,ev_ebitda_ttm,median,22.54,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,ev_ebitda_ttm,min,16.22,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,ev_ebitda_ttm,max,28.46,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,pe_ltm,median,28.26,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,pe_ltm,min,22.8,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,pe_ltm,max,62.26,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,pe_on_5y_avg_eps,median,56.19,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,pe_on_5y_avg_eps,min,27.18,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,pe_on_5y_avg_eps,max,69.07,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.58,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,ltm_vs_5y_avg_eps,min,0.54,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,ltm_vs_5y_avg_eps,max,2.02,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,pb,median,3.6,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,pb,min,2.07,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,pb,max,5.54,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,dividend_yield,median,0.14,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,dividend_yield,min,0.05,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,dividend_yield,max,0.22,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MEDIAN,,,,pe_median,median,23.63,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MIN,,,,pe_median,min,18.64,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+ai_dc,dc_platforms,MAX,,,,pe_median,max,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"

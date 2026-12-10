@@ -1,5 +1,7 @@
 ticker: POWERGRID
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 review: "sonnet spot check 2026-12-10, fixes applied"
 built_on: 2026-12-10
 sources_used:
@@ -28,7 +30,7 @@ company_leads_with:
   - {fact: "Q2 FY27 consolidated PAT Rs 3,867 cr, +8% YoY; transmission charges Rs 11,191 cr, +4% YoY and +3% QoQ", period: "Q2 FY27", base: consolidated, source: "deck p.16"}
   - {fact: "FY27 capex guidance Rs 37,000-40,000 cr and capitalisation guidance Rs 25,000-30,000 cr; concall says capex raised from Rs 37,000 cr toward Rs 40,000 cr", period: "FY27", base: consolidated, source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json; OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
   - {fact: "Works in hand Rs 2.20 lakh cr; bidding pipeline Rs 67,233 cr (28 projects under bidding Rs 63,086 cr plus Rs 4,147 cr to be floated)", period: "30-Sep-26 / 31-Oct-26", base: "n/a", source: "deck p.13, p.14"}
-  - {fact: "H1 FY27 TBCB wins: nine ISTS and two intra-state projects with annual tariff Rs 8,107 cr (ISTS Rs 7,664 cr, intra-state Rs 443 cr)", period: "H1 FY27 (see flags on date basis)", base: "n/a", source: "deck p.12; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "H1 FY27 TBCB wins: nine ISTS and two intra-state projects with annual tariff Rs 8,107 cr (ISTS Rs 7,664 cr, intra-state Rs 443 cr)", period: "H1 FY27", base: "n/a", source: "deck p.12; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
   - {fact: "Commissioned Q2 FY27: 981 ckm lines and 14,600 MVA; H1 FY27: 2,616 ckm and 25,100 MVA", period: "Q2 FY27 / H1 FY27", base: "n/a", source: "deck p.6; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
   - {fact: "Main execution constraint is right-of-way and state clearances rather than equipment; market-rate land compensation may raise project cost, quantum unclear", period: "Q2 FY27 call", base: "n/a", source: "concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (Right-of-way; land compensation bullets); Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
   - {fact: "Reported growth held back by regulatory timing: Rs 354 cr regulatory impact and Rs 193 cr non-recurring items in the Q2 operating income bridge (Rs 887 cr increase in operating income, net Rs 340 cr after both items)", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.17; concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (Regulatory and tariff timing bullet)"}
@@ -63,11 +65,19 @@ guidance:
   - {item: "Net debt or borrowing plan", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
   - {item: "Tariff or RoE outlook", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pb_vs_regulated_roe]
+  cross_check: [pe_on_5y_avg_eps, dividend_yield]
+  not_used: ["ev_ebitda_ttm as the main measure (regulated utility; default)", "ev_ebitda_ttm without CWIP adjustment (CWIP of about Rs 55,419 cr consolidated earns nothing until capitalised)"]
+  reason: "Regulated transmission earns an allowed return on equity, so P/B against that return fits; the non-regulated lines are each small."
+  follows: "infra/transmission note section 4"
+  needs_input: ["pb_vs_regulated_roe: allowed RoE and regulated equity not in valuation_inputs; code computes P/B only"]
 valuation_inputs:
   - {fact: "Market cap about Rs 2.42 lakh cr (date not stated on the slide)", source: "deck p.5"}
   - {fact: "Net worth Rs 1,06,748 cr consolidated, Rs 1,06,090 cr standalone; book value per share Rs 114.78 consolidated", balance_sheet_date: "30-Sep-26", base: "consolidated and standalone", source: "deck p.19"}
-  - {fact: "Debt Rs 1,51,207 cr at 30-Sep-26 (same figure shown for standalone and consolidated; see flags)", balance_sheet_date: "30-Sep-26", base: "as shown", source: "deck p.19"}
+  - {fact: "Debt Rs 1,51,207 cr at 30-Sep-26 (same figure shown for standalone and consolidated)", balance_sheet_date: "30-Sep-26", base: "as shown", source: "deck p.19"}
   - {fact: "Gross fixed assets Rs 3,29,852 cr consolidated, Rs 2,80,070 cr standalone; CWIP Rs 55,419 cr consolidated, Rs 7,186 cr standalone", balance_sheet_date: "30-Sep-26", source: "deck p.19"}
   - {fact: "Works in hand Rs 2.20 lakh cr (TBCB Rs 1.95 lakh cr, RTM Rs 0.25 lakh cr); Pang scheme Rs 0.31 lakh cr listed separately and the footnote says the total excludes Pang-Kaithal HVDC", as_of: "30-Sep-26", source: "deck p.13"}
   - {fact: "Bidding pipeline Rs 67,233 cr (ISTS 10 projects Rs 45,620 cr; InSTS 18 projects Rs 17,466 cr); GEC-III total Rs 1.86 lakh cr (InSTS Rs 1.36 lakh cr, BESS Rs 50,000 cr)", as_of: "31-Oct-26", source: "deck p.14"}
@@ -86,8 +96,4 @@ break_signals:
   - {signal: "Market-rate land compensation may raise capex; quantum unknown; state-by-state adoption uneven", source: "concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
   - {signal: "Regulatory timing: Rs 354 cr regulatory impact and Rs 193 cr non-recurring impact in the Q2 operating income bridge", source: "deck p.17"}
 web_facts: []
-flags:
-  - {type: label_conflict, detail: "Deck p.21 labels Rs 396 cr as 'Orders during Q2 FY27' and as 'Consultancy Revenue, Q2 FY27'; deck p.16 shows consultancy services revenue Rs 396 cr. Read as revenue."}
-  - {type: debt_identical, detail: "Deck p.19: consolidated debt Rs 1,51,207 cr equals standalone debt Rs 1,51,207 cr at 30-Sep-26 (and Rs 1,35,923 cr at 30-Sep-25 for both). Consolidated should include subsidiary borrowings. Verify before use."}
-  - {type: period_basis, detail: "Deck p.12 header says 'TBCB outcomes H1FY2027' but its footer says 'TBCB outcome till 31 Oct 2026'. Post-quarter awards may be mixed into the H1 total; the two intra-state awards (Humnabad, Pune West) may be post-period."}
-  - {type: unmapped_chart_values, detail: "Deck p.7 capex (8,404 / 15,385 / 9,099 / 16,864) and capitalisation (2,205 / 3,888 / 4,023 / 9,300) values cannot be tied to periods from the text extract; not used as KPIs. Deck p.15 receivables split (>45 days vs <45 days series) also not mapped to quarters. Concall Pos says 'debt-equity ratio of 59.41' while deck p.19 gives 59:41 (debt share), and Plan refers to a 'prior Rs 1.2 lakh cr pipeline' that is not in the deck."}
+flags: []

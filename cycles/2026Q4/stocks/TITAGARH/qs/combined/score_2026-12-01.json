@@ -1,0 +1,121 @@
+{
+  "part": "combined",
+  "ticker": "TITAGARH",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods — rail rolling stock manufacturing (wagons, metro, passenger rail)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 9,
+  "brs": 7,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 7.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at approximately INR 28,600–28,700 crore, with passenger rail ~70% of the standalone mix, providing multi-year execution visibility",
+      "Metro car invoicing rose to 51 units in the quarter and the company reached its targeted annual run-rate of ~200 metro cars",
+      "Passenger rail systems delivered its highest-ever quarterly revenue and now contributes 30%+ of total revenue, evidencing a mix shift toward higher-value segments",
+      "Vande Bharat JV agreement with BHEL signed; prototype production underway with first train testing expected by Q4",
+      "Indian Railways option quantities received in wagons, improving visibility for the next 3–4 quarters and supporting a return to a 1,000-wagon run-rate by Q4",
+      "Backward-integration/propulsion capex largely incurred with no additional increase required for current projects, supporting scale-up without incremental capital"
+    ],
+    "rss": [
+      "Metro project delays acknowledged: Mumbai Metro Line 6 prototype now expected in Q4 of the current financial year or Q1 CY27, with Line 5 following",
+      "Delay drivers cited as design freeze with the customer and chip-dependent supply chain disruptions linked to the Gulf War",
+      "Management indicates rescheduling has been government-approved with no penalties in most cases, partially mitigating impact",
+      "Near-term traction motor demand visibility is weak as existing orders are executed and new orders are awaited",
+      "Execution variability flagged: prior delivery of 63 cars versus 100 originally expected illustrates schedule risk",
+      "Wheelset bottleneck for wagons said to be resolved, with a JV ramp with Ramkrishna Forgings expected to prevent recurrence"
+    ],
+    "bos": [
+      "Both brokers rate Buy with targets ~INR 960–966 vs CMP INR 737 (ICICI +31% upside), signalling high conviction on upside",
+      "Named, dated catalysts: Vande Bharat prototype approval slated for Q4FY27/Q1FY28 enabling series production; metro-car delivery guidance of 200–220 in FY27 and 275–300 in FY28",
+      "Order-backed visibility: 4,955-wagon Indian Railways award and total order book INR 287bn with 4.7x OB-to-bill underpin multi-quarter revenue and earnings",
+      "PRS-led mix shift quantified as the earnings driver: 51 metro cars invoiced in Q2FY27, PRS revenue Rs3,002mn, adj. EBITDA Rs1,069mn, adj. EBITDA margin 13.5% in Q2FY27",
+      "Wheel JV commercialisation is a dated catalyst: Chennai facility commercial production expected Nov/Dec’26; installed capacity 228,000 wheels p.a., targeting ~20–25k wheels in FY27 to ease supply and support margins",
+      "Cross-broker corroboration: both ICICI and Systematix independently anchor the thesis on PRS execution, Vande Bharat milestones, and wheel JV ramp, linking these to estimate upgrades and valuation"
+    ],
+    "brs": [
+      "Most material risk flagged is execution/prototype approval slippage (Vande Bharat and metro) that could delay deliveries and revenue recognition, directly undermining the PRS-led thesis",
+      "Concentration risk: high dependence on PRS (≈70% of standalone order book) and on a few large IR orders makes earnings sensitive to PRS or tendering delays",
+      "JV/supply-chain risk: forged wheel JV commercialisation and wheel supply ramp may slip, which would cap production throughput and margin benefits",
+      "Working-capital and capex sensitivity called out — cash flows and leverage rely on timely order conversion and collections",
+      "Broker sentiment remains aligned on Buy with no governance/legal flags, indicating risks are real but operational/manageable rather than structural"
+    ],
+    "nps": [
+      "Additional order from the Ministry of Railways for 4,955 BOXNHL wagons valued at ₹17.17 billion (2026-10-28) — a large, quantified, company-specific boost to the order book",
+      "Strategic JV with BHEL for 35-year maintenance of Vande Bharat Sleeper trains (2026-09-19) — long-duration, annuity-like opportunity tied to a flagship national project",
+      "JSW(South) Rail Logistics wagon order worth ₹770.9 million for 181 BFNSM1 and 3 BVCM wagons (2026-11-23) — incremental, credible order win",
+      "LoA for WAG-9 traction motors worth ₹653.8 million (2026-11-18) — expands traction equipment revenues",
+      "Q2/September-quarter print highlighted 49.2% YoY net profit growth to ₹631.7 million and a positive market reaction (+4% intraday) despite marginal revenue decline (2026-11-11)",
+      "Duplicate reports on the JSW wagon order and Indian Navy delivery were treated as one event each to avoid double-counting the same catalyst"
+    ],
+    "nns": [
+      "Board meeting to consider unaudited financial results was postponed with no reason or new date provided (2026-10-26), an administrative delay rather than an operational issue",
+      "This postponement appeared in duplicate news briefs on the same date; treated as a single minor negative event",
+      "No enforcement actions (CBI/IT/SEBI/ED), fraud allegations, major defaults, or bankruptcies were reported in the window — no auto-cap triggers",
+      "Other potentially negative-sounding items (e.g., discontinuation of the MERMEC S.P.A. JV on 2026-09-07) carried mixed/neutral sentiment and did not enter the NNS candidate pool, limiting the severity of the negative read"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 15,
+      "broker": 15,
+      "news": 0
+    },
+    "max_age_days": 15,
+    "concall_minus_broker_days": 0
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TITAGARH/concall/Q2FY27/score_6afbcca7513529a3b506a644.json",
+      "anchor_date": "2026-11-16T19:11:15.000Z",
+      "age_days": 15,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6afbcca7513529a3b506a644",
+        "run_name": "TITAGARH_Q2FY27_6afbcca7513529a3b506a644"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TITAGARH/broker/Q2FY27/score_90577e6647b563fe8a8536e1_n2.json",
+      "anchor_date": "2026-11-16",
+      "age_days": 15,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "90577e6647b563fe8a8536e1",
+          "8ab2501e4b0d48817ee07961"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TITAGARH/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

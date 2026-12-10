@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "PGINVIT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 2,
+  "nns": 10,
+  "qs_weighted": 6.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 2
+  },
+  "qs": 3.9,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions",
+    "Composite ceiling: worst dimension NPS=2 capped QS at 3.9 (uncapped would be 6.0)"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for PGINVIT"
+    ],
+    "rss": [
+      "no concall score found for PGINVIT"
+    ],
+    "bos": [
+      "no broker score found for PGINVIT"
+    ],
+    "brs": [
+      "no broker score found for PGINVIT"
+    ],
+    "nps": [
+      "Only news item is a CEO appointment at Powergrid Infrastructure Investment Trust dated 2026-06-23; sentiment margin = 0.05 − 0.05 = 0.00, below the +0.2 NPS filter",
+      "The second article is a duplicate of the same CEO appointment and represents the same underlying event (deduplicated as one)",
+      "No company-specific positive catalyst (e.g., asset acquisition/transfer, commissioning, tariff approval, distribution increase, major partnership or order) is reported within the window"
+    ],
+    "nns": [
+      "No articles fall into the NNS candidate pool (margin ≤ −0.2); both entries are neutral (margin = 0.00)",
+      "Coverage is purely administrative (CEO appointment) with no adverse development specific to the trust",
+      "No enforcement or fraud keywords (CBI, SEBI, ED, IT raid, accounting irregularity) appear in the news items",
+      "No reports of defaults, regulatory penalties, disputes, operational incidents, or market-share losses within the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for PGINVIT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for PGINVIT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PGINVIT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

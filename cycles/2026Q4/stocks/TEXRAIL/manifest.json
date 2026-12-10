@@ -1,0 +1,117 @@
+{
+ "ticker": "TEXRAIL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 10,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/TEXRAIL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/TEXRAIL/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/TEXRAIL/combined/score_2026-09-07.json",
+   "bytes": 5427,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/Clusters_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 6720,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/Exec_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 5062,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/Main_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 392628,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/Neg_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 1885,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/OverallSummary_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.txt",
+   "bytes": 1216,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/Plan_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 5959,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/Pos_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 6467,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q2FY27/TTMetaData_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json",
+   "bytes": 294,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/Clusters_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 5370,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/Exec_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 5018,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/Main_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 438169,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/Neg_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 736,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/OverallSummary_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.txt",
+   "bytes": 1214,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/Plan_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 8796,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/Pos_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 6674,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TEXRAIL/Q1FY27/TTMetaData_TEXRAIL_Q1FY27_6a7a99984f55f139790de468.json",
+   "bytes": 294,
+   "status": "downloaded"
+  }
+ ]
+}

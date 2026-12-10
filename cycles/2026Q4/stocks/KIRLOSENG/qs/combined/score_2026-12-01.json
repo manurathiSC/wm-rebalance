@@ -1,0 +1,115 @@
+{
+  "part": "combined",
+  "ticker": "KIRLOSENG",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods — engines/gensets and pumps (industrial)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record top-line delivered: consolidated revenue at INR 2,257 crore (first time >INR 2,000 crore), standalone at INR 1,722 crore (+19% YoY, +18% QoQ)",
+      "High-horsepower entry gaining traction: >30% market share at the 1010 kVA node with mainstream execution underway",
+      "International business inflected: revenue up 59% YoY to INR 413 crore (~20% of sales), with new distributors (e.g., Angola, DRC), UAE record secondary sales, Optiprime order in Zambia, first dispatches to China",
+      "Strategic partnership executed: DEUTZ flexible service agreement to expand global distribution of the 1.6L platform (Americas), enabling Tier 4 final pathway and advanced-emission market access",
+      "Capacity and platform build-out committed: INR 2,100 crore capex on track with first line operational next financial year; earlier INR 1,400 crore project started with production around FY28/FY29; new Defense/Aerospace subsidiary completed first commercial billing"
+    ],
+    "rss": [
+      "Input-cost inflation (crude, copper, aluminium, pig iron) creating margin pressure; management admits pricing pass-through remains incomplete",
+      "Profitability deterioration despite growth: standalone EBITDA down 6% YoY with margin at 11%; consolidated net profit down 18% YoY",
+      "Execution headwinds: industrial segment growth slowed to 2% YoY; announced data center order delayed on the customer side, affecting near-term recognition",
+      "Mitigation is articulated but contingent: targeted price hikes, engineering for power density/value, cost control, and volume leverage; margin recovery said to depend on inflation stabilizing",
+      "Arka Fincap in investment phase suppressing near-term earnings (PBT below LY and QoQ) with 12–18 month payback guidance"
+    ],
+    "bos": [
+      "Broker upgrades to Buy with a 20% upside (TP Rs 1,919 vs CMP Rs 1,593) using an SOTP anchored to FY28E (incl. 40x on standalone), indicating high-conviction valuation framing",
+      "Specific, dated capacity catalyst: Rs21bn capex with first line operational next financial year and full scale-up by FY28–FY29",
+      "Named partnership/product catalysts: DEUTZ global distribution agreement (1.6L platform) and Optiprime range to drive international/product-led growth",
+      "Demonstrated traction in catalysts: distribution up 29% YoY and international sales up 50% YoY in Q2FY27 supporting the ramp thesis",
+      "Clear strategic targets that act as triggers: $2bn revenue and 30% international mix by FY30; HHP node expansion and cost pass-through via targeted price hikes"
+    ],
+    "brs": [
+      "Most material broker-flagged risk: execution on the large Rs21bn phased capex program (timeline to FY28–FY29) that underpins the earnings/valuation case",
+      "Profitability under pressure now: Q2FY27 EBITDA down YoY with margin compression to 14.8%, making recovery contingent on price realization and operating leverage",
+      "Leverage/financing sensitivity highlighted: consolidated debt projected around Rs31,238mn in FY27E/FY28E and cash flows sensitive to working-capital swings",
+      "Scale-up/market-risk elements: international expansion and commercialization of new defence & aerospace subsidiary may underdeliver vs. assumptions",
+      "No governance/legal flags; standalone net cash (Rs3.1bn) and AA+ ratings, plus improving NBFC asset quality (Net NPA 0.5%), suggesting risks are operational, not structural"
+    ],
+    "nps": [
+      "Strategic co-operation agreement with DEUTZ focused on a 1.6-litre engine platform (2026-09-02) — a credible, core-business partnership that can drive product development/manufacturing/market expansion",
+      "TPG’s Rise Funds to invest INR 5.25 billion (with a potential additional INR 2.75 billion) in Arka Fincap, an NBFC promoted by KOEL (2026-11-09/11-07), signaling strong external validation and potential value creation for KOEL as promoter",
+      "Spares supply contract to RCF Kapurthala for ‘B Check kits’ for 500 KVA Kirloskar engines (2026-11-27) evidences ongoing demand from a named institutional customer, albeit likely modest in size",
+      "Duplicate coverage of the DEUTZ tie-up and Arka investment reflects the same underlying events; the DEUTZ partnership is the most directly material positive for KOEL’s core operations"
+    ],
+    "nns": [
+      "Show-cause tax demand notice received for INR 90.7 million (2026-09-28) — a company-specific negative development reported in the window",
+      "It is a notice, not a concluded penalty/raid or formal enforcement with operational consequence; no SEBI/CBI/ED action cited — therefore no auto-cap trigger",
+      "Magnitude appears modest versus reported Q2 revenue from operations of INR 22,840.4 million (2026-11-04), indicating bounded financial impact if crystallized",
+      "No other company-specific negative items identified in the window; tax notice is a single, non-recurring issue"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": 25,
+      "news": 0
+    },
+    "max_age_days": 25,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KIRLOSENG/concall/Q2FY27/score_6af6869d513529a3b5f81303.json",
+      "anchor_date": "2026-11-11T18:08:16.000Z",
+      "age_days": 20,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af6869d513529a3b5f81303",
+        "run_name": "KIRLOSENG_Q2FY27_6af6869d513529a3b5f81303"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KIRLOSENG/broker/Q2FY27/score_453b8f21100b5071aba20a64_n1.json",
+      "anchor_date": "2026-11-06",
+      "age_days": 25,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "453b8f21100b5071aba20a64"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KIRLOSENG/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

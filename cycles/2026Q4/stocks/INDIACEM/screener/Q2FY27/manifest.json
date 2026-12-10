@@ -1,0 +1,16 @@
+{
+  "ticker": "INDIACEM",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/INDIACEM/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b811c3c3-f67e-4e9b-899c-a054cd9be948.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23343625/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0bf9bfd9-4396-4758-93b4-c12b98a3e0a1.pdf",
+    "rec": "https://www.indiacements.co.in/uploads/investor/audio/investor-call-audio-Q2FY2026-27.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

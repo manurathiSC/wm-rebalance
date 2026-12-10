@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "SHREECEM",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement / building materials",
+  "mgs": 6,
+  "rss": 7,
+  "bos": 6,
+  "brs": 6,
+  "nps": 6,
+  "nns": 6,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 6
+  },
+  "qs": 6.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "UAE expansion: Ras Al Khaimah capacity to double with the UAE platform targeted at 7 MT by Q3 FY26-27, supporting a larger consolidated base",
+      "FY26-27 volume guidance of ~40 MT reaffirmed; management expects to outgrow industry (target ~10% vs industry 7%-8%)",
+      "Consolidated quarterly volume rose to 114.5 from 99.6 YoY; Q2 India volumes guided at 9.0–9.5 MT",
+      "Adjacency scaling: RMC plants increased to 26 from 19 with revenue at INR 109 crore (vs INR 40 crore YoY), nearing EBITDA breakeven",
+      "Approvals in place for the Northeast project with optionality to scale to a 4–5 MT platform; management cites 14‑month brownfield commissioning track record",
+      "Capex discipline maintained (~INR 1,500 crore FY capex in India; UAE expansion funded from UAE cash flows), supporting organic growth execution"
+    ],
+    "rss": [
+      "War-related supply disruptions forced a switch from pet coke to more expensive coal and to domestic gypsum, hurting clinker quality and realizations",
+      "Q1 profitability impact: operational EBITDA fell to INR 1,272 crore (from INR 1,333 crore) and EBITDA/ton to INR 1,111 (from INR 1,339)",
+      "Mix pressure: trade sales fell to 62% (from 71%) and blended ratio to 60% (from 70%), weighing on margins",
+      "Management’s mitigation: contracted pet coke cargoes have begun arriving; fuel cost reported at 1.95 per kcal and described as having peaked with limited further upside unless Middle East conditions worsen",
+      "Guided improvement: profits expected to improve from Q2 onward; intent to restore 70/30 trade/non-trade mix",
+      "No legal, regulatory, or governance issues acknowledged; balance sheet strong (consolidated net cash ~INR 8,348 crore), suggesting capacity to absorb near-term volatility"
+    ],
+    "bos": [
+      "Specific catalysts identified: UAE capacity expansion to 7mtpa on track for Q3FY27 commissioning and Northeast grinding unit commissioning timelines (PL page_themes)",
+      "Cross-broker thesis corroboration on capacity-led volume growth and margin recovery contingent on normalisation of contracted pet coke/gypsum supplies (both Axis Direct and PL)",
+      "Maintained FY27 volume guidance of ~40mt provides a concrete operating milestone (PL numeric_highlights)",
+      "Balance sheet strength cited by both brokers as enabling ongoing capex and potential overseas expansion, supporting medium-term growth (both investment hypotheses)",
+      "Upside is present but cautious: PL rates Accumulate with TP INR29,085 vs CMP INR26,055 (~12% upside) while Axis is Hold with TP INR27,460 (~5% upside), tempering overall conviction"
+    ],
+    "brs": [
+      "Primary risk flagged as severe cost/supply disruption: contracted pet coke and gypsum supplies hit by Middle East conflict forcing lower-quality domestic coal use, reducing clinker conversion and elevating P&F costs (PL risk_factors and themes)",
+      "Quantified margin impact underscores materiality: blended EBITDA/t fell to INR1,024 (-25% YoY); PAT down 29% YoY; P&F cost/t INR1,412 (PL numeric_highlights)",
+      "Execution risk on timely commissioning of UAE and Northeast capacities explicitly noted; delays would necessitate estimate revisions (PL risk_factors and investment hypothesis)",
+      "Pricing risk acknowledged: uncertain cement pricing environment and potential inability to preserve premium vs larger peers (Axis and PL risk_factors)",
+      "Broker sentiment shows mild divergence (Hold vs Accumulate), indicating the risks meaningfully temper the thesis even if not governance/regulatory in nature"
+    ],
+    "nps": [
+      "Analyst-driven positive: Citi reiterated 'buy' and raised TP to INR 30,000, citing expected Sept-quarter profitability recovery and peaking costs (clear +0.95 margin item)",
+      "Centrum upgraded to 'buy' (from 'neutral') with TP INR 29,500, explicitly forecasting moderating opex and H2 FY27 margin recovery and lifting FY27/28 operating-profit estimates",
+      "Goldman Sachs commentary highlighted superior volume growth and market-share focus for Shree Cement",
+      "Sector cost tailwind coverage named Shree: HSBC expects significant easing in input costs (crude and polypropylene bags), much of H1 FY27 pressure reversing in H2; Shree’s stock rose ~1.1% on this",
+      "Crude oil slump article linked to Shree’s ~3% stock gain on expected reductions in fuel/freight/energy costs, a near-term margin tailwind (sector-wide but company-referenced)"
+    ],
+    "nns": [
+      "Q1 print: revenue INR 56.23 bn; net profit INR 4.38 bn with a 29% YoY decline — a concrete, company-specific earnings deterioration (margin −0.3 item)",
+      "Cause cited: sharp surge in raw-material, power, and fuel costs compressing margins — operational headwind directly impacting profitability",
+      "Additional report attributes cost spike to West Asia disruptions increasing fuel costs (margin −0.7 item), reinforcing the same underlying quarterly pressure",
+      "Negative items are duplicates of the same Q1 development, indicating a single, real but bounded issue rather than multiple distinct problems"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": 35,
+      "news": 0
+    },
+    "max_age_days": 35,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHREECEM/concall/Q1FY27/score_6a75539b4e7abff3c677eafc.json",
+      "anchor_date": "2026-08-06T15:23:47.000Z",
+      "age_days": 32,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a75539b4e7abff3c677eafc",
+        "run_name": "SHREECEM_Q1FY27_6a75539b4e7abff3c677eafc"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHREECEM/broker/Q1FY27/score_89fcb6855d002c9090c594d8_n2.json",
+      "anchor_date": "2026-08-03",
+      "age_days": 35,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "89fcb6855d002c9090c594d8",
+          "ac80f04af1b7d74794cf51fd"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHREECEM/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

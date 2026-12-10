@@ -1,0 +1,128 @@
+{
+ "ticker": "ADANIGREEN",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 22,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/ADANIGREEN/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/ADANIGREEN/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/ADANIGREEN/combined/score_2026-09-07.json",
+   "bytes": 6293,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ADANIGREEN/combined/score_2026-12-01.json",
+   "bytes": 6185,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ADANIGREEN/concall/Q2FY27/score_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 2391,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/Clusters_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 5847,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/Exec_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 5641,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/Main_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 447999,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/Neg_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 2830,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/OverallSummary_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.txt",
+   "bytes": 1158,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/Plan_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 14026,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/Pos_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 2,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q2FY27/TTMetaData_ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01.json",
+   "bytes": 297,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/Clusters_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 6541,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/Exec_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 3631,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/Main_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 320120,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/Neg_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 4392,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/OverallSummary_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.txt",
+   "bytes": 1145,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/Plan_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 4800,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/Pos_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 5084,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIGREEN/Q1FY27/TTMetaData_ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7.json",
+   "bytes": 297,
+   "status": "downloaded"
+  }
+ ]
+}

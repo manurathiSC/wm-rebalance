@@ -1,0 +1,78 @@
+ticker: RVNL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/RVNL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/RVNL/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27 (call 17-Nov-2026)", doc_date: 2026-11-17}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Core railway and multi-sector EPC fits order_book_contractor. BharatNet DBOM and the 35-year Vande Bharat O&M are long-tail service income; the Kinet manufacturing SPV, the Jakson Green solar JV and the JV and subsidiary stakes do not fit the template. O&M and stake revenue shares are not in the pack."
+template_fit_source: "deck p.13, p.16, p.17; concall: transcript_Nov_2026.txt p.5"
+segments:
+  - {name: "Railways EPC (new lines, doubling, electrification, stations)", what_it_does: "Railway civil and track construction for Indian Railways; Rishikesh-Karnaprayag and Dallirajhara-Rowghat are large projects", share: "63% of order book (d) 56,816 / 90,099", base: "order book 30 Sep 2026, basis not stated", source: "deck p.20"}
+  - {name: "Signalling and telecom", what_it_does: "Signalling, telecom and BharatNet. Sub-line: BharatNet Middle Mile DBOM for BSNL, Rs 13,236 Cr, 82,607 km, 10% complete, 10-year O&M. Placement inside this line is not stated; (d) 13,236 x 90% = 11,912 against the line's 12,224, consistent with it sitting here", share: "14% of order book (d) 12,224 / 90,099", base: "order book 30 Sep 2026", source: "deck p.20; deck p.16, p.17"}
+  - {name: "Building works and ports (deck line 'Building, port and other')", what_it_does: "Building works (NMDC Bacheli residential towers and allied works; NMDC contract Rs 6,504 Cr, of which Rs 3,869 Cr received in H1) and ports. The concall groups building works at 6,504 and ports, roads and highways at 3,534; (d) deck 6,994 = 6,504 + 490 and highways 3,044 + 490 = 3,534", share: "8% of order book (d) 6,994 / 90,099; building works 33.53% of H1 FY27 revenue from operations", base: "order book 30 Sep 2026; the 33.53% base (consolidated or standalone) is not stated", source: "deck p.19, p.20; concall: transcript_Nov_2026.txt p.5"}
+  - {name: "Metros", what_it_does: "Metro construction", share: "6% of order book (d) 5,346 / 90,099", base: "order book 30 Sep 2026", source: "deck p.20"}
+  - {name: "Power and transmission", what_it_does: "Power transmission works in India; the Rwanda transmission network is listed under overseas", share: "4% of order book (d) 3,876 / 90,099", base: "order book 30 Sep 2026", source: "deck p.20; deck p.10"}
+  - {name: "Highways and roads", what_it_does: "Highway works; new civil subsidiaries Masakani Paradeep Road Vikas and Sabbavaram Sheelanagar Road Development; Chatra Expressways and Shimla Bypass are JVs", share: "3% of order book (d) 3,044 / 90,099", base: "order book 30 Sep 2026", source: "deck p.20; deck p.13"}
+  - {name: "Hydro and irrigation (deck line includes other works)", what_it_does: "Hydro and irrigation works; the deck line 1,799 = concall hydro 1,237 + other 562 (d)", share: "2% of order book (d) 1,799 / 90,099", base: "order book 30 Sep 2026", source: "deck p.20; concall: transcript_Nov_2026.txt p.4"}
+  - {name: "Vande Bharat sleeper manufacturing and O&M via Kinet Railway Solutions", what_it_does: "Manufacturing platform for 120 Vande Bharat sleeper trainsets at Latur with Russia's TMH; first prototype due Q1-Q2 FY28; 35-year maintenance commitment. The deck calls Kinet a Strategic Associate; the call calls it an SPV of RVNL", share: "RVNL share Rs 8,640 Cr of Rs 14,400 Cr programme (d) 60%; share of order book not stated", base: "programme value; RVNL share as stated in deck", source: "deck p.13, p.16, p.17; concall: transcript_Nov_2026.txt p.5"}
+  - {name: "Solar and renewables via Jakson Green JV (RVNL 49% equity)", what_it_does: "250 MW Nur Bukhara solar PV in Uzbekistan delivered through a JV entity; 450 MW Tabarjal in Saudi Arabia planned", share: "not_in_this_document", base: "n/a", source: "deck p.10, p.13"}
+  - {name: "Multi-modal logistics parks (Chennai and Bengaluru SPVs)", what_it_does: "Newly incorporated freight-hub SPVs; RVNL is infusing equity alongside other stakeholders", share: "not_in_this_document", base: "n/a", source: "deck p.13; concall: transcript_Nov_2026.txt p.11"}
+  - {name: "Overseas EPC and subsidiaries (Maldives, Oman, Dubai, Saudi Arabia, Uzbekistan, Rwanda)", what_it_does: "Maldives UTF Harbour (first overseas project); RVNL Infra Middle East (Oman); RVNL Middle East Contracting (Dubai); Rail Vikas Nigam Co (Saudi Arabia, OPC); Rail Vikas Nigam LLC (Uzbekistan); Rwanda transmission. Shortlisted in Serbia and Israel Metro; L1 in Sierra Leone (about Rs 220 Cr grant project). South Africa subsidiary closure approved by the Board on 25 Jul 2026", share: "subsidiaries contributed Rs 56.11 Cr of H1 consolidated revenue (d) 0.6% of 9,022.19", base: "H1 FY27 consolidated", source: "deck p.10, p.13, p.22; concall: transcript_Nov_2026.txt p.5, p.6, p.10"}
+  - {name: "Joint ventures (10 in deck) and their closures", what_it_does: "Kutch Railway Co., Haridaspur Paradip Railway Co., Krishnapatnam Railway Co. (KRCL), Bharuch Dahej Railway Co., Angul Sukinda Railway, Chennai MMLP, Bangalore MMLP, Chatra Expressways, Shimla Bypass Kaithlighat Shakral, JGPL-RVNL EPC. Kyrgyzindustry-RVNL JV closure approved 25 May 2026. H1 JV share of profit Rs 36.59 Cr", share: "profit line only; revenue share not in pack", base: "H1 FY27 consolidated", source: "deck p.13, p.22; concall: transcript_Nov_2026.txt p.11"}
+  - {name: "Defence and strategic logistics (pipeline only)", what_it_does: "Management expects an EOI in FY27 and intends to bid; no order, size or name is given in the pack", share: "none", base: "n/a", source: "concall: transcript_Nov_2026.txt p.13"}
+company_leads_with:
+  - {fact: "Order book fell to Rs 90,099 Cr at 30 Sep 2026 from Rs 93,492 Cr at Q1 FY27: change -Rs 3,393 Cr (d), -3.6%", period: "Q2 FY27", base: "not stated", source: "deck p.5 (Rs 90,099 Cr); deck p.7 (Q1 FY27 Rs 93,492 Cr)"}
+  - {fact: "Consolidated operating cash flow Rs 589.39 Cr in H1 FY27 vs Rs (1,254.83) Cr in H1 FY26: swing +Rs 1,844 Cr (d)", period: "H1 FY27", base: "consolidated", source: "deck p.26"}
+  - {fact: "Consolidated other income Rs 275.98 Cr in H1 FY27 vs Rs 438.57 Cr: -Rs 162.6 Cr, -37.1% (d); Q2 Rs 134.92 Cr vs Rs 141.06 Cr in Q1", period: "H1 FY27 / Q2 FY27", base: "consolidated", source: "deck p.22, p.23"}
+  - {fact: "NMDC contract Rs 6,504 Cr, of which Rs 3,869 Cr received in H1 FY27; about Rs 3,000 Cr of LOAs issued and works starting; a further about Rs 2,500 Cr expected in two months", period: "H1 FY27", base: "contract value", source: "deck p.19; concall: transcript_Nov_2026.txt p.5, p.12, p.13"}
+  - {fact: "Consolidated Q2 FY27 PAT Rs 253.71 Cr, +Rs 94.2 Cr (+59%) QoQ; PBT +46% QoQ; PAT margin 5.40% vs 3.69% in Q1 (d) 253.71 / 4,700.96", period: "Q2 FY27", base: "consolidated", source: "deck p.6, p.23"}
+  - {fact: "Consolidated revenue H1 FY27 Rs 9,022.19 Cr, -0.11% YoY (standalone +1.20%); Q2 Rs 4,700.96 Cr, +8.8% QoQ", period: "H1 FY27 / Q2 FY27", base: "consolidated (standalone in brackets)", source: "deck p.22, p.23"}
+  - {fact: "Vande Bharat sleeper first prototype now guided to Q1 to Q2 FY28 (Mar-Jun 2027), with a 35-year O&M commitment; RVNL share Rs 8,640 Cr of Rs 14,400 Cr", period: "FY28", base: "programme", source: "concall: transcript_Nov_2026.txt p.7; deck p.16, p.17"}
+kpis:
+  - {id: order_book, name_in_document: "Total order book", unit: "Rs Cr", disclosed: yes, where: "deck p.5, p.19, p.20; concall: transcript_Nov_2026.txt p.4", kind: own, latest: {value: 90099, period: "30 Sep 2026", base: "not stated", source: "deck p.5"}}
+  - {id: order_inflow_h1, name_in_document: "Order inflow H1 FY27 (standalone)", unit: "Rs Cr", disclosed: yes, where: "deck p.20; concall: transcript_Nov_2026.txt p.4", kind: own, latest: {value: 7132, period: "H1 FY27", base: "standalone", source: "deck p.20"}}
+  - {id: revenue_consol, name_in_document: "Revenue from operations", unit: "Rs Cr", disclosed: yes, where: "deck p.6, p.22, p.23", kind: own, latest: {value: 4700.96, period: "Q2 FY27", base: "consolidated", source: "deck p.23"}}
+  - {id: ebitda_consol, name_in_document: "EBITDA (PBT + D&A + finance cost - other income, per deck footnote)", unit: "Rs Cr", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 294.41, period: "Q2 FY27", base: "consolidated", source: "deck p.6"}}
+  - {id: pat_consol, name_in_document: "Net profit after tax", unit: "Rs Cr", disclosed: yes, where: "deck p.22, p.23", kind: own, latest: {value: 253.71, period: "Q2 FY27", base: "consolidated", source: "deck p.23"}}
+  - {id: other_income_consol, name_in_document: "Other income", unit: "Rs Cr", disclosed: yes, where: "deck p.22, p.23", kind: own, latest: {value: 275.98, period: "H1 FY27", base: "consolidated", source: "deck p.22"}}
+  - {id: cfo_consol, name_in_document: "Cash flow from operating activity", unit: "Rs Cr", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 589.39, period: "H1 FY27", base: "consolidated", source: "deck p.26"}}
+  - {id: building_works_share, name_in_document: "Building works contribution to revenue from operations", unit: "%", disclosed: yes, where: "concall: transcript_Nov_2026.txt p.5", kind: own, latest: {value: 33.53, period: "H1 FY27", base: "not stated", source: "concall: transcript_Nov_2026.txt p.5"}}
+  - {id: nomination_share, name_in_document: "Nomination vs competitive bidding mix", unit: "%", disclosed: yes, where: "deck p.20; concall: transcript_Nov_2026.txt p.7", kind: own, latest: {value: "41:59", period: "order book (deck) / H1 inflow (call, 41% PMC nomination)", base: "not stated", source: "deck p.20; concall: transcript_Nov_2026.txt p.7"}}
+  - {id: cash_consol, name_in_document: "Cash and cash equivalents (closing)", unit: "Rs Cr", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 691.10, period: "30 Sep 2026", base: "consolidated", source: "deck p.26"}}
+  - {id: net_worth_consol, name_in_document: "Net worth (equity)", unit: "Rs Cr", disclosed: yes, where: "deck p.5, p.25", kind: own, latest: {value: 10101.88, period: "30 Sep 2026", base: "consolidated", source: "deck p.25"}}
+guidance:
+  - {item: "Top-line revenue growth FY27", status: given, value: "about 10% (transcript p.4); 9-10% (transcript p.8); 10-15% (transcript p.8, p.9); revenue target Rs 22,000 Cr to 23,000 Cr (transcript p.12). Perimeter not stated", source: "concall: transcript_Nov_2026.txt p.4, p.8, p.9, p.12"}
+  - {item: "Bottom-line (PAT) growth FY27", status: given, value: "about 8-10%; perimeter not stated", source: "concall: transcript_Nov_2026.txt p.4"}
+  - {item: "Work orders FY27 (in addition to existing order book)", status: given, value: "about Rs 25,000 Cr (transcript p.4); 20,000-25,000 Cr (transcript p.10). H1 received Rs 7,132 Cr (standalone)", source: "concall: transcript_Nov_2026.txt p.4, p.10"}
+  - {item: "Margin (core EBITDA, excluding other income)", status: given, value: "target 6-7% for the year; 'hopeful to achieve'; perimeter: core, excluding other income (management's answer)", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Quarterly weighting", status: given, value: "Q3 and Q4 carry most execution; H1 is about 40% of annual revenue (last year, per call)", source: "concall: transcript_Nov_2026.txt p.8, p.12, p.13"}
+  - {item: "Vande Bharat sleeper first prototype", status: given, value: "Q1 or at latest Q2 FY28, i.e. between Mar and Jun 2027 (deck: June 2027)", source: "concall: transcript_Nov_2026.txt p.7; deck p.17"}
+  - {item: "Rishikesh-Karnaprayag completion", status: given, value: "Dec 2028; value Rs 37,000 Cr", source: "deck p.16"}
+  - {item: "International orders (Serbia, Israel Metro)", status: given, value: "not expected this year; next year (Serbia about Rs 12,000 Cr, Israel Metro RVNL share about Rs 10,000 Cr if won)", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {item: "Capex", status: not_in_this_document, value: null, source: "deck (whole), concall (whole) read; no capex figure found"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole), concall (whole) read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Consolidated net worth Rs 10,101.88 Cr (+5.7% YoY per deck p.5); consolidated total equity FY26 Rs 9,835.36 Cr", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.25; deck p.5"}
+  - {fact: "Consolidated financial liabilities Rs 9,745.55 Cr (non-current 4,156.08 + current 5,589.47) (d); borrowings split not in pack", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.25"}
+  - {fact: "Cash and cash equivalents Rs 691.10 Cr (closing, consolidated)", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.26"}
+  - {fact: "Equity share capital Rs 2,085.02 Cr; face value and share count not in pack", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.25"}
+  - {fact: "Government of India holds 72.84%; CARE AAA (Stable) rating", source: "deck p.5"}
+  - {fact: "Kinet Vande Bharat programme Rs 14,400 Cr; RVNL share Rs 8,640 Cr (d) 60%; 35-year O&M", source: "deck p.16, p.17"}
+  - {fact: "BharatNet Rs 13,236 Cr, 10% complete, 10-year O&M (RVNL's largest non-railway order)", source: "deck p.16"}
+  - {fact: "Subsidiaries contributed Rs 56.11 Cr to H1 consolidated revenue and Rs 6.36 Cr to PAT; JV share of profit Rs 36.59 Cr; dividends from JVs and subsidiaries Rs 21.34 Cr (H1)", period: "H1 FY27", base: consolidated, source: "deck p.22; concall: transcript_Nov_2026.txt p.5"}
+  - {fact: "Deck states no liability on RVNL to serve IRFC debt; debt servicing passes through RVNL books, funded by the Ministry of Railways", source: "deck p.27"}
+  - {fact: "H1 FY27 consolidated PAT Rs 413.23 Cr; return on net worth annualised 8.29% (deck footer marks the ratios page as consolidated)", period: "H1 FY27", base: consolidated, source: "deck p.22, p.27"}
+break_signals:
+  - {signal: "Order book down Rs 3,393 Cr QoQ to Rs 90,099 Cr; H1 standalone inflow Rs 7,132 Cr against about Rs 6,700 Cr needed per quarter to hit the 10% growth target (analyst arithmetic, not company)", source: "deck p.5, p.7, p.20; concall: transcript_Nov_2026.txt p.12"}
+  - {signal: "H1 consolidated revenue flat YoY (-0.11%); management says Q3 and Q4 must carry the year", source: "deck p.22; concall: transcript_Nov_2026.txt p.9, p.12"}
+  - {signal: "Other income down 37% in H1 (consolidated); the margin ask is on core EBITDA", source: "deck p.22; concall: transcript_Nov_2026.txt p.9"}
+  - {signal: "Vande Bharat prototype already slipped once; company now says Mar-Jun 2027. Analyst cites a Dec 2026 date (analyst's figure, not company's)", source: "concall: transcript_Nov_2026.txt p.6, p.7; deck p.17"}
+  - {signal: "Exits: Kyrgyzstan JV closure approved 25 May 2026; South Africa subsidiary closure approved 25 Jul 2026; management says other JVs stay", source: "deck p.13; concall: transcript_Nov_2026.txt p.11"}
+  - {signal: "Dallirajhara-Rowghat line: goods traffic since 17 Jun 2026; passenger approval awaited; 99% physical progress", source: "deck p.16, p.18"}
+  - {signal: "Positive: consolidated EBITDA margin 6.26% in Q2 vs 4.41% in Q1 (d) 294.41 / 4,700.96 vs 190.78 / 4,321.23", source: "deck p.6"}
+web_facts: []
+flags:
+  - {type: guidance_conflict, detail: "FY27 top-line growth: about 10% (concall transcript p.4), 9-10% (p.8) and 10-15% (p.8, p.9); no deck figure."}

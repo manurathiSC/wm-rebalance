@@ -1,0 +1,90 @@
+ticker: TDPOWERSYS
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TDPOWERSYS/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter ended 30 Sep 2026)", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/TDPOWERSYS/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27 (call held 2026-11-13)", doc_date: 2026-11-13}
+business_type: equipment_upcycle
+template_fit: fits
+template_fit_reason: "Manufacturer of rotating electrical machines (turbine, engine, hydro and gas-turbine generators, motors, traction motors) sold on order book with in-house manufacturing. Revenue split by segment is not in the pack, only the order book split, so fit is judged from the business description."
+template_fit_source: "deck p.7, p.26-27, p.29; transcript p.3-4"
+segments:
+  - {name: "Generators for steam and gas turbines (STG)", what_it_does: "generators up to 250 MVA for steam and gas turbines; steel-industry units of 45-60 MW at 11 kV; exports to European OEMs and energy majors (ORC, process)", share: "not_in_this_document (order book split only)", base: "n/a", source: "deck p.7, p.26"}
+  - {name: "Gas engine generators", what_it_does: "generators up to 25 MVA for gas and diesel engines; serial-production orders for data-centre and distributed power, 13.8 kV", share: "not_in_this_document", base: "n/a", source: "deck p.7, p.27"}
+  - {name: "Gas turbine generator segment (major US gas-turbine OEM and a second global OEM)", what_it_does: "volume orders for gas-turbine programmes in the Americas and Central Asia; management says it is tied to one of three large gas-turbine makers", share: "not_in_this_document", base: "n/a", source: "deck p.27; transcript p.16"}
+  - {name: "Hydro generators", what_it_does: "vertical and horizontal hydro generators (up to 45 MVA per deck p.7); largest vertical hydro order from Nepal; main markets Nepal and Vietnam", share: "not_in_this_document", base: "n/a", source: "deck p.7, p.27; transcript p.17"}
+  - {name: "Motors (induction, synchronous, traction)", what_it_does: "induction and synchronous motors (new vertical started 2022); traction motor stators and rotors for Alstom", share: "not_in_this_document", base: "n/a", source: "deck p.5, p.7"}
+  - {name: "Railways (export and domestic e-locomotive)", what_it_does: "traction-related products for railways", share: "7.3% of order book (d) 1.4% exports + 5.9% domestic railways, Rs 318 mn + Rs 1,378 mn", base: "order book 30 Sep 2026", source: "deck p.29; transcript p.3"}
+  - {name: "Spares and aftermarket", what_it_does: "spares and aftermarket", share: "0.7% of order book (Rs 161 mn)", base: "order book 30 Sep 2026", source: "deck p.29"}
+  - {name: "Turkey business (Istanbul factory)", what_it_does: "local production in Turkey, serving European orders", share: "1.9% of order book (Rs 449 mn)", base: "order book 30 Sep 2026", source: "deck p.24, p.29"}
+  - {name: "Siemens Energy 2-pole generator build-to-print project (4th plant)", what_it_does: "manufacture and supply of large 2-pole generators (125-325 MW range per analyst question) under Siemens Energy orders; new plant, groundbreaking (Bhoomi Puja) 19 Nov 2026, location not stated in pack; ready target CY Q1 2028 (outer limit), ramp FY28-29, 70-80% utilisation by FY30 (management)", share: "not_in_this_document (orders booked, not quantified)", base: "n/a", source: "transcript p.5, p.8-9; deck p.5 (2012 Siemens licence up to 250 MVA)"}
+  - {name: "Own-design 100 MW 2-pole generators", what_it_does: "investment in own design and capacity for 2-pole generators of about 100 MW; management sees big growth here", share: "not_in_this_document", base: "n/a", source: "transcript p.9"}
+company_leads_with:
+  - {fact: "Q2 FY27 total income Rs 8,414 mn (Rs 841 cr), +85% YoY; EBITDA Rs 1,737 mn, margin 20.6%, +102% YoY; PAT Rs 1,237 mn, +106%", period: "Q2 FY27", base: "consolidated", source: "deck p.28, p.30"}
+  - {fact: "H1 FY27 total income Rs 14,815 mn, +79% YoY; EBITDA margin 19.9%; H1 consolidated order inflow Rs 15,585 mn, +70% YoY, 90% from exports", period: "H1 FY27", base: consolidated, source: "deck p.26, p.28, p.30"}
+  - {fact: "FY27 final revenue guidance upgraded to Rs 2,900-3,000 cr (Rs 29,000-30,000 mn); H1 total income is 51% of the low end (d 14,815 / 29,000)", period: "FY27", base: "not stated in document", source: "deck p.38; transcript p.4"}
+  - {fact: "Order inflow Q2 FY27 Rs 8,244 mn, +57% YoY (deck p.26 text reads 8,224); order book Rs 23,187 mn at 30 Sep 2026, of which exports 74.2%", period: "Q2 FY27 / 30 Sep 2026", base: "not stated in document", source: "deck p.26, p.28, p.29"}
+  - {fact: "Management gives initial FY28 revenue guidance Rs 3,400-3,500 cr, with 'a very high likelihood of upward revision'", period: "FY28", base: "not stated in document", source: "transcript p.4-5"}
+  - {fact: "Management gives near-term EBITDA margin range of about 19% to 20%; a small dip is expected when the Siemens plant starts costs, then upside above 20% after 50-60% utilisation", period: "next few quarters", base: "consolidated", source: "transcript p.13"}
+  - {fact: "Siemens Energy 2-pole build-to-print plant: Bhoomi Puja 19 Nov 2026; most major equipment ordered; target CY Q1 2028, outer limit June 2028", period: "CY 2026-28", base: "n/a", source: "transcript p.5, p.9"}
+  - {fact: "Installed base 8,772 units across 114 countries (new country: Mongolia), as on 30 Sep 2026", period: "30 Sep 2026", base: "n/a", source: "deck p.24"}
+kpis:
+  - {id: total_income, name_in_document: "Total Revenue / Total Income", unit: "Rs mn", disclosed: yes, where: "deck p.28, p.30, p.34; transcript p.3", kind: own, latest: {value: 14815.21, period: "H1 FY27 (Q2 FY27: 8,414.18)", base: consolidated, source: "deck p.30"}}
+  - {id: revenue_from_operations, name_in_document: "Revenue from Operations", unit: "Rs mn", disclosed: yes, where: "deck p.30", kind: own, latest: {value: 8413.19, period: "Q2 FY27", base: consolidated, source: "deck p.30"}}
+  - {id: gross_profit_margin, name_in_document: "Gross Profit Margin (%)", unit: "%", disclosed: yes, where: "deck p.30, p.34", kind: own, latest: {value: 33.5, period: "Q2 FY27 (H1: 34.0)", base: consolidated, source: "deck p.30"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs mn", disclosed: yes, where: "deck p.28, p.30, p.34", kind: own, latest: {value: 1736.85, period: "Q2 FY27 (H1: 2,953.68)", base: consolidated, source: "deck p.30"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA Margin (%)", unit: "%", disclosed: yes, where: "deck p.30, p.33, p.34", kind: own, latest: {value: 20.64, period: "Q2 FY27 (H1: 19.94)", base: consolidated, source: "deck p.30"}}
+  - {id: pat, name_in_document: "Profit After Tax (P&L)", unit: "Rs mn", disclosed: yes, where: "deck p.30, p.34; transcript p.3 (standalone and consolidated)", kind: own, latest: {value: 1237.47, period: "Q2 FY27 (H1: 2,100.40)", base: consolidated, source: "deck p.30"}}
+  - {id: pat_margin, name_in_document: "PAT Margin (%)", unit: "%", disclosed: yes, where: "deck p.30, p.34", kind: own, latest: {value: 14.7, period: "Q2 FY27 (H1: 14.2)", base: consolidated, source: "deck p.30"}}
+  - {id: order_inflow, name_in_document: "Order Inflow", unit: "Rs mn", disclosed: yes, where: "deck p.26, p.28; transcript p.3", kind: own, latest: {value: 8244, period: "Q2 FY27 (H1: 15,585)", base: "not stated in document", source: "deck p.28 (deck p.26 text reads 8,224)"}}
+  - {id: export_share_order_inflow, name_in_document: "Order inflow from exports (incl. deemed exports)", unit: "%", disclosed: yes, where: "deck p.26; transcript p.3", kind: own, latest: {value: 90, period: "H1 FY27 (Q2: 88)", base: "not stated in document", source: "deck p.26"}}
+  - {id: order_book, name_in_document: "Order Book on 30th September 2026", unit: "Rs mn", disclosed: yes, where: "deck p.26, p.29; transcript p.5", kind: own, latest: {value: 23187, period: "30 Sep 2026", base: "not stated in document", source: "deck p.29"}}
+  - {id: pending_order_book, name_in_document: "Pending order (management: about INR 2,300 cr)", unit: "Rs cr", disclosed: yes, where: "transcript p.5", kind: own, latest: {value: 2300, period: "Nov 2026 (call)", base: "n/a", source: "transcript p.5"}}
+  - {id: trade_receivables, name_in_document: "Trade receivables", unit: "Rs mn", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 9529.25, period: "30 Sep 2026 (31 Mar 2026: 7,420.88)", base: consolidated, source: "deck p.31"}}
+  - {id: inventories, name_in_document: "Inventories", unit: "Rs mn", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 5993.31, period: "30 Sep 2026 (31 Mar 2026: 5,030.59)", base: consolidated, source: "deck p.31"}}
+  - {id: cash_and_bank, name_in_document: "Cash and cash equivalents + bank balances other than cash (d)", unit: "Rs mn", disclosed: yes, where: "deck p.31; transcript p.3", kind: own, latest: {value: 4185.21, period: "30 Sep 2026", base: consolidated, source: "deck p.31 (d) 2,888.85 + 1,296.36"}}
+  - {id: borrowings, name_in_document: "Borrowings (current)", unit: "Rs mn", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 0, period: "30 Sep 2026 (31 Mar 2026: 180.96)", base: consolidated, source: "deck p.31"}}
+  - {id: total_equity, name_in_document: "Total Equity", unit: "Rs mn", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 13396.04, period: "30 Sep 2026", base: consolidated, source: "deck p.31"}}
+  - {id: average_generator_size, name_in_document: "Average megawatt per unit (management answer)", unit: "MW", disclosed: yes, where: "transcript p.14", kind: own, latest: {value: 92, period: "Q2 FY27 (as stated on call)", base: "not stated in document", source: "transcript p.14"}}
+  - {id: installed_units, name_in_document: "Summary of Installations", unit: "units", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 8772, period: "30 Sep 2026", base: "installed base", source: "deck p.24"}}
+  - {id: fy26_total_income, name_in_document: "Total Income (FY26)", unit: "Rs mn", disclosed: yes, where: "deck p.33, p.34", kind: own, latest: {value: 18694.59, period: "FY26", base: consolidated, source: "deck p.34"}}
+  - {id: fy26_ebitda_margin, name_in_document: "EBITDA Margin (%) (FY26)", unit: "%", disclosed: yes, where: "deck p.33, p.34", kind: own, latest: {value: 18.3, period: "FY26", base: consolidated, source: "deck p.34"}}
+  - {id: fy26_pat, name_in_document: "Profit After Tax (FY26)", unit: "Rs mn", disclosed: yes, where: "deck p.34", kind: own, latest: {value: 2387.76, period: "FY26", base: consolidated, source: "deck p.34"}}
+guidance:
+  - {item: "FY27 revenue", status: given, value: "Rs 2,900-3,000 cr final (Rs 29,000-30,000 mn); H2 about Rs 725-750 cr per quarter (Rs 7,250-7,500 mn)", source: "deck p.38; transcript p.4; transcript p.17 (H2 about Rs 1,500 cr)"}
+  - {item: "FY28 revenue", status: given, value: "initial guidance Rs 3,400-3,500 cr (about Rs 3,435 cr quoted later); upward revision very likely", source: "transcript p.4, p.5"}
+  - {item: "EBITDA margin", status: given, value: "about 19% to 20% near term; small dip when new plant starts, upside above 20% after 50-60% utilisation", source: "transcript p.13"}
+  - {item: "Long-term growth", status: given, value: "conservatively 20% to 25% a year (management; no timeline for USD 1 bn top line)", source: "transcript p.6, p.10"}
+  - {item: "Siemens plant timing", status: given, value: "CY Q1 2028 target; June 2028 outer limit; 70-80% utilisation by FY30", source: "transcript p.9"}
+  - {item: "Pricing", status: none_stated_by_company, value: "stable; raw-material price variation clauses pass through costs; no price-hike figure", source: "transcript p.6, p.7, p.13, p.15"}
+  - {item: "Multi-year long-term guidance", status: none_stated_by_company, value: "management declined yearly or medium-term guidance beyond stated numbers", source: "transcript p.13"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Maker of rotating electrical machines sold on an order book, so P/E on the 5-year average EPS read with order cover; EV/EBITDA and the LTM vs average EPS gap show how far earnings sit above the cycle."
+  follows: "infra/heavy_electrical note section 4"
+  needs_input: ["order_book_cover: order book in valuation_inputs (deck p.29), metric not computed by code", "pe_on_5y_avg_eps: confirm FY22-FY26 EPS in the DB freeze are adjusted for the 1:2 split (note section 6)", "revenue split by segment not in the pack (order book split only)", "share count after the preferential issue not in the pack"]
+valuation_inputs:
+  - {fact: "H1 FY27 PAT Rs 2,100.40 mn (P&L); FY26 PAT Rs 2,387.76 mn; FY26 total income Rs 18,694.59 mn", base: consolidated, source: "deck p.30, p.34"}
+  - {fact: "Cash and bank Rs 4,185.21 mn (d) at 30 Sep 2026; includes customer advances and preferential share issue money (amount not given in pack)", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31; transcript p.3"}
+  - {fact: "Borrowings nil at 30 Sep 2026 (Rs 180.96 mn at 31 Mar 2026); total equity Rs 13,396.04 mn", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31"}
+  - {fact: "Share capital Rs 313.71 mn (30 Sep 2026); face value and share count not in pack; preferential issue size not in pack", share_count: "not in this pack", source: "deck p.31"}
+  - {fact: "Siemens 2-pole plant (4th plant): capex amount not in pack; management says most major equipment ordered and construction has started; expansion sized for FY28-FY29 ramp", base: "n/a", source: "transcript p.5, p.9"}
+  - {fact: "Order book Rs 23,187 mn at 30 Sep 2026 (Rs 2,319 cr); guidance FY27 Rs 29,000-30,000 mn", base: "not stated in document", source: "deck p.29; transcript p.4-5"}
+  - {fact: "Working capital at 30 Sep 2026: trade receivables Rs 9,529.25 mn (Mar-26: 7,420.88), inventories Rs 5,993.31 mn (Mar-26: 5,030.59), other current liabilities Rs 4,302.68 mn (Mar-26: 1,902.74)", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31"}
+  - {fact: "Market cap, share count (diluted), broker target price and net-cash definition: NOT in this pack", source: "pack has no broker report or share data"}
+break_signals:
+  - {signal: "Trade receivables up 28% since 31 Mar 2026 (Rs 9,529 mn vs Rs 7,421 mn); inventories up 19% (Rs 5,993 mn vs Rs 5,031 mn)", source: "deck p.31"}
+  - {signal: "Q2 total income Rs 8,414 mn vs management H2 guidance of Rs 7,250-7,500 mn per quarter; management says Q2 had more scheduled deliveries", source: "deck p.28; transcript p.4, p.17"}
+  - {signal: "Customer concentration: management says it is tied to one of three large gas-turbine OEMs (GE, Siemens, Mitsubishi) and its relationship excludes the others; primarily legacy models of OEMs", source: "transcript p.12, p.16"}
+  - {signal: "Analyst raised SoftBank cancelling gas-turbine reservations with GE Vernova; management says it does not change the underlying market and that the OEM relationship is unchanged", source: "transcript p.15-16"}
+  - {signal: "Data-centre exposure: management says data centres are not the only demand source and sees visibility to around 2030; waiting period for generators has not come down", source: "transcript p.4, p.8"}
+  - {signal: "Capacity: management says existing lines (below 50-60 MW) are being pushed harder but new capacity will be needed around 2029 if customer forecasts hold; average unit size 92 MW", source: "transcript p.9, p.14"}
+  - {signal: "Pricing stable; margin protection depends on raw-material price-variation clauses with almost all OEM customers", source: "transcript p.6-7, p.13"}
+web_facts: []
+flags: []

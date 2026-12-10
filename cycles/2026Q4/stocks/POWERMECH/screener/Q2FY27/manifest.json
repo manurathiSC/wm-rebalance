@@ -1,0 +1,16 @@
+{
+  "ticker": "POWERMECH",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/POWERMECH/consolidated/",
+  "entry": {
+    "period": "Dec 2026",
+    "period_dt": "2026-12-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c62e10c7-97ba-4260-b98b-933e9be57c74.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23417829/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a67854a2-0f1c-46a4-aee4-6db8bae6c1a4.pdf",
+    "rec": "https://drive.google.com/file/d/1-bAeGR_7bEfw980MjU3-pjEQGZwvEtvW/view?usp=drive_link"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

@@ -1,0 +1,1511 @@
+# KPI EXTRACTION FORM: NHPC
+ticker: NHPC
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/NHPC.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/NHPC/broker/Q2FY27/Main_NHPC_Q2FY27_1d18f36a293dd6c3139aba59.json (broker) pages 1-7 (7 page markers)
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/OverallSummary_NHPC_Q2FY27_6af7d81a513529a3b5894986.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Pos_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Neg_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | revenue_consolidated | Revenue from operations | Rs cr | own | concall Pos file (not in broker) | Q2 FY27 | consolidated
+K02 | pat_consolidated | PAT | Rs cr | own | concall Pos file | Q2 FY27 | consolidated
+K03 | revenue_standalone | Net Sales | INR mn | own | broker p.2 | Q2 FY27 | standalone
+K04 | ebitda_standalone | EBITDA | INR mn | own | broker p.2 | Q2 FY27 | standalone
+K05 | adj_pat_standalone | Adjusted PAT | INR mn | own | broker p.2 | Q2 FY27 | standalone
+K06 | paf | PAF (%) | % | own | broker p.2; concall Pos file | Q2 FY27 | plant-level (company)
+K07 | generation | Generation | MU | own | concall Pos file | Q2 FY27 | consolidated
+K08 | incentive_income | Total incentives | Rs cr | own | concall Neg file | Q2 FY27 | not stated
+K09 | other_income_standalone | Other Income | INR mn | own | broker p.2 | Q2 FY27 | standalone
+K10 | finance_cost_standalone | Finance Cost | INR mn | own | broker p.2 | Q2 FY27 | standalone
+K11 | receivables_reported | Reported receivables | Rs cr | own | concall Neg file | 30-Sep-26 | not stated
+K12 | capex_spent_h1 | Capex spent (FY27 target Rs 14,300 cr) | Rs cr | own | concall Plan file; broker p.1 | H1 FY27 (to Nov-26) | not stated
+K13 | borrowings | Borrowings | INR mn | own | broker p.5 | 31-Mar-26 (FY26A) | standalone
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | capacity_gw | Capacity commissioned and pipeline | as printed | PPT, concall | Q2 FY27 | infra/power_generation: GW operational; additions in the quarter vs the FY target; under construction
+S02 | plant_availability_plf | Plant availability / PLF | as printed | PPT | Q2 FY27 | infra/power_generation: PAF and PLF for thermal; above or below normative availability
+S03 | regulated_equity | Regulated equity / RoE base | as printed | PPT, annual report | Q2 FY27 | infra/power_generation: growth in regulated equity (for regulated utilities)
+S04 | fuel_cost_passthrough | Fuel and cost pass-through | as printed | concall | Q2 FY27 | infra/power_generation: under-recoveries, fuel cost trend, merchant realisation
+S05 | receivable_days | Receivables | as printed | PPT, concall | Q2 FY27 | infra/power_generation: discom dues and days; LPS scheme status | same as profile kpi receivables_reported? (fill from it if it is the same item)
+S06 | pat | Profit (low weight) | as printed | quarterly_pnl | Q2 FY27 | infra/power_generation: adjusted PAT YoY
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_capex | FY27 capex | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (FY27 capex bullet); broker p.1 | as stated by the company
+G02 | guidance_capex_from_fy28_onward_and_10_year_plan | Capex from FY28 onward and 10-year plan | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (capex bullets); concall: Pos_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (funding bullet) | as stated by the company
+G03 | guidance_capacity_additions | Capacity additions | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (commissioning bullet); broker p.1 | as stated by the company
+G04 | guidance_fy28_pat | FY28 PAT | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (funding bullet) | as stated by the company
+G05 | guidance_ebitda | EBITDA | given | concall: Pos_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (medium-term bullet); concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (EBITDA bullets) | as stated by the company
+G06 | guidance_subansiri_lower_earnings | Subansiri Lower earnings | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (Subansiri bullets) | as stated by the company
+G07 | guidance_parbati_ii | Parbati-II | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (Parbati-II bullets); see flags on tariff | as stated by the company
+G08 | guidance_teesta_v_h2_fy27_profit | Teesta-V H2 FY27 profit | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (Teesta-V bullet) | as stated by the company
+G09 | guidance_project_commissioning_dates | Project commissioning dates | given | concall: Pos_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (projects bullet); concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (projects and CPSU bullets) | as stated by the company
+G10 | guidance_funding_and_dividends | Funding and dividends | given | concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (funding bullets) | as stated by the company
+G11 | guidance_debt | Debt | not_in_this_document | broker p.5 (FY26A only); concall Pos file (no debt figure) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: NHPC
+ticker: NHPC
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/NHPC/broker/Q2FY27/Main_NHPC_Q2FY27_1d18f36a293dd6c3139aba59.json | broker | Q2FY27 | 2026-11-10; broker ICICI Securities
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/OverallSummary_NHPC_Q2FY27_6af7d81a513529a3b5894986.txt | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Pos_NHPC_Q2FY27_6af7d81a513529a3b5894986.json | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Neg_NHPC_Q2FY27_6af7d81a513529a3b5894986.json | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json | concall_summary | Q2FY27 | 2026-11-13
+NOTE: no deck for Q2FY27; the latest broker report is used instead (ICICI Securities, processed_at 2026-11-11T12:43:25.013180+00:00)
+
+===== FILE: cycles/2026Q4/stocks/NHPC/broker/Q2FY27/Main_NHPC_Q2FY27_1d18f36a293dd6c3139aba59.json (broker) =====
+broker_name: ICICI Securities
+report_date: 2026-11-10
+analysts: Mohit Kumar, Mahesh Patil, Abhinav Nalawade, Shubham Borade
+rating: Reduce; target_price: 72 INR; previous_target_price: ; current_market_price: 80
+investment_hypothesis (machine-written): NHPC's Q2FY27 operational recovery is driven by higher plant availability and the resumption/commissioning of major hydro units (notably Subansiri, Teesta-V and Parbati II), which lifted consolidated generation and improved earnings. The company is guiding for 3.7GW of capacity additions through FY28 (2.5GW hydro and balance through RE) and has planned capex of INR 143bn/INR 150bn for FY27E/FY28E, underpinning medium-term volume growth. Recognition of revenue at Subansiri and Parbati II at 80% of cost and an improving PAF support near-term EBITDA and PAT recovery, but the valuation is set conservatively via an SoTP-based target price of INR 72. The report’s stance (Maintain REDUCE) reflects that the call is predicated on execution of the announced commissioning and tariff outcomes rather than on a structural re-rating that has already occurred.
+risk_factors (machine-written):
+- Delay in execution of hydro and RE projects
+- Better-than-expected incentive income (upside to estimates and valuation mechanics)
+- Long gestation periods and environmental clearances risk
+- Flooding and project damage risk impacting generation and availability
+catalysts (machine-written):
+- Full commissioning and commercial operation of Subansiri units
+- Resumption/operation of Teesta-V and Parbati II improving availability
+- Guided capacity additions of 3.7GW through FY28 (2.5GW hydro)
+- Final tariff order for Subansiri and Parbati II (revenue recognition at 80% of cost)
+- Signed MoUs to develop pumped hydro storage (6GW Maharashtra, 5GW Andhra Pradesh, 3GW Madhya Pradesh, 3.5GW Rajasthan and ~1GW in Gujarat and Odisha)
+
+--- page 1 ---
+Please refer to important disclosures at the end of this report 
+ 
+ 
+REDUCE (Maintain)  
+CMP: INR 80 Target Price: INR 72    -10% 
+ICICI Securities Limited is the author and distributor of this report
+ 
+10 November 2026 
+India | Equity Research | Results Update
+NHPC 
+Utilities 
+Improved performance aided by Subansiri and Teesta V  
+NHPC reported a strong Q2FY27 print, with consolidated plant availability of 92.24% (vs. 78.58% YoY), which led to 
+healthy consolidated generation of ~14BU (vs. 11.9BU YoY), driven by 1) the resumption of the Teesta-V project, 2) 
+capacity addition at Subansiri, and 3) improved performance of Parbati II. Consequently, standalone revenues grew 
+55% YoY to ~INR 44bn, with an EBITDA of ~INR 29bn (+78% YoY), which led to adj. PAT of INR 15.3bn, despite a one-
+off of INR 2.3bn. NHPC has guided for 3.7GW capacity addition through FY28 (2.5GW hydro and balance through RE), 
+with capex of INR 143bn/INR 150bn planned for FY27E/FY28E. Revenue at Subansiri and Parbati II is being recognised 
+at 80% of the cost, with a final tariff order expected soon. Maintain REDUCE with a SoTP-based TP of INR 72. 
+Operating parameters improve, aided by new capacity… 
+NHPC’s PAF availability was healthy during the quarter at 92.24% vs. 78.58% 
+YoY, as consolidated generation grew 17% YoY to ~14BU, anchored by 1) 
+commissioning of a unit at lower Subansiri, 2) improved performance at 
+Parbati II, and 3) resumption of operations at Teesta-V. Excluding Parbati II 
+and Subansiri, generation grew 17% YoY to 9.3BU. However, generation at 
+NHDC shrunk 59% YoY to 1.4BU.  
+An excellent print 
+Standalone PBT came in at INR 19.7bn vs. INR 12bn in the year-ago quarter 
+and INR 14bn in the preceding quarter, despite revenue from Subansiri and 
+Parbati being booked at 80% of the capex. On a consolidated level, PBT grew 
+25% YoY to INR 22bn.  Consequently, PAT came in at INR 15.5bn.  
+Plans to commission 3.7GW over the medium term 
+NHPC has commissioned 1.25GW at Subansiri, with the balance 750MW 
+expected to be commissioned by Jun’27. Overall, it has guided for capacity 
+additions of 3.7GW through FY28, comprising 2.5GW of hydro capacity and 
+the balance in RE. It has incurred capex of INR 65bn in YTD FY27 and has 
+guided for capex of INR 143bn/150bn for FY27/FY28. We believe, this series 
+of capacity additions could drive earnings growth over the next 2–3 years.  
+Maintain REDUCE; TP unchanged at INR 72 
+We maintain REDUCE with an unchanged TP of INR 72. 
+Financial Summary 
+Y/E Mar-31 (INR mn)    
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Net Revenue 
+83,111 
+1,05,081 
+1,48,384 
+1,61,678 
+EBITDA 
+42,596 
+53,288 
+91,444 
+1,00,642 
+EBITDA Margin (%) 
+51.3 
+50.7 
+61.6 
+62.2 
+Net Profit 
+28,771 
+27,179 
+43,002 
+62,189 
+EPS (INR) 
+2.9 
+2.7 
+4.3 
+6.2 
+EPS % Chg YoY 
+(10.6) 
+(18.0) 
+58.2 
+44.6 
+P/E (x) 
+24.4 
+29.7 
+18.8 
+13.0 
+EV/EBITDA (x) 
+25.8 
+22.0 
+11.8 
+10.8 
+RoCE (%) 
+5.1 
+4.9 
+6.0 
+7.0 
+RoE (%) 
+8.8 
+6.9 
+10.3 
+13.5 
+Mohit Kumar 
+kumar.mohit@icicisecurities.com 
++91 22 6807 7419 
+ 
+Mahesh Patil 
+mahesh.patil@icicisecurities.com 
+ 
+Abhinav Nalawade 
+abhinav.nalawade@icicisecurities.com 
+ 
+ 
+Shubham Borade 
+shubham.borade@icicisecurities.com 
+ 
+ 
+ 
+Market Data 
+Market Cap (INR) 
+808bn 
+Market Cap (USD) 
+86mn 
+Bloomberg Code 
+NHPC IN 
+Reuters Code 
+NHPC.BO 
+52-week Range (INR) 
+87 /69 
+Free Float (%) 
+37.0 
+ADTV-3M (mn) (USD) 
+9.3 
+ 
+ 
+Price Performance (%) 
+3m 
+6m 12m 
+Absolute 
+4.5 
+(0.5) 
+(1.3) 
+Relative to Sensex 
+1.2 
+(5.4) 
+1.2 
+ 
+Earnings Revisions (%) 
+FY27E 
+FY28E 
+Revenue 
+4 
+3 
+EBITDA 
+4 
+2 
+EPS 
+(20) 
+0 
+ 
+ 
+ 
+ESG Score 
+2024 
+2025 
+Change 
+ESG score 
+62.1 
+65.1 
+3.0 
+Environment 
+45.3 
+45.6 
+0.3 
+Social 
+71.1 
+78.0 
+6.9 
+Governance 
+71.6 
+74.6 
+3.0 
+Note - Score ranges from 0 - 100 with a higher 
+score indicating higher ESG disclosures. 
+Source: SES ESG, I-sec research 
+ 
+ 
+ 
+ 
+Previous Reports 
+19-05-2026: Q4FY26 results review 
+08-02-2026: Q3FY26 results review
+
+--- page 2 ---
+NHPC | Results Update | 10 November 2026 
+India | Institutional Equity Research 
+2
+ Standalone quarterly financials 
+INR mn  
+Q2FY26 
+Q3FY26 
+Q4FY26 
+Q1FY27 
+Q2FY27 
+ YoY (%)  
+ QoQ (%)  
+ Net Sales  
+      28,493  
+      22,335  
+      22,909  
+      37,812  
+      44,066  
+55% 
+17% 
+ EBITDA  
+      16,356  
+      11,050  
+        7,856  
+      24,100  
+      29,056  
+78% 
+21% 
+ Margin (%)  
+          57.4  
+          49.5  
+          34.3  
+          63.7  
+          65.9  
+853bps 
+220bps 
+ Depreciation  
+        4,198  
+        4,349  
+        6,207  
+        5,781  
+        5,881  
+40% 
+2% 
+ Finance Cost  
+        2,693  
+        3,021  
+        5,852  
+        6,020  
+        5,523  
+105% 
+-8% 
+ Other Income  
+        2,623  
+        4,291  
+        3,749  
+        2,053  
+        2,037  
+-22% 
+-1% 
+ PBT  
+      12,088  
+        7,971  
+          (454) 
+      14,351  
+      19,690  
+63% 
+37% 
+ Tax  
+        2,833  
+        5,042  
+       (4,730) 
+        3,217  
+        4,435  
+57% 
+38% 
+ Tax rate (%) 
+          23.4  
+          63.3  
+     1,043.0  
+          22.4  
+ NA  
+NA 
+NA 
+ Reported PAT  
+        9,255  
+        2,929  
+      13,276  
+      11,134  
+      15,255  
+65% 
+37% 
+ Adjusted PAT  
+        9,255  
+        2,929  
+        4,276  
+      11,134  
+      15,255  
+65% 
+37% 
+ Margin (%)  
+          32.5  
+          13.1  
+          18.7  
+          29.4  
+          34.6  
+214bps 
+517bps 
+ EPS  
+            0.9  
+            0.3  
+            0.4  
+            1.1  
+            1.5  
+65% 
+37% 
+PAF (%) 
+78.6% 
+75.6% 
+62.5% 
+80.8% 
+92.2% 
+17% 
+14% 
+Generation (MU) 
+        8,369  
+        3,471  
+        2,516  
+        8,623  
+      12,318  
+47% 
+43% 
+Source: I-Sec research, Company data 
+ 
+ 
+ NHPC asset summary 
+NHPC Standalone Projects 
+NHPC Project 
+Installed 
+Capacity (MW) 
+Design Energy 
+(MTU) 
+Year of 
+commission 
+Capital cost 
+Tariff 
+Type of project 
+Hydro operational projects 
+ 
+ 
+ 
+ 
+ 
+ 
+Baira Siul, (3x60) 
+180 
+709 
+1981 
+3,084 
+2.65 
+Run of River with small pondage 
+Loktak (3x35) 
+105 
+448 
+1983 
+1,837 
+3.89 
+Storage 
+Salal (6x115) 
+690 
+3,082 
+1987 
+1,061 
+2.64 
+Run of River 
+Tanakpur (3x40) 
+94 
+452 
+1992 
+4,319 
+5.35 
+Run of River 
+Charmera-I (3x180) 
+540 
+1,665 
+1994 
+21,094 
+2.28 
+Storage 
+Uri-I (4x120) 
+480 
+2,587 
+1997 
+34,655 
+2.36 
+Run of River 
+Rangit (3x20) 
+60 
+339 
+2000 
+5,170 
+4.03 
+Run of River with small pondage 
+Charmera-II (3x100) 
+300 
+1,500 
+2004 
+20,251 
+2.41 
+Run of River with small pondage 
+Dhauliganga-I (4x70) 
+280 
+1,135 
+2005 
+17,666 
+2.7 
+Run of River with small pondage 
+Dulhasti (3x130) 
+390 
+1,907 
+2007 
+52,330 
+5.11 
+Run of River with small pondage 
+Teesta V (3x170) 
+510 
+2,573 
+2008 
+27,985 
+1.97 
+Run of River with small pondage 
+Sewa-II (3x40) 
+120 
+534 
+2010 
+11,547 
+4.6 
+Run of River with small pondage 
+Charmera-III (3x77) 
+231 
+1,108 
+2012 
+20,923 
+4.18 
+Run of River with small pondage 
+Chutak (4x11) 
+44 
+213 
+2013 
+9,453 
+9.91 
+Run of River 
+TLDP-III (4x33) 
+132 
+594 
+2013 
+19,427 
+5.59 
+Run of River with small pondage 
+Nirmoo Bazgo (3x15) 
+45 
+239 
+2013 
+10,712 
+10.61 
+Run of River with small pondage 
+Uri-II (4x60) 
+240 
+1,124 
+2014 
+23,797 
+5.27 
+Run of River 
+Parbati-III (4x130) 
+520 
+1,963 
+2014 
+27,044 
+2.72 
+Run of River with small pondage 
+TLDP-IV (4x40) 
+160 
+718 
+2016 
+17,406 
+4.35 
+Run of River with small pondage 
+Kishanganga (3x110) 
+330 
+1,713 
+2018 
+57,863 
+4.94 
+Run of River with small pondage 
+Parbati II 
+800 
+3,125 
+2025 
+1,38,751 
+6.88 
+Run of river with pondage 
+Subansiri 
+1,250 
+ 
+ 
+ 
+ 
+Run of river with pondage 
+ 
+7,501 
+27,726 
+ 
+5,26,376 
+4.01 
+ 
+Renewable Energy 
+ 
+ 
+ 
+ 
+ 
+ 
+Wind Power 
+50 
+94 
+2016 
+3,304 
+3.67 
+ 
+Solar Power 
+50 
+106 
+2018 
+2,906 
+4.41 
+ 
+Solar Power 
+300 
+749 
+2025 
+17170 
+2.45 
+ 
+ 
+400 
+949 
+ 
+6,210 
+4.14 
+ 
+Source: I-Sec research, Company data
+
+--- page 3 ---
+NHPC | Results Update | 10 November 2026 
+India | Institutional Equity Research 
+3
+ NHPC operational projects under subsidiaries 
+NHPC Project 
+Installed Capacity 
+(MW) 
+Design Energy 
+(MTU) 
+Yr of 
+commission 
+Capital cost 
+Tariff 
+Type of 
+project 
+Hydro projects 
+ 
+ 
+ 
+ 
+ 
+ 
+Indrasagar, (8x125) 
+1,000 
+1,423 
+2005 
+53,264 
+3.8 
+Storage 
+Omkareshwar, (8x65) 
+520 
+736 
+2007 
+31,381 
+4.62 
+Storage 
+Total Hydro 
+1,520 
+2,160 
+ 
+84,645 
+4.08 
+ 
+RE 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalpi - BSUL 
+65 
+148 
+FY24 
+3095 
+2.68 
+ 
+Ground mounted solar - NHDC 
+8 
+15 
+FY24 
+465 
+3.22 
+ 
+Omkareshwar floating solar park -NHDC 
+88 
+205 
+FY25 
+5795 
+3.22 
+ 
+Central University of Rajasthan, Ajmer 
+0.7 
+2 
+FY25 
+44 
+4.45 
+ 
+Total RE 
+161.7 
+370 
+ 
+9399 
+3.0 
+ 
+Source: I-Sec research, Company data 
+ 
+ NHPC standalone hydro projects under construction 
+NHPC Project  
+Design Energy 
+(MU) 
+Anticipated Capital 
+cost (INR mn) 
+Provisional 
+expenditure (INR mn) 
+Type of project 
+Subansiri Lower (8X250) 
+7,422 
+3,00,719 
+2,69,359 
+Run of River with small pondage 
+Dibang (12X240) 
+11,223 
+3,18,764 
+55,036 
+Hydropower cum flood moderation 
+Teesta-VI (4X125) 
+2,400 
+91,668 
+52,310 
+Run of River 
+Uri-I (Stage-II) (2X120) 
+933 
+27,089 
+228 
+Run of River 
+Dulhasti (Stage-II) (2X130)       
+1,093 
+29,939 
+888 
+Run of River 
+Total 
+23,071 
+7,68,179 
+3,77,821 
+ 
+Source: I-Sec research, Company data 
+ 
+ 
+ NHPC hydro projects under construction - Subsidiaries 
+NHPC Project  
+Design Energy 
+(MU) 
+Anticipated Capital 
+cost (INR mn) 
+Provisional 
+expenditure (INR mn) 
+Type of project 
+Pakal Dul (4X250) 
+3,230 
+1,27,800 
+91,413 
+Run of River 
+Kiru (4X156) 
+2,272 
+54,090 
+36,365 
+Run of River 
+Kwar (4x135) 
+1,975 
+45,261 
+17,078 
+Run of River 
+Rangit-IV (3X40) 
+508 
+18,886 
+17,921 
+Run of River with small pondage 
+Ratle (4X205+30) 
+3,137 
+52,819 
+15,375 
+Run of River 
+Total 
+11,122 
+2,98,856 
+1,78,152 
+  
+Source: I-Sec research, Company data
+
+--- page 4 ---
+NHPC | Results Update | 10 November 2026 
+India | Institutional Equity Research 
+4
+Outlook and valuation  
+NHPC is India’s largest hydro power generator with a healthy portfolio of 7.2GW 
+across 28 sites and a strong operating track record. It is likely to commission large 
+hydro capacities of 3.2GW over the next 18 months. Also, pumped hydro storage is 
+picking up and NHPC has signed an MoU to develop 6GW in Maharashtra, 5GW in 
+Andhra Pradesh, 3GW in Madhya Pradesh, 3.5GW in Rajasthan, and ~1GW in Gujarat 
+and Odisha each. While this can be a major boost in the long term, several 
+uncertainties such as long gestation period, environmental clearances, etc., persist.  
+NHPC has taken various measures over the decade to improve its operating 
+performance, and thus, has improved its PAF to 88.5% in FY23 (vs. 77.8% in FY14). 
+However, in FY25/26, PAFs were lower at 79%/75%, owing to lower water flow and 
+damages due to flooding at certain projects.  
+NHPC had commissioned all four units of Parbati – II (4x200MW) in Apr’25. We expect 
+NHPC to add ~INR 65bn in regulated equity in the next 12-15 months, and thus, 
+improve its profit from INR 31bn in FY25 to INR 62bn in FY27E. The Teesta-V unit – 
+impacted by floods last year, has also been operationalised. 
+We maintain REDUCE with an unchanged target price of INR 72, valuing the stock at 
+10x FY28E standalone EPS of INR 6.2/share, its subsidiaries at 2.5x regulated equity, 
+and its RE portfolio at 11x FY28E EV/EBITDA.  
+Risks: 1) Delay in execution of hydro and RE projects; and 2) better-than-expected 
+incentive income. 
+ SoTP-based target price of INR 72 
+SoTP 
+Method 
+Value (INR mn) 
+Value per share (INR) 
+Standalone 
+10x FY28E PAT  
+ 6,21,885  
+ 62  
+Subsidiary plants 
+2.5x Regulated equity 
+ 49,975  
+ 5  
+RE 
+11x FY28E EV/EBITDA 
+ 54,168  
+ 5  
+Total 
+  
+           6,76,053   
+INR 72 
+Source: I-Sec research 
+ 
+ 
+ Shareholding pattern 
+ Price chart 
+ % 
+Mar‘26 
+Jun‘26 
+Sep‘26 
+Promoters 
+67.4 
+61.4 
+61.4 
+Institutional investors 
+37.6 
+26.4 
+27.4 
+  MFs and others 
+3.9 
+6.9 
+7.0 
+  FIs/Banks 
+0.0 
+0.0 
+0.0 
+  Insurance 
+6.6 
+7.2 
+7.2 
+  FIIs 
+10.3 
+12.3 
+13.2 
+Others 
+11.7 
+12.2 
+11.2 
+ 
+ 
+Source: Bloomberg, I-Sec research 
+Source: Bloomberg, I-Sec research 
+ 
+ 
+ 
+40
+50
+60
+70
+80
+90
+100
+110
+120
+Nov-23
+Jan-24
+Mar-24
+May-24
+Jul-24
+Sep-24
+Nov-24
+Jan-25
+Mar-25
+May-25
+Jul-25
+Sep-25
+Nov-25
+Jan-26
+Mar-26
+May-26
+Jul-26
+Sep-26
+Nov-26
+(INR)
+
+--- page 5 ---
+NHPC | Results Update | 10 November 2026 
+India | Institutional Equity Research 
+5
+Financial Summary 
+ Profit & Loss 
+(INR mn, year ending Mar-31) 
+Source Company data, I-Sec research 
+ Balance sheet 
+(INR mn, year ending Mar-31) 
+Source Company data, I-Sec research 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+ 
+ 
+ 
+ 
+ 
+Net Sales 
+83,111 
+1,05,081 
+1,48,384 
+1,61,678 
+Operating Expenses 
+12,532 
+13,641 
+15,005 
+16,505 
+EBITDA 
+42,596 
+53,288 
+91,444 
+1,00,642 
+EBITDA Margin (%) 
+51.3 
+50.7 
+61.6 
+62.2 
+Depreciation & Amortization 
+11,251 
+18,897 
+23,632 
+19,851 
+EBIT 
+31,346 
+34,391 
+67,812 
+80,791 
+Interest expenditure 
+(3,876) 
+(14,090) 
+(17,873) 
+(15,666) 
+Other Non-operating 
+Income 
+15,910 
+13,218 
+8,897 
+12,610 
+Recurring PBT 
+43,379 
+33,520 
+58,835 
+77,736 
+Profit / (Loss) from 
+Associates 
+- 
+- 
+- 
+- 
+Less: Taxes 
+10,225 
+6,341 
+15,833 
+15,547 
+PAT 
+33,155 
+27,179 
+43,002 
+62,189 
+Less: Minority Interest 
+- 
+- 
+- 
+- 
+Extraordinaries (Net) 
+(2,192) 
+- 
+- 
+- 
+Net Income (Reported) 
+30,963 
+27,179 
+43,002 
+62,189 
+Net Income (Adjusted) 
+28,771 
+27,179 
+43,002 
+62,189 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Total Current Assets 
+82,363 
+1,09,347 
+4,29,244 
+4,64,323 
+of which cash & cash eqv. 
+8,122 
+11,715 
+2,57,844 
+2,78,003 
+Total Current Liabilities & 
+Provisions 
+59,554 
+79,196 
+1,26,924 
+1,38,296 
+Net Current Assets 
+22,808 
+30,151 
+3,02,319 
+3,26,028 
+Investments 
+59,309 
+63,823 
+67,015 
+70,365 
+Net Fixed Assets 
+1,92,750 
+4,74,308 
+4,06,216 
+4,00,225 
+ROU Assets 
+- 
+- 
+- 
+- 
+Capital Work-in-Progress 
+3,98,341 
+1,90,672 
+3,14,112 
+3,79,112 
+Total Intangible Assets 
+- 
+- 
+- 
+- 
+Other assets 
+1,38,448 
+1,46,489 
+2,131 
+2,131 
+Deferred Tax Assets 
+- 
+- 
+- 
+- 
+Total Assets 
+8,11,657 
+9,05,444 10,91,793 11,77,861 
+Liabilities 
+ 
+ 
+ 
+ 
+Borrowings 
+3,59,792 
+4,42,175 
+5,94,123 
+6,30,440 
+Deferred Tax Liability 
+18,617 
+9,359 
+9,359 
+9,359 
+provisions 
+- 
+- 
+- 
+- 
+other Liabilities 
+49,763 
+54,187 
+54,187 
+54,187 
+Equity Share Capital 
+1,00,450 
+1,00,450 
+1,00,450 
+1,00,450 
+Reserves & Surplus 
+2,83,035 
+2,99,272 
+3,33,674 
+3,83,425 
+Total Net Worth 
+3,83,485 
+3,99,723 
+4,34,124 
+4,83,875 
+Minority Interest 
+- 
+- 
+- 
+- 
+Total Liabilities 
+8,11,657 
+9,05,444 10,91,793 11,77,861 
+ Cashflow statement 
+(INR mn, year ending Mar-31) 
+Source Company data, I-Sec research 
+ Key ratios 
+(Year ending Mar-31) 
+Source Company data, I-Sec research 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Operating Cashflow 
+41,603 
+1,28,502 
+71,351 
+93,059 
+Working Capital Changes 
+1,581 
+82,426 
+4,717 
+11,019 
+Capital Commitments 
+(1,16,330) 
+25,704 (1,65,840) 
+(78,860) 
+Free Cashflow 
+1,57,933 
+1,02,798 
+2,37,191 
+1,71,919 
+Other investing cashflow 
+- 
+- 
+- 
+- 
+Cashflow from Investing 
+Activities 
+(1,16,330) 
+25,704 (1,65,840) 
+(78,860) 
+Issue of Share Capital 
+- 
+- 
+- 
+- 
+Interest Cost 
+(3,876) 
+(14,090) 
+(17,873) 
+(15,666) 
+Inc (Dec) in Borrowings 
+65,882 
+82,383 
+1,51,948 
+36,317 
+Dividend paid 
+(6,186) 
+(5,436) 
+(8,600) 
+(12,438) 
+Others 
+17,103 (2,13,469) 
+2,15,143 
+(2,254) 
+Cash flow from Financing 
+Activities 
+72,924 (1,50,612) 
+3,40,618 
+5,960 
+Chg. in Cash & Bank 
+balance 
+(1,804) 
+3,594 
+2,46,129 
+20,159 
+Closing cash & balance 
+8,122 
+11,715 
+2,57,844 
+2,78,003 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Per Share Data (INR) 
+ 
+ 
+ 
+ 
+Reported EPS 
+3.3 
+2.7 
+4.3 
+6.2 
+Adjusted EPS (Diluted) 
+2.9 
+2.7 
+4.3 
+6.2 
+Cash EPS 
+4.0 
+4.6 
+6.6 
+8.2 
+Dividend per share (DPS) 
+0.6 
+0.5 
+0.9 
+1.2 
+Book Value per share (BV) 
+38.2 
+39.8 
+43.2 
+48.2 
+Dividend Payout (%) 
+18.7 
+20.0 
+20.0 
+20.0 
+ 
+ 
+ 
+ 
+ 
+Growth (%) 
+ 
+ 
+ 
+ 
+Net Sales 
+(3.8) 
+26.4 
+41.2 
+9.0 
+EBITDA 
+(5.8) 
+25.1 
+71.6 
+10.1 
+EPS (INR) 
+(10.6) 
+(18.0) 
+58.2 
+44.6 
+ 
+ 
+ 
+ 
+ 
+Valuation Ratios (x) 
+ 
+ 
+ 
+ 
+P/E 
+24.4 
+29.7 
+18.8 
+13.0 
+P/CEPS 
+20.2 
+17.5 
+12.1 
+9.8 
+P/BV 
+2.1 
+2.0 
+1.9 
+1.7 
+EV / EBITDA 
+25.8 
+22.0 
+11.8 
+10.8 
+P / Sales 
+9.7 
+7.7 
+5.4 
+5.0 
+Dividend Yield (%) 
+0.8 
+0.7 
+1.1 
+1.5 
+ 
+ 
+ 
+ 
+ 
+Operating Ratios 
+ 
+ 
+ 
+ 
+Gross Profit Margins (%) 
+66.3 
+63.7 
+71.7 
+72.5 
+EBITDA Margins (%) 
+51.3 
+50.7 
+61.6 
+62.2 
+Effective Tax Rate (%) 
+23.6 
+18.9 
+26.9 
+20.0 
+Net Profit Margins (%) 
+39.9 
+25.9 
+29.0 
+38.5 
+NWC / Total Assets (%) 
+1.8 
+2.0 
+4.1 
+4.1 
+Net Debt / Equity (x) 
+0.8 
+0.9 
+0.6 
+0.6 
+Net Debt / EBITDA (x) 
+6.9 
+6.9 
+2.9 
+2.8 
+ 
+ 
+ 
+ 
+ 
+Profitability Ratios 
+ 
+ 
+ 
+ 
+RoCE (%) 
+5.1 
+4.9 
+6.0 
+7.0 
+RoE (%) 
+8.8 
+6.9 
+10.3 
+13.5 
+RoIC (%) 
+5.1 
+4.9 
+6.0 
+7.0 
+Fixed Asset Turnover (x) 
+0.4 
+0.3 
+0.3 
+0.4 
+Inventory Turnover Days 
+10 
+11 
+11 
+10 
+Receivables Days 
+190 
+93 
+234 
+209 
+Payables Days 
+13 
+14 
+14 
+13
+
+--- page 6 ---
+
+
+--- page 7 ---
+
+===== FILE: cycles/2026Q4/stocks/NHPC/concall/Q2FY27/OverallSummary_NHPC_Q2FY27_6af7d81a513529a3b5894986.txt (concall_summary) =====
+Management described a strong first half, with higher generation, better plant availability and the partial commissioning of Subansiri Lower driving materially improved revenue and profit after tax year over year. The call centered on execution across the operating fleet and the large project pipeline, with Teesta-V restored and back online, Parbati-II nearing its final tariff hearing, and several other hydro projects and construction milestones advancing on schedule. A key focus was Subansiri Lower, which had 1,250 MW commissioned after unit five was added, with two more units targeted this financial year and the final unit by June 2027; management said most of the expected cost has already been incurred and no further escalation is expected. At the same time, they noted that the full earnings benefit from Subansiri will mainly show up later, with the full top-line and PAT impact from FY29 onward, while Parbati-II is still being billed at 80% of the filed tariff. Near term, management expects H2 Teesta-V profit of about Rs. 100 crore to Rs. 150 crore and guided to continued commissioning-led growth.
+
+===== FILE: cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Pos_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (concall_summary) =====
+- Stronger Operating Performance from Higher Generation and Availability: NHPC delivered a materially stronger operating result in FY27, with half-year generation rising 14% year over year to 23,741 MUs and Q2 generation up 17% to 13,935 MUs. Plant availability also improved meaningfully, reaching 86.67% in the half year and 92.24% in the quarter, reflecting better operating reliability across the portfolio. The improvement was driven by the partial commissioning of Subansiri Lower, stronger output from Parbati-II and Parbati-III, Karnisar Solar Power Station, and the resumption of commercial operations at Teesta-V, indicating a broad-based positive operational trend rather than a single-asset effect.
+- Robust Earnings Growth and Cash Realization: The company translated stronger operations into higher profitability, with revenue from operations increasing 26% year over year to Rs. 8,291 crore in H1 FY27 and 33% to Rs. 4,482 crore in Q2 FY27, while PAT rose 27% to Rs. 2,645 crore in the half year and 52% to Rs. 1,549 crore in the quarter. Collections from beneficiaries also improved to Rs. 5,126 crore in H1 FY27 from Rs. 4,764 crore a year earlier, showing healthier cash realization from energy sales. Even with some offset from lower other income and higher depreciation and finance costs, the underlying earnings momentum remained clearly positive.
+- Subansiri Lower Commissioning Progress and Future Earnings Upside: Subansiri Lower remains the key growth driver, with five of eight 250 MW units commissioned, including the successful commissioning of unit five, taking commissioned capacity to 1,250 MW. Management expects two additional units in the current financial year and the final unit by June 2027, with the project positioned to become India’s largest hydro project. The project is also near cost completion, with Rs. 26,936 crore spent out of an estimated Rs. 30,072 crore and no further cost escalation expected, while the earnings contribution is expected to ramp materially from FY28 and fully from FY29 onward, creating a major medium-term profit catalyst.
+- Turnaround and Monetization Potential at Parbati-II and Parbati-III: Parbati-II delivered one of the clearest positive surprises, swinging from a Rs. 164 crore loss in the prior-year quarter to Rs. 215 crore of PBT in the quarter, with management highlighting a year-over-year improvement of about Rs. 380 crore. Parbati-III added another Rs. 80 crore of PBT, and together the two stations contributed Rs. 460 crore of incremental PBT. Management also outlined strong project economics for Parbati-II, including estimated annual revenue of about Rs. 2,400 crore, PAT of roughly Rs. 680 crore at a 17% return on regulated equity, and EBITDA margins in the 60% to 65% range, underscoring the asset’s future earnings potential once tariff matters are fully settled.
+- Advanced Project Execution Across the Hydropower Pipeline: NHPC showed visible execution progress across multiple large hydro projects. Dibang has all major contracts awarded and critical Nalla diversion completed, Teesta-VI is 74% complete and still targeted for September 2029 commissioning, Uri-I Stage-II and Dulhasti Stage-II are under active execution with November 2029 timelines, Rangit-IV is 98% complete with commissioning expected by December 2026, Pakal Dul is 89% complete with phased commissioning targeted from March 2027 to June 2027, Kiru is 92% complete with reservoir filling beginning, Kwar is 42% complete but on schedule for May 2028, and Ratle has started dam concreting. This broad progress supports a strong multi-year commissioning pipeline and reinforces management’s confidence in meeting scheduled timelines.
+- New Project Approvals and Pipeline Expansion: The company continued to expand its growth pipeline through approvals and early-stage development. Kamala HEP received Cabinet approval for Rs. 26,070 crore and is moving toward physical work after clearances and subsidiary formation, while Etalin is already at a very advanced stage with all clearances in place, tendering underway, and cabinet approval expected shortly before site work begins. The Indira Sagar-Omkareshwar pumped storage project has entered tendering and is expected to begin physical work during the current financial year. Management also highlighted a wider pumped storage opportunity set and ongoing discussions with states for floating solar, solar-plus-BESS, solar, and wind partnerships, signaling a diversified future growth platform.
+- Improving Receivables Discipline and Healthy Balance-Sheet Flexibility: Receivables management appears to be improving, with total receivables at Rs. 1,159 crore as of 3 November and only Rs. 6 crore outstanding beyond 45 days, while average debtor turnover days stood at 51. Management said collections are coming in on time and that there is no recoverability issue, supported by the Electricity Late Payment Surcharge Rules, which have improved payment discipline across the sector. At the same time, consolidated leverage was described as manageable, with debt tied to under-construction assets being refinanced and not treated as an operating burden, while internal cash generation is expected to cover dividends, debt repayment, and a meaningful share of capex without fresh equity.
+- Strong Medium-Term Earnings and Capex Funding Outlook: Management outlined a constructive medium-term financial outlook, with upcoming commissioning from Subansiri, Kiru, Rangit, Pakal Dul and other assets expected to lift EBITDA, top line, and bottom line over the next several years. Current EBITDA of roughly Rs. 6,000 crore to Rs. 7,000 crore is expected to rise toward Rs. 10,000 crore on a full-year basis as new assets come online, while FY28 cash generation could reach around Rs. 10,000 crore on a conservative basis. The company also expects annual capex of about Rs. 14,000 to Rs. 15,000 crore from next year onward, yet believes internal accruals will be sufficient to fund the program, including the roughly Rs. 40,000 crore equity requirement embedded in the 10-year capex plan.
+- Shareholder Returns and Dividend Support: NHPC continued to return cash to shareholders, paying a final dividend of Rs. 0.21 per share for FY2025-26 in addition to the interim dividend of Rs. 1.40 per share, bringing total dividends for the year to Rs. 1.61 per share. This payout was supported by stronger profitability and suggests that the company is maintaining shareholder returns even while funding a large project pipeline. The combination of earnings growth, internal cash generation, and dividend payments reinforces the company’s ability to balance investment and capital returns.
+
+===== FILE: cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Neg_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (concall_summary) =====
+- Project commissioning delays and grid connectivity bottlenecks: The company is facing meaningful execution delays on solar projects because connectivity and evacuation capacity are constraining commissioning timelines. The 1,000 MW CPSU solar portfolio has been pushed back, with 100 MW in Andhra Pradesh now expected by January 2027 and 600 MW in Gujarat by November 2027, while other projects have also slipped to later dates. Management also acknowledged that plain-vanilla solar is increasingly limited by transmission availability and daytime oversupply, indicating that future renewable additions may continue to face scheduling uncertainty unless grid access improves.
+- Rising operating and financing cost burden from new project capitalization: Several cost lines have increased sharply as the Subansiri Lower Project has started to flow through the income statement after part commissioning. Employee benefit expenses rose because project-related staffing and wage costs are now being charged to P&L, finance costs increased as interest on project loans began being recognized, and depreciation and amortization also moved up materially due to the same asset coming onstream. Other expenses similarly increased because of higher Subansiri-related costs and a provision for the Teesta-IV Project. These cost pressures partially offset operating gains and may continue as more capacity is commissioned.
+- Weakening incentive income and lost one-off support: Incentive income fell sharply versus the prior year, removing an important support to earnings. Total incentives declined to Rs. 103 crore in H1 FY27 from Rs. 265 crore, and to Rs. 59 crore in Q2 FY27 from Rs. 253 crore, mainly because secondary energy incentives and PAF-based incentives dropped substantially. The prior-year periods also benefited from insurance claim income, which further depressed the reported year-on-year comparison in other income. This suggests that part of the profit improvement in the current period is being offset by the absence of earlier non-recurring support.
+- Deterioration in receivables and collection mix: Trade receivables increased materially, indicating a less favorable working-capital position despite stronger cash realization from beneficiaries. Reported receivables rose to Rs. 4,283 crore at 30 September 2026 from Rs. 2,630 crore at 31 March 2026, while net receivables after adjustments still stood at Rs. 1,893 crore, with Rs. 290 crore outstanding for more than 45 days. Although unbilled debtors declined, the overall balance suggests collection risk remains elevated and could continue to affect cash conversion if beneficiary payments do not improve further.
+- Renewable project commercialization uncertainty and PPA risk: The company is encountering strategic uncertainty in renewable expansion because state utilities are becoming more cautious about long-term contracting and the market is still deciding the optimal mix of solar, wind, and hybrid capacity. Management said it does not want to build projects without secured PPAs, as uncontracted capacity would create an unnecessary financial burden, and noted that interstate transmission charges are making out-of-state projects less attractive. This leaves a meaningful portion of potential renewable capacity untied for now and raises the risk that future growth could be delayed, reconfigured, or postponed until offtake visibility improves.
+
+===== FILE: cycles/2026Q4/stocks/NHPC/concall/Q2FY27/Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (concall_summary) =====
+planned_actions:
+  - Subansiri Lower has commissioned 5 of 8 units totaling 1,250 MW, with two additional units targeted for the current financial year and the final unit expected by June 2027; management said the project cost is largely spent at Rs. 26,936 crore out of an estimated Rs. 30,072 crore and does not expect further cost escalation.
+  - Management expects to commission two additional Subansiri units in the current financial year and the remaining unit by June 2027, saying the project should become India’s largest hydro project, with total anticipated cost of Rs. 30,072 crore and no further cost increase expected.
+  - Teesta-VI has 74% physical progress, with the tunnel identified as the main remaining challenge; management expects the project to meet its planned timeline, with commissioning targeted for September 2029.
+  - Management expects the Dibang Multipurpose Project to be completed by February 2032 and expressed full confidence in meeting that schedule.
+  - Pakal Dul HEP has reached 89% physical progress, with Rs. 10,183 crore spent out of an estimated Rs. 12,728 crore; the project is expected to be fully commissioned by June 2027, with two units targeted for March 2027 and reservoir filling planned for the end of December 2026.
+  - Kiru HEP has reached 92% physical progress, with Rs. 4,105 crore spent out of an estimated Rs. 5,409 crore, and reservoir filling is starting this month; management targets commissioning of all units by March 2027, implying full generation from the next financial year.
+  - Kwar HEP has achieved 42% physical progress and incurred Rs. 2,079 crore against an estimated cost of Rs. 4,526 crore; the project is scheduled for commissioning by May 2028 and management says it remains on its scheduled path.
+  - CCEA has approved Rs. 26,070 crore of investment for Kamala HEP in Arunachal Pradesh, to be implemented through a joint venture between NHPC and the Government of Arunachal Pradesh; the subsidiary formation is underway, environmental and forest clearances are in process, and management expects to begin physical work at site during this financial year.
+  - Formation of the project subsidiary is in process, environmental and forest clearances are still pending, and management expects those clearances this month while targeting physical work to start during the current financial year.
+  - Kamala HEP is moving ahead through the approval phase, with environment and forest clearances expected this month, subsidiary formation in process, and physical work targeted to start during the current financial year.
+  - Sawalkot, Subansiri Upper, and Etalin are being pursued as additional hydro projects, with PIB approval completed for Sawalkot, Subansiri Upper still at a nascent stage, and Etalin already cleared and under tendering ahead of expected cabinet approval.
+  - Etalin hydro project (3,097 MW) is in a very advanced stage, with all clearances in place and tendering already underway; management expects cabinet approval within about two months and aims to begin physical work at site during the current financial year, positioning it as the largest hydro project in India after Dibang.
+  - Under the 1,000 MW CPSU solar allocation, 300 MW at Bikaner, Rajasthan has already been commissioned; the remaining 100 MW in Andhra Pradesh and 600 MW in Gujarat are expected to be commissioned by January 2027 and November 2027, respectively, though both projects are being delayed by connectivity issues.
+  - Connectivity constraints are delaying the 1,000 MW CPSU solar portfolio, with 100 MW in Andhra Pradesh and 600 MW in Gujarat now expected by January 2027 and November 2027, respectively, instead of earlier timelines.
+  - The 40 MW solar project in Ganjam, Odisha and the 50 MW floating solar project in Kerala are expected to be completed by March 2027, while two 200 MW grid-connected solar projects at Khavada, Gujarat are targeted for December 2026 and September 2027 commissioning.
+  - NHPC is evaluating pumped storage opportunities in Maharashtra, Odisha, Madhya Pradesh, Gujarat and Andhra Pradesh, with 18 GW of PSPs currently at the DPR/PFR stage and ongoing talks with state governments on facilitation and PPAs.
+  - The Indira Sagar-Omkareshwar PSP (640 MW) has entered tendering, supported by NHPC’s reservoir access through the JV with the Government of Madhya Pradesh; management expects physical work to commence during the current financial year.
+  - The company expects physical work to commence on the Indira Sagar-Omkareshwar pumped storage project during the current financial year, following initiation of the tendering process.
+  - Parbati-II’s final tariff order is awaited, with the next hearing set for 11 November and management expecting it may be the final hearing before CERC reserves the order.
+  - Parbati-II is expected to generate about Rs. 2,400 crore of annual revenue, based on 3,125 MUs of design energy and a tariff of around Rs. 8.50 per unit.
+  - With regulated equity of roughly Rs. 4,000 crore and a 17% return assumption, management indicated expected PAT of about Rs. 680 crore for Parbati-II, before considering additional incentives.
+  - EBITDA for Parbati-II was indicated at 60%-65% of topline, implying strong margin conversion if the projected revenue materializes.
+  - The next hearing for the Parbati-II tariff petition is scheduled for 11 November, and management expects it to be the final hearing, after which the order may be reserved and issued soon.
+  - The hearing on interim tariff for Subansiri has concluded and the order is reserved, with management expecting the interim tariff soon and currently booking revenue at 80% of the filed tariff.
+  - On a full commissioning basis, Subansiri is expected to generate around Rs. 5,500 crore of AFC annually, but the last unit is spilling into next financial year, so the project’s full financial impact is expected mainly in FY28 and fully from FY29 onward.
+  - Subansiri’s earnings contribution is expected to ramp up materially only after the remaining unit is commissioned, with the full impact largely in FY28 and full top line and PAT expected from FY29 onward.
+  - Management expects around Rs. 1,500-1,600 crore of PAT from Subansiri, assuming 17% core ROE and additional contribution from secondary energy and PAF incentives of 4%-5%.
+  - Kamala has received CCEA approval and the bidding process is underway, while EC, FC, and land acquisition approvals are still in process.
+  - Kamala in Arunachal Pradesh has received CCEA approval, with bidding underway and the company waiting on EC, FC, and land acquisition before it can award the project.
+  - Sawalkot has already cleared PIB and is now awaiting CCEA approval, with management expecting to award the two major packages by the end of the financial year if approval is received.
+  - Etalin has received all approvals except CCEA, the PIB process has been initiated, and tendering is already running in parallel so one or two packages may be awarded by the end of March.
+  - One pump storage project has all approvals except a final government nod, after which tendering can be completed.
+  - Sawalkot remains in the approval and award pipeline, with CCEA approval pending and management targeting award of the two major packages by the end of the financial year; the company said tendering has already been run in parallel to reduce delay risk.
+  - Etalin has received all required approvals, and the government has already initiated the PIB process; management expects CCEA approval within two to three months and aims to award one or two packages by the end of March, enabling work to start on the 3,097 MW hydro project in Arunachal Pradesh.
+  - One pumped storage project in Madhya Pradesh has all approvals except a final government nod, after which tendering can be completed and the project could start next year.
+  - Two additional pumped storage projects in Odisha and Maharashtra remain in DPR development, with major civil work awards targeted for the next calendar year.
+  - Two pumped storage projects, one each in Odisha and Maharashtra, are still under DPR preparation, and the company is targeting award of the major civil works packages in the next calendar year.
+  - The Rs. 800 crore consideration for the Etalin project remains unpaid, with payment deferred until PIB approval is obtained; management said the PIB process has already been initiated and approval is expected soon.
+  - The company reiterated that it remains bullish on renewable energy and views the RE business as an important diversification beyond hydro.
+  - NHPC said its renewable energy business will not be hived off at this stage, and the company plans to evaluate post-commissioning options later.
+  - The company is in discussions with several states for JV opportunities in floating solar, solar-plus-BESS, solar, and wind projects, citing interest from states because of interstate transmission charges and indicating plans to expand its renewable portfolio.
+  - NHPC said it entered renewable energy to diversify beyond hydro and remains bullish on the sector, but it will not take any action on the green energy platform until commissioning is completed.
+  - After commissioning, management expects to evaluate the future structure of the renewable business, including possible collaboration with states on floating solar, solar-plus-BESS, solar, and wind projects.
+  - The company is not taking any restructuring action on its renewable energy assets until commissioning is complete, and will decide on next steps afterward.
+  - Management remains bullish on the renewable energy sector and is discussing joint ventures with states for floating solar, solar plus BESS, plain solar, and wind projects within those states.
+  - 1,190 MW of renewable capacity is under construction and management expects full completion next year, with commissioning delays attributed to connectivity availability rather than project-level issues.
+  - PM Surya Ghar projects across certain states and Central Government Ministry buildings have picked up, and the company plans to complete the allocated capacity within the targeted timeline.
+  - NHPC is pursuing future renewable expansion through discussions with states for joint ventures covering floating solar, solar-plus-BESS, and wind projects within their respective states.
+  - Management is reconsidering renewable project configuration toward non-vanilla solutions because demand conditions and dispatch needs have changed, particularly around peak-hour coverage and long-term saleability.
+  - NHPC is discussing with states and internal stakeholders how to change project configurations and plan for long-term power sales, with management emphasizing that it does not want to construct projects without assured PPAs because that would hurt finances.
+  - The company is reviewing the configuration of projects awarded through REIA to determine what type of renewable power can be sold under long-term arrangements.
+  - Current EBITDA is around Rs. 6,000 crore to Rs. 7,000 crore, but management expects it to rise to about Rs. 10,000 crore after commissioning of Subansiri Lower, Pakal Dul and other projects on a full-year basis.
+  - Current EBITDA is around Rs. 6,000 crore to Rs. 7,000 crore, but management expects it to reach about Rs. 10,000 crore on a full-year basis after commissioning of Subansiri Lower, Pakal Dul and other assets.
+  - Management highlighted a strong commissioning pipeline over the next four years, including 1,744 MW in the current year, 250 MW from Subansiri and 1,000 MW from Pakal Dul in FY28, 1,390 MW in FY29, and 1,000 MW in FY30, which is expected to support EBITDA, top line, and bottom line growth.
+  - The company expects multiple commissioning events to add to EBITDA, including 1,744 MW this year from Subansiri, Kiru, and Rangit, followed by additional capacity in FY28, FY29, and FY30.
+  - Management said the next four years of capacity additions should lift EBITDA, top line, and bottom line meaningfully, reinforcing a constructive medium-term earnings outlook.
+  - FY27 capex target was reiterated at Rs. 14,300 crore, with Rs. 6,500 crore already spent, and management expressed confidence in achieving the full-year target due to stronger second-half execution.
+  - From next year onward, consolidated capex is expected to average about Rs. 14,000–15,000 crore annually.
+  - Management said internal accruals should be sufficient to fund the capex program, citing an FY28 target of Rs. 6,000–6,400 crore PAT and around Rs. 10,000 crore of total cash generation including depreciation.
+  - Incremental EBITDA is expected from Pakal Dul, Kiru and Rangit coming online in FY28, and management said the visible contribution could take consolidated EBITDA to around Rs. 10,000 crore.
+  - Management expects stronger second-half execution to support achievement of the Rs. 14,300 crore capex target this year and guided to average consolidated capex of roughly Rs. 14,000-15,000 crore from next year onward.
+  - The company said operating cash generation should cover dividend payments and debt repayment, leaving about Rs. 4,000 crore or more for capex and reducing the need for fresh equity funding.
+  - FY27 capex of Rs. 14,300 crore is expected to be achieved, supported by stronger second-half execution, and consolidated capex is expected to average Rs. 14,000–15,000 crore annually from next year onward.
+  - Internal cash generation is expected to cover dividend obligations and debt repayment, with management indicating no fresh equity is required to fund the planned capex program.
+  - Over the next 10 years, the company expects about Rs. 1,11,000 crore of capex, including roughly Rs. 40,000 crore of equity requirement, which management said can be met through internal resources.
+  - The company expects around Rs. 10,000 crore of operating cash generation in FY28 on a conservative basis, after factoring in PAT of about Rs. 6,000 crore and depreciation of Rs. 3,000 crore to Rs. 3,500 crore.
+  - About Rs. 1,800 crore is expected to be allocated to dividend payments, assuming a 4% payout on projected net worth of Rs. 45,000 crore.
+  - Debt repayment is estimated at roughly Rs. 2,800 crore to Rs. 3,000 crore, leaving around Rs. 4,000 crore or more for capex after servicing these obligations.
+  - For the next 10 years, NHPC indicated projected capex of about Rs. 1,11,000 crore, with equity funding requirement of around Rs. 40,000 crore, translating into an average annual equity need of approximately Rs. 4,000 crore.
+  - The NHDC PSP project is expected to be regulated, with the power purchase agreement with the Government of Madhya Pradesh still under discussion and not yet finalized.
+  - Teesta-V was not operational in the prior year, and management expects H2 generation to be similar to the 859 MU achieved in Q2, with Q3 and Q4 also likely to deliver comparable output despite typical hydropower seasonality.
+  - Management expects Teesta-V to deliver similar profitability in H2, with profit guidance of roughly Rs. 100 crore to Rs. 150 crore, noting that Q1 was missed and the quarter mix remains skewed toward the peak season in Q2.
+  - The pumped storage project with the Government of Madhya Pradesh is expected to remain regulated, with the power purchase agreement still under discussion and not yet finalized.
+  - The pumped storage project with the Government of Madhya Pradesh is expected to remain regulated, with the power purchase agreement still under discussion and not yet finalized.

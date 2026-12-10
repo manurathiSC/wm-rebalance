@@ -1,0 +1,35 @@
+{
+  "part": "broker",
+  "ticker": "LODHA",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-03",
+  "bos": 8,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "ICICI Securities rates Buy with target price Rs. 1,388 vs CMP Rs. 1,037 (+34% implied upside)",
+      "Mirae Asset Sharekhan sets target price Rs. 1,400 vs CMP Rs. 1,001, anchoring upside to launch pipeline and data-centre platform",
+      "Named, time-bound catalysts: planned Q4 data-centre land sale and first DC BTS agreement targeted for near-term completion",
+      "Specific asset/capacity: monetisation of ~660-acre shovel-ready DC land at Palava; land sales in DC Park funding BTS construction and annuity ramp",
+      "Cross-broker corroboration on the same thesis: both reports highlight H2FY27 launch pipeline, multi-city expansion (MMR/Pune/Bengaluru; planned Delhi NCR launches), and growth in annuity income from data-centre assets as primary value drivers"
+    ],
+    "brs": [
+      "Execution dependence flagged: H2 launch pipeline and timely land-sale/data-centre deal closures are critical (Mirae) — slippage risks the thesis",
+      "Cash-flow sensitivity: H1 collections imply a sharp H2 step-up to meet FY27 operating cash flow guidance (~Rs. 8,500 crore); any miss would pressure cash flow and leverage metrics (Mirae page theme)",
+      "Market/macro risks: potential slowdown in Mumbai/MMR and Pune demand; higher interest rates could dampen demand (both brokers)",
+      "Regulatory/operational risks: construction risk from MMR air-quality rules (potential brief disruptions) and approval delays (ICICI) could impact timelines",
+      "Broker sentiment remains aligned (ICICI Buy; no governance/legal flags), indicating risks are operational/manageable rather than structural or credibility-related"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "b0ed79dc15ee695a7b7a120e",
+      "0b51ef853fca31035217dfae"
+    ]
+  }
+}

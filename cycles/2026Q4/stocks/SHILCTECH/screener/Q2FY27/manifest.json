@@ -1,0 +1,16 @@
+{
+  "ticker": "SHILCTECH",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/SHILCTECH/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6fbc2e3f-a161-4084-a598-edf6693575da.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23357172/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c602870b-2fed-45c9-bba6-30db3f920142.pdf",
+    "rec": "https://shilchar.com/upload/power_investor_relations/10048320.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

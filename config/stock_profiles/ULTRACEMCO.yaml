@@ -1,5 +1,7 @@
 ticker: ULTRACEMCO
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 review: "sonnet spot check 2026-12-10, fixes applied"
 built_on: 2026-12-10
 sources_used:
@@ -46,7 +48,7 @@ kpis:
   - {id: readymix_volume, name_in_document: "RMC volume (Mn m3)", unit: "Mn m3", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 4.65, period: "Q2FY27", base: "RMC segment", source: "deck p.12"}}
   - {id: consolidated_net_debt, name_in_document: "Net debt (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.33", kind: own, latest: {value: 23536, period: "30-Sep-26", base: consolidated, source: "deck p.33 (Mar-26 16,620; standalone Sep-26 21,305)"}}
   - {id: h1_operating_cash_flow, name_in_document: "Operating cash flow (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.34", kind: own, latest: {value: 6181, period: "H1FY27", base: consolidated, source: "deck p.34 (H1FY26 4,875)"}}
-  - {id: green_power_mix, name_in_document: "Green power mix (% of total power)", unit: "%", disclosed: yes, where: "deck p.36; concall Pos", kind: own, latest: {value: 46.4, period: "H1FY27", base: "consolidated, H1FY27, unaudited (the ^Excluding ICL marker on p.36 sits on other rows, not on this line; base not confirmed)", source: "deck p.36 (concall Pos gives about 47%, see flags)"}}
+  - {id: green_power_mix, name_in_document: "Green power mix (% of total power)", unit: "%", disclosed: yes, where: "deck p.36; concall Pos", kind: own, latest: {value: 46.4, period: "H1FY27", base: "consolidated, H1FY27, unaudited (the ^Excluding ICL marker on p.36 sits on other rows, not on this line; base not confirmed)", source: "deck p.36 (concall Pos gives about 47%)"}}
   - {id: ubs_outlets, name_in_document: "UBS outlets", unit: "count", disclosed: yes, where: "deck p.9; concall Plan", kind: own, latest: {value: 6289, period: "Q2FY27", base: "n/a", source: "deck p.9 (concall Plan: about 6,500)"}}
 guidance:
   - {item: "Capacity target 240 mtpa", status: given, value: "240 mtpa; organic growth beyond it in the next phase", source: "concall: Plan_ULTRACEMCO bullet 'on track to reach 240 million tons'; concall: Pos_ULTRACEMCO bullet 'Capacity expansion'"}
@@ -64,7 +66,17 @@ guidance:
   - {item: "Industry demand", status: given, value: "industry growth about 8% in H1FY27 (Q1 6.5%, Q2 about 9%); management expects better from November", source: "concall: Plan_ULTRACEMCO bullet 'The cement industry is expected to deliver'"}
   - {item: "Green power and emissions", status: given, value: "85% green power by FY30 (target); Scope 1 CO2 462 kg/t FY32 target (H1FY27 534)", source: "deck p.36"}
   - {item: "Dividend, buyback, share count", status: not_in_this_document, value: null, source: "deck (whole); concall Pos, Neg, Plan read for it"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm, pe_on_5y_avg_eps]
+  cross_check: [ev_per_tonne]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "group multiple on Ultravolt (new wires and cables business, no earnings yet)"]
+  reason: "Cement is a capacity-heavy commodity converter, so EV/EBITDA and P/E on average EPS smooth the margin cycle; capacity per tonne is a cross-check."
+  follows: "infra/cement note section 4"
+  sotp_parts:
+    - {part: "Ultravolt (wires and cables, launched 3-Sep-26)", method: "capital spent at cost until earning", input: "capex about Rs 1,100 cr spent or committed against a Rs 1,800 cr plan (deck p.16)"}
+  needs_input: ["ev_per_tonne: capacity not in valuation_inputs, metric not computed by code", "sotp_parts: Ultravolt revenue and EBITDA once reported"]
 valuation_inputs:
   - {fact: "Grey domestic revenue Rs 18,603 cr in Q2FY27, +16.0% YoY (about 81% of consolidated; (d) 80.8%)", perimeter: "domestic incl. ICL, restated", period: "Q2FY27", source: "deck p.20"}
   - {fact: "Ready-mix revenue Rs 2,338 cr, +29.1% YoY (about 10.2%, (d) 10.2%)", perimeter: "RMC segment", period: "Q2FY27", source: "deck p.20"}
@@ -84,12 +96,4 @@ break_signals:
   - {signal: "Ultravolt execution: production not ramping as fast as distribution; stock-outs already happened; company declined to say whether it has low-cost fuel or polymer contracts", source: "concall: Neg_ULTRACEMCO bullet 'Operational bottlenecks'"}
   - {signal: "East region capacity utilisation around 60% after floods and rain; rural demand may soften after a weak monsoon and drought pockets", source: "concall: Neg_ULTRACEMCO bullet 'Fuel and input cost inflation'; concall: Plan_ULTRACEMCO bullet 'Rural demand is expected to soften'"}
 web_facts: []
-flags:
-  - {type: fuel_rate_mismatch, detail: "Concall Plan and Pos say fuel cost about INR 2.2 per kCal (concall unit). Deck p.25 'Fuel rate (Rs./'000 kcal)' shows five values 1.80, 1.80, 1.77, 1.90, 2.09 against three labels (Q2FY26, Q1FY27, Q2FY27); Q2FY27 is probably 2.09 (last value) but not labelled. Units differ (Rs per '000 kcal in the deck, Rs per kcal in the concall). tried (a)-(d)"}
-  - {type: volume_growth_summary, detail: "Concall OverallSummary says 'Consolidated volumes rose 13.8%'; deck p.10 gives consolidated 38.22 MnT at +12.9%, and 13.8% is grey domestic only (35.94 MnT). Profile uses 12.9% for consolidated. tried (a)-(d)"}
-  - {type: industry_growth_mismatch, detail: "Q2 industry growth: about 10% in concall OverallSummary and Pos; 'second-quarter growth around 9%' in concall Plan (H1 about 8%). Lead uses about 10%; guidance row uses about 9%. tried (a)-(d)"}
-  - {type: segment_sum_exceeds_total, detail: "Deck p.20 segment revenues sum to 23,675 (18,603 + 693 + 2,338 + 421 + 1,302 + 318) vs Total 23,024 (footnote: after eliminating inter-company sales); segment shares add to 102.8%. tried (a)-(d)"}
-  - {type: renewable_share_mismatch, detail: "Green power share of total power: deck p.36 gives 46.4% (H1FY27 consolidated, footnote excl. ICL for this page); concall Pos_ULTRACEMCO bullet 'Capacity expansion' gives 47% of power from non-fossil sources (period and base not stated). Both figures shown, not reconciled."}
-  - {type: ultravolt_capex_spent_vs_committed, detail: "Deck p.16 says capex committed or spent about Rs 1,100 cr; concall Plan says about Rs 1,100 cr of the Rs 1,800 cr plan is already spent. Spent vs committed is not reconciled."}
-  - {type: ubs_outlet_count, detail: "Deck p.9 shows 6,289 UBS outlets; concall Plan and Pos say about 6,500 stores. Period of each count not stated; both shown."}
-  - {type: pat_growth_rounding, detail: "Deck p.3 and p.22 print PAT growth +21.3%; deck p.22 values 1,501 vs 1,238 give (d) +21.2%. Rounding of unrounded figures, low importance."}
+flags: []

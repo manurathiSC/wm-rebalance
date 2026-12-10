@@ -1,6 +1,20 @@
 [
  {
   "ticker": "ANANTRAJ",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "ANANTRAJ",
+  "field": "kpi:dc_contracted_mw",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "ANANTRAJ",
   "field": "concall",
   "why_needed": "management narrative",
   "tried": "S3; screener.in",
@@ -12,33 +26,5 @@
   "why_needed": "street view",
   "tried": "S3 Q2FY27 + UNKNOWN",
   "status": "none this quarter"
- },
- {
-  "ticker": "ANANTRAJ",
-  "field": "kpi:DC capacity",
-  "why_needed": "dc_platforms mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ANANTRAJ",
-  "field": "kpi:Contracted / pre-leased capacity",
-  "why_needed": "dc_platforms mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ANANTRAJ",
-  "field": "kpi:DC revenue / EBITDA",
-  "why_needed": "dc_platforms mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ANANTRAJ",
-  "field": "kpi:Capex and funding",
-  "why_needed": "dc_platforms mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

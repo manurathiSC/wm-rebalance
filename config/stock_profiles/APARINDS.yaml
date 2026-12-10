@@ -1,5 +1,7 @@
 ticker: APARINDS
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/APARINDS.txt", kind: pack_header_and_sources, period: "Q2 FY27", doc_date: 2026-12-10}
@@ -37,7 +39,7 @@ kpis:
   - {id: ebitda_margin, name_in_document: "EBITDA Margin", unit: "%", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 11.4, period: "Q2 FY27", base: consolidated, source: "deck p.2 (H1 11.8%)"}}
   - {id: pat, name_in_document: "Net Profit", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.7, p.8", kind: own, latest: {value: 447, period: "Q2 FY27", base: consolidated, source: "deck p.2 (H1 915, deck p.8)"}}
   - {id: order_book, name_in_document: "Pending order book", unit: "Rs cr", disclosed: yes, where: "deck p.3; concall: OverallSummary", kind: own, latest: {value: 12025, period: "30-Sep-26", base: group, source: "deck p.3"}}
-  - {id: new_orders_q2, name_in_document: "New orders received", unit: "Rs cr", disclosed: yes, where: "deck p.3; concall: OverallSummary and Pos_ file (see flags)", kind: own, latest: {value: 4775, period: "Q2 FY27", base: group, source: "deck p.3 (concall says 4,725)"}}
+  - {id: new_orders_q2, name_in_document: "New orders received", unit: "Rs cr", disclosed: yes, where: "deck p.3; concall: OverallSummary and Pos_ file", kind: own, latest: {value: 4775, period: "Q2 FY27", base: group, source: "deck p.3 (concall says 4,725)"}}
   - {id: conductor_volume, name_in_document: "Volume (MT), conductor", unit: "MT", disclosed: yes, where: "deck p.3", kind: own, latest: {value: 57137, period: "Q2 FY27", base: conductor, source: "deck p.3 (H1 110,416 MT, -8.0% YoY)"}}
   - {id: oil_volume, name_in_document: "Volume (KL), oil", unit: "KL", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 128590, period: "Q2 FY27", base: oil, source: "deck p.4 (H1 257,676 KL, -16.9% YoY)"}}
   - {id: oil_ebitda_per_kl, name_in_document: "EBITDA per KL, oil", unit: "Rs per KL", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 23262, period: "Q2 FY27", base: oil, source: "deck p.4 (Q2 FY26 6,517)"}}
@@ -49,7 +51,7 @@ kpis:
   - {id: capex_h1, name_in_document: "Acquisition of PPE", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: -505, period: "H1 FY27", base: consolidated, source: "deck p.10 (H1 FY26 -407)"}}
 guidance:
   - {item: "Cable segment growth", status: given, value: "about 25% YoY; order book toward Rs 3,000 cr (from Rs 1,600-1,900 cr historical range)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
-  - {item: "Cable EBITDA margin", status: given, value: "11-12% (Plan, one sentence) and 10-12% (Plan, later sentence); both quoted, see flags", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Cable EBITDA margin", status: given, value: "11-12% (Plan, one sentence) and 10-12% (Plan, later sentence); both quoted", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
   - {item: "Oil segment growth", status: given, value: "5-7% for the segment (transformer oil 5-7%, other oil and lubricants 2-3%)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
   - {item: "Conductor industry growth", status: given, value: "about 10% reported, about 15% at constant metal prices (management view on industry, not company)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
   - {item: "Conductor volumes", status: given, value: "bottom out in the next quarter; Q3 and Q4 stronger than Q1 and Q2; second half better than first", source: "concall: OverallSummary_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.txt; concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
@@ -59,14 +61,25 @@ guidance:
   - {item: "Higher-voltage cables (132kV, 220kV)", status: given, value: "not material in FY27; more relevant in FY28", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
   - {item: "Full-year FY27 revenue or EBITDA", status: not_in_this_document, value: null, source: "deck and concall do not give a full-year figure"}
   - {item: "Margin level", status: given, value: "management says current margin is not a new normal; target 10-12% EBITDA margin for cable with stable metals (Plan)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "ev_per_tonne (rarely disclosed for cables)"]
+  reason: "Metal converter spread (conductors, cables, base-oil blending) valued on EV/EBITDA; oil division is about half of H1 EBITDA, so the group multiple blends two margin profiles."
+  follows: "infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure"
+  needs_input:
+    - "ex_metal_volume_growth: conductor and cable tonnes or ex-metal growth not in valuation_inputs, metric not computed by code"
+    - "oil_division_margin_mix: oil division is a large part of EBITDA (deck p.4) at a different margin; manager to confirm one group EV/EBITDA or a split"
+    - "net debt is post-QIP at 30-Sep-26 (deck p.9); code uses FY-end 31-Mar-26, so EV may overstate debt"
 valuation_inputs:
   - {fact: "Conductor division Q2 FY27 revenue Rs 3,753 cr and EBITDA Rs 276 cr (post forex); H1 FY27 revenue Rs 7,092 cr, EBITDA Rs 560 cr (H1 margin 7.9%)", base: "conductor division, perimeter as reported", source: "deck p.3"}
   - {fact: "Oil division H1 FY27 revenue Rs 3,525 cr, EBITDA Rs 628 cr (H1 margin 17.8%), Q2 EBITDA Rs 299 cr", base: "oil division", source: "deck p.4"}
   - {fact: "Cable division H1 FY27 revenue Rs 3,713 cr, EBITDA Rs 401 cr (H1 margin 10.8%); pending order book Rs 3,012 cr", base: "cable division", source: "deck p.5"}
   - {fact: "Consolidated H1 FY27 PBT Rs 1,219 cr, tax Rs 305 cr, PAT Rs 915 cr; depreciation Rs 93 cr; finance cost Rs 261 cr", base: consolidated, source: "deck p.8"}
-  - {fact: "Balance sheet H1 FY27 (column assumed 30-Sep-26, checked: total equity 8,520 + total liabilities 7,768 = total assets 16,289, rounding 1): total equity Rs 8,520 cr incl. equity capital Rs 42 cr; borrowings Rs 615 cr non-current + Rs 273 cr current = Rs 888 cr (d); lease liabilities Rs 125 cr (d)", balance_sheet_date: "30-Sep-26 (assumed, see flags)", base: consolidated, source: "deck p.9"}
-  - {fact: "Cash and cash equivalents Rs 1,171 cr, bank balances Rs 100 cr, current investments Rs 275 cr: total Rs 1,546 cr; net cash excluding leases about Rs 658 cr (d) 1,546 - 888", balance_sheet_date: "30-Sep-26 (assumed, see flags)", base: consolidated, source: "deck p.9"}
+  - {fact: "Balance sheet H1 FY27 (column assumed 30-Sep-26, checked: total equity 8,520 + total liabilities 7,768 = total assets 16,289, rounding 1): total equity Rs 8,520 cr incl. equity capital Rs 42 cr; borrowings Rs 615 cr non-current + Rs 273 cr current = Rs 888 cr (d); lease liabilities Rs 125 cr (d)", balance_sheet_date: "30-Sep-26 (assumed)", base: consolidated, source: "deck p.9"}
+  - {fact: "Cash and cash equivalents Rs 1,171 cr, bank balances Rs 100 cr, current investments Rs 275 cr: total Rs 1,546 cr; net cash excluding leases about Rs 658 cr (d) 1,546 - 888", balance_sheet_date: "30-Sep-26 (assumed)", base: consolidated, source: "deck p.9"}
   - {fact: "QIP Rs 2,500 cr; net proceeds Rs 2,472 cr received in H1 FY27. Balance sheet is post-QIP. Share count and market price are not in pack", balance_sheet_date: "30-Sep-26", base: consolidated, source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json; deck p.10"}
   - {fact: "Working capital at 30-Sep-26: inventories Rs 5,055 cr (Mar-26 Rs 4,153 cr); trade receivables Rs 5,245 cr (Mar-26 Rs 5,334 cr); trade payables Rs 5,655 cr (d) 78 + 5,577 (Mar-26 Rs 6,856 cr (d) 67 + 6,789)", balance_sheet_date: "30-Sep-26 and 31-Mar-26", base: consolidated, source: "deck p.9"}
   - {fact: "Capex plan: domestic about Rs 1,500 cr over 12-15 months (about Rs 500 cr spent); Rs 300-400 cr a year after; PSPL up to USD 100 mn proposed", base: consolidated, source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
@@ -83,11 +96,4 @@ break_signals:
   - {signal: "Input cost inflation (copper, aluminium, steel, base oils, freight); Chinese exporters with cost advantage; oil volatility", source: "concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
   - {signal: "TBCB projects: finite 36-month execution window and strict delay penalties; Silvassa rains cut CTC capacity about 20 days in Q2", source: "concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
 web_facts: []
-flags:
-  - {type: two_figures_different_value, detail: "New orders in Q2 FY27: Rs 4,775 cr, +123.1% YoY (deck p.3) vs Rs 4,725 cr (concall OverallSummary) and +82% YoY (concall Pos file). Both shown, not reconciled"}
-  - {type: two_figures_different_value, detail: "H1 FY27 EBITDA margin: group 11.8% (deck p.2; 1,602 / 13,522 = 11.85% (d)) vs 10.8% in concall OverallSummary. 10.8% is the cable division H1 margin (deck p.5), so the concall figure appears to be a division figure"}
-  - {type: total_mismatch, detail: "Division revenue Q2 FY27 sums to Rs 7,447 cr (d) 3,753 + 1,819 + 1,875 (deck p.3-p.5) vs consolidated Rs 6,931 cr (deck p.2); H1 sum Rs 14,330 cr (d) vs Rs 13,522 cr. No inter-segment elimination line in pack. Division shares in segments use the sum"}
-  - {type: deck_layout_unmapped, detail: "Deck p.9 balance sheet: column labels are scrambled in the text. Mapping used: first column = H1 FY27 (30-Sep-26), second = FY26 (31-Mar-26); checked by (d) total equity + total liabilities = total assets for both columns. Treat as assumed until checked against the filing"}
-  - {type: concall_internal_inconsistency, detail: "Cable EBITDA margin target: 11% to 12% (concall Plan, first mention) vs 10% to 12% (concall Plan, later mention, same file)"}
-  - {type: definition_difference, detail: "Finance cost H1 FY27 Rs 261 cr as reported (deck p.8) vs Rs 192 cr ex open-period forex and net of interest income (deck p.6, note 3). Gap of Rs 69 cr (d) is not explained in the pack beyond the definitions; both shown"}
-  - {type: document_date, detail: "Deck cover letter dated 29 Oct 2026 (deck p.1); the pack lists the deck as 2026-11 (screener call month). Deck doc_date set to 2026-10-29 from the cover letter; concall dated 4 Nov 2026"}
+flags: []

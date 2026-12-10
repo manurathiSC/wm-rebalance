@@ -1,0 +1,46 @@
+ticker: TATACOMM
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TATACOMM/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 (earnings presentation)", doc_date: 2026-10-15}
+  - {path: "cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/OverallSummary_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Pos_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Neg_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Plan_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json", kind: concall_summary, period: "Q2 FY27 (plans)", doc_date: 2026-10-22}
+business_type: compute_systems_integration
+template_fit: partly_fits
+template_fit_reason: "The AI stack (India GPU infrastructure, Commotion platform, AI voice workers) fits compute_systems_integration. The core network, interaction and digital-portfolio services have no label in the list, and the pack gives no revenue split between them. Nearest label chosen; the network and CX services do not fit."
+template_fit_source: "deck p.4 (towers), deck p.6 (digital portfolio), deck p.7 (AI stack), deck p.8 (AI workforce)"
+segments:
+  - {name: "Digital portfolio (the loss-making part being brought to breakeven)", what_it_does: "digital business; margin improving toward breakeven", share: "not_in_document (no revenue figure in pack)", base: "n/a", source: "deck p.6"}
+  - {name: "Network (Network Tower; accelerated network growth is a stated priority)", what_it_does: "network business; tower-level org unit, revenue not separated in pack", share: "not_in_document", base: "n/a", source: "deck p.4; deck p.5"}
+  - {name: "Interaction and CX (Interaction Tower; CX transformation)", what_it_does: "customer-experience and omnichannel engagement services, incl. AI voice workers", share: "not_in_document", base: "n/a", source: "deck p.4; deck p.8"}
+  - {name: "Enterprise AI stack (Commotion; sovereign AI)", what_it_does: "GPU infrastructure in India (hardware layer), data and intelligence layer (context graph), code and action layer (application builds)", share: "not_in_document", base: "n/a", source: "deck p.7; concall: Overall file"}
+  - {name: "AI Workforce (voice AI agents)", what_it_does: "AI agents for field-force briefs and contact-centre work; 700+ agents live for one insurer; 600K+ voice AI minutes a month", share: "not_in_document", base: "n/a", source: "deck p.8; concall: Pos file"}
+  - {name: "Services Tower (non-network services)", what_it_does: "services unit named in org chart; scope not described", share: "not_in_document", base: "n/a", source: "deck p.4"}
+  - {name: "Infra Tower (infrastructure unit)", what_it_does: "org unit named in deck; scope not described", share: "not_in_document", base: "n/a", source: "deck p.4"}
+company_leads_with:
+  - {fact: "Digital margin improved from -9.7% (FY25) to -6.9% (Q1 FY27) and -3.6% (Q2 FY27). Losses shown as INR 886 cr and INR 107 cr; the period of the INR 107 cr is not labelled", period: "FY25 to Q2 FY27", base: "digital portfolio (base not stated)", source: "deck p.6; concall: Pos_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json"}
+  - {fact: "Insurer AI deployment: 700+ AI agents live across sales, claims and service under a single contract and unified SLA; 600K+ voice AI minutes a month", period: "current (as at Oct 2026)", base: "not stated", source: "deck p.8"}
+  - {fact: "FMCG field force covering 4M+ outlets starts each day with AI-generated voice briefs in local language", period: "current (as at Oct 2026)", base: "not stated", source: "deck p.8; concall: Pos file"}
+  - {fact: "Stated priority is absolute EBITDA growth, alongside NPS, ESAT and network growth; no numeric target in the pack", period: "FY27", base: "not stated", source: "deck p.5; concall: Plan file (bullet 1)"}
+  - {fact: "Customer base: 300 of Fortune 500 and 380 of ET 500 customers; 70% of India's live financial-services data traffic", period: "as at Oct 2026", base: "not stated", source: "deck p.4"}
+memory_draft_check: []
+kpis:
+  - {id: digital_margin, name_in_document: "Digital margin", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: -3.6, period: "Q2 FY27", base: "digital portfolio", source: "deck p.6"}}
+  - {id: nps_esat, name_in_document: "NPS and ESAT (targets named, no values)", unit: "n/a", disclosed: no, where: "deck p.5", kind: own, latest: {value: null, period: "n/a", base: "n/a", source: "deck p.5 (named, not quantified)"}}
+  - {id: ai_agents_live, name_in_document: "AI agents live (one insurer)", unit: "count", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 700, period: "as at Oct 2026", base: "one customer", source: "deck p.8"}}
+  - {id: voice_ai_minutes, name_in_document: "Voice AI minutes per month (one insurer)", unit: "minutes", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 600000, period: "as at Oct 2026", base: "one customer", source: "deck p.8"}}
+guidance:
+  - {item: "Absolute EBITDA growth", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck p.5 names it as a priority with no number; concall Overall and Plan files give no figure"}
+  - {item: "Digital portfolio breakeven", status: given, value: "'on the path to breakeven' (qualitative; no date or margin)", perimeter: "digital portfolio", source: "deck p.6; concall: Pos file"}
+  - {item: "Revenue, EBITDA or margin numbers for FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck and concall summaries read; no numeric guidance found"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Digital portfolio margin -9.7% (FY25), -6.9% (Q1 FY27), -3.6% (Q2 FY27)", period: "FY25 to Q2 FY27", base: "digital portfolio (base not stated)", source: "deck p.6"}
+  - {fact: "Digital portfolio loss shown as INR 886 cr (paired with FY25 in the concall Pos file) and INR 107 cr (paired with Q2 FY27 in the same file); the deck does not label the period", period: "FY25 and Q2 FY27 per concall Pos file", base: "digital portfolio", source: "deck p.6; concall: Pos_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json"}
+break_signals:
+  - {signal: "Digital portfolio still loss-making at -3.6% margin in Q2 FY27", source: "deck p.6"}
+  - {signal: "Concall Neg file holds only a generic forward-looking-statement risk warning; no specific negative fact was found in the pack", source: "concall: Neg_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json"}
+web_facts: []
+flags: []

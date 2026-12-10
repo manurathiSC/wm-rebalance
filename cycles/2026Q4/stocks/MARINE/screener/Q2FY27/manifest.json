@@ -1,0 +1,13 @@
+{
+  "ticker": "MARINE",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/MARINE/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ppt": "https://nsearchives.nseindia.in/corporate/MARINE_23112026121805_Signed_Final_Regulation_30_Investor_Presentation.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

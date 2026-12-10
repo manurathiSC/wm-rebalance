@@ -1,0 +1,78 @@
+ticker: RELIANCE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/RELIANCE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/RELIANCE/concall/Q2FY27/OverallSummary_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-01}
+  - {path: "cycles/2026Q4/stocks/RELIANCE/concall/Q2FY27/Pos_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-01}
+  - {path: "cycles/2026Q4/stocks/RELIANCE/concall/Q2FY27/Neg_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-01}
+  - {path: "cycles/2026Q4/stocks/RELIANCE/concall/Q2FY27/Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-01}
+business_type: commodity_converter
+template_fit: does_not_fit
+template_fit_reason: "Oil to Chemicals (refining, petchem) is a commodity converter and is about 64% of segment revenue (d). Digital services (Jio), retail, consumer brands, media and fuel retail have no label in the list. Holding_company overlay not set: stake percentages are not in the pack."
+template_fit_source: "deck p.48 (O2C revenue 231,601 of 362,268 consolidated, d); deck p.10, p.11, p.18"
+segments:
+  - {name: "Oil to Chemicals (O2C): refining, petchem, polyester chain, fuel sales", what_it_does: "Refining and petrochemicals; includes the VLEC ethane shipping fleet (time-charter); Q2 FY27 EBITDA Rs 25,203 cr, +67.9% YoY", share: "~64% of consolidated revenue (d) 231,601 / 362,268; ~40% of EBITDA (d) 25,203 / 62,409", base: "Q2 FY27 segment revenue / consolidated revenue, inter-segment not netted", source: "deck p.48, p.11, p.49"}
+  - {name: "Digital Services (Jio Platforms, JPL)", what_it_does: "Mobile and fixed broadband (FWA/AirFiber), digital services; JPL listed in Q2 FY27", share: "~11% of consolidated revenue (d) 40,475 / 362,268 (JPL operating revenue); RIL stake in JPL not stated in pack", base: "Q2 FY27 JPL consolidated operating revenue; segment EBITDA 22,223 vs JPL consolidated EBITDA 21,879 (different perimeter)", source: "deck p.11, p.14, p.15, p.18"}
+  - {name: "Retail (Reliance Retail, RRVL): stores, JioMart, B2B, consumer electronics, fashion (AJIO, Tira)", what_it_does: "Physical stores (19,947) and online commerce; digital commerce funded by store profits", share: "~22% of consolidated revenue (d) 80,220 / 362,268 (net revenue); gross revenue 91,716", base: "Q2 FY27 net revenue", source: "deck p.24, p.23, p.30, p.32, p.33"}
+  - {name: "Oil and Gas (KG-D6 gas, CBM, condensate)", what_it_does: "Upstream gas and oil; KG-D6 volume down 9% YoY; CBM volume up", share: "~2% of consolidated revenue (d) 6,020 / 362,268", base: "Q2 FY27 segment revenue", source: "deck p.65, p.66"}
+  - {name: "Consumer / FMCG (RCPL): Campa, Independence, Good Life, Glimmer, dairy and ice cream", what_it_does: "Packaged food, beverages, daily essentials, home and personal care; new dairy category; 6 integrated F&B greenfield projects; Kenya, Australia, GCC and SE Asia expansion", share: "~2% of consolidated revenue (d) 8,266 / 362,268 (RCPL gross revenue, Q2 FY27); RCPL sits in Others in the segment table", base: "Q2 FY27 gross revenue", source: "deck p.36, p.37, p.38, p.11; concall: Pos_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (dairy brand name)"}
+  - {name: "JioStar (JioHotstar: entertainment, sports, digital and linear TV; in Others)", what_it_does: "Media and sports platform; ~440 Mn MAU; launched in Singapore, UK, Canada", share: "~2% of consolidated revenue (d) 6,806 / 362,268 (operating revenue Q2 FY27); stake not stated in pack", base: "Q2 FY27 operating revenue", source: "deck p.45, p.41, p.11"}
+  - {name: "Jio-bp (fuel retail, EV charging, CBG/CNG)", what_it_does: "Retail outlets (2,304 per deck tile), Jio-bp Pulse EV charging at 1,100+ locations, CBG/CNG stations; ownership and perimeter not stated in pack", share: "not_in_document", base: "n/a", source: "deck p.55 (KPI tile values are jumbled in the text; mapping partly unclear)"}
+  - {name: "New Energy (solar modules, cells, ingot, wafer, polysilicon, glass; BESS batteries)", what_it_does: "Solar module capacity above 6 GW, target 20 GW early next year; solar cells nearing 5 GW, target 20 GW in H1 next year; BESS pack-and-container then cells 35-40 GWh; revenue from FY28", share: "not_in_document (no revenue yet)", base: "n/a", source: "deck p.7 (earning contribution from FY28); concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (capacity bullets)"}
+  - {name: "Data-centre and hyperscaler infrastructure (GPU, power, telecom build-out)", what_it_does: "44 MW capex over next 4-6 months, plus 120 MW planned; entity doing it not named in the concall summary", share: "not_in_document", base: "n/a", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (capacity bullet)"}
+company_leads_with:
+  - {fact: "O2C EBITDA Rs 25,203 cr, +67.9% YoY (+Rs 10,195 cr) and +48.2% QoQ from Rs 17,010 cr; record, driven by tight fuel and feedstock markets (gasoline, diesel and jet cracks; Brent Rs 97 vs 69 pre-conflict)", period: "Q2 FY27", base: "consolidated, segment O2C", source: "deck p.48, p.50, p.11"}
+  - {fact: "Jio Platforms IPO Rs 30,188 cr (US$3.2 bn), listed at a 26.7% premium, market cap Rs 13.1 lakh cr on day 1, second most valuable company after RIL", period: "Q2 FY27", base: "JPL, listing-date values", source: "deck p.14, p.6"}
+  - {fact: "Group EBITDA Rs 62,409 cr, +23.9% YoY (+Rs 12,042 cr), highest ever; PAT Rs 29,550 cr, +33.8% YoY, record on a recurring basis", period: "Q2 FY27", base: "consolidated", source: "deck p.10, p.6 (note on recurring basis)"}
+  - {fact: "Digital Services EBITDA Rs 22,223 cr, +17.7% YoY (+Rs 3,341 cr); JPL consolidated EBITDA Rs 21,879 cr, +16.6%, margin 54.1%; 542.4 Mn subscribers (+36 Mn YoY), 300 Mn 5G", period: "Q2 FY27", base: "segment (digital services) and JPL consolidated", source: "deck p.11, p.18, p.15"}
+  - {fact: "Retail EBITDA before one-time Rs 6,228 cr, -8.6% YoY; reported Rs 6,120 cr (-10.2%) after a Rs 108 cr one-time impairment (7-Eleven); gross revenue Rs 91,716 cr, +6.4%; margin 7.8% vs 9.0%; festive season shifted into Q3", period: "Q2 FY27", base: "Retail (RRVL)", source: "deck p.24, p.21, p.11"}
+  - {fact: "Net debt Rs 117,140 cr at Sep-26, down Rs 5,774 cr from Rs 122,914 cr at Jun-26; net debt/annualised EBITDA 0.47x (Jun-26: 0.57x)", period: "Sep-26", base: "consolidated", source: "deck p.12"}
+  - {fact: "New Energy: solar module capacity above 6 GW, target 20 GW early next year; management expects revenue from the new energy complex in FY28", period: "Q2 FY27 (as of call)", base: "New Energy segment", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (New energy commissioning bullet); deck p.7"}
+memory_draft_check: []
+kpis:
+  - {id: o2c_ebitda, name_in_document: "Oil to Chemicals EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.11, p.48", kind: own, latest: {value: 25203, period: "Q2 FY27", base: "consolidated segment", source: "deck p.48"}}
+  - {id: o2c_throughput, name_in_document: "Refinery throughput", unit: "MMT", disclosed: yes, where: "deck p.49", kind: own, latest: {value: 20.6, period: "Q2 FY27 (Q2 FY26: 20.8)", base: "consolidated", source: "deck p.49"}}
+  - {id: jio_subscribers, name_in_document: "Total customer base", unit: "Mn", disclosed: yes, where: "deck p.15, p.17", kind: own, latest: {value: 542.4, period: "Q2 FY27 (Jun-26 533.3)", base: "JPL", source: "deck p.17"}}
+  - {id: jio_arpu, name_in_document: "Connectivity ARPU (exit quarter)", unit: "Rs/month", disclosed: yes, where: "deck p.15, p.17", kind: own, latest: {value: 218.8, period: "Q2 FY27 (+3.5% YoY)", base: "JPL", source: "deck p.17"}}
+  - {id: jpl_ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.17, p.18", kind: own, latest: {value: 54.1, period: "Q2 FY27", base: "JPL consolidated", source: "deck p.18"}}
+  - {id: retail_gross_revenue, name_in_document: "Gross revenue", unit: "Rs cr", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 91716, period: "Q2 FY27", base: "Retail", source: "deck p.24"}}
+  - {id: retail_ebitda_pre_onetime, name_in_document: "EBITDA before one-time charge", unit: "Rs cr", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 6228, period: "Q2 FY27", base: "Retail", source: "deck p.24"}}
+  - {id: retail_stores, name_in_document: "Retail stores", unit: "count", disclosed: yes, where: "deck p.23", kind: own, latest: {value: 19947, period: "Q2 FY27 (303 opened, net 222 lower than Q1)", base: "Retail", source: "deck p.23"}}
+  - {id: grocery_b2c_online_growth, name_in_document: "Grocery B2C online revenue YoY", unit: "%", disclosed: yes, where: "deck p.21, p.30", kind: own, latest: {value: 42, period: "Q2 FY27", base: "Retail", source: "deck p.30"}}
+  - {id: net_debt_to_ebitda, name_in_document: "Net debt to EBITDA (annualised)", unit: "x", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 0.47, period: "Sep-26", base: "consolidated", source: "deck p.12"}}
+  - {id: capex_quarter, name_in_document: "Capex", unit: "Rs cr", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 38153, period: "not stated (Q2 or H1 FY27)", base: "consolidated", source: "deck p.12"}}
+  - {id: kgd6_gas_production, name_in_document: "KG D6 gas production (RIL share)", unit: "BCFe", disclosed: yes, where: "deck p.66", kind: own, latest: {value: 57.8, period: "Q2 FY27 (-9.0% YoY from 63.5)", base: "RIL share", source: "deck p.66"}}
+  - {id: oil_condensate_realization, name_in_document: "Oil / condensate realization", unit: "$/bbl", disclosed: yes, where: "deck p.65", kind: own, latest: {value: 98.9, period: "Q2 FY27 (Q2 FY26: 71.2)", base: "O&G segment", source: "deck p.65"}}
+  - {id: jiostar_mau, name_in_document: "Platform MAUs (JioHotstar)", unit: "Mn", disclosed: yes, where: "deck p.41", kind: own, latest: {value: 440, period: "Q2 FY27 (+10% YoY)", base: "JioStar", source: "deck p.41"}}
+guidance:
+  - {item: "Group EBITDA: double in two years", status: given, value: "directional only; no base or target figure in pack; timeline could slip by a year", perimeter: "perimeter not stated", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (targets bullet)"}
+  - {item: "Jio: sustainable high-teen growth", status: given, value: "high-teens growth (directional)", perimeter: "Jio (JPL)", source: "deck p.8; concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (Jio bullet)"}
+  - {item: "New Energy: earnings and revenue contribution from FY28", status: given, value: "FY28 (no amount)", perimeter: "New Energy complex", source: "deck p.7; concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (new energy bullets)"}
+  - {item: "Retail: conversion of scale into value", status: given, value: "FY28-FY29", perimeter: "Retail (digital commerce funded by store profits)", source: "deck p.25; concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (retail bullets)"}
+  - {item: "Online grocery EBITDA target", status: given, value: "reaffirmed; the target figure is not in the pack", perimeter: "online grocery (Retail)", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (online grocery bullet)"}
+  - {item: "Retail margin recovery", status: given, value: "over the next 2-3 quarters via store reshaping and space productivity; no margin figure", perimeter: "Retail", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (margin recovery bullet)"}
+  - {item: "Refining margins and cracks", status: given, value: "expected to stay elevated near term; no figure", perimeter: "O2C", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (refining bullets)"}
+  - {item: "Group annual capex", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck p.12 gives Q2/H1 capex Rs 38,153 cr only; concall gives MW figures, no Rs amount"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Consolidated net debt Rs 117,140 cr; annualised EBITDA Rs 249,636 cr; Jun-26 net debt Rs 122,914 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.12"}
+  - {fact: "JPL consolidated Q2 FY27: operating revenue Rs 40,475 cr, EBITDA Rs 21,879 cr, PAT Rs 8,387 cr, net leverage 0.10x (annualised)", base: "JPL consolidated", source: "deck p.18, p.17"}
+  - {fact: "JPL IPO size Rs 30,188 cr (US$3.2 bn); listed at 26.7% premium; market cap Rs 13.1 lakh cr on day 1 (Rs 13,00,000 cr+ per deck p.6)", share_count: "not stated in pack", source: "deck p.14, p.6"}
+  - {fact: "RIL-level share count and market cap: not in pack; RIL stake in JPL and in RRVL: not stated in pack", source: "not in pack (gap)"}
+  - {fact: "O2C Q2 FY27 revenue Rs 231,601 cr, EBITDA Rs 25,203 cr (margin 10.9%); Q1 FY27 revenue Rs 201,803 cr, EBITDA Rs 17,010 cr", base: "O2C segment", source: "deck p.48"}
+  - {fact: "Retail Q2 FY27: net revenue Rs 80,220 cr; EBITDA Rs 6,120 cr after Rs 108 cr one-time impairment; PAT Rs 2,611 cr (RRVL)", base: "Retail (RRVL)", source: "deck p.24, p.10"}
+  - {fact: "Digital Services segment Q2 FY27 EBITDA Rs 22,223 cr (Q2 FY26: 18,882); segment total Rs 62,409 cr = 25,203 + 22,223 + 6,120 + 4,901 + 3,962 (d) check", base: "segment, reported", source: "deck p.11"}
+  - {fact: "New Energy: no Rs amount for capex in pack; capacity targets: solar modules above 6 GW to 20 GW early next year; solar cells nearing 5 GW to 20 GW in H1 next year; BESS 35-40 GWh cell capacity, ramp Jun-Dec next year", base: "New Energy", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (new energy bullets)"}
+  - {fact: "Data-centre / hyperscaler build-out: 44 MW capex over next 4-6 months, 120 MW more planned; no Rs amount", base: "entity not named", source: "concall: Plan_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (capacity bullet)"}
+break_signals:
+  - {signal: "Retail EBITDA before one-time -8.6% YoY; margin 7.8% vs 9.0% (-120 bps)", source: "deck p.24"}
+  - {signal: "Retail PAT -24.3% YoY to Rs 2,611 cr", source: "deck p.24"}
+  - {signal: "O2C is ~40% of group EBITDA (d) 25,203 / 62,409; the company says recovery in disrupted markets takes 6-9 months at best, longer if conditions worsen", source: "deck p.48; concall: Neg_RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5.json (geopolitical bullet)"}
+  - {signal: "KG-D6 gas production -9.0% YoY (57.8 vs 63.5 BCFe)", source: "deck p.66"}
+  - {signal: "JPL finance cost +40.3% YoY to Rs 3,009 cr; group finance cost +24.2% to Rs 8,481 cr", source: "deck p.18, p.10"}
+  - {signal: "Retail net store count 222 lower than Q1; 303 stores opened", source: "deck p.23"}
+  - {signal: "Q2 and Q3 to be read together: festive season sits entirely in Q3", source: "deck p.34, p.21"}
+  - {signal: "Domestic gas ceiling price for KG-D6 revised to $9.89/MMBtu for H2 FY27", source: "deck p.68"}
+web_facts: []
+flags: []

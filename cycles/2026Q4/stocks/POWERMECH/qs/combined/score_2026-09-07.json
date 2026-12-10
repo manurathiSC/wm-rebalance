@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "POWERMECH",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for POWERMECH in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for POWERMECH in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "ICICI Securities rates Buy with TP INR 2,950 implying +17% upside, valuing at 15x FY28E earnings",
+      "Specific MDO catalysts with timelines: Tasra washery hot commissioning by Nov–Dec’26; guided MDO revenue INR 5bn in FY27 and INR 11–12bn in FY28; production targets ~3mt in FY27 ramping to 4–4.2mt in FY28",
+      "Order inflow visibility anchored by management’s reiterated FY27 OI target of INR 120bn, medium-term pipeline INR 700–750bn and near-term bidding pool INR 250–300bn",
+      "Backlog strength supports execution: ex-MDO order book INR 162bn and overall backlog INR 554bn (book-to-bill ~2.5x)",
+      "Execution capacity and mix shift catalysts: workforce scaled to ~50,000; ability to execute up to INR 100bn annual revenue on current balance sheet; entry into O&M (e.g., Mumbai Monorail) alongside thermal capex cycle",
+      "Margin expansion thesis tied to MDO ramp-up with FY27 EBITDA margin guidance maintained at 12.5%"
+    ],
+    "brs": [
+      "Worst broker-flagged risk is execution on MDO projects (KBP/Tasra); a slowdown would directly jeopardize the revenue/margin trajectory and force TP/model reassessment",
+      "Lower-than-expected order inflows cited as a key risk, given the investment case is predicated on converting a large bidding funnel (FY27 OI target INR 120bn)",
+      "Near-term margin sensitivity already visible: Q1FY27 EBITDA margin moderated to 10.3% due to higher overburden costs and royalty reset",
+      "Financial framework acknowledges that deviations in working capital or capex would impair FCF and valuation metrics despite improving ROCE/ROE trajectory",
+      "No governance, regulatory, or legal flags raised; broker maintains Buy, indicating risks are operational/manageable rather than structural"
+    ],
+    "nps": [
+      "Company-specific, named order: Rs 1,008.90 crore contract from JSW Thermal Energy Ltd. for civil and structural works at a 2x800 MW thermal power project in West Bengal, with a 36-month execution timeline (dated 2026-06-22)",
+      "Article explicitly states these wins are expected to strengthen the order book and enhance revenue visibility, indicating fundamental impact rather than generic sector chatter",
+      "Additional context of recent wins (Rs 710 crore Maharashtra thermal facility; Rs 266.26 crore Adani Infrastructure; Rs 296 crore Mumbai Monorail O&M; a South Western Railway contract) reinforces momentum, though the JSW win is the most material single item",
+      "This item clears the margin filter decisively (positive 0.95 − negative 0.00 = +0.95) and is unambiguously company-specific"
+    ],
+    "nns": [
+      "No articles in the NNS candidate pool: both retrieved items have strongly positive margins (e.g., +0.95 and +0.85) with negative sentiment at 0.00",
+      "No enforcement actions, fraud/accounting allegations, or default/bankruptcy reported in the window — no auto-cap triggers",
+      "Coverage contains no company-specific negatives such as project delays, disputes, guidance misses, or executive exits",
+      "News flow is dominated by order wins and positive stock performance (shares up ~5% intraday post-announcement), leaving no substantive negative developments to weigh"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 27,
+      "news": 0
+    },
+    "max_age_days": 27,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for POWERMECH in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERMECH/broker/Q1FY27/score_7ac3f491c41d096235fc116c_n1.json",
+      "anchor_date": "2026-08-11",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "7ac3f491c41d096235fc116c"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERMECH/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

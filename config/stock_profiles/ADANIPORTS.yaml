@@ -1,5 +1,7 @@
 ticker: ADANIPORTS
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/ADANIPORTS/broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json", kind: broker, period: "Q2 FY27 update; FY25 to FY29E financials; Dec-27 / Dec-28E valuation", doc_date: 2026-12-06}
@@ -27,7 +29,7 @@ segments:
   - {name: "Vizhinjam (AVVPL)", what_it_does: "Vizhinjam port, Phase 2 scheduled for delivery by December 2028, on track per management; shown as a separate line in the broker SOTP", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (Vizhinjam bullet); broker p.4 (Exhibit 10)"}
   - {name: "Dry bulk and coastal coal", what_it_does: "Coal and iron-ore handling; Dhamra iron-ore exports hit by an export ban after a vessel incident; coastal coal share lower at discharge ports; rail-sea-rail strategy", share: "not_in_this_document", base: "n/a", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Dry Bulk bullet); concall: Plan_ADANIPORTS_Q2FY27_6aea (coastal coal bullet)"}
   - {name: "SEZ, land and warehousing", what_it_does: "Mundra empty-container yard on 120 acres (full), plans for 200 more acres and an integrated warehouse; industrial-zone development at Krishnapatnam and Dhamra", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Commercial Monetization bullet); concall: Plan_ADANIPORTS_Q2FY27_6aea (SEZ bullet)"}
-  - {name: "Evos BV (European liquid storage; agreed to acquire 100%)", what_it_does: "Eight port-based liquid terminals in five countries; take-or-pay, CPI-linked contracts with Tier-1 customers; blending and distribution; capacity from about 5.5 to 11.5 million cubic metres (see flags)", share: "CY25 revenue EUR 392 mn; EBITDA margin 56%; not in APSEZ revenue yet (pending closing)", base: "Evos CY25 (not APSEZ)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef (Evos); concall: Pos_ADANIPORTS_Q2FY27_6aef (Evos bullets)"}
+  - {name: "Evos BV (European liquid storage; agreed to acquire 100%)", what_it_does: "Eight port-based liquid terminals in five countries; take-or-pay, CPI-linked contracts with Tier-1 customers; blending and distribution; capacity from about 5.5 to 11.5 million cubic metres", share: "CY25 revenue EUR 392 mn; EBITDA margin 56%; not in APSEZ revenue yet (pending closing)", base: "Evos CY25 (not APSEZ)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef (Evos); concall: Pos_ADANIPORTS_Q2FY27_6aef (Evos bullets)"}
   - {name: "GMB (Pipavav) concession", what_it_does: "Concession process progressing; comfort letter issued to Pipavav", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (GMB bullet)"}
 company_leads_with:
   - {fact: "Q2 FY27 consolidated revenue Rs 11,340 cr, up 24% YoY; EBITDA Rs 6,807 cr, up 23% (d) margin 60.0%", period: "Q2 FY27", base: "consolidated", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea"}
@@ -66,7 +68,19 @@ guidance:
   - {item: "Evos closing", status: given, value: "regulatory approvals and works council consultation to begin immediately; detailed plan after due diligence and closing", source: "concall: Plan_ADANIPORTS_Q2FY27_6aef (first and business-plan bullets)"}
   - {item: "Acquisition pipeline", status: given, value: "more than 20 international opportunities under evaluation; only accretive deals; focus on container and liquid assets in developed markets", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (international bullets); concall: Plan_ADANIPORTS_Q2FY27_6aef (pipeline bullet)"}
   - {item: "Fiscal PAT and EBITDA margin beyond FY27", status: not_in_this_document, value: null, source: "concall: OverallSummary and Plan read for both calls; broker p.1 and p.5 contain broker forecasts, not company guidance"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pb (book is historic cost; default)", "ev_ebitda_ttm on current EV with Evos in the EBITDA or the deal debt left out (Evos not closed, not in consolidated)"]
+  reason: "A port owner earns on volume through long-life assets, so EV/EBITDA is the main measure; capacity per tonne is a cross-check, and the pending Evos deal and the non-port lines are separate parts."
+  follows: "infra/ports note section 4 (SOTP for multi-segment owners)"
+  sotp_parts:
+    - {part: "Ports (domestic and international)", method: "ev_ebitda_ttm on consolidated port EBITDA", input: "Q2 FY27 international ports EBITDA share (deck-based segment data); domestic split not_in_profile"}
+    - {part: "Logistics and marine", method: "EV/EBITDA on segment EBITDA", input: "not_in_profile (segment levels not in documents; broker SOTP EBITDA is an estimate)"}
+    - {part: "Evos BV (European liquid storage, not yet closed)", method: "EV/EBITDA on the deal, shown apart from consolidated EV", input: "EV EUR 2.56 bn, equity EUR 1.18 bn, CY25 EBITDA margin 56% (concall: OverallSummary_ADANIPORTS_Q2FY27); web facts carry URL and date and do not become KPI values"}
+  needs_input: ["ev_per_tonne: port capacity in the profile (volumes only), metric not computed by code", "sotp_parts: logistics and marine segment EBITDA, domestic port split", "Evos: closing date and acquisition debt; consolidated EV excludes it until closing"]
 valuation_inputs:
   - {fact: "Broker target price Rs 2,300 (previous Rs 2,200), dated 2026-12-06; target date printed as Dec-27 on p.1 and valuation on Dec-28E on p.4 (see flags)", share_count: "n/a", source: "broker p.1 (header and TP box); broker p.4 (Exhibit 10); broker p.6 (recommendation history)"}
   - {fact: "Report price Rs 1,917 at 2026-12-06; market cap Rs 4,417 bn; 2,304.0 mn shares outstanding", share_count: "2,304.0 mn (broker p.1); 2,304 mn in FY26 and FY27E (broker p.5)", balance_sheet_date: "not_in_this_document", source: "broker p.1 (Stock Data)"}
@@ -75,7 +89,7 @@ valuation_inputs:
   - {fact: "KTLPL: upfront cash about Rs 6.8 bn for 100%; capital employed Rs 13 bn (FY29) rising to Rs 27 bn (FY32-35) per broker; capex Rs 20 bn+ over 10 years", period: "FY29-FY35", base: "KTLPL standalone", source: "broker p.1 (Deal contours); broker p.3 (Exhibit 6)"}
   - {fact: "Evos BV: enterprise value EUR 2.56 bn; equity value EUR 1.18 bn; CY25 revenue EUR 392 mn; 56% EBITDA margin; 'all-cash', debt-funded", period: "CY25", base: "Evos standalone (not in APSEZ consolidated yet)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef; concall: Pos_ADANIPORTS_Q2FY27_6aef"}
   - {fact: "FY26 consolidated: revenue Rs 387,358 mn; EBITDA Rs 228,514 mn; adjusted PAT Rs 138,352 mn; reported PAT Rs 128,062 mn", period: "FY26", base: "consolidated, broker", source: "broker p.5 (Profit & Loss)"}
-  - {fact: "FY27E consolidated: revenue Rs 452,159 mn; EBITDA Rs 269,025 mn (or 270,489 on p.4, see flags); adjusted PAT Rs 154,458 mn", period: "FY27E", base: "consolidated, broker estimate", source: "broker p.1 (Financial snapshot); broker p.5; broker p.4 (Exhibit 9)"}
+  - {fact: "FY27E consolidated: revenue Rs 452,159 mn; EBITDA Rs 269,025 mn; adjusted PAT Rs 154,458 mn", period: "FY27E", base: "consolidated, broker estimate", source: "broker p.1 (Financial snapshot); broker p.5; broker p.4 (Exhibit 9)"}
   - {fact: "FY27E capex Rs 178,433 mn; FY26 capex Rs 153,203 mn (cash flow)", period: "FY26 actual, FY27E", base: "consolidated, broker", source: "broker p.5 (Cash flows)"}
   - {fact: "Broker SOTP segment EBITDA (Dec-28E, Rs bn): domestic ports ex AVVPL 265; international ports 36; marine 25; logistics 18; AVVPL (Vizhinjam) 5", period: "Dec-28E", base: "broker estimate", source: "broker p.4 (Exhibit 10)"}
   - {fact: "Q2 FY27 consolidated revenue Rs 11,340 cr and EBITDA Rs 6,807 cr (company); broker quarterly base not given in the report", period: "Q2 FY27", base: "consolidated", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea"}
@@ -87,12 +101,10 @@ break_signals:
   - {signal: "Dhamra iron-ore exports hit by an export ban after a vessel incident (described as a lasting volume setback)", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Dry Bulk bullet)"}
   - {signal: "Q1 container throughput disrupted (manual storage, congestion), improved since: transshipment volumes above 800,000 in August", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Temporary Container bullet)"}
   - {signal: "Leverage after Evos: pro forma net debt/EBITDA 2.76x vs 2.5x target, with return to target by end-FY27 (company) or next year (Plan)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef; Neg_ADANIPORTS_Q2FY27_6aef; Plan_ADANIPORTS_Q2FY27_6aea (leverage bullet)"}
-web_facts: []
+web_facts:
+  - {fact: "Karanja Terminal (KTLPL): existing capacity about 5 mntpa, target 10 mntpa with Rs 2,000 cr+ over about 10 years; NCLT Mumbai approved the Rs 682.01 cr resolution plan, giving APSEZ 100%; 17th domestic port. Confirms the broker's 671 mntpa is not Karanja's own capacity", source: web, url: "https://www.businesstoday.in/latest/corporate/story/adani-ports-adds-17th-domestic-port-to-acquire-karanja-terminal-for-rs-682-crore-571484-2026-12-06", date: 2026-12-06}
+  - {fact: "Evos BV: 100% from Igneo Infrastructure Partners, all-cash, debt-funded; EV EUR 2.56 bn, equity about EUR 1.18 bn (subject to closing adjustments); 11.7x CY25 EV/EBITDA (CY25 revenue EUR 392 mn, EBITDA EUR 219 mn); subject to regulatory approvals and works council consultation; announced 5 Nov 2026", source: web, url: "https://www.deccanherald.com/business/adani-ports-to-acquire-100-evos-bv-at-enterprise-value-of-256-billion-euros-4208603", date: 2026-11-05}
+  - {fact: "APSEZ net debt/EBITDA 1.8x at 30 Sep 2026 (Q2 FY27; Q1 FY27 1.9x), TTM basis; guidance ceiling up to 2.5x unchanged; gross debt Rs 57,717 cr, cash Rs 12,502 cr. Pre-Evos", source: web, url: "https://www.freepressjournal.in/business/apsez-q2-net-profit-jumps-to-3682-crore-revenue-hits-11340-crore-fy27-guidance-increased", date: 2026-10-28}
 flags:
-  - {type: source_conflict, detail: "Karanja capacity: broker p.1 says KTLPL 'existing capacity of 671mntpa' (first page text); the same page and p.3 (Exhibit 7) give 5 mntpa. 671 mntpa looks like a group figure; not reconciled in the report."}
-  - {type: total_mismatch, detail: "Broker p.4 Exhibit 10: EV sum of components 4,243 + 438 + 362 + 347 = 5,390 (d) vs subtotal 5,391 (ok); equity-value subtotal printed 5,168 vs component equity sum 4,243 + 438 + 362 + 347 = 5,390 (d); per-share components 1,842 + 190 + 157 + 151 = 2,340 (d) vs subtotal printed 2,243; EBITDA components 265 + 36 + 25 + 18 = 344 (d) vs subtotal printed 345; total EBITDA 351 printed vs 350 (d) incl. AVVPL 5."}
-  - {type: period_conflict, detail: "TP horizon: broker p.1 says 'Dec-27' (12M target, 'raise our Dec-27E TP'); broker p.4 Exhibit 10 values on Dec-28E EBITDA. Both printed."}
-  - {type: total_mismatch, detail: "FY27E EBITDA: broker p.1 and p.5 Rs 269,025 mn (margin 59.5%); broker p.4 Exhibit 9 Rs 270,489 mn (margin 59.8%) for both old and new. FY25 and FY26 EBITDA in the broker p.2 chart (181,405 and 228,425) differ from p.1 and p.5 (184,213 and 228,514)."}
-  - {type: basis_conflict, detail: "Leverage: broker p.1 'net debt/FY27E EBITDA ~2.5x incl. Evos'; concall Pos_ADANIPORTS_Q2FY27_6aea 'net debt to EBITDA 1.8x' (period not stated); concall Overall/Plan_6aef 'pro forma 2.76x'. Timing of return to 2.5x: 'by end-FY27' (Overall_6aef) vs 'normalize around 2.5x next year' (Plan_ADANIPORTS_Q2FY27_6aea)."}
-  - {type: unit_check, detail: "Evos capacity: Pos_ADANIPORTS_Q2FY27_6aef says 'about 5.5 mn cubic metres to roughly 11.5 mn cubic metres, or around 37 million metric tons' (d) 37 MT / 11.5 mn m3 = 3.2 t per m3, which does not fit liquid storage. Not resolved from the pack."}
-  - {type: data_inconsistent, detail: "Broker p.1 stock data: free float printed as 0.3%, while promoters 66.0%, FPIs 15.9% and MFs 13.3% are shown for Sep-26 (sum 95.2%, d). Free float cannot be checked from the pack."}
+  - {type: basis_conflict, detail: "Leverage basis: 1.8x is reported Q2 FY27 (pre-Evos, concall Pos_6aea); ~2.5x is broker net debt/FY27E EBITDA incl. Evos (broker p.1); 2.76x is pro forma at Evos closing (concall Overall_6aef)."}
+  - {type: period_conflict, detail: "TP horizon: broker p.1 calls Rs 2,300 a Dec-27 target; broker p.4 Exhibit 10 values on Dec-28E EBITDA."}

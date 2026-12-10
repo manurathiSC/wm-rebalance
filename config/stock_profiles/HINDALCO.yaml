@@ -1,5 +1,7 @@
 ticker: HINDALCO
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/HINDALCO/ppt/Q2FY27/PPT_HINDALCO_Q2FY27_bed724c5091912a72c784df9.json", kind: deck, period: "Q2 FY27 / H1 FY27 (earnings presentation; FY26 comparatives; Mar-27 renewable exit target)", doc_date: 2026-11-06}
@@ -21,7 +23,7 @@ segments:
   - {name: "Bay Minette (Novelis, 600 kt rolling and recycling, US)", what_it_does: "Greenfield 600 kt facility; first cold-rolled coil Sept 2026; first hot-mill coil Q4 FY27; commercial shipments from Q1 FY28", share: "not_in_document (inside Novelis)", base: "n/a", source: "deck p.4, p.32; concall: Plan_HINDALCO"}
   - {name: "Specialty alumina (PPT hydrate, white fused alumina, tabular)", what_it_does: "PPT hydrate plant commissioned (20 kt); white fused alumina (90 kt) about to launch; target about 1 mn t specialty alumina; AluChem arrangement terminated; external partnerships for tabular alumina", share: "not_in_document", base: "n/a", source: "deck p.33; concall: Pos_HINDALCO (specialty alumina), Plan_HINDALCO"}
   - {name: "Captive coal mines (Chakla, Bandha, Meenakshi)", what_it_does: "Under execution: Chakla and Bandha 5 MTPA each, Meenakshi 12 MTPA; captive supply to cut aluminium cost curve; Bandha coal expected H2 next FY, Chakla mid next year (concall)", share: "not_in_document (no output yet)", base: "n/a", source: "deck p.33; concall: Plan_HINDALCO (captive coal mines)"}
-  - {name: "Renewable energy and RTC captive power (Aditya 65 MW RTC)", what_it_does: "Installed renewables 643 MW at Sep-26 (solar 379, wind 260, hydel 4); target 884 MW at Mar-27 exit; 65 MW round-the-clock plant at Aditya operational; hybrid pump-storage 125 MW (deck) / additional 125 MW (concall), see flags", share: "not_in_document", base: "n/a", source: "deck p.3, p.14; concall: Plan_HINDALCO (renewable)"}
+  - {name: "Renewable energy and RTC captive power (Aditya 65 MW RTC)", what_it_does: "Installed renewables 643 MW at Sep-26 (solar 379, wind 260, hydel 4); target 884 MW at Mar-27 exit; 65 MW round-the-clock plant at Aditya operational; hybrid pump-storage 125 MW (deck) / additional 125 MW (concall)", share: "not_in_document", base: "n/a", source: "deck p.3, p.14; concall: Plan_HINDALCO (renewable)"}
   - {name: "AV Minerals (stake, perimeter and business not described)", what_it_does: "Consolidated PAT includes an impact of Rs (106) cr from AV Minerals in Q2 FY27; nature of the business not described in the pack", share: "not_in_document", base: "Q2 FY27 PAT impact", source: "deck p.21 (footnote)"}
   - {name: "Hindalco (India) business as a whole (HIL)", what_it_does: "India-only P&L: Q2 revenue Rs 36,123 cr (+42%), segment EBITDA Rs 9,011 cr (+66%), PAT Rs 5,852 cr (+91%) with effective tax rate 25% vs 29% from the new tax regime effective 1 Apr 2026", share: "39% of Q2 consolidated revenue (d) 36,123 / 91,708", base: "Q2 FY27 (India)", source: "deck p.21, p.37"}
 company_leads_with:
@@ -50,7 +52,7 @@ kpis:
   - {id: net_debt_sep26, name_in_document: "Net debt (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 80435, period: "30 Sep 2026", base: "consolidated", source: "deck p.25"}}
   - {id: net_debt_ebitda, name_in_document: "Net debt / EBITDA (x)", unit: "x", disclosed: yes, where: "deck p.2, p.25", kind: own, latest: {value: 1.80, period: "Sep-26", base: "consolidated, LTM", source: "deck p.25"}}
   - {id: roce_cons, name_in_document: "ROCE (consolidated, %)", unit: "%", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 24, period: "Sep-26", base: "EBIT before exceptional items excl. treasury / average capital employed (definition on p.25)", source: "deck p.25"}}
-  - {id: capex_h1, name_in_document: "Capex (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.25; concall OverallSummary", kind: own, latest: {value: 20719, period: "H1 FY27 (consolidated, as in net debt bridge)", base: "consolidated (scope vs concall Plan, see flags)", source: "deck p.25"}}
+  - {id: capex_h1, name_in_document: "Capex (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.25; concall OverallSummary", kind: own, latest: {value: 20719, period: "H1 FY27 (consolidated, as in net debt bridge)", base: "consolidated", source: "deck p.25"}}
   - {id: ocf_h1, name_in_document: "Cash flow from operations (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.25; concall OverallSummary", kind: own, latest: {value: 23319, period: "period not labelled in deck; concall uses the same figure with capex", base: "consolidated", source: "deck p.25; concall: OverallSummary_HINDALCO_Q2FY27"}}
   - {id: renewable_mw, name_in_document: "Installed renewable capacity (MW)", unit: "MW", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 643, period: "Sep-26", base: "India", source: "deck p.14"}}
   - {id: ltifr_q2, name_in_document: "LTIFR", unit: "rate", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 0.16, period: "Q2 FY27", base: "Hindalco India", source: "deck p.10"}}
@@ -62,18 +64,30 @@ guidance:
   - {item: "Novelis deleveraging", status: given, value: "positive FCF and start deleveraging by FY27 exit; leverage peak near 4x in Q4 then 2.5-2.8x over two years", source: "deck p.32; concall: Plan_HINDALCO"}
   - {item: "Bay Minette commercial shipments", status: given, value: "from Q1 FY28; first hot-mill coil Q4 FY27", source: "deck p.4, p.32; concall: Plan_HINDALCO"}
   - {item: "Oswego insurance recoveries", status: given, value: "further $47m to flow into EBITDA by FY-end", source: "concall: Plan_HINDALCO"}
-  - {item: "Copper EBITDA", status: given, value: "about Rs 1,200 cr per quarter normalised; run rate Rs 1,200-1,300 cr (see flags)", source: "concall: Plan_HINDALCO; Pos_HINDALCO"}
+  - {item: "Copper EBITDA", status: given, value: "about Rs 1,200 cr per quarter normalised; run rate Rs 1,200-1,300 cr", source: "concall: Plan_HINDALCO; Pos_HINDALCO"}
   - {item: "Aluminium cost", status: given, value: "+5% Q2 to Q3, easing in Q4 as coal supply normalises", source: "concall: Neg_HINDALCO; Plan_HINDALCO"}
   - {item: "Regional premium (MJP)", status: given, value: "Q3 about 270; Q4 $200-250", source: "concall: Plan_HINDALCO"}
   - {item: "Downstream EBITDA per tonne", status: given, value: "above $300 per tonne target", source: "concall: Plan_HINDALCO"}
   - {item: "Alumina index", status: given, value: "from about $350/t towards $400/t next year", source: "concall: Plan_HINDALCO"}
-  - {item: "Capex", status: given, value: "India about Rs 12,000-13,000 cr for FY27 (about Rs 6,000 cr in H1); consolidated FY28-29 elevated; Novelis about $500-600m a year (see flags)", source: "concall: Plan_HINDALCO"}
+  - {item: "Capex", status: given, value: "India about Rs 12,000-13,000 cr for FY27 (about Rs 6,000 cr in H1); consolidated FY28-29 elevated; Novelis about $500-600m a year", source: "concall: Plan_HINDALCO"}
   - {item: "Consolidated net debt to EBITDA", status: given, value: "around 2x (Plan) / below 2x (Plan, another bullet)", source: "concall: Plan_HINDALCO"}
   - {item: "Coal mines", status: given, value: "Bandha coal H2 next FY; Chakla mid next year", source: "concall: Plan_HINDALCO"}
   - {item: "Projects dated", status: given, value: "Pakhajan copper recycling Dec 2026; Aditya refinery and first 180 kt smelter line Dec 2027; next smelter line and copper smelter Dec 2028; Mahan in approval", source: "concall: Plan_HINDALCO"}
   - {item: "Consolidated revenue or PAT guidance", status: not_in_this_document, value: null, source: "deck (whole) and all four concall files read; no P&L target found"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck and concall read; not in pack"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "ev_per_tonne across the group (rolled products, copper and alumina do not share one tonne basis)"]
+  reason: "Spread business on LME-linked metal; one consolidated net debt mixes India and Novelis, so the group multiple is read beside the parts."
+  follows: "metal/aluminium note section 4, with the SOTP adjustment the note leaves to the manager. Profile says holding_company false, but Novelis qualifies under rule 3 as a separate large business (own US GAAP reporting, own leverage), so parts are given. MANAGER CALL at S1: apply the SOTP or keep the single group multiple. Metal rules M1-M7 and D2 (metal_tracker/PLAN.md) are open and could change eligibility, not the method."
+  sotp_parts:
+    - {part: "Hindalco India aluminium (upstream, alumina, downstream)", method: "ev_ebitda on India segment EBITDA, India net debt only", input: "segment EBITDA (deck p.4-5, Q2 FY27); India-only net debt not_in_profile"}
+    - {part: "Copper (India)", method: "ev_ebitda on copper segment EBITDA, adjusted for non-repeatable items", input: "segment EBITDA (deck p.5, p.30; concall Neg_HINDALCO for non-repeatable items)"}
+    - {part: "Novelis", method: "ev_ebitda on adjusted EBITDA, read with EBITDA per tonne shipped, Novelis net debt only", input: "adjusted EBITDA and EBITDA per tonne (deck p.27); Novelis net debt not_in_profile"}
+  needs_input: ["sotp: India-only net debt and Novelis standalone net debt, not split in valuation_inputs (only consolidated net debt, deck p.25)", "sotp: copper EBITDA excluding the one-time gains, not quantified in profile beyond the concall note", "sotp: multiples per part are not in code; manager to set at S1 if SOTP is approved", "ev_ebitda_ttm: EV uses Mar-26 net debt, not the Sep-26 figure in the deck (per sub-sector note)"]
 valuation_inputs:
   - {fact: "Consolidated Q2 FY27: revenue Rs 91,708 cr; EBITDA Rs 13,757 cr; PBDT Rs 12,824 cr; PBEI Rs 10,310 cr; PBT after exceptional Rs 10,594 cr; PAT Rs 7,533 cr; EPS Rs 33.93", period: "Q2 FY27", base: "consolidated, Ind AS", source: "deck p.3, p.36"}
   - {fact: "Consolidated H1 FY27: revenue Rs 176,533 cr; EBITDA Rs 28,746 cr; PBEI Rs 22,002 cr; exceptional Rs (2,015) cr; PAT Rs 14,546 cr; EPS Rs 65.51", period: "H1 FY27", base: "consolidated", source: "deck p.36"}
@@ -99,12 +113,4 @@ break_signals:
   - {signal: "Heavy capex: consolidated Rs 20,719 cr in H1 alone; FY28-29 capex to stay elevated; large-project EPC capacity in India flagged as a limit", source: "deck p.25; concall: Plan_HINDALCO (next large project sequencing)"}
   - {signal: "Captive coal mines not yet producing; Bandha and Chakla are the structural fix for aluminium costs and come only in FY28", source: "concall: Plan_HINDALCO (captive coal mines)"}
 web_facts: []
-flags:
-  - {type: ebitda_label_mismatch, detail: "Concall OverallSummary and Pos say 'consolidated EBITDA rose 52% to INR13,869 crore'. Deck p.2-3 and p.36 give consolidated EBITDA Rs 13,757 cr (+42%); Rs 13,869 cr is Business Segment EBITDA (p.21, p.36, +52%). Deck figures used."}
-  - {type: capex_scope, detail: "Consolidated H1 capex Rs 20,719 cr (deck p.25; concall OverallSummary). Concall Plan says 'Capex is expected to be about INR12,000 crore this year', with India at Rs 12,000-13,000 cr for FY27 after Rs 6,000 cr in H1 (Plan). Scope of the Rs 12,000 cr figure is not stated; the H1 consolidated figure already exceeds it."}
-  - {type: hybrid_mw_mismatch, detail: "Deck p.14: hybrid pumped storage '35 MW tied up + 90 MW to tie up = 125 MW (FY27 Exit)'. Concall Plan: '35 MW of pump-storage tie-ups ... and an additional 125 MW of RE-RTC capacity'. Total hybrid MW and whether it sits inside the 884 MW target are not clear."}
-  - {type: renewable_q2_label, detail: "Deck p.3 says 173 MW was commissioned 'in Q2'. Deck p.14 shows 470 MW (Mar-26) to 643 MW (Sep-26), which is also +173 MW for the whole half. Q1 additions are not given, so the quarter is not confirmed."}
-  - {type: coal_timing_mismatch, detail: "Deck p.33 lists coal mines (Chakla and Bandha 5 MTPA each; Meenakshi 12 MTPA) with expected commissioning 'FY27' and 'FY29'; the column mapping is not clear. Concall Plan: Bandha to produce coal in the second half of next FY and Chakla around mid next year (both FY28)."}
-  - {type: novelis_currency_basis, detail: "Novelis Q2 net income $210m (deck p.27, US GAAP) vs PAT Rs 1,787 cr (deck p.21), an implied Rs 85.1 per $. Revenue ($5,942m vs Rs 55,585 cr, Rs 93.5 per $) and adjusted EBITDA ($508m vs Rs 4,858 cr, Rs 95.6 per $) imply other rates. Basis difference likely; not reconciled."}
-  - {type: copper_run_rate, detail: "Concall Pos: copper EBITDA 'should remain resilient ... at around INR1,200 crore to INR1,300 crore'. Concall Plan: copper EBITDA 'expected to normalize to around INR1,200 crore per quarter' in the same call."}
-  - {type: concall_date_vs_deck, detail: "Deck p.41 says the earnings call is on Nov 6, 2026 and the results are dated Nov 6 (deck p.1). The concall files in the pack are dated 2026-11-12. Date taken as the pack metadata; not resolved."}
+flags: []

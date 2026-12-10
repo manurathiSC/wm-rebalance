@@ -1,0 +1,13 @@
+{
+  "ticker": "WELENT",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/WELENT/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f4f97c9e-27e5-492c-8129-1e5319a6f2e4.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

@@ -1,0 +1,89 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,mcap_cr,member,118746.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,mcap_cr,member,10179.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,mcap_cr,member,25112.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,mcap_cr,member,6044.8,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,mcap_cr,member,30888.7,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,net_debt_cr,member,-3937.3,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 3838.45 Rs cr at 2026-09-30 not used
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,net_debt_cr,member,-580.7,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1034.0 Rs cr at 2026-09-30 not used
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,net_debt_cr,member,4284.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1336.91 Rs cr at 2026-09-30 not used
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,net_debt_cr,member,-862.5,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 560.17 Rs cr at 2026-09-30 not used
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,net_debt_cr,member,-234.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 3360.28 Rs cr at 2026-09-30 not used
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,ebitda_ttm_cr,member,2398.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/CUMMINSIND/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,ebitda_ttm_cr,member,327.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ebitda_ttm_cr,member,1205.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,ebitda_ttm_cr,member,262.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,ebitda_ttm_cr,member,892.2,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,ev_cr,member,114809.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,ev_cr,member,9599.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ev_cr,member,29397.1,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,ev_cr,member,5182.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,ev_cr,member,30654.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,ev_ebitda_ttm,member,47.88,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,ev_ebitda_ttm,member,29.28,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ev_ebitda_ttm,member,24.38,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,ev_ebitda_ttm,member,19.78,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,ev_ebitda_ttm,member,34.36,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,pe_ltm,member,52.7298,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,pe_ltm,member,41.6033,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_ltm,member,48.7466,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,pe_ltm,member,20.2159,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,pe_ltm,member,52.5104,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,pe_on_5y_avg_eps,member,72.37,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 59.1922 (DB freeze 2026-12-04)
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,pe_on_5y_avg_eps,member,32.6,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 13.9159 (DB freeze 2026-12-04)
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_on_5y_avg_eps,member,62.48,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 27.6126 (DB freeze 2026-12-04)
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,pe_on_5y_avg_eps,member,40.31,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 11.85 (DB freeze 2026-12-04)
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,pe_on_5y_avg_eps,member,54.51,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 50.2951 (DB freeze 2026-12-04)
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.43,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 59.1922 (DB freeze 2026-12-04)
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,ltm_vs_5y_avg_eps,member,0.784,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 13.9159 (DB freeze 2026-12-04)
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.28,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 27.6126 (DB freeze 2026-12-04)
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,ltm_vs_5y_avg_eps,member,2.178,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 11.85 (DB freeze 2026-12-04)
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,ltm_vs_5y_avg_eps,member,1.137,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 50.2951 (DB freeze 2026-12-04)
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,pb,member,14.0112,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,pb,member,4.4148,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pb,member,6.9367,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,pb,member,3.0359,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,pb,member,5.5656,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,dividend_yield,member,1.53,%,ok,,,yes,screener,stocks/CUMMINSIND/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,capital_goods,CUMMINSIND,Cummins India Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,capital_goods,ELECON,Elecon Engineering Company Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,capital_goods,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,capital_goods,POWERICA,Powerica Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,capital_goods,THERMAX,Thermax Limited,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,capital_goods,MEDIAN,,,,mcap_cr,median,25112.3,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,mcap_cr,min,6044.8,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,mcap_cr,max,118746.9,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,net_debt_cr,median,-580.7,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,net_debt_cr,min,-3937.3,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,net_debt_cr,max,4284.8,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,ebitda_ttm_cr,median,892.2,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,ebitda_ttm_cr,min,262.0,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,ebitda_ttm_cr,max,2398.0,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,ev_cr,median,29397.1,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,ev_cr,min,5182.3,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,ev_cr,max,114809.6,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,ev_ebitda_ttm,median,29.28,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,ev_ebitda_ttm,min,19.78,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,ev_ebitda_ttm,max,47.88,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,pe_ltm,median,48.75,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,pe_ltm,min,20.22,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,pe_ltm,max,52.73,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,pe_on_5y_avg_eps,median,54.51,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,pe_on_5y_avg_eps,min,32.6,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,pe_on_5y_avg_eps,max,72.37,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.28,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,ltm_vs_5y_avg_eps,min,0.78,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,ltm_vs_5y_avg_eps,max,2.18,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,pb,median,5.57,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,pb,min,3.04,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,pb,max,14.01,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,dividend_yield,median,1.53,%,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,dividend_yield,min,1.53,%,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,dividend_yield,max,1.53,%,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MEDIAN,,,,pe_median,median,26.01,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MIN,,,,pe_median,min,26.01,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+infra,capital_goods,MAX,,,,pe_median,max,26.01,x,ok,5,,,,,,"members with status ok, holding companies excluded"

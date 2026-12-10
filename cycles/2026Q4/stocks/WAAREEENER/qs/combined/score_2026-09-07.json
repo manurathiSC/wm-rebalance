@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "WAAREEENER",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / renewables (solar manufacturing and energy storage)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.7,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record order book disclosed at ~INR61,500 crore (25.2 GW) vs ~INR50,000 crore prior quarter, with net new orders of ~INR16,000 crore in Q1",
+      "Executed capacity adds: commissioned 3 GW of module capacity at Samakhiali, BESS container production expanded to 5.15 GWh, and transformer business started commercial production",
+      "Concrete new business wins: 1.5 GW BESS EPC order, 1,520 MWh BESS EPC order, ECI agreement for utility-scale solar+BESS in Australia/NZ, and 125 MW HJT module order from the Arizona plant",
+      "U.S. localization scaling: 1.6 GW plant generated ~$12–13m IRA incentives on ~230 MW in the quarter; net IRA realization ~$0.055–0.06/Wp; expected to ramp to 400–500 MW from Q3 and cut conversion cost by $0.01–0.02/Wp",
+      "Strong operating delivery: Q1 revenue up 79.2% YoY to ~INR7,932 crore, EBITDA up 44.4% to ~INR1,440 crore; module volumes sold rose sequentially from 1.9 GW to 3.6 GW",
+      "Integration-led margin expansion path: captive cell output nearly doubled; cell-to-module integration ratio guided to rise from ~20% to ~65% over 2–3 quarters; Indian integrated module+cell economics cited at ~35%–41% margin range",
+      "Strategic tailwinds/incentives locked in: PLI approval of ~INR1,920 crore for integrated wafer–cell, with ~INR2,000 crore incentives expected over 4–5 years as wafer capacity goes live",
+      "Balance sheet supports growth: net cash position with ~INR7,000 crore cash on hand; phased capex (INR22,000–31,500 crore program) largely funded by internal cash/EBITDA with optional QIP approval up to INR10,000 crore"
+    ],
+    "rss": [
+      "Margin compression already impacted results due to global raw material cost increases (metals, China-linked price moves), indicating realized profitability pressure",
+      "Near-term execution headwinds: domestic offtake deferred by ~one quarter; lower export shipments led to a material shortfall in dispatches and operating throughput",
+      "Mitigation and visibility: inventory built in Q1 mapped to firm second-half dispatch schedules; management expects near-full H2 utilization as order book converts",
+      "Recovery vectors articulated: U.S. shipments restarted from Q2, exports from India resuming from August; non-DCR domestic demand expected to strengthen over the next 5–6 months",
+      "Operational de-risking: U.S. local production (1.6 GW) ramping with superior IRA-backed economics; integration into cells/ingots/wafers targeted to lift margins and reduce input exposure",
+      "No legal, regulatory, governance, or liquidity issues acknowledged; company remains net cash with diversified revenue mix and reduced customer concentration"
+    ],
+    "bos": [
+      "Maintained Buy with a 12‑month target price of Rs3,333 vs CMP Rs2,624, signaling upside conviction",
+      "Named, time‑bound catalysts: US commercial shipments expected from Q2FY27; monthly cell production ramp to ~400MW; DCR output targeted to rise from ~800MW in Q1FY27 to ~1.5GW by Q3FY27",
+      "Record order book of Rs615bn (25.2GW) and integrated manufacturing footprint cited as core revenue‑visibility pillars",
+      "Management reiterated FY27 EBITDA guidance of Rs70–77bn, with margin recovery anchored in higher cell integration",
+      "Commercialisation and revenue ramp from the BESS business identified as an additional growth driver"
+    ],
+    "brs": [
+      "Broker frames execution timing as the single point of failure — slippage in cell ramp or US normalisation would block conversion of backlog into margins and cash",
+      "Explicit risks: delay in commissioning announced capacities and low utilisation in new plants (listed risk factors)",
+      "Export friction/softer exports reducing realisations; overseas mix muted, altering margin dynamics unfavorably",
+      "Large balance capex of ₹22,047 Cr and rising capital employed/debt elevate sensitivity to cash conversion and increase downside if margins don’t normalise",
+      "Analyst trimmed FY27/28 estimates and lowered the core module multiple to 11x, evidencing that risk is materially tempering the thesis and valuation",
+      "Operational prints show CUF down to 56% and margin compression, underscoring utilisation/execution risk highlighted by the broker"
+    ],
+    "nps": [
+      "SECI Letter of Award dated 2026-08-28 for 700 MW solar plus a 700 MW/2800 MWh ESS — a large, company-specific contract win",
+      "US utility-scale order dated 2026-06-30: Waaree Solar Americas to supply 236.22 MW of N-Type G12R modules for a Kentucky project, reinforcing US order book",
+      "US manufacturing upgrade announced 2026-09-01: $37m investment to lift Arizona plant from 1 GW to 1.6 GW, taking total US capacity to 4.8 GW",
+      "Large domestic module order dated 2026-06-15 for 800 MW, adding materially to near-term revenue visibility"
+    ],
+    "nns": [
+      "Directorate of Revenue Intelligence (DRI) search at the Sangam Solar One Plant reported on 2026-08-28, indicating formal regulatory scrutiny at a specific facility",
+      "Company disclosed payment of ₹23.4 million anti-dumping duty (2026-08-28); stated immaterial to operations but still a sanction linked to the regulatory matter",
+      "Q1 FY27 results coverage on 2026-07-30 highlighted an 'all-round miss' vs Street, margin compression (EBITDA margin down to 18.2% YoY; 14% QoQ) and a 6–6.4% share price drop",
+      "UBS downgrade on 2026-07-15 from Buy to Neutral with a 30% target cut to ₹3,100, citing near/medium-term profitability and execution risks"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": 39,
+      "news": 0
+    },
+    "max_age_days": 39,
+    "concall_minus_broker_days": 7
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREEENER/concall/Q1FY27/score_6a7553934e7abff3c677108c.json",
+      "anchor_date": "2026-08-06T17:30:52.000Z",
+      "age_days": 32,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7553934e7abff3c677108c",
+        "run_name": "WAAREEENER_Q1FY27_6a7553934e7abff3c677108c"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREEENER/broker/Q1FY27/score_7d2bd929bd569c519f47e5cb_n1.json",
+      "anchor_date": "2026-07-30",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "7d2bd929bd569c519f47e5cb"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREEENER/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ticker": "LTTS",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/LTTS/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6cb9b4cd-73ce-492a-bba5-68842c2de890.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23341681/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=530476e5-46e7-4b2c-8916-82782171c66f.pdf",
+    "rec": "https://www.ltts.com/sites/default/files/investors/financial-info/earn-con-call-rec/10047265.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

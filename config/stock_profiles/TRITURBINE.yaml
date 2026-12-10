@@ -1,0 +1,71 @@
+ticker: TRITURBINE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  # deck doc date is the cover-letter date (11-Nov-26); presentation is titled November 2026; pack header shows 2026-11
+  - {path: "cycles/2026Q4/stocks/TRITURBINE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (base not stated on most pages)", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/OverallSummary_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Pos_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Steam turbines (up to 100 MW) are an equipment maker's product, which fits. The aftermarket and refurbishment line (Triveni REFURB) is a service line with no revenue split in the pack. The energy storage project with NTPC is scoped as a mini-EPC arrangement (concall), which does not fit the equipment template."
+template_fit_source: "deck p.4, p.14, p.15, p.36; concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"
+segments:
+  - {name: "Steam turbines (product, up to 100 MW)", what_it_does: "industrial and renewable-heat steam turbines, top 2 globally in industrial steam turbines; 6,000+ installations in 80+ countries", share: "not_in_document (product vs aftermarket split not readable from the deck text layer, deck p.27)", base: "n/a", source: "deck p.4; deck p.36"}
+  - {name: "Drive turbines for boiler feed water pumps, pumps and compressors (nested under product)", what_it_does: "BFW pump packages with drive turbines for an ultra-supercritical project in India; enquiries for pumps and compressors held at least in line with last year", share: "not_in_document", base: "n/a", source: "deck p.30; concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {name: "Combined-cycle steam turbines (nested under product)", what_it_does: "strategically important but niche; combined cycle is under 5% of enquiries; a recent order opens access to EPCs and boiler makers", share: "under 5% of enquiries (concall)", base: "enquiry book", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; deck p.30"}
+  - {name: "Aftermarket and refurbishment (Triveni REFURB, nested with aftermarket)", what_it_does: "spares, servicing, LTSA/AMC, overhauls and upgrades on rotating equipment up to 1,000 MW; refurbishment is the fastest-growing aftermarket segment", share: "not_in_document (closing aftermarket order book Rs 6.39 bn)", base: "closing order book H1 FY27", source: "deck p.14; deck p.15; deck p.32; deck p.36"}
+  - {name: "Energy storage solutions (NTPC project, mini-EPC scope)", what_it_does: "integrated solution with a broader scope than equipment sale; more working-capital intensive; company says it is too early to judge attractiveness until after Q4", share: "not_in_document", base: "n/a", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {name: "Gas turbine services, parts and small gas turbine development (R&D stage)", what_it_does: "thrust (not power-generation) gas turbine programme on Brayton-cycle R&D; multi-year, pre-revenue; services expected to grow short term", share: "not_in_document (pre-revenue development)", base: "n/a", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {name: "Overseas service and refurbishment units (USA, South Africa)", what_it_does: "facilities in India, USA and South Africa; US product supply from India, US aftermarket local; South African utility refurbishment engagement", share: "not_in_document", base: "n/a", source: "deck p.36; concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+company_leads_with:
+  - {fact: "Q2 EBITDA margin 17.5% vs 26.3% a year ago (EBITDA Rs 858 mn, -35.4% YoY); PAT Rs 533 mn, -41.7% YoY; margin mix shift to lower-margin domestic work and a large NTPC strategic order with low margin", period: "Q2 FY27 vs Q2 FY26", base: "not stated in deck", source: "deck p.31; concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {fact: "Export revenue down 46.6% in Q2; export share of revenue 30% vs 55% a year earlier (domestic revenue +51.8%)", period: "Q2 FY27 vs Q2 FY26", base: "not stated in deck (concall figures)", source: "concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; deck p.30"}
+  - {fact: "Record Q2 order booking Rs 7,644 mn, +17.2% YoY; export booking +49.8% and 48.1% of Q2 booking", period: "Q2 FY27", base: "not stated in deck", source: "deck p.32; deck p.30"}
+  - {fact: "Closing aftermarket order book Rs 6,390 mn, +105.4% YoY; closing total order book Rs 24,529 mn, +10.5% YoY (export 59.2% of closing book)", period: "30-Sep-26 vs 30-Sep-25", base: "not stated in deck", source: "deck p.32"}
+  - {fact: "Q2 revenue Rs 4,910 mn, -3.0% YoY; H1 revenue Rs 9,337 mn, +6.4% YoY", period: "Q2 and H1 FY27", base: "not stated in deck", source: "deck p.31"}
+  - {fact: "Drive-turbine and BFW pump wins in thermal and combined-cycle plants, with large drive-turbine bids expected to reach finalisation in Q4 (concall)", period: "Q2 FY27 and Q4 FY27 outlook", base: "not stated", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; deck p.30"}
+  - {fact: "Market context: <100 MW steam turbine market ex-China and Japan was about flat, 7.0 GW in 2021 and 7.0 GW in 2025; >100 MW grew from 20.5 GW to 53.0 GW (26.8% CAGR)", period: "2021 to 2025", base: "global ex-China and Japan (industry data, McCoy 2025)", source: "deck p.9"}
+memory_draft_check: []
+kpis:
+  - {id: order_booking_q2, name_in_document: "Order booking", unit: "Rs mn", disclosed: yes, where: "deck p.31, p.32", kind: own, latest: {value: 7644, period: "Q2 FY27 (H1 13,327)", base: "not stated", source: "deck p.32; Q2 FY26 6,523; +17.2%"}}
+  - {id: closing_order_book, name_in_document: "Closing order book", unit: "Rs mn", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 24529, period: "30-Sep-26", base: "not stated", source: "deck p.32; 30-Sep-25 22,197; +10.5%"}}
+  - {id: export_share_order_book, name_in_document: "Export share of closing order book", unit: "%", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 59.2, period: "30-Sep-26", base: "closing order book", source: "deck p.32"}}
+  - {id: aftermarket_closing_book, name_in_document: "Aftermarket closing orders", unit: "Rs mn", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 6390, period: "30-Sep-26", base: "not stated", source: "deck p.32; +105.4% YoY"}}
+  - {id: aftermarket_booking_q2_derived, name_in_document: "Aftermarket order booking (derived)", unit: "Rs mn", disclosed: no, where: "(d) from deck p.32", kind: own, latest: {value: 1634, period: "Q2 FY27", base: "not stated", source: "(d) 7,644 - 6,010 = 1,634; Q2 FY26 (d) 6,523 - 6,010/1.325 = 1,987; change -17.8%"}}
+  - {id: domestic_booking_q2_derived, name_in_document: "Domestic order booking (derived)", unit: "Rs mn", disclosed: no, where: "(d) from deck p.32", kind: own, latest: {value: 3967, period: "Q2 FY27", base: "not stated", source: "(d) 7,644 x (1 - 0.481) = 3,967; Q2 FY26 (d) 6,523 - 2,455 = 4,068; change -2.5%"}}
+  - {id: export_share_revenue, name_in_document: "Export share of revenue", unit: "%", disclosed: yes, where: "concall Neg file (not in deck)", kind: own, latest: {value: 30, period: "Q2 FY27", base: "not stated", source: "concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (55% a year earlier)"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.25, p.31", kind: own, latest: {value: 17.5, period: "Q2 FY27 (H1 17.7%)", base: "not stated", source: "deck p.31; Q2 FY26 26.3%; FY26 24.2% (deck p.25)"}}
+  - {id: pat_margin, name_in_document: "PAT margin", unit: "%", disclosed: yes, where: "deck p.26, p.31", kind: own, latest: {value: 10.9, period: "Q2 FY27 (H1 11.2%)", base: "not stated", source: "deck p.31; Q2 FY26 18.1%; FY26 16.0% (deck p.26)"}}
+  - {id: working_capital, name_in_document: "Working capital", unit: "Rs mn", disclosed: yes, where: "deck p.28", kind: own, latest: {value: 1146, period: "FY26", base: "not stated", source: "deck p.28; FY22 -1,503"}}
+  - {id: promoter_holding, name_in_document: "Promoter holding", unit: "%", disclosed: yes, where: "deck p.34", kind: own, latest: {value: 55.84, period: "Sep-26 (chart label)", base: "shareholding", source: "deck p.34"}}
+guidance:
+  - {item: "FY27 revenue growth", status: given, value: "some growth in FY27 driven by committed execution; growth above FY26 (wording also says modest)", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter not stated"}
+  - {item: "FY27 profitability", status: given, value: "reported profitability better than FY26, not materially; consolidated EBITDA roughly flat vs last year", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter: consolidated for EBITDA, not stated for profit"}
+  - {item: "H2 FY27 margins and order book", status: given, value: "H2 margins significantly healthier with better mix; Q4 stronger than Q3; Q3 order booking expected to be promising", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter not stated"}
+  - {item: "NTPC strategic order", status: given, value: "commissioning in Q4 FY27; about 15% of billing in Q3 and Q4", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter: NTPC order only"}
+  - {item: "International gas turbine refurbishment", status: given, value: "potential USD 80-90 mn over 4-5 years; only a portion billable in FY27", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; OverallSummary_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.txt; perimeter: international contracts, potential not contracted"}
+  - {item: "Export share in H2 FY27", status: given, value: "much higher share of revenue than in H1 as Middle East logistics ease", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter: company"}
+  - {item: "Medium-term new technologies", status: given, value: "material revenue from new technologies about 3-4 years away", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter not stated"}
+  - {item: "Capex", status: not_in_this_document, value: null, source: "deck (whole); concall Plan and Neg read; no capex figure given"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Closing order book Rs 24,529 mn at 30-Sep-26, of which export 59.2%; aftermarket closing book Rs 6,390 mn", source: "deck p.32", base: "not stated", balance_sheet_date: "30-Sep-26"}
+  - {fact: "FY26 revenue Rs 21,811 mn; EBITDA Rs 5,268 mn (24.2%); PBT Rs 4,901 mn (excludes FY26 exceptional expense Rs 157 mn); PAT Rs 3,494 mn (includes the FY26 exceptional expense)", source: "deck p.25; deck p.26 (fn)", base: "not stated", period: FY26}
+  - {fact: "H1 FY27 revenue Rs 9,337 mn; EBITDA Rs 1,655 mn; PAT Rs 1,044 mn", source: "deck p.31", base: "not stated", period: "H1 FY27"}
+  - {fact: "Investments including cash Rs 9,696 mn (FY26, from Rs 7,506 mn in FY22)", source: "deck p.29", base: "not stated", period: FY26}
+  - {fact: "Market cap, share count, net debt or net cash: not in pack (deck and concall give none; no broker report for this stock)", source: "gap", base: "n/a", period: "n/a"}
+  - {fact: "Basis: PBT chart excludes exceptional items, PAT chart includes them (deck p.25 and p.26); deck does not state standalone or consolidated for these pages", source: "deck p.25; deck p.26", base: "not stated", period: "FY22-FY26"}
+break_signals:
+  - {signal: "Q2 EBITDA Rs 858 mn, -35.4% YoY; H1 EBITDA Rs 1,655 mn, -27.7% YoY (deck gives -27.6%)", source: "deck p.31"}
+  - {signal: "Export revenue share 30% of Q2 revenue vs 55% a year earlier (domestic revenue +51.8% offsets part)", source: "concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; deck p.30"}
+  - {signal: "Aftermarket order booking Q2 about Rs 1,634 mn vs about Rs 1,987 mn, -17.8% (derived from deck); concall Neg confirms -17.8%", source: "deck p.32 (d); concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {signal: "Domestic order booking about -2.5% YoY in Q2 (derived)", source: "deck p.32 (d); concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {signal: "Share loss in the 40-50 MW domestic segment and softness in Central and South America (management, concall only; no deck number)", source: "concall: Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {signal: "Working capital turned positive: Rs -1,503 mn in FY22 to Rs 1,146 mn in FY26; larger solution scope is expected to add working capital", source: "deck p.28; concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {signal: "Company's <100 MW market flat while >100 MW grew fast (7.0 to 7.0 GW vs 20.5 to 53.0 GW); the company is weighing larger MW turbines (no decision)", source: "deck p.9; concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+  - {signal: "Middle East enquiries dipped in H1 on war-related disruption; management expects recovery in Q3 and Q4", source: "concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json"}
+web_facts: []
+flags: []

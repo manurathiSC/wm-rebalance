@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "WELENT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / EPC / infra (water, roads, tunneling)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at over INR18,700 crores with expected FY27 order additions of INR8,000–10,000 crores, providing multi-year execution visibility",
+      "Key execution unlocks achieved: Dharavi–Ghatkopar Tunnel received all approvals including High Court clearance on June 22; shaft excavation has commenced",
+      "Pune–Shirur Road sub‑concession executed; appointed date expected in Q3 FY27 with about INR500 crores of revenue recognition guided for FY27",
+      "Dharavi Wastewater Treatment Facility ~70% complete and slated to enter a 15‑year O&M annuity phase post commissioning (target July 2027), adding recurring revenue visibility",
+      "EBITDA margin at 22.9% in Q1 FY27, above the 18%+ guidance, evidencing disciplined execution despite a soft revenue quarter",
+      "Capital recycling progressing: definitive agreement signed to divest Aunta‑Simaria HAM at ~INR1,000 crores EV, expected to reduce debt by ~INR800 crores on Q2 FY27 close"
+    ],
+    "rss": [
+      "Execution disruptions explicitly acknowledged: Mumbai construction stoppage, supply chain constraints tied to geopolitical developments, labor shortages from election‑related migration, and debris movement restrictions due to severe AQI",
+      "Key water projects saw slower progress (e.g., Bhandup 2,000 MLD WTP) with delays already weighing on quarterly revenue and potentially affecting near‑term delivery timing",
+      "Management highlighted near‑term revenue visibility uncertainty with order releases and project timing shifting between periods and factors that are difficult to forecast",
+      "Margin sustainability risk flagged if mix shifts to standard, less differentiated water projects where pricing power is lower",
+      "Mitigants articulated but still developing: several approvals now in place, Dharavi‑Ghatkopar Tunnel execution started, expected H2 acceleration, and strong balance sheet (cash ~INR1,792 crores; net debt INR109 crores) to absorb shocks"
+    ],
+    "bos": [
+      "no broker score found for WELENT"
+    ],
+    "brs": [
+      "no broker score found for WELENT"
+    ],
+    "nps": [
+      "Unit executed a sub-concession agreement with the Maharashtra State Road Development Corporation and Government of Maharashtra to develop a 6‑lane highway corridor, with an estimated project cost of ~INR 73 billion — a large, company-specific award consistent with a step-change order win",
+      "June quarter consolidated net profit from continuing operations reported at INR 806.2 million — a concrete company-specific financial positive",
+      "Shares up ~2% in pre-open trade during the window, indicating a positive market reaction alongside the fundamental developments",
+      "Near-identical republications of the project award and profit items were treated as single underlying events; the INR 73 bn highway project is the most material positive catalyst"
+    ],
+    "nns": [
+      "No articles within the window had sentiment margin ≤ −0.2; the set is skewed positive with no company-specific negative development reported",
+      "No enforcement or fraud keywords (CBI, IT, SEBI, ED), default, or bankruptcy referenced in theme_name or theme_details",
+      "Coverage centers on a large highway project award and a profit print; no mentions of disputes, regulatory notices, missed milestones, or executive exits",
+      "Duplicate items relate to the same positive events, not additional issues, supporting the absence of material negatives in the period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 27,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 27,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WELENT/concall/Q1FY27/score_6a7beb174f55f13979883bde.json",
+      "anchor_date": "2026-08-11T20:23:21.000Z",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7beb174f55f13979883bde",
+        "run_name": "WELENT_Q1FY27_6a7beb174f55f13979883bde"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for WELENT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WELENT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

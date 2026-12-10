@@ -1,0 +1,101 @@
+# Valuation metrics computed BY CODE (lib/rebal/valuation.py, `rebal.py valuation --cycle <c>`) from frozen files only.
+# Context for the stock profile's `valuation:` section; never a mark, never a weight. Status: proposed (manager approves at S1).
+# Output: cycles/<c>/data/valuation/valuation_metrics.csv, long format: one row per ticker x metric with value, status, source, date.
+# status: ok | not_found (input missing; value blank, never guessed) | not_meaningful (e.g. negative EPS, financial company).
+#
+# Dates: market cap and price are at the workbook price_close_date (2026-12-02 for Dec-26). Net debt is the DB FY-end figure
+# (31-Mar-26: total debt and cash on the SAME date). The two dates differ by design; every EV row states both.
+# P/E, P/B, 5y-average-EPS metrics are copied from stock_master.csv (the numbers of record), not recomputed.
+
+files:
+  workbook: cycles/<c>/data/workbook/stock_master.csv         # 8-Dec freeze
+  db_freeze: cycles/<c>/data/db/rebal_data_bank_valuation_<rebal_date>.csv
+  screener_quarterly: cycles/<c>/stocks/<T>/quarterly.csv     # screener.in 13-quarter P&L, Rs cr
+  screener_page: cycles/<c>/stocks/<T>/screener/page.html     # top ratios (market cap, P/E, book value, dividend yield); read as text only
+
+metrics:
+  - id: mcap_cr
+    name: "Market cap (input to EV)"
+    formula: "mcap_scaled_in_cr"
+    inputs: [mcap_scaled_in_cr, price_close_date]
+    source: "stock_master.csv mcap_scaled_in_cr; trusts with no workbook value fall back to screener page.html top ratio \"Market Cap\" (dated by page.json fetched_on)"
+    not_meaningful_when: "never; not_found when neither source has it"
+
+  - id: net_debt_cr
+    name: "Net debt, FY-end, debt and cash on the same date"
+    formula: "(total_debt_outstanding_2026 - cash at that same date) / 1e7, Rs cr; negative = net cash"
+    inputs: [net_debt_fy_cr, net_debt_fy_date, net_debt_flag]
+    source: "stock_master.csv net_debt_fy_cr (built from DB rebal_data_bank freeze, docs/HANDOFF_net_debt_pe_median_2026-12-09.md section 2.2)"
+    not_meaningful_when: "financials (banks, NBFCs, insurance)"
+    not_found_when: "no DB row (REITs / InvITs), or no cash field with the debt date"
+
+  - id: ebitda_ttm_cr
+    name: "EBITDA, trailing four quarters (operating profit)"
+    formula: "sum of the last 4 consecutive quarters of screener \"Operating Profit\"; fallback latest FY operating_profit_2026 / 1e7 (basis column says which)"
+    inputs: [quarterly.csv Operating Profit, operating_profit_2026]
+    source: "stocks/<T>/quarterly.csv rows (screener.in, Rs cr); fallback stock_master.csv operating_profit_2026"
+    not_meaningful_when: "result <= 0"
+
+  - id: ev_cr
+    name: "Enterprise value"
+    formula: "mcap_cr + net_debt_cr"
+    inputs: [mcap_cr, net_debt_cr]
+    source: "derived; dates of both inputs are stated in the row note"
+    not_meaningful_when: "financials"
+
+  - id: ev_ebitda_ttm
+    name: "EV / EBITDA (TTM)"
+    formula: "ev_cr / ebitda_ttm_cr"
+    inputs: [ev_cr, ebitda_ttm_cr]
+    unit: x
+    not_meaningful_when: "EBITDA <= 0, or financial company"
+    note: "market cap date, net debt date and EBITDA period all differ; they are listed in the row note"
+
+  - id: pe_ltm
+    name: "P/E, last twelve months"
+    formula: "workbook pe (price / LTM EPS); trusts: screener top ratio \"Stock P/E\""
+    inputs: [pe]
+    unit: x
+    source: "stock_master.csv pe (price_close_date); fallback screener page.html"
+    not_meaningful_when: "LTM EPS <= 0"
+
+  - id: pe_on_5y_avg_eps
+    name: "P/E on 5-year average EPS"
+    formula: "close_current / mean(eps FY22..FY26)"
+    inputs: [pe_on_5y_avg_eps, eps_5y_avg]
+    unit: x
+    source: "stock_master.csv pe_on_5y_avg_eps (DB freeze eps_2022..2026, close_current)"
+    not_meaningful_when: "mean EPS <= 0"
+    not_found_when: "any of the five FY EPS missing (new listing, demerger)"
+
+  - id: ltm_vs_5y_avg_eps
+    name: "LTM EPS vs 5-year average EPS"
+    formula: "eps_actvalue_ltm / mean(eps FY22..FY26)"
+    inputs: [ltm_vs_5y_avg_eps]
+    unit: x
+    source: "stock_master.csv ltm_vs_5y_avg_eps"
+    not_meaningful_when: "mean EPS <= 0"
+
+  - id: pb
+    name: "Price / book"
+    formula: "mcap / latest total equity (workbook pb_derived); trusts: screener Current Price / Book Value"
+    inputs: [pb_derived]
+    unit: x
+    source: "stock_master.csv pb_derived (equity FY26, 31-Mar-26); fallback screener page.html"
+    not_meaningful_when: "equity <= 0"
+
+  - id: dividend_yield
+    name: "Dividend / distribution yield"
+    formula: "screener top ratio \"Dividend Yield\""
+    unit: "%"
+    source: "stocks/<T>/screener/page.html (dated by page.json fetched_on)"
+    note: "for REITs and InvITs screener counts only the dividend part of a distribution; it can understate the yield. Check distribution per unit against the deck before using it."
+    not_found_when: "no screener page, or no yield on the page"
+
+  - id: pe_median
+    name: "GICS industry-group median P/E (reference only)"
+    formula: "workbook pe_median; the median of all workbook stocks in the same GICS industry group, NOT the stock's own history"
+    inputs: [pe_median, gics_industry_group]
+    unit: x
+    source: "stock_master.csv pe_median"
+    not_found_when: "no GICS group (trusts)"

@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "JKCEMENT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement / building materials",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Delivered 18% YoY combined volume growth; standalone net sales up 23% YoY to INR 3,786 crore, with market share gains across most of Central India",
+      "Expansion program on schedule: Jaisalmer greenfield targeted for H1 FY28; Bhatinda grinding unit progressing; second split grinding location in Punjab has land secured; Rajasthan wall putty expansion nearing commissioning",
+      "Panna Line 2 debottlenecking from 3.3 MTPA to 4.0 MTPA within the current fiscal year, adding near-term supply",
+      "Full-year volume guidance of ~22.5–23 MT, indicating management’s confidence in continued double-digit growth",
+      "RMC scaling roadmap to ~50 plants by FY27 and ~100 by FY28, with quarterly revenue expected to approach ~INR 100 crore by year-end; FY topline guided at ~INR 250–300 crore",
+      "Paint business achieved breakeven in the quarter on ~INR 125 crore revenue; path outlined to EBITDA positivity in FY28 with 5%–7% margins",
+      "Future cash/earnings tailwinds articulated: incentives of ~INR 225–250 crore in FY29 and ~INR 300 crore annually thereafter; captive Mahan coal block targeted to start contributing by end-FY28 to structurally lower fuel costs and volatility"
+    ],
+    "rss": [
+      "Profitability under pressure: standalone EBITDA fell to INR 639 crore vs INR 673 crore YoY and INR 670 crore QoQ; EBITDA margin compressed to 16.9% vs 21.9% YoY and 18.5% QoQ; per-ton EBITDA down to INR 982 from INR 1,229 YoY",
+      "Consolidated EBITDA declined to INR 648 crore from INR 688 crore YoY and INR 683 crore sequentially, evidencing earnings erosion despite revenue growth",
+      "Management guides further near-term cost inflation: Q2 operating costs expected to rise by ~INR 150/ton (fuel +INR 75–100/ton; diesel ~INR 50/ton), signaling additional margin headwinds",
+      "Leverage trend adverse: gross debt INR 5,551 crore (vs 5,136 in March), net debt INR 3,864 crore (vs 3,370), with net debt/EBITDA at 1.69x",
+      "Capacity bottlenecks in North and South constrain growth, increasing dependence on Central India for incremental volumes",
+      "White cement exports disrupted by Middle East logistics/geopolitics: UAE shipments down ~50%, exports largely restricted to GCC countries",
+      "Execution/operational strains: delays in state-level approvals slowing green power rollout; heavy reliance on toll manufacturing in the quarter; early-stage RMC ramp implies near-term losses and fixed-cost absorption"
+    ],
+    "bos": [
+      "Systematix cites specific, dated catalysts: Jaisalmer integrated unit commissioning by H1FY28 and Rajasthan white cement expansion in 2QFY27 to lift capacity/volumes",
+      "Axis highlights ongoing capacity expansion (+7 MTPA) and Eastern/Central region scale-up, corroborating the capacity-led growth thesis across brokers",
+      "Systematix flags structural cost tailwinds from green power roadmap (75% by FY30) and RMC network scale-up (17 plants) as incremental growth/efficiency levers",
+      "Both brokers anchor upside to realizations holding/rising alongside capacity ramp-up (Systematix notes NSR improvements; Axis cites improving realizations)",
+      "Ratings/valuation suggest moderate but real upside conviction: Axis Buy with TP 6,150 (+12% vs CMP), Systematix Hold with TP 5,826 (contingent on execution and EBITDA delivery)"
+    ],
+    "brs": [
+      "Worst risk flagged: unit-margin compression and rising costs — blended EBITDA/ton fell to Rs983 in Q1FY27 and management expects ~Rs150/ton QoQ cost inflation in 2QFY27 (Systematix), making earnings dependent on sustained pricing",
+      "Execution risk on large projects — delays in commissioning/ramp-up (e.g., Jaisalmer) would defer the capacity-led growth and undermine the FY28E/FY30 targets and valuation build (Systematix)",
+      "Dependence on price stability through the monsoon; failure to sustain realizations would weaken valuation support and outer-year estimates (Systematix)",
+      "White cement competitive intensity/import normalization risk could reverse recent realization gains (Systematix), adding to margin pressures",
+      "Broker divergence (Axis Buy vs Systematix Hold) reflects that these risks materially temper the thesis rather than being mere macro footnotes"
+    ],
+    "nps": [
+      "Commissioned a new White Cement Wall Putty plant of 0.60 MNTPA at Nathdwara, Rajasthan (article dated 2026-08-12) — a concrete, quantified capacity addition in a core adjacent segment",
+      "Inaugurated a 5,000 m² construction chemicals facility in RAKEZ, UAE via JK DryChem (articles dated 2026-09-03 to 2026-09-07), producing liquid admixtures, dry-mix materials and coatings; targets UAE/GCC with export plans to Africa",
+      "Declared preferred bidder for a limestone mining lease in Chittorgarh, Rajasthan (2026-06-24), enhancing raw material security to support future expansion",
+      "All above items are company-specific, already-consummated or formally awarded developments that clear the +0.2 margin filter (positive sentiment ≥ 0.85 across articles), reinforcing the growth trajectory"
+    ],
+    "nns": [
+      "No articles met the NNS candidate threshold (margin ≤ −0.2); coverage in the window is strongly positive on expansions and commissioning",
+      "No mentions of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, major defaults, or bankruptcy in any theme_details",
+      "Any negative tone present is minimal (≤ 0.05 in sentiment fields) and not tied to a company-specific adverse event"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 48,
+      "broker": 48,
+      "news": 0
+    },
+    "max_age_days": 48,
+    "concall_minus_broker_days": 0
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JKCEMENT/concall/Q1FY27/score_6a603b93da5345b8d98e93ef.json",
+      "anchor_date": "2026-07-21T18:09:29.000Z",
+      "age_days": 48,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a603b93da5345b8d98e93ef",
+        "run_name": "JKCEMENT_Q1FY27_6a603b93da5345b8d98e93ef"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JKCEMENT/broker/Q1FY27/score_3974968a3e97a519e16228b5_n2.json",
+      "anchor_date": "2026-07-21",
+      "age_days": 48,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "3974968a3e97a519e16228b5",
+          "4a94b2e3dd8379f51f75c48e"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JKCEMENT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

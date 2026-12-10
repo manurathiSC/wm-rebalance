@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "VIKRAMSOLR",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / renewables — solar manufacturing",
+  "mgs": 8,
+  "rss": 5,
+  "bos": 6,
+  "brs": 5,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 6.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 6.0,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record quarterly volume of 1,006 MW (+32% YoY) with revenue up ~38% YoY to ~INR 1,563 crores, evidencing strong operational scale-up",
+      "Order book at 7.9 GW with diversification across utilities, IPPs and large C&I customers, improving visibility and pricing resilience",
+      "Gangaikondan module plant commissioned on June 29; total module capacity now 15.5 GW with annual delivery potential of ~9–9.5 GW",
+      "Backward-integration buildout advancing: 9 GW cell line under construction (first cell targeted Q4 FY27) and wafer/ingot capacity approved to 9 GW",
+      "Commercial engine expansion: distribution network to 119+ distributors/757+ dealers; distribution run-rate ~40 MW/month and realizations INR 1–1.5/Wp higher than key accounts",
+      "New growth adjacencies: PowerHive battery platform launched with first 20 MWh utility-scale order, adding a second growth vector"
+    ],
+    "rss": [
+      "Management withheld FY27 guidance, citing poor visibility on policy, margins and volume realization",
+      "ALMM-2 policy uncertainty and repeated implementation changes delayed customer procurement and disrupted order flow",
+      "Industry oversupply constraining pricing power; inability to fully pass through higher input and freight costs",
+      "Q1 EBITDA of INR 126 crores on ~1 GW implies ~INR 1.25/Wp, highlighting margin compression; management expects Q2 margins still affected",
+      "Input cost inflation across aluminum, copper, EVA, freight and crude-linked inputs increased unit cost by ~INR 1.86/Wp; escalation clauses cover cells but not full BOM",
+      "DCR visibility weaker near term: only 76 MW DCR sold in Q1 and mix expected to skew more non-DCR, reducing higher-margin opportunity",
+      "Management states margin restoration depends on executing cost-reduction path and easing competitive intensity — mitigations underway but unproven"
+    ],
+    "bos": [
+      "Specific catalysts with timelines: in-house cell plant commissioning/ramp and Phase I 15GWh BESS (7.5GWh assembly install by Jan'27; commercial from Mar'27)",
+      "Management guidance for a 2.0x–2.5x sequential increase in DCR volumes, positioned by the broker as the key lever for realizations and margin uplift",
+      "Backward-integration thesis (cells to modules) to structurally improve margin capture once utilisation ramps, offering a differentiated path to recovery",
+      "Large reported order book of 7.9GW and Q1FY27 module sales of ~1.01GW support near-term revenue growth potential",
+      "Conviction tempered by rating and valuation context: Accumulate maintained with TP cut to INR173 (from INR226) vs CMP INR157, and FY27 earnings materially reduced"
+    ],
+    "brs": [
+      "Leverage/cash-flow risk flagged as central: capex of INR50bn in FY27 and INR50bn in FY28 ~70% debt-funded; FCF FY27E -INR40,403mn and FY28E -INR16,167mn, implying a materially more leveraged profile if utilisation lags",
+      "Execution risk on commissioning and ramp: broker notes low initial utilisation (40–50% in first year) and potential delays in in-house cell capacity as a key downside",
+      "Order-mix risk: order book 7.9GW is dominated by 7.1GW non-DCR, limiting near-term margin visibility and making the thesis dependent on mix shift",
+      "Margin pressure from elevated aluminium, copper, EVA and cell costs alongside intense competition already compressed Q1FY27 EBITDA margin to 8.1%",
+      "Policy/pricing uncertainty: ALMM-II pricing and DCR mix execution cited as risks; backlog monetisation/collections may not sustain revenue without new bookings",
+      "Broker stance reflects tempered risk assessment: TP cut (INR226 to INR173) and Accumulate rating, not Buy, after FY27 estimate reductions"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 27,
+      "news": 0
+    },
+    "max_age_days": 27,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VIKRAMSOLR/concall/Q1FY27/score_6a7e8e144f55f13979cb521f.json",
+      "anchor_date": "2026-08-13T17:47:50.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e144f55f13979cb521f",
+        "run_name": "VIKRAMSOLR_Q1FY27_6a7e8e144f55f13979cb521f"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VIKRAMSOLR/broker/Q1FY27/score_ef1867c0488b6b5b9acb7bff_n1.json",
+      "anchor_date": "2026-08-11",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "ef1867c0488b6b5b9acb7bff"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VIKRAMSOLR/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:20+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

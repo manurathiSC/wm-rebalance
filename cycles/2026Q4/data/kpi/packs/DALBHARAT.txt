@@ -1,0 +1,1537 @@
+# KPI EXTRACTION FORM: DALBHARAT
+ticker: DALBHARAT
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/DALBHARAT.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/DALBHARAT/screener/Q2FY27/ppt_Oct_2026.txt (deck) pages 1-40 (40 page markers)
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/OverallSummary_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | cement_volume | Sales Volume | mn t | own | deck p.21 | Q2 FY27 | consolidated
+K02 | h1_volume | Sales Volume (H1) | mn t | own | deck p.21 | H1 FY27 | consolidated
+K03 | revenue | Revenue from Operations | Rs cr | own | deck p.22, p.28 | Q2 FY27 | consolidated
+K04 | nsr_per_t | NSR/T | Rs/t | own | deck p.22 | Q2 FY27 | cement, per tonne
+K05 | ebitda | EBITDA | Rs cr | own | deck p.27, p.28 | Q2 FY27 | consolidated
+K06 | ebitda_per_t | EBITDA/T | Rs/t | own | deck p.28 | Q2 FY27 | consolidated
+K07 | rm_cost_per_t | Raw Material Cost (Rs/T, basis cement production) | Rs/t | own | deck p.23 | Q2 FY27 | consolidated
+K08 | pf_cost_per_t | Power & Fuel Cost (Rs/T, basis cement production) | Rs/t | own | deck p.24 | Q2 FY27 | consolidated
+K09 | blended_fuel | Blended Fuel (Rs/MnKcal) | Rs/MnKcal | own | deck p.24 | Q2 FY27 | consolidated
+K10 | logistics_per_t | Logistics Cost | Rs/t | own | deck p.25 | Q2 FY27 | consolidated
+K11 | net_debt | Net Debt | Rs cr | own | deck p.29 | 30 Sep 2026 | consolidated | SHARED (infra/cement): Net debt
+K12 | net_debt_ebitda | Net Debt to EBITDA | x | own | deck p.29 | 30 Sep 2026 | consolidated
+K13 | re_share | RE Share (%) | % | own | deck p.24, p.31 | Q2 FY27 | consolidated
+K14 | premium_share | Premium Share (% of trade volume) | % | own | deck p.21 | Q2 FY27 | trade volume
+K15 | cc_ratio | CC Ratio | x | own | deck p.23, p.31 | Q2 FY27 | consolidated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | Volume growth | as printed | PPT | Q2 FY27 | infra/cement: MT sold YoY; vs industry growth | same as profile kpi cement_volume? (fill from it if it is the same item)
+S02 | capacity_utilisation | Capacity utilisation | as printed | PPT, concall | Q2 FY27 | infra/cement: %
+S03 | ebitda_per_tonne | EBITDA per tonne | as printed | PPT | Q2 FY27 | infra/cement: Rs/t vs the previous year and the company's target | same as profile kpi ebitda_per_t? (fill from it if it is the same item)
+S04 | realisation_cost_per_tonne | Realisation and cost per tonne | as printed | PPT | Q2 FY27 | infra/cement: price per tonne; power and fuel cost per tonne
+S05 | capacity_additions | Capacity additions | as printed | PPT | Q2 FY27 | infra/cement: MTPA added vs plan; acquisitions integrated
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_organic_capex_fy27 | Organic capex FY27 | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G02 | guidance_project_capex_fy27e | Project capex FY27e | given | deck p.17 | as stated by the company
+G03 | guidance_capacity | Capacity | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G04 | guidance_expansion_timing | Expansion timing | given | deck p.19; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G05 | guidance_q3_fy27_cost | Q3 FY27 cost | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G06 | guidance_q3_fy27_profitability | Q3 FY27 profitability | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G07 | guidance_central_india_assets | Central India assets | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G08 | guidance_leverage | Leverage | given | concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G09 | guidance_demand_and_volume | Demand and volume | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G10 | guidance_profitability_ceiling | Profitability ceiling | given | concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G11 | guidance_new_capacity_announcements | New capacity announcements | given | concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | as stated by the company
+G12 | guidance_q4_fy27_fuel_cost | Q4 FY27 fuel cost | none_stated_by_company | concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (management declined a Q4 forecast) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: DALBHARAT
+ticker: DALBHARAT
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/DALBHARAT/screener/Q2FY27/ppt_Oct_2026.txt | deck | Q2FY27 | 2026-10 (screener call month)
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/OverallSummary_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.txt | concall_summary | Q2FY27 | 2026-10-28
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | concall_summary | Q2FY27 | 2026-10-28
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | concall_summary | Q2FY27 | 2026-10-28
+- cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json | concall_summary | Q2FY27 | 2026-10-28
+
+===== FILE: cycles/2026Q4/stocks/DALBHARAT/screener/Q2FY27/ppt_Oct_2026.txt (deck) =====
+--- page 1 ---
+           
+File No: 1010/02 
+October 26, 2026 
+BSE Limited       
+P J Tower, Dalal Street, 
+Fort Mumbai - 400001  
+Scrip Code: 542216      
+National Stock Exchange of India Limited 
+“Exchange Plaza”, C-1, Block G 
+Bandra – Kurla Complex, Bandra (E), 
+Mumbai – 400 051 
+Symbol: DALBHARAT 
+ 
+Subject: 
+Earnings Release / Investor Presentation – Q2 & H1 FY 27 
+ 
+Reference:  
+Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations 2015 ("Listing Regulations") 
+ 
+Dear Sir/Madam, 
+ 
+Please find enclosed herewith the Earnings Release for Q2 & H1 FY 27, which is proposed to 
+be shared with Analysts / Investors. 
+ 
+Kindly take the same on record. 
+ 
+This is for your information and records. 
+ 
+Thanking you,  
+ 
+Yours sincerely, 
+For Dalmia Bharat Limited 
+ 
+ 
+ 
+Rajeev Kumar 
+Company Secretary 
+ 
+Enclosed: As above 
+Rajeev 
+kumar
+Digitally signed 
+by Rajeev kumar 
+Date: 2026.10.26 
+15:46:27 +05'30'
+
+--- page 2 ---
+Earnings Release – Q2 FY27
+October 26, 2026
+Name : New Pamban Bridge, TN
+Inaugurated on 6th April 2025
+Dalmia Cement is major contributor 
+of this iconic structure
+
+--- page 3 ---
+Disclaimer
+Certain statements in this presentation describing the Company's objectives, projections, estimates and expectations may be 'forward
+looking statements' within the meaning of applicable laws and regulations. Although our expectations are based on reasonable
+assumptions, these forward-looking statements may be influenced by numerous risks and uncertainties that could cause actual outcomes
+and results to be materially different from those expressed or implied. The Company takes no responsibility for any consequence of
+decisions made based on such statements and holds no obligation to update these in the future.
+Trademarks/ logos used in this presentation are the property of their respective owner(s) and have been shown for identification purposes
+only. The past financial figures have been regrouped or rearranged as per the current grouping, wherever necessary.
+2
+
+--- page 4 ---
+Section
+Page
+Economy & Industry
+04
+Company Overview
+08
+Expansion Update
+15
+Q2 & H1FY27  Financial performance
+19
+Sustainability
+29
+Governance
+34
+Name : Water Recycling Plant 
+Location: Dalmia Cement Plant, Kadapa 
+Commissioned in 2008
+
+--- page 5 ---
+01
+Economy & 
+Industry
+Name : Chennai Metro, TN
+Dalmia Cement is major contributor 
+of this iconic structure
+
+--- page 6 ---
+Source: IMF, RBI, GST revenue report, HSBC India PMI Index, MOSPI, India GDP growth as per RBI
+Indian Economy
+5
+GDP Growth (%)
+GST Collection (Rs Lakh Cr)
+Manufacturing Indicators
+
+RBI raised FY27 GDP growth forecast 
+to 7.1% after robust Q1, reflecting 
+resilient economic environment
+
+GST collections grew 15% YoY in Q2, 
+indicating continued strength in 
+consumption activity
+
+Manufacturing activity strengthened, 
+with PMI reaching a 7-month high in 
+Sep while IIP achieving record growth
+
+Key positives: Robust consumption & 
+public spending, strong credit growth 
+and healthy forex reserves 
+
+Key monitorable: Elevated energy 
+prices, inflationary pressure, higher 
+bond yields and onset of a global rate-
+hike cycle
+5.3
+5.2
+5.4
+5.8
+5.7
+5.4
+5.8
+6.3
+6.1
+Q2'25
+Q4'25
+Q2'26
+Q4'26
+Q2'27
+3.4%
+3.0%
+4.4%
+3.8%
+7.7%
+7.1%
+FY26
+FY27e
+World
+Emerging
+Markets
+India
+0%
+4%
+8%
+12%
+40
+50
+60
+70
+Sep-25
+Jan-26
+May-26
+Sep-26
+PMI Manufacturing (LHS)
+IIP Manufacturing Growth (YoY %)
+600
+650
+700
+750
+Sep-25
+Dec-25
+Mar-26
+Jun-26
+Sep-26
+Foreign Reserves ($, bn)
+
+--- page 7 ---
+Cement Demand Overview
+6
+EV Trucks
+ 200
+ 300
+ 400
+ 500
+FY22
+FY23
+FY24
+FY25
+FY26 FY27e
+~e-8%
+5.9
+7.3
+9.5
+10.5
+11.0
+12.2
+31%
+34%
+37%
+27%
+38%
+42%
+0
+2
+4
+6
+8
+10
+12
+14
+16
+20%
+25%
+30%
+35%
+40%
+45%
+50%
+FY22
+FY23
+FY24
+FY25
+FY26
+FY27B
+Actual Spending
+(YTD Aug'26)
+3.9
+4.3
+5.5
+5.6
+5.9
+7.8
+FY22
+FY23
+FY24
+FY25
+FY26
+FY27B
+Source: Research Reports, Budget documents, PIB, State Capex (excluding UTs), US Geological survey, JLL
+India Cement Demand (MnT)
+Land Deals by Developers (In acres)
+Per Capita Consumption (Kgs) 
+Central Government Capex (Rs Lac Cr)
+State Government Capex (Rs Lac Cr)
+34.4%
+34.8%
+35.1%
+35.4%
+35.7% 36.0%
+CY21
+CY22
+CY23
+CY24
+CY25
+CY26e
+Urbanization (%)
+1,603
+1,947
+2,335
+3,093
+CY22
+CY23
+CY24
+CY25
+1209
+1,036
+984
+880
+541
+321
+China
+Turkey VietnamS.Korea Egypt
+India
+Global Avg
+
+--- page 8 ---
+Source: Internal estimates, Jefferies (Cement prices for periods prior to Q3FY26 have been adjusted to 18% GST for LFL comparison), World Bank
+Cost and Price Trends
+7
+EV Trucks
+80
+100
+120
+140
+160
+180
+200
+Sep-24
+Mar-25
+Sep-25
+Mar-26
+Sep-26
+70
+100
+130
+160
+Sep-24
+Mar-25
+Sep-25
+Mar-26
+Sep-26
+US Imported Petcoke ($/T, CFR)
+PP Granules (Rs/Kg)
+Fuel Prices
+South Region Prices (Rs/Bag)
+East Region Prices (Rs/Bag)
+Pan India Prices (Rs/Bag)
+ -
+ 50
+ 100
+ 150
+40
+70
+100
+130
+Sep-24 Mar-25 Sep-25 Mar-26 Sep-26
+Diesel (Rs/Ltr,LHS)
+Brent ($/Bbl,RHS)
+37%
+8%
+20%
+322 318 315
+353
+338
+326 329 338 336
+Q2'25
+Q4'25
+Q2'26
+Q4'26
+Q2'27
+297 301 309
+325 324 315 323
+339 335
+Q2'25
+Q4'25
+Q2'26
+Q4'26
+Q2'27
+315 320 326
+338 334 328 333 343 341
+Q2'25
+Q4'25
+Q2'26
+Q4'26
+Q2'27
+
+--- page 9 ---
+02
+Company 
+Overview
+Name : Birsa Munda International 
+Hocky Stadium, Odisha
+Inaugurated on 5th January 2023
+Dalmia Cement is major contributor 
+of this iconic structure
+
+--- page 10 ---
+Company Overview
+#4th Largest
+Cement Player
+₹14,804 Cr
+Net Sales
+₹3,083 Cr
+EBITDA
+~7,500
+Employees
+449 MW
+RE Power Capacity 1
+₹1,157 Cr
+Profit After Tax
+₹31,594 Cr
+Market Cap2
+54.7 MnT
+Installed Cement Capacity1
+All data for FY26 unless otherwise mentioned; 1. as on 30th September 2026; 2. as on 16th October 2026
+9
+Serving Every Need with a Diverse Product Range
+
+--- page 11 ---
+A Legacy of Cementing India’s Growth
+
+Commences operations with 250 
+TPD Cement capacity at 
+Dalmiapuram, Tamil Nadu in 
+1939
+
+Set up Cement capacity at 
+Rajgangpur, Odisha in 1950 under 
+a separate entity OCL India Ltd
+
+Commissioned greenfield 
+Integrated Unit at Ariyalur
+1939-2009
+2009-2019
+2019-2026
+2026-2028
+
+Commissioned integrated units at 
+Kadapa and Belgaum
+
+Entered highly attractive North 
+East region with the acquisition of 
+Calcom and Adhunik Cements
+
+Entered East region with the 
+acquisition of OCL India, Jaypee 
+Bokaro Cement and Kalyanpur 
+Cement
+
+Focused organic expansion in 
+South, East & Northeast while 
+strengthening the balance sheet 
+health
+
+Entered West region with the 
+acquisition of Murli Industries
+
+Commissioned greenfield 
+Grinding capacity at Sattur, 
+Tamil Nadu
+10
++6.5 MnTPA
++20 MnTPA
++23 MnTPA
++17.2 MnTPA
+Umrangso, Assam
+Rewa, MP
+
+Calibrated expansion while 
+maintaining a strong balance 
+sheet
+
+Entered the Central region 
+through the acquisition of 
+Jaiprakash Associates cement 
+assets
+
+Strengthening foothold in South 
+& West with expansion at 
+Belgaum, Pune and Kadapa
+Sattur, TN
+
+--- page 12 ---
+23 States served
+19 Plants
+Geographical Footprint
+Region
+Cement
+Clinker
+Limestone Reserves 
+(No. of Years)
+South
+17.0
+10.4
+48+
+East
+21.6
+8.3
+26+
+North East
+8.0
+6.3
+100+
+Central
+5.2
+3.3
+100+
+West
+2.9
+2.1
+74+
+Total
+54.7
+30.4
+Grinding Unit
+Integrated Unit
+Clinker Unit
+HQ at New Delhi
+11
+Note: Limestone reserves are for our current operating mines, considering upcoming expansion at Kadapa & Belgaum; 1. reserves for operating plant locations only
+49,700+ Channel 
+Partners
+3.3+ Bn Tonnes of 
+Limestone Reserves1
+Blending Unit
+
+--- page 13 ---
+Strategic Priorities
+12
+Maximizing ROCE 
+from Existing Plants
+Become a 
+Pan India player
+Maintain a Healthy 
+Balance Sheet
+High Standards of 
+Corporate Governance
+Build Strong 
+Organizational Culture
+
+--- page 14 ---
+Deepen Cost Leadership
+Consolidate Brand Position
+Levers for Return Maximization
+13
+Higher Capacity Utilization
+Product Premiumization
+Strengthen Bond with Partners
+Reliable Delivery
+
+--- page 15 ---
+Strengthening Brand Visibility 
+14
+Sponsorship : Major Sporting event 
+Dealer Engagement: Annual Dealer 
+Conference 
+Mass Visibility : Large scale 
+execution in mass media & shops 
+2026 BWF World 
+Championships 
+
+--- page 16 ---
+03
+Expansion 
+Update
+Name : Line III, Dalmia 
+Cement, Rajgangpur, Odisha
+Commissioned in 2019
+
+--- page 17 ---
+16
+Expansion Update
+Plants
+Unit
+Clinker
+Cement
+Update
+1
+Chunar 
+GU
+-
+2.5
+Commenced commercial production 
+2
+Rewa
+IU
+3.3
+1.1
+Under Trial-run
+3
+Churk 
+GU
+-
+1.0
+Pre Operating Stage 
+4
+Sadwa
+BU
+-
+0.6
+Pre Operating Stage 
+5
+Belgaum
+IU
+3.6
+3.0
+Clinker under trial-run ahead of schedule
+6
+Pune
+GU
+-
+3.0
+Civil and fabrication work at full swing
+7
+Kadapa
+IU
+3.6
+6.0
+Major equipment ordered; civil work underway
+8
+Chennai
+BT
+-
+-
+Major equipment ordered for 3 MnT BT
+Total
+10.5
+17.2
+2
+3
+1
+4
+5
+6
+7
+8
+Project Capex: ~2.2k Cr in FY27e
+in MnTPA
+IU: Integrated Unit; GU: Grinding Unit; BU: Blending Unit; BT: Bulk Terminal
+
+--- page 18 ---
+Belgaum Clinker Line 2
+
+--- page 19 ---
+Expansion Update
+18
+Clinker Silo
+Pune Grinding Unit
+(Expected commissioning: Q2 FY28)
+Kiln pier, EPC & AQC Boiler
+Kadapa Integrated Unit
+(Expected commissioning: Q3~Q4 FY28)
+18
+
+--- page 20 ---
+04
+Q2 & H1FY27
+Performance
+Name : Glass bridge, Kanyakumari, TN
+Inaugurated on 30th December 2024
+Dalmia Cement is major contributor of 
+this iconic structure
+
+--- page 21 ---
+Sales Volume
+Subdued demand in East & North East markets impacted YoY 
+Growth
+62%
+62%
+67%
+66%
+63%
+Q2FY26 Q3FY26 Q4FY26 Q1FY27 Q2FY27
+22%
+23%
+24%
+25%
+25%
+Q2FY26 Q3FY26 Q4FY26 Q1FY27 Q2FY27
+20
+Premium 
+Share1 (%)
+Trade Share 
+(%)
+1. of trade volume
+Rising premium share with focused initiatives; 
+expanding ‘Weather365’ into new markets
+Sales Volume (MnT)
+6.9
+7.6
+7.1
+Q2FY26
+Q1FY27
+Q2FY27
+13.9
+14.7
+H1FY26
+H1FY27
+7%
+3%
+6%
+
+--- page 22 ---
+Revenue (Rs Cr)
+Revenue from Operations
+3,417
+3,890
+3,563
+Q2FY26
+Q1FY27
+Q2FY27
+4,973
+5,098
+5,042
+Q2FY26
+Q1FY27
+Q2FY27
+5,084
+5,071
+H1FY26
+H1FY27
+7,053
+7,453
+H1FY26
+H1FY27
+45
+64
+138
+Incentives accrued
+25
+8%
+4%
+70
+6%
+1%
+1%
+21
+Flat
+Revenues up 4% YoY; QoQ down due to lower volumes and 
+lower share of plants with incentive accruals
+NSR up 1% YoY, decline of 1% on a QoQ basis
+NSR/T (Rs)
+
+--- page 23 ---
+Raw Material Cost (Rs/T^)
+Raw Material Cost
+^ Basis Cement Production (not sales volume)
+799 
+823 
+876 
+Q2FY26
+Q1FY27
+Q2FY27
+795 
+848 
+H1FY26
+H1FY27
+22
+Blended 
+Share (%)
+CC Ratio
+(x)
+10%
+6%
+7%
+RM cost increased 6% QoQ reflecting inflationary 
+pressure in key raw materials
+Marginal dip in blended share due to 
+regional mix
+1.6 
+1.6 
+1.6 
+1.7 
+1.6 
+Q2FY26 Q3FY26 Q4FY26 Q1FY27 Q2FY27
+80%
+80%
+83%
+82%
+77%
+Q2FY26 Q3FY26 Q4FY26 Q1FY27 Q2FY27
+
+--- page 24 ---
+Power & Fuel Cost (Rs/T^)
+Power & Fuel Cost
+^ Basis Cement Production (not sales volume)
+1,017 
+1,045 
+1,224 
+Q2FY26
+Q1FY27
+Q2FY27
+999 
+1,130 
+H1FY26
+H1FY27
+13%
+23
+Blended Fuel 
+(Rs/MnKcal)
+RE Share (%)
+20%
+Increase in P&F costs consequent to escalating fuel prices
+Rising share of renewable energy supports 
+mitigation of power cost inflation
+48%
+48%
+47%
+48%
+52%
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+1.38 
+1.36 
+1.36 
+1.47 
+1.66 
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+17%
+
+--- page 25 ---
+Logistics Cost
+287
+277
+281
+277
+276
+Q2 FY26
+Q3 FY26
+Q4 FY26
+Q1FY27
+Q2FY27
+60%
+62%
+65%
+65%
+59%
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+87%
+89%
+85%
+87%
+89%
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+24
+Road Share 
+(%)
+Lead Distance 
+(Kms)
+Direct Dispatch 
+Share (%)
+Cement freight remained flattish despite diesel impact; 
+clinker freight declined with efficiencies
+Optimizing lead distance; direct dispatches 
+declined with seasonality
+Cement Freight (Rs/T1)
+1. Basis cement dispatches; 2. Basis clinker dispatches
+Clinker Freight (Rs/T2)
+928
+947
+951
+Q2FY26
+Q1FY27
+Q2FY27
+654
+705
+520
+Q2FY26
+Q1FY27
+Q2FY27
+935
+948
+H1FY26
+H1FY27
+729
+622
+H1FY26
+H1FY27
+2%
+Flat
+1%
+26%
+20%
+15%
+
+--- page 26 ---
+Employee Cost (Rs Cr)
+Fixed Costs 
+545 
+632 
+677 
+Q2FY26
+Q1FY27
+Q2FY27
+1,084 
+1,309 
+H1FY26
+H1FY27
+25
+24%
+7%
+21%
+226 
+245 
+246 
+Q2FY26
+Q1FY27
+Q2FY27
+453 
+491 
+H1FY26
+H1FY27
+9%
+Flat
+8%
+Higher shutdown cost led to QoQ increase; elevated packing 
+costs & marketing spends drove YoY increase
+Other Expenses (Rs Cr)
+Employee costs largely remained flattish on QoQ basis
+
+--- page 27 ---
+696
+493
+20
+49
+272
+Q2 FY26
+EBITDA
+Volume
+NSR
+Cost Changes
+Q2 FY27
+EBITDA
+EBITDA Movement (Rs Cr, YoY)
+EBITDA Movement
+26
+EBITDA Movement (Rs Cr, QoQ)
+805
+493
+60
+39
+213
+Q1 FY27
+EBITDA
+Volume
+NSR
+Cost Changes
+Q2 FY27
+EBITDA
+Impact of macroeconomic factors on cost and regional demand challenges impacted EBITDA
+
+--- page 28 ---
+Abridged Profit & Loss Statement
+(Rs Crores)
+Q2FY26
+Q1FY27
+Q2FY27
+Revenue
+3,417
+3,890
+3,563
+Total Cost
+2,721
+3,085
+3,070
+EBITDA
+696
+805
+493
+EBITDA/T
+1,013
+1,055
+698
+PBT (before exceptional items)
+318
+436
+46
+Exceptional items
+-
+(182)
+(339)^
+Reported PAT
+239
+192
+(205)
+Reported EPS (Rs/Share)
+12.6
+10.0
+(11.0)
+27
+^In Q2 FY27, the group recognized an impairment loss of Rs. 282 Cr on certain assets, including 3 Captive Power Plants (CPPs) and one of the Brands, based on an assessment of their 
+recoverable values. Further, the company implemented a separation scheme for eligible employees at few units resulting in a one-time charge of Rs. 57 Cr.
+H1FY26
+7,053
+5,474
+1,579
+1,138
+820
+16
+634
+33.5
+H1FY27
+7,453
+6,155
+1,298
+883
+482
+(521)
+(13)
+(1.1)
+
+--- page 29 ---
+Gross & Net Debt (Rs Cr)
+Debt level
+6,621
+6,844
+6,752
+9,108
+9,582
+1,602
+1,793
+1,428
+4431
+5722
+0.6
+0.6
+0.5
+1.5
+2.0
+-2.0
+-1.0
+0.0
+1.0
+2.0
+3.0
+4.0
+5.0
+0
+2,000
+4,000
+6,000
+8,000
+10,000
+12,000
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Gross Debt (Rs Cr)
+Net Debt (Rs Cr)
+Net debt to EBITDA (x)
+28
+Note: Value of IEX stood at Rs 1,031 Cr as on 30th September 2026 forming part of cash & cash equivalents
+Increase in debt primarily due to acquisition of 
+cement undertakings in Central region
+Robust credit ratings reflecting financial strength of the 
+company despite fragile geopolitical environment
+Credit Ratings
+AA+
+Stable Outlook
+AA+
+Stable Outlook
+AA+
+Stable Outlook
+AA+
+Stable Outlook
+
+--- page 30 ---
+05
+Sustainability
+Project: Social impact through education  
+Location : Umrangso, Assam
+An initiative of Dalmia Bharat Foundation 
+
+--- page 31 ---
+Environmental performance Snapshot
+Environmental Stewardship
+30
+Particulars
+Q2 FY27
+Net KgCO2/ton^
+501
+RE%
+52%
+CC Ratio
+1.6x
+Blended Cement
+77%
+70
+DJSI Score
+High ranking in 
+Sustainability
+80
+‘Exceptional’ Rating 
+sustained
+ICRA ESG Rating
+#1
+Rated by 
+BusinessWorld
+Most Sustainable 
+Cement Company
+^Subject to assurance
+Aspire to be Net Carbon Negative by 2040
+Commanding High Sustainability Ratings
+ESG Ratings
+
+--- page 32 ---
+Total RE Capacity (MW)
+Scaling Renewable Power capacity
+31
+17
+166
+185
+267
+449
+449
+FY20
+FY23
+FY24
+FY25
+FY26
+Q2 FY27
+9
+66
+72
+72
+88
+88
+FY20
+FY23
+FY24
+FY25
+FY26
+Q1 FY27
+8
+100
+113
+136
+143
+143
+FY20
+FY23
+FY24
+FY25
+FY26
+Q1 FY27
+-
+-
+-
+59
+217
+217
+FY20
+FY23
+FY24
+FY25
+FY26
+Q2 FY27
+Group Captive 
+Capacity
+WHRS
+Capacity
+Captive Solar 
+Capacity
+26x
+Significantly increased Renewable energy capacity 
+over the years
+Further RE capacity is in pipeline for commissioning 
+over the next few quarters
+
+--- page 33 ---
+Scaling Up Electric Mobility
+32
+Deployed nearly 100 electric vehicles (EVs) across our operations, delivering CO2 emissions savings
+
+--- page 34 ---
+CSR Interventions
+33
+DIKSHa centers: Sign MOU with Vision 
+India Services to enhance placement 
+opportunities for youth trained at DIKSHA
+Agriculture: Piloted the Kisan Drone 
+Training program in Dalmiapuram to 
+promote drone adoption in agriculture
+Gram Parivartan: Supporting micro-
+enterprises in establishing and growing 
+their businesses
+
+--- page 35 ---
+06
+Governance
+Name: Bogibheel Bridge, Dibrugarh, Assam
+Inaugurated on 25th December 2018
+Dalmia Cement is major contributor 
+
+--- page 36 ---
+Independent Directors
+Paul Heinz 
+Hugentobler
+Served as CEO of Siam City Cement Public Company Ltd. 
+in Bangkok
+Civil Engineer from ETH and degree in Economic Science 
+from the University of St. Gallen
+Yadu Hari 
+Dalmia
+Chairman
+47+ years of experience in the cement industry and has 
+earlier  served as President of the Cement 
+Manufacturers Association
+Chartered Accountant
+Anuradha 
+Mookerjee
+A bureaucrat for over three decades in revenue services
+Topper of the 1986 batch of the Indian Revenue Service
+B.Sc (Botany), M.Sc. & M. Phil Social Anthropology
+Niddodi 
+Subrao Rajan
+Non-Executive 
+Director
+Held leadership positions with IDFC First Bank and Tata 
+Sons
+Doctorate from IIT Delhi, PDGBA from XLRI, Jamshedpur 
+and graduation from Loyola College
+Anuj
+Gulati
+Served as CEO of Care Health Insurance
+Member of  General Insurance Council (GIC) with 26 years 
+of industry experience
+Chemical Engineer-IIT Delhi; MBA-IIM Bangalore
+Gautam 
+Dalmia
+Managing 
+Director
+31+ years of experience in Cement and Sugar industries; 
+pioneered the Group’s ESG initiatives
+Holds a B.S and an M.S. degree in Electrical Engineering 
+from Columbia University
+Haigreve 
+Khaitan
+Managing Partner of Khaitan & Co
+Also acts as an advisor to companies across sectors on 
+corporate matters including M&A, Private Equity 
+investments, Corporate Restructuring and Governance
+Puneet Dalmia
+Managing 
+Director & CEO
+Spearheading Dalmia’s transformation journey through 
+his vision of nation-building since 2004
+B.Tech from IIT Delhi and Gold Medalist, MBA from IIM 
+Bangalore
+Diversified Board
+Non-Independent Directors
+35
+
+--- page 37 ---
+Puneet 
+Dalmia
+Managing 
+Director & CEO
+Spearheading Dalmia’s transformation journey for 
+more than 22 years
+B.Tech-IIT Delhi and Gold Medalist, MBA-IIM 
+Bangalore
+Yatin 
+Malhotra
+CFO
+24+ years of experience in various finance and 
+business roles - former COO Reliance Retail 
+(Electronics) and CFO for ACC and Whirlpool
+CA, CS & CWA
+Navin Tewari
+CMO
+(Head – Sales, 
+Marketing & 
+Logistics)
+26+ years of experience across industries, 
+including Capital Foods, Ultratech and Aditya 
+Birla Capital
+CA
+Dharmender 
+Tuteja
+Advisor to CEO
+37+ years of experience in Business Management 
+and F&A across diverse industries, including 
+Humboldt Wedag; ex-CFO of Dalmia Bharat Ltd
+CS, CWA
+K.C. Birla
+Head - Integration 
+& Corporate 
+Affairs
+39+ years of experience in Cement, former CFO of 
+Ultratech
+CA
+Ganesh W 
+Jirkuntwar
+Head –
+Manufacturing
+31+ years of experience in manufacturing operations 
+across multiple countries, including Ultratech and 
+Lafarge 
+MBA-Warwick Business School
+Anupam 
+Agrawal
+Head – Projects
+30+ years of experience with a track record of 
+delivering large-scale projects at Ultratech and 
+Shree Cement.
+BE Mech – Bhopal University
+Rajiv 
+Choubey
+Group General 
+Counsel
+26+ years of experience in legal functions across 
+industries, including HCL, Ambuja and ACC.
+Alumnus of Faculty of Law, Indian Law Institute and 
+ICSI
+Udaiy Khanna
+CHRO
+31+ years of experience in HR  across industries, 
+including Samsung and Walmart.
+MBA-XLRI Jamshedpur
+Anirudh Tara
+Chief Strategy 
+Officer
+15+ Years of experience in driving profitability 
+transformation & growth acceleration, former MD & 
+Partner at BCG
+BSc (Electrical)-DCE, MBA-IIM Calcutta
+Manu Sood
+Chief Digital and 
+Information 
+Officer
+28+ years of experience in IT across industries, 
+including Airtel and HUL
+B.Tech - IIT Delhi, MBA-IIFT
+Rajeev Kumar
+Company 
+Secretary
+31+ years of experience in Secretarial and 
+Compliance functions across industries, including 
+Kalpataru, GMR and DLF
+CS
+Seasoned Executive Committee
+36
+
+--- page 38 ---
+Statutory
+Auditor
+Internal
+Auditor
+Non-financial 
+Information Assurance
+Related Party 
+Transaction Assurance
+Tax
+Auditors
+Assurances & Ratings by Reputed Agencies
+37
+Audit & 
+Assurances
+80, Exceptional
+(Jul 16, 2026)
+60
+(Jul 14, 2026)
+63
+(Dec 8, 2025)
+Inclusion in Sustainability 
+& Climate Coverage 
+(August, 2026) 
+Active Member
+(Since Jun’22)
+ESG Ratings
+
+--- page 39 ---
+Dalmiapuram mines recognized across 
+safety, technical and mining categories
+Awards
+38
+Six units recognized for excellence in 
+energy efficiency
+“Most Admired Top Honour” for 
+community development and rural 
+upliftment
+27th National Award For Excellence 
+in Energy Management 2026- CII
+12th Greentech CSR India Award 
+2026
+66th Mine Safety Week 2026 – Tamil 
+Nadu Mines Safety Association
+
+--- page 40 ---
+o: 11th & 12th floor, Hansalaya, 15, Barakhamba Road, New Delhi
+e: investorrelations@dalmiabharat.com
+goyal.prassan@dalmiabharat.com
+w: www.dalmiabharat.com
+
+===== FILE: cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/OverallSummary_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.txt (concall_summary) =====
+Management portrayed a business benefiting from resilient Indian demand even as it faced a difficult global and cost backdrop. Cement volumes rose 3% to 7.1 million tonnes, helped by strong activity in the South and West, while the East remained softer because of heavy rainfall and floods, though management said conditions there were improving. The company pointed to 7.8% Q1 GDP growth, strong GST collections, and government capex as evidence that domestic demand in India remains healthy, but also acknowledged inflation and possible rate hikes as near-term risks. Operationally, the new Belgaum clinker line has already been lit and trial runs have begun ahead of schedule, with commercial production targeted before the Q4 peak season, while the newly acquired Central India assets are being restarted and integrated, albeit with some initial teething issues. Management said these Central assets will dilute EBITDA in the near term, with Q3 dilution expected at INR100 to INR125 per ton, before targeting breakeven by FY27 and stronger profitability thereafter. It also highlighted rising premiumization, a move to 52% renewable power, and a strong balance sheet, while saying no further capacity announcements are planned until current projects begin generating cash.
+
+===== FILE: cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (concall_summary) =====
+- Resilient Domestic Demand and Supportive India Macro: India’s underlying economy remained a clear positive, with Q1 GDP growth of 7.8%, an upward revision to the RBI’s FY27 GDP growth estimate to 7.1%, near-record GST collections, and continued strength in manufacturing output. This supportive macro backdrop translated into healthy cement demand, which grew in the high single digits year over year during the quarter and was aided by government capex, strong budget utilization in roads and railways, resilient consumption, and extended construction activity in some regions due to below-normal rainfall. Management also noted that demand is recovering in weaker eastern markets, reinforcing confidence that the broader industry backdrop remains constructive.
+- Capacity Expansion and Execution Ahead of Demand: The company made meaningful progress on its growth pipeline, led by the new clinker line at Belgaum, which was lit and put into trial runs ahead of schedule. Management indicated commercial production is expected before the Q4 peak season, which should strengthen the company’s position in Karnataka and Maharashtra. In addition, expansion projects at Pune and Kadapa are progressing as planned and are expected to come online in FY28, lifting total capacity to around 67 million tonnes. The company also highlighted that all capex and investments are already complete, positioning future volume ramp-up and margin improvement to flow through without additional major investment.
+- Successful Integration and Ramp-Up of Acquired Central Assets: The acquired Central India assets have been integrated positively, with management describing them as being in good shape and showing no major surprises. At Rewa, mining has restarted and both the clinker line and cement mill are under trial runs, signaling tangible operational progress. Management expects utilization to reach 35% to 40% by the end of FY27, while also viewing the asset as a strategically important fit for the company’s broader expansion plan. The asset’s existing infrastructure, including railway sidings, captive power, land, and a nearby mining lease, gives the company a strong base to ramp operations, lower costs over time, and potentially pursue brownfield expansion later.
+- Premiumization and Brand Strengthening Are Gaining Traction: The company’s brand-building efforts are showing encouraging momentum, with deeper channel engagement, refreshed market presence, and stronger positioning across touchpoints such as hoardings and packing bags. Premium product share is rising, and the newly launched Weather365 offering has received an exceptional market response, prompting plans for a broader rollout into additional markets. Management sees this premiumization trend as an important growth lever and expects it to deepen over the coming quarters, supporting both brand strength and profitability.
+- Pricing Recovery and Near-Term Profitability Improvement: Pricing momentum improved toward the end of the quarter, with September and October seeing healthy price increases that helped recover part of earlier cost inflation. Core market pricing was about INR 15 above the September average, and management expects that increase to flow through meaningfully into the next quarter. As prior fixed-cost absorption drag and weaker regional mix effects roll off, profitability is expected to improve sequentially in Q3, supported by better operating leverage, mix normalization, and pricing gains. Management also suggested the business could reach INR 1,000-plus per ton in profitability if pricing holds.
+- Sustained Cost Discipline and Efficiency Gains: The company demonstrated strong execution on cost control, saying it has already delivered INR150 to INR200 per ton of savings over the past two years and continues to target an additional INR50 to INR100 per ton annually as an ongoing operating discipline. Logistics costs improved during the quarter despite inflationary pressures, underscoring continued control across the expense base. Management also believes some of the temporary cost pressure from fuel inflation and fixed-cost under-absorption should reverse as operating conditions normalize, creating further room for margin recovery.
+- Renewable Energy Transition and Lower Liability Risk: The company made substantial progress in its energy transition, expanding renewable capacity from 63 MW to about 450 MW over five years and lifting renewable energy’s share of Q2 power consumption to 52%. Management expects additional renewable capacity to come online over the next few quarters, which should continue to support cost efficiency and sustainability goals. At the same time, contingent liabilities fell by about INR198 crores to INR931 crores, bringing them to nearly 5% of net worth and among the lowest in the industry, which improves the company’s risk profile and financial flexibility.
+- Disciplined Balance Sheet and Long-Term Financial Flexibility: The company reiterated a strong commitment to maintaining a healthy balance sheet and keeping leverage sustainably below 2x, framing financial discipline as a core strategic priority. Management said this approach is intended to support the next phase of growth while preserving resilience through challenging periods. Even with the recent acquisition and temporarily softer volumes, the company continues to emphasize balance sheet strength as a foundation for disciplined expansion and long-term shareholder returns.
+- Positive Long-Term Outlook for Central India Growth: Management expressed strong conviction in the long-term opportunity in central India, viewing the acquisition as a multiyear strategic bet with 5- to 10-year demand potential. The region’s favorable demographics, infrastructure development, and industrial investment were highlighted as key drivers of housing, rural, and construction demand. The asset is seen as a strategic platform for future growth, with scope to ramp toward the company’s cost curve and eventually support brownfield expansion, reinforcing the company’s pan-India strategy.
+- Constructive Leadership and Organizational Continuity: The leadership transition was presented as a planned and orderly handover designed to preserve strategic continuity while strengthening execution. Management emphasized that the outgoing leader’s work helped deepen channel engagement, sharpen market positioning, and strengthen sales capabilities, creating a stronger foundation for the business. The incoming structure adds sales and marketing oversight to finance leadership, which management believes will support brand building, market reach, and disciplined execution going forward.
+
+===== FILE: cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (concall_summary) =====
+- Inflation and fuel-driven input cost pressure: The company is facing a materially adverse cost environment from elevated crude oil, disrupted maritime logistics, and persistently high international petcoke prices, which has already lifted input costs across the industry and is expected to keep pressure on margins in the near term. Management quantified the burden in the first half as roughly INR 220 per ton of war-related variable-cost impact, plus about INR 100 per ton from packing bags, and separately indicated that fuel inflation could add another INR 75 to INR 80 per ton in Q3. The outlook remains uncertain beyond that, with management declining to provide a Q4 forecast because fuel prices are highly volatile and difficult to predict.
+- Weak regional demand and utilization drag: Performance in East and Northeast markets has been hurt by softer demand, which has already slowed growth and reduced fixed-cost absorption by about INR 100 to INR 120 per ton. This weakness has also created an adverse regional mix, adding roughly INR 50 to INR 60 per ton to costs in the quarter, while East pricing and realizations were under pressure. Management framed the issue as regional and seasonal rather than structural, but the near-term effect is clearly negative because it lowers volumes, weakens absorption, and delays normalization of profitability in those markets.
+- Operational ramp-up and integration inefficiencies: The company’s expansion and restart activities are still causing execution friction, with Q2 affected by plant stabilization issues, network build-out, heavy monsoons, floods, and ongoing market development. Restart-related costs for the acquired assets remain elevated because fixed costs, variable costs, and efficiency capex must be absorbed before volumes fully ramp, and the Central India assets are expected to dilute EBITDA further in Q3 at about INR 100 to INR 125 per ton versus roughly INR 50 per ton in Q2. Management also noted that some volumes were capitalized as CWIP rather than recognized as sales, indicating that reported performance has not yet normalized.
+- Margin compression from lower realizations, higher costs, and one-off charges: Profitability weakened as lower realizations and higher ex-Central costs pushed EBITDA per ton down to INR 746, with reported EBITDA per ton further reduced to INR 698 after Central dilution. Total costs rose materially by about INR 260 per ton on an ex-Central basis, driven by higher fuel and raw-material costs plus an unfavorable regional mix, while fixed costs increased by about INR 168 per ton because of under-absorption and shutdown-related expenses. The quarter also included substantial exceptional items of INR 339 crores, reflecting the Konark brand transition, captive power plant impairment, and employee separation costs, all of which weighed on reported results.
+- Regulatory and policy-related cost overhang: The company continues to face unresolved regulatory friction in Tamil Nadu, where limestone cess is still being collected upfront because the state has not yet updated the required processes and portals. This means the expected relief from MMDR-related changes has not materialized, so the company remains burdened by costs that management had hoped would be removed. The issue is still being pursued with authorities, but in the meantime it remains a live negative drag on cash costs and profitability.
+- Temporary leverage and capital burden from acquisition phase: Leverage is currently described as near a peak because of the recent acquisition combined with temporarily weaker volumes and EBITDA, leaving the balance sheet under more pressure than management would like. The company said it wants to stay within its net debt-to-EBITDA comfort range of roughly 2.0x to 2.5x, but the present position is still elevated relative to normal operating conditions. Until the new assets begin contributing cash flow, this acquisition-driven leverage and the associated capex burden remain a negative near-term financial constraint.
+
+===== FILE: cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (concall_summary) =====
+planned_actions:
+  - Management said the company remains focused on executing strategic priorities and building a stronger, more sustainable organization for the future despite near-term challenges.
+  - Projects at Pune and Kadapa are progressing as planned and are expected to come online in FY28, lifting total company capacity to around 67 million tonnes.
+  - At Rewa, mining operations have restarted and both the clinker line and cement mill are steadily ramping up under trial runs, with utilization expected to reach 35% to 40% by the end of FY27.
+  - Premium product share is increasing, and management expects the trend to deepen over the coming quarters as premiumization continues to gain traction, while the newly launched Weather365 premium offering is being rolled out into additional markets.
+  - Management reiterated a long-term strategy centered on maximizing returns from existing assets, expanding in a calibrated manner to become a pan-India player, and preserving a strong balance sheet, alongside continued investment in people, processes and organizational culture.
+  - Navin Tewari, the Chief Marketing Officer, will transition to a key advisory role on strategic initiatives and projects effective 1 January 2027, and Yatin Malhotra, the CFO, will take on additional responsibility for sales and marketing while continuing to oversee the finance function.
+  - The company remains focused on strengthening brand positioning, deepening market reach, and further building sales capabilities to generate strong shareholder returns and support growth, with management expressing confidence that the organizational changes will be beneficial going forward.
+  - Management said demand is now picking up across the East and Northeast as well, indicating a broader recovery in regional market conditions.
+  - Konark is being phased out as part of a premiumization strategy, with management positioning this as a step toward a stronger and more unified Dalmia brand.
+  - Management expects a further cost impact of around INR 75 per ton in Q3 as external cost pressures continue and petcoke prices remain above $180 per ton, while noting that the adverse mix impact from Q2 should reverse as the regional mix normalizes.
+  - Renewable energy capacity has expanded from 63 MW over the last five years to about 450 MW, lifting the renewable energy share to 52% in Q2, and the company expects more RE capacity to come online over the next few quarters.
+  - The company expects additional renewable capacity to come online over the next few quarters and impaired 97 MW of thermal power capacity after operations were discontinued.
+  - Fixed costs rose by about INR 168 per ton, driven mainly by roughly INR 140 per ton of under-absorption from lower quarter-on-quarter volumes and the rest from higher shutdown costs; management expects the under-absorption to normalize as volumes recover.
+  - Management expects Central plant dilution to rise to about INR 100 to INR 125 per ton in Q3 as Rewa starts commercial production, then decline as Central operations scale up.
+  - Expansion projects are progressing well, with the Belgaum clinker line trial run initiated ahead of schedule and the 3 MTPA cement mill expected to enter trial in the next couple of weeks; Pune and Kadapa are also on track.
+  - Organic capex was INR 909 crores in the quarter and INR 1,420 crores for H1, with full-year capex guidance unchanged at INR 3,200-3,400 crores.
+  - The company reiterated its commitment to a healthy balance sheet and sustainable leverage below 2x, positioning financial discipline as a core strategic priority and a foundation for the next phase of growth.
+  - The company expects demand to rebound and said it looks forward to a stronger second half as its strategy continues to play out, despite near-term weakness in East and Northeast markets.
+  - Management guided to an additional fuel cost impact of about INR75-80 per ton in Q3 at USD180 fuel, while avoiding any forecast for Q4 because of uncertainty around future inflation.
+  - The company expects the financial impact to improve once demand rebounds and said it looks forward to a stronger second half as its strategy continues to play out, with Q3 fuel cost impact currently estimated at INR75–80 per ton based on existing bookings and visibility.
+  - Management expects a much better second half and said the company would have preferred stronger growth but remains confident that its strategy is playing out well, while the ramp-up of the Central India assets is expected to dilute company-level EBITDA by INR100 to INR125 per ton in Q3 versus about INR50 per ton in Q2.
+  - The company is targeting near-breakeven for the Central assets by the end of FY27 and aims to reach Dalmia-standard EBITDA levels by the end of FY28, implying an extended ramp-up and margin improvement roadmap.
+  - The company said the capital already paid for the Central assets should be commercialized, while the remaining capex will be capitalized as each project is completed.
+  - Organic cash cost is expected to decline by about INR70–INR80 per ton in Q3 as fuel cost inflation reverses and operating leverage returns, with additional support from pricing increases.
+  - The company has maintained an active presence in these markets for the past 2 to 2.5 years and continues to build out the network, which it views as a base it can rely on going forward.
+  - Restart-related costs for the Jaypee assets remain high in the early stages because the company is carrying legacy fixed costs, variable costs, and efficiency capex while volumes are still ramping, with clearer cost visibility expected by quarter four.
+  - Second-half volume growth is expected to be in line with industry growth, while management said it is internally pursuing more aggressive targets.
+  - The company is actively pursuing the issue with the government and working to secure the benefit of the regulatory change, but timing remains uncertain.
+  - The finance and marketing functions have been temporarily combined under Yatin Malhotra as part of a planned transition, with management saying a dedicated CFO will eventually be appointed and Yatin expected to focus more on operations over time.
+  - The acquisition is being treated as a multiyear strategic bet, with management expressing strong confidence in 5- to 10-year demand prospects in central India.
+  - Management highlighted central India as attractive due to population density, infrastructure spending, and industrial development, which should support housing and rural demand.
+  - The asset provides existing infrastructure, captive power, land, and a nearby mining lease, creating scope to ramp operations, reduce costs, and eventually expand further in a brownfield format.
+  - Management is highly constructive on the demand outlook in Madhya Pradesh and Uttar Pradesh, citing infrastructure projects such as the Ken-Betwa river linking project and Noida Airport, and sees an opportunity to ramp the asset to the Dalmia cost curve and then pursue brownfield expansion.
+  - The company expects a higher JPA cost impact in the next quarter because the plant will move into commercial production and costs that were previously capitalized during trial runs will flow through fully.
+  - Management said the JPA-related cost impact was about INR 50 per ton in the current quarter and indicated that the impact in Q3 will be higher, at roughly INR 100 to INR 125, because commercial production will begin and more plant costs will be expensed rather than capitalized.
+  - Fuel cost was reported at roughly INR 1.66 per million kilocal, and management expects it to rise by about INR 0.20 in Q3 based on the current outlook.
+  - The company is targeting near-breakeven for the Central assets in Q4 of the current financial year, while avoiding a precise EBITDA-per-ton forecast.
+  - The company said the capex already paid for should be commercialized, while the remaining capex will be capitalized as the relevant projects are completed.
+  - Organic cash cost is expected to decline in the third quarter as under-absorption of fixed costs reverses and pricing increases flow through, with management agreeing that the per-ton cost benefit should be in the INR70–INR80 range.
+  - Restart-related costs remain elevated as the plants carry fixed costs, variable costs, legacy obligations, and ongoing efficiency capex, but management expects clearer visibility by quarter four.
+  - The company is actively pursuing the issue with the government and working to secure the benefit of the regulatory change, but timing remains uncertain.
+  - The leadership change was presented as a planned transition, with Navin's expertise credited for strengthening distribution, organization structure, channel engagement, and premiumization.
+  - Management said the role is being temporarily combined because the company wants someone who understands both business and finance, while Yatin is expected to focus more on operations over time and a CFO will eventually be appointed.
+  - Management expects a higher JPA-related cost impact in the next quarter because the plant will move into commercial production and costs that were previously capitalized during trial runs will flow through fully.
+  - Management said the company believes building capacity ahead of demand is the right strategy given India’s long-term growth drivers, including housing, infrastructure, and private capex.
+  - Management acknowledged that execution needs to move faster and said it is working market by market and location by location to improve the rollout.
+  - Navin Tewari's move to an adviser role is a planned transition, with ongoing involvement in strategic guidance rather than day-to-day operations.
+  - The company expects continuity in its distribution and channel strategy, with Navin's blueprint still informing execution and Yatin, an internal leader, stepping in to build on those initiatives.
+  - Management expects a higher JPA cost impact in the next quarter because the plant will move into commercial production and costs that were previously capitalized during trial runs will flow through fully.
+  - Fuel cost was reported at roughly INR 1.66 per million kilocal, and management expects it to rise by about INR 0.20 in Q3 based on the current outlook.
+  - Quarter 3 is expected to show a higher INR 100 to INR 125 per ton impact because the plant will move from trial runs to full commercial production, leading to a fuller recognition of costs.
+  - Quarter 2 still benefits from costs being capitalized during trial runs, while quarter 3 should also see higher volumes on both the central and non-central sides.
+  - Fuel cost per million kilocal is expected to rise by about INR 0.20 in Q3 from the reported INR 1.66 level, reflecting near-term cost inflation.
+  - Packing costs were broadly unchanged in Q1 and Q2, and management does not currently see signs of a Q3 increase, though it noted the environment remains fluid.
+  - With the three projects under way, capacity is expected to reach about 67 MTPA, or roughly 70 MTPA if the BJCL asset comes through; management sees no need for further announcements yet and remains comfortable with the current growth path toward the FY28 target of 75 MTPA.
+  - Incentives are expected to return to prior levels in the current quarter and the following quarters, with the recent decline explained by plant-level timing effects, weaker East-region incentives, and initial project-stage GST incentive consumption.
+  - Management said some peers have done better in the East, but the company is avoiding micro-level market explanations and is focused on improving overall sales performance over the coming quarters.
+  - Management expects industry growth to be around 7% to 8%, indicating its working assumption for the broader demand environment, and said Dalmia Bharat aims to grow in line with the market.
+  - For JP, the company is targeting 35% to 40% capacity utilization by Q4 or by the end of Q4, implying a second-half ramp-up.
+  - The INR 15 price increase from September is focused on the South and East core markets, and management expects it to support a sequential improvement in Q3 profitability.
+  - Management expects Q3 profitability to improve sequentially, helped by better fixed-cost absorption, a favorable regional mix and the INR 15 price increase, although some cost headwinds remain.
+  - Profitability is expected to improve in Q3 as prior fixed-cost absorption and regional mix headwinds roll off, leaving about INR 150 to INR 200 per ton of benefit from cost mix and volume, alongside an additional INR 220 to INR 230 per ton from the INR 15 price increase.
+  - The company will not announce any new capacity additions until the Belgaum and Central projects are operational and cash generation improves, while keeping net debt/EBITDA within a 2.0x to 2.5x range.
+  - Management said several initiatives are expected to go live over the next few quarters, which should lead to another increase in the pace of cost reduction.
+  - Management reiterated confidence in staying the course on its strategy and said results should become visible over the next few quarters if execution remains consistent.
+  - Management reiterated that the quarter does not define the company’s future outlook and emphasized staying the course with its strategy over the next few years.
+  - Expansion plans remain on track, with Belgaum clinker line trial runs already started ahead of schedule, cement mill trial runs expected soon, and commercial production expected over the next few months to benefit quarter 4; Pune is still expected online in quarter 2.
+  - Pune grinding unit remains on course to come online in quarter 2, despite earlier delays referenced by the caller.
+  - Belgaum clinker line commissioning remains ahead of schedule, with trial runs already started and commercial production expected in the next few months, which management said should benefit quarter 4.
+  - Pune grinding unit is still expected to come online in quarter 2, indicating that the company’s broader expansion program remains on course.
+  - Management acknowledged that capacity utilization needs to improve and said the company is working to balance profitability with volume growth, while ramping up sales capability, distribution, and brand building to support higher throughput.
+  - The company believes building capacity ahead of demand is the right strategy given India’s long-term growth drivers, including housing, infrastructure, and private capex.
+  - A question was raised about whether capacity utilization could reach 70% to 73% in FY28 and FY29, highlighting investor attention on future operating rates.

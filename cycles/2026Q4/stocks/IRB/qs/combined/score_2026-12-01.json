@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "IRB",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Roads & highways infrastructure — toll road developer/InvIT sponsor",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Executed capital recycling: transfer of two operational highway assets at an enterprise value of ₹4,605 crore with ₹2,000 crore equity raised and ~₹2,744 crore equity consideration to the Private InvIT, reinforcing balance sheet without dilution",
+      "Management stated interest expense has reset to a lower run-rate after asset transfers, repayments and refinancing, positioning for stronger earnings conversion",
+      "Toll revenue across Private and Public InvITs up ~24% YoY; key assets MP and AV expressways up 14% and 16% respectively, evidencing durable core cash generation",
+      "Private InvIT average daily toll collections rose to ₹13.1 crore from ₹9.2 crore YoY (like-for-like +~42%), showing tangible operating momentum",
+      "Distributions surged: Private InvIT Q2 distribution ₹231 crore (IRB share ~₹118 crore vs ₹26 crore YoY) and Public InvIT expected ~₹43 crore vs ₹32 crore, bolstering recurring cash flows",
+      "Clear growth runway articulated: asset base ~₹94,000 crore with ~20-year average concession life, target to reach ₹1,40,000 crore by 2030 and ~₹8,000 crore of new opportunities funded via recycling"
+    ],
+    "rss": [
+      "Management flagged rising depreciation (+26% YoY to ₹329 crore) as a drag on reported profitability — a genuine, but non-cash, earnings headwind",
+      "Acknowledged that easy BOT opportunities are largely exhausted; future BOT bids will be more selective as projects get more complex, implying execution/bidding risk",
+      "Mitigations articulated: capital recycling provides ~₹8,000 crore headroom for growth without stressing leverage; interest cost reset lower with further declines expected as subsidiaries de-lever",
+      "Sector pipeline risk partly alleviated: NHAI finalized MLFF backstop, TOT bidding has restarted, three pending bids awarded, next tranche expected before March 2027",
+      "Long-duration visibility and cash support: ~₹94,000 crore asset base with ~20-year average concession life; higher distributions from both InvITs strengthen liquidity",
+      "No legal, regulatory, governance issues or covenant breaches were disclosed on the call; targets of net debt-free by FY30 and maintained O&M margins support risk containment"
+    ],
+    "bos": [
+      "no broker score for IRB in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for IRB in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q2 FY27 beat: consolidated net profit up 84.85% YoY to Rs 260.15 crore; EBITDA Rs 1,050 crore with margin expansion to 55.6%; 15% YoY toll revenue growth — a company-specific, earnings-backed positive that cleared the +0.2 margin filter (+0.9)",
+      "Market validation: shares rose 6–7% over two sessions post-results; multiple brokerages (Motilal Oswal, InCred) reiterated Buy with Rs 22 target, citing O&M and toll-led earnings — all within high-positive coverage",
+      "August 2026 operational data: gross toll revenue up 25% YoY to Rs 807 crore; stock jumped up to 7.5% — company-named, metrics-based positives clearing the +0.2 margin filter",
+      "Strategic capital action: board’s in-principle approval to monetize non-core land (c.350 acres in Pune; 3,500 sq m in Mumbai) with positive share reaction (up ~2.2–3.5%), a tangible company-specific catalyst in the positive pool",
+      "Credit backdrop supportive: Fitch affirmed BB+ with Stable Outlook, citing diversified toll-road portfolio and regulated toll escalations — affirmation article in the positive pool (+0.8 margin)"
+    ],
+    "nns": [
+      "No articles in the window had negative sentiment margin ≤ −0.2 — no primary NNS candidates surfaced",
+      "No enforcement, fraud, default, or bankruptcy actions (CBI/IT/SEBI/ED) reported in any item — no auto-caps triggered",
+      "Fitch-related pieces mentioning risks (DSCR 1.29x–1.42x, Mumbai–Pune Expressway re-bid in 2030) appeared within net-positive or mixed articles and accompanied an overall rating affirmation (BB+, Stable), not a downgrade",
+      "Overall news flow during the period is company-specific and predominantly positive (earnings strength, toll growth, asset monetization), with no discrete, company-specific negative incident reported"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 18,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 18,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRB/concall/Q2FY27/score_6af75279513529a3b579cfea.json",
+      "anchor_date": "2026-11-13T11:11:15.000Z",
+      "age_days": 18,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af75279513529a3b579cfea",
+        "run_name": "IRB_Q2FY27_6af75279513529a3b579cfea"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for IRB in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRB/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

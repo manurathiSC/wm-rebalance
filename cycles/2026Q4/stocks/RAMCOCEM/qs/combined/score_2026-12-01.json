@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "RAMCOCEM",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 6,
+  "brs": 6,
+  "nps": 2,
+  "nns": 10,
+  "qs_weighted": 6.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 2
+  },
+  "qs": 3.9,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions",
+    "Composite ceiling: worst dimension NPS=2 capped QS at 3.9 (uncapped would be 6.0)"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for RAMCOCEM"
+    ],
+    "rss": [
+      "no concall score found for RAMCOCEM"
+    ],
+    "bos": [
+      "Specific capacity-led catalyst: Kolimigundla 3.15 mtpa clinker unit expected by Dec 2026 and Line-2 taking capacity to ~31 mtpa by Mar 2027",
+      "Completed debottlenecking at Jayantipuram added 0.73 mtpa, lifting installed capacity to 27.17 mtpa and supporting higher utilisation/volumes",
+      "Potential upside from relief/reversal of the Tamil Nadu mineral-bearing land tax levy explicitly cited as a catalyst",
+      "Easing blended fuel cost and lower interest costs identified as additional triggers for margin/earnings recovery",
+      "Broker maintains Hold with PT Rs 900 vs CMP Rs 837 and states upside depends on timely commissioning and cost relief, tempering conviction despite named catalysts"
+    ],
+    "brs": [
+      "Cost inflation is the core risk: power & fuel cost/tonne up 36% y-o-y to Rs 1,397; blended fuel cost at $140/t; polymer prices up 43% y-o-y, driving OPM compression of 417 bps to 13.1% and EBITDA down 16.5% y-o-y",
+      "Regulatory/levy overhang: Tamil Nadu mineral-bearing land tax dispute created an exceptional hit and is flagged as a key unresolved cost risk",
+      "Execution/timing risk on major expansion: any delay in Kolimigundla (Dec 2026/Mar 2027 milestones) would push out the volume-led thesis; leverage could worsen (total debt Rs 3,963 crore; FY27 capex guidance Rs 800 crore)",
+      "Market risk: weak cement prices in the South could constrain realisation even if volumes grow",
+      "Broker’s Hold stance and language that the thesis is contingent on cost normalisation and levy resolution indicate these risks materially temper the investment case"
+    ],
+    "nps": [
+      "Both articles dated 2026-11-05 on September-quarter results have positive=0.0, negative=0.0 (margin = 0), so they do not enter the NPS candidate pool",
+      "Coverage is purely administrative financial reporting (revenue Rs 24.58 bn; PAT Rs 381.8 mn) with no stated beat, order win, partnership, commissioning, or expansion",
+      "No company-specific positive catalyst is articulated in theme_details beyond routine disclosure of results",
+      "The two items are near-duplicates of the same results announcement and thus dedupe to one underlying neutral event"
+    ],
+    "nns": [
+      "No item has margin ≤ -0.2; both results articles have positive=0.0, negative=0.0 (margin = 0), so there is no NNS candidate",
+      "Theme_details contain no indication of enforcement action, fraud/accounting issues, default/bankruptcy, or regulatory penalties",
+      "No reporting of customer disputes, missed guidance, accidents, executive exits, or operational setbacks specific to the company",
+      "News flow in the lookback window is limited to neutral quarterly figures, indicating no company-specific negative developments"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 22,
+      "news": 0
+    },
+    "max_age_days": 22,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for RAMCOCEM"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAMCOCEM/broker/Q2FY27/score_6a8fd7e3f5e436a4619983d4_n1.json",
+      "anchor_date": "2026-11-09",
+      "age_days": 22,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "6a8fd7e3f5e436a4619983d4"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAMCOCEM/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

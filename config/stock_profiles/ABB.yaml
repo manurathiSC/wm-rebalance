@@ -1,0 +1,63 @@
+ticker: ABB
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ABB/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q3 CY2026 (Jul-Sep 2026) = Q2 FY27; ABB reports calendar quarters", doc_date: 2026-11-14}
+  - {path: "cycles/2026Q4/stocks/ABB/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q3 CY2026 (Jul-Sep 2026) = Q2 FY27; call held 16-Nov-2026", doc_date: 2026-11-16}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Electrification and Motion are equipment products. Automation (about 14% of Q3 revenue) is engineered systems and projects with long cycles, which the equipment template fits less well. Offerings mix 83% products, 7% projects, 10% services."
+template_fit_source: "deck p.20 (business areas, offerings mix); deck p.19 (Automation); concall: transcript_Nov_2026.txt p.7"
+segments:
+  - {name: "Electrification", what_it_does: "Distribution solutions, smart power, smart building, installation products, service; data-centre switchgear and LV/MV products sit here", share: "51% of Q3 revenue (Rs 1,927 cr)", base: "Q3 CY26 group revenue Rs 3,738 cr", source: "deck p.17, p.20; deck p.4 (divisions)"}
+  - {name: "Motion", what_it_does: "High-power and drive products, IEC and NEMA low-voltage motors, traction, service", share: "35% of Q3 revenue (Rs 1,336 cr)", base: "Q3 CY26 group revenue Rs 3,738 cr", source: "deck p.18, p.20; deck p.4 (divisions)"}
+  - {name: "Automation", what_it_does: "Energy industries, process industries, marine and ports, measurement and analytics; systems and projects for oil and gas, metals and mining, cement, power, water, chemicals", share: "14% of Q3 revenue (Rs 505 cr)", base: "Q3 CY26 group revenue Rs 3,738 cr", source: "deck p.19, p.20; deck p.4 (divisions); concall: transcript_Nov_2026.txt p.16"}
+  - {name: "Machine automation (B&R)", what_it_does: "Machine automation division, run separately out of ABB B&R; not part of ABB India", share: "not part of ABB India", base: "n/a", source: "deck p.4 footnote"}
+  - {name: "Mitsubishi Electric low-voltage power distribution JV (ABB group level, Japan business)", what_it_does: "Global JV the parent announced in Oct 2026 ('last month' on the call) with the Mitsubishi Electric low-voltage distribution business; for India the CFO said business as usual and that a plan would follow in later quarters", share: "not in document for ABB India", base: "n/a", source: "concall: transcript_Nov_2026.txt p.15"}
+company_leads_with:
+  - {fact: "Electrification orders Rs 2,780 cr, +117% YoY; revenue Rs 1,927 cr, +40%; PBIT Rs 349 cr (18% margin); data-centre orders named as the main driver", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics (deck p.15 label)", source: "deck p.17; concall: transcript_Nov_2026.txt p.6, p.4"}
+  - {fact: "Group orders Rs 4,733 cr, +56% YoY and +8% QoQ (Q2 CY26 Rs 4,363 cr); CFO puts about Rs 500 cr of it in large data-centre orders on a net basis", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15, p.7; concall: transcript_Nov_2026.txt p.11"}
+  - {fact: "Automation weak: revenue Rs 505 cr, -16% YoY; PBIT Rs 72 cr vs Rs 105 cr a year ago (d: 72 / 105 - 1 = -31%); orders Rs 499 cr, +4%; CFO says oil-and-gas and metals capex decisions are deferred", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.19; concall: transcript_Nov_2026.txt p.7, p.16"}
+  - {fact: "Order backlog Rs 12,927 cr, +36% YoY; Electrification Rs 5,784 cr (+73%), Motion Rs 4,964 cr (+20%), Automation Rs 2,245 cr (+5%)", period: "30 Sep 2026", base: "continuing ops excl. robotics", source: "deck p.15, p.17, p.18, p.19"}
+  - {fact: "PAT Rs 440 cr, +10% YoY; EBITDA Rs 552 cr, 14.8% margin vs 15.5%; material cost 62.9% of revenue vs 61.5% (+140 bp)", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15, p.16"}
+  - {fact: "Motion orders Rs 1,477 cr, +15%; revenue Rs 1,336 cr, +14%; PBIT Rs 174 cr at 13% margin vs Rs 182 cr at 15.5% a year ago; CFO cites higher material cost and revenue mix", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.18; concall: transcript_Nov_2026.txt p.6"}
+  - {fact: "Management change from 1 Jan 2027: Sanjeev Sharma moves to non-executive; T.K. Sridhar becomes MD and Country Manager; Sunil (from ABB Electrification) joins as CFO", period: "from 1 Jan 2027", base: "n/a", source: "concall: transcript_Nov_2026.txt p.3"}
+kpis:
+  - {id: orders_total, name_in_document: "Total orders received", unit: "Rs cr", disclosed: yes, where: "deck p.15 (table), p.7 (chart)", kind: own, latest: {value: 4733, period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: revenue, name_in_document: "Revenue", unit: "Rs cr", disclosed: yes, where: "deck p.15, p.7", kind: own, latest: {value: 3738, period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: op_ebita_margin, name_in_document: "Operational EBITA %", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 12.9, period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 14.8, period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: pat, name_in_document: "Profit After Tax (PAT)", unit: "Rs cr", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 440, period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: order_backlog, name_in_document: "Order Backlog (end of period)", unit: "Rs cr", disclosed: yes, where: "deck p.15, p.17-p.19", kind: own, latest: {value: 12927, period: "30 Sep 2026", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: segment_orders_revenue_pbit, name_in_document: "Segment orders, revenues, PBIT", unit: "Rs cr", disclosed: yes, where: "deck p.17 (Electrification), p.18 (Motion), p.19 (Automation)", kind: own, latest: {value: "EL orders 2,780 / revenue 1,927 / PBIT 349; MO orders 1,477 / revenue 1,336 / PBIT 174; AU orders 499 / revenue 505 / PBIT 72", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.17, p.18, p.19"}}
+  - {id: material_cost_pct, name_in_document: "Material cost", unit: "% of revenue", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 62.9, period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.16 (prior-year Q3 61.5)"}}
+  - {id: domestic_export_mix, name_in_document: "Domestic / export revenue", unit: "%", disclosed: yes, where: "deck p.20 (chart), concall p.7", kind: own, latest: {value: "87 domestic / 13 export", period: "Q3 CY26 (Q2 FY27)", base: "continuing ops excl. robotics", source: "deck p.20"}}
+  - {id: cash_balance, name_in_document: "Cash balance", unit: "Rs cr", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 5299, period: "30 Sep 2026", base: "continuing ops excl. robotics", source: "deck p.15"}}
+  - {id: dc_share_of_backlog, name_in_document: "Data-centre share of order backlog (approximate, spoken)", unit: "%", disclosed: partly, where: "concall: transcript_Nov_2026.txt p.10 (not in deck)", kind: own, latest: {value: "15-20 now; 10-15 steady state", period: "30 Sep 2026", base: "order backlog Rs 12,927 cr", source: "concall: transcript_Nov_2026.txt p.10"}}
+guidance:
+  - {item: "EBITDA margin", status: given, value: "13% to 15%, if material cost, commodity, geopolitics, forex and tax rate stay constant, with backlog execution over the next 6-8 quarters", perimeter: "perimeter not stated", source: "concall: transcript_Nov_2026.txt p.17"}
+  - {item: "Capex", status: given, value: "USD 75m programme for ABB India (announced in Q1); about USD 60m for the listed entity, mainly Motion and Electrification; baseline Rs 300 cr a year; builds take 8-10 quarters, phasing end-2026 at the earliest, end-2027 to 2028", perimeter: "listed entity (ABB India Ltd); the USD 60m split is the CFO's figure", source: "concall: transcript_Nov_2026.txt p.7, p.13, p.16"}
+  - {item: "Data-centre delivery timing", status: given, value: "Electrification DC execution cycle 3-4 quarters; hyperscale orders are frame contracts starting next quarter over 6-8 quarters; deferrals are covered by a price-variation clause", perimeter: "data-centre orders in Electrification and Distribution Solutions", source: "concall: transcript_Nov_2026.txt p.12"}
+  - {item: "Backlog conversion", status: given, value: "about 40% of backlog is large multi-quarter orders; the balance executes in 4-5 quarters", perimeter: "group backlog Rs 12,927 cr", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Price increases", status: none_stated_by_company, value: null, perimeter: "all businesses (management declined to quantify)", source: "concall: transcript_Nov_2026.txt p.10, p.11"}
+  - {item: "Automation pipeline timing", status: none_stated_by_company, value: null, perimeter: "Automation", source: "concall: transcript_Nov_2026.txt p.16 (pipeline called strong, no timing given)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "PAT Rs 440 cr in Q3 CY26; Rs 1,152 cr for 9M CY26 (-4% YoY)", period: "Q3 CY26; 9M CY26", base: "continuing ops excl. robotics", source: "deck p.15"}
+  - {fact: "EBITDA Rs 1,412 cr and revenue Rs 10,481 cr for 9M CY26", period: "9M CY26", base: "continuing ops excl. robotics", source: "deck p.15"}
+  - {fact: "Cash Rs 5,299 cr at 30 Sep 2026, after a dividend paid in Q3 of about USD 200m", balance_sheet_date: "30 Sep 2026", base: "continuing ops excl. robotics", source: "deck p.15; concall: transcript_Nov_2026.txt p.6"}
+  - {fact: "Electrification: revenue Rs 1,927 cr (51% of group), PBIT Rs 349 cr", period: "Q3 CY26", base: "continuing ops excl. robotics", source: "deck p.17, p.20"}
+  - {fact: "Motion: revenue Rs 1,336 cr (35% of group), PBIT Rs 174 cr", period: "Q3 CY26", base: "continuing ops excl. robotics", source: "deck p.18, p.20"}
+  - {fact: "Automation: revenue Rs 505 cr (14% of group), PBIT Rs 72 cr", period: "Q3 CY26", base: "continuing ops excl. robotics", source: "deck p.19, p.20"}
+  - {fact: "Mitsubishi Electric low-voltage distribution business (Japan): revenue about USD 640m; the CFO says ABB takes a 51% share; no ABB India figure given", period: "as stated on call", base: "parent-level business, not ABB India", source: "concall: transcript_Nov_2026.txt p.15"}
+  - {fact: "Capex: about USD 60m for the listed entity over the coming quarters; baseline Rs 300 cr a year", period: "CY26-CY28", base: "listed entity", source: "concall: transcript_Nov_2026.txt p.13"}
+  - {fact: "Borrowings, net debt, share count and market capitalisation: not_in_this_document (deck and concall read in full)", period: "n/a", base: "n/a", source: "deck p.1-p.20; concall p.1-p.21"}
+break_signals:
+  - {signal: "Automation orders +4% YoY but revenue -16% YoY and PBIT -31% YoY", source: "deck p.19"}
+  - {signal: "Electrification PBIT margin 18.1% vs 19.7% a year ago (d: 349 / 1,927 vs 271 / 1,378)", source: "deck p.17"}
+  - {signal: "Motion PBIT margin 13.0% vs 15.5% a year ago (d: 174 / 1,336 vs 182 / 1,175)", source: "deck p.18"}
+  - {signal: "Group EBITDA margin 14.8% vs 15.5% (Q3) and 13.5% vs 15.9% (9M)", source: "deck p.15"}
+  - {signal: "Material cost 62.9% of revenue vs 61.5%; CFO says the cost increase is not yet recovered in price", source: "deck p.16; concall: transcript_Nov_2026.txt p.6, p.17"}
+  - {signal: "Data-centre share of backlog 15-20% vs 10-15% steady state (concentration)", source: "concall: transcript_Nov_2026.txt p.10"}
+web_facts: []
+flags: []

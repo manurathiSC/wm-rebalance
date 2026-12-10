@@ -1,0 +1,101 @@
+{
+  "part": "combined",
+  "ticker": "TARIL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods — power T&D equipment (transformers)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Q1FY27 order inflow of ₹2,114 crore, up 218% YoY, including a >₹1,000 crore PGCIL ultra‑mega order plus GETCO (₹228 crore) and RRVPNL (₹175 crore) — concrete, delivered wins",
+      "Unexecuted order book at ₹6,630 crore (+26% YoY) with management stating execution over 18–24 months, providing strong revenue visibility",
+      "FY27 guidance reiterated at 25% revenue growth, 16% EBITDA margin, and 9–10% PAT margin, with an explicit stance to guide only what can be achieved",
+      "Installed transformer capacity of 75,000 MVA and ongoing Changodar/Moraiya expansions expected to support ₹5,000–₹6,000 crore annual revenue medium term",
+      "Backward integration progressing — CRGO processing facility commissioned; program expected to meet 80–85% of raw material needs and add 200–300 bps margin from FY28",
+      "Successful dynamic short‑circuit testing on four transformer units, supporting capability credentials for large utility opportunities"
+    ],
+    "rss": [
+      "Changodar expansion delays and lower utilization tied to monsoon, labour shortages and engineering modifications; commissioning reset to August 2026 with stabilization from Q3 — near‑term throughput/margin drag acknowledged",
+      "Working capital elevated at ~170 days with inventory ₹561 crore and receivables ₹1,057 crore, implying higher cash absorption and potential interest cost pressure; target reduction to 120–130 days noted",
+      "Execution/commercialization risk in strategic programs: ~9 months repair before first HVDC trial order and a further 15–16 months to full readiness; phased rollout continuing for backward integration",
+      "Raw material and sourcing uncertainty cited (DGTR investigation on CRGO imports; geopolitical risks) despite current inventory cover through December 2026",
+      "Mitigations articulated but still developing: pre‑procurement through Dec 2026, price variation clauses to protect order margins, low leverage (D/E ~0.3x; debt/EBITDA ~1.1x), and a revised commissioning schedule"
+    ],
+    "bos": [
+      "no broker score for TARIL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for TARIL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "2026-08-31: Named, consummated order win from NPCIL for Kaiga Nuclear Project Units 5 & 6 (700 MWe PHWR program) — marks first entry into the nuclear segment, expanding the company’s addressable market into a high-value, specialized area and improving multi-year revenue visibility (margin ≈ +0.85)",
+      "Market reaction noted as a stock price rise on the NPCIL win, underscoring perceived materiality by investors",
+      "2026-06-30: Separate large order win valued at over INR 10 billion, a clearly quantified, company-specific booking that supports forward revenue (margin ≈ +0.85; duplicate reposts ignored)",
+      "2026-08-27: Board approved incorporation of a UK subsidiary, signaling international expansion and potential new market access (margin ≈ +0.60; duplicate repost ignored)"
+    ],
+    "nns": [
+      "No articles in the window with sentiment margin ≤ −0.2; the coverage pool is dominated by strongly positive, company-specific catalysts",
+      "No news items report regulatory enforcement (CBI/IT/SEBI/ED), fraud/accounting issues, default, or bankruptcy — no auto-cap triggers found",
+      "No company-specific adverse developments (missed milestones/guidance, disputes, executive exits, market share loss) are reported in theme_details across the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 44,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 44,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TARIL/concall/Q1FY27/score_6a68249401da9335ff481ddc.json",
+      "anchor_date": "2026-07-25T13:47:22.000Z",
+      "age_days": 44,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a68249401da9335ff481ddc",
+        "run_name": "TARIL_Q1FY27_6a68249401da9335ff481ddc"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for TARIL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TARIL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

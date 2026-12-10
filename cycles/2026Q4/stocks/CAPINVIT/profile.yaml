@@ -1,0 +1,72 @@
+ticker: CAPINVIT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/CAPINVIT/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (balances at 30-Sep-26; post-quarter events to Nov-26)", doc_date: 2026-11-16}
+  - {path: "cycles/2026Q4/stocks/CAPINVIT/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 (call held 16-Nov-26)", doc_date: 2026-11-16}
+business_type: contracted_cash_flow
+holding_company: true
+template_fit: partly_fits
+template_fit_reason: "HAM road annuity assets from NHAI (sovereign counterparty; no traffic risk) fit contracted_cash_flow. It is an InvIT trust holding 100% of road SPVs and valued by DCF/NAV from an independent valuer, which the business-type list does not cover. No InvIT label exists, so nearest label used."
+template_fit_source: "deck p.33, p.25, p.37; concall: transcript_Nov_2026.txt p.4"
+segments:
+  - {name: "12 operating HAM road SPVs (100% held by the Trust)", what_it_does: "NHAI hybrid-annuity road assets: annuity, interest on annuity and fixed O&M receipts; O&M paid to the sponsor-linked project manager at fixed price", share: "69% of post-acquisition AUM (d) 64,889 / 94,103; revenue split by SPV not given", base: "Fair Adj. EV Rs 64,889 Mn at 30-Sep-26", source: "deck p.25, p.30, p.33"}
+  - {name: "6 HAM road SPVs acquired Nov-26 (Bhangbar-Kangra, Mo-Sihuni, Bhiwani-Hansi, Udaipur Bypass, Waranga-Mahagaon, Rudrapur Bypass)", what_it_does: "Acquired from sponsor ROFO; 180.8 km; NHAI annuity plus O&M; not in Sep-26 AUM or NAV", share: "31% of post-acquisition AUM (d) 29,214 / 94,103", base: "valuer EV Rs 29,214 Mn (Jun-26); transacted EV Rs 27,818 Mn (Nov-26)", source: "deck p.10, p.11, p.40"}
+  - {name: "Sponsor ROFO pipeline (12 projects, not owned)", what_it_does: "NHAI road projects at PCOD/COD or under construction, offered to the Trust by the sponsor; Shillong-Silchar (BPC Rs 46,000 Mn) is L1 for the sponsor with award pending", share: "not_in_document", base: "bid project cost Rs 155,570 Mn (sum of 12 projects, d)", source: "deck p.11, p.38; concall: transcript_Nov_2026.txt p.4"}
+  - {name: "Third-party HAM assets (under evaluation, none signed)", what_it_does: "Management is evaluating two or three third-party operational assets; no term sheet and no binding agreement", share: "not_in_document", base: "n/a", source: "concall: transcript_Nov_2026.txt p.9, p.11"}
+  - {name: "Sponsor and project manager: Gawar Construction Ltd (GCL) and its group (not a Trust asset)", what_it_does: "Sponsor and EPC/HAM contractor; project manager under the PMA (fixed-price O&M); Sponsor holds 34.6% of units at 30-Sep-26", share: "not a Trust segment; sponsor unitholding 34.6% (26.8% after institutional placement)", base: "order book Rs ~112,000 Mn at 31-Mar-26 (sponsor figure)", source: "deck p.27 note, p.34, p.35"}
+company_leads_with:
+  - {fact: "Six HAM assets acquired from the sponsor ROFO pipeline in Nov-26 at transacted EV Rs 27,818 Mn, about 5% below the valuer's Rs 29,214 Mn; AUM goes from Rs 64,889 Mn to about Rs 94,103 Mn (d) 64,889 + 29,214; +45% on Sep-26 AUM (d) 29,214 / 64,889", period: "Nov-26 (after Sep-26)", base: "Trust", source: "deck p.10, p.11"}
+  - {fact: "Equity raised: QIP Rs 11,150 Mn (148.2 Mn units, 16-Oct-26) plus preferential Rs 1,250 Mn (16.6 Mn units at Rs 75.25, Sep-26); total Rs 12,400 Mn; units 491.55 Mn to 656.34 Mn", period: "Sep-26 and Oct-26", base: "Trust", source: "deck p.7, p.10, p.21, p.29"}
+  - {fact: "H1 FY27 total operating income Rs 5,413.9 Mn plus a modification gain of Rs 960.2 Mn (driven by the 25 bps bank-rate hike); H1 FY26 had a modification loss from a rate cut", period: "H1 FY27", base: "Trust consolidated", source: "deck p.20; concall: transcript_Nov_2026.txt p.4"}
+  - {fact: "Net debt / EV 40.31% at Sep-26 (41.21% at Jun-26); management expects about 45% after the six acquisitions and has headroom for about Rs 2,500 Cr more debt-funded acquisitions at a 57.5% net borrowing ratio", period: "Sep-26; post-acquisition", base: "Trust consolidated", source: "deck p.26, p.10; concall: transcript_Nov_2026.txt p.10"}
+  - {fact: "FY28 DPU growth: management says 5%-10% is achievable on current estimates; FY28 guidance not yet issued", period: "FY28", base: "Trust, per unit", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {fact: "Q2 FY27 consolidated PAT Rs 1,495.1 Mn vs Rs 784.3 Mn in Q2 FY26 (+91%) (d); PAT includes the modification gain", period: "Q2 FY27", base: "Trust consolidated", source: "deck p.7, p.18"}
+  - {fact: "NAV Rs 73.1 per unit at Sep-26 (excludes the six acquired SPVs), +8% on Rs 67.5 at Sep-25; management says about Rs 76.5 if the six are valued at June value", period: "Sep-26", base: "Trust NAV", source: "deck p.4, p.12; concall: transcript_Nov_2026.txt p.5"}
+  - {fact: "Q2 FY27 DPU Rs 2.30 per unit (Q1 Rs 2.32); FY27 DPU guidance Rs 9.00-9.25 reiterated", period: "Q2 FY27", base: "Trust, per unit", source: "deck p.21, p.13; concall: transcript_Nov_2026.txt p.4"}
+memory_draft_check: []
+kpis:
+  - {id: aum_fair_ev, name_in_document: "Fair Adj. Enterprise Value (AUM)", unit: "Rs Mn", disclosed: yes, where: "deck p.4, p.11, p.25", kind: own, latest: {value: 64889, period: "30-Sep-26", base: "12 SPVs, Trust", source: "deck p.25"}}
+  - {id: nav_per_unit, name_in_document: "NAV per unit", unit: "Rs/unit", disclosed: yes, where: "deck p.4, p.12", kind: own, latest: {value: 73.1, period: "30-Sep-26", base: "Trust, excl. six acquired SPVs", source: "deck p.12"}}
+  - {id: dpu_quarter, name_in_document: "Distribution per unit", unit: "Rs/unit", disclosed: yes, where: "deck p.13, p.21", kind: own, latest: {value: 2.30, period: "Q2 FY27", base: "Trust", source: "deck p.21"}}
+  - {id: annuity_due_quarter, name_in_document: "Annuity accrued (due in quarter)", unit: "Rs Mn", disclosed: yes, where: "deck p.7, p.12, p.24", kind: own, latest: {value: 2272.4, period: "Q2 FY27", base: "Trust, 12 SPVs", source: "deck p.24"}}
+  - {id: ndcf_quarter, name_in_document: "Net distributable cash flow at InvIT level", unit: "Rs Mn", disclosed: yes, where: "deck p.22, p.23", kind: own, latest: {value: 1612.03, period: "Q2 FY27", base: "Trust", source: "deck p.23"}}
+  - {id: net_debt_ev, name_in_document: "Consolidated net debt / EV", unit: "%", disclosed: yes, where: "deck p.14, p.26", kind: own, latest: {value: 40.31, period: "30-Sep-26", base: "Trust consolidated", source: "deck p.26"}}
+  - {id: effective_cost_debt, name_in_document: "Effective borrowing cost", unit: "% p.a.", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 7.30, period: "30-Sep-26", base: "Trust consolidated", source: "deck p.14"}}
+  - {id: floating_share_debt, name_in_document: "Floating-rate share of borrowings", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 58.4, period: "30-Sep-26", base: "Trust", source: "deck p.14"}}
+  - {id: dscr, name_in_document: "DSCR", unit: "x", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 2.27, period: "30-Sep-26", base: "Trust", source: "deck p.14"}}
+  - {id: units_outstanding, name_in_document: "Outstanding units", unit: "Mn", disclosed: yes, where: "deck p.21, p.27", kind: own, latest: {value: 656.34, period: "after 16-Oct-26 QIP", base: "Trust", source: "deck p.21"}}
+  - {id: pat_consolidated, name_in_document: "PAT (consolidated)", unit: "Rs Mn", disclosed: yes, where: "deck p.7, p.18, p.20", kind: own, latest: {value: 1495.1, period: "Q2 FY27", base: "Trust consolidated", source: "deck p.18"}}
+  - {id: rofo_pipeline_count, name_in_document: "Sponsor ROFO pipeline (projects)", unit: "count", disclosed: yes, where: "deck p.4, p.11, p.38", kind: own, latest: {value: 12, period: "Nov-26 (after six acquired)", base: "sponsor ROFO", source: "deck p.11"}}
+guidance:
+  - {item: "FY27 DPU", status: given, value: "Rs 9.00-9.25 per unit", perimeter: "Trust (InvIT), per unit", source: "deck p.21, p.13; reiterated concall: transcript_Nov_2026.txt p.4"}
+  - {item: "FY27 AUM ambition", status: given, value: "about Rs 100 Bn (deck); about Rs 10,000 Cr (concall)", perimeter: "Trust AUM", source: "deck p.11; concall: transcript_Nov_2026.txt p.3"}
+  - {item: "FY27 target yield", status: given, value: "about 11%-12%", perimeter: "perimeter not stated", source: "deck p.32"}
+  - {item: "Leverage target", status: given, value: "60% by end FY27 (deck); keep around 60% (concall); up to 70% possible", perimeter: "net debt / EV, Trust consolidated", source: "deck p.32; concall: transcript_Nov_2026.txt p.7"}
+  - {item: "Acquisitions next 12-24 months", status: given, value: "two sponsor ROFO assets (about Rs 1,250 Cr, May-27, after PCOD/COD); at least Rs 3,000-3,500 Cr of assets added by FY28 end", perimeter: "Trust, sponsor ROFO and third-party", source: "concall: transcript_Nov_2026.txt p.5, p.9, p.11"}
+  - {item: "FY28 DPU growth", status: given, value: "5%-10% increase (informal; formal guidance to follow)", perimeter: "Trust, per unit", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {item: "Operating expenses", status: given, value: "fixed per SPV for each FY, rising 5% each FY", perimeter: "O&M / MM fixed-price contracts, Trust", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Refinancing", status: none_stated_by_company, value: "no need to refinance existing borrowings", perimeter: "Trust borrowings", source: "concall: transcript_Nov_2026.txt p.10"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap Rs 52,376 Mn at Rs 79.80 unit price (close 11-Nov-26)", share_count: "656.34 Mn units, after 16-Oct-26 QIP and Sep-26 preferential issue (d) 52,376 / 79.80 = 656.3 Mn", source: "deck p.4 note, p.21"}
+  - {fact: "Net debt Rs 24,295.8 Mn = gross Rs 28,950.5 Mn less cash Rs 4,654.7 Mn; EV Rs 60,270 Mn; net debt / EV 40.31% (d) 24,295.8 / 60,270", balance_sheet_date: "30-Sep-26 (before the Oct-26 QIP and the Nov-26 acquisitions)", base: "Trust consolidated", source: "deck p.26"}
+  - {fact: "Fair Adj. EV Rs 64,889 Mn for 12 SPVs (Fair EV Rs 60,270 Mn) at 30-Sep-26; NAV Rs 73.1 per unit excludes the six acquired SPVs", balance_sheet_date: "30-Sep-26", base: "Trust", source: "deck p.25, p.12"}
+  - {fact: "Six acquired SPVs: valuer EV Rs 29,214 Mn (Jun-26); unitholder-approved EV Rs 27,753 Mn; transacted EV Rs 27,818 Mn (Nov-26), about 5% below valuer; the deck's post-acquisition AUM of Rs 94,103 Mn uses the valuer figure", balance_sheet_date: "n/a (valuation date Jun-26)", base: "six SPVs, EV", source: "deck p.10, p.11"}
+  - {fact: "Valuer assumptions at 30-Sep-26: base WACC 7.22%; risk-free 7.20%; equity risk premium 7.00%; debt:equity 70:30; pre-tax cost of debt 8.15%; SPV tax 28.6%; interest on annuity receivable = bank rate 5.75% + 3.0% (KHPL: MCLR 8.60% + 1.25%)", base: "12 SPVs, valuer's assumptions", source: "deck p.25"}
+  - {fact: "Borrowings Rs 28,780.8 Mn: fixed Rs 11,976.0 Mn at 7.71%, floating Rs 16,804.8 Mn at 7.01%; scheduled repayment in Q2 Rs 497.7 Mn; NCD put/call Rs 2,438 Mn in Q4 FY27 and Rs 9,147 Mn in Q4 FY28", balance_sheet_date: "30-Sep-26", base: "Trust", source: "deck p.14"}
+  - {fact: "Debt headroom after acquisitions: about Rs 2,000-2,500 Cr at current leverage (concall); about Rs 2,500 Cr at a 57.5% net borrowing ratio", balance_sheet_date: "post-acquisition (Nov-26)", base: "Trust", source: "concall: transcript_Nov_2026.txt p.5, p.9, p.10"}
+  - {fact: "FY27 expected annuity Rs 12,356.1 Mn for 12 SPVs (Q1 actual Rs 3,803.7 Mn; Q2 Rs 2,272.4 Mn; Q3 expected Rs 3,980.6 Mn; Q4 expected Rs 2,299.6 Mn)", base: "12 SPVs; excludes the six acquired SPVs", source: "deck p.24"}
+  - {fact: "Q2 FY27 NDCF Rs 1,612.03 Mn at InvIT level; distribution Rs 1,509.57 Mn; retained Rs 102.46 Mn (d) 102.46 / 1,612.03 = 6.4%", base: "Trust, Q2 FY27", source: "deck p.23"}
+  - {fact: "Q2 FY27 standalone EBITDA Rs 2,177.1 Mn and PAT Rs 968.5 Mn; consolidated EBITDA Rs 2,242.1 Mn and PAT Rs 1,495.1 Mn", base: "Q2 FY27, standalone and consolidated", source: "deck p.18, p.19"}
+  - {fact: "Units: 491.55 Mn at Q1 FY27 (table); +16.6 Mn sponsor preferential (Sep-26); +148.2 Mn QIP (Oct-26); 656.34 Mn (d) 491.55 + 16.6 + 148.2 = 656.35", share_count: "post-QIP 656.34 Mn", source: "deck p.7, p.21"}
+  - {fact: "Project manager (sponsor-linked) cannot terminate the PMA before 5 years from IPO (PMA amended); O&M fees fixed per SPV", base: "Trust", source: "deck p.7, p.34; concall: transcript_Nov_2026.txt p.4"}
+break_signals:
+  - {signal: "Standalone Q2 PAT Rs 968.5 Mn vs Rs 1,734.9 Mn in Q1 (d) -44%; swings mainly from modification gain/loss and timing of income recognition", source: "deck p.19"}
+  - {signal: "Modification gain Rs 960.2 Mn in H1 FY27 is an accounting fair-value item, not distributable cash; SPV tax rise from 25.2% to 28.6% cut NAV by about Rs 1.05 per unit in the June quarter", source: "deck p.20, p.25; concall: transcript_Nov_2026.txt p.8"}
+  - {signal: "Leverage rising: net debt / EV 40.3% (Sep-26) to about 45% post-acquisition, with a 57.5%-60% target; floating-rate debt 58.4% of borrowings", source: "deck p.14, p.10, p.32; concall: transcript_Nov_2026.txt p.10"}
+  - {signal: "Consolidated opex up: Rs 1,118.0 Mn in Q2 vs Rs 1,083.8 Mn in Q1 (d) +3.2%; management cites planned maintenance, change of scope and pending EPC payments on new projects", source: "deck p.18; concall: transcript_Nov_2026.txt p.9"}
+  - {signal: "Two NCD put/call dates: Rs 2,438 Mn in Q4 FY27 and Rs 9,147 Mn in Q4 FY28", source: "deck p.14"}
+  - {signal: "Acquisition pricing depends on the independent valuer: buys were at about 5% below valuer; next buys planned at 3%-5% below valuer", source: "concall: transcript_Nov_2026.txt p.11; deck p.10"}
+web_facts: []
+flags: []

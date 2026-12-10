@@ -1,0 +1,99 @@
+{
+  "part": "combined",
+  "ticker": "EMMVEE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / renewables — solar PV manufacturing",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Q1 FY27 described as the best quarter to date: revenue ₹1,555 cr (+51% YoY), EBITDA ₹548.1 cr (+56% YoY), PAT ₹380.3 cr (+103% YoY) with EBITDA margin at 35% and PAT margin at 24%",
+      "Record production delivered: modules 970 MW (+53% YoY) and cells 454 MW (+26% YoY); cell utilization at 83% and module utilization ~65%",
+      "Order book expanded to ~9.9–10 GW with ~1.5 GW fresh inflows; management expects >7 GW execution over the next 18 months providing strong revenue visibility",
+      "6 GW integrated TOPCon expansion progressing on schedule; commissioning targets Dec-2026 (modules) and Mar-2027 (cells); capacity to rise to ~16.3 GW modules and ~8.9 GW cells",
+      "Expansion funding in place with ~₹3,300 cr of debt secured at <8% and major equipment already ordered — concrete evidence of execution readiness",
+      "Management articulated FY27 EBITDA ambition of ~₹2,400 cr, signaling forward momentum beyond current run rate"
+    ],
+    "rss": [
+      "No legal, regulatory, governance, or auditor-related issues acknowledged; negative_themes list is empty",
+      "Finished goods inventory increase attributed to timing (LC establishment, logistics, rains) rather than demand; non-DCR output backed by confirmed orders, advances, and LCs — mitigates execution/collection risk",
+      "Raw material risk managed by holding slightly higher RM inventory amid geopolitical uncertainty; silver import restrictions navigated with DGFT approvals in 3–4 days and ~3 months inventory secured",
+      "Currency and input volatility mitigated via dollar-linked pricing in rooftop/KUSUM/C&I, procurement aligned to order inflows, and value engineering; management cites limited inventory loss risk",
+      "Margin resilience demonstrated with stable module EBITDA per watt (~₹2–₹2.5) and strong overall EBITDA margin (35%), evidencing that mitigations are working in practice",
+      "Mix risk from module-to-cell capacity gap addressed by utilizing existing DCR inventories and maintaining pricing discipline; management expects stable spreads"
+    ],
+    "bos": [
+      "no broker score for EMMVEE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for EMMVEE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 47,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 47,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/EMMVEE/concall/Q1FY27/score_6a618d12da5345b8d9c2031f.json",
+      "anchor_date": "2026-07-22T18:49:12.000Z",
+      "age_days": 47,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a618d12da5345b8d9c2031f",
+        "run_name": "EMMVEE_Q1FY27_6a618d12da5345b8d9c2031f"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for EMMVEE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/EMMVEE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:13+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

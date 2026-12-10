@@ -1,0 +1,718 @@
+# KPI EXTRACTION FORM: JKLAKSHMI
+ticker: JKLAKSHMI
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/JKLAKSHMI.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/JKLAKSHMI/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-33 (33 page markers)
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/OverallSummary_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Pos_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Neg_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Plan_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | volume_lakh_t | Sales volume (lakh tonnes) | lakh t | own | deck p.15 | Q2 FY27 | company
+K02 | capacity_utilisation | Capacity utilisation (total annual cement capacity 18.0 MT) | % | own | deck p.16 | Q2 FY27 (Q1 FY27: 76; Q2 FY26: 65) | company | SHARED (infra/cement): Capacity utilisation
+K03 | realisation | Sales realisation | Rs/MT | own | deck p.21 | Q2 FY27 (flat YoY, +1% QoQ) | company
+K04 | revenue | Revenue (net sales) | Rs cr | own | deck p.21; deck p.25 | Q2 FY27 | company
+K05 | ebitda | EBITDA (excluding other income) | Rs cr | own | deck p.24 | Q2 FY27 | company
+K06 | ebitda_per_t | EBITDA per tonne | Rs/t | own | deck p.24 | Q2 FY27 | company
+K07 | pbidt | PBIDT (incl. other income) | Rs cr | own | deck p.25 | Q2 FY27 | company
+K08 | fuel_cost | Fuel cost | Rs per K.Cal (summaries: per 1,000 kcal) | own | deck p.22 | Q2 FY27 (Q2 FY26: 1.54) | company
+K09 | lead_distance | Lead distance | km | own | deck p.22 | Q2 FY27 (Q2 FY26: 395) | company
+K10 | power_consumption | Power consumption | kWh/MT | own | deck p.23 | Q2 FY27 (Q2 FY26: 70) | company
+K11 | renewable_share | Green power (% of power mix) | % | own | deck p.19 | Q2 FY27 (Q1 FY27: 49; Q2 FY26: 46) | company
+K12 | premium_share | Premium product share | % | own | deck p.18 | Q2 FY27 (Q1: 24; Q2 FY26: 26) | company
+K13 | trade_share | Trade sales share | % | own | deck p.18 | Q2 FY27 (Q1: 59; Q2 FY26: 53) | company
+K14 | net_debt | Net debt | Rs cr | own | deck p.26 | 30 Sep 2026 (31 Mar 2026: 1,266) | not stated | SHARED (infra/cement): Net debt
+K15 | net_debt_ebitda | Net debt / EBITDA | x | own | deck p.27 | 30 Sep 2026 (31 Mar 2026: 1.12) | not stated
+K16 | capacity_mta | Grey cement capacity | MTPA | own | deck p.8 | FY26 and FY27; FY28P 22.6; FY29P 23.6; FY30P 25.1 | company
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | Volume growth | as printed | PPT | Q2 FY27 | infra/cement: MT sold YoY; vs industry growth | same as profile kpi volume_lakh_t? (fill from it if it is the same item)
+S03 | ebitda_per_tonne | EBITDA per tonne | as printed | PPT | Q2 FY27 | infra/cement: Rs/t vs the previous year and the company's target | same as profile kpi ebitda_per_t? (fill from it if it is the same item)
+S04 | realisation_cost_per_tonne | Realisation and cost per tonne | as printed | PPT | Q2 FY27 | infra/cement: price per tonne; power and fuel cost per tonne
+S05 | capacity_additions | Capacity additions | as printed | PPT | Q2 FY27 | infra/cement: MTPA added vs plan; acquisitions integrated
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_current_year_capex | Current-year capex | given | concall: Plan_JKLAKSHMI_Q2FY27 (capex plan) | as stated by the company
+G02 | guidance_capex_fy28_and_fy29 | Capex FY28 and FY29 | given | concall: Plan_JKLAKSHMI_Q2FY27 (capex plan) | as stated by the company
+G03 | guidance_installed_capacity_fy30 | Installed capacity FY30 | given | concall: Plan_JKLAKSHMI_Q2FY27 (FY30 target); deck p.8 | as stated by the company
+G04 | guidance_net_debt_ebitda | Net debt / EBITDA | given | concall: Plan_JKLAKSHMI_Q2FY27; Pos file (peak 2.5) | as stated by the company
+G05 | guidance_ebitda_recovery | EBITDA recovery | given | concall: Plan_JKLAKSHMI_Q2FY27; Pos file (EBITDA of over INR700 crore) | as stated by the company
+G06 | guidance_volume_growth_h2_fy27 | Volume growth H2 FY27 | given | concall: Plan_JKLAKSHMI_Q2FY27; Pos file | as stated by the company
+G07 | guidance_cement_price_increases | Cement price increases | given | concall: Plan_JKLAKSHMI_Q2FY27; Overall summary | as stated by the company
+G08 | guidance_fuel_cost | Fuel cost | given | concall: Plan_JKLAKSHMI_Q2FY27; Neg file | as stated by the company
+G09 | guidance_premium_share | Premium share | given | concall: Plan_JKLAKSHMI_Q2FY27; deck p.18 (27% actual) | as stated by the company
+G10 | guidance_renewable_share_of_power | Renewable share of power | given | concall: Plan_JKLAKSHMI_Q2FY27 | as stated by the company
+G11 | guidance_working_capital | Working capital | given | concall: Plan_JKLAKSHMI_Q2FY27 | as stated by the company
+G12 | guidance_northeast_commissioning | Northeast commissioning | given | concall: Plan_JKLAKSHMI_Q2FY27 | as stated by the company
+G13 | guidance_durg_madhubani_commissioning | Durg, Madhubani commissioning | given | concall: Plan_JKLAKSHMI_Q2FY27; deck p.8-14 | as stated by the company
+G14 | guidance_mejia_and_prayagraj_timing | Mejia and Prayagraj timing | not_in_this_document | concall: Plan_JKLAKSHMI_Q2FY27 (no date for Mejia); Pos file (Prayagraj to March 2028) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: JKLAKSHMI
+ticker: JKLAKSHMI
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/JKLAKSHMI/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/OverallSummary_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.txt | concall_summary | Q2FY27 | 2026-11-09
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Pos_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json | concall_summary | Q2FY27 | 2026-11-09
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Neg_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json | concall_summary | Q2FY27 | 2026-11-09
+- cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Plan_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json | concall_summary | Q2FY27 | 2026-11-09
+
+===== FILE: cycles/2026Q4/stocks/JKLAKSHMI/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+JKLC:SECTL:SE:26 
+4th November 2026 
+ 
+1 
+BSE Ltd.  
+2 
+National Stock Exchange of India Ltd. 
+ 
+Department of Corporate Services 
+Phiroze Jeejeebhoy Towers 
+ 
+“Exchange Plaza” 
+Bandra-Kurla Complex 
+ 
+Dalal Street  
+ 
+Bandra (East) 
+ 
+Mumbai – 400 001 
+ 
+Mumbai – 400 051 
+ 
+Through: BSE Listing Centre 
+ 
+Through: NEAPS 
+ 
+Security Code No. 500380 
+ 
+Symbol: JKLAKSHMI, Series: EQ 
+Dear Sir/ Madam, 
+Re: Investor’s Presentation - Q2-FY2027 - Regulation 30 of the SEBI (Listing Obligations 
+and Disclosure Requirements) Regulations, 2015 
+This is further to our letter dated 23rd October 2026 regarding intimation of Schedule of 
+Conference/Earnings Call for quarter and half year ended 30th September 2026. We are now 
+enclosing herewith Investor Presentation for Q2-FY2027. 
+ 
+The Presentation is also being posted on the website of the Company at 
+https://www.jklakshmicement.com/.  
+ 
+ Thanking you,  
+Yours faithfully,                 
+                                                                                                     For JK Lakshmi Cement Limited 
+  
+ 
+(Amit Chaurasia)  
+Company Secretary 
+ 
+Encl: a.a. 
+Amit 
+Chaurasia
+Digitally signed by Amit 
+Chaurasia 
+Date: 2026.11.04 17:24:40 
++05'30'
+
+--- page 2 ---
+Operational & Financial Performance
+Q2 FY27
+
+--- page 3 ---
+2
+Contents
+Economy & Industry 
+Overview
+Business Snapshot
+Financial 
+Performance
+ESG 
+Highlights 
+
+--- page 4 ---
+Economy  Industry Overview
+Economy & Industry 
+Overview
+3
+
+--- page 5 ---
+India: Resilient Growth Amid Global Headwinds
+India continues to stand out as a bright spot in the global economy and is demonstrating remarkable resilience despite an 
+increasingly  uncertain  international backdrop.
+4
+Q1 FY27 GDP
+7.8%
+7.3% estimated for Q2 FY27
+FY27 GDP (RBI)
+7.1%
+Raised from 6.7% in August
+CPI, SEP 2026
+5.54%
+Food 7.7% · WPI 11.4%
+REPO RATE
+5.50%
++25 bp on 7 Oct; first hike 
+since Feb 2023
+What is supporting growth
+• Resilient domestic demand and stronger net exports in 
+Q1
+• Centre, state Capex up 16% YoY Apr’26- August’26
+• India's GST collections show strong upward momentum 
+with growth of ~12% YoY  in H1 FY27 
+What to watch
+• Food-led inflation; rural CPI already at 6.08%
+• Rupee near ₹95/$; Brent crossed $115 in Oct’26
+• “Calibrated tightening” raises borrowing costs for 
+housing and capex
+
+--- page 6 ---
+Indian Cement Industry: Snapshot
+India, the world’s 2nd largest cement producer, remains underpenetrated, with  rising per-capita cement consumption 
+driving  significant growth potential 
+5
+• Housing (60–65% of demand) and infra keep the base 
+strong
+• Public capex momentum; GST cut aids affordable 
+housing
+H1 FY27 VOLUME
++8-9 %
+Estimated at 9-10% for Q2 
+FY27
+FY27 DEMAND
+~8 %
+UTILISATION
+~70%
+~710 MTPA base; 42–50 MT 
+estimated to be  added in 
+FY27
+Demand support
+Margin pressure
+• Elevated energy prices
+• El Niño risk; weaker rural demand, higher inflation 
+and tighter money
+PCC at ~330 Kg ,significant 
+headroom
+
+--- page 7 ---
+Business Snapshot
+Business Snapshot
+6
+
+--- page 8 ---
+Future Growth
+7
+Grey Cement Capacity (MTPA)
+16.5
+18.0
+18.0
+22.6
+23.6
+25.1
+FY'25
+FY'26
+FY'27
+FY'28 P
+FY'29 P
+FY'30 P
+Zones
+FY'26
+FY'28(P)
+FY'29(P)
+FY'30(P)
+North
+10.9
+10.9
+10.9
+10.9
+Central
+-
+1.5
+1.5
+1.5
+East
+3.5
+6.6
+7.6
+9.1
+West
+3.6
+3.6
+3.6
+3.6
+All India
+18.0
+22.6
+23.6
+25.1
+(P) : Projected
+
+--- page 9 ---
+Expansion Projects:
+Durg Line II - Status
+8
+
+--- page 10 ---
+Durg: Aerial View of the Project including Silo, Preheater
+9
+
+--- page 11 ---
+Durg: Pre-Heater & CF Silo Foundation  
+10
+
+--- page 12 ---
+Durg: Packing Plant
+11
+
+--- page 13 ---
+Expansion Projects:
+Madhubani - Status
+12
+
+--- page 14 ---
+13
+Madhubani: Multi compartment Silo
+
+--- page 15 ---
+Volume Growth (Sales Lac Tonnes) - Quarterly
+14
+QOQ
+-17%
+YOY
+5%
+28.43
+35.98
+29.83
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 16 ---
+Capacity Utilisation
+15
+Total Annual Cement Capacity 18.0 MT
+QOQ
+-14%
+YOY
+-3%
+65%
+76%
+62%
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 17 ---
+Q2 FY 27 Sales Performance
+16
+Non-Trade
+42%
+Trade
+58%
+Bulk
+18%
+Bag
+82%
+Depot
+24%
+Direct
+76%
+Rail 7%
+Road
+93%
+
+--- page 18 ---
+17
+Trade Sales
+Premium Product (%)
+Blended Cement
+Key Levers
+53%
+59%
+58%
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+26%
+24%
+27%
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+62%
+64%
+65%
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 19 ---
+18
+Green Power 
+Green Power (%)
+WHR
+Solar
+Wind
+TPP
+45
+129
+4
+74
+178 MW Green Energy
+46%
+49%
+48%
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+JKLC – Captive Power (252 MW)
+
+--- page 20 ---
+Financial Performance
+Financial Performance
+19
+
+--- page 21 ---
+Revenue Growth - Quarterly
+20
+Revenue – Rs. in Crore
+Sales Realisation Rs./MT
+QOQ
+-15%
+YOY
+6%
+QOQ
+1%
+YOY
+Flat
+1532
+1905
+1617
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+4895
+4843
+4885
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 22 ---
+21
+Cost Trend
+Fuel Cost ₹ / K.Cal.
+Lead Distance (Kms.)
+1.54
+1.65
+1.82
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+395
+368
+363
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 23 ---
+22
+Power Consumption
+Kwh/MT of Cement
+70
+72
+72
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 24 ---
+23
+Profitability - Quarterly
+EBIDTA* - ₹ in Crore
+EBIDTA* - ₹ / Ton
+* EBIDTA ~ excluding Other Income
+QOQ
+-40%
+YOY
+-26%
+QOQ
+-28%
+YOY
+-29%
+208 
+259 
+154 
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+732 
+719 
+517 
+Q2 FY'26
+Q1 FY'27
+Q2 FY'27
+
+--- page 25 ---
+24
+Financial Statement - Quarterly
+₹ in Crore
+S.No. Particulars
+Q2 FY 27
+Q1 FY 27
+Q2 FY 26
+QOQ 
+% Inc / Dec
+YOY
+% Inc / Dec
+1
+Net Sales
+1,617
+           
+1,905
+            
+1,532
+            
+-15%
+6%
+2
+PBIDT
+164
+              
+274
+               
+233
+               
+-40%
+-29%
+3
+PBDT
+113
+              
+223
+               
+182
+               
+-49%
+-38%
+4
+PBT
+29
+                
+140
+               
+105
+               
+-79%
+-72%
+5
+PAT
+21
+                
+107
+               
+82
+                 
+-80%
+-75%
+6
+EPS
+1.68
+             
+8.60
+              
+6.63
+              
+-80%
+-75%
+
+--- page 26 ---
+25
+Debt Profile
+₹ in Crore
+Gross Debt
+Cash
+Net Debt
+2491
+2638
+31.03.2026
+30.09.2026
+1225
+611
+31.03.2026
+30.09.2026
+1266
+2027
+31.03.2026
+30.09.2026
+
+--- page 27 ---
+26
+Debt Profile
+Net Debt/EBIDTA
+Net Debt/Equity
+1.12
+2.31
+31.03.2026
+30.09.2026
+0.32
+0.51
+31.03.2026
+30.09.2026
+
+--- page 28 ---
+ESG Highlights 
+ESG Highlights 
+27
+
+--- page 29 ---
+Sustainability Progress
+65% 
+FY30 Goal: 75% Blended 
+Cement
+603
+FY30 Goal: Reduction of 
+44.9% by 2036
+4.66x
+FY30 Goal: 7x Water 
+Positive
+49% 
+FY30 Goal: 60% Green 
+power
+Low Carbon 
+Product
+Water 
+Positive 
+GHG intensity 
+(KGCO2e/ton cementitious)
+Green 
+power mix
+1% YOY
+2% YOY
+*Unaudited  
+H1 FY 2026-27 Consolidated Performance *
+2% YOY
+28
+
+--- page 30 ---
+ESG Ratings & Global Membership
+69.1
+66
+58
+Water
+B-
+Climate
+C-
+Global Climate Alliances: • RE100 • SBTi • UNGC 
+• GCCA Net-Zero 2070
+29
+
+--- page 31 ---
+Green Supply-Chain
+4 Dedicated EV Corridors 
+Zero-emission clinker transportation 
+operationalized.
+120+
+Target EV fleet by Mar'27
+70+
+Active EVs
+40+
+LNG Trucks
+80+
+CNG Trucks
+30
+
+--- page 32 ---
+CSR Initiatives
+45000+
+beneficiaries 
+from health 
+initiatives
+7 Shripati 
+Singhania Skill 
+centres more 
+than 5000 
+youth 
+benefitted
+20000+
+Benefitted from 
+education 
+programs
+16000+
+Livestock  
+provided 
+doorstep 
+treatment  
+31
+
+--- page 33 ---
+Thank you
+
+===== FILE: cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/OverallSummary_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.txt (concall_summary) =====
+Management struck a cautiously constructive tone, saying the quarter was weighed down by seasonal weakness, monsoon disruption and sharp fuel inflation, but that pricing and demand trends are beginning to improve. Q2 was hit by higher fuel costs, with fuel cost per 1,000 kcal rising to INR1.82 from INR1.54, while volume growth slowed to 5% as rains affected key markets. At the same time, cement prices started recovering from September and strengthened further in October, with further increases of about INR10 per unit expected in November and another INR10–15 in December. Management said it could not fully pass through higher coal and petcoke costs in Q2, but believes part of that gap can be recovered in the seasonally stronger second half, when demand should improve after Diwali. It also emphasized disciplined expansion, revising its FY2030 capacity target to 25 million tons to avoid over-leverage, while maintaining a net debt-to-EBITDA ceiling of 3.5. Near term, management expects fuel costs to remain elevated, but sees Q3 and Q4 pricing, volumes and power costs improving as shutdowns end and renewable generation normalizes.
+
+===== FILE: cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Pos_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json (concall_summary) =====
+- Demand and Pricing Recovery: Management indicated that market conditions improved from the latter part of September and continued into October, with cement prices moving upward across trade and non-trade channels. The company expects this momentum to carry into November and December, supported by post-Diwali demand and the seasonally stronger second half. This improving pricing environment should help offset earlier Q2 weakness and partially recover the impact of higher input costs.
+- Volume Growth Reacceleration: Although quarterly volumes were temporarily softened by monsoon disruption and seasonal weakness, management expects growth to catch up with industry levels over the next six months. The company guided to second-half volume growth of about 7% to 8%, consistent with broader market growth, which suggests a return to healthier operating momentum after the weak quarter.
+- Margin and EBITDA Recovery: Management expects the recent improvement in realizations to help the company recover part of the Q2 shortfall and return to EBITDA of over INR700 crore. The outlook is supported by better pricing momentum since late September, expected demand improvement in the second half, and a stronger operating backdrop that should allow some pass-through of elevated costs.
+- Premiumization and Product Mix Improvement: The company is actively pushing premiumization to improve its realization mix and support higher core product pricing. Premium products have already risen to about 27% to 28% of the mix, with management viewing this as the sustainable range and targeting 30% over time. This indicates a favorable structural shift in product mix that can support pricing power and profitability.
+- Strategic Capacity Expansion On Track: The company’s major growth projects remain on schedule, with Durg, Madhubani, and Prayagraj all progressing toward March 2028 completion. Durg has more than half of civil work completed, Madhubani has all clearances in place with piling largely done, and Prayagraj has secured environmental approval with equipment ordered and contractors mobilized. In addition, the broader East expansion has been reconfigured into Durg, Madhubani, and Mejia, lifting total capacity from 18 million tons to 22.6 million tons and strengthening the company’s long-term growth base.
+- Northeast Expansion and Competitive Positioning: Management sees its Northeast strategy as an important long-term advantage, with four mines in the region and equipment ordering already underway for the planned plant. The region is expected to improve competitiveness, strengthen access to harder-to-reach hinterland markets, and create supply synergies, particularly with the shift toward Mejia in West Bengal. Two future capacity additions remain planned for FY29 and FY30, underscoring a strong medium-term growth pipeline.
+- Energy Efficiency and Renewable Power Benefits: The company expects several operational cost tailwinds in the coming quarters as shutdown-related disruptions end, solar generation improves after the rainy season, and captive solar capacity begins contributing in the fourth quarter. Renewable energy already accounted for 48% of the second quarter, and additional solar projects across Udaipur, Durg, and Sirohi should further raise the green power mix, lower specific power consumption, and improve operating leverage.
+- Balance Sheet and Execution Discipline: Management reiterated disciplined capital allocation, with the company targeting net debt to EBITDA below 3.5 and expecting working capital to normalize in the second half. It also maintained its capex plan while advancing major projects and indicated that debt is expected to peak at around 2.5 by year-end. This reflects a constructive balance between growth investment and financial prudence.
+
+===== FILE: cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Neg_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json (concall_summary) =====
+- Seasonal demand disruption and weather-related operating weakness: The quarter was weighed down by the normal July-to-September seasonal slowdown, which was intensified by unusually heavy rainfall in key operating areas including Chhattisgarh and coastal Gujarat. These conditions disrupted activity across the company’s north, west and eastern geographies and contributed to weaker operating performance during the period. Planned maintenance shutdowns were also scheduled during these low-demand months, adding further pressure to volumes and costs. Management indicated that conditions only began to improve toward the end of September and into October, underscoring that the company faced a clearly negative operating environment for much of the quarter.
+- Sharp fuel-cost inflation with limited pass-through: Fuel inflation emerged as the most persistent negative theme, with Q2 fuel cost rising to INR1.82 per 1,000 kcal from INR1.54 previously. Management expects costs to climb further to around INR2 or slightly above in Q3, and potentially to INR2.15-INR2.2 in Q4 if current conditions persist. The company has tried to offset the increase through fuel-mix changes at its integrated northern operations and other plants, but practical and technical constraints limit substitution, while domestic coal itself has become much more expensive, with auction prices reportedly up more than 200%. At the same time, the industry has not been able to fully pass these higher costs through to customers, leaving margins exposed.
+- Margin pressure and weak quarterly profitability: Operating profitability remained weak despite the seasonally softer quarter being expected, with second-quarter EBITDA per ton falling to about INR510-INR520. This shows that the business was under pressure not only from seasonality but also from the cost environment, particularly elevated fuel expenses. The combination of weaker demand, heavy rainfall disruptions, shutdown-related inefficiencies and poor cost pass-through left margins soft, and management’s near-term tone remained cautious on profitability until pricing and demand improve more meaningfully.
+- Uncertain near-term cost outlook and input volatility: Management repeatedly highlighted that visibility on input costs remains limited, with coal, petcoke and bag costs all described as uncertain. Although some energy-related costs may ease as shutdowns end and solar output improves, the company does not have clear line of sight on the broader petroleum-linked cost environment. This uncertainty matters because fuel and energy remain key operating inputs, and the company has little room to absorb additional shocks after the recent rise in Q2 and the expected further increase in the next two quarters.
+- Project reconfiguration and execution challenges in expansion plan: The expansion program has faced execution issues, most notably the decision to drop the Patratu project after land acquisition delays and higher costs linked to the Chota Nagpur Tenancy Act. Capacity is being reallocated to other eastern locations, which preserves the overall growth plan but reflects a material setback and a more complicated execution path. The shift suggests that land, regulatory and timing issues could continue to create friction in future expansion efforts, even if the company remains on track overall.
+- Rising power costs and balance-sheet strain from capex: Power costs moved higher, with blended power cost at the company level rising to 6.24 per unit in Q2 from 5.52 in Q1, adding another layer of cost pressure. At the same time, the company faces a sizeable capex program and additional borrowing needs, which are expected to push net debt higher, with debt projected to peak at around 2.5x by year-end. Management has explicitly said it will prioritize prudence and avoid over-leveraging, which implies that expansion pace and financial flexibility may remain constrained if costs or funding needs rise further.
+
+===== FILE: cycles/2026Q4/stocks/JKLAKSHMI/concall/Q2FY27/Plan_JKLAKSHMI_Q2FY27_6af53512513529a3b5faf746.json (concall_summary) =====
+planned_actions:
+  - Management expects demand and pricing to improve further after the seasonal weakness, with price momentum already visible from late September and October and additional support expected from post-Diwali demand.
+  - Fuel costs are expected to remain elevated, with Q3 around INR2 or slightly above per 1,000 kcal and Q4 potentially at INR2.15-INR2.2 per 1,000 kcal if current conditions persist.
+  - Cement prices are expected to continue rising, including about INR10 per unit in November and another INR10-INR15 in December, which management believes will help offset higher input costs.
+  - The company expects to recover part of the recent cost inflation through stronger market pricing and better demand conditions in the second half.
+  - Management expects the company to benefit from the seasonally stronger H2 period, with demand and pricing typically improving and helping recover the Q2 shortfall.
+  - The company plans to keep net debt to EBITDA below 3.5 going forward and views leverage discipline as a core constraint on expansion.
+  - Management expects EBITDA to recover to over INR700, supported by pricing improvement and a rebound from the Q2 shortfall.
+  - Volume growth is expected to catch up with industry growth over the next six months, and second-half volume growth is expected to track industry growth at around 7%-8%.
+  - The company’s capex plan remains unchanged at about INR1,500 crores in the current year and INR2,000 crores in each of the next two years.
+  - For the current-year capex, about INR1,000 crores is earmarked for the Durg expansion, with the balance allocated to land acquisition in Kutch and Nagaur, the Northeast project, and other normal capex.
+  - The Northeast expansion is targeted for commissioning around March 2029, with capex of about INR1,800 crores.
+  - Management expects the Northeast to become a future supply point for eastern India, particularly North Bengal and Bihar, over a longer-term horizon of 7 to 10 years as current supply routes tighten.
+  - Capacity additions are expected to cluster in Rajasthan, Chhattisgarh, Andhra and the Northeast, and the company is positioning itself to defend share through a focused regional strategy in North, East and West India.
+  - Surat has already been expanded and Kutch is the next planned capacity addition as part of the company’s footprint strategy.
+  - The company expects the East expansion to deliver 4.6 million tons across Durg, Madhubani and Mejia, with the split at 1.6 million tons, 1.5 million tons and 1.5 million tons, respectively.
+  - Current installed capacity is 18 million tons, and the planned 4.6 million ton East expansion would lift total capacity to 22.6 million tons.
+  - Durg’s 2.3 mt clinker and 1.6 mt cement project remains targeted for March 2028 commissioning, with more than 50% of civil work completed and around 20%-25% fabrication done.
+  - At Madhubani, all clearances are in place, piling is about 80% complete, and multi-compartment silo work is progressing toward March 2028 completion.
+  - At Prayagraj, all clearances including environmental approval are secured, the boundary wall is completed, equipment is ordered, contractors are mobilized, and temporary power is connected.
+  - The revised East expansion has been reconfigured away from Patratu toward Mejia because of land and regulatory issues in Jharkhand, with Mejia selected due to available land and clearances.
+  - Management expects captive solar additions across Udaipur, Durg and Sirohi to begin contributing partially in the fourth quarter, which should support a slightly higher renewable share.
+  - The renewable energy mix is expected to rise only modestly from 48% to 49% as production also improves.
+  - Shutdown completion, lower auxiliary consumption and better solar output are expected to reduce specific power consumption and absolute power costs, while improving operating leverage.
+  - Premiumization will remain a core pricing strategy, with management increasing premium product sales to support higher core product pricing and improve realizations.
+  - Trade sales remain the company’s preferred long-term channel, and management does not intend to change channel strategy frequently despite better current realizations in non-trade.
+  - Premium share is expected to remain around 27%-28%, with a longer-term aspiration to reach 30%, although management sees 28% as the more realistic level.
+  - Working capital tied up in the first half is expected to be released in the second half, helping offset higher capex and borrowing needs.
+  - Net debt is expected to peak at around 2.5x by year-end.
+  - The company has reduced its FY2030 capacity target from 30 million tons to 25 million tons to preserve balance sheet strength and avoid over-leveraging.
+  - Management intends to keep net debt to EBITDA within a prudential limit of 3.5 and is prioritizing disciplined expansion over a faster growth target.
+  - Recent price hikes are expected to continue into November and December, with realizations in October already up about INR10 versus the Q2 average and further increases expected thereafter.

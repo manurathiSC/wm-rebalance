@@ -1,0 +1,97 @@
+{
+  "part": "combined",
+  "ticker": "POWERICA",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / renewables",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "DG order book at INR1,700 crore as of 31 July with INR900 crore from data centers; data center order book further rose to ~INR1,100 crore by 7 August, including a single order >INR200 crore — clear, quantified near-term revenue visibility",
+      "Data centers now contribute 20%+ of revenue and are expected to remain above that mix, supported by larger ticket sizes and rapid pipeline conversion",
+      "Wind IPP capacity scaling from 330 MW toward ~633–638 MW; 100 MW GUVNL project PPA signed and construction begun, with 100 MW SECI LOA received and 50 MW GUVNL win awaiting LOA — executed wins plus near-term execution",
+      "EPC activity under execution of ~450 MW with annual EPC volumes guided at 250–300 MW, reinforcing multi-quarter execution runway",
+      "Delivered Q1 FY27 growth: revenue up 26.7% YoY to INR780 crore; DG business up 26.2% YoY; wind segment at 48.6% EBITDA margin — execution backing the growth narrative"
+    ],
+    "rss": [
+      "Genset margins compressed by elevated commodity and energy costs and a pricing pass-through lag; West Asia crisis cited as a key driver of subdued EBITDA through Q1 and part of Q2",
+      "Management declined to provide DG margin guidance, indicating lower visibility on near-term profitability despite revenue strength",
+      "Recovery in margins is only expected from Q3 onward and contingent on external conditions normalizing and pricing actions flowing through",
+      "PAT to be weighed down by higher depreciation from added wind assets and normalization of tax rate to ~25%, creating weaker net earnings optics despite operating momentum",
+      "Order conversion delays in certain lines (MSLG, retrofit devices) due to geopolitical uncertainty and GRAP timing pushed revenue into later quarters, highlighting exposure to external shocks"
+    ],
+    "bos": [
+      "no broker score for POWERICA in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for POWERICA in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERICA/concall/Q1FY27/score_6a7fdf9a8509acd76686a025.json",
+      "anchor_date": "2026-08-14T17:52:59.000Z",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7fdf9a8509acd76686a025",
+        "run_name": "POWERICA_Q1FY27_6a7fdf9a8509acd76686a025"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for POWERICA in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERICA/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:20+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

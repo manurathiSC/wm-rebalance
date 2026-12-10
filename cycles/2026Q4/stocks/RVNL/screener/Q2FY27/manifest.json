@@ -1,0 +1,16 @@
+{
+  "ticker": "RVNL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/RVNL/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=35a6c014-ae05-4886-9aca-00fa062ec09a.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23418503/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=95b3774b-c550-401c-ba97-5daa62ef6fec.pdf",
+    "rec": "https://rvnl.org/RVNL_cms/uploads/ScheduleOfAnalystsResult/rvnlq2fy27171120261600hrsist.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

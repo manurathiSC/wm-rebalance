@@ -1,0 +1,69 @@
+ticker: INDUSTOWER
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/INDUSTOWER/broker/Q2FY27/Main_INDUSTOWER_Q2FY27_3b9cac38121733f23da65b90.json", kind: broker, period: "Q2 FY27 (broker report, no deck for Q2 FY27)", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/INDUSTOWER/concall/Q2FY27/OverallSummary_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/INDUSTOWER/concall/Q2FY27/Pos_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/INDUSTOWER/concall/Q2FY27/Neg_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/INDUSTOWER/concall/Q2FY27/Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "Tower and co-location rentals (service revenue, about 64% of Q2 FY27 revenue) fit contracted_cash_flow; the company says new and renewed contracts run a minimum of 10 years. Energy reimbursements (about 36%) are a pass-through at a negative spread (energy EBITDA margin -3.7%), which does not fit this label."
+template_fit_source: "broker p.6, p.8"
+segments:
+  - {name: "Passive infrastructure: towers and co-locations (rental)", what_it_does: "Rents tower space and co-location slots to telcos; service revenue covers rentals, 5G loading and escalations", share: "about 64% of Q2 FY27 revenue (d) 54,410 / 85,156", base: "consolidated reported revenue, Q2 FY27", source: "broker p.8"}
+  - {name: "Leaner towers (within passive infrastructure)", what_it_does: "Smaller sites; overall leaner tower count about 14.04k", share: "not_in_this_document", base: "n/a", source: "broker p.7"}
+  - {name: "Energy reimbursement: power and fuel for tower sites", what_it_does: "Passes through power and fuel cost to telcos (diesel and grid); earns a small negative spread", share: "about 36% of Q2 FY27 revenue (d) 30,696 / 85,156", base: "consolidated reported revenue, Q2 FY27", source: "broker p.8"}
+  - {name: "IBS and built-to-suit hybrids for public infrastructure (airports, metros, tunnels)", what_it_does: "In-building solutions and built-to-suit sites; market share gains in new IBS deployments for two years", share: "very small share of rental revenue; not quantified", base: "rental revenue", source: "broker p.6"}
+  - {name: "Africa tower business (Uganda, Zambia; Nigeria planned)", what_it_does: "Tower deployments for telcos in Africa; Airtel is the primary anchor customer", share: "not_in_this_document", base: "n/a", source: "broker p.2, p.6; concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json"}
+company_leads_with:
+  - {fact: "Net macro tenancy additions 7,903 in Q2 FY27 vs 4,236 in Q1 FY27 (d) +86.6%; tenancy ratio 1.63x (1.62x in Q1); net macro tower adds 2,869", period: "Q2 FY27", base: "company operating KPI; perimeter not stated", source: "broker p.7; broker p.9 Exhibit 8"}
+  - {fact: "Reported capex INR 23,992m, +39.6% QoQ (broker attributes it to a second tenant and battery replacement); cash capex INR 16.3b, down from INR 18b in Q1", period: "Q2 FY27", base: "consolidated", source: "broker p.9 Exhibit 8; broker p.7"}
+  - {fact: "Net cash excluding leases fell about INR 29.7b QoQ to about INR 34.3b, mainly the dividend payment (d) 34.3 + 29.7 = 64.0 implied at Q1; from about INR 49.3b at end-FY26", period: "30-Sep-26", base: "consolidated, excl. leases", source: "broker p.7"}
+  - {fact: "Bad-debt base effect: reversal of INR 1,952m in Q2 FY26 vs INR 101m in Q2 FY27 (d) swing -INR 1,851m; reported EBITDA +0.4% YoY (flat), recurring EBITDA +4.6% YoY", period: "Q2 FY27 vs Q2 FY26", base: "consolidated", source: "broker p.8; broker p.7"}
+  - {fact: "Africa: tower deployments began in late Q2 FY27 in Uganda and Zambia (concall: revenue has started there); Nigeria due in Q3 FY27; Airtel is the anchor; no agreement signed with other telcos yet", period: "late Q2 FY27 to Q3 FY27", base: "Africa operations, company level", source: "concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json; broker p.2"}
+  - {fact: "Energy: diesel consumption down 11% YoY; energy EBITDA loss INR -1,136m vs -1,416m a year ago (-19.6%); energy EBITDA margin -3.7%", period: "Q2 FY27", base: "consolidated", source: "broker p.8; broker p.8 Exhibit 5; concall: Pos_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json"}
+  - {fact: "Revenue INR 85,156m (+1.0% QoQ, +4.0% YoY); service revenue INR 54,410m (+3.8% YoY); energy reimbursements INR 30,696m (+4.2% YoY); recurring PAT INR 17,852m (+0.9% QoQ, +5.4% YoY)", period: "Q2 FY27", base: "consolidated", source: "broker p.8"}
+kpis:
+  - {id: total_towers_eop, name_in_document: "Total towers (#) / EoP macro towers", unit: "#", disclosed: yes, where: "broker p.8; broker p.9 Exhibit 8", kind: own, latest: {value: 270480, period: "Q2 FY27 (EoP)", base: "company total; perimeter not stated", source: "broker p.8"}}
+  - {id: macro_tower_net_adds, name_in_document: "Net macro tower additions", unit: "#", disclosed: yes, where: "broker p.7; broker p.9 Exhibit 8", kind: own, latest: {value: 2869, period: "Q2 FY27", base: "company", source: "broker p.7"}}
+  - {id: tenancy_net_adds, name_in_document: "Net macro tenancy (co-location) additions", unit: "#", disclosed: yes, where: "broker p.7; broker p.9 Exhibit 8", kind: own, latest: {value: 7903, period: "Q2 FY27", base: "company", source: "broker p.7"}}
+  - {id: tenancy_ratio, name_in_document: "Tenancy ratio (end-period)", unit: "x", disclosed: yes, where: "broker p.7; broker p.8", kind: own, latest: {value: 1.63, period: "Q2 FY27 (EoP)", base: "company", source: "broker p.8"}}
+  - {id: total_tenants, name_in_document: "Total tenants (#)", unit: "#", disclosed: yes, where: "broker p.8", kind: own, latest: {value: 440153, period: "Q2 FY27 (EoP)", base: "company", source: "broker p.8"}}
+  - {id: arpt_per_operator, name_in_document: "Sharing revenue per operator (INR/month)", unit: "INR/month", disclosed: yes, where: "broker p.7; broker p.8", kind: own, latest: {value: 41036, period: "Q2 FY27", base: "company; -1.6% YoY per broker p.8", source: "broker p.8"}}
+  - {id: service_revenue, name_in_document: "Service revenues (INR m)", unit: "INR m", disclosed: yes, where: "broker p.8", kind: own, latest: {value: 54410, period: "Q2 FY27", base: "consolidated", source: "broker p.8"}}
+  - {id: energy_reimbursements, name_in_document: "Energy reimbursements (INR m)", unit: "INR m", disclosed: yes, where: "broker p.8", kind: own, latest: {value: 30696, period: "Q2 FY27", base: "consolidated", source: "broker p.8"}}
+  - {id: reported_ebitda, name_in_document: "EBITDA (INR m)", unit: "INR m", disclosed: yes, where: "broker p.8", kind: own, latest: {value: 45903, period: "Q2 FY27", base: "consolidated; margin 53.9% (d)", source: "broker p.8"}}
+  - {id: energy_ebitda, name_in_document: "Energy EBITDA (INR m)", unit: "INR m", disclosed: yes, where: "broker p.8; broker p.8 Exhibit 5", kind: own, latest: {value: -1136, period: "Q2 FY27", base: "consolidated", source: "broker p.8"}}
+  - {id: recurring_pat, name_in_document: "Recurring PAT (INR m)", unit: "INR m", disclosed: yes, where: "broker p.8", kind: own, latest: {value: 17852, period: "Q2 FY27", base: "consolidated", source: "broker p.8"}}
+  - {id: reported_capex, name_in_document: "Capex (INR m, reported)", unit: "INR m", disclosed: yes, where: "broker p.9 Exhibit 8; broker p.7", kind: own, latest: {value: 23992, period: "Q2 FY27", base: "consolidated", source: "broker p.9 Exhibit 8"}}
+  - {id: operating_fcf, name_in_document: "Operating FCF (INR m)", unit: "INR m", disclosed: yes, where: "broker p.9 Exhibit 8 (other FCF figures in broker p.1, p.2, p.7)", kind: own, latest: {value: 11067, period: "Q2 FY27", base: "consolidated; different definition from the FCF of INR 13.4-13.8b", source: "broker p.9 Exhibit 8"}}
+  - {id: diesel_consumption_yoy, name_in_document: "Diesel consumption change (YoY %)", unit: "%", disclosed: yes, where: "concall: Pos file; broker p.2", kind: own, latest: {value: -11, period: "Q2 FY27 vs Q2 FY26", base: "company", source: "concall: Pos_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json"}}
+guidance:
+  - {item: "Tower additions per quarter (perimeter: Indus macro towers)", status: none_stated_by_company, value: null, source: "concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json (declined quarter-by-quarter tower guidance; FY24 was the peak rollout year)"}
+  - {item: "Revenue growth (perimeter: consolidated)", status: none_stated_by_company, value: null, source: "concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json (declined to commit to a faster or higher revenue growth rate)"}
+  - {item: "Order book and growth direction (perimeter: towers and tenancy)", status: given, value: "qualitative only: order book described as very strong and growth as robust; no number", source: "concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json; broker p.2"}
+  - {item: "Nigeria deployment start (perimeter: Africa)", status: given, value: "to begin in Q3 FY27 (Oct-Dec 2026)", source: "broker p.2; concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json"}
+  - {item: "Africa KPIs and capex per tower (perimeter: Africa)", status: none_stated_by_company, value: null, source: "concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json (too early; capex per tower 'within plan', no figure)"}
+  - {item: "Tenancy renewals (perimeter: all telcos)", status: given, value: "management confident of renewals with all telcos; no number", source: "broker p.2"}
+  - {item: "Capital allocation and payout policy (perimeter: company, consolidated)", status: not_in_this_document, value: null, source: "concall: Neg_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json (investors ask for policy, buybacks, InvIT); Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json records no company answer"}
+  - {item: "Capex FY27 (perimeter: consolidated)", status: not_in_this_document, value: null, source: "broker p.5 gives an MOFSL estimate only (FY27E capex INR 76.1b); no company capex guidance in the broker or the concall summaries"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap INR 977.4b at CMP INR 371 (report price, 28-Oct-2026)", share_count: "2,638m shares (broker p.1); no fundraise in this pack", source: "broker p.1"}
+  - {fact: "Broker target price INR 410 (Motilal Oswal, report dated 28-Oct-2026)", source: "broker p.1"}
+  - {fact: "Net cash excluding leases about INR 34.3b; net debt including leases INR 175.2b", balance_sheet_date: "30-Sep-26 (2QFY27)", base: "consolidated", source: "broker p.7"}
+  - {fact: "Lease liabilities INR 202,060m (FY26)", balance_sheet_date: "31-Mar-26", base: "consolidated", source: "broker p.13"}
+  - {fact: "Passive rentals: service revenue INR 54,410m; service EBITDA INR 46,888m (label: inc one-offs)", period: "Q2 FY27", base: "consolidated", source: "broker p.8"}
+  - {fact: "Energy: energy reimbursement revenue INR 30,696m; energy EBITDA INR -1,136m", period: "Q2 FY27", base: "consolidated", source: "broker p.8"}
+  - {fact: "Africa: no revenue, capex or tower count disclosed; towers live in Uganda and Zambia (late Q2 FY27), Nigeria in Q3 FY27; capex per tower 'within plan' (no figure)", period: "Q2 FY27", base: "Africa, company level", source: "broker p.2; concall: Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json"}
+break_signals:
+  - {signal: "Vi (major customer) incremental tenancy adds fell to 2,288 in Q1 FY27 from 3,426 in Q4 FY26 (d) -33%; the Q2 FY27 Vi figure is not in the exhibit", source: "broker p.9 Exhibit 7"}
+  - {signal: "Macro co-location exits rose to 472 in Q2 FY27 from 358 in Q1 FY27 (d) +32%; broker models about 5k RJio exits in 2HFY27 (about 10% of its Indus portfolio)", source: "broker p.9 Exhibit 8; broker p.2"}
+  - {signal: "Operating FCF INR 11,067m in Q2 FY27 vs INR 17,813m in Q1 FY27 (printed -37.9% QoQ)", source: "broker p.9 Exhibit 8"}
+  - {signal: "Energy EBITDA negative in each of the 11 quarters 4QFY24 to 2QFY27; energy EBITDA margin -3.7% in Q2 FY27", source: "broker p.8 Exhibit 5"}
+  - {signal: "Net cash excluding leases down to about INR 34.3b from about INR 49.3b at end-FY26 (d) -INR 15.0b; broker attributes the fall mainly to the dividend", source: "broker p.7"}
+  - {signal: "Africa anchor is Airtel only; talks with other telcos ongoing, no agreement signed", source: "broker p.2; broker p.6"}
+web_facts: []
+flags: []

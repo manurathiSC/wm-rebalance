@@ -1,0 +1,1223 @@
+# KPI EXTRACTION FORM: JKCEMENT
+ticker: JKCEMENT
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/JKCEMENT.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/JKCEMENT/screener/Q2FY27/ppt_Oct_2026.txt (deck) pages 1-33 (33 page markers)
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/OverallSummary_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Pos_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Neg_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Plan_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | grey_volume | Grey cement volume (lakh tonne) | lakh t | own | deck p.12 (MT), p.14 (chart, standalone and subsidiary) | Q2 FY27 standalone (+21% YoY; subsidiary 0.5; combined 54.2) | standalone
+K02 | white_volume | White cement volume (lakh tonne) | lakh t | own | deck p.14, p.12 | Q2 FY27 standalone (flat YoY combined 5.6) | standalone; subsidiary 0.6
+K03 | net_sales_standalone | Net sales (standalone) | Rs cr | own | deck p.23 (also p.16, different figure, see flags) | Q2 FY27 (+28% YoY; -7% QoQ) | standalone
+K04 | net_sales_consolidated | Net sales (consolidated) | Rs cr | own | deck p.24, p.17 | Q2 FY27 (+21% YoY; -9% QoQ) | consolidated
+K05 | ebitda_standalone | EBITDA | Rs cr | own | deck p.23, p.16 | Q2 FY27 | standalone
+K06 | ebitda_consolidated | EBITDA | Rs cr | own | deck p.24, p.17 | Q2 FY27 | consolidated
+K07 | ebitda_per_tonne | EBITDA (Rs per tonne) | Rs/t | own | deck p.12, p.23 | Q2 FY27 | standalone | SHARED (infra/cement): EBITDA per tonne
+K08 | net_realisation_grey | Net sales realisation (grey) | Rs/t | own | deck p.13 | Q2 FY27 (Q1 FY27 4,958) | grey, standalone
+K09 | fuel_cost_kcal | Fuel cost (Rs/kcal) | Rs/kcal | own | deck p.20 | Q2 FY27 (Q1 1.53; Q2 FY26 1.56) | grey standalone
+K10 | fuel_cost_tonne | Fuel cost (Rs/MT) | Rs/MT | own | deck p.20 | Q2 FY27 (Q1 778) | grey standalone
+K11 | logistics_cost | Logistics cost (Rs/MT) | Rs/MT | own | deck p.21 | Q2 FY27 (Q1 1,315; Q2 FY26 1,234) | grey standalone
+K12 | pet_coke_price | Pet coke cost (6.5% sulphur USA CFR, USD/MT) | USD/MT | own | deck p.19 (chart read by position) | Sep 2026 (Jul 2025: 110) | market price
+K13 | net_debt | Net debt | Rs cr | own | deck p.25 | 30 Sep 2026 (31 Mar 2026: 3,370) | not labelled | SHARED (infra/cement): Net debt
+K14 | net_debt_ebitda | Net Debt / EBITDA | x | own | deck p.25 | 30 Sep 2026 | not labelled (LTM basis not stated)
+K15 | paint_revenue | Paints revenue (in consolidated white) | Rs cr | own | deck p.17 (note) | Q2 FY27 | consolidated
+K16 | rmc_plants | RMC plants operating | plants | own | concall: Plan item 11 (not in deck) | Q2 FY27 (target 50 by March 2027) | n/a
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | Volume growth | as printed | PPT | Q2 FY27 | infra/cement: MT sold YoY; vs industry growth | same as profile kpi grey_volume? (fill from it if it is the same item)
+S02 | capacity_utilisation | Capacity utilisation | as printed | PPT, concall | Q2 FY27 | infra/cement: %
+S04 | realisation_cost_per_tonne | Realisation and cost per tonne | as printed | PPT | Q2 FY27 | infra/cement: price per tonne; power and fuel cost per tonne
+S05 | capacity_additions | Capacity additions | as printed | PPT | Q2 FY27 | infra/cement: MTPA added vs plan; acquisitions integrated
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_grey_cement_volume_fy27 | Grey cement volume FY27 | given | concall: Plan item 4; Overall summary | as stated by the company
+G02 | guidance_grey_capacity | Grey capacity | given | deck p.5, p.6 | as stated by the company
+G03 | guidance_new_grey_plants_in_north_india_jaisalmer | New grey plants in North India (Jaisalmer, Bikaner, Bhatinda) | given | deck p.7, p.8, p.9; concall: Plan item 1, item 17 | as stated by the company
+G04 | guidance_capex | Capex | given | concall: Plan item 3 | as stated by the company
+G05 | guidance_net_debt_and_leverage | Net debt and leverage | given | concall: Neg item 1; Plan item 2, item 6 | as stated by the company
+G06 | guidance_power_and_fuel_cost | Power and fuel cost | given | concall: Neg item 2; Plan item 5, item 16 | as stated by the company
+G07 | guidance_paints | Paints | given | concall: Plan item 9, item 10, item 19 | as stated by the company
+G08 | guidance_rmc | RMC | given | concall: Plan item 11, item 12 | as stated by the company
+G09 | guidance_pricing | Pricing | given | concall: Plan item 13 | as stated by the company
+G10 | guidance_mahan_coal_block | Mahan coal block | given | concall: Plan item 14; Pos item 6 | as stated by the company
+G11 | guidance_ebitda_per_tonne_vs_peers | EBITDA per tonne vs peers | given | concall: Plan item 8 | as stated by the company
+G12 | guidance_white_cement_fy27_growth | White cement FY27 growth | given | concall: Neg item 4 | as stated by the company
+G13 | guidance_paints_medium_term_margin | Paints medium-term margin | given | concall: Plan item 19 | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: JKCEMENT
+ticker: JKCEMENT
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/JKCEMENT/screener/Q2FY27/ppt_Oct_2026.txt | deck | Q2FY27 | 2026-10 (screener call month)
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/OverallSummary_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.txt | concall_summary | Q2FY27 | 2026-10-28
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Pos_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json | concall_summary | Q2FY27 | 2026-10-28
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Neg_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json | concall_summary | Q2FY27 | 2026-10-28
+- cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Plan_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json | concall_summary | Q2FY27 | 2026-10-28
+
+===== FILE: cycles/2026Q4/stocks/JKCEMENT/screener/Q2FY27/ppt_Oct_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+ 
+ 
+JKCL/SE/2026-27/57  
+ 
+                                                               October 24, 2026 
+ 
+BSE Ltd.,                 
+Phiroze Jeejeebhoy Towers, 
+Dalal Street, Fort, Mumbai-400001 
+Through: BSE Listing Centre 
+National Stock Exchange of India Ltd., 
+Exchange Plaza, Bandra Kurla Complex, 
+Bandra (E), Mumbai-400051 
+Through: NEAPS 
+Scrip Code: 532644 
+Scrip Code: JKCEMENT  
+ 
+Sub: Outcome of the Board Meeting held today i.e. October 24, 2026 – Investor 
+Presentation 
+ 
+Dear Sir/ Madam(s), 
+ 
+In continuation to our letter no. JKCL/SE/2026-27/56 dated October 24, 2026, submitting the 
+Un-audited (Standalone and Consolidated) Financial Results of J. K. Cement Limited (the 
+“Company”) for the Second Quarter and Half Year ended September 30, 2026 (“Financial 
+Results”), please find enclosed herewith the Investor Presentation on Financial Results.  
+ 
+The said Presentation shall also be uploaded on the website of the Company 
+www.jkcement.com  
+ 
+You are requested to kindly take the above on record. 
+  
+Thanking you. 
+ 
+Yours faithfully, 
+For J. K. Cement Limited 
+  
+  
+  
+Bhumika Sood 
+Company Secretary & Compliance Officer                                         
+                                                         
+Encl: As above 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BHUMIK
+A SOOD
+Digitally signed by 
+BHUMIKA SOOD 
+Date: 2026.10.24 
+15:03:10 +05'30'
+
+--- page 2 ---
+JK Cement Works, Panna Line 2
+Investor Presentation
+Q2 FY27
+Cementing the nation.
+Building a sustainable future.
+
+--- page 3 ---
+Agenda
+50+ years
+in grey cement
+40+ years
+in white cement
+Company overview
+01
+Business highlights
+02
+Financial 
+performance
+03
+CSR and awards
+05
+ESG updates
+04
+Financial Highlights –Q2FY27
+
+--- page 4 ---
+Investor Presentation Q2 FY27
+01
+Company 
+overview
+JK Cement Works, Nimbahera
+Among India's top five cement manufacturers
+Progressing steadily towards 50 MTPA by FY30
+Securing strategic raw material resources
+Projects in progress
+
+--- page 5 ---
+Company overview
+Among India's top five cement manufacturers
+4
+32.3 MTPA
+Grey cement capacity 
+(including 0.42 MTPA in subsidiary)
+3.65 MTPA
+White cement and wall putty capacity 
+(including 0.60 MTPA in subsidiary)
+~91,000
+Dealers and retailers
+342.3 MW
+Green power capacity
+223.0 MW
+Captive solar and wind capacity
+119.3 MWh
+Waste heat recovery system
+Grey cement
+White cement
+Wall putty
+Tile adhesives 
+and grouts
+Gypsum plaster
+Construction 
+chemicals
+Paints
+PO RTFO LIO
+SCA LE
+
+--- page 6 ---
+*As of 31st March
+Company overview
+Grey cement capacity
+5
+Progressing steadily towards 50 MTPA by FY30
+14.7
+MTPA
+2021*
+50
+MTPA
+FY30
+24.3
+MTPA
+2025*
+32.3
+MTPA
+2026*
+40
+MTPA
+FY28
+11 MTPA 
+−Brownfield expansion 
+at Muddapur and Panna 
+(next leg of expansion)
+7 MTPA 
+−Greenfield expansion 
+at Jaisalmer
+−Split grinding unit at 
+Bikaner and Bhatinda 
+−To be commissioned 
+by H1FY28
+
+--- page 7 ---
+6
+Projects in progress:
+7 MTPA grey cement expansion in North India
+Company overview
+Jaisalmer
+Rajasthan
+4 MTPA clinker and 3 MTPA cement capacity
+Raw Mill Hopper
+Preheater
+Cement Mill VRM
+₹3,630 crore
+Project cost
+₹1831 crore
+Expenditure (YTD Sep-26)
+H1 FY28
+Scheduled commissioning
+−Ordering & Engineering 
+completed
+−Civil construction , mechanical 
+and erection work is progressing 
+as per schedule 
+
+--- page 8 ---
+7
+Projects in progress:
+7 MTPA grey cement expansion in North India
+Company overview
+Bikaner
+Rajasthan
+2 MTPA split grinding unit
+Cement Mill & Building 
+Clinker Silo
+₹565 crore
+Project cost
+₹315 crore
+Expenditure (YTD Sep-26)
+H1 FY28
+Scheduled commissioning
+−Ordering  & Engineering work 
+completed  
+−Civil construction , mechanical 
+& erection work is going on as 
+per schedule
+
+--- page 9 ---
+8
+Projects in progress:
+7 MTPA grey cement expansion in North India
+Company overview
+Bhatinda
+Punjab
+2 MTPA split grinding unit
+₹610 crore
+Project cost
+₹108 crore
+Expenditure (YTD Sep 26)
+H1 FY28
+Scheduled commissioning
+−100% land has been acquired 
+and approvals – EC/CTE 
+expected shortly 
+−Major plant and equipment 
+ordering completed
+Planned -Bhatinda GU 
+
+--- page 10 ---
+9
+Project completed during the quarter:
+Wall putty capacity expansion in North India
+Company overview
+Nathdwara
+Rajasthan
+6 lakh MT wall putty plant
+₹195 crore
+Project cost
+₹160 crore
+Expenditure (YTD Sep-26)
+Commissioned on 12th Aug’26 
+& regular dispatches going on
+Plant Overview
+First Dispatch
+
+--- page 11 ---
+Investor Presentation Q2 FY27
+02
+Business 
+highlights
+Q2 FY27 snapshot
+Robust growth across parameters
+Benchmark operational performance
+Strong sales volume
+Consistent growth
+
+--- page 12 ---
+11
+Robust volume growth and higher profitability despite cost pressures 
+Business highlights
+Q2 FY27 (Standalone)
+5.37 MT
+Grey cement volume
+21%
+0.49 MT
+White cement volume
+13%
+₹500 crore
+EBITDA
+14%
+₹ 852
+EBITDA per tonne
+6%
+JK Cement Works, Mangrol
+₹3,595 crore
+Revenue from Operations
+26%
+YoY change
+RMC & CC Revenue is above Rs 50 
+Crores in Grey Business
+
+--- page 13 ---
+12
+Benchmark operational performance
+Business highlights
+Q2 FY27 (Grey Standalone)
+JK Cement Works, Nimbahera
+67%
+95%
+Cement
+Clinker
+Capacity utilisation
+6%
+94%
+Rail
+Road
+Dispatch mix
+₹4,963 / tonne
+Net sales realisation
+vs. ₹4,958/ tonne in Q1FY27
+71%
+Trade mix
+vs. 69% in Q1FY27
+68%
+Blended cement
+Vs 67% in Q1FY27
+20%
+Premium products of trade sales
+Vs 18% in Q1FY27
+
+--- page 14 ---
+Business highlights
+13
+Strong sales volume-Quarterly
+Standalone
+Subsidiary
+Grey business
+(lakh tonne)
+44.3
+59.6
+53.7
+0.2
+0.4
+0.5
+Q2 FY26
+Q1 FY27
+Q2 FY27
+10% QoQ
+22% YoY
+YOY - Double Digit volume growth in Grey Cement due to capacity expansion ,  however QOQ volumes are lower due to seasonal impact 
+White business
+(lakh tonne)
+4.4
+5.3
+5.0
+1.2
+0.7
+0.6
+Q2 FY26
+Q1 FY27
+Q2 FY27
+7% QoQ
+Flat YoY
+Combined
+(lakh tonne)
+9% QoQ
+19% YoY
+44.6
+60.0
+54.2
+5.6
+6.0
+5.6
+Q2 FY26
+Q1 FY27
+Q2 FY27
+Grey
+White
+
+--- page 15 ---
+Business highlights
+14
+Strong sales volume- Half Yearly
+Standalone
+Subsidiary
+Grey business
+(lakh tonne)
+94.9
+113.3
+0.3
+1.0
+H1 FY26
+H1 FY27
+20% YoY
+Grey Cement - Double Digit growth .White Cement – Iran war has adversely impacted volumes of UAE operations, however volume of India operations 
+have improved due to impact on imports
+White business
+(lakh tonne)
+8.6
+10.3
+2.5
+1.3
+H1 FY26
+H1 FY27
+5% YoY
+Combined
+(lakh tonne)
+18% YoY
+95.2
+114.2
+11.1
+11.7
+H1 FY26
+H1 FY27
+Grey
+White
+
+--- page 16 ---
+Business highlights
+15
+Consistent growth (standalone)
+Particulars
+Q2 FY27
+Q1 FY27
+QoQ (%)
+Q2 FY26
+YoY (%)
+H1 FY27
+H1 FY26
+YoY (%)
+Grey business
+2665
+2955
+10%
+2,141
+24%
+5620
+4,634
+21%
+White business
+653
+652
+-
+524
+25%
+1305
+1,018
+28%
+Total net sales
+3318
+3607
+8%
+2,665
+25%
+6925
+5652
+23%
+Combined EBITDA
+500
+639
+22%
+440
+14%
+1138
+1113
+2%
+(₹ crore)
+Lower volumes and inability to pass on cost increase due to seasonal impact resulted in lower profitability
+
+--- page 17 ---
+Business highlights
+16
+Consistent growth (consolidated)
+Particulars
+Q2 FY27
+Q1 FY27
+QoQ (%)
+Q2 FY26
+YoY (%)
+H1 FY27
+H1 FY26
+YoY (%)
+Grey business 
+2693
+2979
+10%
+2,153
+25%
+5672
+4649
+22%
+White business
+868*
+917
+5%
+779
+11%
+1785
+1518
+18%
+Total net sales
+3561
+3896
+9%
+2,932
+21%
+7457
+6167
+21%
+Combined EBITDA
+507
+648
+22%
+447
+14%
+1155
+1134
+2%
+(₹ crore)
+Note : *  Includes Paints Revenue of Rs 116 Crores  
+
+--- page 18 ---
+Investor Presentation Q2 FY27
+03
+Financial 
+performance
+Key cost variables
+Razor sharp focus on cost
+Financial statements
+Steady debt profile
+
+--- page 19 ---
+Financial performance
+18
+Key cost variables
+Pet coke cost (6.5% Sulphur USA CFR)
+($/MT)
+Imported pet coke price started moving up from June 26 due to geopolitical situation 
+110
+112
+117
+118
+117
+118
+118
+124
+156
+162
+137
+135
+137
+145
+164
+Jul-25
+Aug-25
+Sep-25
+Oct-25
+Nov-25
+Dec-25
+Jan-26
+Feb-26
+Mar-26
+Apr-26
+May-26
+Jun-26
+Jul-26
+Aug-26
+Sep-26
+
+--- page 20 ---
+Financial performance
+Grey standalone
+19
+Key cost variables
+Increased due to rising fuel cost 
+Fuel cost
+(₹/kcal)
+1.56
+1.53
+1.71
+Q2 FY26
+Q1 FY27
+Q2 FY27
+12% QoQ
+10% YoY
+Impact of higher fuel cost is partly offset by mix change 
+Fuel cost
+(₹/MT)
+10% QoQ
+8% YoY
+791
+778
+857
+Q2 FY26
+Q1 FY27
+Q2 FY27
+
+--- page 21 ---
+Financial performance
+Grey standalone
+20
+Razor sharp focus on cost
+YOY - Lead distance is lower on account of commissioning of 
+Bihar GU
+Lead distance
+(kms)
+Flat QoQ
+3% YoY
+QOQ -Lower due to freight optimization initiatives 
+& lean season discount 
+Logistics cost
+(₹/MT)
+1,234
+1,315
+1,290
+Q2 FY26
+Q1 FY27
+Q2 FY27
+2% QoQ
+5% YoY
+431.00
+418.00
+416.00
+Q2 FY26
+Q1 FY27
+Q2 FY27
+
+--- page 22 ---
+Financial performance
+Standalone
+21
+Razor sharp focus on cost
+QOQ -Higher mainly  due to operating deleverage 
+Employee cost
+(₹/MT)
+14% QoQ
+2% YoY
+QOQ- Higher mainly due to operating deleverage
+Other expenses
+(₹/MT)
+1,112
+1,026
+1,155
+Q2 FY26
+Q1 FY27
+Q2 FY27
+13% QoQ
+4% YoY
+459
+396
+452
+Q2 FY26
+Q1 FY27
+Q2 FY27
+
+--- page 23 ---
+Financial performance
+22
+Financial statement (standalone) 
+Particulars
+Q2 FY27
+Q1 FY27
+QoQ (%)
+Q2 FY26
+YoY (%)
+H1 FY27
+H1 FY26
+YoY (%)
+Net sales 
+3,516
+3,786
+7%
+2,754
+28%
+7,301
+5,823
+25%
+Revenue from operations 
+3,595
+3,866
+7%
+2,859
+26%
+7,461
+6,049
+23%
+Operating expenses 
+3,096
+3,227
+4%
+2,419
+28%
+6,323
+4,936
+28%
+EBITDA
+500
+639
+22%
+440
+14%
+1,138
+1,113
+2%
+Margins %
+14.2%
+16.9%
+2.7%
+15.9%
+1.7%
+15.5%
+19.1%
+3.6%
+Depreciation 
+146
+144
+2%
+125
+17%
+290
+250
+16%
+Finance cost 
+118
+112
+5%
+103
+14%
+230
+209
+10%
+Other income 
+40
+40
+1%
+49
+20%
+80
+105
+24%
+Profit before tax 
+(after exceptional item)
+275
+423
+35%
+261
+5%
+698
+758
+8%
+Provision for tax
+85
+132
+36%
+85
+0.2%
+217
+250
+13%
+Profit after tax 
+190
+291
+35%
+176
+8%
+481
+508
+5%
+EPS (₹)
+24.6
+37.6
+35%
+22.7
+8%
+62.2
+65.7
+5%
+EBITDA (₹/MT)
+852
+983
+13%
+902
+6%
+921
+1,075
+14%
+(₹ crore)
+
+--- page 24 ---
+Financial performance
+23
+Financial statement (consolidated)
+Particulars
+Q2 FY27
+Q1 FY27
+QoQ (%)
+Q2 FY26
+YoY (%)
+H1 FY27
+H1 FY26
+YoY (%)
+Net sales 
+3561
+3896
+9%
+2932
+21%
+7457
+6167
+21%
+Revenue from operations 
+3,733
+4,032
+7%
+3,019
+24%
+7,765
+6,372
+22%
+Operating expenses 
+3,226
+3,384
+5%
+2,572
+25%
+6,610
+5,238
+26%
+EBITDA
+507
+648
+22%
+447
+14%
+1155
+1,134
+2%
+Margins %
+14.2%
+16.6%
+2.4%
+15.2%
+1%
+15.5%
+18.4%
+2.9%
+Depreciation 
+170
+167
+2%
+149
+14%
+337
+296
+14%
+Finance cost 
+120
+114
+5%
+105
+14%
+234
+214
+9%
+Other income 
+38
+39
+4%
+51
+26%
+77
+107
+28%
+Profit before tax 
+(after exceptional item)
+255
+406
+37%
+243
+5%
+662
+732
+10%
+Provision for tax
+86
+132
+34%
+84
+3%
+218
+249
+12%
+Profit after tax 
+169
+275
+38%
+159
+6%
+444
+483
+8%
+EPS (₹)
+22.3
+35.9
+38%
+20.7
+8%
+58.3
+62.7
+7%
+(₹ crore)
+
+--- page 25 ---
+Financial performance
+24
+Steady debt profile
+Gross debt
+(₹ crore)
+5,136
+6,255
+31st March 2026
+30th Sep 2026
+22%
+Cash
+(₹ crore)
+5%
+1,765
+1,684
+31st March 2026
+30th Sep 2026
+Net debt
+(₹ crore)
+36%
+3,370
+4,571
+31st March 2026
+30th Sep 2026
+Equity
+(₹ crore)
+6,961
+7,287
+31st March 2026
+30th Sep 2026
+5%
+Net Debt / EBITDA as on 30th Sep 2026
+1.95 x
+Net Debt / Equity as on 30th Sep 2026
+0.63x
+
+--- page 26 ---
+Investor Presentation Q2 FY27
+04
+ESG updates
+ESG recognition and external validation
+Progressing towards our sustainability goals
+
+--- page 27 ---
+26
+ESG recognition and external validation
+ESG updates
+76/100
+ESG score in S&P Global DJSI 
+– CSA Assessment
+67
+ESG score by NSE Sustainability 
+Ratings Analytics
+(JK Cement emerged as the highest rated 
+cement company)
+A-
+CDP water security score
+A
+CDP supplier engagement 
+assessment score
+B
+CDP climate change score
+Member
+in S&P Global DJSI Yearbook 2026
+
+--- page 28 ---
+27
+Progressing towards our sustainability goals
+ESG updates
+CO2 emission
+(kg/tonne of 
+cementitious material)
+Green power mix
+(%)
+Thermal substitution rate
+(%)
+Water positivity
+(times)
+FY20
+(Base year)
+580
+19
+6
+3
+FY30
+(Target)
+532
+75
+35
+5
+YTD Sep’26
+559
+56.9
+11.9
+4.9x
+Reaching Near Target 
+76% of Target Achieved
+Improvement from Base Year
+Almost Achieved
+Solar Power Plant at JK Cement Works, Mangrol
+
+--- page 29 ---
+Investor Presentation Q2 FY27
+05
+CSR and 
+awards
+Anganwadi at JK Cement Works, Nimbahera
+Driving inclusive growth
+Building resilient communities
+Awards and accolades
+
+--- page 30 ---
+49
+22
+29
+Social impact & CSR 
+outreach
+(%)
+29
+Driving inclusive growth
+CSR and awards
+~ 6 lakhs
+lives impacted YTD Sep 2026
+₹25.04 crore
+Social  impact & CSR outreach
+YTD Sep 26
+Education
+~0.55 lakhs
+Beneficiaries
+₹12.19 crore 
+Spend
+−School infrastructure, 
+scholarships and  bags 
+distribution at primary school 
+−Contribution for higher 
+education
+Health
+~3.3 lakhs
+Beneficiaries
+₹5.62 crore 
+Spend
+−Medical & eye camps, mobile 
+medical units
+−Contribution to IIT-K for 
+setting up 500 bed super 
+speciality hospital
+Social development
+~2.1 lakhs
+Beneficiaries
+₹7.24 crore 
+Spend
+−Vocational training for women, 
+cattle breeding programme, 
+community infrastructure , CC 
+road construction and Road 
+safety initiatives etc.
+−Food packet distribution in 
+flood affected area
+
+--- page 31 ---
+30
+Building resilient communities
+CSR and awards
+Mobile medical unit in nearby village
+Eye camp organised for locals
+School Bag distribution at Govt School
+Road Safety –Distribution of Helmets
+Vocational skill development
+Road development work at Nimbahera
+Cattle breeding programme, Panna
+Food Packet distribution for flood affected 
+people in Bihar
+Education
+Health
+Social development
+
+--- page 32 ---
+31
+Awards and accolades
+CSR and awards
+Jt. MD Madhavkrishna Singhania has been 
+recognized as Fortune India’s 40 under 40 
+National Award for Excellence in Energy 
+Management  for Nimbahera
+Excellence in Rural Marketing Award by ET Edge
+
+--- page 33 ---
+Thank you
+Registered Office
+Kamla Tower, Kanpur, Uttar Pradesh, India 208001
+Telephone: 
+0091-512-2371478
+Email: 
+investor.relation@jkcement.com
+Website: 
+www.jkcement.com
+
+===== FILE: cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/OverallSummary_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.txt (concall_summary) =====
+Management struck a confident but cautious tone, highlighting strong volume-led growth alongside near-term margin pressure. Net sales rose 21% year on year to INR3,561 crores in the quarter and INR7,457 crores in the half year, supported by a 19.38% increase in half-year grey cement volumes to 11.3 million tons and a 19% rise in white cement volumes to 10.32 lakh tons. Management attributed the performance mainly to the completed 6 million ton expansion in Central India, while noting that standalone EBITDA improved year on year but was lower than the prior quarter. The company said capacity additions are progressing on schedule, with the Nathdwara wall putty plant commissioned and major projects such as Jaisalmer, Bikaner and Bathinda advancing toward FY27-FY28 commissioning. At the same time, management emphasized that petcoke and coal inflation should lift power and fuel costs in the next two quarters, and that more pricing pass-through is still needed. It reaffirmed 23 million tons of grey cement volume guidance for the full year, while saying volumes could approach 24 million tons if conditions remain benign.
+
+===== FILE: cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Pos_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json (concall_summary) =====
+- Strong Cement Volume and Revenue Growth: The company delivered robust top-line growth, with net sales rising 21% year on year to INR3,561 crores in the quarter and INR7,457 crores for the half year. The increase was primarily driven by higher grey cement volumes, which grew 19.38% to 11.3 million tons in the half year, while white cement volumes also increased 19% to 10.32 lakh tons. Standalone revenue strengthened as well, rising 28% sequentially and 25% for the half year, indicating healthy underlying demand and good operating momentum.
+- Capacity Expansion and Project Execution: Execution of growth projects is progressing well, with the 0.6 million ton wall putty plant at Nathdwara already commissioned and total white cement and putty capacity increased to 3.65 million tons. The company also reported that Jaisalmer remains in an advanced stage and on schedule for commissioning in the first half of FY28, while Bikaner is also progressing toward first-half FY28 commissioning and Bathinda is expected to start by September 2027. The board’s approval of additional paint capacity further reinforces a clear pipeline of expansion that should support future volume growth.
+- Improving Market Share and Premium Mix: The company is seeing benefits from its completed Central India expansion, with management noting that the incremental volume contribution from that region is now visible in reported results and that market share gains have been achieved there. Trade share and premium product share have improved over the past several quarters, and management highlighted that premium products support profitability through deeper trade-channel penetration and materially higher average profit per ton. Continued marketing investment and premiumization efforts should help the company defend share and absorb future capacity additions more effectively.
+- Constructive Paint Business Ramp-Up: The paint business is showing encouraging traction, with quarterly revenue of INR116 crores and around INR250 crores already achieved in the first half, allowing management to maintain full-year guidance. The business is approaching scale where the current plant will be fully utilized, which is prompting additional capacity investment to meet rising demand rather than because of weakness. Management expects the segment to turn EBITDA positive this fiscal year and to improve steadily as market share and distribution reach expand, supporting a more favorable profitability profile over time.
+- Positive Pricing Trend and Margin Support: Pricing conditions have started to improve, with average realizations rising by about INR20 per bag across trade and non-trade sales from mid-September into early Q3. Management indicated that if this trend holds, it should help offset cost inflation and improve quarterly profitability. White cement realizations also improved sequentially, suggesting some ability to pass through costs and preserve pricing discipline in key segments.
+- Favorable Long-Term Cost and Leverage Outlook: The company’s future cost structure could benefit from the Mahan coal block, where site work has already begun and the expected coal cost is estimated at INR1 to INR1.25 per unit. Management also said subsequent brownfield expansions should be lower cost than the current greenfield phase, which should support profitability improvement as new capacity ramps up. Although leverage may rise temporarily during the investment cycle, the company expects debt metrics to normalize over time and move meaningfully lower once the expansion program matures.
+- Volume Guidance and Demand Visibility Remain Strong: Management reaffirmed full-year volume guidance of 23 million tons and said the company remains well on track, with the possibility of exceeding that level if conditions remain favorable. It also indicated that water shortages are not expected to materially disrupt demand in Maharashtra and Karnataka, where the company is largely sold out, and expressed confidence in meeting annual targets there. This points to solid demand visibility and continued operating confidence across key markets.
+- White Cement and Putty Capacity Supporting Growth: The newly commissioned putty plant is already operating at about 90% utilization and is helping the business meet peak demand, which management said was necessary to preserve growth momentum. Standalone white cement volumes rose 13% to 14% year on year, supported by a shift in supply from Fujairah to India and broader market growth in white cement and putty. With capacity now more fully deployed and realizations improving sequentially, the segment appears better positioned to support future volume growth and operating stability.
+
+===== FILE: cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Neg_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json (concall_summary) =====
+- Rising Leverage and Balance Sheet Stretch: The company’s leverage has increased materially, with gross debt rising to INR6,255 crores from INR5,136 crores and net debt increasing to INR4,571 crores from INR3,370 crores. Cash also declined slightly, and net debt metrics worsened to 0.63x net debt-to-equity and 1.95x net debt-to-EBITDA. Management has indicated that net debt could peak closer to INR6,000 crores as it executes its broader capacity expansion plan, suggesting continued balance sheet pressure rather than near-term deleveraging.
+- Input Cost Inflation and Fuel Sourcing Pressure: The company is facing sustained cost inflation, especially from petcoke, domestic coal, packing materials, and PP granules. Management expects fuel cost per Kcal to rise from 1.71 toward around INR2, with the impact spreading across the next two quarters and partially aided only temporarily by inventory. Indian coal supply remains impractical for some plants because there is no linkage and open-market quality and volume are unreliable, forcing reliance on imported US coal or petcoke. Management also guided that power and fuel costs could rise by INR80 to INR100 in each of the next two quarters, indicating ongoing margin headwinds.
+- Margin Compression from Weak Pass-Through: Profitability is being squeezed because costs are rising faster than realizations and the company has limited ability to pass through higher input costs. In Fujairah, management explicitly said lower EBITDA and margins were caused by costs increasing more than realizations. In cement, management believes another INR10 to INR15 per bag of pricing is still needed to fully offset inflation, but customer resistance is making further price increases difficult. This suggests operating margins may remain under pressure until pricing catches up more convincingly with cost inflation.
+- White Cement and Fujairah Supply Disruption: The white cement business is being held back by disruption at Fujairah, which cannot export outside the GCC and is therefore unable to fully replace lost supply to markets beyond India. Although Indian operations are improving, management acknowledged that full-year white cement growth is likely to fall short of earlier 8% to 10% expectations because the Fujairah shortfall cannot be fully offset. This creates a continuing drag on consolidated white cement volumes and limits the company’s ability to meet prior growth ambitions.
+- New Businesses Still in Ramp-Up and Not Yet Fully Profitable: The RMC business remains in an early development stage and is not yet generating EBITDA, with each plant taking roughly six months to break even under the tolling model. The company is still expanding this segment toward 50 plants by March 2027, which implies continued near-term investment and fixed-cost absorption before meaningful profitability emerges. The paint business also remains fragile, having posted a quarterly EBITDA loss, and management previously indicated only that it is approaching break-even rather than already delivering stable earnings.
+- White Cement Pricing Upside is Limited: White cement realizations have already been raised to offset higher costs, but management sees limited room for additional increases because customers are becoming resistant beyond a certain level. While earlier price actions helped, the company does not sound confident about further pass-through, leaving the business exposed if costs rise again. This limits flexibility in protecting margins and increases the risk that profitability will remain constrained even if volumes improve.
+
+===== FILE: cycles/2026Q4/stocks/JKCEMENT/concall/Q2FY27/Plan_JKCEMENT_Q2FY27_6ae2c01861c4c8ff4b7b64ea.json (concall_summary) =====
+planned_actions:
+  - 
+      action: JK Cement expects Jaisalmer and Bikaner to be commissioned in the first half of FY28, with Bathinda targeted for September 2027 after approvals are received and site work begins shortly.
+  - 
+      action: The company plans to keep pursuing its 50 million tonne capacity journey, with net debt-to-EBITDA expected to peak at about 2.25x to 2.35x by the end of FY27 and then trend back below 1.5x after brownfield expansions begin contributing and the cycle matures.
+  - 
+      action: Annual capex is expected to remain elevated at about INR2,500 crore in the coming years, following about INR3,500 crore in the current fiscal year, to fund the expansion program.
+  - 
+      action: Management reaffirmed full-year grey cement volume guidance of 23 million tons plus, saying volumes could move closer to 24 million tons if conditions remain favorable, but it is not formally committing to 24 million tons.
+  - 
+      action: Management expects petcoke and domestic coal inflation to lift fuel cost per Kcal from 1.71 toward about INR2, with the impact spread across Q3 and Q4 and roughly INR80–INR90 of quarterly hit in each period.
+  - 
+      action: The company expects net debt of about INR4,571 crore to rise toward a peak near INR6,000 crore as part of the 50 million ton expansion plan.
+  - 
+      action: The company plans continued premium-product and marketing investment across markets to support trade penetration, accelerate absorption of expansion volumes, and strengthen positioning ahead of the large North expansion next fiscal year.
+  - 
+      action: Management expects JK Cement to remain among the top 3 to 4 peers on EBITDA per ton and believes Jaisalmer will be margin-supportive rather than dilutive as the new capacity comes on stream.
+  - 
+      action: In the paint business, management expects revenue to approach INR500 crore this year, with an additional INR150 crore or more in FY28, while the existing plant moves to full utilization and new capacity is added to avoid supply constraints.
+  - 
+      action: The paint business is expected to deliver positive EBITDA this fiscal year, with profitability improving gradually by about 2% to 3% year on year as market share and distribution reach expand, and FY28 EBITDA margin targeted at 3% to 5%, with 5% as the initial aspiration.
+  - 
+      action: The company plans to expand RMC further, with 23 plants currently operating and a target of 50 plants by March 2027, while each plant is expected to take about six months to break even under the tolling model.
+  - 
+      action: RMC revenue is expected to step up from about INR60 crore in the quarter toward potentially INR100 crore in Q4, supported by pricing that improved by about INR20 per bag from mid-September.
+  - 
+      action: Management expects incremental pricing action of INR10 to INR15 per bag may be feasible after Diwali as construction activity slows and labor availability tightens.
+  - 
+      action: The company is targeting the Mahan coal block to become operational in the first half of FY29, with West Shahdol still under evaluation and a clearer schedule expected in six to eight months; Mahan coal cost is expected to be INR1 to INR1.25 per unit.
+  - 
+      action: For North and South plants, imported US coal or petcoke is expected to remain the primary fuel source, while the Central plant will continue to run more economically on local fuel with imported fuel used only as a limited blender of up to 10%.
+  - 
+      action: Power and fuel costs are expected to increase by INR80 to INR100 in each of the next two quarters.
+  - 
+      action: The Bathinda project is expected to receive formal EC and CTE letters within the month, after which site work will begin immediately, although timing is slightly delayed versus earlier expectations.
+  - 
+      action: The company expects the white cement and putty business to remain seasonal and broadly stable quarter to quarter, with October as the peak month ahead of festivals and November likely to be lean, while realization improvements are expected to continue only modestly.
+  - 
+      action: Management expects the paints business to remain around break-even this year, with future capex funded through internal accruals and medium-term margins targeted at 35% to 38% versus competition at roughly 40%+.

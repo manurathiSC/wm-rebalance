@@ -1,5 +1,7 @@
 ticker: GVT&D
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/GVT&D.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
@@ -58,7 +60,15 @@ guidance:
   - {item: "Pricing and margin pass-through", status: none_stated_by_company, value: null, source: "concall: Neg_GVT&D_Q2FY27 (pricing under slight pressure; no number)"}
   - {item: "Use of excess cash / shareholder returns", status: none_stated_by_company, value: null, source: "concall: Plan_GVT&D_Q2FY27 (evaluating uses of excess cash; no decision stated)"}
   - {item: "Data-centre demand", status: given, value: "no current AI/DC demand pressure; stronger traction expected from Q4 or next year", source: "concall: Plan_GVT&D_Q2FY27 (data center)"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Grid equipment maker on a long order book, so P/E on the 5-year average EPS read with order cover; EV/EBITDA and the LTM vs average EPS gap show how far earnings sit above the cycle."
+  follows: "infra/heavy_electrical note section 4"
+  needs_input: ["order_book_cover: backlog in valuation_inputs (deck p.8), metric not computed by code", "cash-pool lending to LM Wind Power Blades (India) amount not in pack; affects net cash (deck p.4)", "Trench acquisition perimeter and consideration not in pack", "related-party export approvals on hold (deck p.9): confirm order backlog is free of them"]
 valuation_inputs:
   - {fact: "Order backlog Rs 214,432 mn at Sep-26; (d) 214,432 / (2 x H1 FY27 revenue 38,631 = 77,262) = 2.8 years of annualised H1 revenue", balance_sheet_date: "Sep-26", base: "not stated in deck", source: "deck p.8; (d) on deck p.7 figures"}
   - {fact: "Cash and equivalents about Rs 32.5 bn at Sep-26, including cash-pool lending to LM Wind Power Blades (India) Pvt Ltd (amount lent NOT IN PACK)", balance_sheet_date: "Sep-26", base: "not stated in deck", source: "deck p.4 (footnote **); concall: OverallSummary_GVT&D_Q2FY27 (net zero debt)"}
@@ -80,8 +90,4 @@ break_signals:
   - {signal: "Cash balance includes cash-pool lending to a related party (LM Wind Power Blades)", source: "deck p.4 (footnote **)"}
 web_facts: []
 flags:
-  - {type: capex_figure_differs, detail: "Concall Pos: capacity expansion 'roughly INR10 billion'; Plan: 'approximately INR10 billion', 'only about INR10 billion of capex'. Concall OverallSummary: 'roughly INR1,100 crores of capex'; Plan: 'about INR1,100 crores of capex'. Rs 10 bn vs Rs 11 bn, not reconciled in the pack"}
-  - {type: cash_basis_caveat_missing_in_summary, detail: "Deck p.4 footnote **: Rs 32.5 bn cash equivalents 'includes lending to LM Wind Power Blades (India) Private Limited as a part of Cash Pool arrangement'. Concall OverallSummary and Pos describe the same Rs 32.5 bn as cash supporting net zero debt, with no lending caveat. Amount lent not stated in pack"}
-  - {type: gross_margin_reference_unsupported, detail: "Plan: 'management clarified that gross margin is around 45%, not 55% to 57%'. Deck p.7 Q2 gross profit 44.5% (d: 9,025 / 20,270), H1 43.0%. The 55-57% figure is not in any document in the pack"}
-  - {type: backlog_years_basis_unclear, detail: "Concall OverallSummary: backlog 'more than three years of revenue'. (d) Rs 214,432 mn / (2 x H1 FY27 revenue Rs 38,631 mn) = 2.8 years. FY26 full-year revenue is not in the pack, so the stated basis cannot be checked"}
-  - {type: date_mismatch, detail: "Deck p.1: analyst letter dated 30 Oct 2026 and earnings call 'scheduled today, Friday, October 30, 2026'. Pack labels the deck 2026-11 and the concall 2026-11-05"}
+  - {type: capex_figure_differs, detail: "Capacity expansion capex: about Rs 10 bn (concall Pos and Plan) vs about Rs 1,100 cr = Rs 11 bn (concall OverallSummary and Plan); no deck figure"}

@@ -1,0 +1,16 @@
+{
+  "ticker": "AMBUJACEM",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/AMBUJACEM/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=acb4e2c5-851b-4dd7-a1d8-eb2c6e958f78.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23358599/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f917e061-b46b-46c7-9a81-3a538997acdb.pdf",
+    "rec": "https://www.ambujacement.com/-/media/Project/AmbujaLimited/Investor/Investor-Presentations/10047637.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

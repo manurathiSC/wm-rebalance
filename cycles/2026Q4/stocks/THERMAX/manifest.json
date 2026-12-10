@@ -1,0 +1,128 @@
+{
+ "ticker": "THERMAX",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 4,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 11,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/THERMAX/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/THERMAX/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/THERMAX/combined/score_2026-09-07.json",
+   "bytes": 7919,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/THERMAX/combined/score_2026-12-01.json",
+   "bytes": 5943,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/THERMAX/broker/Q2FY27/score_3662025ca8ebddcbc2555c4b_n2.json",
+   "bytes": 2471,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/Clusters_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 7290,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/Exec_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 5058,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/Main_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 668268,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/Neg_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 5769,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/OverallSummary_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.txt",
+   "bytes": 1084,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/Plan_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 5830,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/Pos_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 7554,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/THERMAX/Q1FY27/TTMetaData_THERMAX_Q1FY27_6a7553984e7abff3c6779b00.json",
+   "bytes": 320,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q2FY27/Main_THERMAX_Q2FY27_3662025ca8ebddcbc2555c4b.json",
+   "bytes": 19906,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q2FY27/Main_THERMAX_Q2FY27_5bff59506341ebd7362ecc4f.json",
+   "bytes": 74380,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q2FY27/Metadata_THERMAX_Q2FY27_3662025ca8ebddcbc2555c4b.json",
+   "bytes": 366,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q2FY27/Metadata_THERMAX_Q2FY27_5bff59506341ebd7362ecc4f.json",
+   "bytes": 369,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q1FY27/Main_THERMAX_Q1FY27_21a858589bd3d7536e68f22c.json",
+   "bytes": 19730,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q1FY27/Main_THERMAX_Q1FY27_ed2bc1cdf1106ac0735bc699.json",
+   "bytes": 72858,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q1FY27/Metadata_THERMAX_Q1FY27_21a858589bd3d7536e68f22c.json",
+   "bytes": 366,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/THERMAX/Q1FY27/Metadata_THERMAX_Q1FY27_ed2bc1cdf1106ac0735bc699.json",
+   "bytes": 362,
+   "status": "downloaded"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "ticker": "PREMIERENE",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/PREMIERENE/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4b7f3b44-910d-4211-8a2d-504257b15494.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23392944/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=df495a9a-da28-4967-b2a4-3733b16515be.pdf",
+    "rec": "https://www.premierenergies.com/downloads/1793872278_10048846.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

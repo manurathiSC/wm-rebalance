@@ -1,0 +1,70 @@
+ticker: BHEL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BHEL/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27, standalone (supplementary information to the Q2 results; the deck has no concall)", doc_date: 2026-10-14}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Thermal, transmission, hydro and nuclear are supplied as complete EPC or turnkey packages (fits). Spares and services, defence and the coal-gasification JV are supply or JV work, and the deck does not give revenue by sector, so the revenue split cannot be set. Nearest label chosen; the equipment-upcycle label is the alternative."
+template_fit_source: "deck p.5; deck p.7; deck p.4"
+segments:
+  - {name: "Thermal power", what_it_does: "coal-based utility sets (476 supplied), complete EPC, new-build, renovation and lifecycle services; 214+ GW installed base", share: "not_in_document (revenue by sector not given)", base: "n/a", source: "deck p.5"}
+  - {name: "Nuclear power", what_it_does: "turbine-generator sets up to 700 MW; 15 utility sets supplied", share: "not_in_document", base: "n/a", source: "deck p.5"}
+  - {name: "Nuclear order book (within power)", what_it_does: "outstanding order book about Rs 12,800 cr", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Transmission", what_it_does: "transformers and HVDC; 8,50,000+ MVA supplied; 6 HVDC projects executed; synchronous condenser design for solar integration", share: "not_in_document", base: "n/a", source: "deck p.5; deck p.7"}
+  - {name: "Transmission order book (within transmission)", what_it_does: "outstanding order book about Rs 13,600 cr", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Transportation (rail)", what_it_does: "850+ locomotives, IGBT traction; 80 Vande Bharat sleeper trainsets under execution; Kavach collision-avoidance (maiden order under execution); JV with Titagarh for Vande Bharat maintenance", share: "not_in_document", base: "n/a", source: "deck p.5; deck p.7"}
+  - {name: "Transportation order book (within rail)", what_it_does: "outstanding order book about Rs 16,400 cr; 265 main traction transformers won in Q2", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Defence", what_it_does: "55 Super Rapid Gun Mounts supplied to the Indian Navy; IPMS; turret castings for tanks; compact heat exchangers for LCA; 3 upgraded SRGMs delivered", share: "not_in_document", base: "n/a", source: "deck p.4; deck p.5; deck p.8"}
+  - {name: "Defence order book (within defence)", what_it_does: "outstanding order book about Rs 7,300 cr", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Hydro and solar", what_it_does: "431 hydro utility sets; hydro electro-mechanical packages (Heo and Tato-I packages won in Q2); solar PV and floating solar", share: "not_in_document", base: "n/a", source: "deck p.5; deck p.7"}
+  - {name: "Hydro order book (within hydro and solar)", what_it_does: "outstanding order book about Rs 6,400 cr", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Coal gasification (JV with CIL)", what_it_does: "CIL-BHEL JV for a 2,000 TPD ammonium nitrate plant; BHEL is putting in equity", share: "not_in_document", base: "n/a", source: "deck p.7"}
+  - {name: "Coal gasification order book (within the JV line)", what_it_does: "outstanding order book about Rs 9,000 cr", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Spares and services", what_it_does: "renovation, modernisation, maintenance, upgrades and aftermarket on a 250 GW installed base", share: "not_in_document", base: "n/a", source: "deck p.5"}
+  - {name: "Spares and services order book (within spares)", what_it_does: "outstanding order book about Rs 4,000 cr", share: "not_in_document", base: "order book 30-Sep-26", source: "deck p.7"}
+  - {name: "Industrial and gas-turbine equipment", what_it_does: "STG sets for industrial use (36, 60 and 18 MW synchronised); FR6B gas turbine order; green-ammonia and recycle-gas compressors (Q2 orders)", share: "not_in_document", base: "n/a", source: "deck p.7; deck p.8"}
+  - {name: "Exports", what_it_does: "power plant equipment, GTG packages and transformers; 95 countries with references; 14+ GW delivered abroad; 18+ GW contracted abroad", share: "not_in_document", base: "n/a", source: "deck p.4; deck p.5"}
+  - {name: "Green hydrogen (technology tie-ups)", what_it_does: "tie-ups for alkaline and PEM electrolysers; no revenue shown", share: "not_in_document", base: "n/a", source: "deck p.7"}
+  - {name: "Titagarh JV (rail maintenance)", what_it_does: "JV for Vande Bharat maintenance; no revenue shown", share: "not_in_document", base: "n/a", source: "deck p.7"}
+company_leads_with:
+  - {fact: "Outstanding order book Rs 2,57,571 cr at 30-Sep-26, up Rs 37,930 cr (d) or about 17.3% from Rs 2,19,641 cr at 30-Sep-25. Non-thermal lines listed total about Rs 69,500 cr (d), 27% of the book; transportation Rs 16,400 cr, transmission Rs 13,600 cr, nuclear Rs 12,800 cr", period: "30-Sep-26", base: "standalone", source: "deck p.7"}
+  - {fact: "Orders secured H1 FY27 about Rs 30,000 cr, of which about Rs 4,000 cr in Q2 (d: Q1 about Rs 26,000 cr). Key Q2 orders: Heo and Tato-I hydro packages, 265 main traction transformers, FR6B gas turbine, green-ammonia and recycle-gas compressors", period: "H1 FY27, Q2 FY27", base: "company", source: "deck p.7"}
+  - {fact: "EBITDA H1 FY27 Rs 2,020 cr vs Rs 411 cr in H1 FY26 (+392%, d +Rs 1,609 cr); stated margin 11.6% vs 3.1%. Q2 FY27 EBITDA Rs 1,286 cr, +69% YoY. Driver not stated in the deck", period: "H1 FY27, Q2 FY27", base: "standalone", source: "deck p.9"}
+  - {fact: "PAT H1 FY27 Rs 1,192 cr vs Rs (87) cr in H1 FY26 (d swing +Rs 1,279 cr); PBT Rs 1,591 cr vs Rs (115) cr. Q2 FY27 PAT Rs 810 cr, +120% YoY (Rs 368 cr). The deck gives no note on other income or one-off items", period: "H1 FY27, Q2 FY27", base: "standalone", source: "deck p.9"}
+  - {fact: "Revenue from operations H1 FY27 Rs 16,998 cr, +31% (d +Rs 3,999 cr); Q2 FY27 Rs 9,300 cr, +24%; Q1 FY27 Rs 7,698 cr (d), about +40% on Q1 FY26 Rs 5,487 cr (d). The deck does not split revenue by sector", period: "H1 FY27, Q2 FY27", base: "standalone", source: "deck p.9"}
+  - {fact: "Capacity added H1 FY27 2,260 MW against an FY27 target of 4,790 MW (47%, d). Itemised: Udangudi STPP unit 1 (660 MW), 199 MW synchronised (hydro and industrial STG), 2 x 20 MW Rahughat HEP in Nepal; the listed items total about 899 MW (d), the rest not itemised", period: "H1 FY27", base: "company", source: "deck p.8"}
+  - {fact: "Total customer collections H1 FY27 Rs 24,183 cr, +34% YoY (d +Rs 6,082 cr); trade receivable days 94 vs 120 in Q2 FY26; trade receivables Rs 9,718 cr, +1.3% YoY", period: "H1 FY27, 30-Sep-26", base: "standalone", source: "deck p.9"}
+kpis:
+  - {id: order_book, name_in_document: "Outstanding order book", unit: "Rs cr", disclosed: yes, where: "deck p.7; deck p.10", kind: own, latest: {value: 257571, period: "30-Sep-26", base: "standalone", source: "deck p.7"}}
+  - {id: orders_secured_h1, name_in_document: "Orders secured (H1 FY27, approximate)", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 30000, period: "H1 FY27", base: "standalone", source: "deck p.7"}}
+  - {id: revenue_h1, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 16998, period: "H1 FY27", base: "standalone", source: "deck p.9"}}
+  - {id: revenue_q2, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 9300, period: "Q2 FY27", base: "standalone", source: "deck p.9"}}
+  - {id: ebitda_margin_h1, name_in_document: "EBITDA Margin (%)", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 11.6, period: "H1 FY27", base: "standalone (basis not defined)", source: "deck p.9"}}
+  - {id: pat_h1, name_in_document: "Profit After Tax", unit: "Rs cr", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 1192, period: "H1 FY27", base: "standalone", source: "deck p.9"}}
+  - {id: collections_h1, name_in_document: "Total Customer Collection", unit: "Rs cr", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 24183, period: "H1 FY27", base: "standalone", source: "deck p.9"}}
+  - {id: trade_receivable_days, name_in_document: "Trade Receivables (no. of days)", unit: "days", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 94, period: "Q2 FY27", base: "standalone", source: "deck p.9"}}
+  - {id: capacity_added_h1, name_in_document: "Overall capacity addition", unit: "MW", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 2260, period: "H1 FY27", base: "company", source: "deck p.8"}}
+  - {id: rd_share, name_in_document: "Allocated for R&D", unit: "% of revenue", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 2.4, period: "FY26 (basis not stated)", base: "company", source: "deck p.4"}}
+guidance:
+  - {item: "Capacity addition FY27", status: given, value: "4,790 MW target for FY27 (2,260 MW achieved in H1)", perimeter: "capacity addition achieved (company wording; basis of MW not stated)", source: "deck p.8"}
+  - {item: "Revenue FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no revenue guidance"}
+  - {item: "EBITDA or margin FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no margin guidance; deck says only 'disciplined execution enabling targeted topline and margins' (p.8)"}
+  - {item: "Order inflow FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no target"}
+  - {item: "Coal gasification JV (CIL-BHEL)", status: given, value: "equity infusion for a 2,000 TPD ammonium nitrate plant (no amount given)", perimeter: "JV with CIL", source: "deck p.7"}
+  - {item: "Capex", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no capex figure"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Outstanding order book Rs 2,57,571 cr at 30-Sep-26 (Rs 2,19,641 cr at 30-Sep-25)", base: "standalone", source: "deck p.7"}
+  - {fact: "Standalone H1 FY27: revenue Rs 16,998 cr; gross operating margin Rs 6,065 cr; EBITDA Rs 2,020 cr; PBT Rs 1,591 cr; PAT Rs 1,192 cr. H1 FY26: revenue Rs 12,999 cr; EBITDA Rs 411 cr; PBT Rs (115) cr; PAT Rs (87) cr", base: "standalone", source: "deck p.9"}
+  - {fact: "Standalone Q2 FY27: revenue Rs 9,300 cr; EBITDA Rs 1,286 cr; PBT Rs 1,078 cr; PAT Rs 810 cr. Q1 FY27 (d): revenue Rs 7,698 cr; EBITDA Rs 734 cr; PAT Rs 382 cr", base: "standalone", source: "deck p.9"}
+  - {fact: "Trade receivables Rs 9,718 cr at 30-Sep-26 (Rs 9,592 cr at Sep-25), 94 days", base: "standalone", balance_sheet_date: "30-Sep-26", source: "deck p.9"}
+  - {fact: "Order book by sector (Rs cr, 30-Sep-26): transportation about 16,400; transmission about 13,600; nuclear about 12,800; coal gasification about 9,000; defence about 7,300; hydro about 6,400; spares and services about 4,000; non-thermal total about 69,500 (d)", base: "standalone", source: "deck p.7"}
+  - {fact: "Installed base: 214+ GW of power equipment (BHEL-supplied, India and abroad); 8,50,000+ MVA transmission equipment; 14+ GW delivered abroad; 18+ GW contracted abroad", source: "deck p.4; deck p.5"}
+break_signals:
+  - {signal: "Q2 FY27 orders about Rs 4,000 cr against Q2 revenue of Rs 9,300 cr (43%, d); H1 orders about Rs 30,000 cr, so Q1 carried most of the inflow (d)", source: "deck p.7; deck p.9"}
+  - {signal: "Capacity catch-up needed: 2,260 MW done in H1 against 4,790 MW for FY27, so 2,530 MW (d, 53% of the target) must come in H2", source: "deck p.8"}
+  - {signal: "Profit quality not explained: H1 FY27 PBT Rs 1,591 cr against EBITDA Rs 2,020 cr; the deck gives no note on other income, exceptional items or tax; H1 FY26 was a loss", source: "deck p.9"}
+  - {signal: "Non-thermal share about 27% of the order book (d), so a large part of the book is thermal and other, which the deck does not split", source: "deck p.7"}
+web_facts: []
+flags: []

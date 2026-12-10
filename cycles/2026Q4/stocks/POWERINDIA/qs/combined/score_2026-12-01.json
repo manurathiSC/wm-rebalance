@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "POWERINDIA",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / electrical equipment — power T&D and grid automation",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 9,
+  "brs": 7,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 7.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record Q2FY27 order intake of Rs 4,120.8 crores; H1FY27 orders Rs 9,217.3 crores, with ex-HVDC order growth of 85.9% YoY in Q2 and 53.1% in H1",
+      "Order backlog at Rs 33,335.4 crores, providing multi‑quarter revenue visibility",
+      "Revenue up 63.5% YoY to Rs 2,996.5 crores with operational EBITDA margin sustained at 16.5%, evidencing strong backlog conversion",
+      "Concrete wins cited: four TBCB orders, STATCOM order, multiple grid automation orders from leading utilities; service orders up 77.1% YoY; export orders up 41% YoY",
+      "HVDC pipeline strengthened: management expects 4–5 HVDC projects over 12–24 months, one already approved; 800 kV VSC tech approved and execution‑ready",
+      "Capacity build-out underway across transformers, high‑voltage products, and grid automation; new large power transformer facility started, targeted for 2028",
+      "Execution credentials reinforced by delivery of India’s first grid‑forming STATCOM projects and a major grid automation program for the largest power utility"
+    ],
+    "rss": [
+      "Reported PBT/PAT diluted by Rs 88.1 crore notional forex loss and Rs 56.1 crore exchange/commodity loss in Q2, indicating exposure to currency/commodity volatility",
+      "Net cash from operating activities fell to Rs 91 crores in H1FY27 vs Rs 874 crores prior period due to HVDC contract assets not yet invoiced; management expects reversal as billing progresses",
+      "Management cites immediate hedging upon contract signing and expects FX impacts to normalize as contracts execute, suggesting an articulated mitigation plan",
+      "Operational EBITDA margin held at 16.5% despite supply‑chain and raw‑material pressures, implying underlying operating resilience",
+      "No legal, regulatory, governance, or covenant issues acknowledged on the call",
+      "Limited visibility flagged in U.S. data center backlog (no current orders), indicating some near‑term execution/monetization uncertainty in that sub‑segment"
+    ],
+    "bos": [
+      "Cross-broker Buy stance with explicit upside: ICICI Securities TP INR 40,000 (+40%), Motilal Oswal TP INR 35,800 (+25%), Nuvama TP INR 35,750; two brokers upgraded to Buy post-results",
+      "Named, time-bound catalyst corroborated across brokers: 4–5 HVDC project awards expected over the next 12–24 months, with revenue recognition already started on Bhadla–Fatehpur (~10%) and Khavda–Nagpur (~4–5%)",
+      "Backlog-driven visibility: order inflows surged to INR 41–41.2bn (+86% YoY) and backlog stands at ~INR 333–333.4bn (~3.3–4.0x FY26 sales), anchoring multi‑year execution",
+      "Capacity-led share gains: INR 40bn capex into HVDC/large power transformers with a new facility targeted by 2028 and localisation (type‑tested 1,150 kV transformer) to capture upcoming projects",
+      "Mix improvements as upside levers: exports and services scaling (exports +41% YoY; services +77% YoY in Q2FY27) with 300–400bp export margin premium; Nuvama cites ~45% EPS CAGR FY26–29E and margin recovery into FY28–29"
+    ],
+    "brs": [
+      "Most material risk flagged: execution and working‑capital strain on large HVDC projects; brokers warn delays/cost overruns could weaken earnings/cash flows and compress margins (MO notes gross margin contracted 420bp YoY to 38.3%)",
+      "Cash‑flow pressure quantified: operating cash flow fell to INR 0.9bn in H1FY27 from INR 8.7bn in H1FY26 as billing lagged execution, indicating elevated contract assets and WC absorption (Nuvama)",
+      "Forex/commodity exposure: notional forex/commodity losses in Q2FY27 and hedging/MTM risks on open contracts could impact reported profitability (ICICI, Nuvama)",
+      "Macro/approval dependency: reliance on sustained transmission capex and NCT approvals; deferment or slowdown would curb TAM/order flow and delay backlog monetisation (Nuvama)",
+      "Despite these risks, broker sentiment is aligned on Buy with high‑multiple valuations and explicit upside targets, indicating risks seen as real but manageable rather than thesis‑breaking"
+    ],
+    "nps": [
+      "Q2 FY27 print (2026-11-13): revenue Rs 2,996.5 crore (+63.5% YoY), net profit Rs 318.5 crore (+21% YoY), order inflow Rs 4,120.8 crore (+85.9% YoY) and a record order backlog of Rs 33,335.4 crore, with shares up 8–9% on the day",
+      "Brokerage endorsements: Jefferies and Nomura reiterated Buy with target prices of Rs 45,790 and Rs 40,030; Jefferies projects a 54% EPS CAGR over FY26–FY29",
+      "Macquarie ‘Outperform’ with Rs 38,500 TP; notes first battery energy storage order and ‘Grid-to-Rack’ offerings expanding addressable data center capex share",
+      "Strategic partnership with Ansaldo Energia to provide integrated power solutions, signaling expansion of market offerings",
+      "IDC MarketScape 2026 recognition as a Leader in ADMS for the Network Manager platform, reinforcing technology leadership in grid management"
+    ],
+    "nns": [
+      "Only negative item in the window is a 2026-09-08 report of a 2.3% share price decline, a minor, non-recurring market move with no cited operational or regulatory issue",
+      "No reports across the window of enforcement actions (CBI/SEBI/ED/IT), fraud/accounting irregularities, or defaults/bankruptcy — auto-cap triggers not present",
+      "No press coverage of company-specific disputes, executive exits, or missed milestones; negative tone is limited to routine price action rather than fundamentals"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 13,
+      "broker": 18,
+      "news": 0
+    },
+    "max_age_days": 18,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERINDIA/concall/Q2FY27/score_6afe6f94513529a3b5063745.json",
+      "anchor_date": "2026-11-18T14:08:16.000Z",
+      "age_days": 13,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6afe6f94513529a3b5063745",
+        "run_name": "POWERINDIA_Q2FY27_6afe6f94513529a3b5063745"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERINDIA/broker/Q2FY27/score_a4cfdcb28e548a6b44848938_n3.json",
+      "anchor_date": "2026-11-13",
+      "age_days": 18,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "a4cfdcb28e548a6b44848938",
+          "2b2841b42c1e87ca7a8ff227",
+          "70ca1fcd68b266b4100b908f"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERINDIA/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

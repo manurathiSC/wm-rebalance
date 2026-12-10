@@ -1,0 +1,15 @@
+{
+  "ticker": "TATACOMM",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/TATACOMM/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "ai_summary": "https://www.screener.in/concalls/summary/23336031/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dd86f09-7fce-448a-aae1-b1688e1fdca2.pdf",
+    "rec": "https://www.tatacommunications.com/hubfs/Quarterly%20report/q2-fy-2027-earnings-call-recording.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

@@ -1,0 +1,138 @@
+{
+ "ticker": "IRB",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 10,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/IRB/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/IRB/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/IRB/combined/score_2026-09-07.json",
+   "bytes": 6968,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/IRB/combined/score_2026-12-01.json",
+   "bytes": 6098,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/IRB/concall/Q2FY27/score_6af75279513529a3b579cfea.json",
+   "bytes": 2753,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/Clusters_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 6086,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/Exec_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 3964,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/Main_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 174018,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/Neg_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 920,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/OverallSummary_IRB_Q2FY27_6af75279513529a3b579cfea.txt",
+   "bytes": 1238,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/Plan_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 3158,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/Pos_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 4695,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q2FY27/TTMetaData_IRB_Q2FY27_6af75279513529a3b579cfea.json",
+   "bytes": 290,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/Clusters_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 6374,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/Exec_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 4123,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/Main_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 181181,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/Neg_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 1766,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/OverallSummary_IRB_Q1FY27_6a7553944e7abff3c67721ae.txt",
+   "bytes": 1199,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/Plan_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 3309,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/Pos_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 3697,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/IRB/Q1FY27/TTMetaData_IRB_Q1FY27_6a7553944e7abff3c67721ae.json",
+   "bytes": 290,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/IRB/Q1FY27/Main_IRB_Q1FY27_403e93660361c7f4492fa0d2.json",
+   "bytes": 72215,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/IRB/Q1FY27/Metadata_IRB_Q1FY27_403e93660361c7f4492fa0d2.json",
+   "bytes": 365,
+   "status": "downloaded"
+  }
+ ]
+}

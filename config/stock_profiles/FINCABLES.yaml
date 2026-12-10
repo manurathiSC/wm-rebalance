@@ -1,0 +1,69 @@
+ticker: FINCABLES
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/FINCABLES/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30 Sep 2026); FY21-FY26 annuals", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/OverallSummary_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Pos_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Neg_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/FINCABLES/concall/Q2FY27/Plan_FINCABLES_Q2FY27_6afe6f92513529a3b5061688.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Electrical cables (86% of Q2 revenue) and communication cables (10%) are converter lines on copper and fibre input spreads. The fibre-preform chain is a value-chain step rather than a spread. The associate and JV share of profit (Rs 35 cr in Q2, about 13% of consolidated PAT, d) does not fit a converter."
+template_fit_source: "deck p.6, p.7, p.11"
+segments:
+  - {name: "Electrical cables", what_it_does: "wires and cables for construction, automobiles, agriculture, industrial and solar uses; largest line", share: "86.4% of Q2 FY27 revenue (d 1,960 / 2,269); 87% of H1 FY27", base: "segment revenue (sums to standalone revenue)", source: "deck p.6, p.5"}
+  - {name: "Solar cables (within electrical cables)", what_it_does: "capacity doubling from about 5,000 to 10,000 km a month from April 2027; equipment on order", share: "not_in_document", base: "n/a", source: "concall: Plan_FINCABLES_Q2FY27_... item 11"}
+  - {name: "Communication cables", what_it_does: "optical fibre, telecom and LAN cables, co-axial and jelly-filled cables; exports to Malaysia, Europe and the US", share: "10.1% of Q2 FY27 revenue (d 230 / 2,269); 9% of H1 FY27", base: "segment revenue (sums to standalone revenue)", source: "deck p.7, p.5; concall: OverallSummary_FINCABLES_Q2FY27_..."}
+  - {name: "Optical fibre (within communication cables)", what_it_does: "fibre draw capacity fully used; expansion to about 8 mn km a year, with about 4 mn km installed and under testing", share: "not_in_document", base: "n/a", source: "concall: Plan_FINCABLES_Q2FY27_... items 3, 9 and 17"}
+  - {name: "Preform (within communication cables, new backward integration)", what_it_does: "new preform plant still stabilising at about half effective utilisation; target 4 mn km preform equivalent", share: "not_in_document", base: "n/a", source: "concall: Neg_FINCABLES_Q2FY27_... item 2; Plan_FINCABLES_Q2FY27_... items 4 and 18"}
+  - {name: "Cabling capacity (within communication cables)", what_it_does: "target 12-15 mn km of cabling capacity, within seven to eight months", share: "not_in_document", base: "n/a", source: "concall: Plan_FINCABLES_Q2FY27_... items 9 and 10"}
+  - {name: "Copper rods (captive, Ponda Goa)", what_it_does: "copper rod plant; shown at 0% of revenue in the mix chart", share: "0% (rounded) of Q2 FY27 and H1 FY27 revenue", base: "segment revenue", source: "deck p.5, p.16"}
+  - {name: "Others (trading of electrical and other goods)", what_it_does: "trading of electrical and other goods", share: "3.2% of Q2 FY27 revenue (d 73 / 2,269)", base: "segment revenue; EBIT Rs 1.54 cr in Q2", source: "deck p.8"}
+  - {name: "Associate and joint venture (name and stake not in pack)", what_it_does: "share of profit of an associate and JV; the pack does not name the entities", share: "about 13% of consolidated Q2 PAT (d 35 / 273)", base: "consolidated", source: "deck p.11"}
+  - {name: "Power cables up to 500 kV through a JV (stated aim)", what_it_does: "listed as an aim in the corporate overview; no stake, revenue or timing in the pack", share: "not_in_document", base: "n/a", source: "deck p.15"}
+company_leads_with:
+  - {fact: "Communication cables: Q2 EBIT Rs 68.87 cr vs Rs 1.21 cr a year earlier; H1 EBIT Rs 121.39 cr vs Rs 2.51 cr; Q2 revenue Rs 230 cr (+116% YoY, +31% QoQ). Driver: fibre prices up sharply over the last 6-8 months plus volume", period: "Q2 FY27 and H1 FY27", base: "segment (sums to standalone)", source: "deck p.7; concall: Pos_FINCABLES_Q2FY27_... item 3; Neg_FINCABLES_Q2FY27_... item 4"}
+  - {fact: "Working capital: inventories Rs 1,483.21 cr at H1 FY27 vs Rs 1,023.17 cr at FY26 (+Rs 460 cr, d), a deliberate build to secure supply; H1 operating cash flow -Rs 106.05 cr (FY26 +Rs 49.08 cr); management expects reversal in H2", period: "H1 FY27", base: "standalone and consolidated balance sheet lines are identical", source: "deck p.20, p.21, p.22; concall: Plan_FINCABLES_Q2FY27_... item 1"}
+  - {fact: "Electrical cables: Q2 revenue Rs 1,960 cr, +65% YoY (Rs 1,188 cr), +11% QoQ; EBIT Rs 217 cr, +68% YoY; H1 revenue Rs 3,728 cr, +56%", period: "Q2 FY27 and H1 FY27", base: "segment (sums to standalone)", source: "deck p.6"}
+  - {fact: "Standalone H1 revenue Rs 4,282 cr, +55% (Rs 2,771 cr); H1 EBITDA Rs 557 cr, +103% (Rs 274 cr); H1 EBITDA margin 13.0%", period: "H1 FY27", base: "standalone (EBITDA excludes other income)", source: "deck p.4, p.10"}
+  - {fact: "Fibre and cable expansion: fibre about 8 mn km a year, preform equivalent 4 mn km, cabling 12-15 mn km, most funding spent. At Rs 1,200 per km the fibre would be about Rs 960 cr a year of revenue (d 8 mn km x Rs 1,200)", period: "FY27 to FY28", base: "company (capacity plan)", source: "concall: Plan_FINCABLES_Q2FY27_... items 6, 9 and 10; OverallSummary_FINCABLES_Q2FY27_..."}
+  - {fact: "Preform plant at about half utilisation and fibre draw fully utilised; expanded fibre capacity expected to contribute from the end of the quarter or early next quarter", period: "Q2 FY27 and outlook", base: "company", source: "concall: Neg_FINCABLES_Q2FY27_... item 2; Plan_FINCABLES_Q2FY27_... item 3"}
+  - {fact: "Competition: a new large competitor has entered; recent BharatNet tenders had more EPC bidders at aggressively low prices; management warns of a price war", period: "Q2 FY27 outlook", base: "industry", source: "concall: Neg_FINCABLES_Q2FY27_... item 3"}
+kpis:
+  - {id: electrical_revenue, name_in_document: "Electrical Cables revenue", unit: "Rs cr", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 1960, period: "Q2 FY27", base: "segment (sums to standalone)", source: "deck p.6"}}
+  - {id: communication_revenue, name_in_document: "Communication Cables revenue", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 230, period: "Q2 FY27", base: "segment", source: "deck p.7"}}
+  - {id: communication_ebit, name_in_document: "Communication Cables EBIT", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 68.87, period: "Q2 FY27", base: "segment", source: "deck p.7 (d 68.87 / 230 = 29.9% margin)"}}
+  - {id: standalone_ebitda_margin, name_in_document: "EBITDA margins (%)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 13.6, period: "Q2 FY27", base: standalone, source: "deck p.10"}}
+  - {id: standalone_ebit_margin, name_in_document: "EBIT margins (%)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 16.5, period: "Q2 FY27", base: standalone, source: "deck p.10 (d 375 / 2,269)"}}
+  - {id: consolidated_pat, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.11, p.19", kind: own, latest: {value: 273, period: "Q2 FY27", base: consolidated, source: "deck p.11"}}
+  - {id: operating_cash_flow, name_in_document: "Net cash flow from operating activities", unit: "Rs cr", disclosed: yes, where: "deck p.22", kind: own, latest: {value: -106.05, period: "H1 FY27", base: "not labelled on the page", source: "deck p.22"}}
+guidance:
+  - {item: "Communication cable margin", status: given, value: "EBIT margins near 30% in Q2 are expected to normalise to the mid-teens over the longer term; timing could be tomorrow, in three months or in six months", perimeter: "communication cables", source: "concall: Plan_FINCABLES_Q2FY27_... items 16 and 21; Neg_FINCABLES_Q2FY27_... item 4"}
+  - {item: "Broader segment margin", status: given, value: "roughly mid-teens, described as conservative", perimeter: "perimeter not stated (concall says broader segment)", source: "concall: Plan_FINCABLES_Q2FY27_... item 24"}
+  - {item: "Long-term margin range", status: given, value: "11% to 11.5% sustainable long-term range (management)", perimeter: "perimeter not stated; metric (EBIT or EBITDA) not stated", source: "concall: Pos_FINCABLES_Q2FY27_... item 9"}
+  - {item: "Fibre capacity", status: given, value: "8 mn km a year: 'by year-end' (item 17) and 'completion in seven to eight months' (item 10)", perimeter: "company, fibre; consolidation basis not stated", source: "concall: Plan_FINCABLES_Q2FY27_... items 10 and 17; OverallSummary_FINCABLES_Q2FY27_..."}
+  - {item: "Preform stabilisation", status: given, value: "most stabilisation work done by year-end or shortly after", perimeter: "company, preform plant", source: "concall: Plan_FINCABLES_Q2FY27_... item 4"}
+  - {item: "Solar cable capacity", status: given, value: "about 10,000 km a month from April 2027 (from about 5,000)", perimeter: "solar cable line", source: "concall: Plan_FINCABLES_Q2FY27_... item 11"}
+  - {item: "Working capital", status: given, value: "pressure expected to normalise in the second half (qualitative)", perimeter: "company", source: "concall: OverallSummary_FINCABLES_Q2FY27_...; Plan_FINCABLES_Q2FY27_... item 1"}
+  - {item: "FY27 EBITDA or PAT", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole); both concall summaries (no FY27 number)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Equity share capital Rs 30.59 cr at Rs 2 face value, about 15.30 cr shares (d 30.59 / 2); consolidated EPS Rs 34.13 on H1 PAT Rs 522 cr gives about 15.29 cr (d 522 / 34.13)", share_count: "no fundraise in the pack", source: "deck p.19 (standalone equity), p.18 (EPS), p.21 (consolidated)"}
+  - {fact: "Borrowings Rs 0.86 cr (non-current 0.79 + current 0.07, d); lease liabilities Rs 26.62 cr (20.06 + 6.56, d); cash Rs 93.15 cr; other bank balances Rs 9.84 cr; current investments Rs 1,814.65 cr; liquid cash and investments Rs 1,917.64 cr (d 93.15 + 9.84 + 1,814.65)", balance_sheet_date: "30 Sep 2026", base: "consolidated", source: "deck p.21; the same current-asset lines appear on p.20 (standalone)"}
+  - {fact: "Other financial assets Rs 308.20 cr at H1 FY27 (composition not stated in the pack; not counted as liquid above)", balance_sheet_date: "30 Sep 2026", base: "consolidated", source: "deck p.21"}
+  - {fact: "Net worth Rs 6,483.98 cr consolidated (standalone Rs 5,482.76 cr)", balance_sheet_date: "30 Sep 2026", base: "consolidated and standalone", source: "deck p.21, p.20; deck p.23 chart shows 6,484"}
+  - {fact: "Associate and JV share of profit: Rs 35 cr in Q2 FY27, Rs 41 cr in Q1 FY27, Rs 76 cr in H1 FY27; not named in the pack and the JV investment balance is not read reliably from the text extraction, so it is not used", base: "consolidated", source: "deck p.11"}
+  - {fact: "PAT base: standalone Q2 FY27 PAT Rs 286 cr (headline on p.4) vs consolidated Rs 273 cr. Q2 standalone other income Rs 89 cr vs consolidated Rs 33 cr (d -56); the pack does not explain the gap", base: "standalone and consolidated", source: "deck p.4, p.10, p.11"}
+  - {fact: "FY26 PAT: standalone Rs 623 cr; consolidated Rs 714 cr; FY26 revenue Rs 6,321 cr (same on both bases)", base: "standalone and consolidated", source: "deck p.18, p.19"}
+  - {fact: "Management is holding cash for possible non-wire acquisitions; it says inorganic growth is not being considered in the wire business", base: "company", source: "concall: Plan_FINCABLES_Q2FY27_... items 14 and 15"}
+break_signals:
+  - {signal: "H1 FY27 operating cash flow -Rs 106.05 cr vs FY26 +Rs 49.08 cr", source: "deck p.22"}
+  - {signal: "Inventories +Rs 460 cr in H1 (d 1,483.21 - 1,023.17); trade receivables Rs 450.65 cr vs Rs 370.08 cr at FY26 (+22%, d)", source: "deck p.20; concall: Plan_FINCABLES_Q2FY27_... item 1"}
+  - {signal: "Standalone EBIT margin fell to 16.5% in Q2 FY27 from 17.4% a year earlier (d), while EBITDA margin rose; other income Rs 89 cr vs Rs 110 cr and depreciation Rs 23 cr vs Rs 14 cr", source: "deck p.10"}
+  - {signal: "Communication EBIT margin about 30% (d 68.87 / 230 = 29.9%) is expected to fall to the mid-teens; management says the high level is temporary", source: "concall: Neg_FINCABLES_Q2FY27_... item 4; Plan_FINCABLES_Q2FY27_... item 16"}
+  - {signal: "Competitive pressure: a new large competitor and aggressive BharatNet bids; a 10% copper move could trigger a market-wide price correction and inventory losses", source: "concall: Neg_FINCABLES_Q2FY27_... items 3 and 5"}
+  - {signal: "Data-centre fibre demand has not yet emerged in India; hyperscaler pricing is unclear", source: "concall: Plan_FINCABLES_Q2FY27_... item 2; OverallSummary_FINCABLES_Q2FY27_..."}
+  - {signal: "Associate and JV profit is about 13% of consolidated Q2 PAT (d 35 / 273) and is not named in the pack", source: "deck p.11"}
+web_facts: []
+flags: []

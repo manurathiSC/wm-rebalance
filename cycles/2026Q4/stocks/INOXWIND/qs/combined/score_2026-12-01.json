@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "INOXWIND",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / renewables (wind OEM and O&M)",
+  "mgs": 2,
+  "rss": 6,
+  "bos": 7,
+  "brs": 7,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 5.7,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 2
+  },
+  "qs": 3.9,
+  "na_dimensions": [],
+  "caps_applied": [
+    "Composite ceiling: worst dimension MGS=2 capped QS at 3.9 (uncapped would be 5.7)"
+  ],
+  "rationales": {
+    "mgs": [
+      "FY27 guidance withdrawn and management acknowledged previously communicated FY27 revenue and EBITDA ambitions will not be met — explicit deterioration versus prior targets",
+      "Order book disclosed at ~3.8–4.0 GW with 24+ months of execution visibility; near-term tender pipeline around 5 GW",
+      "H1 FY27 order inflows at ~1.85 GW and Q2 orders ~350 MW; Q2 revenue up 58% QoQ to INR1,378 crores",
+      "Wind World India ~4.5 GW O&M portfolio transfer completed; expected to lift margins once consolidated from Q3 FY27",
+      "Shift toward equipment-supply model with 61% of third-party order book now equipment supply; medium-term target ~75% to improve cash generation",
+      "FY28 revenue target reiterated at ~INR7,500 crores with a long-term EBITDA margin goal near 20% (forward plan, not yet delivered)"
+    ],
+    "rss": [
+      "FY27 guidance withdrawn and near-term orders/revenue intentionally forgone due to strategic mix shift — non-trivial execution and earnings risk",
+      "Quarterly margins faced temporary pressure from commodity/raw material inflation tied to the West Asia war; mitigation via repricing of incremental contracts and expectation of easing costs articulated but not yet proven",
+      "Timing gap from non-recognition of Wind World income created short-term earnings volatility; management expects consolidation from Q3 FY27 to normalize reported profitability",
+      "Deliberate de-emphasis of broader solar due to weak economics reduces near-term addressable revenue and adds transition risk",
+      "Structural OEM-dependence in wind operations acknowledged as a sector risk; potential disruption if supplier support weakens",
+      "Mitigants outlined: virtually debt-free balance sheet and focus on faster collections; 3.8–4.0 GW order book with ~24 months visibility; O&M portfolio additions and multi-brand opportunities expected to bolster margins and cash flows"
+    ],
+    "bos": [
+      "ICICI Securities reiterates Buy with TP INR 85 vs CMP INR 64 (+33% upside) despite cutting TP from INR 120, framing upside as execution-led margin recovery from the pivot to equipment supply and higher-margin O&M",
+      "Specific, named catalysts with timing/scale: 1,500MW order from Inox Clean (multi-year execution over 3–4 years), c.~5GW tender pipeline to be bid over the next 4–5 months, and 350MW inflow in the quarter supporting near-term execution",
+      "JM Financial highlights tangible triggers: conversion of 5.8GW awarded RE tenders in Q2FY27 into 2.3–2.4GW turbine orders, consolidation of Wind World O&M revenue (~INR 6bn FY26) from Q3FY27, and commercial ramp of 4X MW turbines",
+      "Cross-broker corroboration on order book visibility (~3.8GW) and O&M portfolio expansion underpinning an execution-led thesis rather than generic sector optimism",
+      "Both brokers’ valuation frameworks (25x FY28E EPS at I-Sec; 11x Sep'28 EBITDA at JM) indicate upside is real but contingent on delivering FY28 margin/EBITDA ramps, tempering peak conviction"
+    ],
+    "brs": [
+      "Margin compression is already evident: Q2FY27 EBITDA margin at ~15% driven by commodity/raw-material inflation and higher project-related costs (both brokers)",
+      "Execution and integration risks flagged on consolidating the Wind World/O&M assets; dependence on timely tender conversions to secure the medium-term pipeline",
+      "Working-capital and receivables volatility explicitly cited; I-Sec notes negative FCF FY26A (INR -3,580mn) and borrowings (INR 15,576mn), making liquidity and collections key risks",
+      "Guidance execution risk highlighted: JM says prior FY27 guidance is now unlikely; FY28 targets (INR 75bn revenue, 20% EBITDA margin) are ambitious and may not materialise",
+      "Order book quality/visibility risk mentioned (weak/non-encouraging near term) but broker sentiment remains aligned (Buy/Add; no governance/regulatory flags), indicating risks are operational and manageable rather than severe"
+    ],
+    "nps": [
+      "Repeat turnkey order win from Indian Oil Corporation for 100 MW, valued at ~Rs 7.55 billion — a concrete, company-specific contract (margin +0.9 item, 2026-09-03)",
+      "Prototype installed for next‑gen 4X wind turbine platform with targeted commercial launch by FY27-end — tangible product development milestone supporting future growth (margin +0.9, 2026-11-17)",
+      "Active order book cited at 3.8 GW as of Oct-2026 with 350 MW secured in Q2 FY27 and ~5 GW pipeline — reinforces demand visibility (margin +0.7, 2026-11-17)",
+      "Inox Green (group subsidiary) completed acquisition of Wind World India's O&M business adding ~4.5 GW, expanding O&M portfolio to ~12.5–13.3 GW — supportive to group’s wind ecosystem (margin +0.8, 2026-10-07)"
+    ],
+    "nns": [
+      "Q2 FY27 earnings weakness: consolidated net profit down ~42% YoY to ~Rs 69 crore with EBITDA margin contracting to ~15.1%, below expectations (margin −0.9/−0.5 items, 2026-11-16/17)",
+      "Market reaction: stock fell ~9–10% intraday on results and is down ~60–61% over the past year (margin −0.95, 2026-11-16)",
+      "Brokerage response: Motilal Oswal, ICICI Securities, and JM Financial cut EBITDA estimates and reduced target prices; FY27 guidance viewed as unlikely/withdrawn amid realignment (margin ≤ −0.3, 2026-11-16/17)",
+      "Executive change: CEO Sanjeev Agarwal stepped down, adding to operational uncertainty (margin −0.3, 2026-11-13)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 13,
+      "broker": 15,
+      "news": 0
+    },
+    "max_age_days": 15,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INOXWIND/concall/Q2FY27/score_6afe6f94513529a3b5063834.json",
+      "anchor_date": "2026-11-18T18:45:23.000Z",
+      "age_days": 13,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6afe6f94513529a3b5063834",
+        "run_name": "INOXWIND_Q2FY27_6afe6f94513529a3b5063834"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INOXWIND/broker/Q2FY27/score_96108c5c4ffa308ede738bd8_n2.json",
+      "anchor_date": "2026-11-16",
+      "age_days": 15,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "96108c5c4ffa308ede738bd8",
+          "415508ecc5be0b1630c8deb9"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INOXWIND/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

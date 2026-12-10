@@ -1,5 +1,7 @@
 ticker: NCC
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/NCC/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30-Sep-2026); standalone and consolidated", doc_date: 2026-11-05}
@@ -16,7 +18,7 @@ segments:
   - {name: "Pachhwara Coal Mining (51%, material subsidiary)", what_it_does: "mine developer and operator (MDO) for WBPDCL, Pachhwara North, Jharkhand; rated 15 MTPA; 30-year life; project cost Rs 50,000 cr (current price)", share: "14% of Q2 FY27 consolidated revenue from operations (d) 843 / 6,015", base: "consolidated, Q2 FY27", source: "deck p.5, p.13, p.27"}
   - {name: "Smart metering (NCC Quantum Technologies, 100%; two MSEDCL SPVs in Maharashtra; Bihar NBPDCL contract executed directly by NCC Limited and reported in construction)", what_it_does: "DBFOOT annuity model under RDSS/AMISP; capex funded by mobilisation advance, equity and project debt; per-meter payments over concession", share: "4.2% of Q2 FY27 consolidated revenue from operations (d) 253 / 6,015 (Maharashtra SPVs only); 6% of FY26 group revenue", base: "consolidated, Q2 FY27 and FY26", source: "deck p.5, p.13, p.29, p.30"}
   - {name: "Tunnels (GMLR tunnel JV, 51%)", what_it_does: "tunnelling in Mumbai; TBM operations started in Q2 FY27", share: "4.2% of Q2 FY27 consolidated revenue from operations (d) 250 / 6,015", base: "consolidated, Q2 FY27", source: "deck p.5, p.13, p.33"}
-  - {name: "Real estate (NCC Urban Infrastructure, 80%)", what_it_does: "residential development in Bengaluru, Hyderabad, Chennai, Ranchi, Mumbai; NCC Urban Retreat, Hennur Road", share: "0.7% of Q2 FY27 consolidated revenue from operations (d) 44 / 6,015 (deck p.13); Rs 49 cr on p.28 (see flags)", base: "consolidated, Q2 FY27", source: "deck p.5, p.13, p.28"}
+  - {name: "Real estate (NCC Urban Infrastructure, 80%)", what_it_does: "residential development in Bengaluru, Hyderabad, Chennai, Ranchi, Mumbai; NCC Urban Retreat, Hennur Road", share: "0.7% of Q2 FY27 consolidated revenue from operations (d) 44 / 6,015 (deck p.13)", base: "consolidated, Q2 FY27", source: "deck p.5, p.13, p.28"}
   - {name: "Hyderabad investment property (under construction, Rs 107 cr)", what_it_does: "linked to a Hyderabad project stopped midway after developer problems; RERA hold or cancellation; before NCLT", share: "not_in_this_document", base: "n/a", source: "concall: Neg_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json (Stalled Hyderabad project)"}
   - {name: "Vizag land sale (asset sold)", what_it_does: "Rs 270 cr receivable from the land sale; full recovery expected by end of Q4 FY27", share: "not_in_this_document", base: "n/a", source: "concall: Pos_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json; Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
   - {name: "Jal Jeevan Mission (JJM) and BharatNet, AP Capital City work (within construction)", what_it_does: "government water and fibre projects; JJM backlog excluding O&M Rs 5,412 cr; current JJM projects about Rs 2,128 cr; legacy portfolio about Rs 3,200 cr to be substantially completed by Mar-27; H1 JJM receipts about Rs 1,720 cr", share: "not_in_this_document", base: "n/a", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json; Pos_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
@@ -37,7 +39,7 @@ kpis:
   - {id: ebitda_margin_consol, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 8.79, period: "Q2 FY27", base: "as printed; 528 / 6,015 = 8.78 (d)", source: "deck p.12"}}
   - {id: pat_consol, name_in_document: "PAT (attributable to shareholders)", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.12, p.17", kind: own, latest: {value: 184, period: "Q2 FY27", base: consolidated, source: "deck p.12"}}
   - {id: pat_standalone, name_in_document: "PAT (standalone)", unit: "Rs cr", disclosed: yes, where: "deck p.9, p.11", kind: own, latest: {value: 163, period: "Q2 FY27", base: standalone, source: "deck p.11"}}
-  - {id: eps, name_in_document: "Earnings per share", unit: "Rs", disclosed: yes, where: "deck p.9 (standalone), p.10 (consolidated)", kind: own, latest: {value: 2.60, period: "Q2 FY27", base: "standalone per p.9; consolidated 2.93 on p.10 (see flags)", source: "deck p.9, p.10"}}
+  - {id: eps, name_in_document: "Earnings per share", unit: "Rs", disclosed: yes, where: "deck p.9 (standalone), p.10 (consolidated)", kind: own, latest: {value: 2.60, period: "Q2 FY27", base: "standalone per p.9; consolidated 2.93 on p.10", source: "deck p.9, p.10"}}
   - {id: order_book, name_in_document: "Order book", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.10, p.17", kind: own, latest: {value: 80167, period: "30-Sep-26", base: consolidated, source: "deck p.10"}}
   - {id: order_inflow_q2, name_in_document: "Order inflow", unit: "Rs cr", disclosed: yes, where: "deck p.14, p.15, p.32", kind: own, latest: {value: 4838, period: "Q2 FY27", base: "n/a (Q2 same on both p.14 and p.15)", source: "deck p.15"}}
   - {id: order_inflow_h1, name_in_document: "Order inflow H1", unit: "Rs cr", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 8727, period: "H1 FY27", base: "n/a", source: "deck p.32"}}
@@ -62,7 +64,7 @@ guidance:
   - {item: "FY27 order inflow", status: given, value: "Rs 22,000-25,000 cr (retained)", source: "deck p.32; concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
   - {item: "FY27 revenue growth", status: given, value: "8-10% (retained); management hopes to exceed", source: "deck p.32; concall: Pos_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
   - {item: "FY27 EBITDA margin", status: given, value: "8.5-9% (retained)", source: "deck p.32; concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
-  - {item: "FY27 cash capex", status: given, value: "Rs 500 cr reaffirmed; H2 about Rs 250 cr after Rs 253 cr in H1 (concall); deck says H1 Rs 388 cr (see flags)", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json; deck p.33"}
+  - {item: "FY27 cash capex", status: given, value: "Rs 500 cr reaffirmed (concall); H1 capex Rs 388 cr (deck p.33); H2 about Rs 250 cr (concall) (see flags)", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json; deck p.33"}
   - {item: "FY28 capex", status: given, value: "about Rs 500 cr broadly stable; to be revisited later; Jharkhand mining and Amrapali may need more", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
   - {item: "Working capital and debt", status: given, value: "expected to improve and potentially return to Mar-26 level by end FY27", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
   - {item: "Finance cost", status: given, value: "about Rs 166 cr per quarter, about 9.21% of sales", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json; Neg_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
@@ -73,7 +75,17 @@ guidance:
   - {item: "Hyderabad project resolution", status: given, value: "resolved over time; timing uncertain (NCLT)", source: "concall: Plan_NCC_Q2FY27_6af686a3513529a3b5f85ebb.json"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
   - {item: "Smart-metering installation target", status: not_in_this_document, value: null, source: "deck (whole); concall files read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [order_book_cover, pe_on_5y_avg_eps]
+  cross_check: [ev_ebitda_ttm, working_capital_days]
+  not_used: ["pb (asset-light contractor; default)", "pe_ltm without checking cash conversion (large unbilled revenue and retention money)"]
+  reason: "NCC is an order-book contractor, so order cover and P/E on average EPS fit; the captive coal mining subsidiary is a different business and is shown as a part."
+  follows: "infra/epc note section 4"
+  sotp_parts:
+    - {part: "Pachhwara coal mining (51%)", method: "earnings multiple on NCC share of profit", input: "51% stake, FY26 PBT Rs 107 cr, H1 FY27 PBT Rs 62 cr (deck p.27)"}
+  needs_input: ["order_book_cover: order book not in valuation_inputs, metric not computed by code", "working_capital_days: not computed by code (unbilled revenue, receivables and retention are in deck p.23)", "sotp_parts: mining PAT after tax and a peer multiple for coal mining"]
 valuation_inputs:
   - {fact: "Consolidated net worth attributable to shareholders Rs 8,132 cr; total consolidated equity Rs 8,300 cr (incl NCI, d 8,300 - 8,132 = 168)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.20"}
   - {fact: "Standalone net worth Rs 7,786 cr", balance_sheet_date: "30-Sep-26", base: standalone, source: "deck p.19, p.22"}
@@ -99,10 +111,5 @@ break_signals:
   - {signal: "Smart-metering revenue Rs 253 cr in Q2 vs Rs 264 cr in Q1 (d) -4%", source: "deck p.13"}
 web_facts: []
 flags:
-  - {type: eps_basis, detail: "Deck p.9 (standalone, PAT Rs 163 cr) gives Q2 FY27 EPS Rs 2.60; deck p.10 (consolidated, PAT Rs 184 cr) gives Rs 2.93. Concall OverallSummary presents Rs 2.60 (vs Rs 1.62 a year earlier) in a consolidated context. Standalone Q2 FY26 PAT Rs 102 cr (d) gives Rs 1.62 on the same base. Read Rs 2.60 as standalone."}
-  - {type: pat_h1, detail: "Deck p.12 consolidated H1 FY27 PAT table shows Rs 401 cr (also p.17 chart Rs 401 cr; Q1 216 + Q2 184 = 400 (d)). The text on the same page says 'H1 PAT Rs 428 Cr'. Not reconciled."}
-  - {type: smart_meter_h1, detail: "Deck p.30 gives smart-metering (two Maharashtra SPVs) H1 FY27 revenue Rs 488 cr; deck p.13 gives Q1 FY27 Rs 264 cr + Q2 FY27 Rs 253 cr = Rs 517 cr (d). Not reconciled; may be a basis difference (Q1 or Q2 gross of eliminations)."}
-  - {type: installed_share, detail: "Meters installed at 30-Sep-26: deck p.30 says about 54%; deck p.29 says about 4 mn of about 8 mn (50%); deck p.33 says 50%. Smart-metering payment term: concall Pos says 93 months, deck p.30 says an 8-year concession."}
-  - {type: capex_h1, detail: "H1 FY27 capex: deck p.33 Rs 388 cr (Q1 Rs 170 cr); concall Plan says H1 cash capex Rs 253 cr (H2 about Rs 250 cr against Rs 500 cr FY27). Basis (capex vs cash capex) not stated."}
-  - {type: subsidiary_revenue, detail: "NCC Urban Infrastructure Q2 FY27 revenue: deck p.13 Rs 44 cr vs deck p.28 Rs 49 cr (Q1 FY27 Rs 57 cr on both). Not reconciled."}
-  - {type: margin_and_revenue_base, detail: "Two revenue bases: total revenue Rs 6,042 cr (p.12) vs revenue from operations Rs 6,015 cr (p.13); H1 Rs 11,884 cr vs Rs 11,827 cr (p.17 chart, which matches p.13 Q1+Q2). Margins on p.9, p.12 and p.32 use the operations base. Deck p.32 calls H1 margin 8.7% 'consolidated' but 860 / 9,909 standalone = 8.7% (d); p.32 'Q1 FY27 9.08% consolidated' conflicts with the p.12 Q1 margin 9.38%. Concall says cash at 404 (June) and 584 (March) vs deck p.23 402 and 585."}
+  - {type: installed_share, detail: "Meters installed at 30-Sep-26: deck p.30 says about 54%; deck p.29 (about 4 mn of 8 mn) and p.33 say 50%."}
+  - {type: capex_h1, detail: "H1 FY27 capex: deck p.33 Rs 388 cr vs concall Plan cash capex Rs 253 cr; basis not stated."}

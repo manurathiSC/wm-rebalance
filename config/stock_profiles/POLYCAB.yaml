@@ -1,5 +1,7 @@
 ticker: POLYCAB
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/POLYCAB.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
@@ -55,7 +57,23 @@ guidance:
   - {item: "EHV plant commissioning", status: given, value: "FY28 (start could slip April-May of FY28)", source: "concall: Plan_POLYCAB_Q2FY27 (EHV plant)"}
   - {item: "Total FY27 capex", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read; full transcript not in pack"}
   - {item: "Asier Metals and IBC matters: timing of final order", status: none_stated_by_company, value: null, source: "concall: Plan_POLYCAB_Q2FY27 (no timing commitment)"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "ev_per_tonne (rarely disclosed for cables)"]
+  reason: "Wires and cables core is a converter spread valued on EV/EBITDA; FMEG (about 10% of revenue) and EPC are different businesses and are carried as separate parts."
+  follows: "infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; adds sotp parts for FMEG and EPC under rule 3 (note and business-type default give a single group multiple)"
+  sotp_parts:
+    - {part: "FMEG (fans, lighting, consumer electricals, solar)", method: "ev_ebitda_ttm on segment EBITDA", input: "FMEG revenue about 10% of Q2 FY27 revenue (profile segments); segment EBITDA not_in_profile"}
+    - {part: "EPC (Bharat Net, RDSS)", method: "order_book_cover", input: "order book about Rs 9,000-10,000 cr (concall Plan_POLYCAB_Q2FY27, approximate); revenue share not_in_profile"}
+  needs_input:
+    - "ex_metal_volume_growth: not in valuation_inputs, metric not computed by code"
+    - "FMEG segment EBITDA: not_in_profile"
+    - "EPC revenue share and margin: not_in_profile; order_book_cover not computed by code"
+    - "W&C segment revenue and EBITDA (the base for the converter part): share not in documents"
+    - "net cash definition includes investments (deck p.19 note 10); EV in code uses DB net debt, check the two agree"
 valuation_inputs:
   - {fact: "Net cash Rs 45,199 mn at Sep-26 (cash 5,733 + investments 40,131 + non-current deposits 452 - borrowings 1,116 = 45,200 (d)); investments are included in this definition", balance_sheet_date: "Sep-26", base: consolidated, source: "deck p.16; definition deck p.19 note 10"}
   - {fact: "Minority interest Rs 1,431 mn; total shareholders funds Rs 130,941 mn", balance_sheet_date: "Sep-26", base: consolidated, source: "deck p.16"}
@@ -75,6 +93,4 @@ break_signals:
   - {signal: "RBI repo rate raised 25 bps to 5.5%; near-term cuts unlikely (concall)", source: "concall: Neg_POLYCAB_Q2FY27 (Tight Monetary Conditions)"}
   - {signal: "Asier Metals and IBC legal matters pending; no timing for final order", source: "concall: Plan_POLYCAB_Q2FY27"}
 web_facts: []
-flags:
-  - {type: working_capital_basis_mislabelled, detail: "Concall Pos: 'average cycle falling to about 11 days'. Deck p.18: Q2 FY27 closing = 11 (d: 33 + 86 - 108); average = -2 (d: 36 + 96 - 134). The 11 is the closing basis, not the average"}
-  - {type: margin_bps_mismatch, detail: "Concall OverallSummary: consolidated EBITDA margin 'expanded about 90 bps sequentially to 14.4%'. Deck p.15: Q2 14.4% vs Q1 13.8% (d: 11,362 / 82,097 = 13.8%), i.e. about +53 bps. The 90 bps matches W&C EBIT margin in deck p.7 (14.2%, up about 90 bps QoQ), not the consolidated figure"}
+flags: []

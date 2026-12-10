@@ -1,0 +1,96 @@
+{
+ "ticker": "POWERMECH",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "db_broker_docs": 0,
+  "news": 7,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/POWERMECH/Q2FY27/ empty",
+  "broker: S3 folder aiBrokerReport_output/POWERMECH/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/POWERMECH/Q2FY27/ empty",
+  "concall: DB fallback rows 0",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/POWERMECH/combined/score_2026-09-07.json",
+   "bytes": 5179,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/POWERMECH/combined/score_2026-12-01.json",
+   "bytes": 3448,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/Clusters_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 5689,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/Exec_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 7297,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/Main_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 528370,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/Neg_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 3538,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/OverallSummary_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.txt",
+   "bytes": 1100,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/Plan_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 23083,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/Pos_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 6144,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/POWERMECH/Q1FY27/TTMetaData_POWERMECH_Q1FY27_6aaadb78f394cf7f10751a2b.json",
+   "bytes": 296,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/POWERMECH/Q1FY27/Main_POWERMECH_Q1FY27_7ac3f491c41d096235fc116c.json",
+   "bytes": 50327,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/POWERMECH/Q1FY27/Metadata_POWERMECH_Q1FY27_7ac3f491c41d096235fc116c.json",
+   "bytes": 370,
+   "status": "downloaded"
+  }
+ ]
+}

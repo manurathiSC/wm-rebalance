@@ -1,5 +1,7 @@
 ticker: CGPOWER
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 review: "sonnet spot check 2026-12-10, fixes applied"
 built_on: 2026-12-10
 sources_used:
@@ -24,12 +26,12 @@ segments:
   - {name: "Transformer manufacturing capacity (Sehore, Bhopal T3)", what_it_does: "Sehore plant commissioned Sep-26 (50+ acres, 220 kV to 1,200 kV, peak 35 transformers per month); Bhopal T3 at 65 GVA going to 75 GVA; company says total power transformer capacity about 120 GVA with the greenfield plant", share: "not_in_this_document (no revenue split)", base: "n/a", source: "concall: Pos_CGPOWER_Q2FY27 (Transformer Manufacturing bullet); concall: Plan_CGPOWER_Q2FY27 (T3 and capacity bullets); broker p.1"}
   - {name: "Switchgear capacity (Nashik S1, S3, GIS)", what_it_does: "S1: OIP bushings and instrument transformers to 800 kV, +4,236 units, to 11,436 units (INR 3 bn, 30-36 months); S3: EHV circuit breakers +3,600 units to 10,800 (INR 153 m, 6-9 months); GIS: 228 to 468 equivalent units (INR 446 m, revised from INR 351 m)", share: "not_in_this_document (no revenue split)", base: "n/a", source: "broker p.2 and p.5; broker p.8 (Exhibit 13); concall: Plan_CGPOWER_Q2FY27 (S1, S3, GIS bullets)"}
 company_leads_with:
-  - {fact: "Consolidated order inflow Rs 85 bn (up 78% YoY; see flags for the 85% / 78% wording on the same page); closing order book Rs 236 bn, up 58% YoY", period: "Q2 FY27 / Sep-26", base: "consolidated", source: "broker p.1; concall: OverallSummary_CGPOWER_Q2FY27_6ae4 (Rs 8,485 cr inflow, Rs 23,646 cr backlog)"}
+  - {fact: "Consolidated order inflow Rs 85 bn (up 78% YoY); closing order book Rs 236 bn, up 58% YoY", period: "Q2 FY27 / Sep-26", base: "consolidated", source: "broker p.1; concall: OverallSummary_CGPOWER_Q2FY27_6ae4 (Rs 8,485 cr inflow, Rs 23,646 cr backlog)"}
   - {fact: "Power systems order inflow Rs 63 bn, up 137% YoY; order book Rs 190 bn, up 81%; power systems revenue Rs 17,668 m, up 41%, EBIT margin 25.1% (up 440bp YoY)", period: "Q2 FY27 / Sep-26", base: "consolidated segment", source: "broker p.1; broker p.4; concall: Pos_CGPOWER_Q2FY27 (Power Systems bullet)"}
   - {fact: "Q2 FY27 consolidated revenue Rs 38,015 m, up 30% YoY; EBITDA Rs 5,396 m, up 43%; reported PAT Rs 4,120 m, up 44%", period: "Q2 FY27", base: "consolidated", source: "broker p.1; broker p.4 (quarterly model)"}
   - {fact: "Capacity additions: Sehore transformer plant commissioned Sep-26; new capex about Rs 4.3 bn (Bhopal T3 +10 GVA, S1 +4,236 units, S3 +3,600 breakers, GIS to 468 units); management says these can broadly support about 2x revenue over one to two years", period: "Sep-26 to FY29", base: "company plan", source: "broker p.8 (Exhibit 13); broker p.2; concall: Pos_CGPOWER_Q2FY27 (Capacity Expansion bullet)"}
   - {fact: "Industrial systems revenue Rs 18,686 m, up 22%; EBIT margin 8.6%, up 100bp sequentially; motors back to double-digit margin after price hikes above 30% over 12 months", period: "Q2 FY27", base: "consolidated segment", source: "broker p.2; broker p.4; broker p.5 (Industrial margin)"}
-  - {fact: "Semiconductor EBIT loss Rs -342 m in Q2 (about 90bp of consolidated sales in investments, Rs 350 m); G2 commercial production guided for late FY28 by the broker; qualification timing conflicts (see flags)", period: "Q2 FY27 and FY28", base: "consolidated segment", source: "broker p.2; broker p.4; broker p.6 (management)"}
+  - {fact: "Semiconductor EBIT loss Rs -342 m in Q2 (about 90bp of consolidated sales in investments, Rs 350 m); G2 commercial production guided for late FY28 by the broker; qualification timing conflicts", period: "Q2 FY27 and FY28", base: "consolidated segment", source: "broker p.2; broker p.4; broker p.6 (management)"}
   - {fact: "Core business capex about Rs 10 bn in FY27 (Rs 6 bn in H1, Rs 3-4 bn planned in H2) and Rs 7-8 bn in FY28, excluding semiconductor", period: "FY27, FY28", base: "core business, company", source: "broker p.2 and p.6; concall: Plan_CGPOWER_Q2FY27 (capex bullet, Rs 1,000 cr and Rs 700-800 cr)"}
 kpis:
   - {id: consolidated_revenue, name_in_document: "Consolidated net sales", unit: "Rs m", disclosed: yes, where: "broker p.4 (quarterly model); broker p.1", kind: own, latest: {value: 38015, period: "Q2 FY27", base: consolidated, source: "broker p.4"}}
@@ -40,7 +42,7 @@ kpis:
   - {id: consolidated_pbt_margin_concall, name_in_document: "Margin (concall, labelled margin; equals PBT margin, d 559/3802 = 14.7%)", unit: "%", disclosed: yes, where: "concall: Pos_CGPOWER_Q2FY27 (Record Operating Performance bullet)", kind: own, latest: {value: 14.7, period: "Q2 FY27", base: "consolidated (PBT basis, d)", source: "concall: Pos_CGPOWER_Q2FY27"}}
   - {id: standalone_sales, name_in_document: "Standalone sales", unit: "Rs cr", disclosed: yes, where: "concall: OverallSummary_CGPOWER_Q2FY27_6ae4", kind: own, latest: {value: 3505, period: "Q2 FY27", base: standalone, source: "concall: OverallSummary_CGPOWER_Q2FY27_6ae4"}}
   - {id: standalone_pbt, name_in_document: "Standalone PBT", unit: "Rs cr", disclosed: yes, where: "concall: OverallSummary_CGPOWER_Q2FY27_6ae4", kind: own, latest: {value: 602, period: "Q2 FY27", base: standalone, source: "concall: OverallSummary_CGPOWER_Q2FY27_6ae4"}}
-  - {id: consolidated_order_inflow, name_in_document: "Order inflow", unit: "Rs bn", disclosed: yes, where: "broker p.1; concall: Pos_CGPOWER_Q2FY27", kind: own, latest: {value: 85, period: "Q2 FY27", base: consolidated, source: "broker p.1 (see flags)"}}
+  - {id: consolidated_order_inflow, name_in_document: "Order inflow", unit: "Rs bn", disclosed: yes, where: "broker p.1; concall: Pos_CGPOWER_Q2FY27", kind: own, latest: {value: 85, period: "Q2 FY27", base: consolidated, source: "broker p.1"}}
   - {id: consolidated_order_book, name_in_document: "Order book / backlog", unit: "Rs bn", disclosed: yes, where: "broker p.1; concall: Pos_CGPOWER_Q2FY27", kind: own, latest: {value: 236, period: "Sep-26", base: consolidated, source: "broker p.1; concall: Pos_CGPOWER_Q2FY27 (Rs 23,646 cr)"}}
   - {id: power_systems_order_book, name_in_document: "Power systems order book", unit: "Rs bn", disclosed: yes, where: "broker p.1; broker p.5", kind: own, latest: {value: 190, period: "Sep-26", base: "power systems", source: "broker p.1"}}
   - {id: power_systems_ebit_margin, name_in_document: "Power systems EBIT margin (%)", unit: "%", disclosed: yes, where: "broker p.4; broker p.1", kind: own, latest: {value: 25.1, period: "Q2 FY27", base: "power systems segment", source: "broker p.4"}}
@@ -56,7 +58,7 @@ guidance:
   - {item: "Power systems margin", status: given, value: "sustain or improve segment margin through efficiency, price and mix (qualitative)", source: "broker p.5; concall: Plan_CGPOWER_Q2FY27"}
   - {item: "Industrial pricing", status: given, value: "no further price increases expected near term unless input costs warrant", source: "concall: OverallSummary_CGPOWER_Q2FY27_6ae4; broker p.2"}
   - {item: "Railway business", status: given, value: "flat to slightly down for about a year as the company prioritises technology and capability building", source: "concall: Neg_CGPOWER_Q2FY27 (Railway bullet); concall: Plan_CGPOWER_Q2FY27 (railway bullet); broker p.2"}
-  - {item: "Kavach production and commissioning", status: given, value: "approval expected this quarter (Q3 FY27); if it slips, orders may lapse at quarter end and be retendered (see flags on timing)", source: "concall: Plan_CGPOWER_Q2FY27 (Kavach bullet); concall: Neg_CGPOWER_Q2FY27 (Certification Delay bullet)"}
+  - {item: "Kavach production and commissioning", status: given, value: "approval expected this quarter (Q3 FY27); if it slips, orders may lapse at quarter end and be retendered", source: "concall: Plan_CGPOWER_Q2FY27 (Kavach bullet); concall: Neg_CGPOWER_Q2FY27 (Certification Delay bullet)"}
   - {item: "Core business capex", status: given, value: "about Rs 10 bn in FY27 (Rs 6 bn H1 plus Rs 3-4 bn H2); Rs 7-8 bn in FY28; excludes semiconductor", source: "broker p.2; broker p.6; concall: Plan_CGPOWER_Q2FY27 (capex bullet, Rs 1,000 cr and Rs 700-800 cr)"}
   - {item: "T3 Bhopal capacity", status: given, value: "Rs 680 m for +10,000 MVA to 75,000 MVA in 12-15 months", source: "broker p.2; concall: Plan_CGPOWER_Q2FY27 (T3 bullet, Rs 68 cr)"}
   - {item: "Semiconductor G2 qualification", status: given, value: "qualification 2-3 quarters; start timing conflicting (mid-FY28 in broker p.2; mid-FY27 in broker p.6; mid-next year in concall Plan); commercial production late FY28", source: "broker p.2; broker p.6; concall: Plan_CGPOWER_Q2FY27 (G2 bullet)"}
@@ -64,7 +66,19 @@ guidance:
   - {item: "Motors upgrade", status: given, value: "phased IE3/IE4 frame launches, a new frame about every 45 days over 9-12 months; PM and IE5+ motors in development", source: "concall: Plan_CGPOWER_Q2FY27 (motors bullet); broker p.5"}
   - {item: "Export qualification (US utilities)", status: given, value: "lengthy, customer by customer; not the only route for the American business", source: "concall: Plan_CGPOWER_Q2FY27 (US utilities bullet); broker p.6"}
   - {item: "Consolidated FY27E / FY28E / FY29E estimates", status: not_in_this_document, value: null, source: "broker estimates only (broker p.1, p.9, p.12); company gives no numeric guidance"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Power and industrial systems are equipment makers in an order-book upcycle, so P/E on the 5-year average EPS read with order growth; the pre-profit semiconductor venture is valued as a separate part."
+  follows: "infra/heavy_electrical note section 4 (including its CG Power segment-parts adjustment); ai_dc/electrical_infra uses the same method"
+  sotp_parts:
+    - {part: "Power systems (transformers, switchgear, GIS)", method: "P/E on 5-year average EPS read with order book", input: "segment table and order book (broker p.1, p.4)"}
+    - {part: "Industrial systems (motors, GG Tronics railway signalling)", method: "P/E on 5-year average EPS read with order book", input: "segment table (broker p.4); segment PAT basis (broker p.9, Exhibit 15)"}
+    - {part: "Semiconductor (CG Semi OSAT, Axiro, TOSIL)", method: "DCF of the venture, valued separately (pre-profit, own capex plan)", input: "broker DCF in Exhibit 15 (broker p.9); cumulative spend (broker p.6)"}
+  needs_input: ["order_book_cover: order book in valuation_inputs (broker p.1), metric not computed by code", "sotp parts: code gives one consolidated multiple only; segment-level earnings and the semiconductor DCF inputs are broker figures, not computed", "net debt at Sep-26 not in the pack (FY26 net cash only; broker p.12)"]
 valuation_inputs:
   - {fact: "Broker target price Rs 1,140 (previous Rs 1,020), report dated 2026-10-25; SoTP two-year forward basis (broker)", share_count: "1,575 m shares (broker p.1; share capital Rs 3,150 m at Rs 2 face value, broker p.12)", source: "broker p.1; broker p.9 (Exhibit 15)"}
   - {fact: "Reference price Rs 815 on report date 2026-10-25; market cap Rs 1,283.9 bn", share_count: "1,575 m", source: "broker p.1"}
@@ -87,10 +101,4 @@ break_signals:
   - {signal: "Lengthy customer-by-customer qualification for US utilities; export growth depends on converting the pipeline", source: "concall: Plan_CGPOWER_Q2FY27 (US utilities bullet); concall: Neg_CGPOWER_Q2FY27"}
 web_facts: []
 flags:
-  - {type: internal_conflict, detail: "Broker p.1 first-page text says 'up 85% YoY at INR78b'; the results paragraph on p.1 says 'increased 78% YoY to INR85b'. Broker p.7 Exhibit (INR m) 2QFY27 84,850 vs 2QFY26 47,720 = +77.8% (d) supports INR85b and +78%; concall OverallSummary Rs 8,485 cr agrees. The first-page figures look swapped. tried (a)-(d)"}
-  - {type: exhibit_title_stale, detail: "Broker p.8 Exhibit 10 title says 'Industrial systems revenue grew 6% YoY, while margin contracted 30bp YoY'. Broker p.2 text gives +22% YoY and p.4 table gives Rs 18,686 m vs Rs 15,333 m = +21.9% (d). The 30bp margin fall (8.6% vs 8.9%) is consistent; the 6% is stale. tried (a)-(d)"}
-  - {type: timing_conflict, detail: "G2 semiconductor qualification start: broker p.2 'from mid-FY28, 2-3 quarters, commercial production late FY28'; broker p.6 (management) 'qualification targeted around mid-FY27, commercial production toward late FY28'; concall Plan_CGPOWER_Q2FY27 'qualification in mid-next year; first output late 2028 or 2029'. Taken literally, mid-FY27 (Sep-26) is already past at the 2026-10-25 report date."}
-  - {type: stale_deadline, detail: "Kavach: broker p.5 says production, installation and commissioning 'was expected in 2QFY27 subject to final approval'. 2QFY27 ended 30 Sep 2026, before the 25 Oct 2026 report date. Concall (Plan_CGPOWER_Q2FY27) now says approval expected this quarter. Broker p.2 says 'in the coming months'."}
-  - {type: basis_conflict, detail: "Concall vs broker segment figures. Concall industrial sales Rs 1,738 cr (+25%) and PBIT Rs 164 cr (+60bp sequential margin), versus broker p.4 industrial revenue Rs 18,686 m (Rs 1,869 cr, +22%), EBIT Rs 1,608 m (Rs 161 cr), and EBIT margin +100bp sequential (7.6% to 8.6%, broker p.2 and p.4). Concall basis (likely standalone) is not stated."}
-  - {type: basis_conflict, detail: "Concall 'margins' are PBT margins, not EBITDA: standalone 17.2% = Rs 602 / 3,505 (d) 17.2%; consolidated 14.7% = Rs 559 / 3,802 (d) 14.7%. Broker consolidated EBITDA margin is 14.2% (broker p.4, Rs 5,396 / 38,015, d)."}
-  - {type: basis_conflict, detail: "Return on capital employed: concall 'remained strong at 25% to 27%' (Pos_CGPOWER_Q2FY27), while broker p.12 ratio row gives RoCE FY26 20.9% and FY27E 18.9%. Basis of the company figure not stated."}
+  - {type: basis_conflict, detail: "RoCE: concall 25% to 27% (Pos_CGPOWER_Q2FY27, basis not stated) vs broker p.12 FY26 20.9% and FY27E 18.9%; KPI roce_company shows the concall figure"}

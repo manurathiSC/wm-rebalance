@@ -2,9 +2,200 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**Power Grid Corporation of India Limited**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/POWERGRID/`.
+**Power Grid Corporation of India Limited**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/POWERGRID/`.
 
 - **infra** (SCTR_0005): held, start weight 11.55%; sub-sector **transmission** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/POWERGRID.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+
+```yaml
+ticker: POWERGRID
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30-Sep-2026)", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-10}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/Pos_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-10}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-10}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json", kind: concall_summary, period: "Q2 FY27 / FY27 guidance", doc_date: 2026-11-10}
+business_type: regulated_return
+template_fit: fits
+template_fit_reason: "Core transmission (TBCB and RTM under the transmission service agreement) is 92.8% of Q2 FY27 consolidated total income (d) 11,191 / 12,055. Consultancy, telecom, smart metering and data centre are small adjacencies, each named in segments."
+template_fit_source: "deck p.16 (consolidated P&L); deck p.13 (works in hand split); deck p.21-22 (adjacencies)"
+segments:
+  - {name: "Transmission (regulated: TBCB and RTM)", what_it_does: "builds and runs inter-state and intra-state transmission lines and substations; 1,87,576 ckm and 6,49,116 MVA in operation", share: "92.8% of Q2 FY27 total income (d) 11,191 / 12,055", base: "consolidated, Q2 FY27", source: "deck p.5, p.16"}
+  - {name: "TBCB (tariff-based competitive bidding) projects", what_it_does: "transmission projects won by bidding, held in SPVs; part of the transmission line", share: "89% of works in hand, Rs 1.95 lakh cr", base: "works in hand 30-Sep-26, incl CWIP Rs 55,419 cr", source: "deck p.13"}
+  - {name: "RTM (regulated tariff mechanism) projects", what_it_does: "regulated transmission projects; part of the transmission line", share: "11% of works in hand, Rs 0.25 lakh cr", base: "works in hand 30-Sep-26", source: "deck p.13"}
+  - {name: "Consultancy (domestic and international)", what_it_does: "consultancy services; Saudi Arabia added in Q2 FY27", share: "3.3% of Q2 FY27 total income (d) 396 / 12,055", base: "consolidated, Q2 FY27", source: "deck p.16, p.21"}
+  - {name: "Telecom (POWERGRID Telecom Services, PowerTel)", what_it_does: "bandwidth backbone (100% backbone availability), data-centre and 400G links, ILD services", share: "1.9% of Q2 FY27 total income (d) 229 / 12,055 (P&L line); Rs 283 cr telecom revenue before elimination of inter-segment revenue", base: "consolidated, Q2 FY27", source: "deck p.16; deck p.21 (slide note: before elimination of inter-segment revenue)"}
+  - {name: "Smart metering (PESL)", what_it_does: "smart-meter installations for UGVCL (20.4 lakh of 36.5 lakh) and MGVCL (16.4 lakh of 33.6 lakh)", share: "Rs 202 cr in Q2 FY27 (d) 1.7% of total income 202 / 12,055", base: "Q2 FY27", source: "deck p.21"}
+  - {name: "Data centre (Telecom Data Centre; pilot at Manesar)", what_it_does: "sovereign cloud, 1,000 racks, 14 MW, Tier-III; expected commissioning FY2027; second site in southern India on land secured per concall", share: "not_in_this_document", base: "n/a", source: "deck p.13, p.22; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (data centre bullets)"}
+  - {name: "Storage (BESS) under regulated RTM route", what_it_does: "integrated storage under Section 62 RTM route; regional clearances and petitions filed; BESS Rs 250 cr in works in hand", share: "not_in_this_document", base: "n/a", source: "concall: Overall/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e (storage bullets); deck p.13"}
+  - {name: "International transmission and cross-border", what_it_does: "pursuing projects in South Asia, Middle East, Africa, South America, Europe, Australia and North America; International Rs 220 cr and cross-border Rs 275 cr in works in hand", share: "not_in_this_document", base: "n/a", source: "deck p.13, p.21"}
+  - {name: "Subsidiary SPVs (28 SPVs to merge into 2)", what_it_does: "SPV rationalisation; named surviving SPVs are POWERGRID Ghiror Transmission Ltd and POWERGRID South Olpad Transmission Ltd", share: "not_in_this_document", base: "n/a", source: "deck p.5"}
+  - {name: "Joint ventures (names not in pack)", what_it_does: "equity-method JV share of profit; Q2 FY27 loss Rs 3 cr consolidated", share: "not_in_this_document", base: "n/a", source: "deck p.16; deck p.20 (dividend from JVs Rs 60 cr)"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated PAT Rs 3,867 cr, +8% YoY; transmission charges Rs 11,191 cr, +4% YoY and +3% QoQ", period: "Q2 FY27", base: consolidated, source: "deck p.16"}
+  - {fact: "FY27 capex guidance Rs 37,000-40,000 cr and capitalisation guidance Rs 25,000-30,000 cr; concall says capex raised from Rs 37,000 cr toward Rs 40,000 cr", period: "FY27", base: consolidated, source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json; OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "Works in hand Rs 2.20 lakh cr; bidding pipeline Rs 67,233 cr (28 projects under bidding Rs 63,086 cr plus Rs 4,147 cr to be floated)", period: "30-Sep-26 / 31-Oct-26", base: "n/a", source: "deck p.13, p.14"}
+  - {fact: "H1 FY27 TBCB wins: nine ISTS and two intra-state projects with annual tariff Rs 8,107 cr (ISTS Rs 7,664 cr, intra-state Rs 443 cr)", period: "H1 FY27", base: "n/a", source: "deck p.12; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "Commissioned Q2 FY27: 981 ckm lines and 14,600 MVA; H1 FY27: 2,616 ckm and 25,100 MVA", period: "Q2 FY27 / H1 FY27", base: "n/a", source: "deck p.6; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "Main execution constraint is right-of-way and state clearances rather than equipment; market-rate land compensation may raise project cost, quantum unclear", period: "Q2 FY27 call", base: "n/a", source: "concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (Right-of-way; land compensation bullets); Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {fact: "Reported growth held back by regulatory timing: Rs 354 cr regulatory impact and Rs 193 cr non-recurring items in the Q2 operating income bridge (Rs 887 cr increase in operating income, net Rs 340 cr after both items)", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.17; concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (Regulatory and tariff timing bullet)"}
+kpis:
+  - {id: transmission_charges, name_in_document: "Transmission charges", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 11191, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: total_income, name_in_document: "Total income", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 12055, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: ebitda_gross_margin, name_in_document: "EBITDA - Gross Margin", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 10166, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: pat, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 3867, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: pat_h1, name_in_document: "Profit after tax (H1)", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 7465, period: "H1 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: pat_standalone, name_in_document: "Profit after tax (standalone)", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 3819, period: "Q2 FY27", base: standalone, source: "deck p.18"}}
+  - {id: availability, name_in_document: "System availability", unit: "%", disclosed: yes, where: "deck p.5, p.8", kind: own, latest: {value: 99.81, period: "H1 FY27", base: "n/a", source: "deck p.8"}}
+  - {id: tripping_per_line, name_in_document: "Tripping per line", unit: "count", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 0.17, period: "H1 FY27", base: "n/a", source: "deck p.8"}}
+  - {id: commissioned_ckm, name_in_document: "Transmission lines commissioned", unit: "ckm", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 981, period: "Q2 FY27", base: "n/a", source: "deck p.6"}}
+  - {id: commissioned_mva, name_in_document: "Transformation capacity commissioned", unit: "MVA", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 14600, period: "Q2 FY27", base: "n/a", source: "deck p.6"}}
+  - {id: receivable_days, name_in_document: "Receivable days (dues beyond 45 days)", unit: "days", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 10.54, period: "Q2 FY27", base: "n/a", source: "deck p.15"}}
+  - {id: realisation_rate, name_in_document: "Realisation rate", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 102.1, period: "H1 FY27", base: "n/a", source: "deck p.15"}}
+  - {id: works_in_hand, name_in_document: "Transmission works in hand", unit: "Rs lakh cr", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 2.20, period: "30-Sep-26", base: "incl CWIP Rs 55,419 cr", source: "deck p.13"}}
+  - {id: bidding_pipeline, name_in_document: "TBCB bidding pipeline (total approved cost)", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 67233, period: "31-Oct-26", base: "n/a", source: "deck p.14"}}
+  - {id: debt_equity_split, name_in_document: "Debt : Equity", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: "59:41", period: "30-Sep-26", base: consolidated, source: "deck p.19"}}
+  - {id: net_worth, name_in_document: "Net worth", unit: "Rs cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 106748, period: "30-Sep-26", base: consolidated, source: "deck p.19"}}
+  - {id: roe_h1, name_in_document: "Return on net worth (H1, not annualised)", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 6.99, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: eps_h1, name_in_document: "Earnings per share (H1, not annualised)", unit: "Rs", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 8.03, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: esg_crisil, name_in_document: "CRISIL ESG score", unit: "0-100", disclosed: yes, where: "deck p.23", kind: own, latest: {value: 66, period: "Sep-26", base: "n/a", source: "deck p.23"}}
+guidance:
+  - {item: "FY27 capex", status: given, value: "Rs 37,000-40,000 cr", source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "FY27 capitalisation", status: given, value: "Rs 25,000-30,000 cr, intact", source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Capex beyond FY27", status: given, value: "qualitative only: expected to stay materially above Rs 40,000 cr (management, no year given)", source: "concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Pang evacuation scheme", status: given, value: "changed from HVDC to EHVAC 3.75 GW; about Rs 31,000 cr; discussed at 44th NCT on 29 Oct 2026", source: "deck p.13; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Data centre commissioning", status: given, value: "expected in FY2027 (Telecom Data Centre)", source: "deck p.22"}
+  - {item: "HVDC awards", status: given, value: "some awards may come by FY28; no number given", source: "concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Project timing", status: given, value: "most projects on schedule if clearances improve; revised timeline applies to new bids only", source: "concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Net debt or borrowing plan", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+  - {item: "Tariff or RoE outlook", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pb_vs_regulated_roe]
+  cross_check: [pe_on_5y_avg_eps, dividend_yield]
+  not_used: ["ev_ebitda_ttm as the main measure (regulated utility; default)", "ev_ebitda_ttm without CWIP adjustment (CWIP of about Rs 55,419 cr consolidated earns nothing until capitalised)"]
+  reason: "Regulated transmission earns an allowed return on equity, so P/B against that return fits; the non-regulated lines are each small."
+  follows: "infra/transmission note section 4"
+  needs_input: ["pb_vs_regulated_roe: allowed RoE and regulated equity not in valuation_inputs; code computes P/B only"]
+valuation_inputs:
+  - {fact: "Market cap about Rs 2.42 lakh cr (date not stated on the slide)", source: "deck p.5"}
+  - {fact: "Net worth Rs 1,06,748 cr consolidated, Rs 1,06,090 cr standalone; book value per share Rs 114.78 consolidated", balance_sheet_date: "30-Sep-26", base: "consolidated and standalone", source: "deck p.19"}
+  - {fact: "Debt Rs 1,51,207 cr at 30-Sep-26 (same figure shown for standalone and consolidated)", balance_sheet_date: "30-Sep-26", base: "as shown", source: "deck p.19"}
+  - {fact: "Gross fixed assets Rs 3,29,852 cr consolidated, Rs 2,80,070 cr standalone; CWIP Rs 55,419 cr consolidated, Rs 7,186 cr standalone", balance_sheet_date: "30-Sep-26", source: "deck p.19"}
+  - {fact: "Works in hand Rs 2.20 lakh cr (TBCB Rs 1.95 lakh cr, RTM Rs 0.25 lakh cr); Pang scheme Rs 0.31 lakh cr listed separately and the footnote says the total excludes Pang-Kaithal HVDC", as_of: "30-Sep-26", source: "deck p.13"}
+  - {fact: "Bidding pipeline Rs 67,233 cr (ISTS 10 projects Rs 45,620 cr; InSTS 18 projects Rs 17,466 cr); GEC-III total Rs 1.86 lakh cr (InSTS Rs 1.36 lakh cr, BESS Rs 50,000 cr)", as_of: "31-Oct-26", source: "deck p.14"}
+  - {fact: "H1 FY27 TBCB wins annual tariff Rs 8,107 cr (ISTS Rs 7,664 cr; intra-state Rs 443 cr)", source: "deck p.12"}
+  - {fact: "Equity in TBCB SPVs (standalone): operational Rs 10,684 cr, under construction Rs 4,642 cr", balance_sheet_date: "30-Sep-26", base: standalone, source: "deck p.20"}
+  - {fact: "Short-term loan Rs 400 cr (standalone, incl bill discounting); H1 FY27 funds tied up: JBIC JPY 80 bn, SBI Rs 10,000 cr, UBI Rs 5,000 cr, bonds Rs 2,000 cr", source: "deck p.20"}
+  - {fact: "Ratings: domestic CRISIL, ICRA and CareEdge AAA; international S&P BBB (Stable, reaffirmed Sep-26), Fitch BBB-, Moody's Baa3 (Stable, reaffirmed Aug-26)", source: "deck p.4"}
+  - {fact: "Government of India holds 51.34% (date not stated); FII 24.03%, DII 20.91% per slide", source: "deck p.5"}
+  - {fact: "Share count and pledge data: not in the documents read", source: "deck (whole); concall files (whole)"}
+  - {fact: "No broker target price in the pack", source: "not in documents read"}
+break_signals:
+  - {signal: "Standalone transmission charges H1 FY27 Rs 19,473 cr, -1% YoY; consolidated transmission charges Q2 +4% YoY", source: "deck p.16, p.18"}
+  - {signal: "Standalone EBITDA of Rs 10,295 cr includes other income of Rs 1,851 cr (d) 18% of standalone EBITDA; other income +37% YoY", source: "deck p.18"}
+  - {signal: "Debt up to Rs 1,51,207 cr from Rs 1,35,923 cr YoY (d) +11.2%; standalone finance cost +7% YoY in Q2", source: "deck p.18, p.19"}
+  - {signal: "Realisation rate 102.1% in H1 FY27 vs 102.7% in H1 FY26", source: "deck p.15"}
+  - {signal: "Market-rate land compensation may raise capex; quantum unknown; state-by-state adoption uneven", source: "concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {signal: "Regulatory timing: Rs 354 cr regulatory impact and Rs 193 cr non-recurring impact in the Q2 operating income bridge", source: "deck p.17"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for POWERGRID (`cycles/2026Q4/data/kpi/kpi_values.csv`, 49 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 11816 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 9716 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 82 | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 333 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 2191 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 3196 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 4663 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 3866 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 4.16 | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 17.15 | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 148071 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 14206 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 16195.9 | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 51.3395 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| transmission_charges |  | Q2 FY27 | 11,191 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-03 | extract | ok |  |
+| total_income |  | Q2 FY27 | 12,055 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-03 | extract | ok |  |
+| ebitda_gross_margin |  | Q2 FY27 | 10,166 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-03 | extract | ok | EBITDA - Gross Margin line |
+| pat |  | Q2 FY27 | 3,867 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-03 | extract | ok |  |
+| pat_h1 |  | H1 FY27 | 7,465 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-03 | extract | ok |  |
+| pat_standalone |  | Q2 FY27 | 3,819 | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11-03 | extract | ok |  |
+| availability | yes | H1 FY27 | 99.81% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-11-03 | extract | ok | above 99.75% incentive level (p.8) |
+| tripping_per_line |  | H1 FY27 | 0.17 | count | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-11-03 | extract | ok | unchanged from H1 FY26 |
+| commissioned_ckm |  | Q2 FY27 | 981 | ckm | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11-03 | extract | ok | major elements commissioned Q2 FY27 |
+| commissioned_mva |  | Q2 FY27 | 14,600 | MVA | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11-03 | extract | ok | major elements commissioned Q2 FY27 |
+| receivable_days |  | Q2 FY27 | 10.54 | days | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-03 | extract | ok | Q2 FY27 column of receivable days chart |
+| realisation_rate |  | H1 FY27 | 102.1% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-03 | extract | ok | H1 FY26: 102.7% |
+| works_in_hand |  | 30-Sep-26 | 2.20 | Rs lakh cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11-03 | extract | ok | incl CWIP of Rs 55,419 cr; excludes Pang-Kaithal HVDC and offshore |
+| bidding_pipeline |  | 31-Oct-26 | 67,233 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11-03 | extract | ok | under bidding Rs 63,086 cr plus Rs 4,147 cr to be floated |
+| debt_equity_split |  | 30-Sep-26 | 59:41 | % | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11-03 | extract | ok | printed as ratio |
+| net_worth |  | 30-Sep-26 | 1,06,748 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11-03 | extract | ok | net worth, consolidated column |
+| roe_h1 |  | H1 FY27 | 6.99 | % | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11-03 | extract | ok | H1, not annualised (deck note) |
+| eps_h1 |  | H1 FY27 | 8.03 | Rs | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11-03 | extract | ok | H1, not annualised (deck note) |
+| esg_crisil |  | Sep-26 | 66 | 0-100 | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.23 | 2026-11-03 | extract | ok | CRISIL ESG score; 58 in 2025-26 |
+| capex_capitalisation | yes | Q2 FY27 | 9,099 | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-11-03 | extract | ok | Q2 FY27 capex from chart; Q2 FY27 capitalisation 4,023 |
+| project_wins_tbcb | yes | H1 FY27 | 8,107 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-11-03 | extract | definition_changed | annual tariff; H1 FY27 wins (9 ISTS + 2 InSTS) to 31 Oct 2026, not Q2 only |
+| dpu | yes | Q2 FY27 |  | as printed | not stated |  | 2026-11-03 | extract | not_disclosed | searched deck and concall; no InvIT distribution per unit in pack |
+| leverage | yes | Q2 FY27 |  | as printed | not stated |  | 2026-11-03 | extract | not_disclosed | searched deck and concall; net debt/EBITDA not printed (debt:equity is K15) |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_fy27_capex | ₹37,000 - 40,000 crore | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-11-03 | ok | deck range used; concall says raised from 37k |
+| guidance_fy27_capitalisation | ₹25,000 - 30,000 crore | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-11-03 | ok | capitalisation guidance |
+| guidance_capex_beyond_fy27 | Future capex is expected to stay well above ₹40,000 crore | not stated | concall/Q2FY27/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450 | 2026-11-10 | ok | concall summary |
+| guidance_pang_evacuation_scheme | Being changed to EHVAC scheme of 3.75 GW system. | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11-03 | ok | was HVDC route; Rs 31,000 cr estimate per concall summary |
+| guidance_data_centre_commissioning | Expected Commissioning: FY2027 | FY2027 | screener/Q2FY27/ppt_Nov_2026.txt: p.22 | 2026-11-03 | ok | PowerTel telecom data centre, 14 MW |
+| guidance_hvdc_awards | A few HVDC projects are being actively considered and should move into bidding or further discussion, with some awards potentially materializing by FY28. | FY28 | concall/Q2FY27/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450 | 2026-11-10 | ok | concall summary |
+| guidance_project_timing | The company expects most planned projects to remain on schedule if state and local administration issues continue to improve | not stated | concall/Q2FY27/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450 | 2026-11-10 | ok | concall summary |
+| guidance_net_debt_or_borrowing_plan | not given |  |  | 2026-11-03 | not_disclosed | searched deck and concall |
+| guidance_dividend | not given |  |  | 2026-11-03 | not_disclosed | searched deck and concall |
+| guidance_tariff_or_roe_outlook | not given |  |  | 2026-11-03 | not_disclosed | searched deck and concall |
+
+**Profile may be stale** (fetch agent, 2026-11-10): integrated storage systems allowed under Section 62 RTM route; POWERGRID sees a new opportunity to enter storage (source concall/Q2FY27/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['pb_vs_regulated_roe']; cross-check: ['pe_on_5y_avg_eps', 'dividend_yield']; not used: ['ev_ebitda_ttm as the main measure (regulated utility; default)', 'ev_ebitda_ttm without CWIP adjustment (CWIP of about Rs 55,419 cr consolidated earns nothing until capitalised)']
+- reason: Regulated transmission earns an allowed return on equity, so P/B against that return fits; the non-regulated lines are each small.; follows: infra/transmission note section 4; needs input: ['pb_vs_regulated_roe: allowed RoE and regulated equity not in valuation_inputs; code computes P/B only']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 260184.4 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 131937.3 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 14205.96 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 35056.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/POWERGRID/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 392121.7 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 11.19 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 16.0649 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 17.01 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 16.4474 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.043 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 16.4474 (DB freeze 2026-12-04) |
+| pb | 2.5891 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 3.32 | % | ok | screener | stocks/POWERGRID/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+| pe_median | 18.3366 | x | ok | workbook | stock_master.csv pe_median | 2026-12-02 | GICS industry group: Utilities |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
 
 ## 1. Model workbook (input of record)
 
@@ -206,21 +397,23 @@ Not in S3. PPT text from screener.in: `stocks/POWERGRID/screener/Q2FY27/ppt_Nov_
 
 ## 8. News themes since the last rebalance (DB `news_themes`, `news_since_2026-09-17.json`)
 
+- 2026-12-09 [Approval and Allocation of 7.5 GW Renewable Energy Transmission Scheme; +0.85/-0.05]: The Ministry of Power has approved a 7.5 GW renewable energy transmission scheme, which has been allotted to Power Grid Corporation of India Ltd under the regulated tariff mechanism. The scheme involves the integration of 7.5 GW of renewable energy into the grid with an estimated cost of 314.28 billion rupees. This initiative positions Power Grid as a key player in supporting India's renewable ene
+- 2026-12-07 [Credit Rating Affirmation by Fitch; +0.6/-0.1]: Fitch Ratings has affirmed Power Grid Corporation of India Ltd's credit rating at 'BBB-' with a stable outlook. This rating affirmation reflects Fitch's confidence in Power Grid's creditworthiness and stable financial outlook, suggesting steady operational performance and manageable risk profile.
 - 2026-12-07 [Power Grid Awards Major Transmission Projects to Tata Projects; +0.85/-0.05]: Power Grid Corporation of India Ltd has awarded Tata Projects Ltd contracts worth over ₹4,000 crore for the construction of an 800 kV High Voltage Direct Current (HVDC) transmission system and associated substation civil works. Additionally, Tata Projects secured the 400 kV Tumkur-II–Madhugiri transmission line package. These projects cover more than 600 kilometers of transmission lines across Guj
 - 2026-12-02 [Commissioning of Fibre Optic Communication System in Southern Region; +0.8/-0.0]: Power Grid Corporation of India Ltd has commissioned a new fibre optic communication system in its Southern Region, effective October 1, 2026. This development enhances the company's communication infrastructure, potentially improving operational efficiency and network reliability in the region.
 - 2026-12-01 [Funding Approvals and Borrowing Plans; +0.3/-0.0]: Power Grid Corporation's board has approved significant borrowing plans for FY27. This includes raising up to Rs. 45,000 crore through Non-Convertible Debentures (NCDs). Additionally, the company plans to secure external commercial borrowings (ECBs) totaling $800 million, comprising a $600 million facility from Export Development Canada and a $200 million facility from the Asian Development Bank. 
 - 2026-11-30 [Borrowing and Loan Approvals for FY2026-27; +0.6/-0.1]: Power Grid Corporation of India Ltd has approved a significant borrowing plan of up to 450 billion Indian Rupees for the fiscal year 2026-27. As part of this financial strategy, the company is set to avail unsecured External Commercial Borrowing (ECB) term loans totaling USD 800 million. This includes a USD 600 million loan from EDC and an additional USD 200 million loan from ADB.
 - 2026-11-19 [Share Purchase Agreement Execution; +0.0/-0.0]: Power Grid Corporation of India Ltd (PGRD.NS) has executed a Share Purchase Agreement along with GRID-INDIA and CTUIL. This indicates a corporate action involving these entities, though the specific details or financial implications of the agreement are not provided in this brief.
 - 2026-11-17 [Power Grid's Battery Energy Storage System (BESS) Tender; +0.7/-0.1]: Power Grid Corporation of India has initiated a tender process, inviting bids for the development of a 100MW/400MWh battery energy storage system (BESS) at the Rayalaseema Thermal Power Plant in Andhra Pradesh. This project will be executed under a tariff-based competitive bidding process on a build-own-operate (BOO) basis, with a bid submission deadline of November 20. This BESS project is part o
+- 2026-11-05 [Q2FY27 Performance & Capitalisation Outlook; +0.4/-0.3]: PGCIL reported a mixed Q2FY27 performance with revenue up 3% YoY to ₹11,800 crore, EBITDA up 7% to ₹9,700 crore, and adjusted net profit up 24% to ₹3,800 crore, alongside margin expansion to 82%. Capex for H1FY27 increased 10% YoY to ₹16,860 crore, and capitalisation jumped 139% to ₹9,300 crore. However, these results were slightly below consensus. The company revised its FY27 capitalisation guida
 - 2026-11-05 [Long-Term Growth & Diversification; +0.95/-0.0]: Power Grid Corporation of India Ltd (PGCIL) is positioned for substantial long-term growth, driven by India's energy transition towards renewables and expanding generation capacity. The company has a significant work-in-hand of ₹2.2 trillion and a robust bidding pipeline of ₹67,200 crore. Key growth avenues include major participation in the Green Energy Corridor Phase III (GEC III) with potential
 - 2026-11-05 [Execution Challenges & Management Confidence; +0.4/-0.1]: PGCIL faces persistent operational challenges, primarily concerning land acquisition and right-of-way (ROW) issues, which are complex due to varying state regulations and potential disputes, posing risks to project timelines. The company also navigates high competition in tariff-based competitive bidding (TBCB) and identifies delays in grid capacity expansion as a significant risk to renewable ene
-- 2026-11-05 [Q2FY27 Performance & Capitalisation Outlook; +0.4/-0.3]: PGCIL reported a mixed Q2FY27 performance with revenue up 3% YoY to ₹11,800 crore, EBITDA up 7% to ₹9,700 crore, and adjusted net profit up 24% to ₹3,800 crore, alongside margin expansion to 82%. Capex for H1FY27 increased 10% YoY to ₹16,860 crore, and capitalisation jumped 139% to ₹9,300 crore. However, these results were slightly below consensus. The company revised its FY27 capitalisation guida
 - 2026-11-04 [Contract Award to GE Vernova T&D India; +0.2/-0.0]: Power Grid Corporation of India Ltd. issued a Letter of Award (LOA) to GE Vernova T&D India Ltd. on November 3, 2026. This indicates Power Grid is actively engaging in new projects or expanding its existing infrastructure by awarding contracts to external vendors.
+- 2026-11-03 [New Director (Operations) Appointed; +0.2/-0.0]: Pankaj Pandey has been appointed as the new Director (Operations) for Power Grid Corporation of India Limited (PGCIL), effective December 1, 2026. He brings approximately three decades of experience in India's power transmission industry, having previously served as Executive Director (TBCB) and Chief General Manager. He will succeed Naveen Srivastava and his tenure is set until June 30, 2030.
 - 2026-11-03 [Robust Q2FY27 Financial Performance and Interim Dividend; +0.9/-0.0]: Power Grid reported a strong financial performance for Q2FY27, with consolidated net profit rising over 8% year-on-year to Rs. 3,866.16 crore and total income increasing to Rs. 12,055.11 crore. The company's board also approved a first interim dividend of Rs. 3 per equity share for the financial year 2026-27, to be paid by November 30, 2026.
 - 2026-11-03 [Significant Capital Expenditure and Transmission Asset Expansion; +0.8/-0.0]: The company incurred substantial capital expenditure of Rs. 16,864 crore and capitalized assets worth Rs. 9,300 crore till September 30, 2026. Its Gross Fixed Assets stood at Rs. 3,29,852 crore. By the end of Q2FY27, Power Grid's total transmission assets included 1,87,576 ckm of lines, 293 substations, and 6,49,116 MVA of transformation capacity, maintaining an average transmission system availab
-- 2026-11-03 [New Director (Operations) Appointed; +0.2/-0.0]: Pankaj Pandey has been appointed as the new Director (Operations) for Power Grid Corporation of India Limited (PGCIL), effective December 1, 2026. He brings approximately three decades of experience in India's power transmission industry, having previously served as Executive Director (TBCB) and Chief General Manager. He will succeed Naveen Srivastava and his tenure is set until June 30, 2030.
-- 2026-11-02 [Q2FY27 Financial Performance and Dividend; +1.0/-0.0]: Power Grid Corporation of India Ltd reported strong consolidated financial results for Q2FY27, with profit after tax (PAT) increasing by 8% year-on-year to Rs.3,866 crore, outpacing the 3% growth in total income to Rs.12,055 crore. The company also declared its first interim dividend of Rs.3 per equity share for FY27, equivalent to 30% of the face value.
 - 2026-11-02 [New Project Acquisitions; +1.0/-0.0]: POWERGRID successfully secured six new transmission projects through competitive bidding in Q2FY27. These include five inter-state transmission system (ISTS) projects, such as the significant ±800kV Barmer-II-South Kalamb high-voltage direct current (HVDC) project, and one intra-state transmission system (InSTS) project, indicating continued growth and market leadership in transmission infrastruct
+- 2026-11-02 [Q2FY27 Financial Performance and Dividend; +1.0/-0.0]: Power Grid Corporation of India Ltd reported strong consolidated financial results for Q2FY27, with profit after tax (PAT) increasing by 8% year-on-year to Rs.3,866 crore, outpacing the 3% growth in total income to Rs.12,055 crore. The company also declared its first interim dividend of Rs.3 per equity share for FY27, equivalent to 30% of the face value.
 - 2026-11-02 [Capital Expenditure and Operational Expansion; +1.0/-0.0]: The company demonstrated significant investment in its infrastructure, incurring a consolidated capital expenditure of Rs.16,864 crore up to September 30, and capitalizing assets worth Rs.9,300 crore during the period. This expansion supports its vast operational network, which includes 1,87,576 circuit kilometers of transmission lines and 293 substations, maintaining a high system availability of
 - 2026-10-29 [Power Grid Corp Share Price Increase; +0.9/-0.05]: Shares of Power Grid Corporation of India Ltd (PGRD.NS) have risen by 2%.
 - 2026-10-26 [Power Grid Corporation Places Orders; +0.1/-0.1]: Power Grid Corporation of India Ltd. has awarded orders worth 9.49 billion rupees to Jyoti Structures Ltd. This signifies ongoing operational activities and investment in its infrastructure or projects, reflecting routine business expenditure for network expansion or maintenance.
@@ -229,21 +422,20 @@ Not in S3. PPT text from screener.in: `stocks/POWERGRID/screener/Q2FY27/ppt_Nov_
 - 2026-10-23 [Power Grid Commissions RE Transmission Scheme in Karnataka; +0.7/-0.0]: Power Grid Corporation of India Ltd. has commissioned a transmission scheme specifically for a Renewable Energy Zone (REZ) located in Karnataka. This project is set to become effective on October 23, 2026, indicating the company's ongoing infrastructure development and support for renewable energy integration.
 - 2026-10-16 [Successful Bidder for Intra-State Transmission Project in Maharashtra; +0.85/-0.05]: Power Grid Corporation of India Ltd has been declared as the successful bidder to establish an intra-state transmission system in Maharashtra. This project involves the establishment of a new 765/400 KV GIS Pune West Substation and the construction of associated 765KV and 400KV transmission lines within Maharashtra.
 - 2026-10-16 [Successful Bidder for Intra-State Transmission Project in Maharashtra; +0.85/-0.05]: Power Grid Corporation of India Ltd has been declared as the successful bidder to establish an intra-state transmission system in Maharashtra. This project involves the establishment of a new 765/400 KV GIS Pune West Substation and the construction of associated 765KV and 400KV transmission lines within Maharashtra.
-- 2026-10-14 [Acquisition of Transmission Assets; +0.7/-0.0]: Power Grid Corporation of India Ltd has completed the 100% acquisition of two power transmission companies: Jam Khambhaliya REZ Transmission Ltd for approximately USD 2 million and Lakadia C Power Transmission Limited for approximately USD 2.06 million. Both acquisitions were made after Power Grid emerged as the successful bidder under Tariff Based Competitive Bidding, expanding its extensive Extr
-- 2026-10-12 [Acquisition of Lakadia II Power Transmission Limited; +0.6/-0.0]: Power Grid Corporation of India Limited has acquired Lakadia II Power Transmission Limited for an aggregate value of approximately 184.3 million rupees. This acquisition represents an expansion of the company's power transmission assets.
-- ... 9 older items in the file
+- ... 11 older items in the file
 
 ## 9. Manager comments (DB `company_comment`, read only)
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Capex and capitalisation** (infra / transmission): capex spent and assets capitalised vs the FY guide. Source: PPT
-- **Project wins (TBCB)** (infra / transmission): projects won in the quarter (cost, count); bid pipeline. Source: PPT, concall, news
-- **System availability** (infra / transmission): availability % vs the incentive threshold. Source: PPT
-- **DPU (InvIT)** (infra / transmission): distribution per unit vs guidance. Source: trust IR
-- **Leverage** (infra / transmission): net debt / EBITDA (LTV for InvIT). Source: PPT, trust IR
+- **Capex and capitalisation** (`capex_capitalisation`, shared; infra / transmission): capex spent and assets capitalised vs the FY guide. row in B: 9,099 Rs cr (Q2 FY27, ok)
+- **Project wins (TBCB)** (`project_wins_tbcb`, shared; infra / transmission): projects won in the quarter (cost, count); bid pipeline. row in B: 8,107 Rs cr (H1 FY27, definition_changed)
+- **System availability** (`availability`, shared; infra / transmission): availability % vs the incentive threshold. row in B: 99.81% % (H1 FY27, ok)
+- **DPU (InvIT)** (`dpu`, shared; infra / transmission): distribution per unit vs guidance. row in B:  as printed (Q2 FY27, not_disclosed)
+- **Leverage** (`leverage`, shared; infra / transmission): net debt / EBITDA (LTV for InvIT). row in B:  as printed (Q2 FY27, not_disclosed)
+
 
 ## 11. Last cycle
 

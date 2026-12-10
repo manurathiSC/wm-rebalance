@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "AHLUCONT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "EPC / construction (buildings / infra)",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 6,
+  "brs": 6,
+  "nps": 3,
+  "nns": 5,
+  "qs_weighted": 5.3,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 3
+  },
+  "qs": 5.3,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Net order book disclosed at INR 20,663.52 crore as of 30 June, providing 3–3.5 years of execution visibility",
+      "FY27 revenue growth guidance reiterated at about 12%–15%, with Q1FY27 turnover up 12.0% YoY to INR 1,125.81 crore",
+      "Large projects set to drive billing ramp: Central Vista targeted at ~INR 700 crore in FY27 and ~INR 1,000 crore next year; CST billing seen rising from ~INR 400–450 crore this year to ~INR 700 crore next year",
+      "Operational billing cadence specified for key jobs (e.g., Dahlias ~INR 30–35 crore/month; Central Vista ~INR 60 crore/month; DLF Downtown ~INR 25–30 crore/month), supporting near-term momentum",
+      "Very strong balance sheet and liquidity (gross debt ~INR 2.28 crore vs cash/bank ~INR 920 crore) underpin execution capacity"
+    ],
+    "rss": [
+      "Profitability sharply compressed: EBITDA margin fell to 4.29% from 8.59% and PAT margin to 1.0% from 5.01%, with PAT down 77.7% YoY to INR 11.42 crore",
+      "Severe labour inflation and scarcity in NCR/Haryana/UP (35%–40% wage rise; projects at 40%–50% labour strength) causing ~1.5% company-level EBITDA impact; many contracts lack escalation clauses, making recovery uncertain",
+      "AIIMS Jammu billing adjustment reduced recognized revenue by INR 29 crore (~2.6% EBITDA impact) and is moving to arbitration, creating timing/recovery uncertainty",
+      "Execution/regulatory disruptions: elections/SIR drives hit West Bengal and Assam; potential NGT-related measures in Delhi/Haryana; ~90% of Haryana RMC plants reportedly shut, elevating execution risk",
+      "Finance costs expected to remain elevated at ~INR 15–16 crore/quarter due to mobilization advances; management does not expect double-digit EBITDA margins in FY27",
+      "More conservative bidding stance and lower inflow outlook (at least INR 4,000–5,000 crore vs earlier INR 8,000 crore aspiration) reflect cost volatility and potential order momentum risk"
+    ],
+    "bos": [
+      "ICICI Securities highlights specific, dated project catalysts: Central Vista structural steel erection slated for Sep'26, FY27 billing targeted at ~INR 7bn stepping to ~INR 10bn next year, and full completion by FY29; CSMT FY27 billing expected ~INR 5bn; India Jewellery Park FY27 ~INR 1bn rising sharply next year",
+      "Axis flags conversion of L1 orders (notably the ~Rs 500 Cr RML Hospital) into signed contracts as a tangible near‑term trigger",
+      "Both brokers see margin normalisation via rate revisions/price‑escalation clauses and mechanisation capex as levers to unlock upside",
+      "Large order book/order visibility corroborated across brokers (ICICI: ~INR 206.6bn, book‑to‑bill ~4.4x; Axis: Rs 20,663 Cr), supporting execution‑led upside if ramps proceed",
+      "Conviction tempered by concurrent target cuts and Hold ratings (ICICI TP cut to INR 780 vs CMP ~INR 794, Axis TP cut to Rs 755 vs CMP ~Rs 796), indicating limited upside near term despite identified catalysts"
+    ],
+    "brs": [
+      "Worst broker‑flagged risk is regulatory/execution headwind: potential stricter NGT‑led construction curbs in the NCR that could materially hit near‑term execution (ICICI), directly threatening revenue recognition on key projects",
+      "Acute margin pressure evidenced in Q1FY27 (ICICI: OPM ~4%, EBITDA INR 482 mn) with a specific INR 290 mn billing shortfall at AIIMS Jammu and broad labour‑wage inflation in Haryana/UP elevating project costs",
+      "Execution delays or slower mobilisation on marquee projects (Central Vista, CSMT) highlighted as a downside to near‑term revenue recognition (ICICI), making the thesis sensitive to project‑level timelines",
+      "Working‑capital and cash‑flow stress risks: ICICI warns of cash balance decline if collections slip; Axis projects OCF/EBITDA only ~16% in FY27E and very low closing cash, implying tighter liquidity if WC doesn’t improve",
+      "Contract/conversion risk: Axis notes at least one sizeable project fell through due to fixed‑price constraints and flags L1 conversion risk, underscoring potential order‑book slippage",
+      "Both brokers simultaneously cut estimates and downgraded to Hold, signalling that these risks are material enough to temper the investment case even with a large order book"
+    ],
+    "nps": [
+      "Aug 14, 2026: Q1 results announcement cites consolidated PAT of Rs 103.9m; cleared the +0.2 margin filter (positive 0.5/neutral 0.5) but is a routine disclosure with no beat/order/partnership catalyst",
+      "Aug 14, 2026: Second Q1 results notice (positive 0.2/neutral 0.8) similarly administrative — publication of standalone and consolidated results — with no company-specific growth trigger",
+      "Aug 17, 2026: Investor presentation release (neutral 1.0) underscores that positive-leaning coverage in the window lacked a concrete, thesis-moving development"
+    ],
+    "nns": [
+      "Aug 17, 2026: Article reports a 79.7% YoY collapse in consolidated PAT to Rs 103.9m (from Rs 512.1m), a material company-specific earnings negative",
+      "Same piece notes the stock fell 7.7% intraday to Rs 773, the largest six-month drop, and is down 18.9% YTD — confirming tangible market impact",
+      "Despite 12% YoY revenue growth cited, the profit deterioration and price reaction anchor the negative signal to the quarter’s results",
+      "A duplicate article on the same day repeats this development; treated as the same underlying event to avoid double-counting; no enforcement/fraud/default reported, so no auto-cap applies"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 18,
+      "broker": 20,
+      "news": 0
+    },
+    "max_age_days": 20,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/AHLUCONT/concall/Q1FY27/score_6a87c8958509acd76633f292.json",
+      "anchor_date": "2026-08-20T18:07:33.000Z",
+      "age_days": 18,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a87c8958509acd76633f292",
+        "run_name": "AHLUCONT_Q1FY27_6a87c8958509acd76633f292"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/AHLUCONT/broker/Q1FY27/score_1ef0e1f379f4aa40a13dc9d6_n2.json",
+      "anchor_date": "2026-08-18",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "1ef0e1f379f4aa40a13dc9d6",
+          "b19976767a166489498e365d"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/AHLUCONT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

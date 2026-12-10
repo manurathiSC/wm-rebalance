@@ -1,0 +1,99 @@
+ticker: POWERGRID
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30-Sep-2026)", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-10}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/Pos_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-10}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-10}
+  - {path: "cycles/2026Q4/stocks/POWERGRID/concall/Q2FY27/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json", kind: concall_summary, period: "Q2 FY27 / FY27 guidance", doc_date: 2026-11-10}
+business_type: regulated_return
+template_fit: fits
+template_fit_reason: "Core transmission (TBCB and RTM under the transmission service agreement) is 92.8% of Q2 FY27 consolidated total income (d) 11,191 / 12,055. Consultancy, telecom, smart metering and data centre are small adjacencies, each named in segments."
+template_fit_source: "deck p.16 (consolidated P&L); deck p.13 (works in hand split); deck p.21-22 (adjacencies)"
+segments:
+  - {name: "Transmission (regulated: TBCB and RTM)", what_it_does: "builds and runs inter-state and intra-state transmission lines and substations; 1,87,576 ckm and 6,49,116 MVA in operation", share: "92.8% of Q2 FY27 total income (d) 11,191 / 12,055", base: "consolidated, Q2 FY27", source: "deck p.5, p.16"}
+  - {name: "TBCB (tariff-based competitive bidding) projects", what_it_does: "transmission projects won by bidding, held in SPVs; part of the transmission line", share: "89% of works in hand, Rs 1.95 lakh cr", base: "works in hand 30-Sep-26, incl CWIP Rs 55,419 cr", source: "deck p.13"}
+  - {name: "RTM (regulated tariff mechanism) projects", what_it_does: "regulated transmission projects; part of the transmission line", share: "11% of works in hand, Rs 0.25 lakh cr", base: "works in hand 30-Sep-26", source: "deck p.13"}
+  - {name: "Consultancy (domestic and international)", what_it_does: "consultancy services; Saudi Arabia added in Q2 FY27", share: "3.3% of Q2 FY27 total income (d) 396 / 12,055", base: "consolidated, Q2 FY27", source: "deck p.16, p.21"}
+  - {name: "Telecom (POWERGRID Telecom Services, PowerTel)", what_it_does: "bandwidth backbone (100% backbone availability), data-centre and 400G links, ILD services", share: "1.9% of Q2 FY27 total income (d) 229 / 12,055 (P&L line); Rs 283 cr telecom revenue before elimination of inter-segment revenue", base: "consolidated, Q2 FY27", source: "deck p.16; deck p.21 (slide note: before elimination of inter-segment revenue)"}
+  - {name: "Smart metering (PESL)", what_it_does: "smart-meter installations for UGVCL (20.4 lakh of 36.5 lakh) and MGVCL (16.4 lakh of 33.6 lakh)", share: "Rs 202 cr in Q2 FY27 (d) 1.7% of total income 202 / 12,055", base: "Q2 FY27", source: "deck p.21"}
+  - {name: "Data centre (Telecom Data Centre; pilot at Manesar)", what_it_does: "sovereign cloud, 1,000 racks, 14 MW, Tier-III; expected commissioning FY2027; second site in southern India on land secured per concall", share: "not_in_this_document", base: "n/a", source: "deck p.13, p.22; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (data centre bullets)"}
+  - {name: "Storage (BESS) under regulated RTM route", what_it_does: "integrated storage under Section 62 RTM route; regional clearances and petitions filed; BESS Rs 250 cr in works in hand", share: "not_in_this_document", base: "n/a", source: "concall: Overall/Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e (storage bullets); deck p.13"}
+  - {name: "International transmission and cross-border", what_it_does: "pursuing projects in South Asia, Middle East, Africa, South America, Europe, Australia and North America; International Rs 220 cr and cross-border Rs 275 cr in works in hand", share: "not_in_this_document", base: "n/a", source: "deck p.13, p.21"}
+  - {name: "Subsidiary SPVs (28 SPVs to merge into 2)", what_it_does: "SPV rationalisation; named surviving SPVs are POWERGRID Ghiror Transmission Ltd and POWERGRID South Olpad Transmission Ltd", share: "not_in_this_document", base: "n/a", source: "deck p.5"}
+  - {name: "Joint ventures (names not in pack)", what_it_does: "equity-method JV share of profit; Q2 FY27 loss Rs 3 cr consolidated", share: "not_in_this_document", base: "n/a", source: "deck p.16; deck p.20 (dividend from JVs Rs 60 cr)"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated PAT Rs 3,867 cr, +8% YoY; transmission charges Rs 11,191 cr, +4% YoY and +3% QoQ", period: "Q2 FY27", base: consolidated, source: "deck p.16"}
+  - {fact: "FY27 capex guidance Rs 37,000-40,000 cr and capitalisation guidance Rs 25,000-30,000 cr; concall says capex raised from Rs 37,000 cr toward Rs 40,000 cr", period: "FY27", base: consolidated, source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json; OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "Works in hand Rs 2.20 lakh cr; bidding pipeline Rs 67,233 cr (28 projects under bidding Rs 63,086 cr plus Rs 4,147 cr to be floated)", period: "30-Sep-26 / 31-Oct-26", base: "n/a", source: "deck p.13, p.14"}
+  - {fact: "H1 FY27 TBCB wins: nine ISTS and two intra-state projects with annual tariff Rs 8,107 cr (ISTS Rs 7,664 cr, intra-state Rs 443 cr)", period: "H1 FY27", base: "n/a", source: "deck p.12; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "Commissioned Q2 FY27: 981 ckm lines and 14,600 MVA; H1 FY27: 2,616 ckm and 25,100 MVA", period: "Q2 FY27 / H1 FY27", base: "n/a", source: "deck p.6; concall: OverallSummary_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.txt"}
+  - {fact: "Main execution constraint is right-of-way and state clearances rather than equipment; market-rate land compensation may raise project cost, quantum unclear", period: "Q2 FY27 call", base: "n/a", source: "concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (Right-of-way; land compensation bullets); Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {fact: "Reported growth held back by regulatory timing: Rs 354 cr regulatory impact and Rs 193 cr non-recurring items in the Q2 operating income bridge (Rs 887 cr increase in operating income, net Rs 340 cr after both items)", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.17; concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json (Regulatory and tariff timing bullet)"}
+kpis:
+  - {id: transmission_charges, name_in_document: "Transmission charges", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 11191, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: total_income, name_in_document: "Total income", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 12055, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: ebitda_gross_margin, name_in_document: "EBITDA - Gross Margin", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 10166, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: pat, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 3867, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: pat_h1, name_in_document: "Profit after tax (H1)", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 7465, period: "H1 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: pat_standalone, name_in_document: "Profit after tax (standalone)", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 3819, period: "Q2 FY27", base: standalone, source: "deck p.18"}}
+  - {id: availability, name_in_document: "System availability", unit: "%", disclosed: yes, where: "deck p.5, p.8", kind: own, latest: {value: 99.81, period: "H1 FY27", base: "n/a", source: "deck p.8"}}
+  - {id: tripping_per_line, name_in_document: "Tripping per line", unit: "count", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 0.17, period: "H1 FY27", base: "n/a", source: "deck p.8"}}
+  - {id: commissioned_ckm, name_in_document: "Transmission lines commissioned", unit: "ckm", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 981, period: "Q2 FY27", base: "n/a", source: "deck p.6"}}
+  - {id: commissioned_mva, name_in_document: "Transformation capacity commissioned", unit: "MVA", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 14600, period: "Q2 FY27", base: "n/a", source: "deck p.6"}}
+  - {id: receivable_days, name_in_document: "Receivable days (dues beyond 45 days)", unit: "days", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 10.54, period: "Q2 FY27", base: "n/a", source: "deck p.15"}}
+  - {id: realisation_rate, name_in_document: "Realisation rate", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 102.1, period: "H1 FY27", base: "n/a", source: "deck p.15"}}
+  - {id: works_in_hand, name_in_document: "Transmission works in hand", unit: "Rs lakh cr", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 2.20, period: "30-Sep-26", base: "incl CWIP Rs 55,419 cr", source: "deck p.13"}}
+  - {id: bidding_pipeline, name_in_document: "TBCB bidding pipeline (total approved cost)", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 67233, period: "31-Oct-26", base: "n/a", source: "deck p.14"}}
+  - {id: debt_equity_split, name_in_document: "Debt : Equity", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: "59:41", period: "30-Sep-26", base: consolidated, source: "deck p.19"}}
+  - {id: net_worth, name_in_document: "Net worth", unit: "Rs cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 106748, period: "30-Sep-26", base: consolidated, source: "deck p.19"}}
+  - {id: roe_h1, name_in_document: "Return on net worth (H1, not annualised)", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 6.99, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: eps_h1, name_in_document: "Earnings per share (H1, not annualised)", unit: "Rs", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 8.03, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: esg_crisil, name_in_document: "CRISIL ESG score", unit: "0-100", disclosed: yes, where: "deck p.23", kind: own, latest: {value: 66, period: "Sep-26", base: "n/a", source: "deck p.23"}}
+guidance:
+  - {item: "FY27 capex", status: given, value: "Rs 37,000-40,000 cr", source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "FY27 capitalisation", status: given, value: "Rs 25,000-30,000 cr, intact", source: "deck p.7; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Capex beyond FY27", status: given, value: "qualitative only: expected to stay materially above Rs 40,000 cr (management, no year given)", source: "concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Pang evacuation scheme", status: given, value: "changed from HVDC to EHVAC 3.75 GW; about Rs 31,000 cr; discussed at 44th NCT on 29 Oct 2026", source: "deck p.13; concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Data centre commissioning", status: given, value: "expected in FY2027 (Telecom Data Centre)", source: "deck p.22"}
+  - {item: "HVDC awards", status: given, value: "some awards may come by FY28; no number given", source: "concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Project timing", status: given, value: "most projects on schedule if clearances improve; revised timeline applies to new bids only", source: "concall: Plan_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {item: "Net debt or borrowing plan", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+  - {item: "Tariff or RoE outlook", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pb_vs_regulated_roe]
+  cross_check: [pe_on_5y_avg_eps, dividend_yield]
+  not_used: ["ev_ebitda_ttm as the main measure (regulated utility; default)", "ev_ebitda_ttm without CWIP adjustment (CWIP of about Rs 55,419 cr consolidated earns nothing until capitalised)"]
+  reason: "Regulated transmission earns an allowed return on equity, so P/B against that return fits; the non-regulated lines are each small."
+  follows: "infra/transmission note section 4"
+  needs_input: ["pb_vs_regulated_roe: allowed RoE and regulated equity not in valuation_inputs; code computes P/B only"]
+valuation_inputs:
+  - {fact: "Market cap about Rs 2.42 lakh cr (date not stated on the slide)", source: "deck p.5"}
+  - {fact: "Net worth Rs 1,06,748 cr consolidated, Rs 1,06,090 cr standalone; book value per share Rs 114.78 consolidated", balance_sheet_date: "30-Sep-26", base: "consolidated and standalone", source: "deck p.19"}
+  - {fact: "Debt Rs 1,51,207 cr at 30-Sep-26 (same figure shown for standalone and consolidated)", balance_sheet_date: "30-Sep-26", base: "as shown", source: "deck p.19"}
+  - {fact: "Gross fixed assets Rs 3,29,852 cr consolidated, Rs 2,80,070 cr standalone; CWIP Rs 55,419 cr consolidated, Rs 7,186 cr standalone", balance_sheet_date: "30-Sep-26", source: "deck p.19"}
+  - {fact: "Works in hand Rs 2.20 lakh cr (TBCB Rs 1.95 lakh cr, RTM Rs 0.25 lakh cr); Pang scheme Rs 0.31 lakh cr listed separately and the footnote says the total excludes Pang-Kaithal HVDC", as_of: "30-Sep-26", source: "deck p.13"}
+  - {fact: "Bidding pipeline Rs 67,233 cr (ISTS 10 projects Rs 45,620 cr; InSTS 18 projects Rs 17,466 cr); GEC-III total Rs 1.86 lakh cr (InSTS Rs 1.36 lakh cr, BESS Rs 50,000 cr)", as_of: "31-Oct-26", source: "deck p.14"}
+  - {fact: "H1 FY27 TBCB wins annual tariff Rs 8,107 cr (ISTS Rs 7,664 cr; intra-state Rs 443 cr)", source: "deck p.12"}
+  - {fact: "Equity in TBCB SPVs (standalone): operational Rs 10,684 cr, under construction Rs 4,642 cr", balance_sheet_date: "30-Sep-26", base: standalone, source: "deck p.20"}
+  - {fact: "Short-term loan Rs 400 cr (standalone, incl bill discounting); H1 FY27 funds tied up: JBIC JPY 80 bn, SBI Rs 10,000 cr, UBI Rs 5,000 cr, bonds Rs 2,000 cr", source: "deck p.20"}
+  - {fact: "Ratings: domestic CRISIL, ICRA and CareEdge AAA; international S&P BBB (Stable, reaffirmed Sep-26), Fitch BBB-, Moody's Baa3 (Stable, reaffirmed Aug-26)", source: "deck p.4"}
+  - {fact: "Government of India holds 51.34% (date not stated); FII 24.03%, DII 20.91% per slide", source: "deck p.5"}
+  - {fact: "Share count and pledge data: not in the documents read", source: "deck (whole); concall files (whole)"}
+  - {fact: "No broker target price in the pack", source: "not in documents read"}
+break_signals:
+  - {signal: "Standalone transmission charges H1 FY27 Rs 19,473 cr, -1% YoY; consolidated transmission charges Q2 +4% YoY", source: "deck p.16, p.18"}
+  - {signal: "Standalone EBITDA of Rs 10,295 cr includes other income of Rs 1,851 cr (d) 18% of standalone EBITDA; other income +37% YoY", source: "deck p.18"}
+  - {signal: "Debt up to Rs 1,51,207 cr from Rs 1,35,923 cr YoY (d) +11.2%; standalone finance cost +7% YoY in Q2", source: "deck p.18, p.19"}
+  - {signal: "Realisation rate 102.1% in H1 FY27 vs 102.7% in H1 FY26", source: "deck p.15"}
+  - {signal: "Market-rate land compensation may raise capex; quantum unknown; state-by-state adoption uneven", source: "concall: Neg_POWERGRID_Q2FY27_6af686a1513529a3b5f8450e.json"}
+  - {signal: "Regulatory timing: Rs 354 cr regulatory impact and Rs 193 cr non-recurring impact in the Q2 operating income bridge", source: "deck p.17"}
+web_facts: []
+flags: []

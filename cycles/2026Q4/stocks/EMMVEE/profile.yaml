@@ -1,0 +1,65 @@
+ticker: EMMVEE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/EMMVEE/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30 Sep 2026)", doc_date: 2026-10-14}
+  - {path: "cycles/2026Q4/stocks/EMMVEE/concall/Q2FY27/OverallSummary_EMMVEE_Q2FY27_6ad985937338a8ce7d7d598d.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/EMMVEE/concall/Q2FY27/Pos_EMMVEE_Q2FY27_6ad985937338a8ce7d7d598d.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/EMMVEE/concall/Q2FY27/Neg_EMMVEE_Q2FY27_6ad985937338a8ce7d7d598d.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/EMMVEE/concall/Q2FY27/Plan_EMMVEE_Q2FY27_6ad985937338a8ce7d7d598d.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+business_type: policy_protected_manufacturer
+template_fit: fits
+template_fit_reason: "Pure-play module and cell maker selling into ALMM List-II and DCR demand. The planned 9 GW ingot and wafer plant is not built and is not yet part of the business."
+template_fit_source: "deck p.9, p.14, p.19"
+segments:
+  - {name: "Solar PV modules (integrated line)", what_it_does: "TOPCon modules for IPP, C&I, KUSUM and rooftop demand; installed capacity 10,308 MW at 30 Sep 2026", share: "not_in_document", base: "n/a", source: "deck p.34, p.14"}
+  - {name: "Solar cells (TOPCon)", what_it_does: "installed capacity 2,943 MW; Q2 FY27 output 513 MW at 89% utilisation; ALMM List-II cell product", share: "not_in_document", base: "n/a", source: "deck p.34, p.7"}
+  - {name: "Integrated expansion, 6 GW (Unit 7)", what_it_does: "6.00 GW modules and 6.00 GW cells; module line due Dec 2026, cell line due Mar 2027; project cost about Rs 5,500 cr", share: "not yet operating", base: "n/a", source: "deck p.9, p.16; concall: Plan_EMMVEE_Q2FY27_... item 2"}
+  - {name: "Ingot and wafer backward integration (planned)", what_it_does: "9 GW facility in two phases (5 GW in FY29, 4 GW in FY30), timing tied to ALMM-III and market conditions; not yet built", share: "not yet built", base: "n/a", source: "deck p.9; concall: Plan_EMMVEE_Q2FY27_... item 3"}
+  - {name: "Ancillary BOM components (planned, phased)", what_it_does: "diversifying into ancillary module components to capture a larger share of bill of materials", share: "not_in_document", base: "n/a", source: "deck p.10"}
+company_leads_with:
+  - {fact: "Cell capacity from 2.94 GW to 8.94 GW (+204%) and module capacity from 10.3 GW to 16.3 GW (+58%) through the 6 GW integrated expansion", period: "Sep 2026 to FY27/early FY28", base: "company", source: "deck p.10 (d) 2.94 + 6.0 = 8.94; 10.3 + 6.0 = 16.3; timing deck p.9"}
+  - {fact: "Q2 FY27 order inflow 1.5 GW, which management calls the highest quarterly intake ever; order book 10,308 MW (about 10.4 GW) at 30 Sep 2026", period: "Q2 FY27", base: "company (MW)", source: "deck p.6, p.34; concall: Pos_EMMVEE_Q2FY27_... item 5"}
+  - {fact: "Net profit H1 FY27 Rs 7,623 mn, +79% YoY (Rs 4,255 mn); finance costs Rs 205 mn vs Rs 1,084 mn (-81%, d), after debt repayment from IPO proceeds", period: "H1 FY27", base: "consolidated (deck p.35 note on restated consolidated PAT)", source: "deck p.12, p.35; concall: OverallSummary_EMMVEE_Q2FY27_..."}
+  - {fact: "Revenue from operations H1 FY27 Rs 31,319 mn, +45% (Rs 21,588 mn); Q2 FY27 Rs 15,764 mn, +39% (Rs 11,310 mn); EBITDA margin 35%", period: "H1 FY27 and Q2 FY27", base: "consolidated (p.12 table not labelled; p.35 note)", source: "deck p.12, p.6"}
+  - {fact: "Operating cash flow H1 FY27 Rs 4,099 mn vs FY26 full year Rs 2,001 mn; H1 purchase of PPE and CWIP Rs 11,118 mn", period: "H1 FY27", base: "not stated on the cash flow page", source: "deck p.32"}
+  - {fact: "Utilisation: modules 44% and cells 89% in Q2 FY27; management expects cells near 90% for two more quarters and modules in a 45-60% range", period: "Q2 FY27 (outlook next two quarters)", base: "company", source: "deck p.7, p.34; concall: Plan_EMMVEE_Q2FY27_... item 9"}
+  - {fact: "Management estimate: domestic module demand may grow about 64% YoY on the current installation trajectory (management view, not a company figure)", period: "FY27 outlook", base: "domestic market", source: "concall: Pos_EMMVEE_Q2FY27_... item 2; Plan_EMMVEE_Q2FY27_... item 1"}
+kpis:
+  - {id: module_output_mw, name_in_document: "Production: Solar PV modules", unit: "MW", disclosed: yes, where: "deck p.8, p.34", kind: own, latest: {value: 952, period: "Q2 FY27", base: company, source: "deck p.8"}}
+  - {id: cell_output_mw, name_in_document: "Production: Solar cells", unit: "MW", disclosed: yes, where: "deck p.8, p.34", kind: own, latest: {value: 513, period: "Q2 FY27", base: company, source: "deck p.8"}}
+  - {id: module_utilisation, name_in_document: "Effective capacity utilisation: modules", unit: "%", disclosed: yes, where: "deck p.7, p.34", kind: own, latest: {value: 44, period: "Q2 FY27", base: company, source: "deck p.34"}}
+  - {id: cell_utilisation, name_in_document: "Effective capacity utilisation: cells", unit: "%", disclosed: yes, where: "deck p.7, p.34", kind: own, latest: {value: 89, period: "Q2 FY27", base: company, source: "deck p.7"}}
+  - {id: order_book_mw, name_in_document: "Order book", unit: "MW", disclosed: yes, where: "deck p.6, p.11, p.34", kind: own, latest: {value: 10308, period: "30 Sep 2026", base: company, source: "deck p.34"}}
+  - {id: order_inflow_gw, name_in_document: "New order inflow", unit: "GW", disclosed: yes, where: "deck p.6, p.7", kind: own, latest: {value: 1.5, period: "Q2 FY27", base: company, source: "deck p.6"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 35.3, period: "Q2 FY27", base: "not labelled on p.6", source: "deck p.6"}}
+  - {id: net_debt_to_equity, name_in_document: "Net Debt / Equity", unit: "x", disclosed: yes, where: "deck p.6, p.35", kind: own, latest: {value: 0.12, period: "30 Sep 2026", base: "consolidated (deck p.35 definition)", source: "deck p.6"}}
+guidance:
+  - {item: "FY27 EBITDA", status: given, value: "about Rs 2,400 cr, range Rs 2,200-2,400 cr; H1 EBITDA Rs 1,105 cr, so H2 needs about Rs 1,295 cr (d) 2,400 - 1,105", perimeter: "perimeter not stated", source: "concall: Plan_EMMVEE_Q2FY27_... item 10; OverallSummary_EMMVEE_Q2FY27_..."}
+  - {item: "Module capacity", status: given, value: "16.3 GW modules once the 6 GW line is commissioned (module line due Dec 2026)", perimeter: "company, integrated 6 GW expansion", source: "deck p.9, p.10; concall: Plan_EMMVEE_Q2FY27_... item 2"}
+  - {item: "Cell capacity", status: given, value: "8.94 GW cells; cell line due Mar 2027 (deck p.9)", perimeter: "company, integrated 6 GW expansion", source: "deck p.9, p.10, p.19"}
+  - {item: "Ingot and wafer (planned)", status: given, value: "9 GW in phases of 5 GW (FY29) and 4 GW (FY30); capex Rs 5,000-5,500 cr; conditional on ALMM-III", perimeter: "company, planned", source: "deck p.9; concall: Plan_EMMVEE_Q2FY27_... item 3"}
+  - {item: "Order delivery", status: given, value: "about 5.0-5.5 GW of the 10.4 GW order book delivered over the next 12-15 months", perimeter: "company order book", source: "concall: OverallSummary_EMMVEE_Q2FY27_...; Plan_EMMVEE_Q2FY27_... item 14"}
+  - {item: "Utilisation", status: given, value: "cells near 90% for two quarters; modules 45-60%, peak average about 60-65%", perimeter: "company", source: "concall: Plan_EMMVEE_Q2FY27_... items 9 and 20"}
+  - {item: "Prices", status: given, value: "prices may soften somewhat while margins stay intact (qualitative)", perimeter: "company", source: "concall: Plan_EMMVEE_Q2FY27_... item 17"}
+  - {item: "State incentives", status: given, value: "25% capital subsidy already disclosed on the earlier cell project; further state incentives expected; not included in guidance", perimeter: "company, state schemes", source: "concall: Plan_EMMVEE_Q2FY27_... item 8"}
+  - {item: "EBITDA margin", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole); concall OverallSummary says margins near 35% and no negative pressure from the current order book, but gives no margin target"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Equity share capital Rs 1,385 mn at Rs 2 face value, about 692.5 mn shares (d) 1,385 / 2; H1 basic EPS Rs 11.0 on PAT Rs 7,623 mn gives about 693 mn (d) 7,623 / 11.0", share_count: "post-IPO (listed 18 Nov 2025); no fundraise pending in the pack", source: "deck p.31 (equity), p.30 (EPS), p.15 (listing), p.32 (IPO proceeds)"}
+  - {fact: "Borrowings Rs 9,105 mn (non-current 8,496 + current 609, d); cash Rs 3,795 mn; bank balances other than cash Rs 25 mn; net debt Rs 5,285 mn ex leases (d); total equity Rs 43,901 mn", balance_sheet_date: "30 Sep 2026", base: "consolidated (deck p.35 definition)", source: "deck p.31; ratio 0.12x on deck p.6"}
+  - {fact: "Lease liabilities Rs 1,976 mn (non-current 1,574 + current 402, d)", balance_sheet_date: "30 Sep 2026", base: "consolidated", source: "deck p.31"}
+  - {fact: "FY26 revenue Rs 50,499 mn and EBITDA Rs 17,344 mn (34%); FY25 revenue Rs 23,356 mn and EBITDA Rs 7,219 mn (31%)", base: "consolidated (deck p.35 definition)", source: "deck p.35, p.30"}
+  - {fact: "6 GW project: cost about Rs 5,500 cr, hard costs about Rs 4,600 cr, debt about Rs 3,300 cr. 9 GW ingot and wafer capex Rs 5,000-5,500 cr, stated as Rs 600-650 cr per GW and funded largely from internal accruals (d) 5,000 / 9 = 556 and 5,500 / 9 = 611 per GW, so the per-GW range sits slightly above the total", source: "deck p.9"}
+  - {fact: "State capital subsidy: 25% on the earlier cell project; further state incentives expected for the current and upcoming projects; not in guidance", source: "concall: Plan_EMMVEE_Q2FY27_... item 8"}
+  - {fact: "Module order book split: IPPs 53%, C&I 24%, others 22%", base: "order book, Q2 FY27", source: "deck p.11"}
+break_signals:
+  - {signal: "Borrowings rose from Rs 1,772 mn (31 Mar 2026, d 489 + 1,283) to Rs 9,105 mn (30 Sep 2026); H1 proceeds from borrowings Rs 8,007 mn", source: "deck p.31, p.32"}
+  - {signal: "Trade receivables Rs 8,194 mn at H1 FY27, vs Rs 6,950 mn at FY26 and Rs 1,903 mn at FY25 (4.3x in 18 months, d)", source: "deck p.31"}
+  - {signal: "Inventories Rs 18,842 mn at H1 FY27, vs Rs 17,106 mn at FY26 and Rs 7,584 mn at FY25", source: "deck p.31"}
+  - {signal: "Trade payables (others) fell to Rs 4,024 mn from Rs 8,633 mn at FY26", source: "deck p.31"}
+  - {signal: "Module utilisation 44% in Q2 FY27 while the new module line is not due until Dec 2026; management expects 45-60%", source: "deck p.7, p.9, p.34; concall: Plan_EMMVEE_Q2FY27_... item 9"}
+  - {signal: "Management expects prices to soften somewhat; cost gains (silver use cut from about 220 mg to 60-65 mg, M10R to G12R) are the offset", source: "concall: Plan_EMMVEE_Q2FY27_... item 17; Pos_EMMVEE_Q2FY27_... item 7"}
+  - {signal: "Some C&I projects may slip past the Dec 2026 commissioning date because of installation and grid-connection timelines", source: "concall: Plan_EMMVEE_Q2FY27_... item 11; deck p.9"}
+web_facts: []
+flags: []

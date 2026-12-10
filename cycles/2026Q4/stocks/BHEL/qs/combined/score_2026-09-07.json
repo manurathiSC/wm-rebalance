@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "BHEL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for BHEL"
+    ],
+    "rss": [
+      "no concall score found for BHEL"
+    ],
+    "bos": [
+      "ICICI Securities reiterates Buy with a revised TP of INR 520 (from INR 450), implying ~+20% upside from CMP 435, and lifts the applied multiple to 40x from 35x",
+      "Specific demand catalyst cited: India's plan to add 97GW of thermal capacity by FY35, positioning BHEL as a prime beneficiary of policy-driven thermal additions",
+      "Execution-led recovery evidenced in Q1FY27: revenue up ~40% YoY, EBITDA INR 5bn, PAT INR 3.8bn, margins at 6.5% driven by power-segment execution and higher-realisation new orders",
+      "Order visibility strengthened: Q1FY27 order inflow of INR 267bn and an order book of ~INR 2.6trn (~7.2x TTM sales)",
+      "Cross-broker corroboration of pipeline quality and wins: PL highlights INR 210bn Meja EPC award and ~INR 22.5bn Dangote export order plus opportunities in transmission/HVDC, defence, rail, nuclear and coal gasification"
+    ],
+    "brs": [
+      "PL explicitly flags execution delays on large power/EPC projects and order-to-revenue conversion risk as key downsides",
+      "Working-capital and collections risk: PL warns on deterioration in collections and provisioning/balance-sheet volatility; ICICI notes cashflow volatility and sensitivity of liquidity to working-capital and borrowing assumptions",
+      "Policy/order timing dependency: ICICI highlights the single biggest dependency as timing and scale of policy-driven orders; delays in order inflow or a dip in execution would materially undermine the valuation upside",
+      "Broker sentiment divergence on the same date (ICICI Buy vs PL Reduce) indicates risks/valuation concerns are material enough to temper the thesis",
+      "Concentration risk identified by PL if diversification beyond the Power segment lags"
+    ],
+    "nps": [
+      "Major order win: ~₹21,000 crore EPC award from MUNPL for a 3x800 MW thermal plant (2026-06-09) boosted BHEL’s order book by ~10% to ~₹2.63 trillion (book-to-bill ~7x) — a concrete, company-specific catalyst (margin ≈ +0.9).",
+      "Q1FY27 print (2026-07-17): swing to net profit ₹376.71 crore, revenue up 40.3% YoY to ₹7,697.7 crore, EBITDA ₹503.9 crore (6.6% margin), and order inflows ₹26,745 crore driving a record order book of ₹2.60 trillion — evidencing multi-year visibility (margin ≈ +0.9).",
+      "Green hydrogen push with signed collaborations: thyssenkrupp nucera (alkaline electrolyzers; phased localization, joint tendering) and Hystar (PEM electrolyzers; local manufacturing) — named counterparties and execution pathway (2026-07-07 to 2026-08-14; margins ≥ +0.8).",
+      "Strategic diversification: tasked to manufacture India’s first indigenous 360 kW fast chargers for long-haul EVs (2026-07-17; margin ≈ +0.85), expanding addressable market beyond core power equipment.",
+      "Additional order momentum: NTP for 1x800 MW Durgapur project from DVC (2026-06-11; margin ≥ +0.8) supports sustained execution pipeline."
+    ],
+    "nns": [
+      "No articles met the negative-margin filter (margin ≤ −0.2); the news set lacks company-specific adverse events.",
+      "No enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or default/bankruptcy are reported anywhere in the window — no auto-cap triggers.",
+      "A cautionary piece on execution/margins/valuation (2026-06-09) is mixed (margin ≈ +0.1) and does not cite a concrete miss or incident, indicating limited, non-event risk in press coverage.",
+      "Items with potentially cautious tones (e.g., valuation ‘priced in’, a ‘reduce’ stance within broadly positive analyst sentiment on 2026-07-17) are contextual and not tied to an operational or regulatory setback."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 52,
+      "news": 0
+    },
+    "max_age_days": 52,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for BHEL"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BHEL/broker/Q1FY27/score_a7a6bc074f837b6cdb6a4bf7_n2.json",
+      "anchor_date": "2026-07-17",
+      "age_days": 52,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "a7a6bc074f837b6cdb6a4bf7",
+          "fd831338a6c1abb0b67f2b9a"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BHEL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

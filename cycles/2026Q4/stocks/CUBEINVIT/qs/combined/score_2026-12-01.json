@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "CUBEINVIT",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 7
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for CUBEINVIT"
+    ],
+    "rss": [
+      "no concall score found for CUBEINVIT"
+    ],
+    "bos": [
+      "no broker score found for CUBEINVIT"
+    ],
+    "brs": [
+      "no broker score found for CUBEINVIT"
+    ],
+    "nps": [
+      "CRISIL reaffirmed 'AAA/Stable' on multiple long-term instruments and 'A1+' on CP (e.g., NCDs of Rs 6,370m and Rs 10,000m; CP Rs 13,500m) and assigned a new 'AAA/Stable' rating for Rs 6,000m NCDs (2026-09-07) — strong company-specific credit signal (margin ≈ +0.9).",
+      "Successfully accepted bids for Rs 11.50bn 5-year bonds at a 7.50% coupon with AAA rating (2026-09-29) — completed financing at attractive terms (margin ≈ +0.7).",
+      "Planned Rs 11.5bn five-year bond issue with Axis/ICICI as arrangers and anchors for Rs 3.45bn; AAA by Crisil and Icra; bidding set for Sept 28 (2026-09-25) — evidences investor demand and access (margin ≈ +0.6).",
+      "Proactive debt issuance activity ahead of a possible RBI rate hike mentions Cube specifically within a sector context (2026-09-28; margin ≈ +0.2), reinforcing prudent financial management even if partly macro-driven."
+    ],
+    "nns": [
+      "No items fall into the negative pool (margin ≤ −0.2); coverage lacks company-specific disputes, investigations, defaults, or operational missteps.",
+      "Mubadala’s selldown (44.97m units at only ~0.5% discount; 9+ accounts including MFs/insurers; 2026-09-29) is framed as a cleanup block, neutral in tone (margin ≈ 0.0) and not indicative of operating stress.",
+      "Across all articles, no enforcement/fraud/default keywords (CBI, SEBI, ED, IT, fraud, bankruptcy) appear — no auto-caps triggered.",
+      "Macro commentary on potential RBI rate hikes is sector-wide and not a company-specific adverse development."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for CUBEINVIT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for CUBEINVIT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUBEINVIT/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

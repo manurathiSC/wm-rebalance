@@ -1,0 +1,735 @@
+# KPI EXTRACTION FORM: GVT&D
+ticker: GVT&D
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/GVT&D.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/GVT&D/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-10 (10 page markers)
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/OverallSummary_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Neg_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | order_intake_quarter | Order Intake | Rs mn | own | deck p.6, p.8 | Q2 FY27 | not stated in deck
+K02 | order_intake_h1 | Order Intake | Rs mn | own | deck p.6, p.8 | H1 FY27 | not stated in deck
+K03 | revenue_quarter | Revenue | Rs mn | own | deck p.7, p.8 | Q2 FY27 | not stated in deck
+K04 | revenue_h1 | Revenue | Rs mn | own | deck p.7, p.8 | H1 FY27 | not stated in deck
+K05 | order_backlog | Order Backlog | Rs mn | own | deck p.4, p.8 | Sep-26 | not stated in deck
+K06 | ebitda_margin_quarter | EBITDA % | % | own | deck p.7 | Q2 FY27 | not stated in deck
+K07 | ebitda_margin_h1 | EBITDA % | % | own | deck p.7 | H1 FY27 | not stated in deck
+K08 | gross_margin_quarter | Gross Profit % | % | own | deck p.7 | Q2 FY27 | not stated in deck
+K09 | pat_quarter | Profit after Tax | Rs mn | own | deck p.7 | Q2 FY27 | not stated in deck
+K10 | pat_margin_quarter | Profit after Tax % | % | own | deck p.7 | Q2 FY27 | not stated in deck
+K11 | export_share_revenue | Exports (revenue split) | % | own | deck p.8 | Q2 FY27 | not stated in deck
+K12 | export_share_intake | Exports (order split) | % | own | deck p.8 | Q2 FY27 | not stated in deck
+K13 | cash_generation_h1 | Cash generation (before dividend) | Rs bn | own | deck p.4 | H1 FY27 | not stated in deck
+K14 | cash_and_equivalents | Available cash equivalents (incl. cash-pool lending) | Rs bn | own | deck p.4; concall Overall, Pos | Sep-26 | not stated in deck
+K15 | finance_cost_quarter | Finance Cost | Rs mn | own | deck p.7 | Q2 FY27 | not stated in deck
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow | Order inflow | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: YoY growth; large orders; export share
+S02 | order_book | Order book and book-to-bill | as printed | PPT | Q2 FY27 | infra/heavy_electrical: order book / TTM revenue; growth | same as profile kpi order_backlog? (fill from it if it is the same item)
+S03 | revenue_growth | Revenue execution | as printed | quarterly_pnl, PPT | Q2 FY27 | infra/heavy_electrical: revenue growth vs the order book and guidance
+S04 | ebitda_margin | EBITDA margin | as printed | quarterly_pnl | Q2 FY27 | infra/heavy_electrical: vs guided band and the previous year; mix and commodity effects
+S05 | capacity_expansion | Capacity expansion | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: new capacity on schedule (transformers, HVDC, etc.)
+S06 | working_capital_days | Working capital | as printed | annual/half-year balance sheet | Q2 FY27 | infra/heavy_electrical: net working capital days; advances
+S07 | dc_orders | DC orders | as printed | concall, PPT | Q2 FY27 | ai_dc/electrical_infra: DC share of order inflow or named DC orders
+S08 | order_inflow_book | Order inflow and book | as printed | PPT | Q2 FY27 | ai_dc/electrical_infra: total; YoY
+S09 | capacity_additions | Capacity | as printed | PPT | Q2 FY27 | ai_dc/electrical_infra: transformer / switchgear capacity additions on schedule
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_full_year_ebitda_margin | Full-year EBITDA margin | given | concall: Plan_GVT&D_Q2FY27; OverallSummary_GVT&D_Q2FY27 | as stated by the company
+G02 | guidance_base_annual_order_target | Base annual order target | given | concall: Plan_GVT&D_Q2FY27 (annual base order target) | as stated by the company
+G03 | guidance_revenue_growth_medium_term | Revenue growth, medium term | given | concall: Plan_GVT&D_Q2FY27 (revenue growth) | as stated by the company
+G04 | guidance_hvdc_revenue_timing | HVDC revenue timing | given | concall: Plan_GVT&D_Q2FY27 (HVDC); OverallSummary_GVT&D_Q2FY27 | as stated by the company
+G05 | guidance_barmer_hvdc_execution | Barmer HVDC execution | given | concall: Plan_GVT&D_Q2FY27 (Barmer) | as stated by the company
+G06 | guidance_us_related_party_export_order | US related-party export order | given | deck p.9 (approval); concall: Plan_GVT&D_Q2FY27 (order expected H2) | as stated by the company
+G07 | guidance_ge_vernova_usd_900_mn_program_orders | GE Vernova USD 900 mn program orders | given | concall: Plan_GVT&D_Q2FY27 (GE program) | as stated by the company
+G08 | guidance_statcom_orders | STATCOM orders | given | concall: Plan_GVT&D_Q2FY27 (STATCOM) | as stated by the company
+G09 | guidance_capacity_expansion_capex | Capacity expansion capex | given | concall: Pos_GVT&D_Q2FY27; OverallSummary_GVT&D_Q2FY27; Plan_GVT&D_Q2FY27 | as stated by the company
+G10 | guidance_long_range_guidance | Long-range guidance | none_stated_by_company | concall: Plan_GVT&D_Q2FY27 (does not provide long-range guidance) | as stated by the company
+G11 | guidance_pricing_and_margin_pass_through | Pricing and margin pass-through | none_stated_by_company | concall: Neg_GVT&D_Q2FY27 (pricing under slight pressure; no number) | as stated by the company
+G12 | guidance_use_of_excess_cash_shareholder_returns | Use of excess cash / shareholder returns | none_stated_by_company | concall: Plan_GVT&D_Q2FY27 (evaluating uses of excess cash; no decision stated) | as stated by the company
+G13 | guidance_data_centre_demand | Data-centre demand | given | concall: Plan_GVT&D_Q2FY27 (data center) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: GVT&D
+ticker: GVT&D
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/GVT&D/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/OverallSummary_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.txt | concall_summary | Q2FY27 | 2026-11-05
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json | concall_summary | Q2FY27 | 2026-11-05
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Neg_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json | concall_summary | Q2FY27 | 2026-11-05
+- cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json | concall_summary | Q2FY27 | 2026-11-05
+
+===== FILE: cycles/2026Q4/stocks/GVT&D/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+Regd. Office: A-18, First Floor, FIEE Complex Okhla Industrial Area Phase II, New Delhi – 110020 (India). Tel.: +91-11- 41610660 
+ 
+ 
+ 
+ 
+ 
+   October 30, 2026  
+  
+Sub: Analyst Presentation 
+ 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and further to our 
+letter dated October 23, 2026, please find attached presentation in respect of Un-Audited Financial Results of the Company 
+for the quarter and half year ended September 30, 2026 which shall be shared with analysts/ institutional investors for Earnings 
+Conference call scheduled today i.e Friday, October 30, 2026, at 6:00 P.M. (IST). 
+ 
+This is for your information and records.  
+ 
+For GE Vernova T&D India Limited 
+ 
+ 
+ 
+ 
+ 
+Shweta Mehta  
+(Membership No. A18600)  
+Company Secretary & Compliance Officer 
+Contact No.: +91-120-5021500 
+The Secretary  
+BSE Limited 
+Phiroze Jeejeebhoy 
+Towers,  
+Dalal Street  
+Mumbai-400 001 
+ 
+ 
+Code No. 522275 
+The Manager 
+ 
+ 
+Listing Department 
+National Stock Exchange of India Ltd. 
+Exchange Plaza, Bandra Kurla 
+Complex, Bandra (East) 
+Mumbai-400 051 
+Symbol: GVT&D 
+   GE Vernova T&D India Limited 
+   (Formerly known as GE T&D India Limited)  
+   L31102DL1957PLC193993 
+Corporate Office: T-5 & T-6, Plot 1-14, Axis    House, Jaypee 
+Wishtown, Sector-128, Noida-201304, Uttar Pradesh 
+ 
+T +91 120 5021500 
+Email id: secretarial.compliance@gevernova.com 
+Website: 
+https://www.gevernova.com/regions/asia/in/gevernova-td-
+india 
+ 
+ 
+ 
+ 
+ 
+ 
+Dear Sir/Madam, 
+ 
+ 
+Shweta 
+Mehta
+Digitally signed by 
+Shweta Mehta 
+Date: 2026.10.30 
+16:49:09 +05'30'
+
+--- page 2 ---
+© 2023 General Electric Company – All rights reserved. Internal Use Only.
+ANALYST PRESENTATION 
+GE VERNOVA 
+T&D INDIA LTD. 
+Q2 FY 2026
+-27
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+
+--- page 3 ---
+DISCLAIMER
+This presentation has been prepared solely for the use at analyst/ investor presentation . By attending the meeting where this presentation is 
+made, or by reading the presentation slides, you agree to be bound by the following limitations - 
+The forward - looking information and statements can generally be identified by the fact that they do not relate only to historical or current facts . 
+Forward - looking statements sometimes use terminology such as “targets”, “believes”, “expects”, “aims”, “assumes”, “intends”, “plans”, “seeks”, 
+“will”, “may”, “anticipates”, “would”, “could”, “continues”, “estimate”, “milestone” or other words of similar meaning and similar expressions
+ or the 
+negatives thereof . GE Vernova T&D India Limited cannot give assurance to the correctness
+ of such information and statements . 
+By their nature, forward - looking information and statements involve known and unknown risks, uncertainties
+ and other important factors that 
+could cause the actual results, performance
+ or achievements
+ of the Company to differ materially from any future results, performance
+ or 
+achievements
+ that may be expressed
+ or implied by the forward - looking information and statements in this presentation . Should one or more of 
+these risks or uncertainties
+ materialize, or should any underlying assumptions
+ prove to be incorrect, the Company's actual financial condition or 
+results of operations could differ materially from that or those described herein as anticipated, believed, estimated or expected
+Given the aforementioned
+ uncertainties,
+ prospective
+ or present investors are cautioned not to place undue reliance on any of these forward - 
+looking statements
+No part of this presentation, nor the fact of its distribution, should form the basis of, or be relied on in connection with, any contract or 
+commitment or investments decision whatsoever . Investor/prospective
+ advisors must be sought on specific situation from well - informed legal, 
+investment, tax, financial, and management professionals
+This presentation and its contents are confidential and must not be distributed, published or reproduced . This presentation does not constitute 
+a recommendation
+ regarding the securities of the Company .
+2
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+
+--- page 4 ---
+3
+EXECUTIVE SUMMARY
+Q2 FY 26
+-27
+209.3
+214.4
+Jun'26
+Sep'26
+(₹ in billions)
+Order Backlog
+16.1
+24.4
+Q2'26
+Q2'27
+15.4
+20.3
+Q2'26
+Q2'27
++32%
+4.0
+5.8
+Q2'26
+Q2'27
+1.4x
+Order Intake
+Revenue
+Profit before tax
+H1 FY 26
+-27
+214.6
+214.4
+Mar'26
+Sep'26
+Order Backlog
+32.3
+35.8
+H1'26
+H1'27
+Order Intake
+28.7
+38.6
+H1'26
+H1'27
++35%
+7.9
+10.7
+H1'26
+H1'27
+1.3x
+Revenue
+Profit before tax
+Cash generation of 
+10.1* BINR during H1 leading to available cash equivalents of 
+32.5** BINR  
+26.1%
+28.6%
+27.6 %
+27.6%
+*Cash Generation before dividend Payment (
+2,560 MINR)
+**Includes lending to 
+LM Wind Power Blades (India) Private Limited as a part of Cash Pool arrangement
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+POWERING THE FUTURE THROUGH DISCIPLINED EXECUTION AND SUSTAI
++ 52 %
++11%
+
+--- page 5 ---
+4
+Key Executions Q2 FY 26
+-27
+4
+Grid System 
+Intergration
+Power Transformers
+Switchgear 
+– GIS & AIS
+GETCO 
+- Babarzar
+ 
+Commissioned 400 kV 
+GIS, 220 kV AIS bays 
+along with 500 MVA 
+ICTs at Babarzar in 
+Gujarat
+Nepal Electricity 
+Authority
+- 
+Barhabise
+Commissioned 400 kV 
+GIS bays at 
+Barhabise 
+Site in Nepal
+PGCIL- Bidar
+Commissioned 80 MVAr 
+765 kV 1 ph Shunt 
+Reactors 
+Sterlite/
+Resonia
+- 
+Beawar
+Commissioned 110 MVAr 
+765 kV 1 ph Shunt 
+Reactors
+NUPPL 
+- Ghatampur
+Commissioned 275 MVA 
+765 kV 1 ph Generator 
+Transformers
+Zetwerk
+ Narela
+Commissioned 66kV GIS 
+Bays
+Spain Martorell
+Commissioned 220kV GIS 
+Bays
+Senegal 
+-MCA- Bel Air 
+Commissioned 220kV GIS 
+Bays
+Other 
+Commissioning
+Commissioned 765 kV CB for BHEL PG Bikaner II and 
+Bikaner III
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+
+--- page 6 ---
+16,199
+11,370
+16,060
+24,381
+H1
+FY 25-26
+H1
+FY 26-27
+Q2
+Q1
+5
+•
+Supply of 400 kV Generator Transformers and  420 kV GIS package 
+for a major 1,500 MW pumped storage hydro project in the state 
+of Maharashtra
+•
+Supply of 800 kV and 420 kV GIS packages for a transmission 
+project in the state of Andhra Pradesh. 
+•
+Supply of 400 kV Reactors and 420/220 kV GIS package for a TBCB 
+transmission project in the state of Himachal Pradesh
+•
+Supply of 765 kV shunt reactors (110 MVAR & 80 MVAR) for a 
+TBCB transmission project in state of Andhra Pradesh
+•
+Multiple orders for export of AIS/GIS equipment to North 
+America, Europe, Middle East and Africa.
+•
+Multiple orders for supply of Grid Automation packages from state 
+utilities, EPCs for transmission and  data center projects.
+KEY ORDERS BOOKED DURING Q
+-27
+(₹ in millions)
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+Order Intake Q2 & H1 FY 26
+-27
++11%
++52%
+32,259
+35,751
+
+--- page 7 ---
+6
+(₹ in millions)
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+Financial Performance Q2 & H1 FY 26
+-27
+Q2
+FY 26-27
+%
+%
+%
+Q1
+FY 26-27
+Q2
+FY 25-26
+Revenue 
+ 20,270 
+ 100.0 
+ 18,361 
+ 100.0 
+ 15,385 
+ 100.0 
+ 38,631 
+ 100.0 
+ 28,686 
+ 100.0 
+Less : Cost of Goods Sold 
+ 11,245 
+ 55.5 
+ 10,770 
+ 58.7 
+ 8,675 
+ 56.4 
+ 22,015 
+ 57.0 
+ 15,535 
+ 54.2 
+Gross Profit 
+ 9,025 
+ 44.5 
+ 7,591 
+ 41.3 
+ 6,709 
+ 43.6 
+ 16,616 
+ 43.0 
+ 13,151 
+ 45.8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Less : Employee Cost 
+ 1,380 
+ 6.8 
+ 1,123 
+ 6.1 
+ 1,186 
+ 7.7 
+ 2,503 
+ 6.5 
+ 2,158 
+ 7.5 
+Less : Other Expenses 
+ 2,148 
+ 10.6 
+ 1,860 
+ 10.1 
+ 1,559 
+ 10.1 
+ 4,008 
+ 10.4 
+ 3,152 
+ 11.0 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EBITDA 
+ 5,497 
+ 27.1 
+ 4,608 
+ 25.1 
+ 3,965 
+ 25.8 
+ 10,105 
+ 26.2 
+ 7,841 
+ 27.3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Less : Finance Cost 
+ 78 
+ 0.4 
+ 34 
+ 0.2 
+ 22 
+ 0.1 
+ 113 
+ 0.3 
+ 50 
+ 0.2 
+Less : Depreciation 
+ 122 
+ 0.6 
+ 121 
+ 0.7 
+ 116 
+ 0.8 
+ 243 
+ 0.6 
+ 228 
+ 0.8 
+Add  : Other Income 
+ 503 
+ 2.5 
+ 418 
+ 2.3 
+ 186 
+ 1.2 
+ 922 
+ 2.4 
+ 349 
+ 1.2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Profit before Tax 
+ 5,800 
+ 28.6 
+ 4,871 
+ 26.5 
+ 4,013 
+ 26.1 
+ 10,671 
+ 27.6 
+ 7,913 
+ 27.6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Taxes 
+ 1,486 
+7.3% 
+ 1,241 
+6.8% 
+ 1,018 
+6.6% 
+ 2,728 
+7.1% 
+ 2,006 
+7.0%
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Profit after Tax 
+ 4,314 
+21.3% 
+ 3,630 
+19.8% 
+ 2,995 
+19.5% 
+ 7,944 
+20.6% 
+ 5,907 
+20.6%
+%
+H1
+FY 26-27
+%
+H1
+FY 25-26
+
+--- page 8 ---
+7
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+Order, Revenue and Backlog details
+(₹ in millions)
+168,200 , 
+78%
+42,605 , 
+20%
+3,627 , 2%
+Private
+Central Utilities
+& PSU
+State Utilities
+19,272, 
+79%
+5,109, 
+21%
+Domestic
+Exports
+13,832, 
+68%
+6,438, 
+32%
+Domestic
+Exports
+Orders 
+Backlog : 214,432
+Q2’27 Order Intake : 24,381
+Q2’27 Revenue : 20,270
+25,437, 
+71%
+10,314, 
+29%
+Domestic
+Exports
+26,764, 
+69%
+11,867, 
+31%
+Domestic
+Exports
+H1’27 Revenue : 38,631 
+H1’27 
+Order Intake : 35,751
+
+--- page 9 ---
+8
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+Major Related Party Approvals
+Related Party
+Transaction
+Amount MINR
+Validity Period
+Status
+Grid Solutions Middle East FZE
+Sale of goods/material, 
+including project related and 
+other services
+9,000
+One year from the date of 
+passing (AGM 2025 to AGM 
+2026)
+Major anticipated order on 
+hold at customer end
+Grid Solutions SAS
+Sale of goods/material, 
+including project related and 
+other services
+22,000
+One year from the date of 
+passing (AGM 2025 to AGM 
+2026)
+Major anticipated order on 
+hold at customer end
+Approvals Lapsed
+Related Party
+Transaction
+Amount M$
+Validity Period
+Status
+GE Grid Solutions LLC
+Sale and purchase of goods 
+and/or availing and rendering 
+of services, including project 
+related services
+151
+16th May, 2026 to 15th May, 
+2027
+Order under negotiation
+Approvals Active
+
+--- page 10 ---
+THE ENERGY 
+TO CHANGE 
+THE WORLD
+© 2026 GE Vernova and/or its affiliates. All rights reserved.
+9
+Contact us:
+InvestorsRelations.GEVTDIL@gevernova.com
+https://www.gevernova.com/regions/asia/in/gevernova
+- td- india
+
+===== FILE: cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/OverallSummary_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.txt (concall_summary) =====
+Management struck a confident but measured tone, saying the business delivered strong growth while keeping profitability near the top of its target range. Second-quarter order intake rose 52% year on year to INR24.4 billion and revenue increased 32% to INR20.3 billion, while the backlog stood at INR214.4 billion, or more than three years of revenue, giving the company visibility into future conversion. EBITDA reached INR5.5 billion, equal to 27.1% of revenue, and management reiterated full-year margin guidance in the mid-20s even though the recent run rate was higher, noting that mix can create quarter-to-quarter variability. Cash generation remained strong, with INR10.1 billion produced in the first half and cash and equivalents at about INR32.5 billion, supporting a net zero debt position. Management emphasized disciplined execution, broad-based demand in domestic transmission and exports, localization, and continued capacity investment, including roughly INR1,100 crores of capex. Near term, it expects domestic ordering to stay strong, hopes to close a U.S. export order in the second half, and does not expect meaningful HVDC revenue contribution this year or next, with ramp-up only from FY28 onward.
+
+===== FILE: cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json (concall_summary) =====
+- Strong order intake and backlog momentum: The company is seeing robust demand conversion across its core transmission and grid businesses, with second-quarter order book at INR24.4 billion, up 52% year on year, and first-half intake at roughly INR35.8 billion, up 11% year on year. Backlog remains very strong at about INR214.4 billion, providing substantial multi-year revenue visibility and supporting management’s confidence in converting the book profitably over the coming years.
+- Execution strength and revenue growth: Operational execution remains strong, with quarterly revenue rising 32% year on year to INR20.3 billion and first-half revenue increasing 35% to INR38.6 billion. The company also commissioned multiple network augmentation projects in India and overseas, including substations, GIS stations, reactors, and transformer packages, demonstrating effective project delivery and reinforcing its ability to translate orders into revenue.
+- Profitability and cash generation resilience: Profitability improved meaningfully, with profit before tax rising to INR5.8 billion from about INR4 billion a year earlier and profit after tax reaching INR4.3 billion. EBITDA came in at INR5.5 billion, or 27.1% of revenue, at the upper end of the mid-20s guidance range, while H1 EBITDA margin was about 26.2%. The business also generated INR10.1 billion of cash in the first half, lifting cash and cash equivalents to about INR32.5 billion and leaving the company in a net zero debt position with negligible finance costs.
+- High-quality backlog and balanced customer mix: The order book remains well diversified and de-risked, with private customers and central utilities/PSUs forming the overwhelming majority of backlog. Management also highlighted a healthy balance between domestic and export business, which helps reduce concentration risk and supports a more secure earnings profile.
+- Strength in exports and broader geographic demand: Export momentum remains an important positive driver, with equipment and automation orders coming from North America, Europe, the Middle East, Africa, and other regions. Export orders accounted for a meaningful share of both quarterly and half-year revenue, and underlying normal export inflow was described as materially stronger than last year, supported by broader investment activity, tighter supply chains, and certification work completed over the past year.
+- HVDC and next-generation grid opportunity pipeline: The company sees HVDC, STATCOM, energy storage, and other advanced grid solutions as key future growth areas, supported by a strong pipeline and structural grid modernization trends. Management expects at least two to three HVDC projects next year, while also pointing to meaningful future STATCOM ordering in India and a larger addressable market as transmission systems become more digitalized and renewable-integrated.
+- Localization and supply-chain improvement: Localization has advanced materially, especially in HVDC, where transformers, valves, controls, and engineering support are largely already developed or manufactured in India. This reduces supply-chain risk, improves sourcing security, and strengthens competitiveness for future bids, while the company continues to deepen localization through capex and vendor development.
+- Strategic benefits from Trench-related synergies: The Trench acquisition is viewed as a positive strategic catalyst because it should improve access to critical components such as bushings and coils, enhance control over the supply chain, and strengthen the company’s position in HVDC and STATCOM opportunities. Management sees these synergies as improving competitiveness and supply security in India, which could support future order wins and execution.
+- Capacity expansion and operating leverage: The company is progressing a roughly INR10 billion capacity expansion program, with about 20% already incurred, and more than 90% of investment is being directed to existing plants. This approach supports integrated expansion, reduces capex intensity versus peers, and should help unlock operating leverage, higher absolute earnings, and strong return on equity as the backlog is executed.
+- Favorable medium-term demand outlook: Management remains constructive on the demand environment, citing strong domestic TBCB opportunities, a growing intrastate pipeline, and increasing state preference for future 400 kV and 765 kV transmission expansion through TBCB. The company also expects data center-related demand to expand meaningfully as larger facilities require higher-voltage solutions, creating additional medium-term upside.
+
+===== FILE: cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Neg_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json (concall_summary) =====
+- Delayed or Lost Large Export and Related-Party Orders: A set of material export opportunities has been delayed, suspended, or allowed to lapse, reducing near-term backlog conversion and weakening visibility on future revenue from large projects. An approximately INR31 billion related-party export approval for high-voltage switchgear components to the Middle East and France expired after its one-year validity ran out, with the customer order put on hold due to operational planning delays. In addition, a separate large related-party project was not booked after customer approval was withdrawn, and management also indicated that some larger opportunities, including a U.S. data center order, have been delayed or suspended. These issues show that sizable export wins remain vulnerable to customer-side timing, approval, and planning constraints.
+- Longer Project Cycles and Weaker Near-Term Order Visibility: The domestic transmission tender cycle has lengthened materially, making it harder to forecast when the large pipeline will convert into equipment revenue. Management said TBCB project timelines have stretched from roughly 18 to 21 months to about 24 to 30 months, and equipment award decisions now typically arrive 3 to 5 months after a developer wins a project. This longer gap increases uncertainty around the conversion of the approximately INR1 lakh crores pipeline and reduces visibility on how much of it will fructify in any given year, especially for non-transformer products where timing is less predictable.
+- Execution Delays from Supply Chain and Component Bottlenecks: Operational execution remains constrained by supply chain issues and long-lead components, which can delay deliveries even when underlying demand is strong. Management identified supply chain as the principal operating risk, citing high global demand and geopolitical disturbances that could have a severe impact on operations. For 765 kV bushings, lead times remain very long at 15 to 18 months, while transformer delivery timing is also stretched by raw-material delays and factory loading. These constraints increase the risk of shipment slippage, working-capital pressure, and missed timing on project execution.
+- Pressure on Pricing and Margin Protection: Despite higher input costs, pricing remains only slightly firm and does not fully offset inflation, pointing to ongoing margin sensitivity. Management said overall pricing is still under slight pressure when all factors are considered, even though copper prices have risen sharply. This suggests that the company may face difficulty passing through cost increases quickly enough, particularly in competitive or delayed-order environments, which could limit margin expansion and create earnings volatility.
+- Near-Term HVDC Execution Slippage: The HVDC opportunity set remains promising structurally, but near-term execution has been pushed out, reducing the contribution expected in the current financial year. Management said there will be no significant execution from HVDC orders in the current year, and the previously discussed related-party project was never booked because customer approval was withdrawn and the project was put on hold. This means an important growth area is not yet translating into revenue, and realization of the pipeline remains dependent on future approvals and customer action.
+
+===== FILE: cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json (concall_summary) =====
+planned_actions:
+  - Management plans to capitalize on India’s transmission market inflection by expanding long-distance HVDC and HVAC corridors, strengthening automation, smart substations, and predictive maintenance offerings, and supporting flexible AC transmission and storage integration for grid resilience.
+  - The company will continue prioritizing execution excellence on mega projects, especially HVDC, while deepening localization through manufacturing expansion in India and growing its services and software businesses, including grid automation and asset performance management.
+  - Management expects to keep building the services and software franchise by using predictive maintenance and software optimization to help utilities extract more value from existing assets.
+  - The approximately INR10 billion capacity expansion program is progressing, with around 20% already incurred, and management is evaluating uses of excess cash to optimize shareholder returns.
+  - A related-party export approval for approximately $151 million to a U.S. entity remains valid until May 15, 2027, and management expects to conclude the order in H2 of the fiscal year.
+  - Orders linked to GE Vernova’s broader $900 million program are expected to flow to the company, with related-party approval already secured for INR 1,300 crores and finalization in process.
+  - Management expects a strong HVDC pipeline, with 2 to 3 projects likely to come next year, and said HVDC will remain a key focus area.
+  - The company expects the year to be materially stronger than last year on the order side and said the Barmer project, where it has already been declared the lowest bidder, should support order booking in the current quarter.
+  - Some HVDC components are still sourced from external subcontractors and sub-vendors, and management plans to localize these items in the next phase.
+  - Trench Group synergies are expected to support GE Vernova T&D India’s HVDC and STATCOM focus by improving access to bushings, coils, and other complementary products, strengthening competitiveness, and enhancing supply-chain security.
+  - Management expects a sizable portion of STATCOM orders in India to begin in Q4, indicating a pickup in customer ordering activity.
+  - Management reaffirmed full-year EBITDA margin guidance in the mid-20s and said the company remains on track despite H1 EBITDA margin of about 26.2%.
+  - Localization will continue through a mix of company investment and the development of new vendors and products in India, with management having already announced about INR1,100 crores of capex and remaining open to additional investment if needed.
+  - Most 765 kV bushings are still imported because domestic manufacturing capacity is limited, although management expects the product to localize over time as capacity expands in India.
+  - The current Indian data center market is still dominated by 200 to 300 MW facilities operating largely at 220 kV, but management expects larger data centers at 400 kV and 765 kV to significantly expand the addressable market.
+  - Once the valve factory is commissioned, thyristor valve localization will proceed component by component with Indian manufacturers, following the gradual localization path used for GIS.
+  - Management expects the Barmer Power Grid HVDC order to be executed over the next 2 to 4 financial years, with no significant execution impact anticipated in the current financial year.
+  - Management does not see current demand pressure from AI/data center customers, but expects stronger traction from Q4 or next year as projects move from planning to execution.
+  - Management clarified that gross margin is around 45%, not 55% to 57%, and said meaningful HVDC revenue contribution is not expected in the current financial year or the next one, with significant contribution expected only from FY28 onward.
+  - Management said next-year expectations will be communicated in due course and reiterated that the company does not provide long-range guidance.
+  - The company described its capex approach as disciplined and selective, based on market outlook, supply-chain conditions, and shareholder returns, with board-level due diligence before finalizing investment levels.
+  - For the three HDVC projects in Barmer and Navadiya, management said NCT clearance is still pending and expects tendering and awarding to occur in 2027.
+  - The potential 1,150 kV corridor could expand the company’s addressable market, but management said the TAM remains too early to size until the first projects are awarded and the pipeline becomes visible.
+  - States are increasingly indicating that future 400 kV and 765 kV intrastate transmission expansion may move to the TBCB route, suggesting a larger potential addressable pipeline over time.
+  - The company kept its annual base order target at INR70 billion to INR80 billion, signaling no change to its order outlook.
+  - Management kept market guidance unchanged after the GEC III approval, saying a large part of the corridor is already covered under the CEA-issued electricity plan.
+  - The company expects to sustain more than 30% average revenue growth over the next three years, supported by an INR214 billion backlog plus HVDC L1 positioning, and said execution should require only about INR10 billion of capex.
+  - Management said Power Grid will continue to be a recurring tender source through the TBCB pipeline, supporting ongoing project flow.
+  - For the Pusauli HVDC refurbishment, Power Grid has started discussions with the company, but management said there is nothing concrete yet.

@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "NHPC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 3,
+  "qs_weighted": 5.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for NHPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for NHPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for NHPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NHPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "40-year PPA signed with Chhattisgarh State Power Distribution Company (CSPDCL) for the 1.72 GW Kamala hydro project (dated 2026-07-17) — a large, company-specific offtake milestone that enhances project bankability; Cabinet approval cited for Rs 260.7 bn investment",
+      "‘NHPC Signs Chhattisgarh Power Deal’ (2026-07-17) appears to reference the same underlying PPA development; treated as a single milestone rather than multiple items",
+      "Teesta-V Power Station Unit #3 resumed commercial generation on 2026-07-16, restoring capacity and revenue contribution",
+      "Company-specific growth plan coverage (2026-08-10): FY27 capex target ~₹15,000 crore; 8 GW under construction, >10 GW in clearances, and 1.9 GW under S&I — reinforces pipeline strength though less catalytic than the PPA"
+    ],
+    "nns": [
+      "Teesta VI project methane explosion coverage (2026-08-13): 25 worker fatalities; internal documents indicated methane risk was identified months earlier; questions on adequacy/timeliness of safety measures and calls for independent investigation — a severe, company-specific incident bounded to one project",
+      "Arbitration award against NHPC (2026-09-02): tribunal award of INR 3.92 billion plus EUR 1.5 million in the BGS‑SGS‑Soma case, creating a tangible financial liability; two near-identical articles on the same date reflect one underlying event",
+      "Nepal hydropower flood impact piece (2026-09-01): sectoral disaster wiped out ~10% of Nepal’s capacity; NHPC is named among financiers for planned expansion, highlighting potential climate/operational risk to future regional involvement",
+      "Quarterly print and market reaction (2026-08-05): Q1 consolidated net profit down 24.9% QoQ; shares fell 2.3% — a moderate, company-specific negative in the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for NHPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NHPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NHPC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

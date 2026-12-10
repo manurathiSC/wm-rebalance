@@ -1,0 +1,74 @@
+ticker: BIRLACORPN
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/broker/Q2FY27/Main_BIRLACORPN_Q2FY27_d205ef3c594b71e7f67b22bc.json", kind: broker, period: "Q2 FY27 (Axis Direct result update; no company deck in pack)", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/OverallSummary_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/Pos_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/Neg_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/Plan_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Cement is a commodity converter (fuel and clinker spread). The jute division (production down 26% in Q2, profitable) and the captive coal mine are named but not sized in the pack."
+template_fit_source: "broker p.2 (jute, fuel); concall: Pos_BIRLACORPN_Q2FY27 item 1, item 5"
+segments:
+  - {name: "Cement (grey and blended; integrated and grinding plants)", what_it_does: "Ten plants in eight locations, 21.4 mtpa installed incl. subsidiary RCCPL Pvt Ltd; plants include Mukutban (integrated), Kundanganj, Chanderia; blended cement 86% of volume; trade channel 82% of sales", share: "not_in_this_document (revenue split by business not in pack); Q2 volume 4.54 mt, utilisation 85%", base: "Q2 FY27", source: "concall: Overall_BIRLACORPN_Q2FY27 (summary); broker p.2; broker p.4"}
+  - {name: "Premium cement (Perfect Plus and others, nested in cement)", what_it_does: "Premium products sold 2.38 mt in Q2, up 17% YoY; Perfect Plus volume up 21%; premium is 64% of trade-channel sales (not of total)", share: "about 52% of Q2 volume (d) 2.38 / 4.54", base: "Q2 FY27", source: "broker p.2; concall: Pos_BIRLACORPN_Q2FY27 item 3"}
+  - {name: "Jute division", what_it_does: "Raw jute shortage cut operating days; production volume down 26% in Q2; still profitable on higher realisation; modernisation and value-added products planned", share: "not_in_this_document", base: "n/a", source: "broker p.3; concall: Pos_BIRLACORPN_Q2FY27 item 5"}
+  - {name: "RCCPL Private Limited (subsidiary)", what_it_does: "Subsidiary inside the 21.4 mt installed capacity; business not described in the documents read", share: "not_in_this_document", base: "n/a", source: "concall: Overall_BIRLACORPN_Q2FY27 (summary); broker p.2"}
+  - {name: "Captive coal (Bikram mine, Madhya Pradesh)", what_it_does: "Production started; 180,000 t to be supplied in H2 FY27; expected to meet about 15% of fuel needs this year and about 50% eventually; company says price is 20-25% below market fuel", share: "13% of Q2 fuel mix (captive coal); about 15% of FY27 fuel needs (company)", base: "fuel mix", source: "broker p.2; concall: Plan_BIRLACORPN_Q2FY27 item 5; concall: Pos_BIRLACORPN_Q2FY27 item 1"}
+  - {name: "Captive and renewable power", what_it_does: "Renewable power share of total power 32%+ in Q2; target about 45% within one year; captive coal and AFR also used", share: "32%+ of power (renewable)", base: "power consumption", source: "broker p.2; concall: Pos_BIRLACORPN_Q2FY27 item 2"}
+  - {name: "Clinker (purchases and sales)", what_it_does: "Clinker bought from third parties after a planned shutdown carry-over; no clinker sales in Q2", share: "not_in_this_document", base: "n/a", source: "broker p.2; concall: Neg_BIRLACORPN_Q2FY27 item 4"}
+  - {name: "Expansion projects (not yet operating)", what_it_does: "Grinding units at Prayagraj (1.4 mt), Gaya (2.8 mt) and Aligarh (2.0 mt); integrated-unit expansion; clinker grinding unit at Maihar, MP (3.7 mt). Commissioning by FY29", share: "not_in_this_document", base: "n/a", source: "broker p.1; concall: Plan_BIRLACORPN_Q2FY27 item 15"}
+company_leads_with:
+  - {fact: "Q2 EBITDA INR 228 cr, down 25% YoY and 34% QoQ; margin 9.4%, down 440 bps YoY; EBITDA per tonne Rs 502, down 30% YoY", period: "Q2 FY27", base: consolidated, source: "broker p.1; broker p.4"}
+  - {fact: "International petcoke prices up 64% YoY; power and fuel expense up 15% YoY; fuel cost to rise about Rs 100 per tonne more in Q3 FY27 (company)", period: "Q2 FY27 and Q3 FY27 outlook", base: "company", source: "broker p.2; broker p.1; concall: Plan_BIRLACORPN_Q2FY27 item 9"}
+  - {fact: "Q2 PAT INR 37 cr, down 59% YoY (INR 90 cr in Q2 FY26); PBT INR 52 cr against INR 131 cr", period: "Q2 FY27", base: consolidated, source: "broker p.1; broker p.4"}
+  - {fact: "Cement sales volume 4.54 mt, up 7% YoY; H1 volume 9.59 mt, up 6.1%; sales from Kundanganj up 20% and Mukutban up 8%", period: "Q2 FY27 and H1 FY27", base: company, source: "broker p.2; broker p.4 (volume table)"}
+  - {fact: "Premium cement volume 2.38 mt, up 17% YoY; Perfect Plus up 21%", period: "Q2 FY27", base: company, source: "broker p.2"}
+  - {fact: "Blended realisation Rs 5,320 per tonne, up 2% YoY; company cement realisation Rs 4,925 per tonne, up 1.7% YoY (different measure)", period: "Q2 FY27", base: "company", source: "broker p.4; broker p.2"}
+memory_draft_check: []
+kpis:
+  - {id: cement_volume, name_in_document: "Volume (mnt)", unit: "mt", disclosed: yes, where: "broker p.2, p.4", kind: own, latest: {value: 4.54, period: "Q2 FY27", base: company, source: "broker p.4 (table); broker p.2 (text)"}}
+  - {id: blended_realisation, name_in_document: "Blended realisation/tonne", unit: "Rs per tonne", disclosed: yes, where: "broker p.1, p.4", kind: own, latest: {value: 5320, period: "Q2 FY27", base: company, source: "broker p.4"}}
+  - {id: cost_per_tonne, name_in_document: "Cost/tonne", unit: "Rs per tonne", disclosed: yes, where: "broker p.1, p.4", kind: own, latest: {value: 4819, period: "Q2 FY27", base: company, source: "broker p.4"}}
+  - {id: ebitda_per_tonne, name_in_document: "EBITDA/tonne", unit: "Rs per tonne", disclosed: yes, where: "broker p.1, p.4", kind: own, latest: {value: 502, period: "Q2 FY27", base: company, source: "broker p.4"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin (%)", unit: "%", disclosed: yes, where: "broker p.1, p.4", kind: own, latest: {value: 9.4, period: "Q2 FY27", base: consolidated, source: "broker p.1"}}
+  - {id: capacity_utilisation, name_in_document: "Capacity utilisation", unit: "%", disclosed: yes, where: "broker p.1, p.2", kind: own, latest: {value: 85, period: "Q2 FY27", base: company, source: "broker p.2"}}
+  - {id: premium_volume, name_in_document: "Premium cement sales", unit: "mt", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 2.38, period: "Q2 FY27", base: company, source: "broker p.2"}}
+  - {id: renewable_power_share, name_in_document: "Green energy share of power", unit: "%", disclosed: yes, where: "broker p.2; concall: Pos item 2", kind: own, latest: {value: 32, period: "Q2 FY27 (32%+)", base: company, source: "broker p.2"}}
+  - {id: net_debt, name_in_document: "Consolidated net debt", unit: "INR cr", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 2432, period: "30.09.2026 (Jun 26: 2,400)", base: consolidated, source: "broker p.3 (company figure)"}}
+  - {id: incentive_receivable, name_in_document: "Accrued fiscal subsidies and incentives receivable", unit: "INR cr", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 545, period: "closing cumulative, Q2 FY27", base: "state governments", source: "broker p.3"}}
+  - {id: incentives_accrued_q2, name_in_document: "Fiscal incentives accrued in quarter", unit: "INR cr", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 30, period: "Q2 FY27", base: company, source: "broker p.3"}}
+guidance:
+  - {item: "Cement volume FY27", status: given, value: "about 20 mt (reaffirmed in broker text; concall summary says no firm volume forecast)", perimeter: "company, all plants", source: "broker p.1; broker p.2; concall: Overall_BIRLACORPN_Q2FY27"}
+  - {item: "Capacity addition", status: given, value: "about 6.2 mt by FY29 (broker p.1 and p.2); concall Pos item 4 and Plan item 15 say 6.5 mt for FY28 and FY29; schedule unchanged", perimeter: "company, incl. subsidiary RCCPL not stated", source: "broker p.1; broker p.2; concall: Pos_BIRLACORPN_Q2FY27 item 4; concall: Plan_BIRLACORPN_Q2FY27 item 15"}
+  - {item: "Capex FY27 to FY29", status: none_stated_by_company, value: null, perimeter: "company", source: "concall: Plan_BIRLACORPN_Q2FY27 item 16; broker p.3"}
+  - {item: "Fuel cost Q3 FY27", status: given, value: "about Rs 100 per tonne increase sequentially; petcoke to stay high through Q3 and possibly Q4", perimeter: "company, all plants", source: "broker p.1; broker p.2; concall: Plan_BIRLACORPN_Q2FY27 items 3, 9, 17"}
+  - {item: "Captive coal share of fuel", status: given, value: "about 15% of fuel requirement this year; 20-25% cost advantage vs market fuel", perimeter: "company", source: "concall: Plan_BIRLACORPN_Q2FY27 item 5; concall: Pos_BIRLACORPN_Q2FY27 item 1"}
+  - {item: "Renewable power share", status: given, value: "about 45% within one year (from 32%+)", perimeter: "company power", source: "broker p.2; concall: Plan_BIRLACORPN_Q2FY27 item 4"}
+  - {item: "Price recovery", status: none_stated_by_company, value: "trade price rise of Rs 5-10 per bag was initiated in October; management says not durable enough to rely on", perimeter: "company", source: "concall: Plan_BIRLACORPN_Q2FY27 item 1; concall: Plan_BIRLACORPN_Q2FY27 item 11"}
+  - {item: "Demand H2 FY27", status: none_stated_by_company, value: "no firm volume forecast (concall summary); demand expected to soften after UP election cycle", perimeter: "company", source: "concall: Overall_BIRLACORPN_Q2FY27; concall: Plan_BIRLACORPN_Q2FY27 item 6"}
+  - {item: "EBITDA margin", status: none_stated_by_company, value: null, perimeter: "company", source: "concall: Overall_BIRLACORPN_Q2FY27; broker p.1"}
+  - {item: "Incentive recovery (West Bengal)", status: none_stated_by_company, value: "dispute pending in High Court; management hopes for a settlement", perimeter: "West Bengal plant incentives", source: "broker p.3; concall: Neg_BIRLACORPN_Q2FY27 item 5"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "broker p.1 to p.7 (payout ratio blank)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market price Rs 801 (CMP as of 2 Nov 2026) and market capitalisation Rs 6,168 cr (broker p.1); price is a dated market figure, not a view", balance_sheet_date: "n/a", base: "market", source: "broker p.1"}
+  - {fact: "Shares outstanding 7.7 cr (broker p.1); equity share capital Rs 77.01 cr (broker p.5); (d) 77.01 / 7.7 = Rs 10 face value. No fundraise shown in the pack", base: "period end FY26", source: "broker p.1; broker p.5"}
+  - {fact: "Broker target price Rs 1,075 per share, report dated 3 Nov 2026 (Axis Direct)", base: "broker", source: "broker p.1"}
+  - {fact: "Consolidated FY26 net sales Rs 9,656 cr, EBITDA Rs 1,454 cr, other income Rs 117 cr, PAT Rs 571 cr", period: "FY26", base: consolidated, source: "broker p.5"}
+  - {fact: "Consolidated FY26 balance sheet: borrowings Rs 3,151 cr, cash and bank Rs 130 cr, reserves Rs 7,365 cr, net block Rs 9,063 cr, CWIP Rs 471 cr, investments Rs 1,060 cr (broker estimates page 5 is the source of these FY26 actuals)", balance_sheet_date: "31.03.2026", base: consolidated, source: "broker p.5"}
+  - {fact: "Net debt Rs 2,432 cr at 30.09.2026 (company, consolidated) against Rs 2,400 cr at Jun 2026; (d) balance-sheet FY26 borrowings less cash = Rs 3,021 cr (does not match ratio page)", balance_sheet_date: "30.09.2026", base: consolidated, source: "broker p.3; broker p.5; broker p.7"}
+  - {fact: "Accrued fiscal incentives receivable from state governments Rs 545 cr, closing Q2 FY27; no cash received in the quarter; West Bengal disputed incentives pending in High Court (amount not stated)", balance_sheet_date: "30.09.2026", base: "state governments", source: "broker p.3; concall: Neg_BIRLACORPN_Q2FY27 item 5"}
+  - {fact: "Expansion to 6.2 mt by FY29: Prayagraj 1.4 mt, Gaya 2.8 mt, Aligarh 2.0 mt (d) sum 6.2; Maihar clinker grinding 3.7 mt; capex per project and annual capex not given", base: "project", source: "broker p.1; concall: Plan_BIRLACORPN_Q2FY27 item 15"}
+  - {fact: "Q2 FY27 PAT Rs 37 cr and EPS Rs 4.9 (broker p.1)", period: "Q2 FY27", base: consolidated, source: "broker p.1"}
+break_signals:
+  - {signal: "Trade pricing soft: Central India trade prices depressed; competitors diluting premiums; price rise fragile", source: "broker p.2; concall: Neg_BIRLACORPN_Q2FY27 item 1"}
+  - {signal: "Fuel inflation: power and fuel per tonne Rs 1,115 in Q2 vs Rs 950 in Q1 FY27 (+17% QoQ, broker table); Q3 fuel up about Rs 100 per tonne", source: "broker p.4; broker p.1"}
+  - {signal: "Net debt up QoQ (Rs 2,400 cr to Rs 2,432 cr) as pet coke inventory absorbs cash", source: "broker p.3; concall: Neg_BIRLACORPN_Q2FY27 item 4"}
+  - {signal: "Cash conversion: no incentive cash in Q2 on Rs 545 cr accrued receivable; company says near-term relief limited", source: "broker p.3; concall: Neg_BIRLACORPN_Q2FY27 item 5"}
+  - {signal: "Demand: drought in Maharashtra and Rajasthan, flood and election disruption; company declined firm volume forecast", source: "concall: Neg_BIRLACORPN_Q2FY27 item 3; concall: Overall_BIRLACORPN_Q2FY27"}
+  - {signal: "Broker cut estimates after Q2: FY27E EBITDA -6% and PAT -8%; FY28E EBITDA -8% and PAT -12% (broker's change, not a company figure)", source: "broker p.1; broker p.4"}
+web_facts: []
+flags: []

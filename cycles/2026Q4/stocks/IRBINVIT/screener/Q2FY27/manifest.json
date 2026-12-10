@@ -1,0 +1,14 @@
+{
+  "ticker": "IRBINVIT",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/IRBINVIT/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "ai_summary": "https://www.screener.in/concalls/summary/23346854/",
+    "rec": "https://concalls.screener.in/concalls/9bfb9760-45b9-43f5-bef2-1c3ca62228ff/recording.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

@@ -1,0 +1,188 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+infra,cement,ACC,ACC Ltd,eligible,,mcap_cr,member,23524.1,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,mcap_cr,member,97653.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,mcap_cr,member,6311.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,mcap_cr,member,28082.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,mcap_cr,member,219709.6,Rs cr,ok,,valued in parts,no,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,INDIACEM,The India Cements Limited,eligible,,mcap_cr,member,9750.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,mcap_cr,member,42570.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,mcap_cr,member,6585.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,mcap_cr,member,17744.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,mcap_cr,member,13130.8,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,mcap_cr,member,19394.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,mcap_cr,member,94477.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,mcap_cr,member,7047.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,mcap_cr,member,376902.6,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cement,ACC,ACC Ltd,eligible,,net_debt_cr,member,-109.0,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1442.0 Rs cr at 2026-09-30 not used
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,net_debt_cr,member,-1887.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1899.0 Rs cr at 2026-09-30 not used
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,net_debt_cr,member,1739.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 977.29 Rs cr at 2026-09-30 not used
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,net_debt_cr,member,2051.0,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 4299.0 Rs cr at 2026-09-30 not used
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,net_debt_cr,member,202134.8,Rs cr,ok,,valued in parts,no,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 30795.26 Rs cr at 2026-09-30 not used
+infra,cement,INDIACEM,The India Cements Limited,eligible,,net_debt_cr,member,1186.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 111.21 Rs cr at 2026-09-30 not used
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,net_debt_cr,member,4792.3,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash  Rs cr at  not used
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,net_debt_cr,member,1184.6,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 639.27 Rs cr at 2026-09-30 not used
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,net_debt_cr,member,3869.3,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 308.56 Rs cr at 2026-09-30 not used
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,net_debt_cr,member,4312.6,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 693.94 Rs cr at 2026-09-30 not used
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,net_debt_cr,member,3461.2,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 222.42 Rs cr at 2026-09-30 not used
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,net_debt_cr,member,-7156.9,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 7969.54 Rs cr at 2026-09-30 not used
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,net_debt_cr,member,290.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 445.84 Rs cr at 2026-09-30 not used
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,net_debt_cr,member,17442.3,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 5389.49 Rs cr at 2026-09-30 not used
+infra,cement,ACC,ACC Ltd,eligible,,ebitda_ttm_cr,member,1894.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,ebitda_ttm_cr,member,2786.2,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,ebitda_ttm_cr,member,916.5,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,ebitda_ttm_cr,member,1708.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,ebitda_ttm_cr,member,40618.0,Rs cr,ok,,valued in parts,no,TTM Dec 2025..Sep 2026,"stocks/GRASIM/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,cement,INDIACEM,The India Cements Limited,eligible,,ebitda_ttm_cr,member,-51.8,Rs cr,not_meaningful,,,no,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,EBITDA <= 0
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,ebitda_ttm_cr,member,1677.9,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,ebitda_ttm_cr,member,667.9,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,ebitda_ttm_cr,member,-556.9,Rs cr,not_meaningful,,,no,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,EBITDA <= 0
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,ebitda_ttm_cr,member,927.5,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,ebitda_ttm_cr,member,689.3,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,ebitda_ttm_cr,member,1839.3,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ebitda_ttm_cr,member,565.7,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,ebitda_ttm_cr,member,18244.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/ULTRACEMCO/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,cement,ACC,ACC Ltd,eligible,,ev_cr,member,23415.1,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,ev_cr,member,95766.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,ev_cr,member,8050.4,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,ev_cr,member,30133.4,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,ev_cr,member,421844.4,Rs cr,ok,,valued in parts,no,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cement,INDIACEM,The India Cements Limited,eligible,,ev_cr,member,10937.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,ev_cr,member,47363.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,ev_cr,member,7770.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,ev_cr,member,21613.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,ev_cr,member,17443.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,ev_cr,member,22856.0,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,ev_cr,member,87320.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ev_cr,member,7337.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,ev_cr,member,394344.9,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cement,ACC,ACC Ltd,eligible,,ev_ebitda_ttm,member,12.36,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,ev_ebitda_ttm,member,34.37,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,ev_ebitda_ttm,member,8.78,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,ev_ebitda_ttm,member,17.64,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,ev_ebitda_ttm,member,10.39,x,ok,,valued in parts,no,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cement,INDIACEM,The India Cements Limited,eligible,,ev_ebitda_ttm,member,,x,not_meaningful,,,no,FY26 (fallback: no 4 consecutive quarters),derived,2026-12-02,EBITDA <= 0
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,ev_ebitda_ttm,member,28.23,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,ev_ebitda_ttm,member,11.63,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,ev_ebitda_ttm,member,,x,not_meaningful,,,no,FY26 (fallback: no 4 consecutive quarters),derived,2026-12-02,EBITDA <= 0
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,ev_ebitda_ttm,member,18.81,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,ev_ebitda_ttm,member,33.16,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,ev_ebitda_ttm,member,47.47,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ev_ebitda_ttm,member,12.97,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,ev_ebitda_ttm,member,21.62,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cement,ACC,ACC Ltd,eligible,,pe_ltm,member,26.6574,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,pe_ltm,member,33.7052,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,pe_ltm,member,12.6041,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,pe_ltm,member,57.4282,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,pe_ltm,member,44.7824,x,ok,,valued in parts,no,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,INDIACEM,The India Cements Limited,eligible,,pe_ltm,member,73.0729,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,pe_ltm,member,45.0229,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,pe_ltm,member,21.2756,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,pe_ltm,member,23.3659,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,pe_ltm,member,31.6559,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,pe_ltm,member,31.9026,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,pe_ltm,member,59.6675,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pe_ltm,member,20.8404,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,pe_ltm,member,42.824,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cement,ACC,ACC Ltd,eligible,,pe_on_5y_avg_eps,member,,x,not_found,,,no,,stock_master.csv eps_fy22_26,,"fewer than 5 FY EPS in the DB freeze: [null, 53.29, 123.66, 122.48, 112.45]"
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,pe_on_5y_avg_eps,member,,x,not_found,,,no,,stock_master.csv eps_fy22_26,,"fewer than 5 FY EPS in the DB freeze: [null, 13.89, 15.52, 16.93, 19.99]"
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,pe_on_5y_avg_eps,member,17.76,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 46.1479 (DB freeze 2026-12-04)
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,pe_on_5y_avg_eps,member,26.72,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 56.0344 (DB freeze 2026-12-04)
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,pe_on_5y_avg_eps,member,35.6,x,ok,,valued in parts,no,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 90.9865 (DB freeze 2026-12-04)
+infra,cement,INDIACEM,The India Cements Limited,eligible,,pe_on_5y_avg_eps,member,,x,not_meaningful,,,no,,stock_master.csv eps_fy22_26,,mean of FY22-26 EPS <= 0
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,pe_on_5y_avg_eps,member,56.76,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 97.0588 (DB freeze 2026-12-04)
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,pe_on_5y_avg_eps,member,15.49,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 34.2547 (DB freeze 2026-12-04)
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,pe_on_5y_avg_eps,member,142.7,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.9192 (DB freeze 2026-12-04)
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,pe_on_5y_avg_eps,member,75.09,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 4.8959 (DB freeze 2026-12-04)
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,pe_on_5y_avg_eps,member,46.34,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 17.7141 (DB freeze 2026-12-04)
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,pe_on_5y_avg_eps,member,53.48,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 489.6081 (DB freeze 2026-12-04)
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pe_on_5y_avg_eps,member,25.95,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 6.7187 (DB freeze 2026-12-04)
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,pe_on_5y_avg_eps,member,55.47,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 231.0622 (DB freeze 2026-12-04)
+infra,cement,ACC,ACC Ltd,eligible,,ltm_vs_5y_avg_eps,member,,x,not_found,,,no,,stock_master.csv eps_fy22_26,,"fewer than 5 FY EPS in the DB freeze: [null, 53.29, 123.66, 122.48, 112.45]"
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,ltm_vs_5y_avg_eps,member,,x,not_found,,,no,,stock_master.csv eps_fy22_26,,"fewer than 5 FY EPS in the DB freeze: [null, 13.89, 15.52, 16.93, 19.99]"
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.427,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 46.1479 (DB freeze 2026-12-04)
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.003,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 56.0344 (DB freeze 2026-12-04)
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,ltm_vs_5y_avg_eps,member,0.794,x,ok,,valued in parts,no,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 90.9865 (DB freeze 2026-12-04)
+infra,cement,INDIACEM,The India Cements Limited,eligible,,ltm_vs_5y_avg_eps,member,,x,not_meaningful,,,no,,stock_master.csv eps_fy22_26,,mean of FY22-26 EPS <= 0
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.325,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 97.0588 (DB freeze 2026-12-04)
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,ltm_vs_5y_avg_eps,member,0.773,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 34.2547 (DB freeze 2026-12-04)
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,ltm_vs_5y_avg_eps,member,6.416,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.9192 (DB freeze 2026-12-04)
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,ltm_vs_5y_avg_eps,member,2.645,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 4.8959 (DB freeze 2026-12-04)
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,ltm_vs_5y_avg_eps,member,0.338,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 17.7141 (DB freeze 2026-12-04)
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,ltm_vs_5y_avg_eps,member,0.896,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 489.6081 (DB freeze 2026-12-04)
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,ltm_vs_5y_avg_eps,member,1.245,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 6.7187 (DB freeze 2026-12-04)
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,ltm_vs_5y_avg_eps,member,1.297,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 231.0622 (DB freeze 2026-12-04)
+infra,cement,ACC,ACC Ltd,eligible,,pb,member,1.1447,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,pb,member,1.6455,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,pb,member,0.857,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,pb,member,1.562,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,pb,member,2.1234,x,ok,,valued in parts,no,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,INDIACEM,The India Cements Limited,eligible,,pb,member,0.9631,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,pb,member,6.0494,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,pb,member,1.6949,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,pb,member,2.7089,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,pb,member,1.4055,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,pb,member,2.3963,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,pb,member,4.0605,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pb,member,2.2083,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,pb,member,4.9189,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cement,ACC,ACC Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,dividend_yield,member,1.52,%,ok,,,yes,screener,stocks/BIRLACORPN/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,dividend_yield,member,0.32,%,ok,,valued in parts,no,screener,stocks/GRASIM/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,cement,INDIACEM,The India Cements Limited,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,dividend_yield,member,1.96,%,ok,,,yes,screener,stocks/ULTRACEMCO/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,cement,ACC,ACC Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,AMBUJACEM,Ambuja Cements Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,BIRLACORPN,Birla Corporation Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,DALBHARAT,Dalmia Bharat Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,GRASIM,Grasim Industries Limited,eligible,,pe_median,member,19.6698,x,ok,,valued in parts,no,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,INDIACEM,The India Cements Limited,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,JKCEMENT,J K Cement Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,JKLAKSHMI,JK Lakshmi Cement Limited,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,JSWCEMENT,JSW Cement Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,NUVOCO,Nuvoco Vistas Corporation Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,RAMCOCEM,The Ramco Cements Limited,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,SHREECEM,Shree Cement Ltd,eligible,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,STARCEMENT,Star Cement Ltd,override,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,ULTRACEMCO,UltraTech Cement Ltd,held,,pe_median,member,19.6698,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Materials
+infra,cement,MEDIAN,,,,mcap_cr,median,19394.9,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,mcap_cr,min,6311.4,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,mcap_cr,max,376902.6,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,net_debt_cr,median,1739.1,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,net_debt_cr,min,-7156.9,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,net_debt_cr,max,17442.3,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,ebitda_ttm_cr,median,1677.9,Rs cr,ok,11,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,ebitda_ttm_cr,min,565.7,Rs cr,ok,11,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,ebitda_ttm_cr,max,18244.0,Rs cr,ok,11,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,ev_cr,median,22856.0,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,ev_cr,min,7337.7,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,ev_cr,max,394344.9,Rs cr,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,ev_ebitda_ttm,median,18.81,x,ok,11,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,ev_ebitda_ttm,min,8.78,x,ok,11,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,ev_ebitda_ttm,max,47.47,x,ok,11,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,pe_ltm,median,31.9,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,pe_ltm,min,12.6,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,pe_ltm,max,73.07,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,pe_on_5y_avg_eps,median,49.91,x,ok,10,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,pe_on_5y_avg_eps,min,15.49,x,ok,10,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,pe_on_5y_avg_eps,max,142.7,x,ok,10,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.27,x,ok,10,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,ltm_vs_5y_avg_eps,min,0.34,x,ok,10,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,ltm_vs_5y_avg_eps,max,6.42,x,ok,10,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,pb,median,1.69,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,pb,min,0.86,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,pb,max,6.05,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,dividend_yield,median,1.74,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,dividend_yield,min,1.52,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,dividend_yield,max,1.96,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MEDIAN,,,,pe_median,median,19.67,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MIN,,,,pe_median,min,19.67,x,ok,13,,,,,,"members with status ok, holding companies excluded"
+infra,cement,MAX,,,,pe_median,max,19.67,x,ok,13,,,,,,"members with status ok, holding companies excluded"

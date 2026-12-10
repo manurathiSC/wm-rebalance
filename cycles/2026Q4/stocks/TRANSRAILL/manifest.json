@@ -1,0 +1,117 @@
+{
+ "ticker": "TRANSRAILL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 14,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/TRANSRAILL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/TRANSRAILL/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/TRANSRAILL/combined/score_2026-09-07.json",
+   "bytes": 5272,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/Clusters_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 6541,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/Exec_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 4561,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/Main_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 408603,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/Neg_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 442,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/OverallSummary_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.txt",
+   "bytes": 1095,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/Plan_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 7275,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/Pos_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 5454,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q2FY27/TTMetaData_TRANSRAILL_Q2FY27_6af6869a513529a3b5f7f0ce.json",
+   "bytes": 298,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/Clusters_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 5769,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/Exec_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 5262,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/Main_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 359559,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/Neg_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 1873,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/OverallSummary_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.txt",
+   "bytes": 1190,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/Plan_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 6753,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/Pos_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 5338,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/TRANSRAILL/Q1FY27/TTMetaData_TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1.json",
+   "bytes": 298,
+   "status": "downloaded"
+  }
+ ]
+}

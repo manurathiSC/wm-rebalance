@@ -1,0 +1,1191 @@
+# KPI EXTRACTION FORM: TRITURBINE
+ticker: TRITURBINE
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/TRITURBINE.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/TRITURBINE/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-38 (38 page markers)
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/OverallSummary_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Pos_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | order_booking_q2 | Order booking | Rs mn | own | deck p.31, p.32 | Q2 FY27 (H1 13,327) | not stated
+K02 | closing_order_book | Closing order book | Rs mn | own | deck p.32 | 30-Sep-26 | not stated
+K03 | export_share_order_book | Export share of closing order book | % | own | deck p.32 | 30-Sep-26 | closing order book
+K04 | aftermarket_closing_book | Aftermarket closing orders | Rs mn | own | deck p.32 | 30-Sep-26 | not stated
+K05 | aftermarket_booking_q2_derived | Aftermarket order booking (derived) | Rs mn | own | (d) from deck p.32 | Q2 FY27 | not stated
+K06 | domestic_booking_q2_derived | Domestic order booking (derived) | Rs mn | own | (d) from deck p.32 | Q2 FY27 | not stated
+K07 | export_share_revenue | Export share of revenue | % | own | concall Neg file (not in deck) | Q2 FY27 | not stated
+K08 | ebitda_margin | EBITDA margin | % | own | deck p.25, p.31 | Q2 FY27 (H1 17.7%) | not stated | SHARED (infra/heavy_electrical): EBITDA margin
+K09 | pat_margin | PAT margin | % | own | deck p.26, p.31 | Q2 FY27 (H1 11.2%) | not stated
+K10 | working_capital | Working capital | Rs mn | own | deck p.28 | FY26 | not stated
+K11 | promoter_holding | Promoter holding | % | own | deck p.34 | Sep-26 (chart label) | shareholding
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow | Order inflow | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: YoY growth; large orders; export share
+S02 | order_book | Order book and book-to-bill | as printed | PPT | Q2 FY27 | infra/heavy_electrical: order book / TTM revenue; growth | same as profile kpi order_booking_q2? (fill from it if it is the same item)
+S03 | revenue_growth | Revenue execution | as printed | quarterly_pnl, PPT | Q2 FY27 | infra/heavy_electrical: revenue growth vs the order book and guidance
+S05 | capacity_expansion | Capacity expansion | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: new capacity on schedule (transformers, HVDC, etc.)
+S06 | working_capital_days | Working capital | as printed | annual/half-year balance sheet | Q2 FY27 | infra/heavy_electrical: net working capital days; advances
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_revenue_growth | FY27 revenue growth | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter not stated | as stated by the company
+G02 | guidance_fy27_profitability | FY27 profitability | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter: consolidated for EBITDA, not stated for profit | as stated by the company
+G03 | guidance_h2_fy27_margins_and_order_book | H2 FY27 margins and order book | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter not stated | as stated by the company
+G04 | guidance_ntpc_strategic_order | NTPC strategic order | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter: NTPC order only | as stated by the company
+G05 | guidance_international_gas_turbine_refurbishment | International gas turbine refurbishment | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; OverallSummary_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.txt; perimeter: international contracts, potential not contracted | as stated by the company
+G06 | guidance_export_share_in_h2_fy27 | Export share in H2 FY27 | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter: company | as stated by the company
+G07 | guidance_medium_term_new_technologies | Medium-term new technologies | given | concall: Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json; perimeter not stated | as stated by the company
+G08 | guidance_capex | Capex | not_in_this_document | deck (whole); concall Plan and Neg read; no capex figure given | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: TRITURBINE
+ticker: TRITURBINE
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/TRITURBINE/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/OverallSummary_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.txt | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Pos_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json | concall_summary | Q2FY27 | 2026-11-18
+
+===== FILE: cycles/2026Q4/stocks/TRITURBINE/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+TRIVENI TURBINE LIMITED 
+ 
+ 
+Registered & Corporate Office 
+401, BPTP Capital City, Sector 94, 
+Noida, Uttar Pradesh - 201 301 
+Telephone: +91 120 4848000 
+ 
+ 
+Peenya – Manufacturing Facility & Sales Office  
+12-A, Peenya Industrial Area, Peenya, Bengaluru, 
+Karnataka - 560 058                              
+Telephone: +91 80 22164000 
+ 
+ 
+Sompura – Manufacturing Facility & Sales Office  
+  491, Sompura 2nd Stage KIADB, Sompura Industrial      
+  Area, Nelamangala Taluk, Bengaluru, Karnataka – 562 123 
+  Telephone: +91 80 28060700 
+ 
+CIN: L29110UP1995PLC041834, Website: www.triveniturbines.com 
+ 
+By E-filing 
+ 
+REF: TTL: SE: 11/05  
+ 
+                             
+             Date: November 11, 2026 
+ 
+BSE Limited 
+P.J. Tower, 
+Dalal Street, Fort, 
+Mumbai - 400 001 
+Thru: BSE Listing Centre 
+National Stock Exchange of India Limited   
+Exchange Plaza,   
+Bandra-Kurla Complex, Bandra (E), 
+Mumbai - 400 051 
+Thru: NEAPS 
+STOCK CODE:  533655 
+STOCK CODE: TRITURBINE 
+ 
+Dear Sir/Ma’am, 
+ 
+Subject: Investors’ presentation for Q2 & H1 FY27 ended on September 30, 2026 
+ 
+Pursuant to the Securities and Exchange Board of India (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, please find enclosed herewith Investors’ presentation on the 
+performance of the Company for Q2 & H1 FY27 ended on September 30, 2026. 
+ 
+The same has also been made available on the website of the Company at 
+www.triveniturbines.com.    
+ 
+You are requested to take this information on record. 
+ 
+Thanking you, 
+ 
+Yours’ faithfully 
+For Triveni Turbine Limited  
+ 
+ 
+ 
+Pulkit Bhasin 
+Company Secretary 
+M. No. A27686 
+ 
+Encl: A/a 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PULKIT 
+BHASIN
+Digitally signed by 
+PULKIT BHASIN 
+Date: 2026.11.11 
+19:08:30 +05'30'
+
+--- page 2 ---
+Imagine. Innovate. Inspire
+Q2 FY2027
+Investor Presentation
+November 2026
+
+--- page 3 ---
+Contents
+2
+Description
+Page Number
+Triveni Turbines At A Glance
+3
+Market Overview
+4
+Company Overview
+10
+Financial Performance Highlights
+23
+Shareholding Pattern
+32
+Investor Relations Contact
+34
+
+--- page 4 ---
+Triveni Turbines at a Glance
+Top 2 globally in industrial steam turbines
+1000+ Employee Strength, >20% 
+Employee Addition in last two years
+Comprehensive solutions’ provider 
+for steam turbines and other 
+rotating equipments
+Industrial and 
+Renewable Heat 
+and Power 
+Solutions 
+<100 MW
+One of the leading manufacturers of decentralised
+steam-based renewable turbines globally
+Caters to a diverse base of customers 
+across 20+ industries
+6000+ global installations in 80+ countries with 
+power generation capacity of 16+GW
+50+ years of designing, manufacturing 
+& supplying industrial steam turbines
+ 
+Innovation-led, reliable, customer-
+centric products and solutions
+3
+
+--- page 5 ---
+Market Overview
+
+--- page 6 ---
+Global Final Energy Consumption is led by 
+Heating and Cooling Applications
+Thermal energy uses, which include space and water heating, space cooling, and industrial 
+process heat, represent more than half (51%) of Global Total Final Energy Consumption
+5
+Source: Renewables 2022 Global Status Report
+
+--- page 7 ---
+Industry as a Sector has the Highest 
+Contribution in Global Final Energy Demand
+6
+Source: : BP Energy Outlook 2023
+121 
+168 
+188 
+205 
+203 
+24 
+31 
+38 
+43 
+45 
+105 
+120 
+132 
+142 
+151 
+80 
+100 
+119 
+122 
+114 
+2000
+2010
+2019
+2030 (New
+Momentum
+Scenario)
+2050 (New
+Momentum
+Scenario)
+Final Energy Demand By Sector (EJ)
+Industry
+Feedstocks
+Buildings
+Transport
+Industry contributed to 
+~39% of end global energy 
+demand in 2019
+Even in future scenarios, the 
+contribution is expected to 
+remain at similar % levels
+
+--- page 8 ---
+Overall Global Steam Turbine Market Trend
+7
+Global Steam Turbine Market 
+Expanded at a Robust 17.7% CAGR 
+During 2021–2025
+ 
+60 GW in 2021 to
+116 GW in 2025
+Source: McCoy Report 2025
+60
+82
+96
+118
+116
+2021
+2022
+2023
+2024
+2025
+Steam Turbines Market, in GW
+
+--- page 9 ---
+Global Steam Turbine Market – <100 MW and >100   
+MW Trends
+8
+>100 MW market ex-China, Japan
+registered a 26.8% CAGR for the period 
+2021-2025
+<100 MW market ex-China, Japan
+registered a modest growth during the 
+period
+Source: McCoy Report 2025
+7.0
+6.1
+6.5
+5.6
+7.0
+20.5
+13.9
+16.1
+27.9
+53.0
+2021
+2022
+2023
+2024
+2025
+Steam Turbines Market (exc. China and Japan), 
+<100 MW and >100 MW), in GW
+<100 MW
+>100 MW
+27.5
+19.9
+22.6
+33.5
+60.0
+2.9 
+3.1 
+3.2 
+3.1 
+3.2 
+4.0 
+3.0 
+3.3 
+2.5 
+3.8 
+2021
+2022
+2023
+2024
+2025
+Steam Turbines Market (exc. China and Japan), <100 
+MW Market Break-up By Power Ratings (<30 MW and 
+30.1-100 MW), in GW
+<30 MW
+30.1-100 MW
+7.0
+5.6
+6.5
+6.1
+7.0
+
+--- page 10 ---
+Contribution of Thermal Renewable Fuels in 
+<100MW market has also been rising
+9
+<100 MW Market: Thermal Renewables Continue 
+to Dominate
+Thermal renewable applications remained resilient, 
+accounting for 65% of the market in 2025 vs. 66% 
+in 2021, while fossil-fuel applications have broadly 
+stabilised as global energy requirements continue to 
+increase.
+Source: McCoy Report 2025
+0%
+20%
+40%
+60%
+80%
+100%
+2021
+2022
+2023
+2024
+2025
+Steam Turbines Market (exc. China and Japan), 
+<100 MW Power Ratings, Break-up by Fuel type
+Fossil
+Combined Cycle
+Thermal Renewable
+Others-Nuclear
+Others-Misc
+Thermal Renewable
+
+--- page 11 ---
+Company Overview
+
+--- page 12 ---
+A Differentiated Product Portfolio Catering To 
+Wide Range Of Applications
+11
+
+--- page 13 ---
+Providing Sustainable Turbine Solutions for 
+Renewable Energy Space
+12
+
+--- page 14 ---
+Comprehensive Aftermarket Offerings 
+13
+Customer Centric 
+Approach
+Original Equipment 
+Manufacturer (OEM) 
+Expertise
+Shorter Lead 
+Time
+24x7 Customer 
+Service
+Automation & 
+Efficiency
+Quality & Reliability
+Preventive 
+Maintenance
+LTSA/AMC
+Upgradation
+High Speed 
+Balancing
+Turnkey Solutions
+Troubleshooting
+LTSA: Long-term Service Agreements
+AMC: Annual Maintenance Contracts
+
+--- page 15 ---
+Driving Growth through Refurbishment 
+Solutions
+14
+Key Growth Area: Refurbishment
+1
+OEM expertise with vast knowledge
+of rotating equipment promoting refurbishment growth
+2
+Large addressable market globally
+3
+Access to newer end-user industries and geographies
+4
+Energy efficiency and return-driven metrics driving growth for 
+refurbishment solutions globally
+5
+Compliments own product and aftermarket solutions of the 
+Company
+
+--- page 16 ---
+Our Strategic Priorities
+15
+Sustained 
+& 
+Responsible 
+Growth
+Innovation-led 
+Diversified 
+business
+Customer 
+Centric 
+Products 
+&
+Solutions
+Global
+Market 
+Significance
+Increasing 
+Proximity to 
+Customers
+People 
+Focus
+
+--- page 17 ---
+Our Unique Strengths
+16
+
+--- page 18 ---
+Our Key Growth Drivers
+01
+Energy
+Transition
+02
+Increasing Industrial
+Energy Demand
+03
+Global
+Market Significance
+04
+Customer-Centric
+Approach
+05
+06
+Engineering
+Excellence
+07
+Focus on 
+Sustainability
+08
+Diverse Customer Base
+and Market Presence
+09
+Refurbishment
+Solutions
+10
+Expansion into New
+Markets
+11
+Strong Execution
+Capabilities
+12
+Dynamic and
+Collaborative Workforce
+Innovation & Technological
+Advancements
+17
+
+--- page 19 ---
+Strong Global Footprint
+18
+>80 Countries 
+of Presence
+Note: Map for representation purpose and not to scale
+
+--- page 20 ---
+Sustainability-led Responsible Growth
+19
+Fuel-agnostic solutions 
+that align with the 
+decarbonization journey 
+Renewable fuel 
+sources driving 
+Product Order 
+Booking
+Rising 
+contribution of 
+thermal 
+renewable fuels 
+in addressable 
+markets
+Focused on 
+energy efficiency 
+across products 
+and solutions
+Green 
+Manufacturing 
+Facilities
+New product development 
+and innovation efforts 
+towards long-term 
+sustainable solutions
+Sustainable sourcing with 
+focus on local suppliers & 
+MSMEs (Micro, Small & 
+Medium Enterprises) 
+
+--- page 21 ---
+Our Core Principles
+20
+▪
+Aims to make a positive impact to 
+all our stakeholders 
+▪
+Enhance market share with a 
+compelling value proposition
+▪
+Propel sustainable development 
+through our strategic priorities
+Impact
+▪
+Best-in-class manufacturing at 
+two-world class facilities at Peenya 
+and Sompura in Bengaluru
+▪
+Both the plants are certified for AS 
+9100, ISO 9001, ISO 14001 and 
+ISO 45001 standards for Quality 
+Management, Environmental 
+Management and Safety 
+Management respectively
+Product Quality
+Innovation & Technology
+▪
+Consistent R&D of technology to surpass 
+customer needs and keeping up with 
+changing business requirements
+▪
+Leveraged in-house R&D expertise along 
+with institutional association reputed 
+technical institutes such as IISc, etc.
+▪
+An organization driven by intellectual 
+property 400 with Intellectual Property 
+Rights (IPR) filings
+
+--- page 22 ---
+Our Core Principles
+21
+▪
+Professional and transparent 
+business practices
+▪
+Strong focus on Environment, 
+Social and Governance (ESG)
+Ethics
+▪
+Customer centricity with focus on 
+continuous modernisation, with 
+regular upgrades and efficiency 
+improvements
+▪
+Sustainable solutions that create a 
+high degree of value for our 
+stakeholders
+▪
+Strong networks in place to enable 
+smooth business operations
+Strong Relationships
+Sustainability
+▪
+Supports environment sustainability with 
+significant focus on thermal efficiency 
+improvements
+▪
+Leadership in all our business lines with 
+sustainability at the core
+▪
+Enabling Environmentally responsive 
+operations
+
+--- page 23 ---
+Continued ESG Focus
+22
+▪
+Manufacturing Facilities at both Peenya 
+and Sompura are Green Factories
+▪
+Installation of roof top solar power plant of 
+1300 KW capacity with net metering 
+facility
+Environmental
+▪
+Educational initiatives such as 
+sponsorship on education and 
+training programmes for 
+differently-abled students
+▪
+Provided financial support to a 
+non-profit organisation, that 
+focusses on value based 
+leadership development and open 
+dialogue on important issues 
+facing the Indian society, to help its 
+transformation
+Social
+Governance
+▪
+Board comprises of 9 members which 
+include 5 Non-Executive Independent 
+Directors (including 2 Women Directors), 2 
+Non-Executive Non-Independent Directors 
+and 2 Executive Directors
+▪
+Committees of the Board: 
+i. Audit Committee
+ii. Nomination and Remuneration 
+Committee 
+iii.Stakeholders’ Relationship Committee
+iv.Corporate Social Responsibility 
+Committee
+v. Risk Management Committee
+
+--- page 24 ---
+Financial Performance Highlights
+
+--- page 25 ---
+Strong & Consistently Improving 
+Performance Over the Years
+24
+Revenue CAGR of 26% p.a.                 
+FY 22 – FY 26
+EBITDA CAGR of 29% p.a. 
+FY 22 – FY 26
+PBT CAGR of 31% p.a. 
+FY 22 – FY 26
+8,522 
+12,476 
+16,539 
+20,058 
+21,811 
+FY 22
+FY 23
+FY 24
+FY 25
+FY26
+Revenue From Operations
+(₹ Million)
+26% p.a.
+1,921 
+2,764 
+3,810 
+5,177 
+5,268 
+22.5%
+22.2%
+23.0%
+25.8%
+24.2%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+ -
+ 1,000
+ 2,000
+ 3,000
+ 4,000
+ 5,000
+ 6,000
+FY 22
+FY 23
+FY 24
+FY 25
+FY26
+EBITDA and EBITDA Margins
+(₹ Million & %)
+29% p.a.
+1,666 
+2,555 
+3,576 
+4,885 4,901 
+19.5%
+20.5%
+21.6%
+24.3%
+22.5%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+ -
+ 1,000
+ 2,000
+ 3,000
+ 4,000
+ 5,000
+ 6,000
+FY 22
+FY 23
+FY 24
+FY 25
+FY26
+PBT and PBT Margins
+(₹ Million & %)
+31% p.a.
+Note: PBT for FY 26 and FY 22 excludes exceptional item of ₹157 million (Expenses) and ₹1982 million (gain) respectively
+
+--- page 26 ---
+Strong & Consistently Improving 
+Performance Over the Years
+25
+PAT CAGR of 7% p.a. 
+FY 22- 26
+Order Booking CAGR of 18% p.a.  
+FY 22 – FY 26
+PAT and PAT margins for FY26 & FY 22 include the impact of one-time exceptional item of ₹ 157 million (expense) & ₹ 1,982 million (Income) respectively
+2,702 
+1,929 
+2,695 
+3,586 
+3,494 
+31.7%
+15.1%
+16.3%
+17.9%
+16.0%
+0.0%
+5.0%
+10.0%
+15.0%
+20.0%
+25.0%
+30.0%
+35.0%
+ -
+ 500
+ 1,000
+ 1,500
+ 2,000
+ 2,500
+ 3,000
+ 3,500
+ 4,000
+FY 22
+FY 23
+FY 24
+FY 25
+FY 26
+PAT and PAT Margins
+(₹ Million & %)
+7% p.a.
+11,836 
+16,054 
+18,783 
+23,627 23,256 
+FY 22
+FY 23
+FY 24
+FY 25
+FY26
+Order Booking
+(₹ Million)
+18% p.a.
+
+--- page 27 ---
+Focused on Diversification
+26
+30 
+45 
+46 
+48 
+58
+70 
+55 
+54 
+52 
+42
+FY 22
+FY 23
+FY 24
+FY 25
+FY 26
+Share of Domestic and Export Sales (%)
+Domestic
+Exports
+73 
+67 
+67 
+68 
+73
+27 
+33 
+33 
+32 
+27
+FY 22
+FY 23
+FY 24
+FY 25
+FY26
+Share of Product and Aftermarket Sales (%)
+Aftermarket
+Product
+
+--- page 28 ---
+Enhancing Working Capital Management
+Efficiency
+27
+• Working capital expansion reflects business growth and the evolving nature of operations, supported by improved inventory 
+turnover
+ 
+• Focus on high-value engineering alongside remaining asset-light ensures more effective use of assets, contributing to an increase 
+in asset turnover.
+-1,503 
+1,146 
+FY 22
+FY 26
+Working Capital
+(₹ Million)
+3.72 
+6.47 
+FY 22
+FY 26
+Inventory Turnover Ratio
+(x Times)
+3.41 
+5.74 
+FY 22
+FY 26
+Assets Turnover Ratio
+(x Times)
+
+--- page 29 ---
+Optimising Cashflows and Returns
+28
+Operational efficiency and disciplined cash management drive sustained strong cash flows and robust returns
+7,506 
+9,696 
+FY 22
+FY 26
+Investments including Cash
+(₹ Million)
+23%
+36%
+FY 22
+FY 26
+Return on Capital Employed
+(%)
+36%
+26%
+FY 22
+FY 26
+Return on Equity
+(%)
+
+--- page 30 ---
+Q2 & H1 FY27: Management Commentary
+29
+“During the first half of FY27, we delivered revenue growth of 6.4% Y-o-Y, with Revenue from Operations at ₹ 9.34 billion. Revenue for Q2 
+FY27 stood at ₹ 4.91 billion, 3.0% lower Y-o-Y, as strong domestic growth of 51.8% was offset by lower export revenue during the quarter. 
+As expected, the margins for the quarter came under pressure, as current deliveries largely reflect orders secured around a year ago, 
+which carried a less favourable product mix, along with the execution of a strategic order and higher input and logistics cost. Going 
+forward, we believe these pressures will ease and should not weigh on profitability in the coming quarters. 
+That said, our business fundamentals remain strong, as reflected in a healthy order book and record order booking, led by Europe, Turkey 
+and the USA. Looking ahead, rising global electricity demand and the transition to cleaner, more energy-efficient systems continue to 
+support a favorable long-term environment. Emerging opportunities in the USA across carbon capture, long-duration energy storage and 
+new power generation capacity, rising demand in Europe for clean energy solutions such as waste heat recovery and biomass, and 
+sustained investment in domestic and international markets are expected to support our long-term growth.
+Order booking for the quarter was a record, growing 17.2% Y-o-Y to ₹ 7.64 billion, driven by our expanding global footprint and led by 
+exports and the product business, with export order booking up 49.8% Y-o-Y. For H1 FY27, we delivered record order booking of ₹ 13.33 
+billion, up 12.2% Y-o-Y, with strong international performance across North America, Europe, Southeast Asia and Turkey with exports and 
+aftermarket contributing 56% and 29% respectively, strengthening our business mix. During the quarter, we made significant inroads into 
+the combined cycle power plant segment globally. We secured boiler feedwater (BFW) pump packages with drive turbines for ultra-
+supercritical project, in India. Our closing order book stood at ₹ 24.53 billion, up 10.5% Y-o-Y, with the aftermarket order book more than 
+doubling to ₹ 6.39 billion on the back of contract wins in thermal renewables (waste heat recovery and biomass), combined cycle and 
+utility segments and continued traction in refurbishment and performance optimization solutions. Alongside, we have undertaken several 
+measures to strengthen our supply chain and operational excellence, including implementation of AI-driven predictive maintenance and 
+localized services globally. We have also augmented our production capabilities through the adoption of digitalized hydro testing for 
+turbine casings and advanced laser hardening processes.
+Our enquiry pipeline remains diversified. Internationally, it spans biomass, waste-to-energy, utility, geothermal and process co-generation 
+applications, while domestic enquiries span steel, cement, sugar and distillery, along with API-compliant turbines for the utility segment. 
+Together, these provide visibility for the coming periods. Backed by our presence across geographies and segments, our order book and 
+our execution capabilities, we are well positioned for an improved performance in H2 FY27."
+Mr. Dhruv Sawhney, 
+Chairman & Managing Director
+Triveni Turbine Limited
+
+--- page 31 ---
+Q2 & H1 FY27: Key Financial Indicators
+30
+5,062 
+4,910 
+8,776 
+9,337 
+Q2 FY26
+Q2 FY27
+H1 FY26
+H1 FY27
+-3.0%
+6.4%
+REVENUE
+EBITDA and EBITDA Margin
+PAT and PAT Margin
+(₹ in Million)
+1,330 
+858 
+2,288 
+1,655 
+26.3%
+17.5%
+26.1%
+17.7%
+ -
+ 500
+ 1,000
+ 1,500
+ 2,000
+ 2,500
+ 3,000
+ 3,500
+Q2 FY26
+Q2 FY27
+H1 FY26
+H1 FY27
+-27.6%
+-35.4%
+-32.9%
+-41.7%
+914 
+533 
+1,558 
+1,044 
+18.1%
+10.9%
+17.8%
+11.2%
+ -
+ 500
+ 1,000
+ 1,500
+ 2,000
+ 2,500
+ 3,000
+ 3,500
+Q2 FY26
+Q2 FY27
+H1 FY26
+H1 FY27
+
+--- page 32 ---
+Q2 & H1 FY27 : Record Closing Order Book
+31
+6,523 
+7,644 
+11,878 
+13,327 
+Q2 FY26 Q2 FY27
+H1 FY 26 H1 FY 27
+12.2%
+17.2%
+Order Booking
+Closing Order Book
+22,197 
+24,529 
+H1 FY26
+H1 FY27
+10.5%
+• Healthy outstanding order book at ₹ 24.53 billion, 
+increase of 10.5% YoY. Export outstanding order 
+book constitutes 59.2% of the overall closing 
+order book
+• Closing aftermarket orders increased by 105.4% 
+YoY 
+to 
+₹ 
+6.39 
+billion 
+reflecting 
+ongoing 
+strengthening of business mix
+• Highest ever oder booking of ₹ 7.64 billion 
+during the quarter, increase of 17.2% YoY; 
+export 
+order 
+booking 
+up 
+49.8% 
+YoY, 
+contributing 48.1% of order booking. 
+• Product order booking grew 32.5% YoY to ₹ 
+6.01 billion.
+(₹ in Million)
+
+--- page 33 ---
+Shareholding Pattern
+
+--- page 34 ---
+Shareholding Pattern
+33
+Note: Others comprise of Insurance companies, HUF, Corporate Bodies, NRI, LLP, Trusts, IEPF, etc.
+55.84%
+28.34%
+10.47%
+55.84%
+22.38%
+14.6%
+55.84%
+55.84%
+23.60%
+18.39%
+13.11%
+17.30%
+5.77%
+6.55%
+1.68%
+1.92%
+Sep-25
+Sep-26
+Promoter
+FII
+DII
+Resident Individuals
+Others
+
+--- page 35 ---
+Investor Relations Contact
+
+--- page 36 ---
+Investor Relations Contact
+35
+Visit us:
+www.triveniturbines.com
+About Triveni Turbine Limited
+Triveni Turbine Limited (TTL) is a global leader in industrial steam turbine solutions and sustainable energy technologies. The Company manufactures high-
+efficiency steam turbines up to 100 MW and offers comprehensive lifecycle solutions, including aftermarket services, modernization, and refurbishment.
+Through Triveni REFURB , its dedicated refurbishment division, TTL provides upgrades, automation, efficiency enhancement, and repair solutions for rotating 
+equipment up to 1,000 MW, supported by facilities in India, USA, and South Africa.
+With over 6,000 installations across 80+ countries and 20+ industries, TTL serves sectors including power generation, oil & gas, chemicals, steel, cement, 
+biomass, waste-to-energy, and process cogeneration, helping customers improve reliability, efficiency, and sustainability.
+For more information, visit www.triveniturbines.com
+Shreya Sharma
+Head -Investor Relations & Value Creation
+shreya.sharma@triveniturbines.com
+ir@triveniturbines.com
+         
+           +91-120-4848000
+ 401, BPTP Capital City Sector – 94, Noida 201301,India
+
+--- page 37 ---
+Disclaimer
+36
+This presentation has been prepared by Triveni Turbine Limited (“TTL” or the “Company”) solely for information purposes and does not constitute, and should not be construed as, an offer 
+to sell or a solicitation of an offer to buy or subscribe for any securities of the Company or any of its subsidiaries or affiliates in any jurisdiction, or as an inducement to enter into any 
+investment activity. No part of this presentation, nor the fact of its distribution, shall form the basis of, or be relied upon in connection with, any contract, commitment or investment 
+decision. 
+Certain statements in this presentation that are not historical facts are “forward-looking statements” within the generally accepted meaning of that term. These forward-looking statements 
+include, but are not limited to, statements regarding the Company’s future financial position, business strategy, order book conversion, revenue and margin outlook, capital expenditure 
+plans, product development pipeline, geographic expansion, refurbishment and aftermarket growth, energy-transition opportunities, sustainability commitments, regulatory developments 
+and the future performance of the industries in which the Company operates. Words such as “anticipate”, “believe”, “estimate”, “expect”, “intend”, “plan”, “project”, “will”, “would”, “may”, 
+“could”, “should”, “target”, “outlook”, “guidance” and similar expressions are intended to identify such forward-looking statements. 
+Forward-looking statements are based on certain assumptions and expectations of future events as at the date of this presentation. The Company cannot guarantee that these assumptions 
+and expectations are accurate or will be realised. Actual results, performance or achievements may differ materially from those expressed or implied in such statements due to a variety of 
+factors, including, without limitation: changes in domestic and international economic and political conditions; fluctuations in foreign exchange rates, commodity prices and interest rates; 
+demand-supply dynamics in the steam turbine business, power generation and process industries; the timing and conversion of the Company’s order book; changes in customer capital 
+expenditure cycles; competitive pressures; technological developments including the pace of the energy transition; supply chain disruptions; changes in laws, regulations, tax regimes, 
+environmental standards or trade and sanctions regimes affecting the Company’s operations or markets; the outcome of pending or future litigation, arbitration or regulatory proceedings; 
+counterparty credit risk; cybersecurity incidents; and other risks, uncertainties and factors, including those described in the Company’s filings with the stock exchanges and in its annual 
+report. 
+Forward-looking statements speak only as at the date of this presentation. The Company expressly disclaims any obligation or undertaking to update, revise or amend any forward-looking 
+statement, whether as a result of new information, future events, changed assumptions or otherwise, except as may be required under applicable law, regulation or stock-exchange 
+requirement. 
+Industry, market and competitive position data used in this presentation has been obtained from internal Company estimates, industry publications and surveys, and publicly available 
+sources. While the Company believes such data to be reliable, it has not been independently verified, and no representation or warranty, express or implied, is made as to its accuracy or 
+completeness. 
+Nothing in this presentation should be construed as legal, tax, financial, investment or accounting advice. Recipients should consult their own advisors before making any investment 
+decision in relation to the Company’s securities. By accessing, viewing or attending this presentation, the recipient agrees to be bound by the foregoing limitations and acknowledges that 
+the recipient will conduct its own analysis and rely on its own judgement and that of its advisors. 
+
+--- page 38 ---
+Thank You
+
+===== FILE: cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/OverallSummary_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.txt (concall_summary) =====
+Management’s message was that near-term profitability was pressured, but the order book and export recovery point to a stronger second half. Quarterly revenue fell 3% year on year, with strong domestic growth offset by a sharp drop in exports, which also pulled down EBITDA, PBT and PAT margins as the mix shifted away from higher-margin work. Against that backdrop, order intake set a record at ₹7.64 billion, up 17.2%, with export bookings rising more than 49% and aftermarket orders more than doubling to ₹6.39 billion, improving backlog quality and visibility. Management emphasised export wins, a broader U.S. pipeline, and a growing aftermarket opportunity, including a potential $80 million to $90 million gas turbine refurbishment contract over four to five years. They also highlighted disciplined expansion into integrated solutions such as energy storage and combined-cycle applications. At the same time, they acknowledged that some domestic order weakness reflected product mix and timing rather than a structural slowdown. Looking ahead, they expect a materially stronger second half, with Q4 likely outperforming Q3 and margins recovering more sharply.
+
+===== FILE: cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Pos_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (concall_summary) =====
+- Record Order Intake and Improving Order Book Quality: The company delivered record quarterly order booking of ₹7.64 billion, reflecting strong demand momentum and better business visibility. Growth was led by exports and the core product business, with export order booking rising sharply and increasingly accounting for a larger share of total bookings. The order book also improved in quality as the mix shifted toward higher-value export and recurring aftermarket work, while management indicated that the strong enquiry pipeline should support a materially better second half, especially Q4.
+- Export-Led Growth and International Market Expansion: A key positive development is the strength of export demand, which has been a major driver of recent order inflows and backlog growth. Export bookings increased strongly and represented a much larger share of total orders, indicating a healthier international mix and improved long-term visibility. Management also highlighted strong traction across North America, Europe, Southeast Asia, Turkey, and the Middle East, with further opportunities expected as deferred dispatches move into later quarters and international demand normalizes.
+- Aftermarket and Refurbishment Opportunity Strength: Aftermarket activity remains an important source of positive momentum, with management pointing to sustained booking strength, a larger backlog contribution, and recurring revenue visibility from spares, servicing, and refurbishment. Refurbishment is described as the fastest-growing aftermarket segment and offers a larger addressable market through third-party rotating equipment services, overhauls, and upgrades. The company also secured long-duration refurbishment and aftermarket opportunities, including a South African utility-related contract and other international refurbishment wins that could support growth over several years.
+- New Segment Wins and Strategic Positioning in Higher-Value Markets: The company is making encouraging inroads into strategically important segments such as combined cycle gas turbines and boiler feedwater pump drives for thermal power plants. These are described as marquee orders that strengthen future positioning and expand the company’s reach into markets that have historically been difficult to penetrate. Management also noted that pricing on these opportunities follows export-market realizations, which are materially higher margin than domestic work, supporting both future growth and profitability.
+- Long-Term Growth Visibility from Electrification and Energy Transition Trends: Management sees a constructive long-term demand backdrop supported by electrification, industrial power needs, data centers, energy storage, carbon capture, and decarbonization-driven replacement demand. In the U.S. and other export markets, demand is broadening across industrial applications, combined cycle, geothermal, and other energy-related end markets, while the company expects efficiency upgrades and newer applications to support a multi-year growth runway. This is reinforced by the view that order visibility extends across FY26, FY27, and FY28, with FY28 seen as a stronger inflection point.
+- Domestic Demand Resilience and Execution Visibility: Despite mixed quarterly domestic ordering, management emphasized that underlying domestic demand remains healthy and supported by thermal power additions, industrial activity, commodity-related projects, and process cogeneration. Domestic order booking improved sharply from the prior quarter, and the company expects further improvement as delayed finalizations normalize. This suggests the domestic market remains a meaningful source of demand and execution opportunity rather than a structural weakness.
+- Margin and Profitability Recovery Potential: While recent margins were pressured by mix, management expects profitability to improve as exports and aftermarket contribute a larger share of revenue and as higher-value product mix flows through execution. The company expects a healthier second half, with Q4 likely stronger than Q3, and also sees year-on-year improvement in FY27 versus FY26. New advanced platforms are expected to have a better cost profile than the current platform, which should further support margin recovery over the coming quarters.
+- Product and Technology Development Creating Future Growth Runway: The company is investing in new products, advanced platforms, and broader technology development to strengthen its portfolio and diversify across more applications and customer segments. Management believes these initiatives will improve the cost structure, enhance competitiveness, and create a larger growth runway over the medium term. The strategy remains focused on the core steam turbine franchise while selectively expanding into adjacent opportunities that can add long-term value without taking on EPC-like risk.
+
+===== FILE: cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Neg_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (concall_summary) =====
+- Margin Compression from Unfavorable Sales Mix and Low-Margin Orders: Profitability weakened meaningfully because the business mix shifted toward lower-margin domestic revenue and away from exports and aftermarket sales, while product and aftermarket contribution also fell versus the prior year. This pressured all key earnings measures, with quarterly EBITDA margin down to 17.5% from 26.3% a year earlier, and PBT and PAT declining 39.2% and 41.7% year on year, respectively. Management also pointed to a large strategic domestic order executed earlier in the year that carried low to negative margins, indicating that margin drag is not just cyclical but also tied to execution of specific contracts. While management expects improvement later in the year, current profitability remains under strain until the unfavorable mix and legacy low-margin work fully roll off.
+- Export Weakness and Revenue Pressure: Overall revenue was held back by a sharp contraction in exports, which more than offset strong domestic growth and caused quarterly revenue to fall 3% year on year. Export revenue declined 46.6% in the quarter, reducing export contribution to 30% of revenue from 55% a year earlier, and exports were still down 24% over the half year. This shows that domestic strength is not yet enough to fully replace the lost export business, leaving top-line growth vulnerable to export volatility. Although management sees a recovery ahead, current performance reflects a clear and material weakness in the export engine.
+- Softer Aftermarket Demand and Weaker Domestic Ordering: The aftermarket business has weakened, with aftermarket revenue falling 16.7% in the quarter and aftermarket order booking down 17.8%, indicating softer traction in a typically important recurring-revenue stream. Domestic order booking also declined, falling 2.5% overall and 16% in one context, suggesting that local demand is not translating evenly into orders for the company. The weakness is especially notable because domestic sales growth has been the main offset to export declines, yet the order pipeline remains less supportive in service and some domestic segments. This creates risk to both near-term revenue quality and future margin recovery.
+- Domestic Market Share Erosion in Key Turbine Segments: The company is losing share in the domestic market, particularly in the larger 40 MW to 50 MW turbine segment, which has weighed on its own order inflows despite underlying domestic market growth. Management indicated that the issue is not a new entrant or a broad market slowdown, but a segment-specific loss of traction that has limited the company’s ability to capture expanding demand, especially in metal-related applications. This implies that even where end-market conditions are constructive, the company is not fully converting opportunity into bookings, creating a persistent headwind to domestic growth and order momentum.
+- Geographic and Segment-Specific Demand Softness: Enquiry trends are not uniformly strong across markets, with softness or plateauing seen in regions such as Central and South America, where political uncertainty and election-related deferrals may be delaying orders. Domestic enquiries were described as broadly unchanged, while some international regions were stable but not accelerating. This uneven demand backdrop increases volatility in order conversion and makes growth more dependent on a narrower set of markets, particularly the U.S. and selected export opportunities. Until these weaker regions re-accelerate, the company faces a patchy demand environment rather than broad-based momentum.
+
+===== FILE: cycles/2026Q4/stocks/TRITURBINE/concall/Q2FY27/Plan_TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f.json (concall_summary) =====
+planned_actions:
+  - Management expects the discussion to follow the results presentation already uploaded on the exchanges and on the company’s website, with a review of key business developments and quarterly performance.
+  - Management expects a reversion to normal performance in the coming quarters, with Q3 and especially Q4 likely to be substantially better, supported by an expanded export enquiry book and a robust aftermarket order and enquiry pipeline.
+  - Management sees the weaker EBITDA, PBT and PAT margins as a function of the current order book and expects an expanded export enquiry book and strong aftermarket visibility to drive a return toward normal levels.
+  - Management outlined a strategy to expand further into gas turbine services, parts and possible small gas turbine development, supported by R&D on the Brayton cycle and collaboration with academic and industrial partners, while expecting services to grow in the short term.
+  - The NTPC strategic order is expected to be commissioned in the fourth quarter, with the remaining approximately 15% of billing spread across Q3 and Q4 and no expected margin impact as exports and aftermarket contribute more to the mix.
+  - Gas turbine refurbishment contracts in international markets could total $80 million to $90 million over four to five years, with only a portion billable in the current financial year, and the company is expanding into services, parts and possible small gas turbine development supported by Brayton-cycle R&D and partnerships.
+  - Management expects order booking to improve over the coming quarters, with visibility extending across FY26, FY27 and FY28, while new product and technology development is expected to strengthen and diversify the product portfolio over the medium term.
+  - Management expects modest year-on-year growth between FY26 and FY27, with FY28 seen as a stronger growth opportunity, and also sees FY26-FY27 as a period of year-on-year growth supported by revenue billing visibility.
+  - Management expects domestic demand to remain consistent, supported by thermal power plant ordering, boiler feedwater pump drive requirements, and growth in commodity and process cogeneration segments.
+  - Management expects domestic demand to improve going forward and does not view the current softness as a major concern, with Q3 looking promising for order booking and similar order-finalization sentiment expected to continue into Q3.
+  - Management expects similar sentiment in order finalization to continue into Q3, with domestic aftermarket and products activity supporting Q3 order booking.
+  - The gas turbine product initiative is focused on thrust applications rather than power generation and remains in a multi-year development phase intended to strengthen Triveni’s position as an OEM and support future refurbishment and aftermarket participation.
+  - The company believes the South African utility engagement could open the door to similar services in other geographies, although monetization remains to be seen.
+  - Management expects some revenue growth in the current financial year, driven by committed customer execution, while H2 margins are expected to be significantly healthier because of a more favorable product mix and profitability is expected to improve year on year between FY26 and FY27, though not materially.
+  - Deferred export dispatches have moved into Q3 and Q4, and management expects the second half of FY27 to carry a much higher export contribution as a percentage of revenue than the first half as logistics issues ease, especially for Middle East customers.
+  - Deferred export orders are expected to be executed in Q3 and Q4 as logistics disruptions ease, lifting export revenue as a share of total revenue in the second half.
+  - International enquiry pipeline was seeing good traction and was broadly at the same level as earlier reported.
+  - The company views combined-cycle steam turbine work as a strategically important but still niche opportunity within its enquiry book, with the overall combined-cycle segment representing less than 5% of enquiries, and sees the order as opening access to EPCs, boiler manufacturers and direct clients.
+  - Management does not expect rapid growth in the combined-cycle segment, but sees the order as a credibility-building win that should improve customer confidence in the company’s ability to execute in this space.
+  - Management characterized the domestic thermal power segment as a large and growing market, supported by significant capacity expansion from large utility power producers, and said the domestic thermal power generation market is seeing strong growth.
+  - The company is evaluating whether to move up the value chain into larger megawatt turbines, but no decision has been disclosed and the board has not yet taken up the matter; any move would depend on sustained market opportunities and could remain opportunistic.
+  - The Middle East is expected to drive a higher enquiry pipeline, particularly in power generation and refurb opportunities, while drive turbine demand is expected to be more India-led, supported by boiler feedwater applications and thermal power additions.
+  - For drive turbines, management expects enquiry activity in the Middle East to improve as the war-related situation eases, while India is likely to play a bigger role due to thermal power capacity additions and boiler feedwater drive turbine opportunities.
+  - The company continues to see inquiries for pumps, compressors and other drive turbine applications, with enquiry levels holding at least in line with last year, and large drive turbine bids are expected to reach order finalization in Q4.
+  - Enquiry activity in the Middle East is expected to strengthen, led mainly by power generation opportunities and refurbishment work rather than drive turbines.
+  - Drive turbine demand is tied more closely to India, where management cited around 80 GW of thermal capacity addition and related boiler feedwater drive turbine opportunities, and bids submitted to EPC companies are expected to reach order finalization in Q4.
+  - Drive turbine inquiries are being driven by a large number of thermal power plants coming up, with bids already submitted to EPC companies and order finalization expected in Q4, especially for large ultra-power plants.
+  - Middle East inquiries dipped in H1 because of a war-like situation, but management expects the enquiry pipeline to recover in Q3 and Q4 as war-related risks ease.
+  - Refurbishment is described as the fastest-growing aftermarket segment, with a larger market opportunity in third-party services for rotating equipment including overhauls and upgrades.
+  - Management said it may provide more visibility on the revenue conversion of the aftermarket order book, underscoring that investors should view order booking as revenue visibility rather than immediate revenue realization.
+  - More complex refurbishment projects are expected to extend delivery cycles to three to four quarters, implying a longer revenue recognition period for higher value-added work.
+  - Commodity price disruptions in Q1 are expected to normalize by Q4, which management said should improve visibility for FY28.
+  - New product launches and advanced platforms are expected to have a better cost profile than the current platform and support margin improvement over the coming quarters.
+  - Margins were weighed down by a large strategic NTPC order and generally lower-margin domestic business versus exports, but management expects the mix to normalize in H2, with a larger recovery in Q4 and better visibility for FY28.
+  - The company expects newly launched advanced platforms to have a meaningfully better cost structure than the current platform, which should improve margins as these products roll out over the next few quarters.
+  - Management indicated it may move modestly toward solution-oriented offerings to move up the value chain, but will avoid taking on EPC-style liability or changing the balance sheet profile.
+  - The medium-term growth plan centers on higher-megawatt opportunities, broader global penetration and new application development, while meaningful revenue from new technologies is still expected to be three to four years away.
+  - The company sees sufficient medium-term growth potential in the steam turbine business, supported by greater share gains in the higher-megawatt segment, expansion into more global markets and development of new applications, with newer technologies expected to contribute materially only after about three to four years.
+  - Management expects FY27 growth to be above FY26, with profitability also anticipated to be stronger on a reported basis, supported by operating performance and other income.
+  - On a consolidated basis, EBITDA is expected to be roughly consistent with last year, indicating limited year-over-year change in margin performance despite the improved growth outlook.
+  - Consolidated EBITDA is expected to remain roughly in line with last year, while overall profitability should still improve versus FY26 due to operating income and other income, and NTPC-related execution in Q3 and Q4 could support margins.
+  - Management reaffirmed the full-year growth outlook and implied that second-half growth would be meaningfully stronger, though no precise H2 percentage was provided.
+  - Management believes energy storage is one of several solutions in a growing market, but said it is too early to assess its attractiveness until lifecycle cost and commissioning performance can be evaluated after Q4.
+  - Management said future U.S. investments will be assessed based on return on equity and capital employed, and the company currently expects to serve most of the U.S. market from India on the product side while handling aftermarket services locally.
+  - The company will remain focused on the U.S. aftermarket until it assesses the return on equity and capital employed from existing investments, with no immediate move to change the business model.
+  - The company has optionality to use packaging and could adapt to tariff changes, but currently expects to serve most of the American market from India on the product side while supporting aftermarket locally, while future U.S. investments will be assessed based on return on capital employed.
+  - Long-term export growth is expected to be driven by decarbonization, efficiency-led turbine demand and newer applications in energy generation and storage, with additional industrial demand in the nearer term.
+  - Long-term export demand was framed around decarbonization, with growth expected from efficiency-driven turbine replacement and newer applications in energy generation and energy storage over the next five to seven years.
+  - Management expects electrification and technology upgrades to favor newer, more efficient capacity over older, less efficient assets over time.
+  - The opportunity mix is expected to span geothermal, industrial energy, electrification IPPs, combined cycle and energy storage, while refurbishment visibility in the U.S. remains limited but should improve as the quarters progress.
+  - Management expects more visibility and enquiry-book momentum in the U.S. refurbishment market as the quarters pick up, and views the segment as a key reason for the U.S. investment.
+  - The company is shifting toward a solution-oriented model, with the NTPC energy storage project cited as an example of a broader scope that resembles a mini-EPC arrangement rather than a pure equipment sale.
+  - Management believes closer customer engagement in integrated solutions can help create demand more effectively than remaining only a steam turbine manufacturer, while requiring better solution integration and the ability to take guarantees across the full scope.
+  - The strategy is expected to be more working capital intensive because of larger scope and different payment terms, and management said it will only pursue solutions where it can preserve technology leadership, margins, cost structure and return metrics.
+  - A broader solution scope is expected to be more working capital-intensive because of larger project size and different payment terms, so the company intends to maintain financial discipline and only pursue areas where it has technology leadership and can preserve margins and return metrics.
+  - Management wants new projects to serve as a validation of capability and a path to market scalability rather than a one-off engagement.

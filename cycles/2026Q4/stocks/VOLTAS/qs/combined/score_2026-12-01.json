@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "VOLTAS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Consumer durables (air conditioners) and HVAC/projects",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 6,
+  "brs": 6,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "RAC volumes up 32% with Unitary Cooling Products revenue up 29% YoY, indicating outperformance versus industry",
+      "YTD RAC market share at 17.4% with a 4.2 pp lead over nearest competitor — leadership widening",
+      "Additional 5%–7% price increase implemented in Q3 (October) to support margin recovery alongside volume momentum",
+      "Projects order book above INR 6,800 crore as of 30 Sep 2026, providing execution visibility",
+      "Voltbek posted record quarterly sales in both value and volume, broadening the consumer portfolio",
+      "South facility commissioned (Aug 2024) with ~1.5 million units capacity, supporting in-house production and future growth"
+    ],
+    "rss": [
+      "Approximately 18% input-cost inflation versus ~14% price increases earlier in the year; commodity, currency, and freight volatility persist (West Asia crisis cited)",
+      "EBITDA declined despite volume growth — weak operating leverage and profitability misses in unitary cooling noted by management",
+      "Seasonal pricing locks in early, limiting ability to reprice during cost spikes, making core RAC margins vulnerable",
+      "Voltbek margin recovery delayed by war-related commodity and input cost pressures (plastics, metal, insulation)",
+      "Mitigations underway but not fully proven: 5%–7% price hike implemented in Q3; management expects more visible recovery in Q3/Q4 and says gross margins are near normal",
+      "Risk de-risking on international projects (QAR 167m bank guarantees cancelled) reduces contingent exposure but does not resolve core margin/volatility risk in cooling"
+    ],
+    "bos": [
+      "Specific near-term catalyst: cumulative RAC price hikes through Q2 and an additional rise from Oct-26, with management expecting margin improvement to show in Q3 and further in Q4",
+      "Seasonal trigger identified: seasonally large Q4 RAC demand and channel stocking ahead of summer to support volumes; RAC achieved highest-ever quarterly sales with 32% YoY volume growth and 17.4% market share",
+      "Medium-term catalyst: Voltbek JV expansion into refrigerators/washers with a dated target of EBITDA breakeven by FY28",
+      "Additional tailwinds cited: PLI benefits and provision reversals supporting near-term profitability; market-share gains providing a structural volume tailwind",
+      "However, broker maintains Hold with Dec-27 TP INR1,250 vs CMP INR1,096 and makes the call contingent on margin normalisation and execution, tempering upside conviction and with no cross-broker corroboration"
+    ],
+    "brs": [
+      "Core risk highlighted: margin sensitivity to raw-material inflation and potential inability to pass through prices due to seasonal lock-ins/competitive intensity; broker states target becomes difficult to justify if pass-through fails",
+      "Underlying earnings quality risk: reported PAT aided by one-offs (PLI benefit ~INR200mn; provision write-back ~INR630mn) while adjusted net profit was a loss of INR95mn and EBITDA margin only 1.7%",
+      "Execution/project risk: EMP weakness and execution lapses could prolong recovery; broker flags this as a single point of failure alongside sustained commodity inflation",
+      "Guidance/timing risk: recovery is timing-sensitive to channel stocking and demand; if these don’t materialise, estimates could be downgraded",
+      "Additional macro/operational risks listed: unfavorable weather dampening RAC demand, commodity/currency/freight volatility, geopolitical risks to international projects, and working-capital/FCF sensitivity",
+      "Broker trims FY27E/FY28E EPS and stays Hold, indicating the risk materially tempers the thesis rather than being a footnote"
+    ],
+    "nps": [
+      "Nov 19, 2026: Voltas executed a JV with Atomberg Innovation to develop room AC compressors; 50% stake each with up to ₹1 billion funding per partner — a strategic, company-specific move into core component development",
+      "Nov 21, 2026: Strong Q2 FY27 print highlighted in coverage — consolidated net profit up 51.4% YoY to ₹47.71 crore; revenue up 15.3% YoY to ₹2,706.57 crore; UCP/RAC business outperformed industry",
+      "Nov 21, 2026: Maintained market leadership in room ACs with 17.4% YTD share and a 4.2ppt lead over the nearest competitor — reinforces brand and distribution strength",
+      "Oct 12, 2026: Tax authority dropped a show-cause notice, providing complete relief — removes a potential overhang cited earlier",
+      "Sep 24, 2026: Positive strategy coverage on diversification into higher-margin commercial segments (centrifugal chillers, commercial refrigeration, data-centre MEP) with ~₹200 crore orders slated for 8–12 months execution"
+    ],
+    "nns": [
+      "Nov 9, 2026: Reports of severe input-cost inflation (~18% over six months) led to UCP segment EBIT loss and PAT/EBITDA misses versus some estimates — a company-specific profitability setback in the core business",
+      "Nov 9, 2026: Post-results market reaction and broker commentary noted stock falling up to ~8% over two sessions; several brokers cut targets/EPS (e.g., Axis/Kotak estimate cuts; Centrum/Motilal Oswal target cuts), citing margin pressures",
+      "Nov 13, 2026: Governance overhang reported — scrutiny/controversy around appointment of Sunil D’Souza as Chairman without customary consultation; NRC review expected",
+      "Nov 25, 2026: Consumer commission ordered Voltas to pay ₹33,770 for ‘deficiency in service’ on an AC reinstallation — minor but adverse customer service ruling",
+      "Sep 21, 2026: Tax show-cause notice with ₹154.3m demand plus ₹147.9m interest/penalty was reported, though later dropped on Oct 12, 2026 — mitigates but illustrates regulatory exposure during the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": 25,
+      "news": 0
+    },
+    "max_age_days": 25,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAS/concall/Q2FY27/score_6af686a4513529a3b5f88451.json",
+      "anchor_date": "2026-11-12T22:11:51.000Z",
+      "age_days": 19,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af686a4513529a3b5f88451",
+        "run_name": "VOLTAS_Q2FY27_6af686a4513529a3b5f88451"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAS/broker/Q2FY27/score_5526dc21323ae14488ad136a_n1.json",
+      "anchor_date": "2026-11-06",
+      "age_days": 25,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "5526dc21323ae14488ad136a"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+ticker: POWERINDIA
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/POWERINDIA/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (analyst presentation, cover letter dated 12-Nov-2026)", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/OverallSummary_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Neg_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+  - {path: "cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-18}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Transformers, switchgear, GIS, HVDC and STATCOM equipment, automation and services fit equipment_upcycle, with order intake well ahead of revenue. Project-type orders (EPC-style HVDC and substation packages, e.g. Khavda South-Olpad HVDC with cooling system and GIS bays) are a second type; the product / project / service split is not readable in the text layer of the deck."
+template_fit_source: "deck p.7, p.11, p.12; concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"
+segments:
+  - {name: "Transmission (grid systems, substations, grid automation, HVDC, STATCOM)", what_it_does: "High-voltage equipment and systems for grid transmission; the deck excludes HVDC order components from its Transmission split", share: "not_in_this_document (order-mix chart not readable in the text layer)", base: "n/a", source: "deck p.11; deck p.7"}
+  - {name: "HVDC (within Transmission)", what_it_does: "HVDC projects; 800 kV VSC technology approved; 1150 kV transformer designed, built and tested (concall); Khavda South-Olpad HVDC order (cooling system, 22 x 420 kV GIS bays)", share: "not_in_this_document (Q2 HVDC order value not given)", base: "n/a", source: "deck p.7; concall: Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {name: "Grid automation (within Transmission)", what_it_does: "Substation control and protection systems, e.g. digital substation control for an HVDC project and a generation plant", share: "not_in_this_document", base: "n/a", source: "deck p.7"}
+  - {name: "Industries", what_it_does: "Products and services for industrial customers (sector split: Utilities, Industries, Transport and Infra)", share: "not_in_this_document (order-mix chart not readable in the text layer)", base: "n/a", source: "deck p.11"}
+  - {name: "Data centre", what_it_does: "Grid-to-rack data-centre solutions: transformers, GIS, automation, substations, network studies; orders from hyperscalers in Q2 FY27", share: "not_in_this_document; no US data-centre orders in backlog (concall)", base: "n/a", source: "deck p.7; deck p.11; concall: Neg_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {name: "Railway and metro (mobility)", what_it_does: "Power and automation for rail and metro; 'Mobility' is a stated FY27 priority", share: "not_in_this_document (order-mix chart not readable in the text layer)", base: "n/a", source: "deck p.11; concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {name: "Renewables (wind and solar grid connection)", what_it_does: "Grid connection and equipment for wind and solar plants; Indian RE capacity at 299.25 GW in H1 FY27", share: "not_in_this_document (order-mix chart not readable in the text layer)", base: "n/a", source: "deck p.11; deck p.6"}
+  - {name: "Services (digital services, SLA, augmentation, preventive maintenance; within installed-base business)", what_it_does: "Service on the installed base; digitally enabled SLA; augmentation and extension; service orders +77.1% YoY", share: "not_in_this_document (service share of orders not readable)", base: "n/a", source: "deck p.12; concall: Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {name: "Exports", what_it_does: "Export orders from Asia, Africa, Middle East, Europe and USA, including a TenneT order; export orders +41% YoY", share: "not_in_this_document", base: "n/a", source: "deck p.12; concall: Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+company_leads_with:
+  - {fact: "Q2 FY27 orders Rs 4,120.8 cr, +85.9% YoY, -19.1% QoQ; H1 FY27 orders Rs 9,217.3 cr, -32.0% YoY with HVDC (H1 ex-HVDC +53.1% YoY, per concall)", period: "Q2 FY27; H1 FY27", base: "company order intake", source: "deck p.13; concall: Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {fact: "Operational EBITDA Rs 494.4 cr, +69.5% YoY and +23.6% QoQ; margin 16.5% vs 15.9% a year ago (company's own measure, see footnote)", period: "Q2 FY27", base: "basis not stated in deck", source: "deck p.13"}
+  - {fact: "Revenue from operations Rs 2,996.5 cr, +63.5% YoY and +20.2% QoQ; H1 FY27 Rs 5,490.2 cr, +65.8% YoY", period: "Q2 FY27; H1 FY27", base: "basis not stated in deck", source: "deck p.13"}
+  - {fact: "Order backlog (OBL) Rs 33,335.4 cr at 30-Sep-26, +13.3% YoY; +3.5% QoQ (d) implied Q1 backlog 33,335.4 - 4,120.8 + 2,996.5 = 32,211.1", period: "30-Sep-26", base: "company", source: "deck p.7"}
+  - {fact: "Reported PBT Rs 430.4 cr, +22.0% YoY, includes a notional forex loss of Rs 88.1 cr (about 20% of PBT) that the company excludes from Operational EBITDA; PAT margin 10.6% vs 14.4% a year ago", period: "Q2 FY27", base: "basis not stated in deck", source: "deck p.13 (footnote and table); deck p.14"}
+  - {fact: "Service orders +77.1% YoY and export orders +41% YoY in Q2 FY27 (management figures, concall only; the deck chart values are not readable in the text layer)", period: "Q2 FY27", base: "company", source: "concall: Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {fact: "HVDC pipeline: four to five HVDC projects over the next 12-24 months, one already approved, more approvals expected in the next 3-6 months", period: "next 12-24 months", base: "company outlook", source: "concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {fact: "H1 FY27 cash flow softer because HVDC contract assets are not yet invoiced; management expects a reversal as billing progresses (no figure in the pack)", period: "H1 FY27", base: "company", source: "concall: OverallSummary_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.txt"}
+kpis:
+  - {id: orders_q, name_in_document: "Orders (with HVDC), Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.7; deck p.13", kind: own, latest: {value: 4120.8, period: "Q2 FY27", base: "basis not stated", source: "deck p.13"}}
+  - {id: orders_h1, name_in_document: "Orders (with HVDC), H1, Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.7; deck p.13", kind: own, latest: {value: 9217.3, period: "H1 FY27", base: "basis not stated", source: "deck p.13"}}
+  - {id: obl, name_in_document: "OBL (order backlog), Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 33335.4, period: "30-Sep-26", base: "basis not stated", source: "deck p.7"}}
+  - {id: revenue_q, name_in_document: "Revenue from operations, Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.7; deck p.13; deck p.14", kind: own, latest: {value: 2996.5, period: "Q2 FY27", base: "basis not stated", source: "deck p.13"}}
+  - {id: op_ebitda_q, name_in_document: "Op EBITDA, Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.7; deck p.13", kind: own, latest: {value: 494.4, period: "Q2 FY27", base: "basis not stated", source: "deck p.13"}}
+  - {id: op_ebitda_margin, name_in_document: "Op EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.7; deck p.13", kind: own, latest: {value: 16.5, period: "Q2 FY27", base: "basis not stated", source: "deck p.13"}}
+  - {id: pat_q, name_in_document: "PAT, Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.13; deck p.14", kind: own, latest: {value: 318.5, period: "Q2 FY27", base: "basis not stated; PAT margin 10.6% (d) 318.5 / 2,996.5", source: "deck p.14"}}
+  - {id: material_cost_pct, name_in_document: "Material costs, % of revenue", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 61.7, period: "Q2 FY27", base: "basis not stated", source: "deck p.14"}}
+  - {id: notional_forex_loss, name_in_document: "Notional forex loss (unrealised), Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.13 footnote", kind: own, latest: {value: 88.1, period: "30-Sep-26 quarter", base: "basis not stated", source: "deck p.13"}}
+  - {id: exchange_commodity_loss, name_in_document: "Exchange and commodity loss, Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 56.1, period: "Q2 FY27", base: "basis not stated", source: "deck p.14"}}
+  - {id: trifr_ytd, name_in_document: "TRIFR, YTD (target 0.09)", unit: "rate", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 0.10, period: "FY27 YTD", base: "company safety", source: "deck p.4"}}
+guidance:
+  - {item: "Revenue growth FY27 (perimeter: not stated)", status: not_in_this_document, value: null, source: "deck; concall summaries give qualitative direction only (volume leverage from revenue growth, concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json)"}
+  - {item: "HVDC projects (perimeter: company)", status: given, value: "four to five HVDC projects in 12-24 months; one approved; more approvals in 3-6 months", source: "concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {item: "Capex completion (perimeter: company, India plants)", status: given, value: "majority of capex complete by 2028 (deck); concall says most projects by 'the end of next year' (year basis not stated); new large power transformer facility 2028", source: "deck p.9; concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {item: "2030 sustainability targets (perimeter: company)", status: given, value: "most to be achieved by the end of FY27", source: "concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {item: "TRIFR (perimeter: company, safety)", status: given, value: "target 0.09; YTD 0.10", source: "deck p.4"}
+  - {item: "Order intake target (perimeter: company)", status: not_in_this_document, value: null, source: "deck (whole); concall summaries give no numeric order target"}
+  - {item: "Visibility horizon (perimeter: company, grid investment)", status: given, value: "visibility to 2035 on CEA guidelines (qualitative)", source: "concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Q2 FY27 P&L: revenue Rs 2,996.5 cr; PBT Rs 430.4 cr; tax Rs 111.9 cr (26.0% (d)); PAT Rs 318.5 cr", period: "Q2 FY27", base: "basis not stated in deck", source: "deck p.14"}
+  - {fact: "H1 FY27 P&L: revenue Rs 5,490.2 cr; Op EBITDA Rs 894.3 cr (16.3%); PBT Rs 819.9 cr; PAT Rs 612.6 cr", period: "H1 FY27", base: "basis not stated in deck", source: "deck p.13; deck p.14"}
+  - {fact: "FY26 P&L: revenue Rs 8,147.7 cr; PBT before exceptional Rs 1,375.2 cr; exceptional item (labour codes) Rs 54.2 cr; PAT Rs 987.8 cr", period: "FY26 (year ended 31-Mar-26)", base: "basis not stated in deck", source: "deck p.14"}
+  - {fact: "Operational EBITDA is the company's own profit measure; it excludes unrealised forex and commodity timing items (notional loss Rs 88.1 cr in Q2), amortisation, restructuring and pension items", period: "Q2 FY27", base: "company definition", source: "deck p.13 footnote"}
+  - {fact: "Order backlog Rs 33,335.4 cr at 30-Sep-26", balance_sheet_date: "30-Sep-26", base: "basis not stated", source: "deck p.7"}
+  - {fact: "Capex programme across transformers, HV products and automation; new greenfield large power transformer plant at Karjan targeted 2028; amount not in pack", period: "to 2028", base: "company", source: "deck p.9; concall: Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+break_signals:
+  - {signal: "Orders with HVDC fell 19.1% QoQ, from Rs 5,096.5 cr in Q1 to Rs 4,120.8 cr in Q2; H1 orders down 32.0% YoY with HVDC (base effect of large HVDC orders in H1 FY26)", source: "deck p.13"}
+  - {signal: "Material costs 61.7% of revenue in Q2 FY27 vs 59.4% in Q1 and 57.5% a year ago (d) +4.2 pp YoY", source: "deck p.14"}
+  - {signal: "PAT margin 10.6% vs 14.4% a year ago (d) -3.8 pp; PAT grew 20.5% against revenue +63.5%", source: "deck p.13"}
+  - {signal: "Unrealised forex loss Rs 88.1 cr is about 20% of Q2 PBT (d) 88.1 / 430.4; excluded from Operational EBITDA", source: "deck p.13 footnote"}
+  - {signal: "No US data-centre orders in backlog; the company does not report backlog by segment", source: "concall: Neg_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
+  - {signal: "Cash flow softer in H1 because HVDC contract assets are not yet invoiced (no figure in pack)", source: "concall: OverallSummary_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.txt"}
+web_facts: []
+flags: []

@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "RAMCOCEM",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 3,
+  "brs": 7,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 5.5,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 3
+  },
+  "qs": 5.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for RAMCOCEM"
+    ],
+    "rss": [
+      "no concall score found for RAMCOCEM"
+    ],
+    "bos": [
+      "ICICI Securities rates the stock Hold with just +1% potential (CMP INR 934 vs TP INR 942), signaling limited upside conviction",
+      "Analyst explicitly treats Q1FY27 beat as timing-driven, not evidence of durable margin expansion; target and per-tonne EBITDA forecasts remain unchanged",
+      "Upside hinges on sustaining per-tonne EBITDA amid benign pricing/fuel costs and lower competitive intensity — highly conditional rather than a firm, dated catalyst",
+      "Listed catalysts (better realizations, volume growth, fuel cost decline, premium mix, lower competitive intensity) are generic with no trigger dates or concrete milestones",
+      "Valuation anchored to a 13x Mar'28E EV/EBITDA multiple with sensitivity to realizations/utilization, not a differentiated structural re-rating thesis",
+      "Single-broker coverage provides no cross-broker corroboration of a strong, company-specific upside catalyst"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: high-cost fuel inventory will accrue in Q2FY27, set to compress near-term margins despite the Q1FY27 beat",
+      "Seasonal weakness in Q2–Q3 and elevated competitive intensity could limit pricing power, directly pressuring EBITDA/t (Q1FY27 EBITDA/t INR 666)",
+      "Margin sensitivity to power & fuel and freight costs is highlighted; a surge in fuel prices or fall in cement prices could quickly unwind margins (blended fuel cost Q1FY27 USD/t 127)",
+      "Leverage flagged as a constraint with Net Debt/EBITDA FY27E at 2.4x, tempering valuation expansion and tying upside to deleveraging execution",
+      "Earnings and cash flows exposed to regional demand swings (e.g., East volume +44% Q1FY27 may normalize), and to working-capital/capex discipline for deleveraging",
+      "No governance, fraud, or regulatory enforcement actions are cited by the broker; risks are operational/macro and manageable, aligning with a Hold stance rather than a bear case"
+    ],
+    "nps": [
+      "Aug 22-effective exemption from paying a mineral-bearing land tax of Rs 160 per limestone named Ramco Cements specifically; reduces operating costs (article dated Aug 24; margin +0.9 from positive=0.9, negative=0.0)",
+      "This is a concrete, company-specific regulatory relief rather than generic sector chatter; it directly addresses a cited cost headwind",
+      "A second positive item: disposal of non-core assets realizing Rs 256.5 million (Aug 5; margin +0.6) supports balance sheet/streamlining though smaller in scale",
+      "Near-identical duplicate articles for both the tax exemption and margin items were treated as one underlying event each (deduplicated) per rubric"
+    ],
+    "nns": [
+      "Q1 results highlight a 62.9% YoY decline in PAT to Rs 318.6 million despite 10% revenue growth to Rs 22.69 billion (article dated Aug 10; margin −0.6 from positive=0.15, negative=0.75)",
+      "Cost pressures called out: elevated fuel costs and a mineral tax drove a 4.7% YoY rise in cost per tonne, implying near-term margin compression",
+      "Brokerages (Motilal Oswal, Kotak, Investec, Citi) flagged persistent near-term margin headwinds, several with 'Sell' ratings and caution on aggressive capacity expansion and limited visibility on cost improvement",
+      "Duplicate coverage of the same margin-pressure theme was deduplicated; no enforcement/fraud/bankruptcy items were present, so no auto-cap applies"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 30,
+      "news": 0
+    },
+    "max_age_days": 30,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for RAMCOCEM"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAMCOCEM/broker/Q1FY27/score_225bb85e42bf140b325095e5_n1.json",
+      "anchor_date": "2026-08-08",
+      "age_days": 30,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "225bb85e42bf140b325095e5"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAMCOCEM/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

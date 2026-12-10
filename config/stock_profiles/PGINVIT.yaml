@@ -1,0 +1,68 @@
+ticker: PGINVIT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/PGINVIT/screener/Q2FY27/ppt_Dec_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half year ended 30-Sep-2026)", doc_date: 2026-11-25}
+  - {path: "cycles/2026Q4/stocks/PGINVIT/screener/Q2FY27/transcript_Dec_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27 (call held 25-Nov-2026; transcript filed 01-Dec-2026)", doc_date: 2026-11-25}
+business_type: contracted_cash_flow
+template_fit: fits
+template_fit_reason: "Trust owns 5 operating TBCB transmission SPVs (100% equity each). Availability-based tariff under 35-year TSAs, with the tariff for each year fixed at bid (concall p.12). Fits the contracted cash flow template."
+template_fit_source: "deck p.6, p.7; concall: transcript_Dec_2026.txt p.3-4, p.12"
+holding_company: true
+segments:
+  - {name: "Vizag Transmission Ltd (VTL)", what_it_does: "ISTS transmission, 2 lines, 956.84 ckm, Andhra Pradesh and Telangana; 100% owned", share: "17.1% of Q2 FY27 SPV NDCF (d) 565 / 3,302", base: "Q2 FY27 SPV NDCF, consolidated (not revenue)", source: "deck p.9, p.7"}
+  - {name: "Kala Amb Transmission Ltd (KATL)", what_it_does: "ISTS transmission, 1 line and 1 substation, 2.47 ckm, 630 MVA, Himachal Pradesh; 100% owned", share: "3.4% of Q2 FY27 SPV NDCF (d) 112 / 3,302", base: "Q2 FY27 SPV NDCF, consolidated (not revenue)", source: "deck p.9, p.7"}
+  - {name: "Parli Power Transmission Ltd (PPTL)", what_it_does: "ISTS transmission, 3 lines and 1 substation, 966.12 ckm, 3,000 MVA, Maharashtra; 100% owned", share: "27.8% of Q2 FY27 SPV NDCF (d) 917 / 3,302", base: "Q2 FY27 SPV NDCF, consolidated (not revenue)", source: "deck p.9, p.7"}
+  - {name: "Warora Transmission Ltd (WTL)", what_it_does: "ISTS transmission, 4 lines and 1 substation, 1,028.11 ckm, 3,000 MVA, Madhya Pradesh and Maharashtra; 100% owned", share: "29.8% of Q2 FY27 SPV NDCF (d) 985 / 3,302", base: "Q2 FY27 SPV NDCF, consolidated (not revenue)", source: "deck p.9, p.7"}
+  - {name: "Jabalpur Power Transmission Ltd (JPTL)", what_it_does: "ISTS transmission, 1 line, 745.05 ckm, Madhya Pradesh; 100% owned", share: "21.9% of Q2 FY27 SPV NDCF (d) 723 / 3,302", base: "Q2 FY27 SPV NDCF, consolidated (not revenue)", source: "deck p.9, p.7"}
+  - {name: "Consortium with POWERGRID for TBCB bids (about Rs 500 cr)", what_it_does: "Planned bids on new TBCB transmission projects, POWERGRID as lead partner; needs Ministry of Power and DIPAM approval; not yet operating", share: "not_in_document", base: "n/a", source: "deck p.13; concall: transcript_Dec_2026.txt p.5, p.10-11"}
+  - {name: "Acquisition pipeline (third-party and state assets)", what_it_does: "Plan to buy operational transmission assets from POWERGRID, state utilities or other owners, and possibly renewable assets; no specific deal named", share: "not_in_document", base: "n/a", source: "deck p.13; concall: transcript_Dec_2026.txt p.5-7"}
+company_leads_with:
+  - {fact: "Revenue falls about 22-23% from FY28 on the fixed TBCB tariff schedule (management: 'It is 22% to 23%'); one dip, then less than 1% a year after that", period: "FY28 onward (spoken as '27-'28)", base: "PGInvIT, 5 SPVs, consolidated", source: "concall: transcript_Dec_2026.txt p.8, p.12, p.13"}
+  - {fact: "POWERGRID prefers securitisation over InvIT monetisation as its fundraising route; PGInvIT is looking at state utilities and other sponsors", period: "as of 25-Nov-2026", base: "n/a", source: "concall: transcript_Dec_2026.txt p.6, p.9"}
+  - {fact: "POWERGRID consortium for TBCB bids (about Rs 500 cr; the 10% investment limit is about Rs 873 cr): with Ministry of Power, sent to DIPAM; no timeline given", period: "as of 25-Nov-2026", base: "n/a", source: "concall: transcript_Dec_2026.txt p.10-11; deck p.13"}
+  - {fact: "Q2 FY27 distribution Rs 3.00 per unit (declared 12-Nov-2026, paid 23-Nov-2026); FY27 guidance of Rs 12 per unit reiterated. H1 paid Rs 6.00 (Q1 3.00 + Q2 3.00), so H2 needs Rs 6.00 (d) 12 - 3 - 3", period: "Q2 FY27 / FY27", base: "per unit", source: "deck p.6, p.12; concall: transcript_Dec_2026.txt p.4"}
+  - {fact: "Q2 FY27 NDCF Rs 2,758 mn; H1 FY27 Rs 5,461 mn; management says distribution is above the 90% mandate", period: "Q2 FY27 / H1 FY27", base: "PGInvIT, consolidated", source: "deck p.9, p.10; concall: transcript_Dec_2026.txt p.5"}
+  - {fact: "Q2 FY27 total income Rs 3,228 mn (revenue from operations Rs 3,144 mn, other income Rs 84 mn); H1 FY27 Rs 6,423 mn. No prior-year comparison in the pack", period: "Q2 FY27 / H1 FY27", base: "consolidated", source: "deck p.9, p.10; concall: transcript_Dec_2026.txt p.4"}
+  - {fact: "Acquisitions to be mainly debt-funded ('major will be on debt', management); net borrowing ratio 4.68% gives headroom", period: "30-Sep-2026", base: "PGInvIT", source: "deck p.6; concall: transcript_Dec_2026.txt p.11"}
+memory_draft_check: []
+kpis:
+  - {id: dpu, name_in_document: "Distribution per unit", unit: "Rs per unit", disclosed: yes, where: "deck p.12, p.6; concall p.4", kind: own, latest: {value: 3.00, period: "Q2 FY27", base: "per unit", source: "deck p.12"}}
+  - {id: ndcf_trust, name_in_document: "NDCF at PGInvIT", unit: "Rs mn", disclosed: yes, where: "deck p.9, p.10", kind: own, latest: {value: 2758, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ndcf_spv, name_in_document: "NDCF at SPVs", unit: "Rs mn", disclosed: yes, where: "deck p.9, p.10", kind: own, latest: {value: 3302, period: "Q2 FY27", base: "5 SPVs, consolidated", source: "deck p.9"}}
+  - {id: total_income, name_in_document: "Total income", unit: "Rs mn", disclosed: yes, where: "deck p.9, p.10", kind: own, latest: {value: 3228, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: availability, name_in_document: "Average availability (per SPV)", unit: "%", disclosed: yes, where: "deck p.8 (provisional, under RPC approval)", kind: own, latest: {value: "99.93 to 100 by SPV; target 98%", period: "Q2 FY27", base: "per SPV", source: "deck p.8"}}
+  - {id: external_borrowings, name_in_document: "External borrowings", unit: "Rs mn", disclosed: yes, where: "deck p.9, p.11", kind: own, latest: {value: 10599, period: "30-Sep-2026", base: consolidated, source: "deck p.11 (d) 5,583 + 5,016 = 10,599"}}
+  - {id: net_borrowing_ratio, name_in_document: "Net borrowing ratio", unit: "%", disclosed: yes, where: "deck p.6; concall p.5", kind: own, latest: {value: 4.68, period: "30-Sep-2026", base: PGInvIT, source: "deck p.6"}}
+  - {id: receivable_days, name_in_document: "Receivable days", unit: "days", disclosed: yes, where: "deck p.9; concall p.5", kind: own, latest: {value: 21, period: "30-Sep-2026", base: consolidated, source: "deck p.9"}}
+  - {id: enterprise_value, name_in_document: "Enterprise value", unit: "Rs bn", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 87.32, period: "30-Sep-2026", base: PGInvIT, source: "deck p.6"}}
+  - {id: unitholders, name_in_document: "Unitholders", unit: "count", disclosed: yes, where: "concall p.3", kind: own, latest: {value: 320000, period: "30-Sep-2026", base: n/a, source: "concall: transcript_Dec_2026.txt p.3"}}
+guidance:
+  - {item: "Distribution per unit FY27", status: given, value: "Rs 12 per unit (reiterated)", perimeter: "PGInvIT trust, per unit", source: "deck p.6, p.12; concall: transcript_Dec_2026.txt p.4"}
+  - {item: "Revenue decline from FY28", status: given, value: "22-23% (management, verbal; not in the deck)", perimeter: "PGInvIT's 5 SPVs, TBCB tariff schedule", source: "concall: transcript_Dec_2026.txt p.8, p.12"}
+  - {item: "Distribution per unit FY28 onward", status: none_stated_by_company, value: null, perimeter: "PGInvIT trust", source: "concall: transcript_Dec_2026.txt p.8 (management: guidance to come mid-year)"}
+  - {item: "Acquisition timing (POWERGRID consortium and third-party assets)", status: none_stated_by_company, value: null, perimeter: "PGInvIT trust", source: "concall: transcript_Dec_2026.txt p.10-11"}
+  - {item: "Capacity, capex or new assets for FY27-28", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole deck read); concall (whole transcript read)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Units outstanding 910 mn (136.5 mn and 773.5 mn held by two groups of holders, total 910 mn); no new units issued since IPO stated", share_count: "910 mn units; management says acquisitions without any unit dilution (debt-funded)", source: "deck p.5; concall: transcript_Dec_2026.txt p.10"}
+  - {fact: "External borrowings Rs 10,599 mn: term loan 1 Rs 5,583 mn (6.56%, 3-month T-bill linked, quarterly reset); term loan 2 Rs 5,016 mn (7.00%, repo linked, monthly reset)", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.11"}
+  - {fact: "Enterprise value Rs 87.32 bn (Rs 8,732 cr) as stated by the trust", balance_sheet_date: "30-Sep-2026", base: PGInvIT, source: "deck p.6"}
+  - {fact: "Valuer NAV quoted by management: Rs 8,671.7 cr at the FY26 valuation (WACC 8%); the new NAV is quoted as about Rs 8,732 cr at WACC 7.36%. The concall gives both an increase and a decrease", source: "concall: transcript_Dec_2026.txt p.9, p.11"}
+  - {fact: "Valuer changed the equity benchmark from US-based to BSE Sensex, lowering the equity risk premium and cost of equity; management says the valuation does not change SPV or trust cash flows", source: "concall: transcript_Dec_2026.txt p.9"}
+  - {fact: "Tariff profile: about 22-23% revenue drop from FY28 under the year-wise TBCB tariff fixed at bid; the 35-year tariff profile is in the IPO document and valuation report (not in the pack)", source: "concall: transcript_Dec_2026.txt p.8, p.12-13"}
+  - {fact: "Investment limit for TBCB bids: 10% of InvIT asset value, about Rs 873 cr (management)", source: "concall: transcript_Dec_2026.txt p.10"}
+  - {fact: "Cumulative distribution Rs 64.50 per unit since listing (IPO price Rs 100), about Rs 58.70 bn (d) 64.50 x 910 mn", source: "deck p.6, p.12; concall: transcript_Dec_2026.txt p.4"}
+  - {fact: "Vizag Transmission (VTL) 100% owned: H1 FY27 SPV NDCF Rs 1,054 mn; Q2 Rs 565 mn = 17.1% of SPV NDCF", perimeter: "100% stake", source: "deck p.9, p.10"}
+  - {fact: "Parli Power Transmission (PPTL) 100% owned: H1 FY27 SPV NDCF Rs 1,677 mn; Q2 Rs 917 mn = 27.8% of SPV NDCF", perimeter: "100% stake", source: "deck p.9, p.10"}
+  - {fact: "Warora Transmission (WTL) 100% owned: H1 FY27 SPV NDCF Rs 1,834 mn; Q2 Rs 985 mn = 29.8% of SPV NDCF", perimeter: "100% stake", source: "deck p.9, p.10"}
+  - {fact: "Jabalpur Power Transmission (JPTL) 100% owned: H1 FY27 SPV NDCF Rs 1,315 mn; Q2 Rs 723 mn = 21.9% of SPV NDCF", perimeter: "100% stake", source: "deck p.9, p.10"}
+break_signals:
+  - {signal: "Revenue step-down of 22-23% from FY28; management: 'if we are not acquiring any projects, there will be a reduction in the income'", source: "concall: transcript_Dec_2026.txt p.8"}
+  - {signal: "H1 FY27 NDCF Rs 5,461 mn / 910 mn units = Rs 6.00 per unit (d), equal to the Rs 6.00 paid in H1; Q2 NDCF per unit Rs 3.03 (d) vs Rs 3.00 paid. Cover is about 100%, against a 90% policy minimum", source: "deck p.9, p.10, p.12"}
+  - {signal: "FY27 Rs 12 target needs Rs 6.00 in H2 (d) 12 - 3 - 3, so distributions depend on Q3 and Q4 NDCF holding at the H1 run-rate", source: "deck p.12; concall: transcript_Dec_2026.txt p.4"}
+  - {signal: "POWERGRID prefers securitisation over InvIT monetisation, so no sponsor asset sale is expected in the near term (management: 'not necessarily Power Grid we should think of')", source: "concall: transcript_Dec_2026.txt p.6, p.9"}
+  - {signal: "No acquisition since the IPO (May 2021): this is an analyst's statement; management did not dispute it and said talks with POWERGRID and states are ongoing", source: "concall: transcript_Dec_2026.txt p.9"}
+  - {signal: "POWERGRID consortium still awaiting DIPAM approval; management cannot commit a period", source: "concall: transcript_Dec_2026.txt p.10-11"}
+web_facts: []
+flags: []

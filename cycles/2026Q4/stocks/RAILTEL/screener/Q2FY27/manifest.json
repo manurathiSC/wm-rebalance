@@ -1,0 +1,15 @@
+{
+  "ticker": "RAILTEL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/RAILTEL/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e404e344-2fd7-4d6a-b812-a7a8c594002e.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23357890/",
+    "rec": "https://www.railtel.in/images/AR%20investor%20call%20held%20on%2029.10.2026.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

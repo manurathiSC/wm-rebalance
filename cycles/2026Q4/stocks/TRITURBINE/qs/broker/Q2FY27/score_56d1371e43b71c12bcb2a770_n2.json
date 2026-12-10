@@ -1,0 +1,35 @@
+{
+  "part": "broker",
+  "ticker": "TRITURBINE",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-12",
+  "bos": 8,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Both brokers reiterate Buy with explicit upside: Centrum TP Rs635 (+25%) on 40x H1FY29E EPS; Motilal Oswal TP Rs610 (+20%) after revision",
+      "Named, dated catalysts with trigger conditions: completion/commissioning and billing of the NTPC CO2 order \"within quarters\"; H2 mix improvement as export share and aftermarket contribution rise",
+      "Cross-broker corroboration of execution-led recovery: export execution ramp-up and aftermarket/services scaling cited by both as drivers of margin normalisation",
+      "Specific growth levers beyond generic optimism: qualification/wins in combined-cycle and data-center opportunities (MOFS), CCPP packages and SADC refurbishment contract providing multi-year aftermarket visibility (Centrum)",
+      "Orderbook strength underpins visibility with figures: Q2FY27 order inflow Rs7.6bn; all-time high backlog Rs24.5bn (turbines backlog Rs18.1bn) supporting revenue runway"
+    ],
+    "brs": [
+      "Most severe broker-flagged risk is execution on a low-to-negative margin NTPC CO2 project — delays or lower-than-expected billing would extend margin pressure (both brokers)",
+      "Deferred export dispatches and logistics disruptions shift revenue recognition, depressing near-term margins and earnings (MOFS, Centrum)",
+      "Adverse product mix (lower export/aftermarket share) and higher input/logistics costs compress margins in the near term (Centrum Q2FY27 commentary)",
+      "Working-capital pressure from advance billing/inventory could weaken FCF and returns if conversion/collections lag (MOFS and Centrum valuation/cash-flow discussions)",
+      "Despite estimate cuts and MOFS TP reduction (INR680 to INR610), broker sentiment remains aligned on Buy with no governance or regulatory actions flagged"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "56d1371e43b71c12bcb2a770",
+      "95bf1211a37e98322b6f3ccf"
+    ]
+  }
+}

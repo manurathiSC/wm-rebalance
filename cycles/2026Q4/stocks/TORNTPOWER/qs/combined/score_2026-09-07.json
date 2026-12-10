@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "TORNTPOWER",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Power utility — generation, distribution, transmission, renewables",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 6,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Nabha Power acquisition closed on June 25; management guides ~INR1,000 crore steady-state EBITDA with ~85% PLF, indicating a material future earnings stream",
+      "4.6 GW renewable pipeline under implementation with staged commissioning through FY27–FY29; 70 MW commissioned in Q1, taking installed capacity to 6.6 GW",
+      "Large projects advancing: 3 GW pumped storage secured key approvals and major package awards; 1.6 GW Anuppur thermal executed PPA, awarded BTG/BOP, and received environmental clearance",
+      "Distribution and transmission profitability up with INR71 crore incremental profit, including INR41 crore from favorable regulatory carrying-cost orders, plus a new transmission project commissioned",
+      "FY27 capex plan of about INR10,000 crore to drive capacity additions across renewables, transmission, and thermal",
+      "Gas-plant upgrades already delivering early merchant margin benefits, and from next year access to 10 Brent-linked LNG cargoes expected to improve fuel cost visibility and utilization economics"
+    ],
+    "rss": [
+      "Q1 FY27 PBT declined to INR925 crore vs INR985 crore YoY; adjusted PBT also lower by INR119 crore, reflecting near-term earnings pressure",
+      "Effective tax rate rose to 28% from 25% as Section 80-IA benefits ended for some units, implying a structurally higher tax burden",
+      "Merchant and LNG trading gains fell by about INR87 crore; LNG spot ~USD 20/MMBtu made gas-based generation viable only in limited high-DAM windows",
+      "Higher O&M (+INR51 crore), finance costs and depreciation from ongoing upgrades and capitalization weighed on profitability",
+      "Leverage increased following Nabha Power acquisition, adding roughly INR6,000–6,500 crore gross debt (split between Nabha and parent), raising financing burden before full earnings contribution",
+      "Execution/commissioning risk: transmission and right-of-way constraints pushing SECI 12/16 and some hybrid projects into FY28; rollout paced to grid readiness with timing uncertainty",
+      "Mitigations articulated but still developing: plan for 10 Brent-linked LNG cargoes from next year and aligning capex to grid readiness; management still targets ~1.2 GW commissioning in FY27"
+    ],
+    "bos": [
+      "no broker score for TORNTPOWER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for TORNTPOWER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Strategic Acquisition & Bond Offering (2026-06-11): Torrent Power to raise Rs38 billion via multi-tenor bonds (3–10 yrs, 8.1–8.2% coupons), rated AA+ by Crisil/India Ratings, to finance the Rs68.89 billion acquisition of Nabha Power; CCI approval in place; adds ~1.4 GW, lifting capacity from 5 GW to 6.4 GW and expanding footprint in northern India",
+      "Bond Issuance for Nabha Power Acquisition (2026-06-18/19): Planned Rs38 billion multi-tranche unsecured bonds with AA+ ratings, bidding on NSE (June 23) with ICICI Bank and Axis Bank as arrangers, reinforcing financing progress for the acquisition",
+      "Capital Raising for Business Expansion (2026-06-27): Successfully raised USD 105.50 million (INR 10,000 million) via 8.15% NCDs due 2031 to fund growth initiatives, evidencing strong market access alongside the acquisition financing"
+    ],
+    "nns": [
+      "High Court Questions Torrent Power's Role in Surat Demolition (2026-06-30): Gujarat High Court scrutinized Torrent Power (with SMC and police) regarding unauthorized demolition of 100+ shanties, probing the utility’s involvement/knowledge",
+      "The report highlights potential reputational and legal scrutiny specific to the company but does not cite any formal penalty, raid, or enforcement action, indicating a bounded yet real negative development",
+      "Other items with negative implications (e.g., CFO change) carried neutral sentiment and appear administrative, leaving the court scrutiny as the single most material negative in the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 32,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TORNTPOWER/concall/Q1FY27/score_6a7553974e7abff3c6777665.json",
+      "anchor_date": "2026-08-06T18:36:02.000Z",
+      "age_days": 32,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7553974e7abff3c6777665",
+        "run_name": "TORNTPOWER_Q1FY27_6a7553974e7abff3c6777665"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for TORNTPOWER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TORNTPOWER/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

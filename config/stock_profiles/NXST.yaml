@@ -1,5 +1,7 @@
 ticker: NXST
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/NXST/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
@@ -54,13 +56,28 @@ guidance:
   - {item: "Consumption growth Q3 FY27", status: given, value: "broadly in line with H1 growth of about 15%", source: "transcript: transcript_Nov_2026.txt p.5"}
   - {item: "Rent-to-sales target", status: given, value: "13-14% medium term (Pratik Dantara) or 12-14% (Nirzar Jain); upper end by FY30 (see flags)", source: "transcript: transcript_Nov_2026.txt p.5, p.6"}
   - {item: "Forward purchase yield on cost", status: given, value: "12-13% on Galaxy Guwahati and Runwal Dombivli", source: "transcript: transcript_Nov_2026.txt p.9"}
-  - {item: "Radisson Ludhiana yield on cost", status: given, value: "15%+ (deck) or 17% (call); see flags", source: "deck p.11; transcript: transcript_Nov_2026.txt p.3"}
+  - {item: "Radisson Ludhiana yield on cost", status: given, value: "15%+", source: "deck p.11"}
   - {item: "Galaxy Guwahati and Runwal completion", status: given, value: "completion in 2028", source: "deck p.9; deck p.10; transcript: transcript_Nov_2026.txt p.3"}
   - {item: "Hyderabad repurposing", status: given, value: "about 33-34% of mall repurposed; benefits from Q1 and Q2 FY28", source: "transcript: transcript_Nov_2026.txt p.10"}
   - {item: "Pre-leasing of new malls", status: given, value: "30-50% of key discussions; anchors being signed", source: "transcript: transcript_Nov_2026.txt p.9"}
   - {item: "Lease expiries", status: given, value: "about 50% of gross rentals expire by FY30 with about 20% mark-to-market", source: "deck p.15; transcript: transcript_Nov_2026.txt p.3"}
   - {item: "Net zero Scope 1 and 2", status: given, value: "by 2030", source: "deck p.28"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, distribution_yield_dpu]
+  cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
+  not_used:
+    - "pe_ltm (depreciation and fair-value items distort REIT earnings)"
+    - "dividend_yield from screener (counts only the dividend part of the distribution, so it understates the payout)"
+  reason: "Mall REIT: value rests on NAV per unit and what unitholders are paid; offices, hotels and solar are small shares of GAV."
+  follows: "retail_malls note section 4 (REIT leg): nav and distribution yield from deck DPU; cross-checks cap rate on NOI, net debt to GAV, P/B"
+  needs_input:
+    - "cap_rate_on_noi: NOI and EV not computed by code (no net debt for this trust in valuation_metrics.csv)"
+    - "nav: NAV per unit is in valuation_inputs (deck p.34) but not computed by code"
+    - "distribution_yield_dpu: annual DPU from the deck (code only has the screener dividend_yield proxy); DPU not in valuation_inputs (only Q2 and H1 total distribution and units)"
+    - "net_debt_to_gav: net debt and GAV are in valuation_inputs (deck p.26, p.33) but not computed by code"
+    - "net_debt_cr, ev_cr, ev_ebitda_ttm: status not_found in valuation_metrics.csv (REIT not in data bank), so no cap rate on NOI from code"
 valuation_inputs:
   - {fact: "REIT-level net debt Rs 5,653 cr; gross debt Rs 6,219 cr; implied cash about Rs 566 cr (d)", balance_sheet_date: "30-Sep-26", base: "REIT level", source: "deck p.26"}
   - {fact: "GAV Rs 31,769 cr at Sep 2026 independent valuation; NXST share", balance_sheet_date: "30-Sep-26", base: "NXST share", source: "deck p.33; deck p.34 footnote 1"}
@@ -78,6 +95,4 @@ break_signals:
   - {signal: "CEO succession: Siddharth Nawal takes over from 1 January 2027; Dalip Sehgal's last call", source: "transcript: transcript_Nov_2026.txt p.4"}
 web_facts: []
 flags:
-  - {type: target_mismatch, detail: "Rent-to-sales medium-term target: 13-14% (Pratik Dantara, transcript p.5) vs 12-14% (Nirzar Jain, transcript p.5); timing 'upper end by FY30' (transcript p.5) vs '3-4 years' (transcript p.6). Not reconciled."}
-  - {type: yield_mismatch, detail: "Radisson Ludhiana yield on cost: 15%+ (deck p.11) vs 17% (transcript p.3). Not reconciled."}
-  - {type: layout_ambiguity, detail: "Deck p.22: Office and Hospitality panels both show 'INR 36 Cr Revenue from Operations'. Footnote 3 gives reported hospitality revenue INR 39 cr and EBITDA INR 13 cr. Which panel is which is not clear from the extracted layout; not reconciled."}
+  - {type: target_mismatch, detail: "Rent-to-sales medium-term target: 13-14% (Pratik Dantara, transcript p.5) vs 12-14% (Nirzar Jain, transcript p.5); not in deck"}

@@ -1,0 +1,90 @@
+ticker: STARCEMENT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/STARCEMENT/screener/Q2FY27/ppt_Dec_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30-Sep-2026)", doc_date: 2026-12-07}
+  - {path: "cycles/2026Q4/stocks/STARCEMENT/concall/Q2FY27/OverallSummary_STARCEMENT_Q2FY27_6af75279513529a3b579cf99.txt", kind: concall_summary, period: "Q2 FY27 (call summary; no transcript in pack)", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/STARCEMENT/concall/Q2FY27/Pos_STARCEMENT_Q2FY27_6af75279513529a3b579cf99.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/STARCEMENT/concall/Q2FY27/Neg_STARCEMENT_Q2FY27_6af75279513529a3b579cf99.json", kind: concall_summary, period: "Q2 FY27 and H1 FY27", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/STARCEMENT/concall/Q2FY27/Plan_STARCEMENT_Q2FY27_6af75279513529a3b579cf99.json", kind: concall_summary, period: "Q2 FY27 and FY27-FY29 plans", doc_date: 2026-11-13}
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "Cement: a spread between realisation and coal, power and freight costs. Clinker sales (about 6% of Q2 volume) and non-cement lines (AAC blocks, RMC; Rs 22 cr, about 3% of Q2 revenue) are small. Captive power (51 MW TPP, 24.3 MW WHRS) is an input, not a separate business."
+template_fit_source: "deck p.4, p.5, p.7, p.10; concall: Pos item 5"
+segments:
+  - {name: "Cement (grinding units in the North-East, Siliguri, Cachar)", what_it_does: "Grey and blended cement (PPC 82% of Q2 volume); grinding capacity 9.7 MTPA: Guwahati GU 4.0, Lumshnong IU 1.7, Siliguri GU 2.0, Cachar GU 2.0 (commissioned Feb-26)", share: "about 94% of Q2 FY27 volume (d) (11.97 - 0.74) / 11.97 lakh t = 93.8%; revenue split not in pack", base: "Q2 FY27 sales volume", source: "deck p.5, p.7, p.11"}
+  - {name: "Clinker (Lumshnong IU, Meghalaya; sales to other cement makers)", what_it_does: "Clinker capacity 6.1 MTPA; Q2 FY27 clinker sales 74 KT, down 26% YoY; from Q3 the company shifts clinker tonnes into cement by raising clinker prices", share: "about 6% of Q2 FY27 volume (d) 0.74 / 11.97 = 6.2%; revenue not in pack", base: "Q2 FY27 sales volume", source: "deck p.5, p.7; concall: Plan item 24"}
+  - {name: "Non-cement (AAC blocks, RMC plants, other building materials)", what_it_does: "800 CBM AAC block; RMC plants at Siliguri (from July-26) and Guwahati, another planned in Gujarat; North India RMC start expected in 4-5 months", share: "Rs 22 cr in Q2 FY27 (about 2.6% of Q2 revenue Rs 831 cr (d) 22 / 831); deck other revenue Rs 11 cr", base: "Q2 FY27 revenue", source: "concall: Pos item 5; Plan item 14; deck p.4, p.10"}
+  - {name: "Captive power (within cement cost base)", what_it_does: "51 MW thermal power plant and 24.3 MW waste heat recovery (WHRS); 25-26% of power from WHRS; green energy about 28% of power", share: "not_in_document (captive use; no sale stated)", base: "n/a", source: "deck p.4, p.13, p.18"}
+  - {name: "Northern grinding and clinker (Nimbol IU, Jhajjar GU; under build)", what_it_does: "Nimbol IU Rajasthan: clinker 3.3 MTPA and cement 3.0 MTPA; Jhajjar GU Haryana: cement 3.0 MTPA; both FY29 (commissioning Jul-Aug 2028 per call)", share: "not_in_document (no revenue yet); capex Rs 3,170 cr (deck p.16)", base: "n/a", source: "deck p.5, p.14-16; concall: Plan item 5, 8"}
+  - {name: "Eastern grinding unit (2nd GU in OSNE; Siliguri or Bihar; undecided)", what_it_does: "2 MTPA grinding; location undecided between Siliguri (indicative capex Rs 350 cr, EC filed) and Bihar (Rs 550 cr; land scouting)", share: "not_in_document (not yet built)", base: "n/a", source: "deck p.5, p.9; concall: Plan item 6-7; Neg item 4"}
+  - {name: "Umrangso mines and potential NE clinker expansion (decision pending)", what_it_does: "Reserves 400 Mn t, premium 54%; mines land acquired, public hearing done, mining plan approved; plant timing waits on demand; 18-20 months build once decided", share: "not_in_document (not yet built)", base: "n/a", source: "deck p.9; concall: Plan item 26-27, 29"}
+company_leads_with:
+  - {fact: "PAT Rs 40 cr, -44% YoY (from Rs 71 cr); PBT Rs 55 cr, -40%; EBITDA Rs 164 cr, -15% (from Rs 194 cr). Concall gives PAT as Rs 39.58 cr (rounding)", period: "Q2 FY27 vs Q2 FY26", base: "company (consolidation basis not stated)", source: "deck p.10; concall: Neg item 1"}
+  - {fact: "Revenue includes an incentive (subsidy) of Rs 36 cr vs Rs 56 cr a year earlier (-36%); EBITDA excluding it (d) 164 - 36 = Rs 128 cr vs (d) 194 - 56 = Rs 138 cr (-7%). Assam policy change cited; Q3-Q4 run-rate similar (H2 Rs 65-70 cr)", period: "Q2 FY27 vs Q2 FY26", base: "company", source: "deck p.10 (footnote); concall: Pos item 5; Plan item 15"}
+  - {fact: "EBITDA per tonne Rs 1,372 vs Rs 1,650 (-17%); PBT per tonne -41%; PAT per tonne -45%", period: "Q2 FY27 vs Q2 FY26", base: "company", source: "deck p.10"}
+  - {fact: "Record premium share: 17.3% of trade sales in Q2 FY27 (previous high 15.9% in Q1 FY27). Driver (segment and size) not stated in the pack", period: "Q2 FY27", base: "trade sales", source: "deck p.8"}
+  - {fact: "Sales volume 11.97 lakh t, +2% YoY (cement +4.7%, clinker -26%); QoQ -12% from 13.54 lakh t. Floods in Assam, elections and Manipur unrest cited", period: "Q2 FY27", base: "cement and clinker", source: "deck p.7, p.10; concall: Neg item 2"}
+  - {fact: "Power and fuel cost Rs 1,384/t in Q2 FY27 vs Rs 1,167/t in Q1 (+19%); fuel cost INR 1.52 per NCV unit. Coal route and supply restrictions cited; label order on the deck chart is unclear, text says it rose from Q1", period: "Q2 FY27 vs Q1 FY27", base: "company", source: "deck p.13; concall: Plan item 10"}
+  - {fact: "Northern expansion: Rs 3,170 cr (Nimbol Rs 2,540 cr, Jhajjar Rs 630 cr) for 6 MTPA cement and 3.3 MTPA clinker, FY27 Rs 560 cr, FY28 Rs 1,750 cr, FY29 Rs 860 cr; cement capacity 9.7 to 15.7 MTPA by FY29", period: "FY27 to FY29", base: "company", source: "deck p.15, p.16"}
+memory_draft_check: []
+kpis:
+  - {id: sales_volume_lakh_t, name_in_document: "Sales volume (lac tons), cement and clinker", unit: "lakh t", disclosed: yes, where: "deck p.7, p.10", kind: own, latest: {value: 11.97, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: cement_volume_yoy, name_in_document: "Cement sales volume growth", unit: "%", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 4.7, period: "Q2 FY27", base: "cement only", source: "deck p.7"}}
+  - {id: revenue_from_ops_cr, name_in_document: "Revenue from operations (includes subsidy)", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 831, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: ebitda_cr, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.10", kind: own, latest: {value: 164, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: ebitda_per_t, name_in_document: "EBITDA per ton", unit: "Rs/t", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 1372, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: pat_cr, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 40, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: gross_cash_accruals_cr, name_in_document: "Gross cash accruals", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 133, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: incentive_income_cr, name_in_document: "Revenue subsidy (incentive)", unit: "Rs cr", disclosed: yes, where: "deck p.10 footnote; concall: Pos item 5", kind: own, latest: {value: 36, period: "Q2 FY27", base: company, source: "deck p.10"}}
+  - {id: premium_share_trade, name_in_document: "Premium sales as % of trade sales", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 17.3, period: "Q2 FY27", base: "trade sales", source: "deck p.8"}}
+  - {id: trade_mix, name_in_document: "Trade mix", unit: "%", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 77, period: "Q2 FY27", base: "sales volume", source: "deck p.11"}}
+  - {id: ne_share_volume, name_in_document: "Geo-mix NE", unit: "%", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 71, period: "Q2 FY27", base: "sales volume", source: "deck p.11"}}
+  - {id: rail_share_logistics, name_in_document: "Rail co-efficient", unit: "%", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 13.0, period: "Q2 FY27", base: "logistics", source: "deck p.12"}}
+  - {id: logistics_cost_per_t, name_in_document: "Logistics cost (INR per ton cement)", unit: "Rs/t", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 1230, period: "Q2 FY27", base: company, source: "deck p.12 (label order read as Q2 FY26 1,226, Q1 1,280, Q2 FY27 1,230)"}}
+  - {id: fuel_cost_ncv, name_in_document: "Fuel cost (INR per NCV unit)", unit: "INR", disclosed: yes, where: "deck p.13; concall: Plan item 10", kind: own, latest: {value: 1.52, period: "Q2 FY27", base: company, source: "concall: Plan item 10 (deck p.13 chart, label order unclear)"}}
+  - {id: green_energy_share, name_in_document: "Green energy share of power", unit: "%", disclosed: yes, where: "deck p.13, p.18", kind: own, latest: {value: 28, period: "Q2 FY27", base: company, source: "deck p.18"}}
+  - {id: cement_capacity_mtpa, name_in_document: "Grinding capacity", unit: "MTPA", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 9.7, period: "30-Sep-2026", base: company, source: "deck p.4"}}
+  - {id: clinker_capacity_mtpa, name_in_document: "Clinker capacity", unit: "MTPA", disclosed: yes, where: "deck p.4, p.5", kind: own, latest: {value: 6.1, period: "30-Sep-2026", base: company, source: "deck p.4"}}
+  - {id: net_debt_to_ebitda, name_in_document: "Net debt to EBITDA (target ceiling only)", unit: "x", disclosed: no, where: "deck p.16 footnote 1 (2x); concall: Plan item 16 (1.5x)", kind: own, latest: null}
+guidance:
+  - {item: "Volume growth Q3 and Q4 FY27", status: given, value: "about 12-13% YoY each quarter, cement and clinker; October above 12%", perimeter: "company cement and clinker volumes (perimeter as stated: company; consolidation not stated)", source: "concall: Pos item 1; Plan item 1-2"}
+  - {item: "Volume growth FY27", status: given, value: "7-8% (full-year target)", perimeter: "company sales volume (cement and clinker)", source: "concall: Plan item 2"}
+  - {item: "Northeast industry growth H2 FY27 and company growth", status: given, value: "NE industry about 7-8%; company above 10%; NE close to double digits; West Bengal higher teens; company about 12-13%", perimeter: "NE market and company (as stated)", source: "concall: Plan item 22-23"}
+  - {item: "Pricing", status: given, value: "NE realisations up about Rs 10/t in Oct; outside NE up Rs 10-15/t; broader recovery weak", perimeter: "NE and outside NE (WB included outside NE)", source: "concall: Plan item 3; Overall summary"}
+  - {item: "EBITDA for FY27", status: not_in_this_document, value: "management reiterated that the year's EBITDA guidance is achievable by year-end; the number is not in the pack", perimeter: "perimeter not stated", source: "concall: Plan item 13"}
+  - {item: "Northern capacity: Nimbol and Jhajjar", status: given, value: "6 MTPA cement (Jhajjar 3.0, Nimbol 3.0) and clinker 3.3 MTPA (Nimbol); commissioning around Jul-Aug 2028 (Q2 FY29); Nimbol full capacity about 3.6 Mt", perimeter: "northern expansion (Nimbol and Jhajjar)", source: "deck p.15-16; concall: Plan item 5, 8"}
+  - {item: "Northern capex envelope", status: given, value: "Rs 3,170 cr total (FY27 560, FY28 1,750, FY29 860)", perimeter: "Nimbol and Jhajjar", source: "deck p.14, p.16"}
+  - {item: "Eastern GU capex", status: given, value: "Siliguri about Rs 350 cr; Bihar about Rs 550 cr (indicative); location decision on next call", perimeter: "eastern 2 MTPA GU only", source: "concall: Plan item 6-7; Neg item 4"}
+  - {item: "Net debt to EBITDA ceiling", status: given, value: "below 2x", perimeter: "company", source: "deck p.16 footnote 1"}
+  - {item: "Funding", status: given, value: "debt and internal accruals; no QIP at present; no equity dilution planned", perimeter: "company", source: "concall: Neg item 6; Plan item 16, 18"}
+  - {item: "Non-cement revenue FY27", status: given, value: "about Rs 100 cr target (H1 Rs 37-38 cr; Q2 Rs 22 cr)", perimeter: "non-cement lines", source: "concall: Pos item 5; Plan item 14"}
+  - {item: "Assam subsidy H2 FY27", status: given, value: "about Rs 65-70 cr (elevated accruals continue in Q3-Q4)", perimeter: "Assam incentive", source: "concall: Plan item 15"}
+  - {item: "Capacity roadmap", status: given, value: "about 18 Mt in 'the next year or so' (Pos) or 'around two years' (Plan); more than 20 Mt by 2030-31; deck: over 1.6x in 3 years (see flags)", perimeter: "company grinding capacity", source: "concall: Pos item 2; Plan item 31; deck p.15"}
+  - {item: "Umrangso clinker", status: not_in_this_document, value: "EC expected in 2-3 months; timing waits on demand; 18-20 months build after the decision", perimeter: "Umrangso", source: "concall: Plan item 26-27, 29"}
+  - {item: "Silchar railway siding", status: given, value: "February 2027 (deck); fly ash and operational savings from Q4", perimeter: "Silchar GU", source: "deck p.9; concall: Plan item 10; Pos item 3"}
+  - {item: "Fuel cost trajectory", status: given, value: "about INR 1.5 in Q3 and Q4; toward INR 1.45 by end-March as AFR availability improves", perimeter: "company", source: "concall: Plan item 11; Pos item 3"}
+  - {item: "Coal supply", status: given, value: "normalise over about three months; about 60 pending rakes to clear", perimeter: "industry coal supply (company supply)", source: "concall: Plan item 12"}
+  - {item: "Margin outlook beyond FY27", status: given, value: "pressure limited for 2-3 years; incumbents remain dominant; new NE plants take 2-3 years", perimeter: "NE market", source: "concall: Plan item 19-20; Pos item 4"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "H1 FY27 EBITDA Rs 367 cr (Q1 Rs 203 cr + Q2 Rs 164 cr (d)); H1 PAT Rs 113 cr", period: "H1 FY27", base: company, source: "deck p.7 (Q1 and Q2 EBITDA); concall: Neg item 1 (H1 PAT)"}
+  - {fact: "FY26 revenue Rs 3,776 cr, other revenue Rs 19 cr, EBITDA Rs 944 cr, PBT Rs 532 cr, PAT Rs 390 cr, gross cash accruals Rs 756 cr; FY26 volume 54.96 lakh t", period: "FY26", base: company, source: "deck p.10"}
+  - {fact: "Q2 FY27 depreciation Rs 94 cr, interest Rs 15 cr (Q2 FY26: Rs 90 cr and Rs 11 cr)", period: "Q2 FY27", base: company, source: "deck p.10"}
+  - {fact: "Northern capex by year: Nimbol Rs 2,540 cr (FY27 480, FY28 1,450, FY29 610); Jhajjar Rs 630 cr (80, 300, 250); total Rs 3,170 cr (560, 1,750, 860)", period: "FY27 to FY29", base: "project", source: "deck p.16"}
+  - {fact: "Eastern GU capex indicative Rs 350 cr (Siliguri) or Rs 550 cr (Bihar)", period: "not stated", base: "project", source: "concall: Plan item 7; Neg item 4"}
+  - {fact: "Balance sheet (debt, cash, net worth) and share count: not in this pack; no net debt or market cap computed", source: "not_in_this_document (deck and summaries)"}
+  - {fact: "Broker target price: none in pack", source: "not_in_this_document"}
+break_signals:
+  - {signal: "Q2 FY27 PAT -44% YoY; EBITDA per tonne Rs 1,372 vs Rs 1,650 (-17%)", source: "deck p.10"}
+  - {signal: "Incentive income down from Rs 56 cr to Rs 36 cr YoY; EBITDA ex-incentive about -7% YoY (d)", source: "deck p.10 footnote"}
+  - {signal: "Power and fuel cost up: Rs 1,384/t (Q2) vs Rs 1,167/t (Q1), route and supply restrictions and IEX prices", source: "deck p.8, p.13"}
+  - {signal: "Cement realisation +1.5% YoY only, against higher power and fuel and logistics costs", source: "deck p.11; deck p.12"}
+  - {signal: "Outside-NE market share (16-17%) expected to fall as new plants come on line; NE new capacity in 2-3 years", source: "concall: Neg item 5"}
+  - {signal: "Mix shift: trade 77% (Q2 FY26 80%), NE 71% (73%), PPC 82% (84%)", source: "deck p.11"}
+  - {signal: "NE market de-growth about 1% in Q2; affected markets about 25% de-growth (flood, election, Manipur)", source: "deck p.7; concall: Neg item 2"}
+  - {signal: "Non-trade volume +22% YoY (positive), but non-trade is 23% of volume", source: "deck p.11"}
+web_facts: []
+flags:
+  - {type: figure_conflict, detail: "Capacity timing: about 18 Mt 'in the next year or so' (concall Pos item 2) vs 'around two years' (Plan item 31); deck p.15 shows 15.7 Mt cement by FY29."}
+  - {type: arithmetic_conflict, detail: "Volume guidance: full-year FY27 7-8% (concall Plan item 2) with H2 12-13% (Plan item 1) implies H1 growth of about 1.5-2.5%, vs about 6% stated for H1 (concall Neg item 2); no deck figure."}

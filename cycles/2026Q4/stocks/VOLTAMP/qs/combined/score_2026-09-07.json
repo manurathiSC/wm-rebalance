@@ -1,0 +1,107 @@
+{
+  "part": "combined",
+  "ticker": "VOLTAMP",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for VOLTAMP"
+    ],
+    "rss": [
+      "no concall score found for VOLTAMP"
+    ],
+    "bos": [
+      "Named, dated catalyst: commissioning of the 6,000 MVA EHV transformer facility targeted by Oct'26, with expansion potential to 10,000–12,000 MVA",
+      "Additional capacity catalyst: new 2,300 MVA dry‑type facility (capex ~INR900mn) with end‑FY28 commissioning timeline; management expects ~3,000 MVA incremental annual absorption over the next 1–2 years",
+      "Order momentum is specific and sizeable: Q1FY27 order inflow ~INR11.5bn (7,775 MVA) with ~31% from data centers, supporting high utilisation visibility",
+      "Margin thesis is anchored to post‑Mar'26 current‑price, pass‑through bookings and roll‑off of legacy orders, implying mix‑led improvement rather than generic margin optimism",
+      "Both notes retain an Accumulate rating with TP INR11,003 vs CMP ~INR9.9k, indicating moderate but real upside tied to these execution milestones"
+    ],
+    "brs": [
+      "Most material broker‑flagged risk is execution/commissioning on new capacity — the 6,000 MVA EHV facility has already been delayed, now expected by Oct'26; further slippage would defer capacity‑led revenue and utilisation gains",
+      "Supply‑chain constraints in CRGO steel and specialised components (e.g., bushings) and delays in imported equipment could disrupt deliveries and compress margins",
+      "Input‑cost inflation and INR depreciation are pressuring margins, compounded by a ~INR3bn legacy fixed‑price order book that heightens under‑recovery risk",
+      "Demand/concentration risk: data centers contributed ~31% of Q1 inflows; a slowdown could impair the assumed ~3,000 MVA annual absorption and hurt returns",
+      "Working‑capital build/inventory risks and competitive intensity (including potential Chinese participation) may force pricing concessions and strain FCF",
+      "No governance or regulatory enforcement issues flagged; sentiment is aligned on Accumulate, suggesting risks are operational/manageable rather than structural"
+    ],
+    "nps": [
+      "Approved capex of Rs 900 million for a new dry-type transformer manufacturing facility near Vadodara — a concrete, company-specific capacity expansion decision",
+      "The facility targets expansion of dry-type transformer production, indicating growth investment rather than routine maintenance capex",
+      "June-quarter financials reported: revenue from operations Rs 5.44 billion and net profit Rs 912.2 million — company-specific performance data disclosed to the market",
+      "Both themes clear the +0.2 sentiment margin filter (capex items ~+0.7 to +0.95 margin; results items ~+0.2 to +0.9), reinforcing positive tone tied directly to Voltamp",
+      "Multiple articles are duplicates of two underlying positives; the capex approval is the highest-materiality item anchoring the positive score"
+    ],
+    "nns": [
+      "No items with margin ≤ −0.2; all four articles are positive-leaning (margins ranging from +0.2 to +0.95)",
+      "No company-specific negatives in theme_details: no enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, defaults, or bankruptcy mentioned",
+      "The only developments reported are a capacity expansion decision and quarterly profit/revenue figures — neither constitutes a negative event",
+      "No reports within the window of disputes, executive exits, guidance misses, order cancellations, or operational incidents affecting Voltamp",
+      "No automatic caps triggered; clean, company-specific coverage supports a top-tier NNS score"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 28,
+      "news": 0
+    },
+    "max_age_days": 28,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for VOLTAMP"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAMP/broker/Q1FY27/score_41f4fae4a4babb5874352cfd_n2.json",
+      "anchor_date": "2026-08-10",
+      "age_days": 28,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "41f4fae4a4babb5874352cfd",
+          "dce063df63326609ba293c79"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAMP/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "part": "combined",
+  "ticker": "BEML",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods — rail/metro rolling stock, defense and mining equipment",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 7,
+  "brs": 7,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Q1 FY27 reported as the strongest first quarter in about a decade with 29% YoY revenue growth and first-ever positive EBITDA, while overall loss nearly halved — delivered results, not just guidance",
+      "Rail & Metro revenue rebounded 178% YoY and Defense grew 25%, signaling a mix shift toward higher-growth, higher-margin segments",
+      "Order book a little over INR16,000 crore with a broader pipeline of INR35,000–40,000 crore, providing multi-quarter execution visibility",
+      "Execution milestones advancing: LHB and Vande sleeper projects moving into bulk production; Bangalore Metro passed inspection with 20–25 trains targeted this year",
+      "High-speed rail program in execution — first prototype in production since April and at car body shell stage; delivery expected in 4–5 months; bid submitted for 16 additional train sets",
+      "Manufacturing footprint expanded and activated: Aditya facility fully operational; leased BLAL land used for immediate production ramp; Bilaspur hub-and-spoke service center near completion",
+      "Export order book around USD115 million with management expecting it to rise toward USD200 million by year-end, indicating growing international traction",
+      "Management guides to at least 13% EBITDA margin recovery and maintains rail/metro capacity guidance at 350–400 units, reinforcing near-term growth delivery"
+    ],
+    "rss": [
+      "Working capital strain acknowledged due to back-ended revenue recognition (about 45% of last year’s revenue in Q4), leading to higher debtors and inventory through the year",
+      "Mining revenue declined 14% as contract finalization on already L1 projects was deferred — execution timing risk impacting near-term revenue",
+      "Loss of a previously discussed rail opportunity as the MRVC tender was cancelled, reducing near-term order visibility from that specific bid",
+      "Elevated capex profile disclosed (over INR600 crore this year and ~INR900 crore over the next 1–2 years) implies funding/execution discipline is required",
+      "Mitigations articulated but still developing: tighter inventory planning, target to deliver ~35% of planned revenue by Q2 and ~70% by Q3 to reduce year-end concentration",
+      "Mining pipeline remains active with ~INR900 crore of L1 tenders and two recent Coal India orders; FX loss mitigation expected (50%–60% improvement on ERV, 20%–25% in FY) suggesting risks are being addressed but not fully resolved",
+      "No legal, regulatory, governance, or enforcement issues acknowledged on the call"
+    ],
+    "bos": [
+      "Accumulate rating with a revised TP of INR 2,011 vs CMP INR 1,911 signals moderated but real upside tied to identifiable milestones",
+      "Order book of Rs163bn (3.6x TTM revenue) and Q1FY27 order inflow of Rs11.8bn provide tangible execution visibility",
+      "Named catalysts: award/conversion of Rail & Metro tenders underpinning a Rs200bn FY27 inflow target supported by ~Rs400bn prospects; defence contract wins",
+      "Dated triggers: export order book expected to rise from US$115mn to US$200mn by year-end; FY27 EBITDA margin target of ~13% if execution holds",
+      "Capacity ramp-up at specific new facilities (Aditya Bengaluru, Bhopal/Brahma, Mysore, Bilaspur) flagged to unlock throughput and margins",
+      "Thesis differentiated on mix shift (Rail & Metro 65–70% and Defence) and operating leverage driving margin recovery"
+    ],
+    "brs": [
+      "Conversion risk: investment case relies on turning a sizeable pipeline into awards at assumed success rates; lower conversion would materially cut visibility",
+      "Tender timing risk: awards concentrated in H2 with several large contracts to be won; slower outcomes would delay revenue and margin ramp",
+      "Execution risk from commercialising new facilities and production ramp-up could postpone benefits from capacity expansion",
+      "Working-capital build and negative near-term FCF due to sizeable capex may strain cash and increase leverage if collections or orders lag",
+      "Financial sensitivity: higher finance costs and lower other income have pressured adjusted PBT, implying potential profitability volatility",
+      "No governance/accounting/regulatory enforcement flags cited; broker maintains Accumulate, indicating risks viewed as manageable rather than severe"
+    ],
+    "nps": [
+      "Anchored on a company-specific defence order: Rs 1.84 billion HAL order for Light Combat Helicopter fuselage aerostructures (dated 2026-08-11) — a clear, quantified contract win in BEML’s core domain",
+      "Reinforced by an additional rail order: Rs 1.81 billion ‘Vande Bharat’ trainset manufacturing/supply order (2026-09-02), a named, credible contract aligned to BEML’s rail business",
+      "Further incremental positive: ~$5.35 million additional Middle East export order (2026-06-26), evidencing international demand, though smaller than the above anchors",
+      "Technical/broker ‘buy’ call (2026-08-15) noted but treated as promotional/secondary; the score is set by the largest named order win rather than analyst sentiment",
+      "Duplicates of the same order announcements were deduplicated; score reflects the materiality of the single most significant order item (Rs ~1.84b)"
+    ],
+    "nns": [
+      "Company-specific earnings negative: consolidated loss of Rs 270.1 million on Rs 8.2 billion revenue for the June quarter (2026-08-07), indicating a quarterly loss",
+      "The loss is real but not accompanied by enforcement actions, fraud, or operational restrictions in the news set — no ED/CBI/SEBI/IT allegations or penalties reported",
+      "Severity assessed as a single, bounded financial negative (approx. 3% of revenue), not a structural or compliance crisis; hence mid-band score",
+      "Multiple articles on the same result were treated as one underlying event per the deduplication rule"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": 25,
+      "news": 0
+    },
+    "max_age_days": 25,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BEML/concall/Q1FY27/score_6a8677178509acd7663dc97a.json",
+      "anchor_date": "2026-08-19T11:49:51.000Z",
+      "age_days": 19,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8677178509acd7663dc97a",
+        "run_name": "BEML_Q1FY27_6a8677178509acd7663dc97a"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BEML/broker/Q1FY27/score_a6294fdb6188fc13bc37c02a_n1.json",
+      "anchor_date": "2026-08-13",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "a6294fdb6188fc13bc37c02a"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BEML/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

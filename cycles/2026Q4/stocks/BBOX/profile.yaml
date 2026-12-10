@@ -1,0 +1,88 @@
+ticker: BBOX
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/BBOX.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/BBOX/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (FY26 and Mar-21 to Mar-26 history inside)", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/BBOX/concall/Q2FY27/OverallSummary_BBOX_Q2FY27_6affc112513529a3b5185bf0.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-19}
+  - {path: "cycles/2026Q4/stocks/BBOX/concall/Q2FY27/Pos_BBOX_Q2FY27_6affc112513529a3b5185bf0.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-19}
+  - {path: "cycles/2026Q4/stocks/BBOX/concall/Q2FY27/Neg_BBOX_Q2FY27_6affc112513529a3b5185bf0.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-19}
+  - {path: "cycles/2026Q4/stocks/BBOX/concall/Q2FY27/Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json", kind: concall_summary, period: "Q2 FY27 / FY27 / FY28 outlook", doc_date: 2026-11-19}
+business_type: compute_systems_integration
+template_fit: partly_fits
+template_fit_reason: "Data-centre build-out and hyperscaler integration fit a systems integrator, but about 84% of FY26 revenue is network, connectivity, enterprise and managed-services integration, about 14% is technology products, and about 2% other services."
+template_fit_source: "deck p.29, p.31; deck p.5"
+segments:
+  - {name: "Global Solutions Integration", what_it_does: "network and system integration, support services, managed services, data-centre build-out and connectivity, enterprise networking, modern workplace, cybersecurity", share: "~84% of revenue", base: "FY26", source: "deck p.29"}
+  - {name: "Technology Product Solutions", what_it_does: "hardware and products: KVM/AV switching, video wall control, IoT monitoring, factory pre-configuration, consulting bundles", share: "~14% of revenue", base: "FY26", source: "deck p.31"}
+  - {name: "Other Services", what_it_does: "other services; not itemised in the pack", share: "~2% of revenue", base: "FY26", source: "deck p.29"}
+  - {name: "Data centre (inside Global Solutions Integration)", what_it_does: "hyperscale and colocation data-centre build-out, connectivity, DC support; company is running multiple gigawatt-scale projects", share: "20% of revenue (17% in FY26)", base: "Q2 FY27 revenue (FY26 for the 17%)", source: "deck p.5; concall: Pos_BBOX_Q2FY27_6affc112513529a3b5185bf0.json (data-centre contribution)"}
+  - {name: "Enterprise networking, cabling and modern workplace (inside Global Solutions Integration)", what_it_does: "LAN/WAN, wireless, private LTE, structured cabling, AV/UC, contact centre, cybersecurity for banks, healthcare, retail, airports", share: "not_in_this_document", base: "n/a", source: "deck p.29, p.36"}
+  - {name: "2S Inovacoes Tecnologicas (Brazil) - acquired", what_it_does: "Brazil-based acquisition, about USD 50 mn revenue per company", share: "~4.8% of H1 FY27 revenue (d) 177 / 3,655 = 4.8%", base: "H1 FY27 consolidated revenue", source: "deck p.14; deck p.15 (USD 50 mn)"}
+company_leads_with:
+  - {fact: "Data-centre share of revenue 20% in Q2 FY27 (17% in FY26); management guides about 30% in FY27", period: "Q2 FY27 / FY27 guide", base: "consolidated (company statement)", source: "deck p.5; concall: Pos_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {fact: "Order backlog USD 1,044 mn at Sep-26, up 88% YoY; Q2 bookings USD 298 mn, H1 bookings USD 637 mn; data-centre bookings in H1 above USD 250 mn", period: "Sep-26; Q2 FY27; H1 FY27", base: "company (USD)", source: "deck p.6, p.5"}
+  - {fact: "Q2 FY27 revenue Rs 1,936 cr, +22% YoY and +13% QoQ; H1 FY27 revenue Rs 3,655 cr, +23% YoY (record)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.5; deck p.9"}
+  - {fact: "H1 FY27 EBITDA Rs 335 cr (+29% YoY), margin 9.2% (+50 bps YoY); H1 PAT Rs 129 cr (+25% YoY per deck)", period: "H1 FY27", base: consolidated, source: "deck p.9; deck p.5"}
+  - {fact: "Q2 FY27 USD 55 mn multi-site data-centre order from a US global hyperscaler; a USD 131 mn hyperscaler account is being mobilised", period: "Q2 FY27; post-quarter mobilisation", base: "company (USD)", source: "deck p.6; concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {fact: "Operating cash flow H1 FY27 Rs 115 cr vs Rs 97 cr H1 FY26; receivable collections running 90-105 days against 60-day terms (temporary, per management)", period: "H1 FY27", base: consolidated, source: "deck p.11; concall: Neg_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {fact: "About 300 employees added in the last two months; about 700 more planned over 6-9 months", period: "Oct-Nov 2026 (company statement)", base: "company", source: "deck p.5"}
+kpis:
+  - {id: revenue_cr, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.9, p.5", kind: own, latest: {value: 1936, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA Margin", unit: "%", disclosed: yes, where: "deck p.9, p.5", kind: own, latest: {value: 9.2, period: "H1 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: pat_cr, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.9, p.5", kind: own, latest: {value: 129, period: "H1 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: dc_revenue_share, name_in_document: "Data center revenue contribution", unit: "%", disclosed: yes, where: "deck p.5; concall Pos", kind: own, latest: {value: 20, period: "Q2 FY27", base: "not stated in document", source: "deck p.5"}}
+  - {id: order_backlog_usd_mn, name_in_document: "Order backlog ($ million)", unit: "USD mn", disclosed: yes, where: "deck p.6, p.16", kind: own, latest: {value: 1044, period: "Sep-26", base: "company (USD)", source: "deck p.6"}}
+  - {id: order_bookings_usd_mn, name_in_document: "Order booking (in $mn)", unit: "USD mn", disclosed: yes, where: "deck p.6, p.16", kind: own, latest: {value: 298, period: "Q2 FY27", base: "company (USD)", source: "deck p.6"}}
+  - {id: operating_cf_cr, name_in_document: "Net Cash from Operating Activities (A)", unit: "Rs cr", disclosed: yes, where: "deck p.11, p.26", kind: own, latest: {value: 115, period: "H1 FY27", base: consolidated, source: "deck p.11"}}
+  - {id: cash_conversion, name_in_document: "operating cash-to-EBITDA ratio", unit: "%", disclosed: yes, where: "concall: Neg_BBOX_Q2FY27_6affc112513529a3b5185bf0.json", kind: own, latest: {value: 34.3, period: "H1 FY27", base: "not stated in document", source: "deck p.11 operating cash Rs 115 cr / deck p.9 EBITDA Rs 335 cr (d)"}}
+  - {id: headcount, name_in_document: "Global Workforce (~4,000 employees)", unit: "count", disclosed: yes, where: "deck p.34", kind: own, latest: {value: 4000, period: "Mar-26", base: "company", source: "deck p.34 (footnote: information as of March 2026)"}}
+guidance:
+  - {item: "FY27 revenue", status: given, value: "Rs 7,800-8,000 cr, +23-27% YoY", source: "deck p.16"}
+  - {item: "FY27 EBITDA", status: given, value: "Rs 725-750 cr, +27-32%; margin 9.3-9.4%", source: "deck p.16"}
+  - {item: "FY27 PAT", status: given, value: "Rs 300-325 cr, +38-50%", source: "deck p.16"}
+  - {item: "FY27 order booking", status: given, value: "USD 1,325-1,450 mn (deck); USD 1.31-1.5 bn (concall)", source: "deck p.16; concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {item: "FY27 exit order backlog", status: given, value: "USD 1,300-1,400 mn", source: "deck p.16; concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {item: "FY27 revenue growth (concall wording)", status: given, value: "around 20-23%; target upper end of Rs 7,800-8,000 cr (see flags)", source: "concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {item: "EBITDA margin", status: given, value: "10% in Q4 FY27; 10% or higher medium term; 10-12% by FY30 possible (not yet stated as guidance)", source: "deck p.5; concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {item: "FY30 organic revenue", status: given, value: "about Rs 12,000 cr (about USD 1.3 bn), about 17% CAGR from FY26 Rs 6,322 cr", source: "deck p.13"}
+  - {item: "FY30 revenue aspiration", status: given, value: "Rs 18,000 cr (USD 2 bn) = organic about Rs 12,000 cr + inorganic about Rs 6,000 cr", source: "deck p.15"}
+  - {item: "Inorganic acquisitions", status: given, value: "Rs 6,000 cr (about USD 700 mn) of revenue intended via acquisitions; USD 600-700 mn of acquisitive assets over three years; no close committed this FY", source: "deck p.14; concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {item: "Net margin", status: given, value: "about 6-6.5% over the next two to three years", source: "concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {item: "Capacity", status: not_in_this_document, value: null, source: "deck (whole), concall Pos/Neg/Plan read"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole), concall Pos/Neg/Plan read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, receivable_days, roce]
+  not_used: ["pb (asset-light, book value is not the earning base)", "ev_ebitda_ttm alone (net cash and working capital swing it)"]
+  reason: "Systems integrator with lumpy projects and working-capital needs: earnings power against the 5-year average read with the order book; goodwill and the Brazil acquisition make the earnings base recent."
+  follows: "ai_dc/compute_it note section 4 (default kept)"
+  needs_input:
+    - "order_book_cover: BBOX order book not in valuation_inputs, metric not computed by code"
+    - "receivable_days: not in valuation_inputs, not computed by code"
+    - "roce: listed in the note, not in valuation_inputs, not computed by code"
+    - "5-year average EPS predates the Brazil acquisition and the preferential issue; share count not stated (profile implies about 17.8 cr, derived)"
+valuation_inputs:
+  - {fact: "Basic EPS Q2 FY27 Rs 4.09 (not annualised) with PAT Rs 73 cr implies about 17.8 cr shares (d) 73 / 4.09 = 17.8 cr", share_count: "not_in_this_document; implied weighted count", source: "deck p.9"}
+  - {fact: "Preferential issue Rs 386 cr: 25% raised in FY25 and 75% at end Mar-26 (regulatory timelines); equity share capital Rs 34 cr (Mar-25) to Rs 36 cr (Mar-26)", share_count: "not stated; issue completed mostly by Mar-26", source: "deck p.23 footnote; deck p.25"}
+  - {fact: "Borrowings Sep-26: non-current Rs 1,185 cr + current Rs 26 cr = Rs 1,211 cr (d); cash and cash equivalents Rs 610 cr; lease liabilities Rs 340 cr (d) 266 + 74", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.10"}
+  - {fact: "Borrowings Mar-26: non-current Rs 797 cr + current Rs 30 cr = Rs 827 cr (d); cash Rs 540 cr; lease liabilities Rs 326 cr (d) 263 + 63", balance_sheet_date: "31-Mar-26", base: consolidated, source: "deck p.10"}
+  - {fact: "Total equity Rs 1,416 cr at Sep-26 (Rs 1,287 cr at Mar-26)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.10"}
+  - {fact: "FY26 consolidated: revenue Rs 6,322 cr, EBITDA Rs 570 cr, PAT Rs 218 cr, basic EPS Rs 12.78", period: "FY26", base: consolidated, source: "deck p.24"}
+  - {fact: "Goodwill Rs 381 cr (Mar-26) to Rs 963 cr (Sep-26), a rise of Rs 582 cr (d)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.10"}
+  - {fact: "Brazil acquisition (2S Inovacoes) Rs 177 cr revenue in H1 FY27, about 4.8% of H1 revenue (d) 177 / 3,655", period: "H1 FY27", base: consolidated, source: "deck p.14"}
+break_signals:
+  - {signal: "Operating cash flow FY25 Rs -88 cr, FY26 Rs +84 cr, H1 FY27 Rs +115 cr", source: "deck p.26; deck p.11"}
+  - {signal: "Working-capital outflow H1 FY27 Rs -200 cr vs Rs -135 cr H1 FY26", source: "deck p.11"}
+  - {signal: "Collections 90-105 days vs 60-day customer terms; operating cash-to-EBITDA 35-36%", source: "concall: Neg_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+  - {signal: "Total borrowings Rs 827 cr (Mar-26) to Rs 1,211 cr (Sep-26) (d)", source: "deck p.10"}
+  - {signal: "Gross margin H1 FY27 30.0% vs 30.5% H1 FY26; Q2 FY27 29.6% vs 30.2% Q2 FY26", source: "deck p.9"}
+  - {signal: "Contract assets Rs 280 cr (Mar-26) to Rs 562 cr (Sep-26); current contract liabilities Rs 535 cr to Rs 844 cr", source: "deck p.10"}
+  - {signal: "Ramp of about 1,000 hires (300 added, 700 planned) ahead of hyperscaler revenue; hyperscaler revenue expected in H2 FY27", source: "deck p.5; concall: Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json"}
+web_facts: []
+flags:
+  - {type: guidance_mismatch, detail: "FY27 revenue growth guidance: +23-27% YoY on Rs 7,800-8,000 cr (deck p.16, used) vs about +20-23% (concall Plan_BBOX_Q2FY27)"}

@@ -1,0 +1,44 @@
+ticker: INDUSINVIT
+status: draft_haiku_web
+built_on: 2026-12-10
+sources_used:                       # no deck, broker report or concall for Q2 FY27 in the pack; all sources are web (see web_facts)
+  - {path: "https://quartr.com/events/indus-infra-trust-indusinvit-q2-26-27_FMfbGubN", kind: web, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-quarterly-distribution-ppt-cmw2m1lna00g72mtk022k5dks", kind: web, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "https://scanx.trade/stock-market-news/real-estate/indus-infra-trust-declares-3-55-distribution-per-unit-for-unitholders/47490764", kind: web, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-q2-ebitda-ppt-cmw2m8u0400ga2mtk1c07ctql", kind: web, period: "Q2 FY27", doc_date: unknown}
+  - {path: "https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-kripl-acquisition-cmuve9b6c00092yn4nd7bvd9k", kind: web, period: "Oct 2026 (event)", doc_date: 2026-10-05}
+  - {path: "https://www.screener.in/company/INDUSINVIT/", kind: web, period: "H1 FY27 / 30-Sep-2026", doc_date: unknown}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "Portfolio is NHAI road HAM SPVs (operating highway concessions). Annuity-type and toll-type split not stated in what I could read; only the HAM label is web-sourced."
+template_fit_source: "quartr Q2 FY27 summary (web), 17 NHAI HAM projects"
+segments:
+  - {name: "NHAI HAM road SPVs (operational portfolio)", what_it_does: "Road SPVs under NHAI hybrid-annuity (HAM) concessions", share: not_in_document, base: "n/a", source: "web: quartr.com Q2 FY27 summary, 17 NHAI HAM projects (accessed 2026-12-10)"}
+  - {name: "KNR Ramanattukara (KRIPL)", what_it_does: "Road SPV acquired 100% from KNR Constructions; deal completed 5 Oct 2026", share: "100%", base: "n/a", source: "web: multibagg.ai, KRIPL acquisition completed 2026-10-05"}
+  - {name: "ULCCS Kasaragod Expressway (UKEPL)", what_it_does: "Kerala expressway SPV; agreed acquisition, enterprise value up to Rs 1,000.84 cr; NHAI no-objection certificate issued; completion not confirmed", share: "100% (agreed)", base: "n/a", source: "web: tradebrains.in (undated)"}
+company_leads_with:                       # all web-sourced; ranked by size of change; no document in pack
+  - {fact: "Q2 FY27 distribution Rs 3.55 per unit (interest Rs 2.50 + dividend Rs 1.05; no capital repayment), approved 3 Nov 2026, record date 6 Nov 2026; Q1 FY27 was Rs 3.55 with Rs 1.17 capital repayment", period: "Q2 FY27", base: "trust level", source: "web: https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-quarterly-distribution-ppt-cmw2m1lna00g72mtk022k5dks (2026-11-03)"}
+  - {fact: "Q2 FY27 consolidated net profit Rs 2,095.91 mn (Rs 209.591 cr), per Quartr summary", period: "Q2 FY27", base: consolidated, source: "web: https://quartr.com/events/indus-infra-trust-indusinvit-q2-26-27_FMfbGubN (2026-11-03)"}
+  - {fact: "Q2 FY27 EBITDA Rs 378.553 cr", period: "Q2 FY27", base: "not stated", source: "web: https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-q2-ebitda-ppt-cmw2m8u0400ga2mtk1c07ctql (date not shown)"}
+  - {fact: "KRIPL (100% stake, from KNR Constructions) acquisition completed 5 Oct 2026", period: "Oct 2026", base: "n/a", source: "web: https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-kripl-acquisition-cmuve9b6c00092yn4nd7bvd9k (2026-10-05)"}
+kpis:                                     # none of these was read from a document; where = where the coordinator should look
+  - {id: distribution_per_unit, name_in_document: "Distribution per unit (interest / dividend / capital repayment split)", unit: "Rs per unit", disclosed: not_in_document, where: "NSE results/outcome-of-board filing for the quarter; investor presentation", kind: own}
+  - {id: consolidated_revenue_ebitda, name_in_document: "Revenue, EBITDA", unit: "Rs cr", disclosed: not_in_document, where: "NSE quarterly results filing; investor presentation (EBITDA web figure only)", kind: own}
+  - {id: net_debt_ltv, name_in_document: "Net debt, LTV / gearing", unit: "Rs cr, %", disclosed: not_in_document, where: "NSE results filing; investor presentation; Q2 FY27 concall (not found)", kind: own}
+  - {id: nav_per_unit, name_in_document: "NAV per unit", unit: "Rs per unit", disclosed: not_in_document, where: "NSE half-yearly valuation report (30 Sep 2026)", kind: own}
+  - {id: units_outstanding, name_in_document: "Units outstanding", unit: "units", disclosed: not_in_document, where: "NSE results filing; unit allotment disclosures", kind: own}
+  - {id: acquisitions_ev, name_in_document: "Acquisition enterprise value and funding", unit: "Rs cr", disclosed: not_in_document, where: "NSE material-issue disclosures; Q2 FY27 investor presentation", kind: own}
+guidance:                                 # status: given | not_in_this_document | none_stated_by_company; name the perimeter (rule 17)
+  - {item: "Annual distribution per unit FY27", status: not_in_this_document, value: null, source: "web only: quartr Q2 FY27 summary cites Rs 14 per unit target on expanded capital base; perimeter (trust, expanded base) not confirmed in a primary document"}
+valuation: TO_BE_SET                      # set separately by the manager or a stronger model; do not fill
+valuation_inputs: []                      # no document-sourced facts in this pack; see gaps
+break_signals:                            # web-sourced; no document read
+  - {signal: "KNR sale of KRIPL needed an extended deadline to 31 Dec 2026 because conditions precedent were delayed", source: "web: https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-kripl-acquisition-cmuve9b6c00092yn4nd7bvd9k (2026-10-05)"}
+  - {signal: "Kasaragod expressway acquisition still open (completion not confirmed)", source: "web: https://tradebrains.in/indus-infra-trust-to-acquire-kasaragod-expressway-for-1000-crore-enterprise-value/ (undated)"}
+web_facts:
+  - {fact: "Q2 FY27 distribution Rs 3.55 per unit: Rs 2.50 interest + Rs 1.05 dividend, no capital repayment; record date 6 Nov 2026", source: web, url: "https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-quarterly-distribution-ppt-cmw2m1lna00g72mtk022k5dks", date: 2026-11-03}
+  - {fact: "Q2 FY27 consolidated net profit Rs 2,095.91 mn; 17 NHAI HAM projects in operational portfolio; FY27 annual distribution target Rs 14 per unit on expanded capital base (Quartr summary, not a primary filing)", source: web, url: "https://quartr.com/events/indus-infra-trust-indusinvit-q2-26-27_FMfbGubN", date: 2026-11-03}
+  - {fact: "Half-yearly NAV Rs 124.22 per unit, valuation as of 30 Sep 2026", source: web, url: "https://www.screener.in/company/INDUSINVIT/", date: 2026-09-30}
+  - {fact: "KRIPL acquisition completed; KNR extended the sale deadline for KRIPL to 31 Dec 2026 (CP delays)", source: web, url: "https://www.multibagg.ai/market-pulse/articles/indus-infra-trust-kripl-acquisition-cmuve9b6c00092yn4nd7bvd9k", date: 2026-10-05}
+  - {fact: "Kasaragod (ULCCS) expressway acquisition at enterprise value up to Rs 1,000.84 cr; NHAI NOC issued; completion not confirmed by any source found", source: web, url: "https://tradebrains.in/indus-infra-trust-to-acquire-kasaragod-expressway-for-1000-crore-enterprise-value/", date: unknown}
+flags: []   # web-source conflicts and doubts only; no document in the pack

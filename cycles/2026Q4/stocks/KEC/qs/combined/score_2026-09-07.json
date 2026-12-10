@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "KEC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / EPC — transmission & distribution, rail/civil/cables",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 6,
+  "brs": 6,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 7.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order inflow of over INR 6,300 crores in Q1 across T&D, civil, renewables, cables, conductors and transportation, with L1 ~INR 3,000 crores",
+      "Order book at INR 37,697 crores; order book plus L1 exceeds INR 40,000 crores, indicating strong execution visibility",
+      "Largest-ever tower supply order from the U.S.; Americas orders >INR 1,650 crores and SAE revenue up 25% YoY",
+      "Butibori expansion completed, lifting global manufacturing capacity to 483,800 MT",
+      "FY26 revenue growth guidance of 12%–15% reaffirmed, with stronger execution expected in Q3–Q4 supported by healthy T&D pipeline and margins"
+    ],
+    "rss": [
+      "Profitability under pressure: standalone EBITDA margin around 4% vs historical ~10%; PBT INR 90 crores and PAT INR 73 crores in Q1",
+      "Legacy metro/transport projects completed but not taken over, incurring maintenance costs of ~INR 10 crores per month per affected project",
+      "Supply-chain/logistics disruptions into GCC markets raising freight/insurance/fuel costs and delaying execution; some headwinds to persist into Q2",
+      "Receivables/working capital stress: outstanding ~INR 800–900 crores including Afghanistan and Jal Jeevan Mission; execution in some water projects slowed due to collections",
+      "Management guides Q2 to be broadly similar to weak Q1 and does not expect double-digit margins in FY27, indicating prolonged margin recovery timeline",
+      "Arbitration/dispute risks in railways acknowledged as ongoing watch items, adding uncertainty to collections and outcomes"
+    ],
+    "bos": [
+      "Both brokers anchor upside to a large, diversified order book/L1 pipeline and explicit FY27 order inflow targets (PL: ~Rs300bn inflow target; Axis: Rs 30,000 Cr inflows, tender pipeline Rs 2 Lc Cr) supporting multi-quarter revenue visibility",
+      "Execution-led margin recovery and working-capital release are named triggers, with specific milestones cited (inventory release Rs 2–2.5bn; Jal Jeevan receivables Rs 8–9bn with Rs 1.1bn collected in Jul–Aug)",
+      "SAE Towers highlighted as a growth engine with >Rs 16.5bn of international orders and near-full utilisation (combined capacity ~483,800 MT), offering a concrete conversion vector",
+      "Axis retains Buy (TP Rs 540; ~19% implied upside) and PL retains Accumulate (TP Rs 523 vs CMP Rs 451), indicating continued but tempered conviction",
+      "Additional potential catalysts include data-centre/HVDC project conversions and the merger of KEC Spur Infrastructure into KEC International, alongside a 200% dividend (Rs 4/share)",
+      "However, upside is largely contingent on normalisation of execution and collections rather than a clearly dated, external catalyst; successive TP cuts signal moderated conviction"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: execution and cash-conversion stress tied to Middle East disruptions and delayed collections (PL: Middle East-related disruptions; Axis: geopolitical unrest disrupting logistics)",
+      "Working-capital/receivable overhang explicitly cited as material (PL: elevated receivables, slower WC normalisation; Axis: delayed cash recoveries, NWC pressure) with interest-cost risk if cash conversion lags",
+      "High leverage noted by Axis (net debt incl. acceptances Rs 6,586 Cr) with uncertainty on timing of deleveraging, increasing sensitivity to WC outcomes",
+      "Quarterly prints underscore impact: margin contraction and weak profitability (PL: Q1FY27 EBITDA Rs 2,908 mn, margin 5.8%, Adj. PAT Rs 726 mn; Axis: Q1FY27 EBITDA Rs 291 Cr, PAT Rs 73 Cr) prompting estimate/TP cuts",
+      "Brokers remain aligned on Buy/Accumulate rather than split ratings, implying risks are operational/manageable but meaningfully temper the thesis"
+    ],
+    "nps": [
+      "2026-07-14: Company-specific order wins totaling INR 11.80 billion across India, the Middle East, and the Americas — a credible, material EPC backlog addition (clears +0.2 margin filter)",
+      "2026-08-10: Reported June-quarter consolidated profit of INR 726.2 million, indicating profitable operations (company-specific financial result; clears +0.2 margin filter)",
+      "2026-06-30: Shares up 4.19% in pre-open trading, reflecting strong positive sentiment around the stock (supportive but secondary to the order win catalyst)",
+      "Duplicate articles on the profit and on the order wins were treated as single underlying events per rubric — signal anchored by the INR 11.80 billion orders"
+    ],
+    "nns": [
+      "No articles in the window have margin ≤ −0.2; the set is devoid of company-specific negative developments",
+      "No reports of disputes, guidance misses, market-share loss, executive exits, or operational incidents tied to KEC in the covered period",
+      "No enforcement/fraud/default keywords (CBI, SEBI, ED, IT raid, fraud, bankruptcy/default) appear in theme_name/theme_details — no auto-cap triggers",
+      "Multiple items are positive (order wins and quarterly profit), and no mixed/negative coverage offsets them within the same window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": 26,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KEC/concall/Q1FY27/score_6a7fdf9a8509acd76686946a.json",
+      "anchor_date": "2026-08-14T15:30:33.000Z",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7fdf9a8509acd76686946a",
+        "run_name": "KEC_Q1FY27_6a7fdf9a8509acd76686946a"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KEC/broker/Q1FY27/score_624e37c29cce243b37816a55_n2.json",
+      "anchor_date": "2026-08-12",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "624e37c29cce243b37816a55",
+          "87340a16a5efb2ff6f7c66a2"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KEC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+ "ticker": "QPOWER",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 5,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/QPOWER/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/QPOWER/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/QPOWER/combined/score_2026-09-07.json",
+   "bytes": 7234,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/QPOWER/combined/score_2026-12-01.json",
+   "bytes": 5707,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/QPOWER/concall/Q2FY27/score_6af53516513529a3b5fb385d.json",
+   "bytes": 2715,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/Clusters_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 7757,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/Exec_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 4537,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/Main_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 685587,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/Neg_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 3859,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/OverallSummary_QPOWER_Q2FY27_6af53516513529a3b5fb385d.txt",
+   "bytes": 1257,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/Plan_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 10841,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/Pos_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 6619,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q2FY27/TTMetaData_QPOWER_Q2FY27_6af53516513529a3b5fb385d.json",
+   "bytes": 292,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/Clusters_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 6335,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/Exec_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 6810,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/Main_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 661067,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/Neg_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 5726,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/OverallSummary_QPOWER_Q1FY27_6a7fdf968509acd766863742.txt",
+   "bytes": 1128,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/Plan_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 9760,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/Pos_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 7798,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/QPOWER/Q1FY27/TTMetaData_QPOWER_Q1FY27_6a7fdf968509acd766863742.json",
+   "bytes": 292,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/QPOWER/Q1FY27/Main_QPOWER_Q1FY27_865e88d3a2bd5722c528dc2c.json",
+   "bytes": 45239,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/QPOWER/Q1FY27/Metadata_QPOWER_Q1FY27_865e88d3a2bd5722c528dc2c.json",
+   "bytes": 381,
+   "status": "downloaded"
+  }
+ ]
+}

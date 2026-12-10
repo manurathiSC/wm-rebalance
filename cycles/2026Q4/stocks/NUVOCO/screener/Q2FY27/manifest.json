@@ -1,0 +1,16 @@
+{
+  "ticker": "NUVOCO",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/NUVOCO/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3bc28f19-66be-4dcc-b71b-57655c8773fb.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23346386/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=42faec76-186e-45ac-99d1-ee0794bc38ab.pdf",
+    "rec": "https://admin.nuvoco.com/public/Audio_Data/Q2%20FY27_Concall_Audio.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

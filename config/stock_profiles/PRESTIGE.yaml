@@ -1,5 +1,7 @@
 ticker: PRESTIGE
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/PRESTIGE/ppt/Q2FY27/PPT_PRESTIGE_Q2FY27_0ba84d338119704461731960.json", kind: deck, period: "Q2 FY27 / H1 FY27 (Q2 and H1 tables on p.7-8; segment tables on p.9-10)", doc_date: "unknown (Nov 2026 per screener_period)"}
@@ -63,7 +65,19 @@ guidance:
   - {item: "Chambers 51 and BKC office assets completed by end 2027", status: given, value: "end 2027", source: "concall: transcript_Nov_2026.txt p.12"}
   - {item: "FY28 bookings or launches", status: not_in_this_document, value: null, source: "concall: transcript_Nov_2026.txt p.7 (management: see how this year closes)"}
   - {item: "Commercial annuity exit rentals FY27 to FY31", status: given, value: "Rs 8,848 mn FY27 to Rs 48,916 mn FY31 (projection)", source: "deck p.32"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, presales_vs_guide]
+  cross_check: [pb, net_debt_cr]
+  not_used: ["pe_ltm (revenue booked on completion, so earnings lag the business)", "ev_ebitda_ttm (inventory and land spend distort EBITDA)"]
+  reason: "Developer with a large rental and hospitality book beside residential; NAV and pre-sales lead, with net debt read against the rental income it funds."
+  follows: "realty/residential_developers note section 4, with an added sum of the parts: office, retail and hospitality are above the 5% bar and have their own capex and a hospitality platform with an outside investor (rule 3), so the note's single NAV is split by part. Manager to confirm whether the extra parts are wanted at S1."
+  sotp_parts:
+    - {part: "Residential development", method: "nav from unrecognised revenue and balance cost to spend, Prestige share", input: "unrecognised revenue, free cash flow from sales (deck p.25, p.27, p.56)"}
+    - {part: "Office and retail rental", method: "cap rate on exit rentals less attached debt, Prestige share", input: "commercial and retail exit rentals and balance to spend (deck p.32-33, p.35, p.39)"}
+    - {part: "Hospitality (PHVL and hotels)", method: "ev per key or ev_ebitda on hotel EBITDA, net of the outside investor's share", input: "9 operating hotels and keys (deck p.40); outside investor stake in PHVL (deck); hotel EBITDA not_in_profile"}
+  needs_input: ["nav: company NAV not computed by code; not in valuation_inputs", "presales_vs_guide: from deck/concall, not computed by code", "sotp: cap rates and hotel EBITDA per part not_in_profile; manager to set", "sotp: share count and market cap not in profile (code uses workbook market cap)", "net_debt_cr: group net debt (deck p.11) is a machine-written summary line; JV debt not consolidated is separate (concall p.9)"]
 valuation_inputs:
   - {fact: "Share count, market capitalisation and share price: not in this pack", share_count: "not_in_this_document", source: "deck (whole); concall (whole)"}
   - {fact: "Net debt Rs 1,21,223 mn as at 30-Sep-2026 (machine-written slide summary, not a table)", balance_sheet_date: "30-Sep-2026", base: "not stated", source: "deck p.11"}
@@ -89,11 +103,4 @@ break_signals:
   - {signal: "Hotel pipeline: 2,853 upcoming keys vs 1,477 operating keys", source: "deck p.40"}
   - {signal: "JV debt not consolidated about Rs 24,000 mn (Prestige share); debt-funded hotel and office capex", source: "concall: transcript_Nov_2026.txt p.9"}
 web_facts: []
-flags:
-  - {type: segment_total_does_not_match_group, detail: "H1 FY27 segment table total revenue Rs 47,353 mn (p.9) vs group Revenue Rs 50,578 mn (p.8), gap 3,225 (d); segment EBITDA excl. other income Rs 16,898 mn (p.9) vs EBITDA Rs 21,082 mn (p.8), gap 4,184 (d); segment PAT sum 5,362 (d) vs PAT 5,276 (p.9), gap 86 = JV line. The note explaining Others is cut off in the pack."}
-  - {type: hospitality_kpi_mismatch, detail: "H1 FY27 hotel average room rate Rs 15,524 and occupancy 71% (deck p.42) vs Rs 15,143 and 70% (concall p.3 'average room rate of INR15,143' and 'occupancy stood at 70%'). Same period, same metric."}
-  - {type: launch_gdv_mismatch, detail: "Q2 FY27 residential launch GDV Rs 41,800 mn (deck p.20, 3 projects) vs about Rs 4,020 cr = Rs 40,200 mn (concall p.2)."}
-  - {type: exit_rental_mismatch, detail: "Commercial exit rentals as of Sep 2026: Rs 8,630 mn (deck p.53) vs INR884 crores (concall p.3). Rs 884 cr = Rs 8,840 mn, which is close to the FY27 grand total Rs 8,848 mn (deck p.54) that includes Prestige Waterfront (0.42 mn sft, Rs 218 mn), a project not yet completed."}
-  - {type: stake_mismatch, detail: "CPP stake: about 27 percent (deck p.6, p.41) vs approximately 20 percent (concall p.3, Zayd Noaman). Concall p.5 (Amit Mor) gives about 16 percent now, rising to 27 percent after both tranches."}
-  - {type: area_sum_mismatch, detail: "Commercial upcoming projects: the six project rows sum to 19.55 mn sft (d) 6.52 + 2.04 + 0.63 + 4.70 + 5.66 (deck p.31), against the headline 19 mn sft (p.28 and p.31)."}
-  - {type: launched_area_mismatch, detail: "Prestige Forest Hills @ TPC Mulund Ph2: 2.45 mn sft (deck p.20 and p.22) vs 1.70 mn sft (deck p.24). H1 launched total 23.14 mn sft (p.20) vs 22.39 mn sft (p.24 sub-total). Also the Q1 completions table on p.21 is footed 'TOTAL Q2 FY27' (0.73 mn sft, Q1 table)."}
+flags: []

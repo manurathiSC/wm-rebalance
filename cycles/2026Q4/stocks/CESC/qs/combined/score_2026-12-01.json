@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "CESC",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 9,
+  "brs": 7,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for CESC"
+    ],
+    "rss": [
+      "no concall score found for CESC"
+    ],
+    "bos": [
+      "Both brokers reiterate Buy with explicit upside: ICICI TP INR 176 (+36% vs CMP 129) and PL Capital TP INR 204 vs CMP 124",
+      "Named, dated catalyst: completion of the Renew acquisition expected by mid-November 2026 (PL Capital) with ICICI also centering the thesis on the 1.4GWp acquisition and integration",
+      "Execution milestones with timelines: commissioning of the transmission line enabling 400MW targeted in Q4FY27 (PL Capital)",
+      "Scale and visibility: contracted RE capacity rising to 4.9GWp plus 2.2GWh BESS, a 10GW medium-term RE target, and PPAs already secured for 4.3GW (cross-broker corroboration)",
+      "Readiness to execute: transmission connectivity secured and ~8.8k acres of land in place; incremental wins in RE bids during the quarter (ICICI)",
+      "Additional upside vectors: planned 3GW solar cell/module manufacturing and an inorganic + organic renewables build-out underpin the SOTP-led thesis (ICICI and PL Capital)"
+    ],
+    "brs": [
+      "Worst broker-flagged risk is execution/transaction risk on the 1.4GWp Renew acquisition — PL Capital flags delay/failure to close by mid-November 2026; ICICI highlights integration risk — a central pillar of the thesis",
+      "Project delivery risk with specific dependency: slippage in commissioning, including the transmission line for 400MW targeted in Q4FY27 (PL Capital)",
+      "Regulatory headwind already observed: regulator disallowed tariff hike leading to potential build-up of regulatory assets, pressuring cash flows/returns (ICICI)",
+      "Valuation/execution tension on the acquisition price (~9x EV/EBITDA) could weigh on returns if integration or performance lags (ICICI)",
+      "Balance-sheet/FCF sensitivity to capex and funding: PL Capital projects elevated net debt by FY29E (INR 283,190 mn) and volatile free cash flow, increasing downside if PPAs/commissioning slip",
+      "Despite these risks, broker sentiment is aligned on Buy with SOTP-based valuation frameworks, indicating real but manageable operational/regulatory risks rather than structural or governance issues"
+    ],
+    "nps": [
+      "Dec 1, 2026: CESC subsidiary Purvah Green Power accepted a Letter of Award to supply 215 MW Round-The-Clock renewable power for 25 years — a concrete, company-specific long-term contracted win",
+      "Nov 25, 2026: CESC unit awarded a 153.7 MW wind project development contract in Madhya Pradesh to Venwind Refex, evidencing execution progress in renewables (two near-identical articles refer to this same underlying event)",
+      "Sep 2, 2026: News reports Purvah Green Power submitted a binding bid to acquire Enel Green Power India — a credible, company-named strategic expansion move via M&A (not yet consummated)",
+      "Oct 9, 2026: Kotak Securities upgraded CESC to 'add' (from 'reduce' per one report), citing attractive valuation and anticipated improvement in renewable execution and investment plans — positive market-facing endorsement within the window"
+    ],
+    "nns": [
+      "Sep 13–14, 2026: A fire at CESC’s Panihati distribution sub-station was reported; while no casualties occurred, this is a real, company-specific operational incident (the more negative-leaning article cleared the NNS margin filter)",
+      "Operational impact was rapidly contained — 80% power restored within 2 hours and 100% within 3.5 hours — indicating the issue was bounded and short-lived",
+      "No articles in the window report enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or defaults/bankruptcy, so no automatic caps were triggered"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 21,
+      "news": 0
+    },
+    "max_age_days": 21,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for CESC"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CESC/broker/Q2FY27/score_b425d309fbd941f76ff6dc6a_n2.json",
+      "anchor_date": "2026-11-10",
+      "age_days": 21,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "b425d309fbd941f76ff6dc6a",
+          "b14b29e8d0ba5fe6d7d40073"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CESC/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

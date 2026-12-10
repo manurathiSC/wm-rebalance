@@ -1,0 +1,84 @@
+{
+  "part": "combined",
+  "ticker": "RELIANCE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 5,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for RELIANCE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for RELIANCE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for RELIANCE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for RELIANCE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Jio Platforms IPO cleared a key regulatory step with SEBI’s observation letter on its draft prospectus, enabling what is billed as India’s largest-ever share sale of ~₹377 billion (~$3.8B), including issuance of up to 270 million new shares (2026-08-31)",
+      "Use of proceeds includes up to ₹275 billion earmarked to repay Reliance Jio Infocomm debt, unlocking value and deleveraging while allowing a standalone market valuation for Jio; major existing investors (Meta, Google) are not selling (2026-08-31)",
+      "Follow-on coverage indicates Jio Platforms is set to begin IPO marketing next week, signaling high imminence and credibility of this capital-markets milestone (2026-09-07)"
+    ],
+    "nns": [
+      "Supreme Court allowed the Delhi High Court to continue hearing the Indian government’s ~$2.31 billion claim against Reliance over offshore oilfields (Panna-Mukta, Tapti), keeping a large potential liability active (2026-08-07)",
+      "The Supreme Court is set to review developments in the KG-D6 dispute, with the Centre seeking to recover ~$1 billion from RIL over alleged contractual violations, reviving a decade-long high-stakes matter (2026-08-22)",
+      "Government raised windfall taxes on fuel exports, with reports highlighting an expected hit to RIL’s net realizations/refining margins and 1.5–2.1% share-price declines, a near-term headwind in its core O2C business (2026-08-04)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for RELIANCE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for RELIANCE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RELIANCE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

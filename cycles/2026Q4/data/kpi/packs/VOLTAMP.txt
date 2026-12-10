@@ -1,0 +1,1063 @@
+# KPI EXTRACTION FORM: VOLTAMP
+ticker: VOLTAMP
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/VOLTAMP.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/VOLTAMP/broker/Q2FY27/Main_VOLTAMP_Q2FY27_d37ec367f6834e1462471c30.json (broker) pages 1-7 (7 page markers)
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | net_sales | Net sales (quarterly) | INR mn | own | broker p.2 | Q2 FY27 | consolidated
+K02 | sales_volume | Sales volume | MVA | own | broker p.1 | Q2 FY27 | company
+K03 | ebitda_q | EBITDA (quarterly) | INR mn | own | broker p.2 | Q2 FY27 | consolidated
+K04 | ebitda_margin_q | EBITDA margin (quarterly) | % | own | broker p.2 | Q2 FY27 | consolidated
+K05 | gross_margin_q | Gross margin (quarterly) | % | own | broker p.1 | Q2 FY27 | consolidated, 1 less raw material cost to sales
+K06 | adj_pat_q | Adjusted PAT (quarterly) | INR mn | own | broker p.2 | Q2 FY27 | consolidated
+K07 | dividend_per_share | Dividend per share | INR | own | broker p.3 | FY26 (March year-end) | company; source line on table reads Company, IDBI Capital
+K08 | receivable_days | Receivable days | days | own | broker p.4 | FY26 (March year-end) | on net sales
+K09 | inventory_days | Inventory days | days | own | broker p.4 | FY26 (March year-end) | on net sales
+K10 | roe | RoE | % | own | broker p.1, p.4 | FY26 (March year-end) | consolidated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow | Order inflow | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: YoY growth; large orders; export share
+S02 | order_book | Order book and book-to-bill | as printed | PPT | Q2 FY27 | infra/heavy_electrical: order book / TTM revenue; growth
+S03 | revenue_growth | Revenue execution | as printed | quarterly_pnl, PPT | Q2 FY27 | infra/heavy_electrical: revenue growth vs the order book and guidance
+S04 | ebitda_margin | EBITDA margin | as printed | quarterly_pnl | Q2 FY27 | infra/heavy_electrical: vs guided band and the previous year; mix and commodity effects
+S05 | capacity_expansion | Capacity expansion | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: new capacity on schedule (transformers, HVDC, etc.)
+S06 | working_capital_days | Working capital | as printed | annual/half-year balance sheet | Q2 FY27 | infra/heavy_electrical: net working capital days; advances
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_company_guidance_volume_margin_capex_jar | Company guidance (volume, margin, capex, Jarod timing) | not_in_this_document | broker p.1 (summary only) | as stated by the company
+G02 | guidance_jarod_plant_start | Jarod plant start | not_in_this_document | broker p.1 | as stated by the company
+G03 | guidance_broker_forecasts_not_company_guidance | Broker forecasts (not company guidance) | not_in_this_document | broker p.3 | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: VOLTAMP
+ticker: VOLTAMP
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker only
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/VOLTAMP/broker/Q2FY27/Main_VOLTAMP_Q2FY27_d37ec367f6834e1462471c30.json | broker | Q2FY27 | 2026-11-20; broker IDBI Capital
+NOTE: no deck for Q2FY27; the latest broker report is used instead (IDBI Capital, processed_at 2026-11-25T13:00:48.724518+00:00)
+MISSING: concall for Q2FY27: no S3 OverallSummary/Pos/Neg/Plan, no screener transcript
+
+===== FILE: cycles/2026Q4/stocks/VOLTAMP/broker/Q2FY27/Main_VOLTAMP_Q2FY27_d37ec367f6834e1462471c30.json (broker) =====
+broker_name: IDBI Capital
+report_date: 2026-11-20
+analysts: Jason Soans
+rating: Hold; target_price: 10501 INR; previous_target_price: ; current_market_price: 9644
+investment_hypothesis (machine-written): Voltamp delivered double‑digit top‑line expansion with profitability lagging due to a mix of rising competition and cost pressures, leaving near‑term margins compressed despite healthy volume growth. The company is expected to benefit from an upcoming capacity addition (Jarod plant) which should support volume growth, and the firm remains a preferred vendor across key verticals. The revised target price reflects the view that margin moderation will persist as new competitors add capacity, and valuation is anchored on outer‑year earnings multiple assumptions. The call is therefore contingent on capacity ramp and stable collections; if execution or demand from key verticals disappoints, the earnings and valuation case will weaken.
+risk_factors (machine-written):
+- Increasing competition from new and existing players in the transformers segment
+- Broad‑based inflation driven by macro shocks (Middle East crisis) that raises input and energy costs
+- Elevated energy costs that compress gross and EBITDA margins
+- Rising commodity prices that increase raw material consumption costs
+- Currency depreciation impacting imported inputs and margins
+- Possibility of delayed commissioning or underperformance of the Jarod plant
+- Margin pressure if competitors’ added capacity leads to pricing pressure
+- Working capital volatility tied to project timing and collections
+catalysts (machine-written):
+- Jarod plant coming on stream from Q3FY27 (adds 6,000 MVA on an annual basis)
+- Strong demand pipeline from renewables, industrial, data centres, real estate, hospitals, hotels and utilities
+- Company’s preferred‑vendor status and execution track record supporting order conversion
+- Volume growth from new capacity which can materially improve utilisation and per‑unit economics
+- Any reversal in energy/commodity inflation or easing of competitive intensity that restores margins
+
+--- page 1 ---
+Q2FY27 Result Review 
+  
+ 
+ 
+Voltamp Transformers 
+HOLD 
+Summary 
+ 
+Q2FY27 Results: Voltamp registered an operating performance in 
+line with expectations for the quarter. Revenue, EBITDA and PAT 
+rose by 42%, 13% and 8% respectively on YoY basis. While revenue 
+growth was healthy, margins were impacted on account of 
+increasing competition and broad based inflation primarily induced 
+by the Middle East crisis. 
+ 
+Pressure on Margins: Margins in H1FY27 have been impacted by 
+elevated energy costs, increasing competitive intensity, rise in 
+commodity prices, currency depreciation and persistent inflation. 
+Gross margins dipped by 540 bps YoY to 23.9% in Q2FY27 owing to 
+the aforementioned factors. 
+ 
+Demand Update: Voltamp clocked in sales volume pf 4,733 MVA 
+for the quarter exhibiting a growth of 28% YoY in volume terms. 
+However EBITDA per MVA registered a dip of 11% YoY owing to 
+increased competition, elevated energy costs and persistent 
+inflation. With the Jarod plant coming on stream from Q3FY27, we 
+expect better volume growth in the near term with additional 6,000 
+MVA being added on annual basis. 
+ 
+Demand Trajectory: Demand outlook remains healthy from key 
+verticals such as renewables, industrial, data centres, real estate, 
+hospitals, hotels and utilities. Private customers continue to prefer 
+Voltamp for superior and timely delivery. 
+ 
+Valuation and Outlook: Voltamp has been a preferred vendor 
+amongst its clients due to its prudent execution track record and 
+working capital management despite the cyclical nature of the 
+business. However, with several credible competitors adding 
+capacity in the transformers segment we expect margins to 
+gradually moderate over FY27 and FY28. We maintain our HOLD 
+rating on the stock with revised TP of Rs 10,501 at 29xFY28 
+expected earnings. 
+November 20, 2026 
+Previous Report 
+Q1FY27 Result Review 
+Financial snapshot 
+                                                        
+ 
+ 
+ (Rs mn) 
+Year 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Revenue 
+16,162 
+19,342 
+21,537 
+25,866 
+29,022 
+Change (yoy, %) 
+17 
+20 
+11 
+20 
+12 
+EBITDA 
+3,223 
+3,662 
+3,553 
+3,880 
+4,353 
+Change (yoy, %) 
+40 
+14 
+(3) 
+9 
+12 
+EBITDA Margin(%) 
+19.9 
+18.9 
+16.5 
+15.0 
+15.0 
+Adj.PAT 
+3,074 
+3,254 
+3,054 
+3,279 
+3,641 
+EPS (Rs) 
+304 
+322 
+302 
+324 
+360 
+Change (yoy, %) 
+54 
+6 
+(6) 
+7 
+11 
+PE(x) 
+31.8 
+30.0 
+32.0 
+29.8 
+26.8 
+Dividend Yield (%) 
+0.6 
+0.9 
+1.0 
+1.1 
+1.1 
+EV/EBITDA (x) 
+7.2 
+6.1 
+5.4 
+4.8 
+4.3 
+RoE (%) 
+25.0 
+22.1 
+18.1 
+17.2 
+17.0 
+RoCE (%) 
+24.9 
+23.6 
+19.8 
+19.1 
+19.0 
+Source: IDBI Capital Research 
+Jason Soans 
+Jason.soans@idbicapital.com 
++91-22-4069 1992
+TP 
+Rs 10,501 
+CMP 
+Rs 9,644 
+Potential upside/downside 
+9% 
+Previous Rating 
+HOLD 
+ 
+Key Stock Data 
+Bloomberg / Reuters 
+VAMP IN/VOTL.BO 
+Sector 
+Capital Goods 
+Shares o/s (mn) 
+10 
+Market cap. (Rs mn) 
+97,572 
+3-m daily avg Trd value (Rs mn) 
+239 
+52-week High / Low 
+12,826 / 6,670 
+Sensex / Nifty 
+83,022 / 25,514 
+ 
+Price Performance (%) 
+ 
+-1m 
+-3m 
+-12m 
+Absolute 
+ (7.4) 
+ (3.5) 
+ 13.3  
+Rel to Sensex 
+ (19.8) 
+ (11.5) 
+ 15.9  
+ 
+V/s Consensus 
+EPS (Rs) 
+FY27E 
+FY28E 
+IDBI Capital 
+314.0 
+349.0 
+Consensus 
+340.6 
+405.0 
+% difference 
+ (7.8) 
+ (13.8) 
+ 
+Shareholding Pattern (%) 
+Promoters 
+30.0 
+FII 
+20.5 
+DII 
+34.5 
+Public 
+15.0 
+Total 
+100
+
+--- page 2 ---
+Voltamp Transfromers | Q2FY27 Result Review 
+2 
+Exhibit 1: Quarterly Snapshot  
+Consolidated (Rs mn) 
+Q2FY27 
+Q2FY26 
+YoY (%) 
+Q1FY27 
+QoQ% 
+Net Sales 
+6,842 
+4,826 
+41.8% 
+5,438 
+25.8% 
+Expenditure 
+-5,784 
+-3,890 
+48.7% 
+-4,635 
+24.8% 
+as % of sales 
+-85% 
+-81% 
+4.9% 
+-96% 
+-12.0% 
+Consumption of RM 
+-5,208 
+-3,411 
+52.7% 
+-4,102 
+27.0% 
+as % of sales 
+-76% 
+-50% 
+52.7% 
+-60% 
+27.0% 
+Employee Cost 
+-187 
+-151 
+24.1% 
+-193 
+-3.4% 
+as % of sales 
+-3% 
+-2% 
+24.1% 
+-3% 
+-3.4% 
+Other expenditure 
+-390 
+-329 
+18.6% 
+-340 
+14.7% 
+as % of sales 
+-6% 
+-5% 
+18.6% 
+-5% 
+14.7% 
+EBITDA 
+1,058 
+936 
+13.1% 
+803 
+31.7% 
+Depreciation 
+-38 
+-35 
+7.0% 
+-36 
+6.1% 
+EBIT 
+1,020 
+900 
+13.3% 
+767 
+32.9% 
+Other Income 
+79 
+148 
+-46.3% 
+416 
+-80.9% 
+Interest 
+-4 
+-6 
+-27.2% 
+-5 
+-3.6% 
+Exceptional 
+0 
+0 
+- 
+0 
+- 
+PBT 
+1,095 
+1,042 
+5.1% 
+1,179 
+-7.1% 
+Total Tax 
+-244 
+-253 
+-3.7% 
+-267 
+-8.5% 
+Reported PAT 
+851 
+789 
+7.9% 
+912 
+-6.7% 
+Discontinued Ops 
+0 
+0 
+- 
+0 
+NA 
+Adjusted PAT 
+851 
+789 
+7.9% 
+912 
+-6.7% 
+Adjusted EPS 
+84 
+78 
+7.9% 
+90 
+-6.7% 
+Margins (%) 
+ 
+ 
+YoY (bps) 
+ 
+QoQ (bps) 
+EBIDTA 
+15.5% 
+19.4% 
+(393) 
+14.8% 
+69 
+EBIT 
+14.9% 
+18.7% 
+(375) 
+14.1% 
+80 
+EBT 
+16.0% 
+21.6% 
+(559) 
+21.7% 
+(568) 
+PAT 
+12.4% 
+16.3% 
+(390) 
+16.8% 
+(434) 
+Effective Tax rate 
+-22.3% 
+-24.3% 
+203 
+-22.6% 
+33 
+Source: Company, IDBI Capital
+
+--- page 3 ---
+Voltamp Transfromers | Q2FY27 Result Review 
+3 
+Financial Summary 
+Profit & Loss Account 
+ (Rs mn) 
+Year-end: March 
+FY23 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Net sales 
+13,851
+16,162 
+19,342 
+21,537
+25,866
+29,022
+Change (yoy, %) 
+23
+16.7 
+19.7 
+11
+20
+12
+Operating expenses 
+(11,542)
+(12,939) 
+(15,680) 
+(17,984)
+(21,986)
+(24,669)
+EBITDA 
+2,309
+3,223 
+3,662 
+3,553
+3,880
+4,353
+Change (yoy, %) 
+66
+40 
+14 
+(3)
+9
+12
+Margin (%) 
+16.7
+19.9 
+18.9 
+16.5
+15.0
+15.0
+Depreciation 
+(97)
+(114) 
+(132) 
+(146)
+(179)
+(232)
+EBIT 
+2,212
+3,110 
+3,531 
+3,407
+3,701
+4,122
+Interest paid 
+(9)
+(21) 
+(14) 
+(14)
+(14)
+(14)
+Other income 
+401
+890 
+847 
+665
+671
+731
+Pre-tax profit 
+2,604
+3,979 
+4,363 
+4,058
+4,357
+4,838
+Tax 
+(604)
+(905) 
+(1,109) 
+(1,004)
+(1,078)
+(1,197)
+Effective tax rate (%) 
+23.2
+22.7 
+25.4 
+24.7
+24.7
+24.7
+Minority Interest 
+-
+- 
+- 
+-
+-
+-
+Net profit 
+1,999
+3,074 
+3,254 
+3,054
+3,279
+3,641
+Exceptional items 
+-
+- 
+- 
+-
+-
+-
+Adjusted net profit 
+1,999
+3,074 
+3,254 
+3,054
+3,279
+3,641
+Change (yoy, %) 
+51
+54 
+6 
+(6)
+7
+11
+EPS 
+197.6
+303.7 
+321.6 
+301.8
+324.0
+359.8
+Dividend per sh 
+35.0
+60.0 
+90.0 
+100.0
+105.0
+110.2
+Dividend Payout (%) 
+18
+20 
+28 
+33
+32
+31
+ 
+Balance Sheet 
+ 
+ 
+ (Rs mn) 
+Year-end: March 
+FY23 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Shareholders' funds 
+11,072
+13,536 
+15,876
+17,918
+20,134
+22,660
+Share capital 
+101
+101 
+101
+101
+101
+101
+Reserves & surplus 
+10,971
+13,435 
+15,775
+17,817
+20,033
+22,558
+Total Debt 
+-
+- 
+-
+-
+-
+-
+Other liabilities 
+133
+203 
+276
+315
+315
+315
+Curr Liab & prov 
+1,020
+1,472 
+1,604
+1,947
+1,916
+1,923
+Current liabilities 
+932
+1,362 
+1,488
+1,799
+1,768
+1,775
+Provisions 
+88
+110 
+116
+148
+148
+148
+Total liabilities 
+1,153
+1,675 
+1,880
+2,262
+2,231
+2,238
+Total equity & liabilities 
+12,225
+15,211 
+17,757
+20,180
+22,365
+24,897
+ 
+ 
+Net fixed assets 
+672
+769 
+1,208
+2,254
+2,625
+3,193
+Investments 
+6,507
+8,912 
+9,329
+9,675
+9,675
+9,675
+Other non-curr assets 
+48
+70 
+94
+158
+158
+158
+Current assets 
+4,998
+5,460 
+7,125
+8,093
+9,907
+11,871
+Inventories 
+1,748
+2,262 
+2,374
+3,897
+3,218
+3,635
+Sundry Debtors 
+2,264
+2,388 
+2,926
+2,720
+4,228
+4,744
+Cash and Bank 
+851
+607 
+1,625
+1,015
+2,001
+3,032
+Other current assets 
+135
+203 
+200
+460
+460
+460
+Total assets 
+12,225
+15,211 
+17,757
+20,180
+22,365
+24,897
+
+--- page 4 ---
+Voltamp Transfromers | Q2FY27 Result Review 
+4 
+Cash Flow Statement 
+  
+ 
+(Rs mn) 
+Year-end: March 
+FY23 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Pre-tax profit 
+2,604
+3,979 
+4,363
+4,058 
+4,357
+4,838
+Depreciation 
+97
+114 
+132
+146 
+179
+232
+Tax paid 
+616
+865 
+(1,020)
+(1,030) 
+(1,078)
+(1,197)
+Chg in working capital 
+17
+(602) 
+(499)
+(1,171) 
+(860)
+(926)
+Other operating activities 
+(1,654)
+(2,192) 
+(784)
+2,697 
+14
+14
+Cash flow from operations (a) 
+1,680
+2,163 
+2,192
+4,700 
+2,613
+2,961
+ 
+ 
+ 
+Capital expenditure 
+(74)
+(177) 
+(599)
+(1,249) 
+(550)
+(800)
+Chg in investments 
+(1,355)
+(1,408) 
+(887)
+872 
+-
+-
+Other investing activities 
+157
+170 
+326
+367 
+-
+-
+Cash flow from investing (b) 
+(1,273)
+(1,414) 
+(1,160)
+(10) 
+(550)
+(800)
+ 
+ 
+ 
+Equity raised/(repaid) 
+-
+- 
+-
+- 
+-
+-
+Debt raised/(repaid) 
+-
+- 
+-
+- 
+-
+-
+Dividend (incl. tax) 
+(354)
+(607) 
+(910)
+(1,012) 
+(1,063)
+(1,116)
+Chg in minorities 
+-
+- 
+-
+- 
+-
+-
+Other financing activities 
+(9)
+(26) 
+(28)
+(30) 
+(14)
+(14)
+Cash flow from financing (c) 
+(363)
+(633) 
+(938)
+(1,042) 
+(1,077)
+(1,130)
+ 
+ 
+ 
+Net chg in cash (a+b+c) 
+44
+115 
+94
+3,648 
+986
+1,031
+ 
+Financial Ratios 
+ 
+Year-end: March 
+FY23 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Book Value (Rs) 
+1,094
+1,338 
+1,569
+1,771
+1,990
+2,239
+Adj EPS (Rs) 
+197.6
+303.7 
+321.6
+301.8
+324.0
+359.8
+Adj EPS growth (%) 
+51
+54 
+6
+-6
+7
+11
+EBITDA margin (%) 
+16.7
+19.9 
+18.9
+16.5
+15.0
+15.0
+Pre-tax margin (%) 
+18.8
+24.6 
+22.6
+18.8
+16.8
+16.7
+Net Debt/Equity (x) 
+-0.1
+0.0 
+-0.1
+-0.1
+-0.1
+-0.1
+ROCE (%) 
+21
+25 
+24
+20
+19
+19
+ROE (%) 
+20
+25 
+22.1
+18.1
+17.2
+17.0
+DuPont Analysis 
+Asset turnover (x) 
+1.2
+1.2 
+1.2
+1.1
+1.2
+1.2
+Leverage factor (x) 
+1.1
+1.1 
+1.1
+1.1
+1.1
+1.1
+Net margin (%) 
+14.4
+19.0 
+16.8
+14.2
+12.7
+12.5
+Working Capital & Liquidity ratio 
+Inventory days 
+46
+51 
+45
+66
+45
+46
+Receivable days 
+60
+54 
+55
+46
+60
+60
+Payable days 
+1
+2 
+1
+2
+1
+1
+Valuations 
+ 
+Year-end: March 
+FY23 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+PER (x) 
+48.8
+31.8 
+30.0
+32.0 
+29.8
+26.8
+Price/Book value (x) 
+8.8
+7.2 
+6.1
+5.4 
+4.8
+4.3
+EV/Net sales (x) 
+7.0
+6.0 
+5.0
+4.5 
+3.7
+3.3
+EV/EBITDA (x) 
+41.9
+30.1 
+26.2
+27.2 
+24.6
+21.7
+Dividend Yield (%) 
+0.4
+0.6 
+0.9
+1.0 
+1.1
+1.1
+Source: Company; IDBI Capital Research
+
+--- page 5 ---
+
+
+--- page 6 ---
+
+
+--- page 7 ---

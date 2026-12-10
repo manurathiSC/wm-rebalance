@@ -1,0 +1,113 @@
+ticker: BHARTIARTL
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/BHARTIARTL.txt", kind: pack_header_and_sources, period: "Q2 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json", kind: broker_report_ICICI_Direct, period: "Q2 FY27 (results), FY26-FY28E estimates", doc_date: 2026-11-09}
+  - {path: "cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json", kind: concall_summary_positives, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json", kind: concall_summary_negatives, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json", kind: concall_summary_plans, period: "Q2 FY27", doc_date: 2026-11-12}
+business_type: volume_asset_owner
+template_fit: partly_fits
+template_fit_reason: "Wireless is volume x tariff (ARPU x subscribers), about 51% of Q2 revenue. Africa (about 31%) is a separate listed subsidiary, enterprise (about 10%) is B2B connectivity and digital services, and Nxtra data centres, Airtel Finance, Payments Bank and home broadband are growth or new businesses with their own economics. None of these is a tower, port or contract business."
+template_fit_source: "broker p.1-3; concall: OverallSummary and Pos_ files"
+holding_company: true
+holding_company_reason: "Africa (about 31% of revenue) and Indus Towers are listed or stake-based; Bharti Hexacom and Airtel Payments Bank are subsidiaries. Stake percentages are not in the pack."
+segments:
+  - {name: "India wireless (mobile)", what_it_does: "Mobile voice and data for India consumers and businesses; ARPU Rs 271", share: "50.8% (d) 30,943 / 60,878 of Q2 consolidated revenue", base: "Q2 FY27, India wireless revenue Rs 30,943 cr", source: "broker p.2 (revenue, ARPU); broker p.1 (consolidated Rs 60,878 cr)"}
+  - {name: "Africa (Airtel Africa, 14 countries)", what_it_does: "Mobile, data, money services in 14 African countries; listed subsidiary (buyback mentioned in concall)", share: "30.9% (d) 18,817 / 60,878", base: "Q2 FY27, Africa revenue Rs 18,817 cr (+7.1% QoQ, +6.7% constant currency)", source: "broker p.3; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (buyback in Airtel Africa)"}
+  - {name: "Airtel Business (enterprise)", what_it_does: "Connectivity, cloud, cybersecurity, IoT, CPaaS for enterprises", share: "9.7% (d) 5,878 / 60,878", base: "Q2 FY27 revenue Rs 5,878 cr (+3.8% QoQ, +11.4% YoY), EBITDA margin 43%", source: "broker p.2"}
+  - {name: "Homes: home broadband (fibre and FWA)", what_it_does: "Broadband to homes; fibre-led, FWA only as interim where fibre is not available", share: "3.8% (d) 2,336 / 60,878", base: "Q2 FY27 revenue Rs 2,336 cr (+2.1% QoQ, +25.3% YoY); 1.54 crore subscribers", source: "broker p.2; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {name: "DTH (digital TV)", what_it_does: "Satellite pay-TV; subscriber base shrinking, IPTV growing", share: "1.3% (d) 771 / 60,878", base: "Q2 FY27 revenue Rs 771 cr (-0.3% QoQ, +2.4% YoY); 1.56 crore subscribers, down 2.8% QoQ", source: "broker p.2; concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (loss over 400,000)"}
+  - {name: "Nxtra (data centres)", what_it_does: "Data-centre capacity and colocation; 200-250 MW today (about 12% market share), ambition 1 GW over the next few years", share: "not_in_this_document", base: "revenue not given in pack", source: "broker p.2 (capacity, share, land); concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (1 GW, capex plan)"}
+  - {name: "Airtel Cloud, AgentBridge and GPU capacity", what_it_does: "Cloud services, AI platform, GPU capacity added in data centres; GPU leasing being evaluated (concall caution on bare-metal GPU leasing)", share: "not_in_this_document", base: "revenue not given in pack", source: "broker p.2; concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {name: "Airtel Finance (digital lending)", what_it_does: "Lending services launched in Q2; monthly loan disbursement about Rs 770 cr", share: "not_in_this_document", base: "monthly disbursement Rs 770 cr (run rate, not revenue)", source: "concall: Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {name: "Airtel Payments Bank", what_it_does: "Payments and deposits; more than 125 million monthly transacting users", share: "about 1.4% (d) 3,500 / (60,878 x 4) on an annualised run-rate basis", base: "annualised revenue run rate above Rs 3,500 cr; deposits above Rs 4,400 cr", source: "concall: Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {name: "Bharti Hexacom (north-east India subsidiary)", what_it_does: "Mobile, homes and IPTV in north-east India; weather and tariff-related churn in Q2", share: "about 4.2% (d) 2,580 / 60,878, assuming Hexacom sits in consolidated revenue", base: "Q2 FY27 revenue above Rs 2,580 cr, EBITDAaL above Rs 1,250 cr, margin 48.6%, operating FCF about Rs 920 cr", source: "concall: Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json; concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {name: "Airtel Money Africa", what_it_does: "Money services business in Africa; listed on London Stock Exchange in October 2026", share: "not_in_this_document", base: "valuation at listing about US$ 7 bn; Airtel stake not in pack", source: "broker p.3"}
+  - {name: "Indus Towers (India tower company)", what_it_does: "Tower infrastructure; concall says it is moving to telco-grade digital operations and solar sites; buyback mentioned", share: "not_in_this_document", base: "stake and financials not in pack", source: "concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+company_leads_with:
+  - {fact: "Consolidated revenue Rs 60,878 cr, +4.0% QoQ, +16.7% YoY; EBITDA Rs 34,946 cr, margin 57.4%", period: "Q2 FY27", base: consolidated, source: "broker p.4 Exhibit 1; broker p.1"}
+  - {fact: "India wireless ARPU Rs 271, +2.7% QoQ, +5.9% YoY; India wireless EBITDA margin 61% (+23 bps QoQ); Q2 price change, prepaid base plan Rs 299 to Rs 349, aided ARPU", period: "Q2 FY27", base: "India wireless", source: "broker p.2"}
+  - {fact: "Postpaid net adds 1.2 mn, highest ever in a quarter, base 31.2 mn; 4G/5G net adds 2.9 mn, 5G base above 200 mn", period: "Q2 FY27", base: "India", source: "broker p.1 and p.2; concall: OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt"}
+  - {fact: "Management says the Q2 prepaid pricing intervention has largely played out; future ARPU from upgrades, postpaid, international roaming, top-ups; long-term ARPU needs a more rational pricing structure for heavy data users", period: "Q2 FY27", base: "India wireless", source: "concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (ARPU and pricing-architecture items)"}
+  - {fact: "Leverage: consolidated net debt to EBITDAaL 0.70x; India excluding passive infrastructure 0.96x", period: "Q2 FY27", base: "consolidated; India ex passive infrastructure", source: "concall: OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt"}
+  - {fact: "Net debt excluding leases Rs 88,277 cr, up Rs 6,425 cr QoQ, due to dividend payouts in the quarter; Q2 capex Rs 12,467 cr (Q1 Rs 13,396 cr), India capex Rs 9,908 cr", period: "Q2 FY27", base: "base of net debt not stated in broker", source: "broker p.3"}
+  - {fact: "Data centres: Nxtra land purchase Rs 2,900 cr in Q2; potential 400-500 MW; capex lumpy over next 12-18 months; equity proceeds about US$ 800 mn already in bank, debt for future data-centre funding", period: "Q2 FY27 and next 12-18 months", base: "Nxtra", source: "broker p.2; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {fact: "Airtel Africa revenue Rs 18,817 cr, +7.1% QoQ (+6.7% constant currency); Airtel Money Africa listed on LSE in October at about US$ 7 bn", period: "Q2 FY27", base: "Africa", source: "broker p.3"}
+memory_draft_check: omitted (no draft for this run)
+kpis:
+  - {id: arpu_india, name_in_document: "ARPU", unit: "Rs per user per month", disclosed: yes, where: "broker p.1, p.2, p.4 Exhibit 1; concall: OverallSummary", kind: own, latest: {value: 271, period: "Q2 FY27", base: "India wireless", source: "broker p.2"}}
+  - {id: wireless_subscribers, name_in_document: "Subscribers (Mn)", unit: "mn", disclosed: yes, where: "broker p.2, p.4 Exhibit 1", kind: own, latest: {value: 377.2, period: "Q2 FY27", base: "India wireless", source: "broker p.4 Exhibit 1"}}
+  - {id: wireless_ebitda_margin, name_in_document: "India mobile EBITDA margin", unit: "%", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 61, period: "Q2 FY27", base: "India wireless", source: "broker p.2"}}
+  - {id: postpaid_net_adds, name_in_document: "Postpaid net adds", unit: "mn", disclosed: yes, where: "broker p.1, p.2; concall: Pos_ file", kind: own, latest: {value: 1.2, period: "Q2 FY27", base: "India", source: "broker p.1"}}
+  - {id: g4_5g_net_adds, name_in_document: "4G/5G net adds", unit: "mn", disclosed: yes, where: "broker p.1, p.2", kind: own, latest: {value: 2.9, period: "Q2 FY27", base: "India", source: "broker p.1"}}
+  - {id: data_usage_per_customer, name_in_document: "Data usage per customer", unit: "GB per month", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 36.5, period: "Q2 FY27", base: "India", source: "broker p.2"}}
+  - {id: blended_churn, name_in_document: "Blended churn", unit: "%", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 2.9, period: "Q2 FY27", base: "India", source: "broker p.2 (up from 2.6% in Q1)"}}
+  - {id: consolidated_revenue, name_in_document: "Revenue", unit: "Rs cr", disclosed: yes, where: "broker p.1, p.4 Exhibit 1", kind: own, latest: {value: 60878, period: "Q2 FY27", base: consolidated, source: "broker p.4 Exhibit 1"}}
+  - {id: africa_revenue_inr, name_in_document: "Africa Revenues", unit: "Rs cr", disclosed: yes, where: "broker p.1, p.3", kind: own, latest: {value: 18817, period: "Q2 FY27", base: "Africa", source: "broker p.3"}}
+  - {id: africa_ebitdaal_margin, name_in_document: "EBITDAaL margin (Africa)", unit: "%", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 39.8, period: "Q2 FY27", base: "Africa, EBITDAaL", source: "broker p.3"}}
+  - {id: enterprise_revenue, name_in_document: "Airtel Business revenue", unit: "Rs cr", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 5878, period: "Q2 FY27", base: "Airtel Business", source: "broker p.2"}}
+  - {id: dth_subscribers, name_in_document: "DTH subscriber base", unit: "crore", disclosed: yes, where: "broker p.2; concall: Neg_ file", kind: own, latest: {value: 1.56, period: "Q2 FY27", base: "DTH", source: "broker p.2"}}
+  - {id: broadband_subscribers, name_in_document: "Broadband subscribers", unit: "crore", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 1.54, period: "Q2 FY27", base: "Homes broadband", source: "broker p.2"}}
+  - {id: net_debt_ex_leases, name_in_document: "Net debt (excl. lease liabilities)", unit: "Rs cr", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 88277, period: "30-Sep-26 (Q2 FY27)", base: "base not stated in broker", source: "broker p.3"}}
+  - {id: leverage_net_debt_ebitdaal, name_in_document: "Net debt to EBITDAaL", unit: "x", disclosed: yes, where: "concall: OverallSummary", kind: own, latest: {value: 0.70, period: "Q2 FY27", base: consolidated, source: "concall: OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt"}}
+  - {id: capex_q2, name_in_document: "Capex for the quarter", unit: "Rs cr", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 12467, period: "Q2 FY27", base: "consolidated", source: "broker p.3 (Q1 13,396; India Q2 9,908)"}}
+guidance:
+  - {item: "Core business capex", status: given, value: "aligned with existing guidance; the number is not in the pack", source: "concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {item: "Data-centre and cloud capex", status: given, value: "lumpy over next 12-18 months (land buys, Vishakhapatnam build-out), more graded after; amount not in pack", source: "concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {item: "Nxtra capacity", status: given, value: "to 1 GW over the next few years; no year in pack", source: "broker p.2; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {item: "ARPU direction", status: given, value: "qualitative only: upgrades, postpaid, roaming, top-ups; no number from company in pack", source: "concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {item: "Tariff hike timing and size", status: not_in_this_document, value: null, source: "broker p.1-2 assumes about 10% tariff hike in H1 FY28 (broker assumption, not company); concall Plan: postpaid tariff increase about Rs 50 flows through to ARPU"}
+  - {item: "Dividends", status: given, value: "payouts expected to rise over time; amount not in pack", source: "concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {item: "Next quarter (Q3)", status: given, value: "management expects Hexacom churn to normalise and Q3 to improve; no number", source: "concall: OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {item: "Full-year numbers", status: not_in_this_document, value: null, source: "broker p.1, p.5 gives broker FY27E-FY28E estimates only (broker, not company guidance); transcript not in pack"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [sum_of_parts, ev_ebitda_ttm]
+  cross_check: []
+  not_used: ["single group P/E or P/E on 5-year average EPS (holding company, manager 2026-12-09)", "pb (book is historic cost)"]
+  reason: "Holding company with a listed Africa arm, listed stakes, enterprise and a separate Nxtra data-centre part: value as separate businesses; group EV/EBITDA is a reference for the India core only."
+  follows: "differs from ai_dc/connectivity note: drops the P/E on 5-year average EPS cross-check because holding_company is true and the binding rule is no group P/E; adds sotp with Nxtra on EV per MW as the note proposes"
+  sotp_parts:
+    - {part: "India wireless", method: "ev_ebitda_ttm", input: "Q2 FY27 revenue Rs 30,943 cr, EBITDA Rs 18,874 cr (broker p.2)"}
+    - {part: "Airtel Business (enterprise)", method: "ev_ebitda_ttm", input: "Q2 FY27 revenue Rs 5,878 cr, EBITDA margin 43% (broker p.2)"}
+    - {part: "Airtel Africa (listed subsidiary)", method: "market value of stake", input: "not_in_profile (stake not in pack; Africa Q2 revenue Rs 18,817 cr, broker p.3)"}
+    - {part: "Airtel Money Africa (listed on LSE Oct-26)", method: "market value of stake", input: "not_in_profile (stake not in pack; broker p.3)"}
+    - {part: "Nxtra (data centres)", method: "ev_per_mw", input: "200-250 MW today, ambition 1 GW (broker p.2); revenue not in pack"}
+    - {part: "Indus Towers stake", method: "market value of stake", input: "not_in_profile"}
+    - {part: "Bharti Hexacom (listed)", method: "market value of stake", input: "not_in_profile (Q2 revenue above Rs 2,580 cr, about 4.2%)"}
+  needs_input:
+    - "ev_per_mw: Nxtra capacity in valuation_inputs, metric not yet computed by code; no Nxtra EV or revenue"
+    - "sum_of_parts: not computed by code"
+    - "stakes in Airtel Africa, Airtel Money Africa, Indus Towers and Bharti Hexacom: not_in_profile"
+    - "net debt split between holding company and subsidiaries (Africa, Hexacom, Indus): not in profile; code gives group net debt only"
+    - "Airtel Finance, Payments Bank, Homes, DTH, cloud: each under 5% or no figures; confirm they sit in India wireless or are dropped from the sum"
+valuation_inputs:
+  - {fact: "Broker market cap Rs 12,82,402 cr at CMP Rs 2,055 (report date 9 Nov 2026); EV Rs 14,47,092 cr", share_count: "about 624 cr shares (d) 1,282,402 / 2,055 = 624.0; cross-check (d) equity capital 3,120 / face value 5 = 624", balance_sheet_date: "FY26 (31-Mar-26) for debt and cash in broker EV", base: consolidated, source: "broker p.1"}
+  - {fact: "Total debt Rs 1,95,412 cr and cash and investments Rs 30,722 cr (FY26)", balance_sheet_date: "31-Mar-26", base: consolidated, source: "broker p.1 (cash and investments label); broker p.5 Exhibit 5 Total Debt 1,95,412"}
+  - {fact: "Net debt excluding lease liabilities Rs 88,277 cr at Q2 FY27 (30-Sep-26), up Rs 6,425 cr QoQ", balance_sheet_date: "30-Sep-26", base: "not stated in broker; concall gives consolidated 0.70x which matches (d) 88,277 / (31,500 x 4 = 126,000) = 0.70", source: "broker p.3; concall: OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt"}
+  - {fact: "Broker target price Rs 2,400 (SOTP), 12-month target period, rating Buy, report of 9 Nov 2026", source: "broker p.1 (target and date); broker p.3 (SOTP method named)"}
+  - {fact: "Broker FY26 consolidated revenue Rs 2,10,973 cr; EBITDA Rs 1,19,675 cr; Adj PAT Rs 26,904 cr; FY28E revenue Rs 2,71,547 cr", base: consolidated, source: "broker p.1 summary; broker p.5 Exhibit 3"}
+  - {fact: "Airtel Africa Q2 revenue Rs 18,817 cr (about 31% of consolidated); Africa is a listed subsidiary; Airtel stake not in pack", base: "Africa", source: "broker p.3; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (buyback)"}
+  - {fact: "India wireless Q2 revenue Rs 30,943 cr (about 51% of consolidated), EBITDA Rs 18,874 cr, margin 61%", base: "India wireless", source: "broker p.2"}
+  - {fact: "Airtel Business Q2 revenue Rs 5,878 cr (about 10% of consolidated)", base: "Airtel Business", source: "broker p.2"}
+  - {fact: "Nxtra: land purchase Rs 2,900 cr in Q2, potential 400-500 MW; revenue not in pack; capex plan lumpy over 12-18 months", base: "Nxtra", source: "broker p.2; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {fact: "Airtel Money Africa listed on London Stock Exchange in October 2026, valuation about US$ 7 bn; Airtel stake not in pack", base: "Airtel Money Africa", source: "broker p.3"}
+  - {fact: "Indus Towers stake and financials not in pack", source: "gap: concall Plan mentions Indus; no stake figure in pack"}
+break_signals:
+  - {signal: "Blended churn up to 2.9% from 2.6% in Q1; quarter hit by tariff intervention and Northeast weather", source: "broker p.2; concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {signal: "DTH subscribers down 2.8% QoQ to 1.56 crore; over 4 lakh digital TV customers lost in Q2", source: "broker p.2; concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {signal: "Handset affordability slowing upgrades (entry-level smartphone prices up sharply, shipments slower)", source: "concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {signal: "Home broadband in investment phase; fibre and CPE spend softening EBIT; ARPU Rs 509, down 2.6% QoQ", source: "broker p.2; concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {signal: "Enterprise EBITDA margin 43%, down 102 bps QoQ", source: "broker p.2"}
+  - {signal: "Net debt excluding leases up Rs 6,425 cr QoQ to Rs 88,277 cr; Q2 capex Rs 12,467 cr; data-centre capex lumpy for 12-18 months", source: "broker p.3; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {signal: "Management caution on bare-metal GPU leasing: froth in the market and counterparty risk with smaller customers", source: "concall: Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
+  - {signal: "Africa EBITDAaL margin 39.8%, down 50 bps QoQ (up 160 bps YoY)", source: "broker p.3"}
+  - {signal: "Broker assumes India wireless margin rises to 61.5% (p.1) or 62% (p.2) in FY28 on about 10% tariff hike; the tariff is not yet a company commitment", source: "broker p.1, p.2 (broker assumption)"}
+web_facts: []
+flags: []

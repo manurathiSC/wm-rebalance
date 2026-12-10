@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "TRITURBINE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / industrial machinery (steam turbines and aftermarket)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 7,
+  "brs": 6,
+  "nps": 4,
+  "nns": 5,
+  "qs_weighted": 5.8,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 4
+  },
+  "qs": 5.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order mix shifted materially toward higher-value segments: export bookings up 53.4% YoY to 68% of total; aftermarket bookings up 54% YoY to 39% mix",
+      "Aftermarket closing orders up 115% YoY to ₹6.24 billion, indicating a multi-year, higher-margin growth engine",
+      "Closing order book at ₹21.8 billion, up 5.1% YoY, supporting execution visibility; quarterly order booking up 6.1% YoY to ₹5.68 billion",
+      "Revenue grew 19.2% YoY to ₹4.43 billion, demonstrating underlying demand resilience despite operating volatility",
+      "Management guides to revenue and profit growth in FY2027 with H2-weighted recovery and higher-margin enquiry book; improving liquidity (negative working capital, higher cash) enhances execution capacity",
+      "Expanding international opportunity set (U.S. data-center demand, broader export traction across SE Asia/Africa/Europe) reinforces forward pipeline"
+    ],
+    "rss": [
+      "Export execution and billing instability: customers deferred shipments due to 3x–4x freight rate spikes and vessel shortages, pushing dispatches from Q1 into Q2/Q3 and creating quarter-to-quarter lumpiness",
+      "Domestic weakness: domestic order booking fell 35.4% YoY; product order booking declined 11.6%; enquiry generation/conversion slowed with some demand exiting the market",
+      "Structural margin exposure: fixed-price/rate-based contracts mean commodity and bought-out component inflation must largely be absorbed if execution is delayed",
+      "Near-term profitability pressure already visible: EBITDA margin compressed to 18% (from 25.8%) and PBT margin to 15.7% (from 23.5%)",
+      "Management expects volatility to persist for a few quarters, indicating mitigation (mix shift, H2 recovery) is still developing rather than proven",
+      "No legal, regulatory, or governance issues disclosed; FOB terms mean freight is client-paid, partially containing direct cost risk but not timing risk"
+    ],
+    "bos": [
+      "Both brokers identify the NTPC CO2 technology-validation project as a key near-term catalyst with a clear trigger window (commissioning targeted around end-Q2/Q3FY27; execution split ~40% in 1H, balance in Q3)",
+      "Upside thesis anchored on mix improvement via higher-margin exports and aftermarket ramp; geographies explicitly cited (US, Southeast Asia, Europe) with US data-center conversions as a named driver",
+      "Order book of Rs21.8b and Q1 order inflow of Rs5.7b provide execution/revenue visibility that underpins the recovery case",
+      "Motilal Oswal reiterates Buy with TP INR680 (+13% vs CMP) and models FY26–29 revenue/EBITDA/PAT CAGRs of 18%/18%/19%, tying upside to export/aftermarket execution",
+      "PL Capital frames a back-ended H2FY27 recovery on improved export execution and aftermarket scaling, corroborating the same catalyst set despite a Hold rating"
+    ],
+    "brs": [
+      "Near-zero margin NTPC strategic order (~Rs1.75b) is explicitly flagged as depressing near-term margins; successful commissioning in 2Q/3QFY27 is critical to stop the drag",
+      "Export dispatch delays from sharply higher freight rates (3–4x) and vessel constraints push revenue recognition, introducing material timing/execution risk",
+      "Domestic softness: slower order finalization/enquiry generation and customer-led deferrals extend execution timelines, pressuring mix and margins",
+      "US operations incurring losses with slow ramp due to state-level certifications; technology adoption risk for new offerings (ORC, heat pumps, MVR) noted",
+      "Material estimate cuts reflect risk weight: MOFS trims FY27/FY28 by 17%/7%; PL cuts FY27E/FY28E by 12.1%/3.6% after a quarter with EBITDA margin at 11.6% and 961bps gross margin contraction",
+      "Broker sentiment is not fully aligned (Buy vs Hold), indicating the execution/mix risk meaningfully tempers the thesis though without any governance or regulatory red flags"
+    ],
+    "nps": [
+      "Article dated 2026-08-10 reports Triveni Turbine's consolidated net profit of ₹511 million for the June quarter (Q1), clearing the +0.2 margin filter (positive 0.7, negative 0.1).",
+      "The item is company-specific but provides only a single profit figure with no evidence of a beat, order win, partnership, capacity addition, or quantified growth catalyst.",
+      "Lack of context versus estimates or Y/Y trend makes it a thin, administrative-style update rather than a material positive development."
+    ],
+    "nns": [
+      "Q1 FY27 results article (2026-08-11; margin −0.65) details a 20% Y/Y net profit decline to ₹51.1 crore despite 19.2% revenue growth to ₹442.7 crore, indicating margin pressure.",
+      "Gross margin contracted to 42.6%, 190 bps below analyst estimates; EBITDA margin at 11.6% versus 16.5% estimated, resulting in a 30% Y/Y fall in absolute EBITDA — a clear miss versus expectations.",
+      "Order bookings grew 6.1% Y/Y to ₹5.68 billion, but growth was driven by exports/aftermarket (+53.4%) while domestic/product orders slowed, signaling mix and demand concerns.",
+      "Shares fell ~8% post-results, evidencing market-perceived severity of the miss.",
+      "No enforcement actions, fraud, or default reported; the issues are operational/financial, so severity aligns with a mid-band negative score rather than a cap-triggering event."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 21,
+      "broker": 26,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRITURBINE/concall/Q1FY27/score_6a83d4168509acd766655481.json",
+      "anchor_date": "2026-08-17T20:42:23.000Z",
+      "age_days": 21,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a83d4168509acd766655481",
+        "run_name": "TRITURBINE_Q1FY27_6a83d4168509acd766655481"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRITURBINE/broker/Q1FY27/score_2f0ff44571d2ed94a481f206_n2.json",
+      "anchor_date": "2026-08-12",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "2f0ff44571d2ed94a481f206",
+          "648ea88b2b510f73f2054cc1"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRITURBINE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

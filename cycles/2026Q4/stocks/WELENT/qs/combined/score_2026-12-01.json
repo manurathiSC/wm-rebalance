@@ -1,0 +1,101 @@
+{
+  "part": "combined",
+  "ticker": "WELENT",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / EPC / infra",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Consolidated order book at ~INR 18,700 crores with FY27 inflow guidance of INR 8,000–10,000 crores, mostly H2-weighted, providing multi-year revenue visibility",
+      "DGH approval to use ONGC infrastructure for the Mumbai offshore block, expected to cut capex by ~$300–$400 million and de-risk execution — a concrete de-risking milestone already secured",
+      "Pune–Shirur project debt sanction of INR 6,334 crores obtained; management guides FY27 revenue of INR 300–400 crores and FY28 of INR 1,000–1,200 crores from this project as execution ramps",
+      "Q2 FY27 revenue up 32% YoY to INR 1,035 crores; EBITDA up 122% to INR 425 crores with 39.5% margin (incl. INR 194 crores gain from MCP stake monetization), evidencing operating momentum and capital recycling",
+      "Execution delivery evidenced: Varanasi–Aurangabad completed (awaiting PCC), Sattanathapuram–Nagapattinam at 90%, PST-1 TBM breakthrough achieved, Vadodara mega drain nearing completion ~1 year early",
+      "Balance sheet strength and rating tailwind: cash & cash equivalents INR 1,432 crores; net debt INR 450 crores; CRISIL long-term rating upgraded to AA (Stable), supporting growth capacity"
+    ],
+    "rss": [
+      "Management disclosed a temporary execution disruption at the Bhandup 2,000 MLD WTP due to debris disposal restrictions and BMC suspensions tied to Mumbai air quality — a contained, operational issue",
+      "Civil works and excavation are progressing post mobilization at Bhandup, indicating activity continues despite constraints and suggesting bounded impact",
+      "No legal, regulatory enforcement, governance, or accounting issues acknowledged; in contrast, credit rating was upgraded to AA (Stable) by CRISIL",
+      "Broad-based execution progress across multiple transportation, water, and tunneling projects (e.g., Varanasi–Aurangabad completion, PST-1 breakthrough) reduces concentration risk from the localized Bhandup delay"
+    ],
+    "bos": [
+      "no broker score found for WELENT"
+    ],
+    "brs": [
+      "no broker score found for WELENT"
+    ],
+    "nps": [
+      "Strategic divestment: Announced 100% sale of Welspun New Energy Ltd to Purvah Green Power for INR 25,000 million (~USD 264.5m), providing a significant cash inflow (2026-09-10; margin ~+0.55)",
+      "Order win: Letter of Award from NDMC for a sewer rehabilitation project valued at INR 660 million with an 18‑month execution period; shares rose ~3.5% on the news (2026-10-07; margin ~+0.95)",
+      "Supportive sentiment: PL Capital issued a positive recommendation citing a 23% 3‑month return and projecting +12.6% further upside (2026-11-13; margin ~+0.95), reinforcing bullish positioning though not an operational catalyst",
+      "Deduplication applied: Multiple articles repeated the same NDMC LoA; treated as one underlying positive event per rubric"
+    ],
+    "nns": [
+      "Regulatory risk: Tax authority show‑cause notice for INR 712.4 million indicates potential liability and scrutiny (2026-09-28; margin ≤ −0.2)",
+      "Additional tax notice: Separate show‑cause notice for INR 153.7 million (2026-09-30; margin ≤ −0.2) adds to potential exposure; duplicates of each notice were present and treated as the same underlying issues",
+      "Materiality context: Combined potential exposure (~INR 866 million) is meaningful relative to reported quarterly net profit of INR 2.91 billion (2026-11-05), but remains at the notice stage with no penalty or enforcement action reported",
+      "No auto-cap trigger: Items are show‑cause notices (not raids, penalties, fraud, or defaults), so severity assessed as a real but non-severe company-specific negative"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 18,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 18,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WELENT/concall/Q2FY27/score_6af75279513529a3b579cfe4.json",
+      "anchor_date": "2026-11-13T15:37:15.000Z",
+      "age_days": 18,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af75279513529a3b579cfe4",
+        "run_name": "WELENT_Q2FY27_6af75279513529a3b579cfe4"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for WELENT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WELENT/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

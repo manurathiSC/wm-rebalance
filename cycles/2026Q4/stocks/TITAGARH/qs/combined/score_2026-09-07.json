@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "TITAGARH",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / rail rolling stock (industrial manufacturing)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.3,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.3,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at INR 26,635 crore including JVs; standalone INR 13,335 crore with Passenger Rail Systems (PRS) at INR 10,395 crore (~80% of standalone backlog), anchoring forward growth",
+      "PRS revenue ramped sequentially from ~INR 130 crore to ~INR 170 crore to ~INR 230 crore; PRS contributed ~31% of Q1 revenue with >30 coaches dispatched — a delivered mix shift",
+      "Coach dispatches up ~400% YoY and 43% QoQ; management targets 45–50 coaches per quarter in the current year, indicating continued execution momentum",
+      "Multi-year capacity roadmap to >850 coaches by FY29/30, supported by long-duration Vande Bharat and metro deliveries, providing sustained visibility",
+      "Wheel JV nearing trial production with 20-year contracted offtake of 80,000 wheels annually; planned capacity of 2.20–2.28 lakh wheels and public pricing framework signal a step-up multi-year revenue stream",
+      "Backward integration progressing: propulsion rakes supplied; Pune Metro aluminium coach line enabling end-to-end India manufacturing, improving cost/quality control and future program eligibility",
+      "Major projects (Gujarat, Bangalore metros; Mumbai prototype; first Vande Bharat) progressing with near-term milestones, reinforcing executable pipeline",
+      "Management stated full capacity utilization, evidencing strong underlying demand across businesses"
+    ],
+    "rss": [
+      "Most material risk disclosed: delay in the new Indian Railways wagon tender, creating near-term freight order timing uncertainty",
+      "Freight output deliberately moderated — wagon production scaled from ~1,000/month capacity to 600–650/month; Q1 wagon dispatches were 1,284 units",
+      "Mitigation articulated: maintain production aligned to committed deliveries, pursue private-sector wagon orders, and keep only a short lead time ahead of schedules",
+      "Diversified execution cushion: PRS now ~31% of revenue and ~80% of standalone backlog, with metro and Vande Bharat programs on track, reducing dependency on freight tenders",
+      "No legal/regulatory/governance issues acknowledged; risk framed as operational/timing rather than structural",
+      "Additional buffer from long-duration wheel JV (20-year 80,000/yr offtake) and overall full capacity utilization provide resilience if wagon tender slippage persists"
+    ],
+    "bos": [
+      "Centrum rates Buy with a Rs1,000 TP (c.+20% upside) explicitly anchored to FY28E EPS of Rs36 and a 28x target multiple, signalling conviction tied to specific execution milestones",
+      "Named, concrete catalysts with trigger conditions: metro coach production ramp-up and dispatches; commissioning/commercialisation of the Pune Metro aluminium coach facility; progress on Vande Bharat train orders; timing/wins of new Indian Railways wagon tenders; commissioning and scaling of the wheel-set JV with Ramkrishna Forgings; shipbuilding execution and Falta shipyard operationalisation; further JV/backward integration",
+      "Operational ramp-up evidence and targets: over 30 coaches dispatched in 1QFY27; management target of 200+ coaches in FY27 and longer-term ambition of 850 passenger cars annually by FY30",
+      "Large, visible orderbook and capacity underpin the thesis: standalone order book Rs13,335cr (PRS Rs10,395cr) and consolidated Rs26,635cr; stated capacity of ~12,000 wagons and ~300 coaches supports the passenger mix shift",
+      "Differentiated thesis beyond generic growth: repositioning from freight-only to dual freight-and-passenger with strategic partnerships (BHEL, RKFL, TFA) to localise key sub-assemblies and reduce import dependence"
+    ],
+    "brs": [
+      "Most material broker-flagged risk: dependence on metro and Vande Bharat order wins/execution — if these underdeliver, the growth and valuation assumptions break",
+      "Execution/ramp-up risk at the Pune Metro aluminium coach facility could delay expected passenger deliveries; delivery concentration in the passenger segment heightens this exposure",
+      "Uncertain timing of new IR wagon tenders and the deliberate moderation of wagon output create near-term revenue risk if orders slip",
+      "JV and diversification execution risks: wheel-set JV trials must succeed to support localisation; shipbuilding order execution and Falta shipyard operationalisation need to be on schedule or cashflow/growth assumptions suffer",
+      "Financial sensitivity highlighted: working-capital volatility and potential higher capex could stress liquidity/leverage; 1QFY27 revenue and adj. PAT missed estimates, underscoring shipment-cadence risk",
+      "No governance, fraud, or regulatory enforcement flags raised; broker sentiment remains aligned on Buy, indicating risks are operational/manageable rather than structural"
+    ],
+    "nps": [
+      "Indian Railways approved Titagarh as a vendor for 3‑phase asynchronous traction motors (type 6FRA‑6068) with an annual approved capacity of 1,200 units effective Aug 19, 2026 — a concrete, company-specific milestone that enables order inflow",
+      "Jefferies quantified the impact at ~₹200 crore (4–5% of FY27E revenue) and the stock rose ~3% on the announcement, indicating materiality",
+      "Multiple articles covered the same approval; duplicates were consolidated as one underlying event per the scoring rule",
+      "A separate non-binding MoU with Siemens to explore international metro rolling stock (stock up to +2.4%) is supportive but less material than the vendor approval and did not anchor the score"
+    ],
+    "nns": [
+      "Aug 17 coverage stated Q1 results missed street expectations due to lower wagon deliveries; freight production was scaled down to 600–650 wagons/month from 1,000 capacity amid tender uncertainty and a depleting order book",
+      "Analysts projected a 12% YoY decline in FY27 wagon sales and the report cited a share-price decline, making this a real, company-specific negative",
+      "The weakness appears concentrated in the freight/wagon segment rather than the whole business, and no enforcement/fraud/default items were reported in the window — hence treated as a moderate negative without auto-caps"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": 24,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TITAGARH/concall/Q1FY27/score_6a8677168509acd7663da538.json",
+      "anchor_date": "2026-08-19T12:35:38.000Z",
+      "age_days": 19,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8677168509acd7663da538",
+        "run_name": "TITAGARH_Q1FY27_6a8677168509acd7663da538"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TITAGARH/broker/Q1FY27/score_2c66593245188633dd0ebe03_n1.json",
+      "anchor_date": "2026-08-14",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "2c66593245188633dd0ebe03"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TITAGARH/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

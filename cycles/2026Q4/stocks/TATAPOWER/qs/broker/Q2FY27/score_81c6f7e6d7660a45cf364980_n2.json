@@ -1,0 +1,37 @@
+{
+  "part": "broker",
+  "ticker": "TATAPOWER",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-12",
+  "bos": 8,
+  "brs": 6,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Both brokers reiterate Buy with meaningful upside: ICICI Securities TP INR 485 vs CMP 360 (+35%); Motilal Oswal TP INR 440 vs CMP 361 (+22%)",
+      "Named, time-bound regulatory catalyst: Mundra supplementary PPA submitted to CERC with closure discussions for two additional procurer states expected by Dec'26",
+      "Manufacturing ramp as a differentiated thesis element: 4.3GW cell/module plant already ramped and backward integration to 10GW ingot/wafer with commercial start-up targeted by Mar'28",
+      "Execution catalysts in renewables explicitly guided: FY27 renewable additions of ~2.5GW, with acceleration post-evacuation line commissioning and expected curtailment improvement",
+      "Cross-broker corroboration on SoTP-led upside anchored to renewables, solar manufacturing, and distribution platform scale-up rather than generic sector growth",
+      "Additional company-specific catalysts: potential new distribution licenses/parallel licensing wins and sustained Mundra operations improving cash flows"
+    ],
+    "brs": [
+      "Most severe broker-flagged risk: legal/enforcement overhang from Kleros attempts to attach Singapore subsidiary shares and an arbitration claim of ~USD650m; enforcement process expected in 3–6 months (Motilal Oswal)",
+      "Material regulatory dependency: Mundra PPA approvals/tariff true-ups and pending SPPAs that directly affect earnings recognition (both brokers)",
+      "Execution and operational headwinds: renewable curtailment at 11% in 2QFY27 due to transmission bottlenecks; commissioning concentrated in 2H and contingent on evacuation lines",
+      "Funding and leverage pressures: very high capex (2QFY27 INR44.8b; 1HFY27 ~INR100b; FY27 target INR250b) with negative FCF and Net Debt/EBITDA projected ~3.6 by FY28E, constraining cash conversion",
+      "Governance/ownership uncertainty flagged: concentration of pledged shares to a creditor consortium noted as a risk (Motilal Oswal)",
+      "Despite these risks, broker sentiment remains aligned at Buy, indicating risks are material but not thesis-breaking at present"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "81c6f7e6d7660a45cf364980",
+      "d122b4b0ce4369f966dd857d"
+    ]
+  }
+}

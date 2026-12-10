@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "FINCABLES",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Electrical equipment / cables (industrial manufacturing)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Standalone revenue up 65% YoY to INR2,269 crore with EBITDA margin expanding to 13.6% (Q2FY27)",
+      "Communication cables revenue nearly doubled to ~INR230 crore with segment EBIT at ~INR69 crore vs ~INR1.2 crore YoY, supported by exports and telecom demand",
+      "Fiber volumes up ~30% sequentially; fiber draw capacity fully utilized with expanded capacity to contribute by end of quarter/early next",
+      "Capacity expansion underway: fiber to ~8 million km p.a., preform equivalent ~4 million km, and cable 12–15 million km within 7–8 months",
+      "Export traction evidenced with supplies to Malaysia, Europe, and the U.S.; order book visibility for ~1.5 quarters",
+      "Strong balance sheet with net zero debt and ~INR2,000 crore cash and liquid investments supporting growth capex and WC"
+    ],
+    "rss": [
+      "H1 operating cash flow negative INR106 crore due to working-capital absorption, including an inventory build of ~INR460 crore; inventory at slightly >70 days vs typical 60–65 days",
+      "Preform plant still stabilizing at ~50% effective utilization, implying near-term efficiency/margin risk until ramp completes",
+      "Management expects communication cable margins (~30% currently) to normalize to mid-teens over time, indicating profitability downside from peak levels",
+      "Rising competitive intensity: new large competitor and aggressive pricing in BharatNet tenders; management flags potential price-war risk",
+      "Commodity downside risk: a ~10% drop in copper and other inputs could drive realization cuts and inventory revaluation losses",
+      "Demand/pricing duration uncertain (e.g., data center ramp in India unclear), with management acknowledging normalization timing could shift quickly"
+    ],
+    "bos": [
+      "no broker score for FINCABLES in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for FINCABLES in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Strategic capacity expansion: company to invest ₹240 cr in FY26, ₹200 cr in FY27, plus ₹100 cr for Phase 2 to nearly double fibre draw capacity to ~8 million km by Dec 2026, specifically to serve data center/AI demand and hyperscalers (company-named, quantified, and scheduled)",
+      "Operational progress toward near-term scale: fibre draw facility expansion on track with targeted full utilization of 4 million fibre-km in FY27 (company-specific capacity milestone)",
+      "Delivered results underpinning momentum: Q2 FY27 revenue ₹2,269 cr (+65% YoY), EBITDA ₹311 cr (+113% YoY), PAT ₹273 cr (+67.5% YoY), driven by higher volumes and improved realizations in electrical and communication cables",
+      "Brokerage corroboration in news flow: Jefferies/InCred positive stance with specifics on expanded fibre capacity sales potential (₹200–250 cr per quarter, ~11% of FY28e sales) and EBITDA CAGR guidance supports credibility of the expansion benefits"
+    ],
+    "nns": [
+      "No enforcement action, fraud, default, or bankruptcy reported in the window; no SEBI/CBI/ED/IT actions mentioned",
+      "The only explicitly negative item is a generic risk list (potential demand slowdown; copper/optic price volatility) without any realized adverse event",
+      "A technical note cites an 11.16% 1-month share price decline but frames support at the 200-day EMA and constructive setup — a market technical, not a fundamental/company-specific setback",
+      "Overall coverage is dominated by strong Q2 results and capacity expansion updates; any negative tone present is generic and not tied to a specific adverse development for the company"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 13,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 13,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/FINCABLES/concall/Q2FY27/score_6afe6f92513529a3b5061688.json",
+      "anchor_date": "2026-11-18T12:31:32.000Z",
+      "age_days": 13,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6afe6f92513529a3b5061688",
+        "run_name": "FINCABLES_Q2FY27_6afe6f92513529a3b5061688"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for FINCABLES in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/FINCABLES/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

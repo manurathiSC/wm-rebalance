@@ -14,12 +14,24 @@
   redash-freeze  save the Redash 1235 + 2396 MCP results as dated CSVs (--file1235, --file2396)
   returns    stage 5: portfolio vs benchmark by period, per-holding return + attribution, universe returns
   packs      stages 3c + 4: gaps.json + pack.md per tier-B stock (verbatim), stage3/gaps.csv
+  card-pack  stage 7 input: rebuild only the listed stocks' card packs (stocks/<T>/pack.md: profile, KPI rows, valuation block)
+             --tickers T1,T2 (stage3/gaps.csv is left alone)
+  subsector-pack  stage 8 input: cycles/<c>/review/packs/<p>/<group>.md (workbook CSVs + note + the group's cards)
+             --portfolio infra --group <review group | all>
   review-plan  stage 6-8 input for the review workflow: cycles/<c>/review/plan.json [--portfolio a,b] [--tickers]
   funnel     stage 8: un-held universe names ranked within each sub-sector (tier A) -> stage8/<p>/funnel.md
   assemble   stage 9: scorecards_<scid>_<Q>.md from the cards (--portfolio)
   log-decisions  stage 10, after G3: decision_log.csv + thesis_register.csv (--portfolio, --rebalance-date)
   profile-pack  one plain-text input pack per stock for the profile agent: cycles/<c>/profiles/packs/<T>.txt
                 [--tickers T1,T2] [--group holding|can_add]
+  valuation  revision step 1: valuation metrics by code from the frozen workbook, DB freeze and screener files
+             -> cycles/<c>/data/valuation/valuation_metrics.csv (long: ticker x metric, with source and date)
+  subsector-workbook  map step 10: per sub-sector / layer folder cycles/<c>/subsectors/<p>/<sub>/ (6 CSVs + xlsx) [--portfolio infra,ai_dc] [--subsector a,b]
+  kpi-pack   revision step 9: one extraction pack per stock (fixed form header + source text) ->
+             cycles/<c>/data/kpi/packs/<T>.txt; freezes each profile to stocks/<T>/profile.yaml
+             [--tickers T1,T2] [--scope holdings_infra_aidc|holdings|can_add]
+  kpi-fetch  revision step 9: code rows + the agents' extract rows + page check by code -> data/kpi/kpi_values.csv,
+             recheck.csv [--tickers] [--scope]
   status     print cycles/<c>/status.yaml
 """
 import argparse
@@ -68,11 +80,13 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="rebal", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["init", "workbook", "db-freeze", "freshness", "pull", "status", "regress", "universe",
                                         "universe-review", "universe-apply", "gapfill", "quarterly",
-                                        "redash-freeze", "returns", "packs", "profile-pack", "review-plan", "funnel", "assemble",
-                                        "log-decisions"])
+                                        "redash-freeze", "returns", "packs", "profile-pack", "valuation", "kpi-pack", "kpi-fetch", "review-plan", "card-pack", "subsector-pack", "funnel", "assemble",
+                                        "log-decisions", "subsector-workbook"])
     ap.add_argument("--portfolio", default="", help="review-plan: comma list (default: all in inputs); assemble / log-decisions: one")
     ap.add_argument("--rebalance-date", default="", help="log-decisions: the actual rebalance date (YYYY-MM-DD)")
-    ap.add_argument("--group", default="", help="profile-pack: only this coverage.csv group (holding | can_add)")
+    ap.add_argument("--subsector", default="", help="subsector-workbook: comma list of sub-sector / layer ids (default: all)")
+    ap.add_argument("--group", default="", help="profile-pack: only this coverage.csv group (holding | can_add); subsector-pack: a review group id or all")
+    ap.add_argument("--scope", default="holdings_infra_aidc", help="kpi-pack / kpi-fetch: holdings_infra_aidc | holdings | can_add")
     ap.add_argument("--cycle", required=True)
     ap.add_argument("--tickers", default="", help="pull: extra comma-separated tickers (candidates)")
     ap.add_argument("--refresh", action="store_true", help="pull: re-download files already on disk; workbook / db-freeze: re-freeze")
@@ -124,6 +138,46 @@ def main(argv=None):
                   f"excess {v['excess_pp']} pp; {v['holdings']} holdings" + (f"; NO PRICE {v['no_price']}" if v["no_price"] else "")
                   + f" -> {v['file']}")
         return
+    if a.command == "valuation":
+        from collections import Counter
+        from . import valuation
+        rows, out, profiled = valuation.run(c)
+        cnt = Counter((x["metric_id"], x["status"]) for x in rows if x["ticker"] in set(profiled))
+        print(f"{len(rows)} rows ({len({x['ticker'] for x in rows})} tickers) -> {out.relative_to(config.ROOT)}")
+        print(f"{'metric (profiled tickers)':<22}{'ok':>5}{'not_found':>11}{'not_meaningful':>16}")
+        for m in dict.fromkeys(x["metric_id"] for x in rows):
+            print(f"{m:<22}{cnt[(m, 'ok')]:>5}{cnt[(m, 'not_found')]:>11}{cnt[(m, 'not_meaningful')]:>16}")
+        return
+    if a.command == "subsector-workbook":
+        from . import subsector
+        idx = subsector.run(c, [x for x in a.portfolio.split(",") if x] or None, [x for x in a.subsector.split(",") if x] or None)
+        print(f"{'portfolio':<9}{'subsector':<24}{'members':>8}{'held':>6}{'peer':>6}{'pnl':>6}{'val':>6}{'macro':>6}{'mark':>6}")
+        for r in idx:
+            print(f"{r['portfolio']:<9}{r['subsector']:<24}{r['members']:>8}{r['holdings']:>6}{r['peer_table_rows']:>6}"
+                  f"{r['peer_pnl_rows']:>6}{r['valuation_rows']:>6}{r['macro_rows']:>6}{r['cycle_marker_rows']:>6}")
+        print(f"{len(idx)} sub-sectors -> cycles/{c}/subsectors/index.csv"); return
+    if a.command in ("kpi-pack", "kpi-fetch"):
+        from . import kpi
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        tk = [t for t in a.tickers.split(",") if t]
+        if a.command == "kpi-pack":
+            ts, skipped = kpi.scope_tickers(c, a.scope, tk)
+            for t, why in skipped:
+                print(f"SKIP {t}: {why}")
+            res, outdir = kpi.build_packs(c, ts)
+            print(f"{'ticker':<12}{'input_plan':<18}{'lines':>6}{'est_tokens':>11}  missing")
+            for r in res:
+                print(f"{r['ticker']:<12}{r['input_plan']:<18}{r['lines']:>6}{r['est_tokens']:>11}  {r['missing'] or '-'}")
+            print(f"{len(res)} packs, ~{sum(r['est_tokens'] for r in res)} tokens -> {outdir.relative_to(config.ROOT)}; profiles frozen to stocks/<T>/profile.yaml")
+        else:
+            summ, counts, rech, out = kpi.fetch(c, a.scope, tk)
+            print(f"{summ['rows']} rows for {summ['tickers']} stocks -> {out.relative_to(config.ROOT)}")
+            print("by method/status:", summ["by_method_status"])
+            print(f"page check: {summ['recheck']} recheck, {summ['not_found_after_recheck']} not_found after recheck "
+                  f"(see {out.parent.relative_to(config.ROOT)}/recheck.csv); stocks with no extract file yet: {summ['no_extract_file']}")
+            if summ["skipped_no_profile"]:
+                print("skipped (no approved profile):", summ["skipped_no_profile"])
+        return
     if a.command == "profile-pack":
         from . import profile_pack
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")   # the "NONE → web search" label
@@ -133,6 +187,20 @@ def main(argv=None):
             print(f"{r['ticker']:<12}{r['input_plan']:<22}{r['est_tokens']:>10}  {r['missing'] or '-'}"
                   + ("" if r["agrees"] == "yes" else f"   [coverage.csv says {r['coverage_input_plan']}]"))
         print(f"{len(res)} packs, ~{sum(r['est_tokens'] for r in res)} tokens -> {outdir.relative_to(config.ROOT)}"); return
+    if a.command == "card-pack":
+        from . import packs
+        tk = [t for t in a.tickers.split(",") if t]
+        if not tk:
+            sys.exit("card-pack needs --tickers T1,T2")
+        ts, hard, sizes = packs.run(c, only=tk)
+        for t in ts:
+            print(f"{t:<12}{sizes[t]:>8} chars  ~{sizes[t] // 4} tokens  -> cycles/{c}/stocks/{t}/pack.md")
+        return
+    if a.command == "subsector-pack":
+        from . import subsector_pack
+        for p, g, dest, n in subsector_pack.run(c, [x for x in a.portfolio.split(",") if x], a.group or "all"):
+            print(f"{p}/{g:<22}{n:>8} chars  ~{n // 4} tokens  -> {dest.relative_to(config.ROOT)}")
+        return
     if a.command == "packs":
         from . import packs
         ts, hard, sizes = packs.run(c, extra=[t for t in a.tickers.split(",") if t])

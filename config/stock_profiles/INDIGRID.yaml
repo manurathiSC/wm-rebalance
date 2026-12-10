@@ -1,5 +1,7 @@
 ticker: INDIGRID
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 (quarter to 30-Sep-26); portfolio at 30-Sep-26", doc_date: unknown}
@@ -37,7 +39,7 @@ kpis:
   - {id: nav_per_unit, name_in_document: "NAV per Unit (Rs)", unit: "Rs per unit", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 138.5, period: "30-Sep-26", base: trust, source: "deck p.14"}}
   - {id: units_outstanding, name_in_document: "Outstanding Units (Cr)", unit: "crore units", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 95.26, period: "Q2 FY27", base: trust, source: "deck p.14"}}
   - {id: transmission_availability, name_in_document: "Weighted average transmission availability (revenue basis)", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 99.37, period: "Q2 FY27", base: transmission, source: "deck p.11"}}
-  - {id: solar_cuf, name_in_document: "CUF", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 22, period: "Q2 FY27", base: solar, source: "deck p.11 (see flags: p.6 gives 20.9)"}}
+  - {id: solar_cuf, name_in_document: "CUF", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 22, period: "Q2 FY27", base: solar, source: "deck p.11"}}
   - {id: bess_rte, name_in_document: "Round Trip Efficiency (RTE)", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 88.56, period: "Q2 FY27", base: BESS, source: "deck p.11"}}
   - {id: collections_transmission, name_in_document: "Collections (transmission)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 103, period: "Q2 FY27", base: transmission, source: "deck p.13"}}
 guidance:
@@ -46,12 +48,20 @@ guidance:
   - {item: "Acquisitions FY27", status: given, value: "add about Rs 2,000 cr of assets from the EnerGrid pipeline during FY27", source: "deck p.18; concall: transcript_Nov_2026.txt p.7"}
   - {item: "EnerGrid signed projects", status: given, value: "about Rs 12,000 cr of EnerGrid projects under agreements, to be acquired over 3-4 years, not in current NAV (mgmt)", source: "concall: transcript_Nov_2026.txt p.11; deck p.23"}
   - {item: "Leverage ceiling and capital raising", status: given, value: "leverage cap 70 per cent (deck vision page); mgmt goes to market for capital at 64-65 per cent net debt/AUM; no capital raise planned now", source: "deck p.3; concall: transcript_Nov_2026.txt p.8"}
-  - {item: "Shongtong and Luhri commissioning", status: given, value: "Shongtong COD Q4 FY29 (deck) / about three years (concall); Luhri COD Q3 FY30 (deck) / about 36-40 months (concall); see flags", source: "deck p.6; concall: transcript_Nov_2026.txt p.3"}
+  - {item: "Shongtong and Luhri commissioning", status: given, value: "Shongtong COD Q4 FY29; Luhri COD Q3 FY30", source: "deck p.6"}
   - {item: "GPTL Sohna substation ICT replacement", status: given, value: "full operations expected by May 2027; insurance claim filed; cost in latest valuation", source: "deck p.11; concall: transcript_Nov_2026.txt p.4"}
   - {item: "Availability target", status: given, value: "sustain 99.5 per cent or more across operating transmission", source: "deck p.18; concall: transcript_Nov_2026.txt p.11"}
   - {item: "Return threshold on BESS", status: given, value: "12-13 per cent IRR target on BESS (mgmt); recent projects above that", source: "concall: transcript_Nov_2026.txt p.10"}
   - {item: "Capex plan (augmentation and greenfield)", status: not_in_this_document, value: null, source: "deck p.18 (execution of augmentation and greenfield named, no amount); concall read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [distribution_yield_dpu, nav_per_unit]
+  cross_check: [ev_ebitda_ttm, remaining_concession_life]
+  not_used: ["pe_ltm (depreciation distorts; cash is distributed)", "pb on workbook equity (trust book value is not a valuation base; NAV is)"]
+  reason: "An InvIT pays out cash flow, so distribution per unit against the 10-year G-sec and the price against NAV per unit are the measures; EV/EBITDA and concession life support."
+  follows: "infra/transmission note section 4 (InvIT branch)"
+  needs_input: ["distribution_yield_dpu: not computed by code; DPU in the deck (p.14, p.15) but unit market price not in pack; screener dividend_yield only counts the dividend part", "nav_per_unit: NAV in profile (deck p.14) but not computed by code; unit price not in pack", "ev_ebitda_ttm: status not_found (no DB net debt for trusts); gross borrowings and cash are in the deck (p.16)", "remaining_concession_life: not in valuation_inputs", "10-year G-sec reference yield: not in profile"]
 valuation_inputs:
   - {fact: "Units outstanding 95.26 crore at Q2 FY27 (83.45 crore a year earlier), after a fundraise earlier this year (mgmt)", share_count: "95.26 cr (Q2 FY27); 83.45 cr (Q2 FY26)", source: "deck p.14; concall: transcript_Nov_2026.txt p.6"}
   - {fact: "NAV Rs 138.5 per unit at Q2 FY27 (independent valuation); Rs 148.4 at Q2 FY26", share_count: "NAV basis: valuation report (not in pack)", source: "deck p.14, p.4"}
@@ -77,10 +87,4 @@ break_signals:
   - {signal: "GPTL Sohna substation fire (8-Aug-26) impaired ICTs; GPTL availability 95.32 per cent; full operations by May 2027", source: "deck p.11, p.21; concall: transcript_Nov_2026.txt p.4-5"}
   - {signal: "Competition on BESS bids: mgmt has stopped bidding on aggressive utility-scale BESS; more competition in the sector (mgmt)", source: "concall: transcript_Nov_2026.txt p.9, p.14"}
 web_facts: []
-flags:
-  - {type: solar_cuf_mismatch, detail: "Deck p.6 gives Q2 FY27 solar CUF as 20.9 per cent. Deck p.11 table shows 20.9 per cent under Q2 FY26 and 22 per cent under Q2 FY27; the p.11 bullet and concall (transcript p.5) say 562.3 MU at 22 per cent CUF for Q2 FY27."}
-  - {type: distribution_two_figures, detail: "Gross distribution for Q2 FY27 is about Rs 396 cr (deck p.14, table) vs Rs 392 cr (deck p.15, waterfall). Concall p.6 repeats about Rs 396 cr and also Rs 392 cr. Rs 4.12 x 95.26 cr units = Rs 392.5 cr (d)."}
-  - {type: cod_timing_mismatch, detail: "Shongtong COD: 'expected in Q4 FY29' (deck p.6) vs 'about three years from now' (concall p.3), which is about Q3 FY30."}
-  - {type: cod_period_label, detail: "Luhri COD: 'Q3 FY30' (deck p.6) vs 'quarter three of 2030, so about 36 months, or 40 months from now' (concall p.3). Q3 of calendar 2030 would be Q3 FY31; the two periods are not the same."}
-  - {type: states_count, detail: "Deck p.4: '20 states & 2 UT'. Concall p.2: '22 states and two UTs'."}
-  - {type: commissioning_status, detail: "IPTL is shown as operational with COD Oct-26 (deck p.21) and as commissioned (deck p.6), but p.6 footnote says the completion certificate is awaited."}
+flags: []

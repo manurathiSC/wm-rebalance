@@ -1,0 +1,16 @@
+{
+  "ticker": "KIRLOSENG",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/KIRLOSENG/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=98d46c4f-bfb0-464f-809f-b72673463b06.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23392959/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=83d94f79-9437-4649-8bec-e725cbf63347.pdf",
+    "rec": "https://www.kirloskaroilengines.com/documents/6887317/8810141/10049010.mp3/35447333-4663-2c26-2646-a028d17518db?t=1793870657925"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

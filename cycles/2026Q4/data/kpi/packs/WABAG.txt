@@ -1,0 +1,1656 @@
+# KPI EXTRACTION FORM: WABAG
+ticker: WABAG
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/WABAG.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/WABAG/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-33 (33 page markers)
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/OverallSummary_WABAG_Q2FY27_6afbcca1513529a3b50617c5.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Pos_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Neg_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Plan_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | order_book_cr | Closing backlog (Rs cr) (EPC and O&M) | Rs cr | own | deck p.6; deck p.30; deck p.5 | H1 FY27 (30 Sep 2026 assumed; page has no date) | not stated
+K02 | order_intake_h1_cr | Order intake (Rs cr, excl framework) | Rs cr | own | deck p.6; deck p.29 | H1 FY27 | not stated
+K03 | revenue_h1_mn | Revenue from operations (Rs mn) | Rs mn | own | deck p.6; deck p.19 | H1 FY27 | consolidated
+K04 | ebitda_margin_h1 | EBITDA margin (%) | % | own | deck p.6; deck p.19 | H1 FY27 | consolidated
+K05 | ebitda_margin_q2 | EBITDA margin (%) | % | own | deck p.19 | Q2 FY27 | consolidated
+K06 | pat_margin_h1 | PAT margin (%) | % | own | deck p.19 | H1 FY27 | consolidated
+K07 | nwc_days | NWC days | days | own | deck p.6 | H1 FY27 | not stated
+K08 | roce | RoCE (%) | % | own | deck p.6 | H1 FY27 | not stated
+K09 | roe | RoE (%) | % | own | deck p.6 | H1 FY27 | not stated
+K10 | net_cash_excl_ham_mn | Net cash excl HAM (Rs mn) | Rs mn | own | deck p.6; deck p.18 | H1 FY27 | not stated
+K11 | international_share_h1 | Revenue by geography: International (%) | % | own | deck p.25 | H1 FY27 | segment total
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow_book | Order inflow and book | as printed | PPT | Q2 FY27 | infra/water: as for EPC
+S02 | ebitda_margin | Margin | as printed | quarterly_pnl | Q2 FY27 | infra/water: EBITDA margin | same as profile kpi ebitda_margin_q2? (fill from it if it is the same item)
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_revenue_cagr_3_5_years | Revenue CAGR (3-5 years) | given | deck p.17; concall: Plan_WABAG_Q2FY27 (reaffirmed); perimeter not stated | as stated by the company
+G02 | guidance_ebitda_margin_medium_term | EBITDA margin (medium term) | given | deck p.17; concall: Plan_WABAG_Q2FY27; perimeter not stated | as stated by the company
+G03 | guidance_roce_and_roe_medium_term | RoCE and RoE (medium term) | given | deck p.17; concall: Plan_WABAG_Q2FY27; perimeter not stated | as stated by the company
+G04 | guidance_o_m_share_of_revenue | O&M share of revenue | given | deck p.17; concall: Plan_WABAG_Q2FY27; perimeter: group | as stated by the company
+G05 | guidance_pre_tax_operating_cash_flow_current_fisc | Pre-tax operating cash flow, current fiscal year | given | concall: Plan_WABAG_Q2FY27; perimeter: consolidated (as stated in concall) | as stated by the company
+G06 | guidance_ep_share_of_new_orders | EP share of new orders | given | concall: Plan_WABAG_Q2FY27; perimeter: order intake | as stated by the company
+G07 | guidance_net_cash | Net cash | given | deck p.17; concall: Plan_WABAG_Q2FY27; perimeter not stated | as stated by the company
+G08 | guidance_al_haer_sewage_treatment_plant_middle_ea | Al Haer sewage treatment plant (Middle East) | given | concall: Plan_WABAG_Q2FY27; perimeter: single project | as stated by the company
+G09 | guidance_nepal_multilateral_projects | Nepal multilateral projects | given | concall: Plan_WABAG_Q2FY27; perimeter: Nepal projects | as stated by the company
+G10 | guidance_bangladesh_project | Bangladesh project | given | concall: Plan_WABAG_Q2FY27; perimeter: single project | as stated by the company
+G11 | guidance_indosol_india_projects | Indosol (India) projects | given | concall: Plan_WABAG_Q2FY27; perimeter: Indosol projects | as stated by the company
+G12 | guidance_wriddhi_2_0_next_five_year_strategy | Wriddhi 2.0 (next five-year strategy) | given | concall: Plan_WABAG_Q2FY27; perimeter: group | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: WABAG
+ticker: WABAG
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/WABAG/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/OverallSummary_WABAG_Q2FY27_6afbcca1513529a3b50617c5.txt | concall_summary | Q2FY27 | 2026-11-16
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Pos_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json | concall_summary | Q2FY27 | 2026-11-16
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Neg_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json | concall_summary | Q2FY27 | 2026-11-16
+- cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Plan_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json | concall_summary | Q2FY27 | 2026-11-16
+
+===== FILE: cycles/2026Q4/stocks/WABAG/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+                     
+     
+                                                                                                                                        
+ 
+  ________________________________________________________________________________________ 
+                                                                                                                                                               An ISO 9001 Company                       
+ 
+Sustainable solutions, for a better life 
+____________________________________________________________________________________________________________________ 
+ 
+ 
+ 
+ 
+VA TECH WABAG LIMITED 
+CIN: L45205TN1995PLC030231 
+“WABAG HOUSE”, 
+No.17, 200 Feet Thoraipakkam-Pallavaram Main Road,  
+Sunnambu Kolathur, Chennai 600 117, India. 
+Board   : +91- 44 - 6123 2323 
+Fax :     : +91- 44 - 6123 2324 
+Email    : wabag@wabag.in 
+Web      : www.wabag.com 
+ 
+November 05, 2026 
+ 
+National Stock Exchange of India Limited 
+           BSE Limited, 
+Exchange Plaza, Plot No. C/1, G Block,    
+           Floor 25, P J Towers,    
+Bandra Kurla Complex,    
+           Dalal Street,                   
+Bandra (E), Mumbai – 400 051 
+ 
+NSE Symbol: WABAG 
+           Mumbai – 400 001   
+  
+           BSE Scrip Code: 533269 
+ 
+Dear Sir/Madam, 
+ 
+Sub:  Presentation on the Unaudited Financial Results (both Standalone and Consolidated) of 
+the Company for the quarter and half year ended September 30, 2026 
+ 
+Ref.: Regulation 30 & 46 of the SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015 
+          
+Please find enclosed the presentation on the Unaudited Financial Results (both Standalone and 
+Consolidated) of the Company for the quarter and half year ended September 30, 2026. 
+ 
+The aforesaid presentation is also being uploaded on the website of the Company, 
+www.wabag.com. 
+ 
+Thanking You, 
+ 
+Yours faithfully, 
+ 
+ For VA TECH WABAG LIMITED 
+ 
+ 
+ 
+ Anup Kumar Samal 
+ Company Secretary & Compliance Officer 
+ Membership No. FCS 4832 
+ 
+Encl.: As above 
+ 
+ANUP KUMAR 
+SAMAL
+Digitally signed by ANUP KUMAR SAMAL 
+DN: c=IN, o=PERSONAL, 
+pseudonym=59cac15eefeb45778f26d80212ea49e1, 
+2.5.4.20=2f08e2a4abd03cf834087d0169b8295db945b73a74
+bab7f34c29fd5496859827, postalCode=600091, st=Tamil 
+Nadu, 
+serialNumber=26a2e917225a7e97909c27b92ba3e356c8947
+696ef734eb423b8137492e67dee, cn=ANUP KUMAR SAMAL 
+Date: 2026.11.05 20:41:05 +05'30'
+
+--- page 2 ---
+Results Update Presentation 
+Q2 & H1 FY 2027
+TECHNOLOGY-FIRST GLOBAL 
+WATER SOLUTIONS 
+PROVIDER
+VA TECH 
+WABAG LTD.
+
+--- page 3 ---
+SAFE HARBOR STATEMENT
+This presentation and the accompanying slides (the “Presentation”), which have been prepared by VA TECH WABAG LIMITED (the “Company”), 
+have been prepared solely for information purposes and do not constitute any offer, recommendation or invitation to purchase or subscribe for 
+any securities, and shall not form the basis or be relied on in connection with any contract or binding commitment whatsoever. No offering of 
+securities of the Company will be made except by means of a statutory offering document containing detailed information about the Company.
+This Presentation has been prepared by the Company based on information and data which the Company considers reliable, but the Company 
+makes no representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth, accuracy, completeness, 
+fairness and reasonableness of the contents of this Presentation. This Presentation may not be all inclusive and may not contain all of the 
+information that you may consider material. Any liability in respect of the contents of, or any omission from, this Presentation is expressly 
+excluded.
+This presentation contains certain forward-looking statements concerning the Company’s future business prospects and business profitability, 
+which are subject to a number of risks and uncertainties and the actual results could materially differ from those in such forward-looking 
+statements. The risks and uncertainties relating to these statements include, but are not limited to, risks and uncertainties regarding fluctuations 
+in earnings, our ability to manage growth, competition (both domestic and international), economic growth in India and abroad, ability to attract 
+and retain highly skilled professionals, time and cost over runs on contracts, our ability to manage our international operations, government 
+policies and actions, regulations, interest and other fiscal costs generally prevailing in the economy. The company does not undertake to make 
+any announcement in case any of these forward-looking statements become materially incorrect in future or update any forward-looking 
+statements made from time to time by or on behalf of the company.
+2
+
+--- page 4 ---
+I NDEX
+06
+THE WABAG 
+GROUP
+FINANCIAL 
+PERFORMANCE
+15
+ORDER BOOK 
+ANALYSIS
+23
+3
+
+--- page 5 ---
+MANAGEMENT COMMENT
+“Crossing Rs. 20,000 crores in order book for the first time ever is a defining milestone for WABAG, 
+achieved alongside robust top-line growth and strong profit momentum. In H1 this year, we secured 
+two landmark “Mega” orders, a “Mega” SWRO project that marks our entry into Kuwait, and a “Mega” 
+deal with RIL for one of the largest desalination plants in India at Jamnagar. Together with our entry 
+into the UAE through Ajman, expansion in Europe with Donauinsel Water Works, and key municipal 
+orders from BWSSB and DJB, these wins showcase the trust our clients place in us for their most 
+complex, technology-intensive projects, which will continue to be our focus area.
+Strong margins and better working capital management also helped us deliver our 15th back-to-back 
+quarter of positive net cash, which crossed Rs. 1,100 crores excluding HAM, another major milestone 
+for WABAG. With Order Book at more than four times of our annual revenue and a healthy bid 
+pipeline, we are well positioned for the years ahead. Rising water security needs and the push on 
+treated water reuse & desalination both for municipal and industrial sectors, are strong tailwinds for the 
+sector. We will stay selective, focusing on securing more “Large” and “Mega”, technology-led projects, 
+and deliver growth and margins in line with our strategic targets”
+Rajiv Mittal
+Chairman & Managing Director
+4
+
+--- page 6 ---
+PERFORMANCE HIGHLIGHTS 
+▪Strong Order Book of ~INR 202 Bn → Robust Revenue Visibility; Order 
+Intake of ~ INR 52 Bn in H1 FY27
+▪Secured multiple orders from RIL:
+• ‘Mega’ order for Desalination  and Remineralisation plants
+• Repeat ‘Medium’ order for ETP at DAGEGC, Jamnagar
+▪Debuted in Kuwait with the official signing and commencement of contract 
+for the 'Mega’ 60 MIGD (~ 272 MLD) SWRO order from MEWRE
+▪Announced ‘Large’ order for the expansion of the Donauinsel Water 
+Works in Vienna, Austria
+▪Net Cash positive for the 7th year running (15th consecutive quarter), 
+reflecting the quality of order book and cash management
+5
+2,161
+2,608
+EBITDA
+1,506
+1,947
+PAT
+29.3%
+15,685
+18,870
+REVENUE
+20.3%
+20.7%
+INR Mn
+H1 FY26     H1 FY27 
+1,205
+1,445
+EBITDA
+848
+1,046
+PAT
+19.9%
+20.0%
+23.3%
+INR Mn
+Q2 FY26     Q2 FY27 
+13.8%
+EBITDA MARGIN
+Driven by EP, International, 
+Industrial and O&M Projects  
+Driven by Efficient Cash 
+Management
+INR 11,442 Mn*
+NET CASH
+Driven by Operational
+Efficiency
+101
+NWC DAYS
+Driven by Asset Light Business 
+Model
+20.5%
+RoCE
+Creating long term Shareholder 
+Value
+16.3%
+RoE
+H1 FY2026-27 Performance Metrics 
+*Net Cash including HAM Projects - INR 10,361 Mn
+Driven by debt control & improved 
+operating margins
+10.3%
+PAT MARGIN
+5
+8,345
+10,002
+REVENUE
+
+--- page 7 ---
+THE
+GROUP
+WABAG
+6
+
+--- page 8 ---
+100 YEARS YOUNG & STRONG
+Foundation of WABAG 
+Wasserfilterbau in Wroclaw
+Completion of the 
+3-stage acquisition 
+of WABAG by 
+Deutsche Babcock
+1924
+1986
+1996
+Foundation of VA 
+TECH WABAG Ltd., 
+Chennai, India
+1999
+Acquisition of WABAG 
+from Deutsche Babcock 
+by VA TECH, Austria
+2005
+Buyout of WABAG 
+India: Management 
+buyout backed by 
+ICICI Venture
+2007
+Reunification: WABAG 
+India takes over WABAG 
+Austria Group from 
+Siemens Group
+2010
+VA TECH WABAG Ltd. 
+goes Public (NSE, BSE)
+2015
+Secured first 
+Integrated ETP project 
+in the SEA in Oil & Gas 
+sector from PETRONAS
+2016
+Secured order for 45 MLD 
+TTRO Plant at Koyambedu 
+under AMRUT Scheme
+2018
+Associated with PM’s 
+vision of Clean Ganga 
+– executed the first STP 
+under Namami Gange at 
+Varanasi
+2019
+Secured Landmark
+One-City-One-Operator 
+Project under State 
+Mission for Clean Ganga
+2023
+Secured largest 
+Desalination Project 
+of SE Asia – 400 MLD 
+Perur, Chennai
+2024
+WABAG celebrates its 
+Centenary, & Achieved 
+Highest Market 
+Capitalization
+2025
+Secured its largest 
+Desalination order in 
+Middle East – 300 MLD 
+SWA in Yanbu, KSA
+CENTURY 2.0
+Pioneering the Next 100 Years
+YEARS
+2026
+Kuwait foray with an order 
+for 60 MIGD (~272 MLD) 
+SWRO desalination plant
+7
+
+--- page 9 ---
+DELIVERING INNOVATIVE WATER SOLUTIONS
+*As per GWI Survey 2024
+25+ Countries Presence 
+Global R&D Centres in Europe & India 
+Asset Light Model 
+2,000+ Wabagites  across Locations 
+AA-/Stable  & A1+  Credit Rating 
+Promoting Manufactured Water, Circular 
+Economy and Resource Recovery 
+1,500+ Plants  executed since  1995 
+INR 202 Bn; Healthy Order Book 
+with Robust Payment Security
+125+ IPRs Developed in-house 
+Core Expertise 
+in Engineering & Procurement (EP) 
+Design – Procurement – Construction 
+– Installation – Commissioning – O&M
+Complete Lifecycle 
+Partnership
+Desalination, Waste Water Treatment, 
+Recycle & Reuse, Effluent Treatment, 
+Drinking Water, ZLD, UPW, Sludge 
+Treatment  & Energy Recovery
+Sustainable Solutions 
+EP – EPC – DBO – O&M – 
+BOOT – HAM
+Delivery Models
+Among the
+ WORLD’S TOP 3*
+LARGEST PRIVATE 
+WATER OPERATOR
+And
+Desalination Plant Suppliers
+Touched 96+ Mn
+lives globally 
+8
+
+--- page 10 ---
+OUR KEY CLIENTS
+Funding Agencies
+▪Municipal Water & Waste Water
+▪Oil & Gas
+▪Power plants
+▪Steel
+Municipal
+Industrial
+▪Food & Beverages
+▪Fertilizer
+▪Industrial parks
+Serving clients in….
+9
+
+--- page 11 ---
+Environment
+▪
+Achieve a 20% reduction of emissions under 
+direct control (scope 1 & scope 2) by 2035 
+through an increase share of renewable energy
+▪
+Increase water positivity by 50% by 2030
+Social
+▪
+To achieve Zero Lost Time Injury 
+Frequency Rate (LTIFR)
+▪
+Increase gender diversity among 
+employees through 12% female employee 
+mix by 2030
+Governance 
+▪
+Consistently enhance the governance 
+practices
+▪
+Independent Board consist of only 2 
+Executive Directors out of 6 Directors
+Our Path to Net Zero
+Reducing GHG emissions through our 
+sustainable solutions
+Water Positive
+Effective technology for 
+recycled water production 
+Resource Recovery
+Generating valuable 
+Resources from waste
+Circular Economy
+Contributing to Circular 
+Economy
+Waste to Energy
+Generating green energy 
+for 25 years 
+ALIGNMENT TO UN SDGs & ESG COMMITMENTS
+COMMITMENTS
+GOALS
+10
+
+--- page 12 ---
+LANDMARK PROJECTS
+191 MLD SWRO 
+(Desalination) Plant,
+Al Gubrah, Oman
+One of Oman’s largest 
+desalination plants
+110 MLD SWRO 
+(Desalination) Plant, 
+Nemmeli, Chennai, India
+India’s first municipal desalination 
+plant built on a DBO basis to supply 
+drinking water
+40 MLD Al Madina Al 
+Shamaliya STP,
+Bahrain
+Awarded Wastewater Project of the 
+Year at Global Water Awards, 2019
+54 MLD Effluent Treatment & 
+Recycling plant for Indian Oil 
+Corporation Limited,
+Paradip, Odisha
+India’s largest industrial water 
+recycling plant
+140 MLD Sewage 
+Treatment Plant,
+Dinapur, Varanasi, India
+First and largest STP to be 
+inaugurated under ‘Clean Ganga’ 
+mission
+32 MLD Drinking Water 
+Treatment Plant,
+Dambulla, Sri Lanka
+Integrated water supply scheme 
+with transmission, distribution and 
+water treatment
+102 MLD Industrial Effluent 
+Treatment Plant for 
+PETRONAS, Malaysia 
+Largest industrial Effluent Treatment 
+Plant in Southeast Asia 
+11
+Namami Gange HAM 
+Project with KMDA
+Kolkata, India
+HAM wastewater project  to reduce 
+untreated sewage discharge into the 
+Ganga River
+
+--- page 13 ---
+40 MLD Madinaty 
+Wastewater Treatment 
+Plant,
+Cairo, Egypt
+Water reclamation plant for new 
+satellite city near Cairo
+130 MLD Drinking 
+Water Treatment Plant, 
+Tanzania
+First water project in Africa to 
+be commissioned under EXIM 
+India funding 
+Total City Water 
+Management
+Istanbul, Turkey
+Managed 124 units catering to 16 
+Mn population in Asian & 
+European districts of Istanbul
+Koyambedu, Kodungaiyur 
+and GNN TTRO Projects
+Chennai and Ghaziabad, India
+Prominent energy-efficient water 
+reuse projects across locations in 
+India to ensure water security
+LANDMARK PROJECTS
+12
+14 Sarneraatal WWTP, 
+Alpnach, Switzerland
+First plant in Switzerland to be 
+commissioned with NEREDA® 
+technology 
+120 MLD Jubail WWTP
+Saudi Arabia
+Enhancement of hydraulic and 
+biological treatment capacity for 
+advanced sludge handling for 
+irrigation and landscaping
+272 MLD SWRO Project
+Kuwait
+Partnership with HEISCO for 
+advanced desalination plant to 
+produce high-quality potable water
+300 MLD Jeddah Airport 2 
+WWTP
+Saudi Arabia 
+Built using state-of-the-art 
+NEREDA® technology, deployed for 
+the first time in the region
+
+--- page 14 ---
+ROBUST GOVERNANCE STRUCTURE
+SHAREHOLDERS
+BOARD
+Committees
+EMPLOYEES & 
+STAKEHOLDERS
+MANAGEMENT
+• Long-term shareholder 
+value creation
+• Strong engagement through 
+transparent communication
+• Balanced, Independent and 
+Diversified Board 
+• Experienced and vibrant Board 
+of Directors with requisite skills 
+and expertise
+• All seven committees are chaired by Independent Directors
+• Committees entrusted with effective governance, risk 
+monitoring, strategy planning & ethical practices
+• Promoting Healthy and Safe Work 
+Practices
+• Empowering employees; Shared 
+ownership through ESOPs
+• Professional Management with average 
+30 years of relevant experience
+• Promoter among top 20 Transformative 
+Leaders, top 3 Global Water Leaders 
+and Global Asian of the year 2021-22
+13
+
+--- page 15 ---
+Biogas to CBG
+Digitalization
+FOR THE 
+FUTURE
+•
+Koyambedu TTRO Plant is powered with operational 
+intelligence platform (AI)
+•
+Piloting a AI/ML based NRW reduction solution in
+GNN TTRO 
+•
+Piloted a AI based Operations & Decision Support 
+System in AMAS Plant in Bahrain
+•
+Exploring opportunities and technologies to digitalize
+our other plants and networks in India and Middle East
+FOR THE FUTURE
+•
+Strategic tie up with ‘Peak Sustainability Ventures’ to 
+establish 100 CBG plants
+•
+Collaborated with one of the leading technology provider 
+for Bio-CNG Projects
+•
+Actively engaging with clients and participating in tenders
+•
+Bio-Gas Upgradation order for CBG production on BOT 
+Model from one of the 
+esteemed clients in India; mobilization activities have 
+commenced
+Blue Seed
+PV Solar, Semi-Conductor, 
+Data Centers & Green H2
+•
+Initiative to foster innovation & support emerging 
+start-ups in Water Sector
+•
+First BLUE SEED investment committed to 
+Bengaluru-based Nimble Vision, an indigenous IoT 
+water-infrastructure solutions provider
+•
+Shortlisted and exploring pilot investment 
+opportunities in few other start-ups
+•
+Well positioned as a complete water solution provider 
+from Raw Water Treatment – UPW – ETP/ZLD with 
+long term O&M
+•
+Actively pursuing opportunities with leading Solar and 
+Green H2 players in India 
+•
+Secured mega desalination order from PV Solar 
+Sector & a break-through order to deliver UPW, ETP & 
+ZLD solutions for a Solar Cell Manufacturing Facility
+14
+
+--- page 16 ---
+PERFORMANCE
+FINANCIAL
+15
+
+--- page 17 ---
+MEDIUM TERM OUTLOOK
+Commentary
+Performance H1 FY’27
+Outlook (3-5 Years)
+Order Book 3x of Revenue
+>4x of revenue; 
+Strong growth visibility
+~ INR 202 Bn
+Revenues 
+15 - 20% CAGR
+Growth on track; Driven by    
+  efficient execution & new projects
+Up 20.3% (YoY)
+EBITDA Margin 
+13 - 15%
+Consistent Performance
+on profitability
+13.8% 
+RoCE >20% 
+Asset Light
+Asset Light
+Business Model
+20.5%
+O&M at 20% 
+of Total Revenues
+O&M focus on track 
+towards outlook
+18%
+RoE >15%
+Creating long term value for 
+shareholders
+16.3%
+Net Cash Positive
+Net Cash Positive; 
+15th consecutive quarter
+INR 11,442 Mn (excl. HAM)
+16
+
+--- page 18 ---
+CASH & DEBT POSITION
+Cash Balance excl. 
+HAM
+HAM – Net 
+Borrowing/(Cash)
+Borrowing excl. 
+HAM
+Net Cash Balance
+excl. HAM
+Net Cash Positive 
+INR 11,442 Mn
+17
+Q2 
+FY’25
+Q4 
+FY’25
+Q4 
+FY’26
+Q2 
+FY’27
+Q2 
+FY’26
+Q4 
+FY’24
+5,149 
+1,707 
+6,433 
+3,058 
+9,461 
+2,405 
+7,952 
+1,198 
+10,591
+1,091
+12,104
+661
+1,085 
+1,156 
+1,166 
+1,140 
+1,163
+1,081
+3,442 
+3,375 
+7,056 
+6,753 
+9,500 
+11,442 
+
+--- page 19 ---
+CONSOLIDATED PROFIT & LOSS STATEMENT
+18
+Particulars (Rs. Mn)
+H1 FY27
+H1 FY26
+YoY%
+Q2 FY27
+Q2 FY26
+YoY%
+Revenue from Operations
+18,870 
+15,685
+20.3%
+10,002 
+8,345
+19.9%
+Cost of Sales
+13,929
+11,694
+7,171 
+6,464
+Total Cost of Operations (TCO)
+2,903
+2,006
+1,588 
+988
+Forex Loss/(Gain)
+(570)
+(176)
+(202)
+(312)
+EBITDA
+2,608
+2,161
+20.7%
+1,446 
+1,205
+20.0%
+EBITDA Margin (%)
+13.8%
+13.8%
+14.5%
+14.4%
+Net Interest (Income)/Cost
+(153)
+(84)
+(48)
+(36)
+Dividend Income
+-
+-
+-   
+-
+Bank Charges
+242
+251
+117 
+128
+Gain on Sale of Subsidiary & FA
+(1)
+-
+-   
+-
+Depreciation & Amortization
+33
+31
+17 
+17
+Tax
+596
+469
+315 
+260
+Share of Profits / MI (Net)
+(54)
+(12)
+1
+(12)
+Profit After Tax
+1,947
+1,506
+29.3%
+1,046
+848
+23.3%
+Profit Margin (%)
+10.3%
+9.6%
+10.5%
+10.2%
+
+--- page 20 ---
+STANDALONE PROFIT & LOSS STATEMENT
+19
+Particulars (Rs. Mn)
+H1 FY27
+H1 FY26
+YoY%
+Q2 FY27
+Q2 FY26
+YoY%
+Revenue from Operations
+15,871
+13,302
+19.3%
+8,478
+6,900
+22.9%
+Cost of Sales
+11,786
+9,909
+6,145
+5,334
+Total Cost of Operations (TCO)
+2,303
+1,736
+1,312
+875
+Forex Loss/(Gain)
+(487)
+(233)
+(197)
+(336)
+EBITDA
+2,269
+1,890
+20.0%
+1,218
+1,027
+18.6%
+EBITDA Margin (%)
+14.3%
+14.2%
+14.4%
+14.9%
+Net Interest (Income)/Cost
+(234)
+(127)
+(101)
+(58)
+Bank Charges
+207
+224
+107
+120
+Gain on Sale of Subsidiary & FA
+(1)
+-
+(1)
+-
+Depreciation & Amortization
+23
+19
+12
+10
+Tax
+586
+461
+306
+253
+Profit After Tax
+1,687
+1,312
+28.6%
+894
+703
+27.2%
+Profit Margin (%)
+10.6%
+9.9%
+10.5%
+10.2%
+
+--- page 21 ---
+BALANCE SHEET
+Particulars (Rs. Mn)
+Consolidated
+Standalone
+H1 FY27
+FY26
+H1 FY27
+FY26
+Total Equity (Net Worth)
+27,553
+25,737
+22,582
+21,082
+Non-Current Payables
+1,726
+1,892
+1,726
+1,892
+Trade Payables
+11,863
+12,622
+10,849
+12,004
+Borrowings
+1,821
+2,255
+491
+920
+Other Non-Current Liabilities
+2,715
+2,242
+2,608
+2,138
+Other Current Liabilities
+16,519
+16,476
+12,445
+12,131
+Total Equity & Liabilities
+62,197
+61,224
+50,701
+50,167
+Fixed Assets
+670
+661
+621
+616
+Non-Current Receivables
+5,940
+6,481
+5,926
+6,468
+Trade Receivables
+25,807
+25,236
+22,743
+22,921
+Cash & Bank Balances
+12,172
+10,592
+10,321
+9,033
+Other Non-Current Assets
+3,266
+3,196
+2,354
+2,330
+Other Current Assets
+14,342
+15,058
+8,736
+8,800
+Total Assets
+62,197
+61,224
+50,701
+50,167
+20
+
+--- page 22 ---
+CASHFLOW STATEMENT
+Particulars (Rs. Mn)
+Consolidated
+Standalone
+H1 FY27
+FY26
+H1 FY27
+FY26
+Net cash generated from / (used in) operations
+2,246
+2,067
+1,912
+2,033
+Net cash generated from / (used) in investing 
+activities
+(640)
+(204)
+(596)
+87
+Net cash generated from financing activities
+(750)
+(1,849)
+(670)
+(1,787)
+Cash and cash equivalents at the end
+8,755
+7,851
+7,122
+6,490
+21
+
+--- page 23 ---
+CAPITAL MARKET INFORMATION
+Stock Information (As on 30th Sept 2026)
+Oct-25
+Nov-25
+Dec-25
+Jan-26
+Feb-26
+Mar-26
+Apr-26
+May-26
+Jun-26
+Jul-26
+Aug-26
+Sep-26
+VA Tech Wabag Ltd.
+NIFTY 50
+Stock Performance (1st October 2025 to 30th September 2026)
+22,620
+24,836
+2,061
+1,432
+Face Value (INR)
+2
+Closing Market Price (INR)
+2,061
+52 week H/L (INR) as on 30th Sept 2026
+2,319 / 1,033
+Equity Shares Outstanding  (No.)
+6,23,54,776
+Market Capitalisation (INR Crores / USD Mn) 
+₹ 12,854 / $ 1,339
+Shareholding Pattern (As on 30th Sept 2026)
+Promoters, 
+19.03%
+Institutions (Domestic), 
+5.87%
+Institutions (Foreign), 
+18.75%
+Strategic Investor, 
+8.00%
+Non 
+Institutionals, 
+48.35%
+(Source : NSE Website)
+22
+WABAG: +44%
+NIFTY50: -9%
+
+--- page 24 ---
+BOOK ANALYSIS
+ORDER
+
+--- page 25 ---
+REVENUE BREAKUP – H1 FY’27
+3.3 
+2.9 
+H1 FY27
+H1 FY26
+O&M (INR Bn)
+15.4 
+12.6 
+H1 FY27
+H1 FY26
+EPC (INR Bn)
+Municipal
+Industrial
+Total
+EPC
+11,988
+3,393
+15,381
+O&M
+2,734
+567
+3,301
+Grand Total
+14,722
+3,960
+18,682
+Total
+India
+8,612
+International
+10,070
+Grand Total
+18,682
+By Business Offering & Customer Segment
+By Geography
+INR Mn
+82%
+18%
+EPC
+O&M
+79%
+21%
+ Municipal
+ Industrial
+46%
+54%
+India
+International
+24
+
+--- page 26 ---
+EPC BUSINESS ANALYSIS – H1 FY’27
+9,563 
+2,424 
+11,987 
+3,007 
+386 
+3,393 
+H1 FY26
+H1 FY27
+Municipal
+Industrial
+25%
+24%
+76%
+22%
+78%
+13%
+13%
+87%
+21%
+79%
+34%
+148%
+INR Mn
+Order Backlog Growth (YoY) 49%
+Revenue Growth (YoY) 22% 
+5,974 
+142 
+6,116 
+6,596 
+2,669 
+9,265 
+H1 FY26
+H1 FY27
+India
+International
+52%
+48%
+60%
+40%
+2%
+40%
+70%
+30%
+58%
+42%
+105%
+24%
+25
+80,537 
+27,751 
+1,08,288 
+11,564 
+17,121 
+28,685 
+H1 FY26
+H1 FY27
+Municipal
+Industrial
+27,809 
+29,315 
+57,123 
+64,293 
+15,557 
+79,850 
+H1 FY26
+H1 FY27
+India
+International
+
+--- page 27 ---
+O&M BUSINESS ANALYSIS – H1 FY’27
+INR Mn
+2,235 
+261 
+2,496 
+684 
+121 
+805 
+H1 FY26
+H1 FY27
+India
+International
+23%
+77%
+24%
+76%
+12%
+18%
+14%
+86%
+15%
+85%
+15%
+28%
+2,390 
+344 
+2,734 
+529 
+38 
+567 
+H1 FY26
+H1 FY27
+Municipal
+Industrial
+14%
+18%
+82%
+17%
+83%
+7%
+19%
+81%
+15%
+85%
+23%
+8%
+26
+48,031 
+7,419 
+55,450 
+7,511 
+2,137 
+9,648 
+H1 FY26
+H1 FY27
+India
+International
+44,715 
+10,474 
+55,189 
+10,826 
+918 
+9,908 
+H1 FY26
+H1 FY27
+Municipal
+Industrial
+Revenue Growth (YoY) 13% 
+Order Backlog Growth (YoY) 17%
+
+--- page 28 ---
+ORDER BOOK ANALYSIS – H1 FY’27
+75,840 
+36,734 
+1,12,573 
+71,804 
+17,695 
+89,498 
+H1 FY26
+H1 FY27
+India
+International
+1,25,253 
+38,225 
+1,63,478 
+22,390 
+16,203 
+38,593 
+H1 FY26
+H1 FY27
+Municipal
+Industrial
+92,101 
+44,872 
+1,36,974 
+55,542 
+9,556 
+65,098 
+H1 FY26
+H1 FY27
+EPC
+O&M
+11,953 
+2,768 
+14,721 
+3,536 
+424 
+3,960 
+H1 FY26
+H1 FY27
+Municipal
+Industrial
+12,570 
+2,810 
+15,381 
+2,919 
+382
+3,301 
+H1 FY26
+H1 FY27
+EPC
+O&M
+22%
+19%
+81%
+23%
+82%
+13%
+21%
+79%
+54%
+46%
+18%
+77%
+12%
+23%
+47%
+53%
+49%
+38%
+62%
+15%
+68%
+17%
+19%
+81%
+44%
+56%
+48%
+25%
+32%
+85%
+72%
+31%
+49%
+51%
+INR Mn
+27
+8,209 
+403 
+8,612 
+7,280 
+2,790 
+10,070 
+H1 FY26
+H1 FY27
+India
+International
+Order Backlog Growth (YoY) 37% 
+Revenue Growth (YoY) 21%
+38%
+5%
+
+--- page 29 ---
+ORDER INTAKE BREAKUP – H1 FY’27
+By Business Offering & Customer Segment
+By Geography
+Key Orders
+Nature
+Classification
+272 MLD SWRO at Doha, Kuwait
+DBO
+Mega
+201 MLD SWRO & 72 MLD Remineralization 
+plants at Jamnagar, India
+EP
+Mega
+86 MLD WTP at Vienna, Austria 
+EPC
+Large
+60 MLD STP at Ajman, UAE
+DB
+Large
+100 MLD STP & 25 MLD TTP, Byramangala, 
+60 MLD STP at Bellandur, Bengaluru, India
+DBO
+Large
+Municipal
+Industrial
+Total
+EPC
+29,873
+17,309
+47,182
+O&M
+4,726
+0
+4,726
+Grand Total
+34,599
+17,309
+51,908
+Total
+India
+25,195
+International
+26,713
+Grand Total
+51,908
+91%
+9%
+EPC
+O&M
+67%
+33%
+ Municipal
+ Industrial
+49%
+51%
+India
+International
+INR Mn
+28
+Excludes Framework
+
+--- page 30 ---
+CLOSING BACKLOG – H1 FY’27
+103 
+137 
+63 
+65 
+Opening
+FY'27
+H1 FY27
+EPC
+O&M
+Municipal
+Industrial
+Total
+EPC
+1,08,288
+28,685
+1,36,973
+O&M
+55,190
+9,908
+65,098
+Grand Total
+1,63,478
+38,593
+2,02,071
+Total
+India
+112,573
+International
+89,498
+Grand Total
+202,071
+By Business Offering & Customer Segment
+By Geography
+(INR Bn)
+68%
+32%
+EPC
+O&M
+81%
+19%
+ Municipal
+ Industrial
+56%
+44%
+India
+International
+INR Mn
+29
+Excludes Framework
+
+--- page 31 ---
+KEY PROJECTS IN ORDER BACKLOG
+1,66,235
+51,908
+18,682
+2,02,071
+Opening
+Backlog FY27
+Order Intake
+H1 FY27
+Revenue
+H1 FY27
+Closing
+Backlog
+ H1 FY27
+#
+Client and Location
+Capacity
+Nature
+Classification*
+1
+Saudi Water Authority, Yanbu     
+Al-Bahr, KSA
+300 MLD 
+Desalination
+Mega
+2
+MEWRE, Doha, Kuwait
+272 MLD
+Desalination
+Mega
+3
+RIL, Jamnagar, India
+201 MLD
+Desalination
+Mega
+4
+CMWSSB, Perur, India
+400 MLD
+Desalination
+Mega
+5
+CMWSSB, Chennai, India
+Ring Main 
+System
+Water Grid
+Mega
+6
+CMWSSB, Kodungaiyur, 
+Chennai, India
+45 MLD
+RFOMT
+Mega
+7
+Indosol, Andhra Pradesh, India
+100 MLD
+Desalination
+Major
+8
+Lusaka 
+Water 
+Supply 
+and 
+Sanitation Company, Zambia
+54+19 MLD
+WWTP
+Major
+9
+UPJN, Agra & Ghaziabad, India
+O&M
+OCOO 
+(O&M)
+Mega
+10
+BPCL, Madhya Pradesh, India
+Water Block
+Package
+RWTP/
+RODM/ZLD
+Large
+22%
+INR Mn
+*Based on Order Value
+30
+
+--- page 32 ---
+Global Water Awards 2026
+Recognised as the winner of “Wastewater 
+Project of the Year” for the Digha & 
+Kankarbagh Integrated Wastewater Project 
+in Patna.
+WABAG Wins Dual CSR & ESG 
+Honours
+Recognised with the Bharat ESG & 
+Sustainability Awards 2026 and the CSR 
+TIMES Awards 2026 (Silver) at the 13th 
+National CSR & ESG Summit 2026.
+Most Preferred Workplace 2026–27
+Recognised as a Most Preferred Workplace 
+by Team Marksmen for the fourth 
+consecutive year.
+Awards & Recognition
+Net Zero Energy - Certification
+Awarded IGBC Net Zero Energy – Platinum 
+Certification, the only commercial building in 
+Tamil Nadu and among the Top 50 in India.
+IWA Project Innovation Awards ’26 
+WABAG’s 150 MLD Digha & Kankarbagh 
+Wastewater Project, Patna, won Silver at the 
+IWA Project Innovation Awards 2026 for 
+Exceptional Project Execution & Delivery.
+Mahatma Lifetime Achievement Award 
+Mr. Rajiv Mittal, Chairman & Managing 
+Director, WABAG, was honoured with the 
+Mahatma Award 2026 for Lifetime 
+Achievement in Social Responsibility & 
+Social Impact.
+
+--- page 33 ---
+THANK
+Company
+IR Advisors
+VA Tech Wabag Ltd.
+CIN - L45205TN1995PLC030231
+Mr. Skandaprasad Seetharaman
+Group Chief Financial Officer
+investors@wabag.in   |    www.wabag.com
+Adfactors PR Pvt. Ltd.
+CIN -  U74140MH1997PTC110210
+Ms. Savli Mangle 
+Vice President
+savli.mangle@adfactorspr.com  |  www.adfactorspr.com
+YOU
+32
+
+===== FILE: cycles/2026Q4/stocks/WABAG/concall/Q2FY27/OverallSummary_WABAG_Q2FY27_6afbcca1513529a3b50617c5.txt (concall_summary) =====
+Management said the company delivered its strongest period yet, with record bookings, higher profitability and a balance sheet that remained net cash positive. H1 order intake topped INR 5,200 crore and the order book ended at INR 20,207 crore, more than four times annual revenue, giving strong visibility as execution stayed on track across India and overseas. Q2 revenue crossed INR 1,000 crore and Q2 PAT crossed INR 100 crore, while operating cash flow exceeded PAT and net cash rose above INR 1,000 crore for the 15th straight quarter. Management highlighted that margins and returns improved structurally, with EBITDA margin at 13.8%, ROE at 16.3% and ROCE at 20.5%, supported by project mix and execution quality rather than one-offs. The international footprint expanded with first-time entry into Kuwait and a presence in the UAE, alongside desalination wins that deepened relationships with large industrial customers. Management also noted a strong bid pipeline and said near-term execution remains intact, while equipment delivery risks in the Middle East and logistics disruptions could stay a watchpoint over the next three to six months.
+
+===== FILE: cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Pos_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json (concall_summary) =====
+- Record Order Book, Strong Order Intake and Liquidity: The company delivered record backlog and balance-sheet strength, with the order book crossing INR 20,000 crore and net cash exceeding INR 1,000 crore, reflecting disciplined execution and financial resilience. H1 order intake was above INR 5,000 crore, and the backlog was described as more than four times annual revenue, providing strong visibility into future execution and cash generation. Management said this combination of scale, liquidity, and a quality order book positions the business well for the next phase of growth.
+- International Expansion and Geographic Diversification: The company expanded its footprint across the Middle East, India, and Europe, broadening its addressable market and reducing reliance on any single geography. It made its maiden entry into Kuwait, established a presence in the UAE through Ajman, and won a large project in Vienna, while also strengthening its domestic municipal pipeline in cities such as Bangalore and Delhi. Management highlighted this broader mix as evidence of improving geographic diversification and a more balanced project portfolio.
+- Large Technology-Led Project Wins in Core Water Segments: The business secured several major desalination, wastewater, and O&M contracts that validate its technical capabilities and strengthen customer relationships. Key wins included the Kuwait seawater reverse osmosis project with a five-year O&M phase, the Jamnagar desalination project for Reliance with expandable capacity and a remineralization plant, and repeat business from major industrial customers as well as an O&M contract with a large conglomerate. These wins reinforce the company’s positioning in desalination, wastewater treatment, and resource recovery.
+- Strong Execution Progress Across the Project Pipeline: Execution remained on track across a broad portfolio in India, the Middle East, Africa, and Nepal, with multiple projects reaching advanced milestones. Examples included substantial construction progress at Chennai, steady engineering and civil works at Bangalore and Delhi, advanced engineering and procurement at Yanbu, pre-commissioning at Ras Tanura, and continued progress at Al Haer, Lusaka, and Nepal projects. This progress supports near-term commissioning visibility and demonstrates operational discipline across geographies.
+- Improving Profitability, Cash Generation and Capital Efficiency: The company reported strong financial momentum, with revenue, EBITDA, and PAT all growing at healthy double-digit rates and profit growth outpacing sales growth. Operating cash flow remained above PAT, net working capital improved, and return metrics strengthened, with ROE rising to 16.3% and ROCE to 20.5%. Management emphasized that these gains reflect an asset-light model, efficient execution, and a structurally stronger profitability profile.
+- Recurring O&M and High-Quality Revenue Mix: The revenue mix continued to support long-term quality, with international markets contributing a majority of H1 revenue and O&M remaining an important recurring stream. Management described O&M as a high-margin, asset-light business and highlighted a historic high O&M backlog of INR 6,500 crore, supporting the goal of increasing the O&M share over time. This mix improves visibility, stabilizes earnings, and supports margin expansion.
+- Visible Growth Pipeline and Favorable Demand Outlook: The company sees a strong pipeline across municipal, industrial, and high-tech water opportunities, supported by broad inquiry momentum in India, the Middle East, and Europe. Management cited active bids in Tamil Nadu, Gujarat, Maharashtra, Andhra Pradesh, and other regions, alongside opportunities in refineries, petrochemicals, and large international projects. Longer term, demand drivers such as water scarcity, urbanization, industrial water needs, and wastewater reuse continue to support a constructive outlook.
+- Emerging Optionality in Sunrise Sectors and Technology Differentiation: The company is building exposure to smaller but potentially repeatable opportunities in semiconductors, data centers, PV solar, and hydrogen, where its technology capabilities may create differentiated wins. Management noted that these markets can generate modular projects and follow-on orders over one to three years, and that the company is leveraging its patent portfolio and a dedicated team to pursue them. This creates an additional growth avenue beyond traditional large EPC contracts.
+- Disciplined Risk Management and Contract Quality: The business is supported by a conservative approach to contracting, with emphasis on sovereign-backed, multilateral-funded, and cash-accretive projects that include strong payment security. Management said commodity exposure is mitigated through escalation clauses and hedging, while geographic and currency diversification help reduce concentration risk. This disciplined framework has supported resilience through past geopolitical and macro disruptions and underpins confidence in future execution.
+- Strategic Renewal and Strong Medium-Term Positioning: Management said the company has exceeded most targets under its current strategic plan and has already started work on the next phase, indicating momentum in strategic delivery. Wriddhi 2.0 is in development as the next five-year roadmap, with a focus on growth priorities, organizational alignment, and capability building. The company also reaffirmed medium-term targets for revenue growth, margins, returns, O&M mix, and sustained positive net cash, reflecting confidence in the operating model and future growth trajectory.
+
+===== FILE: cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Neg_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json (concall_summary) =====
+- Middle East logistics and supply-chain disruption: The company is facing ongoing logistics headwinds in the Middle East from regional disruption and commodity price volatility, which have caused shipment delays and complicated supply-chain management. While execution timelines and margins have not yet been materially affected and most project work has shifted to site, the issue remains a near-term operational risk because equipment still needs to be delivered reliably. Management indicated that if conditions do not improve over the next three to six months, it may have to use longer delivery routes or air freight for critical components, which would likely increase costs and add execution complexity.
+- Slower Middle East order conversion and tender activity: New project awards in the Middle East are expected to convert more slowly as governments delay investment decisions and finalization of their broader strategy. This is creating a timing drag on order intake even though funding continues for projects already underway and some existing opportunities are still moving forward. In parallel, the water market is seeing fewer new tenders as authorities shift toward PPP structures, which could further constrain near-term bidding opportunities and make the market less immediately active despite the company’s continued engagement.
+
+===== FILE: cycles/2026Q4/stocks/WABAG/concall/Q2FY27/Plan_WABAG_Q2FY27_6afbcca1513529a3b50617c5.json (concall_summary) =====
+planned_actions:
+  - Management will remain selective in bidding, prioritizing technology differentiation, margin protection, payment security, and lower execution risk.
+  - In the Middle East, the Al Haer sewage treatment plant is targeted for commissioning in Q4 FY2027, while shipment delays on current projects may require contingency delivery strategies such as longer routing or air freight for critical components if conditions do not improve over the next three to six months.
+  - For the Yanbu desalination plant, basic engineering is substantially complete and long-lead equipment procurement has been initiated ahead of formal project commencement.
+  - In Nepal, procurement on the multilateral fund projects is nearly complete, civil concreting is about 70% done, and liquid stream commissioning is expected by the end of the financial year.
+  - Management has started working on Wriddhi 2.0, the next five-year strategy, which will focus on growth priorities, organizational alignment, and capability building, and is scheduled to be unveiled at the annual investor meet in May 2027.
+  - Management intends to convert the all-time-high order book of INR 20,207 crore, supported by H1 order intake of over INR 5,200 crore, into profitable revenue and healthy cash generation while pursuing medium-term targets of 15%–20% revenue CAGR, 13%–15% EBITDA margin, ROCE above 20%, and ROE above 15%.
+  - The company aims to expand O&M further as a higher-margin, asset-light, recurring revenue stream and has set a medium-term objective for O&M to reach 20% of revenue while maintaining a sustained positive net cash position.
+  - Middle East order conversion may slow as governments finalize investment strategies, but some preferred-bidder projects in Saudi Arabia are expected to progress in the next quarter, and management expects further progress over the next one to two quarters.
+  - Management expects the next 12 to 18 months to be a strong period for order intake, with a goal of converting large inquiries into preferred-bidder status and materially expanding the order pipeline within one to two quarters.
+  - The company continues to target a mix of 20% to 30% of orders from EP projects, using international and industrial opportunities to preserve that balance versus EPC-heavy work.
+  - WABAG is monitoring the shift toward PPP projects in the Middle East and remains engaged with developers, including ACWA, BESIX, and sovereign-backed investors, while participating as an EPC player.
+  - For the Indosol Solar project, management expects the remaining 100 acres to be secured within roughly a quarter, after which the mega project can be kicked off, while the smaller 1 GW project is almost ready for commissioning and is expected to be completed before the larger multi-gigawatt project begins.
+  - Management reaffirmed its strategy of taking cash-accretive projects with full payment security and managing commodity risk through escalation clauses and hedging, and expects a delay of around six months on the Bangladesh project without margin impact while payments continue to be received on time.
+  - The company is targeting semiconductor, PV solar, and data center opportunities with reuse water, cooling water, and ultra-pure water solutions, expecting these projects to be modular and smaller in initial ticket size, with first wins potentially leading to repeat orders over one to three years.
+  - WABAG is building a dedicated team and vertical for sunrise sectors such as data centers, PV solar, semiconductors, and hydrogen, with an execution cycle of about 12 to 15 months for smaller-ticket projects.
+  - Management is pursuing AI-based knowledge management platforms and engaging new agencies to improve both the capture and retrieval of company knowledge over the next few years.
+  - Management expressed confidence that consolidated pre-tax operating cash flow could reach at least INR 500 crore to INR 600 crore for the current fiscal year.

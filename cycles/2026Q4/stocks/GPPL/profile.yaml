@@ -1,0 +1,71 @@
+ticker: GPPL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/GPPL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 (Jul-Sep 2026) and H1 FY27 (Apr-Sep 2026)", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/GPPL/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 and H1 FY27; call held 5-Nov-2026", doc_date: 2026-11-05}
+business_type: volume_asset_owner
+template_fit: fits
+template_fit_reason: "Container, dry bulk, liquid and RoRo revenue is volume x tariff at a port. The terms that sit outside the template are the Gujarat Maritime Board concession and comfort letter, and a volume-linked royalty of 3-4% of revenue."
+template_fit_source: "concall: transcript_Nov_2026.txt p.2, p.11, p.1; deck p.5"
+segments:
+  - {name: "Container terminal (ICD and other-than-ICD)", what_it_does: "Container handling in TEUs; includes transhipment cargo that rose with the Middle East conflict (management expects it to be structural for 9-12 months); realisation Rs 9,500-10,000 per TEU", share: "not_in_document", base: "n/a", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.2, p.5"}
+  - {name: "Dry bulk (minerals and others, fertiliser)", what_it_does: "Bulk volume in MT; fertiliser imports follow government tenders; realisation Rs 700-750 per MT", share: "not_in_document", base: "n/a", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.2, p.8"}
+  - {name: "Liquid (LPG, ammonia, POL products)", what_it_does: "Liquid cargo in MT, down on lower LPG imports from the Middle East conflict; new liquid jetty due end-Mar or early Apr 2027; ammonia tankers and cryogenic LPG to follow; realisation Rs 650-700 per MT", share: "not_in_document", base: "n/a", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.2, p.5, p.7, p.12"}
+  - {name: "RoRo (car exports)", what_it_does: "Car units handled; growth from OEM exports and rising EV exports (higher FoB value per car); staging area capex USD 2-4m; NYK PDI facility due in about 12 months, built and funded by NYK, port capacity to about 500,000 cars when done", share: "not_in_document", base: "n/a", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.7, p.16, p.17"}
+  - {name: "Pipavav Rail Corporation (rail side; ownership and stake not stated in pack)", what_it_does: "Rail connection serving the port; management says rail capacity utilisation is 60-70% across commodities; the single line Surendranagar-Pipavav needs doubling if the concession is extended", share: "not_in_document; stake not stated", base: "n/a", source: "concall: transcript_Nov_2026.txt p.13, p.14"}
+company_leads_with:
+  - {fact: "Container volume 192,944 TEU in Q2, +18% YoY, from transhipment cargo for the Middle East disruption; management raised FY27 container growth outlook to 8-10% (analyst quoted the prior outlook as about 4-5%; company confirmed the raise, did not restate the old figure)", period: "Q2 FY27", base: "port volumes (deck label)", source: "deck p.5; concall: transcript_Nov_2026.txt p.2, p.5"}
+  - {fact: "Liquid volume 328,868 MT in Q2, -15% YoY; H1 550,048 MT, -32% YoY; Middle East LPG imports down", period: "Q2 FY27; H1 FY27", base: "port volumes", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.1"}
+  - {fact: "Interim dividend cut to Rs 3 per share (analyst says earlier payout was Rs 5); board is conserving cash for growth investments, citing the comfort letter from the Gujarat Maritime Board", period: "interim FY27", base: "company", source: "concall: transcript_Nov_2026.txt p.1, p.4"}
+  - {fact: "Gujarat Maritime Board comfort letter: company is completing submissions due in calendar 2026; the Rs 17,000 cr investment MOU is still being worked on and will go to GMB first (figure as cited by analyst)", period: "CY2026", base: "company", source: "concall: transcript_Nov_2026.txt p.2, p.3, p.9"}
+  - {fact: "Q2 revenue Rs 3,391.5 mn, +13% YoY; EBITDA Rs 2,118.2 mn, +19%, margin 62% (+300 bp); EBIT +24%; net profit Rs 1,484.9 mn, -6% YoY, +18% excluding the prior-year insurance recovery of Rs 431.4 mn", period: "Q2 FY27", base: "company (basis not stated)", source: "deck p.5, p.8"}
+  - {fact: "RoRo volume 58,515 units in Q2, +3%; H1 123,926, +24%; FY27 guidance about +20% to 260,000-270,000 cars, FY28 +10-15% to over 300,000", period: "Q2 FY27; FY27-FY28", base: "port volumes", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.7"}
+  - {fact: "Liquid berth commissioning now end-March or early April 2027, about three months later than the calendar-2026 date given earlier (management says delays in construction)", period: "FY27", base: "project", source: "concall: transcript_Nov_2026.txt p.7, p.12"}
+kpis:
+  - {id: container_teu, name_in_document: "Container (TEUs)", unit: "TEU", disclosed: yes, where: "deck p.5 (Q2), p.6 (H1)", kind: own, latest: {value: 192944, period: "Q2 FY27 (+18% YoY)", base: "port volumes", source: "deck p.5"}}
+  - {id: dry_bulk_mt, name_in_document: "Dry bulk (MT)", unit: "MT", disclosed: yes, where: "deck p.5, p.6", kind: own, latest: {value: 942575, period: "Q2 FY27 (-10% YoY)", base: "port volumes", source: "deck p.5"}}
+  - {id: liquid_mt, name_in_document: "Liquid (MT)", unit: "MT", disclosed: yes, where: "deck p.5, p.6 (deck p.7 chart is mislabelled)", kind: own, latest: {value: 328868, period: "Q2 FY27 (-15% YoY)", base: "port volumes", source: "deck p.5"}}
+  - {id: roro_units, name_in_document: "RORO (units)", unit: "cars", disclosed: yes, where: "deck p.5, p.6", kind: own, latest: {value: 58515, period: "Q2 FY27 (+3% YoY)", base: "port volumes", source: "deck p.5"}}
+  - {id: revenue, name_in_document: "Revenue from Operations", unit: "Rs mn", disclosed: yes, where: "deck p.8 (P&L), p.5", kind: own, latest: {value: 3391.52, period: "Q2 FY27 (+13% YoY, +2% QoQ)", base: "company (not stated whether standalone or consolidated)", source: "deck p.8"}}
+  - {id: ebitda, name_in_document: "EBITDA (margin %)", unit: "Rs mn; %", disclosed: yes, where: "deck p.8", kind: own, latest: {value: "2118.20; margin 62%", period: "Q2 FY27 (+19% YoY)", base: "company", source: "deck p.8"}}
+  - {id: ebit, name_in_document: "EBIT", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 1807.17, period: "Q2 FY27 (+24% YoY)", base: "company", source: "deck p.8"}}
+  - {id: net_profit, name_in_document: "Net Profit (after OCI)", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 1484.85, period: "Q2 FY27 (-6% YoY)", base: "company; printed figure = PBT less tax plus OCI of -16.17", source: "deck p.8"}}
+  - {id: other_income, name_in_document: "Other Income", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 211.40, period: "Q2 FY27 (-13% YoY, +37% QoQ)", base: "company", source: "deck p.8"}}
+  - {id: container_realisation, name_in_document: "Realisation per TEU (spoken range)", unit: "Rs per TEU", disclosed: partly, where: "concall: transcript_Nov_2026.txt p.2 (range only)", kind: own, latest: {value: "9,500-10,000; bulk 700-750; liquid 650-700", period: "Q2 FY27", base: "company", source: "concall: transcript_Nov_2026.txt p.2"}}
+  - {id: dollar_revenue_share, name_in_document: "Revenue in USD (spoken, approximate)", unit: "%", disclosed: partly, where: "concall: transcript_Nov_2026.txt p.11", kind: own, latest: {value: "60-70", period: "FY27 (annual, ballpark)", base: "total revenue", source: "concall: transcript_Nov_2026.txt p.11"}}
+  - {id: royalty_share, name_in_document: "Royalty paid (spoken, approximate)", unit: "% of revenue", disclosed: partly, where: "concall: transcript_Nov_2026.txt p.11", kind: own, latest: {value: "3-4 (volume-linked)", period: "FY27", base: "revenue", source: "concall: transcript_Nov_2026.txt p.11"}}
+  - {id: rail_utilisation, name_in_document: "Rail capacity utilisation (spoken)", unit: "%", disclosed: partly, where: "concall: transcript_Nov_2026.txt p.13", kind: own, latest: {value: "60-70", period: "Q2 FY27", base: "all commodities", source: "concall: transcript_Nov_2026.txt p.13"}}
+guidance:
+  - {item: "EBIT growth FY27", status: given, value: "22% to 26% for the full year (raised)", perimeter: "perimeter not stated", source: "concall: transcript_Nov_2026.txt p.1"}
+  - {item: "Container volume FY27", status: given, value: "8% to 10% growth (raised from the prior outlook); FY28 about 850,000 TEU", perimeter: "port container volume (all container, incl. transhipment)", source: "concall: transcript_Nov_2026.txt p.1, p.5, p.8"}
+  - {item: "RoRo volume", status: given, value: "about +20% in FY27 to 260,000-270,000 cars; +10-15% in FY28 to over 300,000 cars", perimeter: "port RoRo cars", source: "concall: transcript_Nov_2026.txt p.1, p.7"}
+  - {item: "Dry bulk volume FY27", status: given, value: "flat, about 2.9 million MT", perimeter: "port dry bulk", source: "concall: transcript_Nov_2026.txt p.1, p.8"}
+  - {item: "Liquid volume", status: given, value: "about 1.4 million MT in FY27; FY28 about 2.5-2.6 million MT; a later figure of 3-3.5 million MT is given with a year label that conflicts (see flags)", perimeter: "port liquid cargo", source: "concall: transcript_Nov_2026.txt p.1, p.6, p.16"}
+  - {item: "Liquid berth commissioning", status: given, value: "end-March or early April 2027 (KGP pipeline expected Jan-Mar 2027)", perimeter: "liquid berth project", source: "concall: transcript_Nov_2026.txt p.7, p.12"}
+  - {item: "Comfort letter submissions", status: given, value: "all submissions to Gujarat Maritime Board to be completed in calendar 2026", perimeter: "GMB submissions", source: "concall: transcript_Nov_2026.txt p.2"}
+  - {item: "Investment plan under the Rs 17,000 cr MOU", status: none_stated_by_company, value: null, perimeter: "MOU investment programme (figure cited by analyst)", source: "concall: transcript_Nov_2026.txt p.3, p.9"}
+  - {item: "Concession extension timing and terms", status: none_stated_by_company, value: null, perimeter: "Pipavav concession", source: "concall: transcript_Nov_2026.txt p.3, p.14, p.18 (management declined to speculate)"}
+  - {item: "NYK PDI facility", status: given, value: "to be commissioned in about 12 months; 3x the existing PDI facility; port capacity about 500,000 cars when done", perimeter: "NYK's own facility at the port; capex by NYK", source: "concall: transcript_Nov_2026.txt p.16, p.17"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "H1 FY27 revenue Rs 6,709.19 mn, +22%; EBITDA Rs 4,258.03 mn, +31%; EBIT Rs 3,632.88 mn, +39%; net profit Rs 2,953.62 mn, +14% (after OCI)", period: "H1 FY27", base: "company", source: "deck p.8"}
+  - {fact: "H1 excluding duty-benefit scrip revenue and cyclone recovery: revenue +16%, EBITDA +21%, EBIT +27%, net profit +20%; scrip revenue amount not stated in pack", period: "H1 FY27", base: "company, underlying", source: "deck p.6"}
+  - {fact: "Interim dividend Rs 3 per share declared on the call", period: "Q2 FY27 call", base: "per share", source: "concall: transcript_Nov_2026.txt p.1"}
+  - {fact: "Volume-linked royalty about 3-4% of revenue paid to the port authority (per management)", period: "FY27", base: "revenue", source: "concall: transcript_Nov_2026.txt p.11"}
+  - {fact: "About 60-70% of revenue in USD (container tariff fully in USD, plus other marine revenue)", period: "FY27", base: "total revenue", source: "concall: transcript_Nov_2026.txt p.11"}
+  - {fact: "Concession end date '2028' as stated by the analyst on the call; management did not confirm the date or extension terms", period: "concession", base: "n/a", source: "concall: transcript_Nov_2026.txt p.2, p.14"}
+  - {fact: "Liquid berth funded from internal accruals (management); capex amount for the berth not stated in pack", period: "FY27", base: "company", source: "concall: transcript_Nov_2026.txt p.4"}
+  - {fact: "RoRo staging area capex USD 2-4 mn (management)", period: "FY27", base: "company", source: "concall: transcript_Nov_2026.txt p.16"}
+  - {fact: "Share price, share count, market capitalisation, borrowings, cash and trade receivables: not_in_this_document (deck has no balance sheet; receivables and cash were discussed on the call without figures)", period: "n/a", base: "n/a", source: "deck p.1-p.8; concall p.1-p.19"}
+break_signals:
+  - {signal: "Liquid volume -15% YoY in Q2 and -32% in H1 (Middle East LPG imports); management expects recovery only from FY28", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.5"}
+  - {signal: "Dry bulk -10% in Q2 and -9% in H1 (lower fertiliser and mineral imports)", source: "deck p.5, p.6"}
+  - {signal: "Reported Q2 net profit -6% YoY; the prior-year base includes an insurance recovery of Rs 431.35 mn, which the company removes in its +18% underlying figure", source: "deck p.5, p.8"}
+  - {signal: "Dividend cut to Rs 3 from Rs 5 per share (analyst's figure), with cash conserved while the concession is pending", source: "concall: transcript_Nov_2026.txt p.1, p.4"}
+  - {signal: "Concession and investment plan are not yet agreed with GMB; management would not speculate on open bidding or the outcome", source: "concall: transcript_Nov_2026.txt p.14, p.18"}
+  - {signal: "Liquid berth commissioning moved about three months later, to end-March or early April 2027", source: "concall: transcript_Nov_2026.txt p.7, p.12"}
+  - {signal: "Trade receivables: analyst says they rose sharply in H1 and linked to capex; management says volume-linked and within contractual credit days; no balance sheet figure in pack", source: "concall: transcript_Nov_2026.txt p.3, p.4, p.10"}
+web_facts: []
+flags:
+  - {type: concall_internal, detail: "Liquid volume 3-3.5 million MT labelled FY28 (concall p.6) vs FY29 (concall p.16, which gives 2.5 million MT for FY28)."}

@@ -1,0 +1,107 @@
+{
+  "part": "combined",
+  "ticker": "VOLTAS",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 6,
+  "brs": 6,
+  "nps": 8,
+  "nns": 5,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for VOLTAS in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for VOLTAS in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "PL Capital maintains Hold with TP INR1,308 vs CMP INR1,321, implying limited near-term upside despite identified drivers",
+      "Named catalyst: UCP EBIT margin recovery to 7%+ over the next eight quarters; Q1FY27 UCP EBIT margin already improved 170bps to 5.3%",
+      "Specific trigger/driver: BEE-driven price hikes quantified at ~5% (3-star) and ~15% (5-star), blended 7–8%, plus localization and cost optimisation",
+      "Proposed 50:50 JV with Atomberg for 2.8mn RAC compressors with commercial production targeted in ~18 months to reduce import dependence",
+      "EMPS order book of ~INR63.5bn as of Jun’26 provides revenue visibility",
+      "RAC growth and market share (report cites ~17.3%) support the recovery thesis, but FY27E/FY28E earnings are cut by 4.0%/1.9%, tempering conviction"
+    ],
+    "brs": [
+      "Worst risk flagged: EMPS revenues weakened due to delayed international order bookings amid Middle East geopolitical tensions, creating execution/timing risk",
+      "Core thesis risk: if UCP margin guidance of 7%+ is not achieved, valuation and earnings assumptions underlying the TP would be at risk",
+      "Cost pressures: commodity inflation, INR depreciation and freight increased total cost inflation to ~10–12%, with reliance on further pass-through",
+      "JV execution/economics uncertainty: 50:50 Atomberg JV economics yet to be finalised, adding execution and return-risk to the supply-chain plan",
+      "Demand pocket weakness: commercial refrigeration industry declined ~15% and remains weak per the report",
+      "Cash-flow risk: working-capital swings drive volatile FCF (negative in FY25/FY26, turning positive only by FY27E), making the recovery contingent on WC normalisation"
+    ],
+    "nps": [
+      "Company-specific JV: Voltas entered a 50:50 joint venture with Atomberg to manufacture high-efficiency RAC compressors in India (binding term sheet approved on 2026-08-14/17).",
+      "Scale and focus: Initial capacity ~2.8 million units targeting 3-star and 5-star 1.5-ton RACs, aimed at localization and supply-chain resilience — a structural backward-integration move for a key component.",
+      "Analyst impact: Coverage cites long-term margin expansion potential; Elara raised FY29 EPS estimates tied to this JV, indicating credible financial uplift expectations.",
+      "Execution timeline and credibility: Full-scale commercial production anticipated in ~18 months with benefits expected from H2 FY28 — a concrete, time-bound plan.",
+      "Reinforcing positives in the window (secondary to the JV): Record 1 million AC units sold in less than three months of FY27 and strong Q1 FY27 results (revenue ~₹46.7–47.6 bn, net profit ~₹2.1 bn, RAC volumes +45% YoY) support business momentum."
+    ],
+    "nns": [
+      "Persistent margin pressure is the key negative: RAC margins at 5.3% and consolidated OPM at 5.7% flagged as ongoing constraints (2026-08-17 coverage).",
+      "Earnings downgrades: Elara cut FY28 EPS by 8% on near-term pressures; Nomura reduced FY27F/28F UCP margins by 50 bp and lowered EPS by ~8%, also trimming revenue by ~4% (2026-08-17).",
+      "Strategic trade-off and execution risk: 'Market share vs margin' trade-off and project business execution challenges with recovery in projects only by H2 FY27 (2026-08-17).",
+      "Historical weakness still in view: Q4 FY26 consolidated net profit declined ~51.9% YoY to ₹113.4 crore despite modest revenue growth, underscoring profitability headwinds (2026-07-13).",
+      "No enforcement, fraud, or default items reported in the window — hence the negative is real but moderate rather than severe (no auto-cap triggered)."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 21,
+      "news": 0
+    },
+    "max_age_days": 21,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for VOLTAS in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAS/broker/Q1FY27/score_de701893a62dcc2a6dba5730_n1.json",
+      "anchor_date": "2026-08-17",
+      "age_days": 21,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "de701893a62dcc2a6dba5730"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/VOLTAS/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

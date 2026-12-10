@@ -1,0 +1,1119 @@
+# KPI EXTRACTION FORM: SWSOLAR
+ticker: SWSOLAR
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/SWSOLAR.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/SWSOLAR/screener/Q2FY27/ppt_Oct_2026.txt (deck) pages 1-25 (25 page markers)
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/OverallSummary_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Pos_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Neg_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | uov | Unexecuted order value (UOV) | Rs Cr | own | deck p.20, p.22 | 30 Sep 2026 | not labelled; domestic 6,943 + international 5,538 (d)
+K02 | order_inflow_h1 | Order inflow | Rs Cr | own | deck p.20 | H1 FY27 | not labelled
+K03 | revenue_q2 | Revenue from operations | Rs Cr | own | deck p.21 | Q2 FY27 | consolidated
+K04 | revenue_h1 | Revenue from operations (H1, sum of Q1 and Q2 (d)) | Rs Cr | own | deck p.21, p.22; concall: Neg_SWSOLAR (H1 Rs 3,118 Cr) | H1 FY27 | consolidated (d) 1,527 + 1,590; concall says 3,118 (rounding)
+K05 | ebitda_q2 | EBITDA | Rs Cr | own | deck p.21 | Q2 FY27 | consolidated
+K06 | gross_margin_q2 | Gross margin % | % | own | deck p.21 | Q2 FY27 | consolidated
+K07 | pat_q2 | Profit after tax | Rs Cr | own | deck p.21 | Q2 FY27 | consolidated
+K08 | om_portfolio_gw | Solar O&M portfolio | GW | own | deck p.12, p.22; concall: Pos_SWSOLAR | Sep 2026 | company-wide
+K09 | receivable_days | Receivable days | days | own | deck p.23 | 30 Sep 2026 | consolidated (Mar 2026: 138) | SHARED (infra/renewable_equipment): Receivables and working capital
+K10 | net_de | Net D/E | x | own | deck p.13 | Sep 2026 | not stated; (d) net debt 601 / equity 719 = 0.84
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_book | Order book | as printed | PPT | Q2 FY27 | infra/renewable_equipment: GW / MW order book; growth; customer mix
+S02 | execution_mw | Execution | as printed | PPT, concall | Q2 FY27 | infra/renewable_equipment: MW delivered/commissioned vs guidance
+S03 | manufacturing_capacity | Manufacturing capacity | as printed | PPT | Q2 FY27 | infra/renewable_equipment: module/cell/wafer capacity and backward integration on schedule
+S04 | ebitda_margin | EBITDA margin | as printed | quarterly_pnl | Q2 FY27 | infra/renewable_equipment: vs guidance; module price pass-through
+S06 | dc_green_power_orders | DC / C&I green-power orders | as printed | PPT, news | Q2 FY27 | ai_dc/renewable_power_for_dc: named DC or C&I captive orders (MW)
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_revenue_growth | FY27 revenue growth | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (FY27 revenue guidance bullet); concall: OverallSummary_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.txt | as stated by the company
+G02 | guidance_quarterly_shape_fy27 | Quarterly shape FY27 | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (Q4 PSU and international timing bullets) | as stated by the company
+G03 | guidance_ebitda_margin_fy27 | EBITDA margin FY27 | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (EBITDA margin bullet) | as stated by the company
+G04 | guidance_epc_gross_margin | EPC gross margin | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (EPC gross margin bullet) | as stated by the company
+G05 | guidance_o_m_gross_margin | O&M gross margin | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (O&M gross margins bullet) | as stated by the company
+G06 | guidance_o_m_revenue | O&M revenue | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (O&M bullets); concall: Pos_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (O&M Business Scaling bullet) | as stated by the company
+G07 | guidance_o_m_portfolio_by_year_end | O&M portfolio by year-end | given | concall: Pos_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (O&M Business Scaling bullet); concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (O&M portfolio bullet) | as stated by the company
+G08 | guidance_overheads | Overheads | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (overheads bullets) | as stated by the company
+G09 | guidance_promoter_indemnity_receipts | Promoter indemnity receipts | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (indemnity bullet) | as stated by the company
+G10 | guidance_term_loan_repayment | Term loan repayment | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (term loans bullet) | as stated by the company
+G11 | guidance_market_bidding_opportunity_h2_industry_m | Market bidding opportunity H2 (industry, management view) | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (bidding bullet) | as stated by the company
+G12 | guidance_credit_rating | Credit rating | given | concall: Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (credit rating bullet) | as stated by the company
+G13 | guidance_capacity_additions | Capacity additions | not_in_this_document | deck (whole), concall summaries (whole) read; no FY27 commissioning target found | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: SWSOLAR
+ticker: SWSOLAR
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/SWSOLAR/screener/Q2FY27/ppt_Oct_2026.txt | deck | Q2FY27 | 2026-10 (screener call month)
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/OverallSummary_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.txt | concall_summary | Q2FY27 | 2026-10-23
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Pos_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json | concall_summary | Q2FY27 | 2026-10-23
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Neg_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json | concall_summary | Q2FY27 | 2026-10-23
+- cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json | concall_summary | Q2FY27 | 2026-10-23
+
+===== FILE: cycles/2026Q4/stocks/SWSOLAR/screener/Q2FY27/ppt_Oct_2026.txt (deck) =====
+--- page 1 ---
+ 
+Sterling and Wilson Renewable Energy Limited 
+Regd. Office: Universal Majestic, 9th Floor, P. L. Lokhande Marg, Chembur (W), Mumbai - 400043 
+Phone: (91-22) 25485300 | Fax: (91-22) 25485331 | CIN: L74999MH2017PLC292281 
+Email: info@sterlingwilson.com | Website: www.sterlingandwilsonre.com 
+ 
+ 
+October 15, 2026  
+ 
+BSE Limited 
+Phiroze Jeejeebhoy Towers, 
+Dalal Street, 
+Mumbai – 400 001 
+ 
+Scrip Code: 542760 
+National Stock Exchange of India Limited 
+Exchange Plaza, 
+Bandra Kurla Complex, 
+Bandra (East), Mumbai – 400 051 
+ 
+Symbol: SWSOLAR 
+ 
+ 
+Sub.:   Investor presentation on the Unaudited Consolidated and Standalone Financial 
+Results (“Unaudited Financial Results”) of Sterling and Wilson Renewable Energy 
+Limited (“the Company”) for the quarter and half year ended September 30, 2026 
+ 
+Ref.:   Regulation 30 read with Part A of Schedule III of SEBI (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015 (“SEBI Listing Regulations”) 
+ 
+Dear Sir/ Ma’am, 
+ 
+Pursuant to the SEBI Listing Regulations, please find enclosed herewith a copy of the Investor 
+presentation on the Unaudited Financial Results of the Company for the quarter and half year 
+ended September 30, 2026. 
+ 
+Request you to take the same on records. 
+ 
+Yours faithfully,  
+For Sterling and Wilson Renewable Energy Limited  
+ 
+ 
+ 
+Ajit Pratap Singh 
+Chief Financial Officer  
+Encl.: As above 
+ 
+ 
+ 
+ 
+Ajit Pratap 
+Singh
+Digitally signed by 
+Ajit Pratap Singh 
+Date: 2026.10.15 
+20:16:07 +05'30'
+
+--- page 2 ---
+The future of solar energy is
+Bright
+STERLING AND  WILSON RENEWABLE ENERGY LIMITED
+ONE OF THE LEADING SOLAR EPC AND O&M SOLUTIONS PROVIDERS IN THE WORLD
+Investor Presentation- Q2 FY27
+15 October 2026
+
+--- page 3 ---
+2
+Disclaimer
+This presentation and the accompanying slides (the “Presentation”), which have been prepared by Sterling and Wilson Renewable Energy Limited (the 
+“Company”), have been prepared solely for information purposes and is not a prospectus, disclosure document, placement document or other offering 
+document under any law, nor does it form part of, and should not be construed as, any present or future invitation, recommendation or offer to purchase or 
+sell securities of the Company or an inducement to enter into investment activity in any jurisdiction. No offering of securities of the Company will be made 
+except by means of a statutory offering document containing detailed information about the Company. If there is any subsequent offering of any security of 
+the Company, it will be made pursuant to separate and distinct offering documentation, and in such case the information in this Presentation will be 
+superseded in its entirety by any such offering documentation in final form.
+This Presentation has been prepared by the Company based on information and data which the Company considers reliable, but the Company makes no 
+representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth, accuracy, completeness, fairness and 
+reasonableness of the contents of this Presentation. This Presentation may not be all inclusive and may not contain all of the information that you may 
+consider material. Any liability in respect of the contents of, or any omission from, this Presentation is expressly excluded.
+Certain statements made in this Presentation may not be based on historical information or facts and may be “forward-looking statements” by reason of 
+context, including those relating to the Company’s general business plans, planned projects and strategy, future financial condition and growth prospects, 
+future developments in industry and competitive and regulatory environment. All forward-looking statements are based on judgments derived from the 
+information available to the Company at this time. Forward-looking statements can be identified by terminology such as such as “potential,” "opportunity," 
+“expected,” “will,” “planned,” "estimated", "continue", "on-going" or similar terms.
+Forward looking statements are based on the current beliefs and expectations of the Company regarding future events, and are subject to various risks and 
+uncertainties, many of which are difficult to predict. Actual results may differ materially from anticipated results due to factors beyond the Company’s 
+control. Such risks and uncertainties include, but are not limited to, challenges to intellectual property, competition from other products, adverse litigation or 
+government action, and changes to laws and regulations applicable to our industry. This Presentation also contains certain financial and operational 
+information relating to the Company that is based on management estimates. These estimates are based on management's past experience and subjective 
+judgment, and the manner in which such estimates are determined may vary from that used for the preparation and presentation of similar information 
+provided by other companies engaged in the sector in which our Company operates. Neither the Company nor its affiliates or advisors or representatives nor 
+any of their respective affiliates or any such person's officers or employees guarantees that the assumptions underlying such forward-looking statements or 
+management estimates are free from errors nor does either accept any responsibility for the future accuracy of the forward-looking statements contained in 
+this Presentation or the actual occurrence of the forecasted developments. The risks and uncertainties relating to these statements include, but are not 
+limited to, risks and uncertainties regarding fluctuations in earnings, our ability to manage growth, competition (both domestic and international), economic 
+growth in India and abroad, ability to attract and retain highly skilled professionals, time and cost over runs on contracts, our ability to manage our 
+international operations, government policies and actions, regulations, interest and other fiscal costs generally prevailing in the economy. The Company does 
+not undertake to make any announcement in case any of these forward looking statements become materially incorrect in future or update any forward 
+looking statements made from time to time by or on behalf of the Company. 
+
+--- page 4 ---
+3
+Company Overview
+04
+Business Overview
+07
+Financial Highlights
+15
+Our Journey
+05
+Track record
+12
+Beyond Business
+23
+Contents
+
+--- page 5 ---
+4
+Leading Solar EPC and O&M Solutions Provider
+We offer Design, Detailed Engineering, Procurement, Construction, Installation, 
+Commissioning and Operations & Maintenance services under turnkey EPC and BoS 
+(Balance of System) solutions for utility-scale, and floating solar power projects. We 
+also offer solar plus storage solutions.  
+Market Leader
+OPERATIONAL EXCELLENCE
+EPC Portfolio
+29.8 GWp
+O&M Portfolio
+18.9 GWp
+Global Manpower
+4,060
+GLOBAL RECOGNITION
+EPC and O&M of Abu Dhabi
+1,177 MWp One of the 
+world’s largest  single location 
+PV plant
+Regional presence across
+28 countries Significant 
+cost benefit and timely 
+execution
+End-to-end “concept to commission” solar EPC
+| WHO WE ARE
+DOMESTIC  POWERHOUSE
+EPC and O&M
+3GW+ in 2 projects  
+Executing one of India’s 
+largest PV plants at 
+Khavda, Gujarat
+Executing one of India’s 
+largest BESS projects
+Leading Solar EPC
+solutions provider in 
+the world 
+Leading Solar O&M
+player globally 
+Leading Solar EPC
+player in India
+About us
+
+--- page 6 ---
+5
+Journey
+2025
+Ventured into Wind 
+EPC
+Solar O&M portfolio 
+crosses 10 GW
+2015
+Recognized as 
+the largest 
+Indian solar EPC 
+player
+Largest single-
+axis tracker 
+plant in India (60 
+MWp)
+2017
+Demerger of S&W 
+Solar from S&W Group
+Incorporated a subsidiary 
+in Spain
+Started operations in USA
+Bagged world’s largest 
+single location solar 
+EPC project in Abu 
+Dhabi
+Ventured 
+into 
+solar EPC 
+business
+2011
+Completed our 
+first turnkey 
+EPC project
+2013
+Started 
+international 
+solar 
+operations
+2018
+Expanded 
+operations in 
+Australia by 
+acquiring a 
+controlling stake in 
+GCO Electrical Pty 
+Ltd
+2016
+Diversified 
+into Rooftop 
+Solar
+Started third-
+party O&M 
+services
+2019
+Listed on BSE and 
+NSE
+Commissioned our first 
+floating solar project of 
+450 kWp
+2020
+Ranked 2nd largest 
+O&M player in the 
+world by Wood 
+Mackenzie
+2021
+Expanded our 
+offerings to include 
+Hybrid Energy, and 
+Energy Storage 
+2022
+Reliance New Energy 
+acquired 40% stake in 
+Sterling and Wilson 
+Renewable Energy 
+Limited
+2023
+Achieved a second 
+consecutive mega order 
+(1,500 MW) from NTPC 
+Awarded one of the 
+largest domestic EPC 
+contract of 1.6 GW by 
+NTPC
+SWREL closed five 
+marquee project wins 
+totaling over INR 2,400 
+crore
+2024
+Raised INR 1,500 crore 
+through QIP route
+Ranked No. 1 solar EPC 
+in the world by IHS 
+Markit
+2026
+Commissioned 4.5 GW AC 
+capacities in FY26
+Achieved 
+highest 
+annual 
+turnover post IPO
+ Achieved 
+highest    
+unexecuted order value of 
+more than INR 13,000 cr in 
+June 2026
+
+--- page 7 ---
+6
+| AND AWARDS 
+Khavda RE Project 
+awarded Best FQA Lab 
+Facility in RE Cluster at 
+All India QA Meet 2024 
+of NTPC Limited
+The Economic Times 
+Energy Leadership 
+awarded SWREL EPC 
+Company of the Year 
+2023
+SWREL bagged OHSSAI 
+Occupational Health and 
+Safety Award (GOLD) in 
+the Power Sector in the 
+year 2023
+Awarded the Leading 
+EPC Company by 
+RenewX
+Recognized as a Top 
+Brand EPC 2025 by EUPD 
+Research
+Demonstrating Business Excellence and Industry Leadership
+Accreditations
+Clean Power Generation
+Excellence Award received 
+at the 12th Mumbai 
+Climate Summit & Awards 
+2025
+Received the 24th 
+Annual Greentech 
+Environment Award 
+2025 in the Environment 
+Protection Category
+Winner of ESG Impact
+Award 2026 at 3rd 
+Edition of Net Zero 
+Summit & Awards 
+2026
+Recognised as one of the 
+Most Innovative 
+Organisations 2026 by ET 
+Edge – The Times Group
+
+--- page 8 ---
+7
+01
+Utility Scale 
+Projects
+02
+Hybrid & Energy 
+Storage
+03
+Floating Solar
+04
+Operation & 
+Maintenance 
+(O&M)
+| SOLUTIONS AND SERVICES
+Offerings
+
+--- page 9 ---
+8
+Utility Scale 
+Solar EPC
+Sterling and Wilson Renewable Energy offers a range of turnkey and Balance of System 
+(BoS) solutions for utility-scale, and floating solar power projects. The company also 
+offers solar plus storage solutions, and Hybrid projects including Wind. 
+Our turnkey EPC solutions comprise design, engineering, procurement, construction, project 
+management, testing, supply, installation and commissioning to operation and maintenance and 
+connecting the solar power project to the grid. 
+All project design and execution services excluding the procurement of modules and components are 
+offered as part of the BoS solutions. 
+Turnkey EPC solutions for utility-scale projects
+Our Expertise
+•
+Rich experience with various module technologies
+•
+Single-axis tracker string inverter
+•
+Solar PV+ storage & Floating Solar
+•
+Bifacial Module (Experience with Robotic Cleaning)
+Utility Scale
+
+--- page 10 ---
+9
+BATTERY 
+MODULE + BMS
+01
+1.
+Analyzing the usage and 
+load profile requirement 
+of the BESS system.
+2.
+Choosing the right 
+Chemistry & Battery 
+make. 
+3.
+Reaffirming the 
+Degradation, Efficiency 
+etc., from the suppliers
+Long Term Supply 
+Agreement with leading 
+Battery Manufacturers
+BATTERY RACKS 
+& CONTAINER
+1.
+Selecting the type of 
+racks and number of 
+Modules per rack.
+2.
+Container Design and 
+CFD analysis for HVAC 
+system. 
+3.
+Firefighting, Lighting, 
+Electrical, DC panels, 
+Control Cabinets within 
+the container
+In House Containers
+Strong CFD and CAE 
+Internal Design.
+ISO certified Process
+02
+PCS + MV 
+STATION
+1.
+Choosing the optimum 
+size of the PCS, MV 
+Station to reduce the 
+BESS footprint. 
+2.
+Asserting the optimum 
+design temperature for 
+the MV design. 
+3.
+Estimating the Power 
+Factor requirements .
+Decade long MV side 
+experience.
+Strong Service Level 
+Agreements
+03
+EMS & HYBRID 
+CONTROLLER
+1.
+Studying the grid 
+requirements. 
+2.
+Designing the functional 
+requirements of the 
+EMS/Hybrid Controller.
+3.
+Designing a common 
+Power Plant Controller  
+for the Solar and BESS 
+side. 
+Strong Partnerships 
+with leading solutions 
+providers
+04
+29.8 GWp of Installation 
+& Commissioning 
+experience in 28 
+countries. 
+INSTALLATION & 
+COMMISSIONING 
+1.
+Exploring all the possible 
+ways to reduce the 
+Installation and 
+Commissioning Cost of 
+BESS.
+2.
+Utilizing  the common 
+subcontractors, tools & 
+machineries  to reduce 
+the cost
+05
+OPERATIONS & 
+MAINTENANCE
+1.
+On Site & Off Site 24*7 
+monitoring services. 
+2.
+Long Term O&M 
+Contract. 
+3.
+Support during the 
+augmentation in future  
+to reduce the initial 
+capital cost
+18.9 GWp of Solar 
+O&M Experience 
+06
+Fully Integrated Battery Energy Storage Solution
+
+--- page 11 ---
+10
+Floating Solar Solutions
+Solar EPC
+Floating solar plants have an advantage over ground-mounted solar 
+plants owing to their negligible land requirement as these plants can 
+be installed on reservoirs, industrial pools or even small lakes.
+•
+Anchoring & mooring installation
+•
+Project management & planning
+•
+Module/Equipment floating structure installation
+•
+Maintenance manual & design book issuance
+•
+Bathymetric study as per the terms & geotechnical assessment study
+We offer turnkey EPC for floating 
+solar PV plants. Our Services include:
+We have constructed India’s first floating 
+Solar Project - 455 kWp in Kerala, India
+India’s 
+1st 
+Floating Solar
+ Project
+Floating Solar – Ushering in the next wave of sustainability
+
+--- page 12 ---
+11
+O&M
+Asset Management
+Global Operations & Maintenance (O&M) portfolio, and strong expertise working with the 
+leading equipment manufacturers and constructors. Over seven years experience in the O&M of 
+solar power stations – meticulously caring for the useful life of assets, maximizing profitability, 
+streamlining performance and availability, and minimizing consumption and operating costs
+O&M – Maintaining  relationships that last
+Our Expertise
+•
+Drone Thermography
+•
+IV Curve Diagnostic
+•
+Mechanized and Robotic Cleaning
+•
+Strong Analytics and Predictions
+•
+In-house Cable Fault Locating System
+•
+Computerized Maintenance Management System 
+Centralized Monitoring System
+•
+Single Platform to Monitor Solar, Wind, Storage & Hybrid
+•
+Optimized O&M Cost Optimized frequency of plant maintenance & module cleaning
+•
+Accessibility via Mobile App & Web
+•
+Real-time & Predictive Analytics Optimal generation with analytics
+•
+Artificial Intelligence & Machine learning
+Mobile Testing Facility
+•
+On-site flash testing of PV modules (Sun Simulator/ Flash Tester A+A+A+ class, Best in class)
+•
+On-site EL testing of PV modules (Electroluminescence Tester, On site EL tester, Best in class)
+•
+On-site thermography of PV modules (Infrared Imaging, Best in class)
+•
+On-site I-V array testing of strings / modules (Best in class)
+•
+544+ in-house team with expertise in advanced technologies
+O&M Manpower Strength 
+✓
+Our processes meet the highest international standards
+✓
+We follow the best practices towards O&M of solar projects
+✓
+We practice standard exhaustive checklist provided by Solar 
+Power Europe and scored more than the threshold level
+Solar O&M Best Practices Mark
+* Total O&M capacity as of Sep 2026
+O&M Portfolio has grown 10X in 9 years
+1.8 GW
+18.9 GW*
+
+--- page 13 ---
+12
+Annual Global Installation
+Strong Execution Record
+Commissioned: 18.3 GW
+Under-Construction: 11.5 GW
+September Net worth: INR 719 cr
+September 26 Net D/E: 0.84x 
+BBB+ (Credit Rating) 
+Strong Balance Sheet
+Global Manpower Strength: 4,060
+Over 50 projects under execution
+Core of Project Execution
+| TRACK RECORD
+New Order Inflows (INR Cr)
+Revenue (INR Cr)
+x
+Diversified Order Book *
+India, 
+78.3%
+International, 
+21.7%
+On a Strong Footing
+* As of Mar 2026
+4,387
+6,023
+7,051
+10,062
+FY23
+FY24
+FY25
+FY26
+2,015
+3,035
+6,302
+7,548
+FY23
+FY24
+FY25
+FY26
+
+--- page 14 ---
+13
+Strong Track Record of executing 
+complex & large-scale EPC projects 
+leading to high customer retention 
+and repeat business
+Experience
+Quick Decision Making
+& well-defined internal 
+processes leading to 
+timely execution
+Expeditious
+Leveraging the Low-Cost India Base 
+for global execution providing cost 
+competitive solutions
+Cost Effective
+One of the only Global Pure-Play Solar 
+EPC players with a significant presence 
+and operational experience across 
+geographies
+Global Presence
+A Bankable Player with strong 
+relationships with customers and 
+other key stakeholders
+Strong Relationships
+Strong in-house Design and 
+Engineering team providing 
+customized solutions
+Talent Pool
+| WHAT DIFFERENTIATES US 
+Why Us
+
+--- page 15 ---
+14
+UAE
+Saudi Arabia
+Egypt
+Namibia
+USA
+Mexico
+USA
+455 MWp
+Latin America
+575 MWp
+MENA
+2,969 MWp
+UK
+Spain
+Jordan
+Oman
+Kenya
+Zambia
+South Africa
+Chile
+Argentina
+Rest of Africa
+965 MWp
+India
+22,890 MWp
+India
+Thailand
+Singapore
+Australia
+1,113 MWp
+Kazakhstan
+Australia
+Philippines
+Vietnam
+Morocco
+Southeast Asia
+323 MWp
+Offices in
+28 Countries
+Projects in
+20 Countries
+| ACROSS THE GLOBE
+Mali
+Tanzania
+New Zealand
+Nigeria
+As of September 30, 2026
+Italy
+Europe
+266 MWp
+Our Presence
+
+--- page 16 ---
+15
+Financial Highlights | Q2 FY 2027
+
+--- page 17 ---
+16
+Financials
+I KEY HIGHLIGHTS  FOR Q2 FY27 
+Q1 FY27
+Q2 FY27
+Q2 FY26
+
+--- page 18 ---
+17
+Financials
+I KEY HIGHLIGHTS  FOR H1 FY27 
+
+--- page 19 ---
+18
+Financials
+I KEY HIGHLIGHTS  FOR Q2 FY27 
+34 GW
+
+--- page 20 ---
+19
+Financials
+I KEY HIGHLIGHTS  FOR Q2 FY27 
+•
+Received 2 orders in Q2 FY27 totaling INR 985 crore
+•
+Domestic EPC (BOS) order for 534 MW project in Rajasthan
+•
+EPC order for 2 x 308 MWh BESS project in South Africa
+•
+UOV of INR 12,481 crore as of September 2026. Order Inflow of 
+INR 3,626 crore in H1 FY27. 
+•
+Gross Debt continues to decrease with repayment of term debt. 
+KEY DEVELOPMENTS IN Q2 FY27
+
+--- page 21 ---
+20
+Financials
+I CONSOLIDATED PROFIT & LOSS- Q2 FY27 
+Domestic EPC
+106
+International EPC
+11
+O&M
+23
+GROSS PROFIT BY SEGMENT (INR Cr)
+Domestic EPC
+International EPC
+O&M
+INR Crore
+Q2 FY27
+Q2 FY26
+Q1 FY27
+FY 2026
+FY 2025
+Revenue from Operations 
+1,527 
+1,749 
+1,590 
+7,548 
+6,302 
+Gross Profit 
+140 
+156 
+157 
+793 
+638 
+Gross Margin % 
+9.2%
+8.9%
+9.9%
+10.5%
+10.1%
+EBITDA 
+66 
+110 
+96 
+481 
+276 
+EBITDA Margin % 
+4.3%
+6.3%
+6.0%
+6.4%
+4.4%
+PBT 
+17 
+(504)
+57 
+(270)
+163 
+PBT Margin % 
+1.1%
+NM
+3.6%
+NM
+2.6%
+PAT 
+17 
+(478)
+53 
+(296)
+86 
+PAT Margin % 
+1.1%
+NM
+3.3%
+NM
+1.4%
+•
+Q2 FY27 Revenue of INR 1,527 crore was lower both sequentially and YOY due to lower execution in the International EPC segment. 
+•
+There are 8 projects (4 in India and 4 in International) which are yet to commence execution and part of the UOV.
+•
+Q2 FY27 O&M Revenue has grown by ~ 55% YOY to INR 99 Cr. O&M portfolio continues to grow with the completion of EPC projects and the 
+addition of new third-party projects.
+•
+Gross Margin improved to 9.2% in Q2 FY27, compared to 8.9% in Q2 FY26
+•
+A decline in revenue from the International EPC Segment impacted growth and margins (Gross Profit, Operational EBITDA & PAT) in H1 FY27 as 
+the old projects are on the verge of completion and the new projects are yet to commence.
+•
+EBITDA stood at INR 66 crore for Q2 FY27, lower than Q1 FY26, primarily due to lower revenue.
+Domestic EPC
+1,366
+International EPC
+62
+O&M
+99
+REVENUE BY SEGMENT (INR Cr)
+Domestic EPC
+International EPC
+O&M
+
+--- page 22 ---
+21
+Financials
+I SEGMENT OUTLOOK
+6,943 
+5,836 
+2,458 
+2,768 
+UOV-Domestic
+FY26 Revenue
+H1 FY26 Revenue
+H1 FY27 Revenue
+DOMESTIC-EPC (INR Cr)
+237
+268
+183
+8.7 GW
+13.5 GW
+18.9 GW
+0
+7
+14
+21
+0
+100
+200
+300
+FY25
+FY26
+H1 FY27
+OPERATIONS & MAINTENANCE (INR Cr)
+Revenue
+Capacity
+Domestic EPC outlook – Temporary slowdown in New Order bookings
+1. Domestic UOV of INR 6,943 crore provides revenue and growth visibility, despite a 
+slowdown in order wins in H1 FY27.
+2. Revenue from the Domestic EPC segment grew by 12.6% to INR 2,768 crore in H1 FY27, 
+compared to INR 2,458 crore in H1 FY26. 
+3. Execution is yet to start in a couple of large projects awarded in FY26,
+4. Pipeline for Domestic EPC and BESS continues to remain  strong.
+International EPC segment 
+1. International EPC UOV of INR 5,538 crore provides revenue visibility. Execution in some  
+of the recently awarded projects is likely to commence in H2 FY27.
+2. Revenue from the International EPC segment was INR 165 crore in H1 FY27, lower than 
+INR 929 crore in H1 FY26, as the execution of newly awarded orders is yet to commence.
+3. The Contract for the Egypt Minya project was signed in Q2.
+4. LOA received for 2 X 308 MWh BESS project in South Africa. 
+Operations & Maintenance (O&M)
+1. O&M portfolio stands at 18.9 GW as of September 2026 compared to 13.5 GW in 
+March 2026.
+2. O&M Revenue has grown by ~50% YOY.
+5,538 
+1,444 
+929
+165
+UOV-International
+FY26 Revenue
+H1 FY26 Revenue
+H1 FY27 Revenue
+INTERNATIONAL EPC (INR Cr)
+
+--- page 23 ---
+22
+Financials
+I CONSOLIDATED BALANCE SHEET- SEPTEMBER 2026 
+INR Crore 
+September-26
+March-26
+Liabilities+Shareholder Equity 
+Shareholder Equity 
+719 
+651 
+Bank Borrowings 
+920 
+1,164 
+Other Liabilities 
+3,592 
+3,502 
+Total Liabilities+Shareholders Equity 
+5,231 
+5,317 
+Assets 
+Fixed Assets (including right to use assets) 
+41 
+41 
+Cash & Bank Balance (including fixed deposit) 
+319 
+575 
+Other assets 
+4,871 
+4,701 
+Total Assets 
+5,231 
+5,317 
+Breakdown of Net Working Capital (INR crore) 
+September-26
+March-26
+Current Assets 
+3,106 
+2,976 
+Inventories 
+2 
+2 
+Receivables (including unbilled) 
+3,005 
+2,847 
+Receivable days 
+176 
+138 
+Advance to Suppliers 
+99 
+127 
+Current Liabilities 
+3,407 
+3,305 
+Trade Payables 
+2,526 
+2,501 
+Payable days 
+164 
+135 
+Advances from Customers 
+881 
+804
+Net Working Capital 
+(301)
+(329)
+•
+Borrowings decreased by ~INR 244 crore in September 2026, as compared to March 2026, due to scheduled repayments.
+•
+Net working capital continues to remain negative at INR 301 crore as of September 2026.
+
+--- page 24 ---
+23
+As a responsible organization, we strive to ensure the 
+well being of all our stakeholders, by placing 
+sustainability at the heart of everything we do.
+Our CSR Activities
+| SOCIAL RESPONSIBILITY
+Digital Inclusion
+Inclusive Learning Environment
+Women Economic Empowerment
+Industry Ready Workforce
+Corporate
+• Outreach
+• Growth
+• Encouragement
+• Collaboration
+• Engagement
+• Communities
+• Employees
+• Regulators
+• Vendor Partners
+• Environment
+OUR 
+PROCESSES 
+SUPPORT
+OHSSAI Safety 
+Award 2024
+
+--- page 25 ---
+Company : 
+Investor Relations Advisors :
+Sterling and Wilson Renewable Energy Limited 
+CIN: L74999MH2017PLC292281
+Email: ir@sterlingwilson.com
+www.sterlingandwilsonre.com
+Strategic Growth Advisors Private Limited 
+CIN: U74140MH2010PTC204285
+Mr Jigar Kavaiya / Mr. Parin Narichania
++91 9920602034 / +91 9930025733
+Email: jigar.kavaiya@sgapl.net / parin.n@sgapl.net  
+www.sgapl.net 
+For further information, please contact:
+
+===== FILE: cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/OverallSummary_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.txt (concall_summary) =====
+Management described a year shaped by delayed project starts rather than weak demand, with Q2 FY27 revenue at INR1,527 crores and H1 revenue about 11% below the prior year even as the order book climbed to INR12,481 crores, up 34% year on year. The company said several domestic and overseas awards slipped because PPAs, final NTPs and financing were not completed on time, pushing meaningful revenue from some PSU and international projects into the second half, especially Q4. At the same time, management highlighted a deliberate shift toward a more balanced, higher-margin mix, noting that nearly 90% of H1 order wins came from international markets and that it is staying selective in crowded domestic solar and BESS tenders. Gross margin improved to 9.2% from 8.9% a year ago, helped by mix, while overheads stayed broadly flat and profitability returned at PBT and PAT levels. Management also pointed to a larger O&M base and a growing BESS pipeline, and reaffirmed full-year revenue growth guidance of up to 10% with a stronger second half.
+
+===== FILE: cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Pos_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (concall_summary) =====
+- India Renewable Energy and Solar Expansion: India’s renewable energy market is in a strong structural growth phase, with renewable and large hydro capacity at about 308 GW, or roughly 53% of total generation capacity, and solar capacity rising from under 3 GW in 2014 to about 171 GW today. Solar additions are expected to remain at record levels, with about 34 GW DC added in the first half of 2026 and full-year additions projected to reach around 50 GW DC, ahead of the 2025 record. Management also expects current market softness to be temporary as domestic cell capacity expands, which should improve pricing, restore award activity, and strengthen the domestic supply chain over time.
+- Transmission and Grid Infrastructure Support: Government-backed transmission investment is creating a more supportive environment for renewable project execution. The cabinet approved Green Energy Corridor Phase III with an outlay of about INR1.86 lakh crores, including roughly INR1.36 lakh crores for state transmission networks and around INR54,000 crores of central support, with a target to enable grid connection of up to 135 GW of renewable energy by FY2033. This should gradually ease one of the key bottlenecks for project awards and commissioning, improving execution visibility for renewable developers.
+- Rapid Scaling of Battery Storage Opportunity: India’s battery storage market has moved from pilot projects to large-scale deployment, with about 8.2 GWh added in the first half of 2026 versus less than 100 MWh a year earlier. The medium-term pipeline remains strong, with expectations for 45 to 50 GWh of commissioning in FY27 and FY28, storage already representing nearly 40% of renewable capacity auctions in FY26, and a government plan to require storage at new solar and wind projects from July 2027. These trends point to a structurally stronger demand backdrop for storage-linked opportunities.
+- Order Book Growth and Contract Momentum: The company has materially strengthened its order book, which reached INR12,481 crores as of 30 September 2026, up about 34% year over year and above the March 2026 level. First-half order wins totaled INR3,626 crores, and the latest quarter added over INR985 crores of new orders, including a Rajasthan solar BOS project and a South Africa battery storage project. This demonstrates continued commercial momentum and provides solid visibility for future execution and revenue conversion.
+- International Project Ramp-Up and Revenue Visibility: International execution is becoming a major driver of future revenue, with recent project completions achieved at robust margins and a growing international order book of INR5,538 crores across Egypt and South Africa. The West Minya project in Egypt, a 1,000 MW AC solar plant with 600 MWh of storage worth about USD 560 million, has already received NTP and is expected to begin contributing to revenue this year, while other delayed overseas projects are also moving into execution. Management expects the second half to be meaningfully stronger as these projects ramp up.
+- Disciplined Bidding and Margin Support: The company is intentionally avoiding low-margin domestic bids and focusing on selective geographies and better-quality opportunities, particularly overseas. This discipline has helped support a healthier project mix, with international orders accounting for nearly 90% of first-half wins and management expecting turnkey margins above 8% on key projects. Gross margin improved to 9.2% in the quarter, and operational EBITDA improved as overheads stayed contained, indicating that the business can preserve profitability while scaling.
+- O&M Business Scaling into a Recurring High-Margin Stream: The operations and maintenance business is emerging as a meaningful recurring earnings engine, with portfolio capacity rising to a record 18.9 GW from 13.5 GW in March and management expecting it could reach 22 to 25 GW by year-end. Revenue increased 55% year over year in the quarter and 48% in the first half, while management expects O&M revenue to rise from about INR200 crores to roughly INR400 crores next year at around 20% gross margin. With low overheads and limited warranty risk, most of the gross margin should convert to EBITDA, supporting a steady and scalable profit stream.
+- Improving Balance Sheet and Banking Support: The financial and liquidity position has strengthened, with shareholders’ equity increasing to INR719 crores from INR651 crores and gross borrowings declining by INR244 crores to INR920 crores as term loans were repaid. The company also secured over INR3,000 crores of new credit lines during the year, including local lines in South Africa, and management said banking support remains strong with comfortable capacity for bank guarantees and letters of credit. This provides the flexibility needed to support execution of the growing order book.
+- Execution Progress on Near-Term Projects and Strategic Relationships: Several important projects are nearing or entering execution, including the Tilaiya floating solar project, where power evacuation is expected once the transmission line is ready, and the Reliance-linked renewable hub in Kutch, where design and execution readiness are advancing. Management also expects the next 1.2 GW Adani RFQ to close soon under the existing framework, while the Egypt Minya project has already started. These developments improve near-term execution visibility and could support additional follow-on opportunities with major customers.
+- Stronger Second-Half Operating Outlook: Management remains confident in a stronger second half, supported by eight projects moving into execution, a large pipeline of upcoming solar and storage opportunities, and the typical back-end weighted delivery pattern of the business. FY27 revenue guidance remains up to 10% growth, with expectations that Q3 will improve over the first half and Q4 will be the strongest quarter. The combination of an expanded order book, new project starts, and a growing O&M base supports a constructive near-term earnings outlook.
+
+===== FILE: cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Neg_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (concall_summary) =====
+- Delayed Renewable Project Starts and Weak Near-Term Order Conversion: A major negative theme is the repeated delay in converting awarded projects into revenue because final NTPs and PPAs have not been completed on time. Several domestic projects, including large PSU-linked awards, were pushed back because utilities had not signed PPAs, while multiple international projects were also delayed due to financing and other approval-related issues. This has reduced near-term revenue recognition, kept quarterly performance below expectations, and shifted a meaningful portion of revenue into later quarters, with management indicating that the bulk of the delayed domestic contribution may only arrive in Q4.
+- Domestic Solar Market Dislocation from ALMM-II, Supply Constraints, and Pricing Pressure: The domestic solar EPC environment is under significant strain from ALMM-II requirements that mandate modules made with Indian cells, even though domestic cell capacity remains far below module capacity at roughly 35 GW versus more than 200 GW of modules. The resulting scarcity has raised project costs by an estimated 15% to 17%, prompted developers to delay awards while economics are reassessed, and contributed to weaker near-term utility-scale activity. At the same time, aggressive reverse-auction bidding and low barriers to entry are compressing margins, forcing the company to stay selective and avoid underpriced tenders, which has lowered domestic order wins.
+- Transmission Bottlenecks and Curtailment Slowing Renewable Execution: Grid and transmission constraints are also hurting project execution and award timing, especially in Rajasthan and parts of western India. Curtailment in these regions has pushed project pipelines back by several quarters and left a large amount of awarded renewable capacity still waiting for signed PPAs. This combination of infrastructure bottlenecks and delayed grid access is weakening order inflows and slowing the pace at which projects can move from award to execution.
+- BESS Market Distortion and Execution Risk: The battery energy storage market is facing substantial disruption, with several awarded projects being terminated or annulled because tender prices were set far below battery costs and the projects were not progressing. Weak developer appetite for hybrid tariffs, late policy changes, import-related scheme shifts, and an underdeveloped domestic supply chain are creating execution mismatches and margin pressure. Management’s cautious stance reflects the risk that this market may remain unsettled for some time, even as the opportunity expands structurally.
+- Revenue Decline and International Project Timing Gap: Reported revenue weakened year over year, with Q2 revenue of INR1,527 crores and first-half revenue of INR3,118 crores, down about 11% from the prior year. The main drag was a sharp drop in international EPC revenue as older projects were completed before new work began, leaving only a small contribution from overseas activity in the first half. While domestic EPC and O&M partially offset the decline, the timing gap in international execution weighed on top-line growth and profitability.
+- Higher Working Capital Intensity and Rising Finance Costs: Working capital efficiency deteriorated, with receivables increasing to INR3,005 crores and receivables days rising to 176, while payable days also increased. Although net working capital remained negative, the lengthening cash conversion cycle indicates tighter liquidity management and elevated collection risk. Finance costs also rose because of new credit lines and higher LC-related interest from longer LCR periods, adding pressure to earnings even as gross borrowings declined.
+- Uncertain Visibility on Large Pipeline Opportunities: Several notable opportunities remain delayed or without clear timing, creating uncertainty over future revenue conversion. The Nigeria order is still being pursued but remains stalled due to election timing, ministry-level review risk, and broader geopolitical and tariff uncertainty, while the U.S. EXIM-related opportunity also lacks a firm timetable. In addition, a meaningful portion of the order book has not yet started because NTPs have not been received, limiting visibility and reducing the near-term upside to growth.
+
+===== FILE: cycles/2026Q4/stocks/SWSOLAR/concall/Q2FY27/Plan_SWSOLAR_Q2FY27_6adc289661c4c8ff4b0961ef.json (concall_summary) =====
+planned_actions:
+  - Management expects the current slowdown in utility-scale solar awards to be temporary, with domestic cell capacity projected to rise from 35 GW to about 100 GW by December 2027, which should ease pricing pressure, revive award activity, and strengthen the supply chain over the long term.
+  - Government actions, including Green Energy Corridor Phase III with an outlay of about INR1.86 lakh crores, roughly INR1.36 lakh crores for state transmission networks, and around INR54,000 crores of central support, are intended to reduce transmission bottlenecks and enable up to 135 GW of renewable grid connectivity by FY2033; new land-compensation rules requiring market-rate payments to landowners are also expected to speed construction.
+  - In battery storage, management sees strong medium- to long-term demand, with CRISIL expecting 45 to 50 GWh to be commissioned in FY27 and FY28, storage already representing nearly 40% of renewable capacity auctions in FY26, the Central Electricity Authority targeting 236 GWh by FY32, and government plans to mandate storage for new solar and wind projects from July 2027.
+  - The company expects its West Minya project in Egypt, a 1,000 MW AC solar plant with 600 MWh of storage worth about USD 560 million, to begin contributing to revenue this year and continue ramping through execution.
+  - Management is targeting only selected international countries where it has a proven track record, execution bandwidth, and suitable partners, reflecting a deliberate tilt toward more stable markets and higher absolute margin opportunities.
+  - The June 2026 West Minya contract in Egypt will be executed through a 50:50 joint venture with Hassan Allam Construction, and management expects it to start contributing to revenue this year.
+  - Management expects bidding opportunities of about INR45,000 crores to INR50,000 crores across solar and storage in the second half of the year, supported by a 34 GW solar bid pipeline excluding battery storage.
+  - The company is deepening its relationship with Reliance Group by supporting technical design and execution readiness for Reliance’s large integrated renewable energy hub in Kutch, Gujarat, with site readiness expected to start after the monsoon once tracking technology is finalized.
+  - FY27 revenue guidance remains up to 10% growth, with management expecting Q3 to be better than the first half and Q4 to be the strongest quarter as eight projects move into execution and the international order book ramps up.
+  - Management expects EPC gross margins to remain in the 8% to 10% range, with turnkey projects generating lower percentage margins but higher absolute profits and balance-of-system work delivering better gross margins.
+  - O&M gross margins were about 23% in the quarter and are expected to normalize around 20%, while O&M revenue is expected to exceed INR400 crores in the current year and remain around 20% of total revenue.
+  - Management expects overheads to stay broadly flat in absolute terms and fall to about 4.5% of revenue for the current year as revenue scales, improving operational leverage.
+  - Most existing term loans are scheduled to be repaid over this year and next year, and management expects the debt amortization profile to continue.
+  - Management expects to receive around INR156 crores under indemnity from promoters during the current year.
+  - The company expects international revenue to keep adding gradually, while domestic PSU projects that were delayed by about one to two months are now expected to contribute substantial revenue in Q4.
+  - The company expects substantial revenue from new PSU projects in Q4 rather than earlier in the year, while four international projects delayed by financing and related issues are expected to shift revenue into Q3 and Q4.
+  - Recurring overheads are expected to remain broadly flat, with the overhead ratio improving toward about 4.5% for the current year as revenue recovers, and incremental Reliance-related spending is expected to sit mostly at project sites rather than materially increasing central overheads.
+  - Management said the Reliance project is nearing completion on planning and technology finalization, with execution expected to begin after the monsoon and positive news expected soon.
+  - The company expects project slippages to be driven by industry-wide delays rather than execution capability, and says four stalled projects in India plus a few additional projects could contribute to Q4 if they accelerate.
+  - Management expects the business mix to shift further toward international projects because those markets are more stable and provide stronger absolute margin contribution on turnkey work.
+  - Management expects EBITDA margins for the year to be at least 4% to 4.5%, which it views as the minimum level required to sustain profitability.
+  - The Minya project in Egypt has started, with revenue and supply activity expected to be weighted toward Q3 and especially Q4 of the current financial year, and completion expected in Q1 and Q2 of the next fiscal year.
+  - Under the Adani framework arrangement, the next 1.2 GW RFQ has already been received and management expects the order to close soon, likely this month or early next month.
+  - Management expects Reliance to begin awarding orders soon and believes the company could receive a large share of the work, although no commitment was made on order size or timing.
+  - Credit rating remains under renewal, and management indicated a meaningful upgrade may depend on a stronger catalyst such as large orders or other positive developments.
+  - Management expects solar competitive intensity to ease as industry consolidation progresses, with larger PSU projects increasingly requiring modules and higher project values that may reduce participation from smaller players.
+  - Domestic module capacity is increasing from about 35 GW toward a possible 100 GW, which management believes will eventually normalize pricing and create a healthier market environment.
+  - Management expects the company to remain around its full-year revenue guidance despite market volatility, with around 10% revenue growth still seen as achievable excluding Reliance.
+  - Reliance-related project commencement is expected in the current quarter, with technology integration near completion and execution anticipated to start soon, while Reliance has reiterated its commitment to commission something in the current financial year.
+  - The company is actively bidding for international O&M work, has already won one third-party O&M contract in Saudi Arabia, and expects to close a few more projects in other geographies.
+  - Management expects the O&M portfolio to grow from 11–12 GW to roughly 22–25 GW by year-end, with revenue rising from about INR200 crores to about INR400 crores next year and margins around 20%.
+  - O&M revenue currently represents about 5% of total company revenue and could rise to as much as 10% over time if EPC activity remains stable.
+  - Future geographic expansion will remain focused on regions where the company already has an established presence and recognition, with Southeast Asia cited as prior experience and Africa and Saudi Arabia as core international focus areas.

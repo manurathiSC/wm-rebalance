@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "JSWCEMENT",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Cement / building materials",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered strong growth: total volumes up 26% YoY to 3.93 MT; cement volumes up nearly 40% YoY to 2.29 MMT; consolidated revenue up 33% YoY to INR 1,912 crore",
+      "North region turnaround: EBITDA breakeven with slight profit; utilization at 75%; Nagaur also at breakeven and an additional 1 MTPA grinding unit commissioned in October",
+      "Concrete execution on efficiency levers: WHRS, AFR co-processing, OLBC and overland belt conveyor commissioned at Nagaur; management cites INR 550–600/ton cost benefit as these fully ramp",
+      "Pricing recovery evidenced into October: non-trade hikes of INR 15–20/bag (South), INR 25–30 (East), INR 10 (West), ~INR 20 (North); East trade +INR 10–15/bag",
+      "Clear capacity-led growth path reaffirmed: 43.5 MTPA plan intact; FY capex guided at INR 2,200–2,300 crore; specific timelines — Nagaur 2.5 MTPA Q4 FY28, Fujairah Q1 FY28, Dolvi 2 MTPA in 20–21 months from Jan-27; Vijayanagar build starts Dec (~1.5 years)",
+      "Guided for high-teens cement volume growth and rising green energy share (to >50%) to support cost resilience and margins"
+    ],
+    "rss": [
+      "Fuel/energy inflation is a near-term margin headwind: pet coke/coal increases expected to add ~INR 90/ton to cement cost; blended fuel cost moved from INR 1.80/MCal (Q1) to INR 1.84/MCal (Q2) and is expected ~INR 2.10 in Q3",
+      "Leverage/finance cost sensitivity: net debt at INR 4,287 crore; net debt/EBITDA 3.2x; exposure to repo/MCLR resets and FX losses on unhedged foreign currency debt (average cost of debt stable at 7.67%)",
+      "Realizations diluted by geographic mix shift toward lower-priced East/South; new RMC business at minimal margins during ramp-up",
+      "Mitigations articulated but still developing: fuel stock secured through Dec–Jan with Q3 fuel cost guided ~INR 2.10 supported by AFR/cheaper coal; green energy mix to rise above 50% to offset power/fuel inflation",
+      "Pricing gains in Sept–Oct expected to sustain and flow from non-trade to trade, helping contain margin pressure",
+      "Executed cost levers (WHRS/AFR/OLBC) with cited clinker cost benefit INR 550–600/ton and North region breakeven provide partial offset to input inflation",
+      "No legal, regulatory, or governance issues acknowledged on the call"
+    ],
+    "bos": [
+      "Buy rating with TP INR133 vs CMP INR115 implies ~16% upside and anchors the thesis to earnings recovery",
+      "Specific execution catalysts: Nagaur ramp-up already at EBITDA breakeven with utilisation ~75%, with targeted North EBITDA/t INR650–700 by Q4FY27",
+      "Dated capacity additions: 2mtpa GGBS at Vijayanagar (capex INR5.09bn, commissioning by May'28) and 2mtpa GU at Dolvi (capex INR5.69bn, commissioning by Oct'28)",
+      "Operational levers identified: WHRS commissioning, higher AFR/OLBC, higher clinker utilisation, logistics efficiencies, and greater green-power share to cut costs",
+      "Near-term pricing action cited: non-trade price hikes implemented across regions in October to support NSR",
+      "Valuation explicitly tied to EBITDA/t recovery (13x EV/EBITDA on Sept'28E), reinforcing a concrete, execution-led upside pathway"
+    ],
+    "brs": [
+      "Elevated leverage during expansion: net debt INR42.87bn with net debt/EBITDA ~3.2x, raising refinancing and execution risk",
+      "Ramp-up drag at Nagaur suppressing blended EBITDA/t (Q2FY27 blended INR707/t vs ex-Nagaur INR821/t), making earnings recovery execution-sensitive",
+      "Input-cost pressures are material: P&F cost INR976/t and freight INR1,089/t in Q2FY27, with longer lead distances and fuel inflation hurting margins",
+      "Pricing and mix risk: weaker regional realisations (blended NSR INR4,866/t) and dependence on sustained price pass-through to offset costs",
+      "Capex-heavy near term with negative FCF highlighted (e.g., FY27E cash flows), heightening sensitivity to interest rates and funding conditions",
+      "Despite risks, broker maintains Buy and frames them as manageable; no governance or regulatory enforcement flags noted"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 29,
+      "broker": 34,
+      "news": 0
+    },
+    "max_age_days": 34,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWCEMENT/concall/Q2FY27/score_6aea2379bf0d3c9c423add6b.json",
+      "anchor_date": "2026-11-02T00:00:00.000Z",
+      "age_days": 29,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aea2379bf0d3c9c423add6b",
+        "run_name": "JSWCEMENT_Q2FY27_6aea2379bf0d3c9c423add6b"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWCEMENT/broker/Q2FY27/score_0c63d6ffe2c8523679b27c95_n1.json",
+      "anchor_date": "2026-10-28",
+      "age_days": 34,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "0c63d6ffe2c8523679b27c95"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWCEMENT/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-12-02T11:48:29+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

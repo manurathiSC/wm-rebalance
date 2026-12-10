@@ -1,0 +1,82 @@
+ticker: VIKRAMSOLR
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/VIKRAMSOLR/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated, quarter and half-year ended 30-Sep-2026)", doc_date: 2026-11-15}
+  - {path: "cycles/2026Q4/stocks/VIKRAMSOLR/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 (call held 16-Nov-2026)", doc_date: 2026-11-16}
+business_type: policy_protected_manufacturer
+template_fit: partly_fits
+template_fit_reason: "Solar modules (15.5 GW, ALMM-listed, DCR and non-DCR) fit the policy-protected manufacturer label. Cells, ingot and wafer (not yet operating) and BESS assembly and cells (not yet operating) are different businesses; revenue by business is not in the pack."
+template_fit_source: "deck p.16, p.26; concall p.5-6"
+segments:
+  - {name: "Solar modules (4 plants, 15.5 GW installed)", what_it_does: "Solar PV modules, mono-PERC and N-type capable; bought-in cells until own cell plant starts", share: "not_in_document (revenue by business not given; Q2 FY27 volume 591 MW)", base: "n/a", source: "deck p.4, p.16, p.26"}
+  - {name: "Modules: distribution channel (within modules)", what_it_does: "Sales via distributors and dealers to PM Surya Ghar and small C&I; 133 distributors, 750+ dealers and system integrators", share: "44% of Q2 FY27 volume (259 MW)", base: "Q2 FY27 volume", source: "deck p.7, p.9"}
+  - {name: "Modules: DCR (within modules)", what_it_does: "Domestic-content modules using procured DCR TOPCon cells", share: "22.0% of Q2 FY27 volume (130 MW); 7.5% in Q1 FY27", base: "Q2 FY27 volume", source: "deck p.7, p.10"}
+  - {name: "Modules: order book by buyer (within modules)", what_it_does: "Order book 8.2 GW at 30-Sep-2026, mainly non-DCR; key accounts (IPP, C&I, EPC) plus mid-market", share: "IPP 61%, C&I 16%, Govt 6%, EPC 17% of order book", base: "order book 30-Sep-2026", source: "deck p.8"}
+  - {name: "Solar cells (9 GW TOPCon, Gangaikondan)", what_it_does: "Captive TOPCon cell plant; first cell Dec 2026, commercial production Mar 2027 (in build, not yet operating)", share: "not_in_document (no revenue yet)", base: "n/a", source: "deck p.12, p.16; concall: transcript_Nov_2026.txt p.5"}
+  - {name: "Ingot and wafer (9 GW, planned)", what_it_does: "Board-approved 9 GW ingot-wafer plant on the cell-fab site; ingot-to-module for ALMM List-III; 12 GW total value-chain plan with 3 GW provision", share: "not_in_document (not yet built)", base: "n/a", source: "deck p.16; concall: transcript_Nov_2026.txt p.5, p.8"}
+  - {name: "BESS assembly and cells (VSL PowerHive Pvt Ltd)", what_it_does: "Battery energy storage: utility containers (5 MWh and 6.25 MWh) and C&I cabinets; 7.5 GWh assembly phase 1, then 7.5 GWh cell manufacturing phase 2, 15 GWh total. Stake held by Vikram Solar not stated in pack", share: "not_in_document (not yet operating)", base: "n/a", source: "deck p.14, p.16; concall: transcript_Nov_2026.txt p.5-6"}
+  - {name: "VION low-voltage storage brand (within BESS)", what_it_does: "Home UPS batteries, advanced-chemistry cell modules, e-rickshaw packs; 300+ distributors reported on the call", share: "not_in_document", base: "n/a", source: "deck p.15; concall: transcript_Nov_2026.txt p.6"}
+company_leads_with:
+  - {fact: "Q2 FY27 PAT Rs 5.9 cr vs Rs 128 cr in Q2 FY26 (-95.4% YoY); EBITDA Rs 101 cr vs Rs 235 cr (-56.9%); EBITDA margin 9.4% vs 21.2%", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.18"}
+  - {fact: "1 GW of US export orders removed from the order book after US Section 232 minimum import price and 15% duty; closing book 8.2 GW vs 7.9 GW at 30-Jun-2026 (1.0 GW is about 13% of 7.9 GW (d) 1.0 / 7.9 = 0.127)", period: "30-Sep-2026", base: "order book", source: "deck p.8 (footnote *); concall: transcript_Nov_2026.txt p.4"}
+  - {fact: "Order intake about 1.7 GW in Q2 FY27, +113% QoQ: key accounts 1.3 GW (IPP, C&I, EPC, PM-KUSUM) and mid-market 400 MW", period: "Q2 FY27", base: "order intake", source: "deck p.4, p.8; concall: transcript_Nov_2026.txt p.4"}
+  - {fact: "Sales volume 591 MW, -41.2% QoQ (from 1,006 MW) and -24.6% YoY; management cites IPP offtake deferred for land and evacuation issues, and C&I timing after ALMM List-II clarity on 18-Jul", period: "Q2 FY27", base: consolidated, source: "deck p.4, p.6; concall: transcript_Nov_2026.txt p.4"}
+  - {fact: "Distribution volume 259 MW, +80% QoQ (from 145 MW); DCR volume 130 MW, +71% QoQ; DCR share of volume 7.5% to 22.0%", period: "Q2 FY27 vs Q1 FY27", base: "sales volume", source: "deck p.9, p.10, p.7"}
+  - {fact: "EBITDA per Wp Rs 1.71 vs Rs 1.25 in Q1 FY27 (+37% QoQ), attributed by management to channel mix (distribution and DCR) despite lower volume", period: "Q2 FY27", base: consolidated, source: "deck p.6; concall: transcript_Nov_2026.txt p.6"}
+  - {fact: "First cell out for the 9 GW TOPCon cell plant expected Dec 2026, commercial production Mar 2027 (management reiterated on call)", period: "Dec 2026 to Mar 2027", base: "Gangaikondan plant", source: "deck p.12; concall: transcript_Nov_2026.txt p.5"}
+memory_draft_check: []
+kpis:
+  - {id: sales_volume_mw, name_in_document: "Sales volume (MW)", unit: "MW", disclosed: yes, where: "deck p.4, p.6", kind: own, latest: {value: 591, period: "Q2 FY27", base: consolidated, source: "deck p.6"}}
+  - {id: revenue_cr, name_in_document: "Revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.4, p.6, p.18", kind: own, latest: {value: 1077, period: "Q2 FY27", base: consolidated, source: "deck p.18"}}
+  - {id: ebitda_cr, name_in_document: "EBITDA (excludes other income)", unit: "Rs cr", disclosed: yes, where: "deck p.4, p.6, p.18", kind: own, latest: {value: 101, period: "Q2 FY27", base: consolidated, source: "deck p.18"}}
+  - {id: ebitda_per_wp, name_in_document: "EBITDA (Rs/Wp)", unit: "Rs/Wp", disclosed: yes, where: "deck p.4, p.6", kind: own, latest: {value: 1.71, period: "Q2 FY27", base: consolidated, source: "deck p.6"}}
+  - {id: pat_cr, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 5.9, period: "Q2 FY27", base: consolidated, source: "deck p.18"}}
+  - {id: order_book_gw, name_in_document: "Total order book", unit: "GW", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 8.2, period: "30-Sep-2026", base: "order book", source: "deck p.8"}}
+  - {id: order_intake_gw, name_in_document: "Orders added in quarter", unit: "GW", disclosed: yes, where: "deck p.4, p.8", kind: own, latest: {value: 1.7, period: "Q2 FY27", base: "order intake", source: "deck p.4"}}
+  - {id: dcr_share_volume, name_in_document: "DCR share of invoiced volume", unit: "%", disclosed: yes, where: "deck p.7, p.10", kind: own, latest: {value: 22.0, period: "Q2 FY27", base: "sales volume", source: "deck p.7"}}
+  - {id: distribution_share_volume, name_in_document: "Distribution share of volume", unit: "%", disclosed: yes, where: "deck p.4, p.7, p.9", kind: own, latest: {value: 44, period: "Q2 FY27", base: "sales volume", source: "deck p.7"}}
+  - {id: distributors_count, name_in_document: "Distributors", unit: "count", disclosed: yes, where: "deck p.9; concall p.4", kind: own, latest: {value: 133, period: "Q2 FY27", base: "network", source: "deck p.9"}}
+  - {id: net_debt_cr, name_in_document: "Gross debt / net debt", unit: "Rs cr", disclosed: yes, where: "concall: transcript_Nov_2026.txt p.7; deck p.19 (cash)", kind: own, latest: {value: 547, period: "30-Sep-2026", base: consolidated, source: "concall: transcript_Nov_2026.txt p.7"}}
+  - {id: installed_capacity_gw, name_in_document: "Production capacity (modules)", unit: "GW", disclosed: yes, where: "deck p.16, p.26", kind: own, latest: {value: 15.5, period: "30-Sep-2026", base: consolidated, source: "deck p.26 (Oragadam 1.3 + Vallam 5 + Gangaikondan 6 + Falta SEZ 3.2 = 15.5 (d))"}}
+  - {id: capacity_utilisation, name_in_document: "CUF / capacity utilisation", unit: "%", disclosed: no, where: "concall: transcript_Nov_2026.txt p.11 (qualitative only)", kind: own, latest: null}
+guidance:
+  - {item: "Cell plant (9 GW TOPCon) timing", status: given, value: "First cell Dec 2026; sequential commissioning Jan-Mar 2027; commercial production Mar 2027", perimeter: "Gangaikondan cell plant only", source: "deck p.12; concall: transcript_Nov_2026.txt p.5, p.12"}
+  - {item: "Volume next quarter (Q3 FY27)", status: given, value: "about 1 GW (analyst read-back accepted by CEO as a fair estimate)", perimeter: "perimeter not stated", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Volume H2 FY27", status: given, value: "order book to convert; volumes substantially higher than H1; no number given", perimeter: "perimeter not stated", source: "concall: transcript_Nov_2026.txt p.7, p.10, p.13"}
+  - {item: "EBITDA per Wp peak H2 FY27", status: given, value: "held at around Q2 level (Rs 1.71/Wp)", perimeter: "perimeter not stated (per-Wp peak, consolidated implied)", source: "concall: transcript_Nov_2026.txt p.7, p.11"}
+  - {item: "Revenue growth or EBITDA margin FY27 (numeric)", status: none_stated_by_company, value: "management declined to quantify; 10% margin question not answered with a number", perimeter: "perimeter not stated", source: "concall: transcript_Nov_2026.txt p.11, p.13"}
+  - {item: "Cell margin uplift after captive cells", status: given, value: "'margins will almost double from the present DCR margins of the procured cells' (no number for company margin)", perimeter: "DCR cell margin, not company EBITDA", source: "concall: transcript_Nov_2026.txt p.8"}
+  - {item: "Order book execution", status: given, value: "60-70% of 8.2 GW executed over 12-18 months; book primarily non-DCR", perimeter: "order book 30-Sep-2026", source: "concall: transcript_Nov_2026.txt p.8"}
+  - {item: "Capacity: integrated plan", status: given, value: "12 GW value chain (ingot, wafer, cell) intact; 9 GW phase 1 plus 3 GW provision", perimeter: "Gangaikondan site", source: "concall: transcript_Nov_2026.txt p.8; deck p.16"}
+  - {item: "Ingot-wafer 9 GW commissioning", status: given, value: "mid FY29, matched to ALMM List-III; deck says FY29-30", perimeter: "Gangaikondan ingot-wafer", source: "concall: transcript_Nov_2026.txt p.14; deck p.16"}
+  - {item: "BESS phase 1 (7.5 GWh) commercial operations", status: given, value: "Apr 2027 (Q1 FY28)", perimeter: "PowerHive BESS assembly, Chennai", source: "deck p.14; concall: transcript_Nov_2026.txt p.5-6"}
+  - {item: "BESS 15 GWh total", status: given, value: "Mar 2030 (deck); commissioning in 2030 (concall)", perimeter: "PowerHive, 7.5 GWh x 2 phases", source: "deck p.14; concall: transcript_Nov_2026.txt p.5, p.14"}
+  - {item: "ALMM List-II enlistment", status: given, value: "planned Q4 FY27 once lines commission; 30-40 days for result after inspection", perimeter: "cell line", source: "concall: transcript_Nov_2026.txt p.11"}
+  - {item: "Capex: Gangaikondan (6 GW module plus 9 GW cell)", status: given, value: "Rs 5,800 cr project cost; about Rs 1,700 cr spent to date; about Rs 3,800 cr planned in H2 FY27 (timing conflict)", perimeter: "Gangaikondan project", source: "concall: transcript_Nov_2026.txt p.7, p.14"}
+  - {item: "Capex: 9 GW cell", status: given, value: "about Rs 4,500 cr (about Rs 500 cr/GW)", perimeter: "9 GW cell only", source: "concall: transcript_Nov_2026.txt p.8"}
+  - {item: "Capex: 9 GW ingot-wafer", status: given, value: "about Rs 5,600 cr (about Rs 620 cr/GW)", perimeter: "9 GW ingot-wafer only", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {item: "Capex: BESS 7.5 GWh", status: given, value: "about Rs 3,600 cr, spread over commissioning dates", perimeter: "BESS phase 1", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {item: "Funding mix of Gangaikondan", status: given, value: "about one-third equity, two-thirds debt", perimeter: "Gangaikondan project", source: "concall: transcript_Nov_2026.txt p.7"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Shareholders' funds Rs 3,200 cr; fixed assets Rs 2,400 cr (31-Mar-2026: Rs 3,168 cr and Rs 1,545 cr)", balance_sheet_date: "30-Sep-2026 (H1 FY27)", base: consolidated, source: "deck p.19"}
+  - {fact: "Gross debt Rs 632 cr, net debt Rs 547 cr; net debt/equity 0.17 (d) 547 / 3,200 = 0.17", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "concall: transcript_Nov_2026.txt p.7"}
+  - {fact: "Cash and equivalents Rs 84 cr at period end (consistent with gross less net debt, Rs 85 cr, rounding)", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.19"}
+  - {fact: "Q2 FY27 PAT Rs 5.9 cr; H1 FY27 PAT Rs 26 cr; H1 EBITDA Rs 227 cr", period: "Q2 FY27 and H1 FY27", base: consolidated, source: "deck p.18"}
+  - {fact: "Net cash flow from operating activities H1 FY27 Rs -190 cr (H1 FY26 Rs +513 cr)", period: "H1 FY27", base: consolidated, source: "deck p.19"}
+  - {fact: "Gangaikondan (6 GW module plus 9 GW cell) project cost Rs 5,800 cr; spent about Rs 1,700 cr; Rs 3,800 cr planned in H2 FY27", period: "to Nov-2026", base: "Gangaikondan project", source: "concall: transcript_Nov_2026.txt p.7"}
+  - {fact: "9 GW cell capex about Rs 4,500 cr; 9 GW ingot-wafer about Rs 5,600 cr; BESS 7.5 GWh about Rs 3,600 cr", period: "planned", base: "per project", source: "concall: transcript_Nov_2026.txt p.8, p.10"}
+  - {fact: "Share count and market price: not in this document; no market cap computed", source: "not_in_this_document (deck and concall)"}
+  - {fact: "Broker target price: none in pack", source: "not_in_this_document"}
+break_signals:
+  - {signal: "Q2 FY27 PAT Rs 5.9 cr vs Rs 128 cr a year earlier (-95.4%); EBITDA margin 9.4% vs 21.2%", source: "deck p.18"}
+  - {signal: "Operating cash flow H1 FY27 Rs -190 cr vs Rs +513 cr in H1 FY26", source: "deck p.19"}
+  - {signal: "Sales volume 591 MW in Q2 FY27, -41.2% QoQ, -24.6% YoY; industry installations down 25% QoQ", source: "deck p.4; concall: transcript_Nov_2026.txt p.4, p.6"}
+  - {signal: "IPP share of Q2 FY27 volume 1% (IPPs hold 61% of the order book)", source: "deck p.7, p.8"}
+  - {signal: "1 GW of export orders removed (US Section 232 minimum import price and 15% duty)", source: "deck p.8; concall: transcript_Nov_2026.txt p.4"}
+  - {signal: "Management describes module-only non-DCR pricing competition across the industry as the margin driver in H1 FY27", source: "concall: transcript_Nov_2026.txt p.7"}
+  - {signal: "Other current assets rose (analyst cites about Rs 360 cr to Rs 620 cr); management attributes to capex vendor and DCR supplier advances, expected to recover in Q3-Q4", source: "concall: transcript_Nov_2026.txt p.12"}
+  - {signal: "Rs 50 cr (question) or Rs 150 cr (answer) withheld or in dispute over safeguard duty; resolution timing not given", source: "concall: transcript_Nov_2026.txt p.12-13"}
+web_facts: []
+flags: []

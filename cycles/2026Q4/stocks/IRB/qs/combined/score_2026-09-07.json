@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "IRB",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Infrastructure — Roads / Toll / EPC",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 8,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.7,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Completed refinancing of ~₹11,000 crore across six SPVs at the AAA-rated Trust, cutting borrowing costs by ~160 bps and expected to save ~₹180 crore annually — a delivered, recurring P&L uplift",
+      "Completed refinancing of ~₹3,700 crore for the Mumbai–Pune Expressway, lowering borrowing cost by ~65 bps and adding ~₹25 crore annual interest savings",
+      "Average daily toll collections across the entire portfolio rose to ~₹27 crore vs ₹21.4 crore YoY (26% growth), evidencing strong operating momentum",
+      "Private InvIT ADT at ₹13.35 crore, up 45% YoY; sharp rise in InvIT distributions (Private InvIT distribution ~₹200 crore; IRB share ~₹102 crore vs ₹27 crore YoY)",
+      "EBITDA up 17% YoY to ₹1,188 crore; PAT up 51% YoY to ₹306 crore, aided by lower finance costs and higher recurring asset income",
+      "Binding term sheet to transfer two BOT assets for EV ₹4,605 crore (fourth B.E.S.T. cycle) reinforces capital recycling to fund growth without additional sponsor equity and strengthens the platform"
+    ],
+    "rss": [
+      "Construction segment income declined to ₹967 crore from ₹1,220 crore YoY, indicating softer execution and revenue pressure in EPC",
+      "No new orders in the quarter; management cited very slow project award activity, pointing to muted near-term inflows",
+      "TOT-20/21/22 bidding pushed to late August after higher upfront capex requirements, creating timing delays and added capital intensity",
+      "Some BOT projects failed to attract bidders due to toll economics, highlighting selective viability risk in the opportunity set",
+      "Mitigations articulated but still developing: pivot toward higher recurring BOT/InvIT/O&M mix, capital recycling via B.E.S.T., and expectation of stronger H2 inflows",
+      "Large order book of ~₹44,100 crore and ₹800–900 crore change-of-scope work provide some execution runway, but do not fully offset award-timing risk"
+    ],
+    "bos": [
+      "Broker upgrades IRB to Buy with a SOTP target price of Rs29 vs CMP Rs20, indicating upside conviction and anticipated re-rating",
+      "Signed definitive agreements to monetise two BOT assets (enterprise value ~Rs46–47.3bn) provide a concrete, near-term capital recycling catalyst",
+      "Refinancing at SPV and Trust levels (Rs37bn and Rs110bn) reduced borrowing costs by 65bps/160bps and lowered net D/E to 0.51x, directly supporting earnings and investment capacity",
+      "Mix shift toward higher-margin BOT/InvIT lifted consolidated EBITDA margin to 56.9% in Q1FY27 (~+860bps YoY), anchoring the margin-expansion thesis",
+      "Visible, actionable growth pipeline: active TOT/BoT tenders aggregating Rs454.43bn (e.g., TOTB-20/21/22) and 17 projects (1,693 km) proposed for monetisation",
+      "Improving toll-collection momentum (avg ~Rs270m/day vs ~Rs214m/day last year) and a sizeable order backlog (~Rs441bn) reinforce earnings visibility"
+    ],
+    "brs": [
+      "Worst risk flagged: delays in inflows/monetisation and traffic growth shortfalls that would directly undermine cash-flow assumptions and the SOTP valuation",
+      "Concession concentration risk noted — shortfalls on key routes would materially impact cash flows",
+      "Free-cash-flow conversion is sensitive to working-capital swings and capex; deviations could affect valuation",
+      "Refinancing benefits could be one-off; a rise in new funding costs would weaken the deleveraging path",
+      "No governance/regulatory or fraud flags cited by the broker; sentiment remains aligned with a Buy rating despite execution and traffic risks"
+    ],
+    "nps": [
+      "Asset monetization: transfer of two operational BOT highway projects with ~₹4,605 crore enterprise value to IRB InvIT Fund (public InvIT), with IRB continuing as project manager; expected to add ~₹2,400 crore to O&M order book and advance capital recycling without new sponsor equity (2026-07-02)",
+      "Operational momentum: reported 26% YoY increase in gross toll collection for July 2026 (2026-08-10), signaling strong traffic and revenue traction",
+      "Operational momentum: May toll revenue up 25% YoY to ₹8.43 billion; management attributed growth to sustained traffic across projects (2026-06-09)",
+      "Capital allocation: board-approved investment of ₹3.51 billion into units of IRB InvIT Fund, indicating continued strategic commitment to the InvIT platform (2026-08-26)"
+    ],
+    "nns": [
+      "Minor company-specific negative: article notes IRB’s stock declined 1% in Q1 FY27 despite small increases in promoter (to 30.81%, +0.02 pp), mutual fund (to 4.72%, +0.11 pp), and FPI holdings (to 7.07%, +0.03 pp); framed within a 10-company comparison (2026-08-04)",
+      "No reports in the window of enforcement actions (CBI/SEBI/ED/IT), fraud/accounting issues, major defaults, or regulatory penalties tied to IRB",
+      "Remaining coverage focuses on positive/neutral developments (toll revenue growth, asset monetization to InvIT, quarterly revenue/PAT disclosure), with no company-specific operational setbacks identified"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": 38,
+      "news": 0
+    },
+    "max_age_days": 38,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRB/concall/Q1FY27/score_6a7553944e7abff3c67721ae.json",
+      "anchor_date": "2026-08-06T16:19:09.000Z",
+      "age_days": 32,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7553944e7abff3c67721ae",
+        "run_name": "IRB_Q1FY27_6a7553944e7abff3c67721ae"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRB/broker/Q1FY27/score_403e93660361c7f4492fa0d2_n1.json",
+      "anchor_date": "2026-07-31",
+      "age_days": 38,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "403e93660361c7f4492fa0d2"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRB/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

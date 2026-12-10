@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "ATLANTAELE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / electrical equipment (power transformers)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record Q1 FY27 order inflow of INR 972.42 crore; order book at INR 3,116.63 crore with ~INR 2,400 crore expected to be executed in FY27, materially strengthening near-term revenue visibility",
+      "Delivered strong operational performance: revenue up 48% y/y to INR 466.33 crore; EBITDA up 58.1% to INR 77.10 crore; EBITDA margin at 16.5% (three-year high)",
+      "Concrete large-order wins disclosed: INR 291.68 crore from RVPNL and INR 285.15 crore from Punjab State Utility",
+      "Move up the value chain evidenced by Power Grid approval for 400 kV manufacturing at Vadod Unit 4 and ~INR 275 crore of 400 kV transformers/reactors in the order book",
+      "Capacity-led growth in motion: dedicated inverter-duty transformer facility on track to commission before year-end adding ~5,000 MVA; backward-integration (tank & radiator) facility progressing",
+      "Export growth lever initiated: at least one export order secured for execution this year; medium-term export revenue target ~15%",
+      "Management reiterated FY27 ~40% revenue growth and guided margins ~16%–18%, with stronger execution expected in H2"
+    ],
+    "rss": [
+      "Unresolved 765 kV short-circuit test compliance issue with Power Grid remains open, creating execution/regulatory uncertainty per management",
+      "Mitigation still developing: 315 MVA mandatory short-circuit test planned for early next quarter; 400 kV commercialization only from next financial year",
+      "765 kV capability dependent on a technical tie-up pending government approvals; order window targeted by end of the current financial year, indicating timeline risk",
+      "Risk appears bounded to EHV/765 kV segment: current strength in 220 kV (55%+ of orders) and Power Grid approval for 400 kV at Vadod Unit 4 support core execution",
+      "No legal/regulatory enforcement or governance issues acknowledged; input-cost pressures described as manageable via pass-through; working capital stable at 72 days"
+    ],
+    "bos": [
+      "Broker reiterates Buy with TP INR1,950 vs CMP INR1,614 (+21%) after a results beat, signaling conviction in upside",
+      "Named, dated catalyst: 400kV transformer mandatory short-circuit test scheduled by early 3QFY27, expected to unlock commercialization and meaningful order inflows (ref. INR3b 400kV order)",
+      "Capacity catalyst: IDT facility commissioning by end-CY26 adding ~5,000 MVA dedicated capacity to support growth and margins",
+      "Thesis anchored to commercialization of higher-kV platforms and backward integration, with medium-term EBITDA margin aspiration of 17–18%",
+      "Visibility from a robust order book of ~INR31–32b, with ~INR24b executable within FY27",
+      "Multi-year growth embedded in forecasts (FY26–29 revenue/EBITDA/PAT CAGRs of 31%/34%/40%) supported by higher-kV ramp and rising exports"
+    ],
+    "brs": [
+      "Most material risk: delays or failure in short-circuit testing/qualification for 400kV/765kV platforms; the revenue ramp and margin uplift are explicitly contingent on these gating approvals",
+      "Regulatory/input-cost risk: adverse outcome or extension of DGTR/anti-dumping investigations on CRGO steel imports could raise raw-material costs and pressure margins",
+      "Working-capital/cash-conversion risk: lumpy OCF/FCF with NWC days potentially rising to ~91 in outer years may stress liquidity or necessitate external funding if collections slip",
+      "Execution/margin risk from pass-through lag in raw-material inflation (sequential margin dip cited due to timing)",
+      "Adoption/supply-chain risks: customers' non-acceptance of higher-kV transformers and supply-chain disruptions could affect volumes and mix",
+      "No governance or enforcement actions flagged; broker sentiment remains Buy, indicating risks are seen as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 44,
+      "broker": 47,
+      "news": 0
+    },
+    "max_age_days": 47,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ATLANTAELE/concall/Q1FY27/score_6a68249401da9335ff4815e8.json",
+      "anchor_date": "2026-07-25T16:20:09.000Z",
+      "age_days": 44,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a68249401da9335ff4815e8",
+        "run_name": "ATLANTAELE_Q1FY27_6a68249401da9335ff4815e8"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ATLANTAELE/broker/Q1FY27/score_c8d89f10f8fd5fbaaa0290c1_n1.json",
+      "anchor_date": "2026-07-22",
+      "age_days": 47,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "c8d89f10f8fd5fbaaa0290c1"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ATLANTAELE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:15+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

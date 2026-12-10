@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "POWERMECH",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for POWERMECH in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for POWERMECH in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for POWERMECH in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for POWERMECH in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Significant order win: Rs 9.7 billion (~$102m) O&M contract from Vedanta Power for a 2x600 MW thermal plant in Chhattisgarh over 60 months (2026-09-09) — a large, multi‑year, company-specific revenue driver",
+      "Material O&M win: Rs 5.49 billion (~$57.2m) contract from Moxie Power Generation with 60‑month tenor; shares rose ~3.8% pre-open and ~3.4% to Rs 2,478.7 on the news (2026-09-30)",
+      "State utility O&M award: Rs 2.7 billion contract from Telangana Power Generation Corporation for Yadadri TPS (CHP/AHP, 3-year scope); shares up as much as 3.2% post‑announcement (2026-09-29)",
+      "Additional new business flow: Rs 3.27 billion order announced (2026-10-19), reinforcing sustained order intake momentum",
+      "Further order inflow: unit secured a $52.1 million (~Rs 4.3 billion) order (2026-11-06), adding to executable pipeline"
+    ],
+    "nns": [
+      "No enforcement actions, fraud allegations, or defaults reported in any article within the window (no CBI/SEBI/ED/IT actions mentioned)",
+      "The only clearly negative‑toned item is a generic 'Key Risks' overview (2026-09-11) that lists potential risks but cites no adverse event or confirmed setback",
+      "Quarterly result coverage (Q2) was neutral, with no press-reported miss, dispute, or executive exit (2026-11-11)",
+      "Market reactions to multiple order wins were positive (e.g., 3.2%–3.8% share price upticks), and no company‑specific negative developments surfaced to offset these"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for POWERMECH in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for POWERMECH in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERMECH/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

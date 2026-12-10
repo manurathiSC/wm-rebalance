@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "QPOWER",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods — electrical equipment / power transmission",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book crossed INR2,000 crores for the first time (ex-Winwin), indicating strong forward revenue visibility",
+      "Key capacity transitioned from commissioning to manufacturing: Sangli coil factory commenced operations on 20 Oct with ISO audit done; PCS/BESS plant in Nigde, Turkey is in full manufacturing mode with billing expected this quarter",
+      "High-voltage traction: secured 800 kV HVDC porcelain insulator order; targeting 400/765 kV and HVDC segments, reinforcing premium transmission positioning",
+      "Endoks PCS/BESS capacity at 4 GW with ~1 GW already ordered; management cites INR1,500–2,000 crores revenue potential at full utilization",
+      "Profitability inflecting: PAT INR63.33 crores, up 80.10% YoY; management expects consolidated margins to remain above 25%",
+      "Insulator vertical showing differentiated economics with 20%–25% EBIT on current India orders despite 8.25% duty and faster 6–9 month lead times vs industry ~18 months"
+    ],
+    "rss": [
+      "Execution headwinds explicitly acknowledged: supply-chain bottlenecks, extended procurement lead times, and logistics issues affecting schedules",
+      "Operational transition risk from new facilities and plant transfers; management guides Q3 may be subdued due to factory transitions and workforce movement",
+      "Working-capital stretch: reverse cable integration expected to add ~4 months to WC cycles; ~INR300 crores WC needed for first two years tied to cable/components with 24–36 month recovery",
+      "Margin pressure risks from low-margin PCS mix (10%–12% EBIT), fixed-price contracts, and commodity inflation in copper/aluminum/resins/paints",
+      "PCS/BESS India market not viable near term due to regulatory/warranty/contingent liability constraints, forcing export focus and delaying local monetization",
+      "Commissioning/qualification delays: ~60 customer audits over ~6 months before full commercialization; hyperinflation impact of ~INR4 crores in H1",
+      "Mitigations articulated but still developing: procurement discipline and supplier diversification, pricing buffers in fixed-price orders, Turkey operations fully FX-hedged, planned QIP fundraise with INR300 crores earmarked for WC"
+    ],
+    "bos": [
+      "no broker score for QPOWER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for QPOWER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Nov 30, 2026: Successfully raised INR 5.7 billion via QIP, a material, company-specific capital-markets event",
+      "Marquee participation: Norway’s sovereign wealth fund bought 35.1% of QIP shares; ICICI Prudential and Valuequest also took part, signaling strong institutional validation",
+      "Immediate market reaction: stock rose 7.9% to INR 1,615.5 on the announcement; YTD up 117.3%, indicating positive reception",
+      "QIP closure and pricing confirmed on Nov 27, 2026: 3.9 million shares allocated at INR 1,458.76, evidencing completion and demand",
+      "Stated use of proceeds includes working capital and acquisition of Winwin Speciality Insulators (Nov 26, 2026), indicating strategic expansion",
+      "Operational milestone: commenced manufacturing at new global coil factory in Sangli (Oct 20, 2026), implying capacity expansion"
+    ],
+    "nns": [
+      "Sep 2, 2026: Company deferred consideration of a proposed preferential issue (negative margin ~ -0.40), a minor administrative setback",
+      "The same Sep 2 item bundled with management re-appointment suggests no immediate operational disruption, limiting severity",
+      "No news in the window reports enforcement actions, fraud/accounting issues, or defaults — auto-cap triggers are absent",
+      "Other contemporaneous coverage (QIP completion and factory commissioning) is positive/neutral, indicating the negative item is isolated and non-recurring"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/QPOWER/concall/Q2FY27/score_6af53516513529a3b5fb385d.json",
+      "anchor_date": "2026-11-07T17:36:15.000Z",
+      "age_days": 24,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af53516513529a3b5fb385d",
+        "run_name": "QPOWER_Q2FY27_6af53516513529a3b5fb385d"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for QPOWER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/QPOWER/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

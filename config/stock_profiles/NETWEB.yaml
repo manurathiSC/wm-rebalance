@@ -1,5 +1,7 @@
 ticker: NETWEB
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/NETWEB.txt", kind: input_pack, period: "Q2 FY27", doc_date: 2026-12-10}
@@ -46,7 +48,7 @@ kpis:
   - {id: top10_customer_share, name_in_document: "Customer concentration, top 10", unit: "% of revenue from operations", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 85.2, period: "H1 FY27 (FY26: 76.4%)", base: "revenue from operations, excludes other operating revenue", source: "deck p.13"}}
   - {id: top5_customer_share, name_in_document: "Customer concentration, top 5", unit: "% of revenue from operations", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 76.5, period: "H1 FY27 (FY26: 62.2%)", base: "revenue from operations, excludes other operating revenue", source: "deck p.13"}}
   - {id: repeat_customer_revenue, name_in_document: "Revenue from repeat customers", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 94.4, period: "H1 FY27 (FY26: 75.6%)", base: "revenue from operations", source: "deck p.13"}}
-  - {id: new_customers_onboarded, name_in_document: "New customers onboarded", unit: "count", disclosed: yes, where: "deck p.13 (see flags for concall figure)", kind: own, latest: {value: 49, period: "H1 FY27 (FY24 171, FY25 147, FY26 131)", base: "not labelled", source: "deck p.13; (d) 171 + 147 + 131 + 49 = 498"}}
+  - {id: new_customers_onboarded, name_in_document: "New customers onboarded", unit: "count", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 49, period: "H1 FY27 (FY24 171, FY25 147, FY26 131)", base: "not labelled", source: "deck p.13; (d) 171 + 147 + 131 + 49 = 498"}}
   - {id: roce_annualised, name_in_document: "ROCE (annualised)", unit: "%", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 38.6, period: "Sep 2026 (annualised)", base: "company-defined", source: "deck p.6, p.12 (footnote 10)"}}
   - {id: roe_annualised, name_in_document: "ROE (annualised)", unit: "%", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 31.4, period: "Sep 2026 (annualised)", base: "company-defined", source: "deck p.6, p.12 (footnote 9)"}}
 guidance:
@@ -61,9 +63,22 @@ guidance:
   - {item: "Physical AI and quantum monetisation", status: none_stated_by_company, value: "management declined to give monetisation timing or size", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (physical AI bullet)"}
   - {item: "Capex plan", status: not_in_this_document, value: null, source: "deck (pp.1-22) and concall files read; neither gives a capex figure"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (pp.1-22) and concall files read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, receivable_days, roce]
+  not_used: ["pb (asset-light, book value is not the earning base)", "ev_ebitda_ttm alone (net cash and working capital swing it)"]
+  reason: "GPU and HPC systems maker with lumpy orders and heavy working capital; earnings read against the 5-year average with the order book, which matters more because the 5-year base is short and low."
+  follows: "ai_dc/compute_it note section 4 (default kept)"
+  needs_input:
+    - "order_book_cover: order book Rs 26,290 Mn and L1 Rs 6,525 Mn at 30-Sep-26 (deck p.15) are in valuation_inputs, metric not yet computed by code"
+    - "receivable_days: not in valuation_inputs, not computed by code"
+    - "roce: not in valuation_inputs, not computed by code"
+    - "post-QIP net cash at 30-Sep-26 (deck p.12) vs FY-end net debt used by code"
+    - "pe_on_5y_avg_eps is very wide for this stock and weak as an anchor; manager to confirm it stays primary (LTM vs 5-year average EPS is the alternative read)"
 valuation_inputs:
-  - {fact: "H1 FY27 revenue Rs 21,430 Mn; operating EBITDA Rs 3,230 Mn (see flags); PAT Rs 2,220 Mn; FY26 revenue Rs 21,836 Mn, PAT Rs 2,058 Mn", base: "not labelled", period: "H1 FY27; FY26", source: "deck p.11"}
+  - {fact: "H1 FY27 revenue Rs 21,430 Mn; operating EBITDA Rs 3,230 Mn; PAT Rs 2,220 Mn; FY26 revenue Rs 21,836 Mn, PAT Rs 2,058 Mn", base: "not labelled", period: "H1 FY27; FY26", source: "deck p.11"}
   - {fact: "Equity share capital Rs 119 Mn and other equity Rs 20,923 Mn; net worth Rs 21,041 Mn at 30 Sep 2026 (d) 119 + 20,923 = 21,042, rounding", balance_sheet_date: "30 Sep 2026 (post-QIP)", base: "not labelled", source: "deck p.12"}
   - {fact: "Net debt (net cash) Rs -136 Mn: borrowings Rs 3,213 Mn, lease liabilities Rs 115 Mn, free cash Rs 3,464 Mn (d) 3,213 + 115 - 3,464 = -136", balance_sheet_date: "30 Sep 2026 (post-QIP)", base: "not labelled", source: "deck p.12"}
   - {fact: "Diluted EPS (annualised) Rs 23.54 for Q2 FY27; Rs 38.60 for H1 FY27 (annualised per deck footnote)", base: "not labelled", period: "Q2 FY27; H1 FY27", source: "deck p.11"}
@@ -80,8 +95,4 @@ break_signals:
   - {signal: "Pipeline conversion about 60%; order book growth depends on conversion of pipeline and L1", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (pipeline conversion bullet)"}
   - {signal: "New products and timing: Vera Rubin commercial sales targeted January; physical AI and quantum at early stage with no timing or size", source: "concall: Plan_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json (Vera Rubin bullet; physical AI bullet)"}
 web_facts: []
-flags:
-  - {type: total_mismatch, detail: "H1 FY27 operating EBITDA Rs 3,230 Mn (deck p.7, p.11) vs Q2 Rs 1,973 Mn + Q1 Rs 1,205 Mn = Rs 3,178 Mn (deck p.11) (d). H1 other income Rs 161 Mn (deck p.11) vs Q2 Rs 129 Mn + Q1 Rs 85 Mn = Rs 214 Mn (d). PBT (Rs 2,968 Mn H1) and PAT tie to the quarters"}
-  - {type: count_mismatch, detail: "New customers in H1 FY27: 449 (concall Pos_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.json, Customer Diversification bullet) vs 49 (deck p.13, 'New customers onboarded'). The deck's FY24 to H1 FY27 series 171 + 147 + 131 + 49 = 498 matches the concall's 'nearly 500'"}
-  - {type: text_vs_table, detail: "Deck p.13 text says 'limited customer concentration', but its own table shows top 10 customers at 85.2% of H1 FY27 revenue (FY26: 76.4%; FY24: 64.5%) and top 5 at 76.5% (FY26: 62.2%)"}
-  - {type: total_mismatch, detail: "Order book plus L1: concall OverallSummary says the total 'could take to about INR 3,100 to 3,200 crores' (OverallSummary_NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8.txt). Its own figures give Rs 2,629 cr + Rs 653 cr = Rs 3,282 cr (d). Conditional wording, but the range does not match the sum"}
+flags: []

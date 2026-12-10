@@ -1,5 +1,7 @@
 ticker: APLAPOLLO
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/APLAPOLLO/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-26}
@@ -47,13 +49,21 @@ guidance:
   - {item: "Volume growth, APL Apollo and roofing (core)", status: given, value: "15% volume growth in FY27; at least 15%-20% YoY in core businesses; double-digit growth in H2", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "Absolute EBITDA", status: given, value: "above Rs 2,200 crore this year; above Rs 2,500 crore next year; about Rs 3,000 crore by FY2028, if Dubai, steel supply and freight normalise", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "EBITDA per ton", status: given, value: "about Rs 6,000 sustainable; Q3 FY27 above Rs 6,000; FY28 Rs 6,000-6,500 possible if held two quarters", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
-  - {item: "Capacity expansion", status: given, value: "7 Mn t greenfield and brownfield plus 1 Mn t debottlenecking over two years (see flags: deck p.11 shows a different total)", source: "concall: Pos_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json; concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
+  - {item: "Capacity expansion", status: given, value: "2 Mn t greenfield/brownfield plus 1 Mn t debottlenecking to reach 8 Mn t by FY28 (deck p.11; concall says 7 + 1 Mn t, see flags)", source: "deck p.11; concall: Pos_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json; concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "Dubai capacity and EBITDA", status: given, value: "300,000 t to 500,000 t by March 2027 (two new mills); Rs 8,000-10,000 EBITDA per t on the expanded operation", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "Dubai near-term volume", status: none_stated_by_company, value: null, source: "concall: Neg_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "H2 FY27 cash items", status: given, value: "H2 EBITDA about Rs 1,200 crore; capex about Rs 200 crore; no dividend; FY27 free cash flow above last year's about Rs 1,300 crore", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "Net cash", status: given, value: "rise by Rs 600-700 crore to about Rs 2,300 crore", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "Steel supply and monthly volume", status: given, value: "supply to normalise from December; monthly volume about 4 lakh t possible", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [roce, pe_on_5y_avg_eps]
+  not_used: ["steel-style EBITDA multiple read without the growth question (valued like a growth industrial, not a steel maker)", "pe_ltm alone (flatters at a spread peak)"]
+  reason: "Structural-tube maker with high return on capital and volume-led growth; EV/EBITDA read with ROCE rather than as a steel spread."
+  follows: "metal/pipes_tubes note section 4 (ev_per_tonne not in the note's APL cross-check, dropped in favour of roce)"
+  needs_input: ["roce: not computed by code, no ROCE in valuation_inputs", "EBITDA definition: APL excludes other income, Welspun includes it; keep peers on one basis", "capacity: deck p.11 and concall disagree (profile flag); needed only if ev_per_tonne is reinstated", "volume guidance withdrawn by company (note section 9): no forward volume input in profile"]
 valuation_inputs:
   - {fact: "Net cash Rs 16,281 mn (H1 FY27); Rs 15,323 mn (FY26)", balance_sheet_date: "30-Sep-26 (H1 FY27)", base: consolidated, source: "deck p.18; deck p.20"}
   - {fact: "Dubai platform: ready to support about Rs 500 crore EBITDA now; about Rs 3,000 crore of business by FY2028 if conditions normalise; capex to 500,000 t by March 2027", revenue_or_profit: "not in pack", stake: "100% not stated; UAE Operations", perimeter: "UAE Operations (Dubai LLC)", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json; deck p.34"}
@@ -67,9 +77,4 @@ break_signals:
   - {signal: "Operating cash flow to EBITDA 69% in H1 FY27 vs 111% in FY26", source: "deck p.17"}
 web_facts: []
 flags:
-  - {type: capacity_mismatch, detail: "Deck p.11: total 8 Mn t by FY28 = 5 Mn t existing + 2 Mn t greenfield/brownfield + 1 Mn t debottlenecking (layout is garbled; read as 2 and 1). Concall Pos and Plan files: 7 Mn t greenfield/brownfield + 1 Mn t debottlenecking on top of 5 Mn t existing = 13 Mn t. Not reconciled."}
-  - {type: total_mismatch, detail: "FY26 net revenue Rs 230,790 mn (deck p.19) vs sum of Q1-Q4 FY26 quarters 224,604 mn (d) = 51,698 + 52,063 + 58,151 + 62,692 (deck p.19). Gap 6,186 mn is close to the Rs 6.19 bn traded-product regrouping in note 3 (deck p.19). Not reconciled."}
-  - {type: guidance_arithmetic, detail: "FY27 EBITDA stated as above Rs 2,200 crore (Plan file) vs H1 FY27 EBITDA Rs 9,891 mn (deck p.19) + H2 about Rs 1,200 crore (Plan file) = Rs 2,189 crore (d). Sum falls just short of the floor."}
-  - {type: unit_error_in_summary, detail: "Neg file: EBITDA target 'roughly Rs. 6,000 crore' falling to 'Rs. 5,500-5,600 crore'. Same figures are Rs per ton elsewhere (Plan file: EBITDA/t about Rs 6,000; deck p.19: Rs 5,999/t). Read as per ton; summary units wrong."}
-  - {type: classification_change, detail: "Deck p.20 footnote: Rs 14 bn fixed deposits moved from other financial assets into cash and cash equivalents for H1 FY27. Cash and bank balance FY26 19,847 vs H1 FY27 25,462 (deck p.20) is not like-for-like."}
-  - {type: unit_unclear, detail: "Plan file: SG Premium sales to rise 'Rs. 2,00,000 to Rs. 3,00,000 next quarter'. Unit not stated (likely tonnes). Not used as a number."}
+  - {type: capacity_mismatch, detail: "Capacity by FY28: deck p.11 shows 8 Mn t total (5 existing + 2 greenfield/brownfield + 1 debottlenecking; layout garbled); concall Pos/Plan say 7 Mn t greenfield/brownfield + 1 Mn t debottlenecking on 5 existing = 13 Mn t."}

@@ -1,0 +1,121 @@
+{
+  "part": "combined",
+  "ticker": "SHREECEM",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Cement / building materials",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 7,
+  "brs": 7,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "India sales volumes up 18% YoY to 9.31 MT; consolidated volumes up 14% YoY to 10.52 MT with utilization improving to 56%",
+      "Commissioned a new 3 MTPA cement mill in the UAE, lifting Union Cement Company’s capacity to 7 MTPA — an executed capacity addition, not just planned",
+      "Full-year volume guidance of 40–41 MT reiterated with management indicating the upper end may be achievable",
+      "Premium mix improved to 29% vs 21% last year (and 23% in the prior quarter); launched high-premium ‘Bangur Total’ with premium products priced INR25–40/ton above base",
+      "Sequential pricing improved (October stronger than September), supporting realizations alongside the premiumization strategy",
+      "Ready-mix business scaling: volumes up 153% YoY to 2.73 lakh m3 and revenue up 182% to INR129 crore; network expanded to 35 plants; EBITDA positive",
+      "Strong balance sheet with INR8,168 crore net cash and measured capex (INR895 crore in H1; INR700–800 crore expected in H2) enabling continued expansion"
+    ],
+    "rss": [
+      "Fuel cost inflation: landed fuel cost rose to INR2.09 per kCal (vs INR1.66 a year ago and INR1.95 in Q1) with guidance for INR2.15–2.20 next quarter",
+      "Blended cement production cost increased to INR4,636/ton (vs INR4,329 in June and INR4,245 in Sep’25); EBITDA/ton fell to INR966 from INR1,055",
+      "Seasonal softness and external disruptions (West Asia conflict, weak monsoon) led to sequential declines in India volumes, realizations, EBITDA and EBITDA/ton",
+      "Working capital strain: trade receivables increased by about INR300 crore, pressuring cash flows",
+      "Mitigations articulated but still developing: fuel mix shifted (pet coke down to ~11% from 66%; alternates up; TSR ~5% with more AFR capacity coming), freight costs reduced via shorter leads/rail discounts/data-driven fixation, and renewable power at 65.2% with ~80 MW more being added",
+      "Management expects Q3 costs broadly in line with Q2 and no material legal/regulatory/governance issues were disclosed; strong net cash (INR8,168 crore) provides resilience"
+    ],
+    "bos": [
+      "BUY rating with target price Rs 28,245 (vs CMP Rs 22,735) based on 15x FY28E EV/EBITDA, indicating defined upside framework",
+      "Named capacity catalysts: Union Cement 3 mtpa commissioned in UAE (lifting capacity to 7 mtpa) and Meghalaya integrated plant on track for Q4FY28 commissioning",
+      "Management-guided trigger: pricing/realization improvement expected in Q3 and H2, cited as near-term recovery driver",
+      "Thesis emphasizes deeper market penetration and rising premium-product mix to drive market share and realizations",
+      "Operational catalyst: freight optimisation and shorter runs/data-led measures targeted to sustain cost savings",
+      "Estimates upgraded on volumes (FY27E raised to 42.4 mtpa from 40.1; revenue to Rs 235.9 bn), reinforcing growth trajectory despite margin headwinds"
+    ],
+    "brs": [
+      "Worst risk flagged: elevated and rising landed fuel costs (Rs 2.09/kcal in Q2FY27 vs Rs 1.66 a year ago; expected to rise to Rs 2.15–2.20) with incomplete pass-through, directly pressuring margins",
+      "Profitability under strain despite volumes: EBITDA/ton fell to Rs 912; EBITDA margin 17% in Q2FY27 vs 20% in Q2FY26; capacity utilisation at 49%",
+      "Core thesis contingent on sustained pricing/realization improvement; failure of price hikes would derail near-term recovery",
+      "Execution risk on capacity expansion and ramp-up (Meghalaya commissioning, new capacity ramp) and achieving higher premium mix",
+      "Cash-flow sensitivity: FY27E free cash flow negative at Rs (2,258) mn amid heavy capex; WC/capex funding could pressure cash flows if launches/ramp-ups slip",
+      "Sustainability of freight-optimisation savings is unproven per management commentary",
+      "No governance/regulatory actions or fraud flags raised; broker maintains BUY, indicating risks viewed as operational/manageable"
+    ],
+    "nps": [
+      "Union Cement Company (UAE step-down subsidiary) commissioned a new 3.0 MTPA cement mill, lifting its total capacity to 7.0 MTPA — a concrete, company-specific capacity addition (margin +0.8 item dated 2026-10-23)",
+      "Strong operational metrics: domestic sales volume up 18% YoY to 9.31 MT and consolidated volumes up 14% YoY to 10.52 MT, plus premium product mix rising to 28.7% of trade volume — reinforcing execution strength in the period (same high-margin positive article)",
+      "Sustainability/efficiency tailwinds: green electricity at 65.2% of total consumption with green power capacity at 667 MW, supporting cost/ESG positioning (company-specific initiatives in the +0.8 margin article)",
+      "Secondary positive tone: post-results rebound with shares up >5% from the day's low and management guiding for sustainable, profitable growth (separate +0.4 margin article on 2026-10-23), albeit less substantive than the commissioning event"
+    ],
+    "nns": [
+      "Brokerage negative: Investec reiterated 'sell' and cut the price target to ₹20,726 (from ₹25,140), citing a weakening competitive moat and market share losses despite capacity additions — a company-specific strategic concern (margin −0.7 article dated 2026-09-21)",
+      "Tax order received: ₹46.1 million principal with ₹29.4 million interest and ₹4.6 million penalty, creating an additional financial liability (two near-duplicate margin ≤ −0.8 articles dated 2026-11-06; treated as one underlying event)",
+      "The Investec downgrade represents the most material negative in the window (structural competitiveness concerns), while the tax order is financially small relative to company scale — together warranting a moderate negative weight rather than a severe one",
+      "No enforcement action, fraud, or default reported in the period — no auto-cap triggers"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 33,
+      "broker": 36,
+      "news": 0
+    },
+    "max_age_days": 36,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHREECEM/concall/Q2FY27/score_6ae411a661c4c8ff4b328b11.json",
+      "anchor_date": "2026-10-29T16:09:58.000Z",
+      "age_days": 33,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae411a661c4c8ff4b328b11",
+        "run_name": "SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHREECEM/broker/Q2FY27/score_1f344925db3d8676a8e3c984_n1.json",
+      "anchor_date": "2026-10-26",
+      "age_days": 36,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "1f344925db3d8676a8e3c984"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHREECEM/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

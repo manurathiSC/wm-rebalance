@@ -1,0 +1,356 @@
+# KPI EXTRACTION FORM: DIACABS
+ticker: DIACABS
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/DIACABS.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/DIACABS/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-36 (36 page markers)
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/OverallSummary_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | dc_cable_revenue | Data-centre cables revenue | Rs cr | own | deck p.5, p.10 | Q2 FY27 | not stated
+K02 | revenue | Revenue | Rs cr | own | deck p.2 | Q2 FY27 | not stated
+K03 | ebitda_margin | EBITDA margin | % | own | deck p.2 | Q2 FY27 | not stated | SHARED (infra/cables_wires): EBITDA margin
+K04 | pat | PAT | Rs cr | own | deck p.2 | Q2 FY27 | not stated
+K05 | order_inflow | Order inflow (implied) | Rs cr | own | deck p.19 (chart); deck p.17 (book) | H1 FY27 | not stated
+K06 | order_book | Firm order book at quoted value | Rs cr | own | deck p.17, p.19 | Sep-26 | not stated
+K07 | book_to_bill | Book-to-bill | x | own | concall: Pos_DIACABS file | H1 FY27 | not stated
+K08 | net_cash | Net debt / net cash | Rs cr | own | concall: Pos_DIACABS file (not in deck text) | post-QIP (date not stated) | not stated
+K09 | legacy_receivables | Legacy receivables overhang | Rs cr | own | concall: Neg_DIACABS file | Q2 FY27 call | not stated
+K10 | adani_share | Adani Group share of sales | % | own | concall: Plan_DIACABS file | Q2 FY27 call | not stated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | C&W volume growth | as printed | PPT, concall | Q2 FY27 | infra/cables_wires: volume growth (not just value; copper inflates value)
+S02 | mix_institutional_b2c_export | Mix | as printed | PPT | Q2 FY27 | infra/cables_wires: institutional vs B2C; export share
+S04 | capacity_capex | Capacity and capex | as printed | PPT | Q2 FY27 | infra/cables_wires: capacity added on schedule; utilisation
+S05 | working_capital_days | Working capital | as printed | balance sheet | Q2 FY27 | infra/cables_wires: debtor and inventory days
+S06 | dc_ehv_cable_demand | DC orders / EHV and specialty cable demand | as printed | concall | Q2 FY27 | ai_dc/cables: named DC orders; EHV share
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_revenue | FY27 revenue | given | deck p.34 | as stated by the company
+G02 | guidance_fy28_and_fy29_revenue_targets | FY28 and FY29 revenue targets | given | deck p.34 | as stated by the company
+G03 | guidance_data_centre_revenue_current_year | Data-centre revenue, current year | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G04 | guidance_order_inflow_q3_q4 | Order inflow, Q3-Q4 | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G05 | guidance_ebitda_margin_band | EBITDA margin band | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G06 | guidance_ehv_share_of_topline | EHV share of topline | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G07 | guidance_polymer_ebitda_benefit | Polymer EBITDA benefit | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G08 | guidance_capacity | Capacity | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G09 | guidance_exports | Exports | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G10 | guidance_legacy_receivables | Legacy receivables | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+G11 | guidance_tax | Tax | given | concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: DIACABS
+ticker: DIACABS
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/DIACABS/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/OverallSummary_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.txt | concall_summary | Q2FY27 | 2026-11-07
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | concall_summary | Q2FY27 | 2026-11-07
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | concall_summary | Q2FY27 | 2026-11-07
+- cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json | concall_summary | Q2FY27 | 2026-11-07
+
+===== FILE: cycles/2026Q4/stocks/DIACABS/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+         DIAMOND POWER INFRASTRUCTURE LIMITED 
+                                                                                                                               
+ 
+ 
+Regd. Office: Westgate (True Value) D Wing,  
+17th Floor, Office No 1703 to 1707,  
+Nr. YMCA Club, SG Highway,  
+Makarba, Ahmedabad, Gujarat – 380051 
+CIN: L31300GJ1992PLC018198 
+Email: cs@dicabs.com  
+Website: www.dicabs.com    
+Tel No.- 02667-251354/251516 
+Fax No.-02267-251202 
+ 
+ 
+ 
+November 3, 2026 
+ 
+Corporate Relations Department 
+Listing Department 
+BSE Limited 
+National Stock Exchange of India Limited 
+2nd Floor, P.J. Towers 
+Exchange Plaza, Plot No. C/1, G- Block, 
+Dalal Street, 
+Bandra Kurla Complex, Bandra (E), 
+Mumbai – 400 001 
+Mumbai – 400 051 
+Scrip Code: 522163 
+Scrip Symbol: DIACABS 
+ 
+Sub.: Investor Presentation on Financial Results for Q2 FY2027 
+ 
+Re:     ISIN-INE989C01038 
+ 
+Dear Sir/Madam, 
+ 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, 
+we are submitting herewith the Investor Presentation on the Unaudited Financial Results of the Company 
+for the quarter and half year ended September 30, 2026, for the information of the Members and other 
+stakeholders. 
+ 
+The Investor Presentation is also available on the website of the Company at www.dicabs.com .  
+ 
+ 
+Thanking you, 
+ 
+Yours sincerely, 
+For, Diamond Power Infrastructure Limited 
+ 
+ 
+ 
+Jayesh Patel  
+Company Secretary  
+ICSI M. No.: A14898 
+ 
+ 
+Encl: As above 
+ 
+ 
+ 
+JAYESH 
+RAVJIBHAI PATEL
+Digitally signed by 
+JAYESH RAVJIBHAI PATEL 
+Date: 2026.11.03 12:53:12 
++05'30'
+
+--- page 2 ---
+R E V E N U E
+Q2 FY27
+₹1,032 cr
++135% YoY
+H1 FY27
+₹1,722 cr
++133% YoY
+E B I T D A
+Q2 FY27
+₹133 cr
++189% YoY · 12.9%
+H1 FY27
+₹218 cr
++182% YoY · 12.7%
+P A T
+Q2 FY27
+₹108 cr
+3.9× YoY · 10.5%
+H1 FY27
+₹166 cr
+2.4× YoY · > full FY26
+
+--- page 3 ---
+
+--- page 4 ---
+
+--- page 5 ---
+Growth led by MV cables (11 / 33 kV), 66 kV EHV cables and AL-59 conductors; data-centre cables — a new, independent 
+product line from the copper cable line — contributed ₹242 cr, 23% of Q2 revenue
+•
+
+--- page 6 ---
+
+--- page 7 ---
+
+--- page 8 ---
+
+--- page 9 ---
+
+--- page 10 ---
+Q2 REVENUE MIX: CABLES 40%, DATA-CENTRE CABLES 23%
+40%
+23%
+31%
+6%
+₹1,032
+Cr total
+Cables ₹412
+Conductors ₹315
+Data-centre ₹242
+Others ₹62
+Cables by voltage (₹412 Cr, ex data-centre)
+48%
+31%
+10%
+8%3%
+₹412
+Cr cables
+33 kV ₹199
+11 kV ₹128
+3.3 kV solar ₹39
+66 kV EHV ₹34
+1.1 kV LT ₹11
+22 kV <₹1
+D A T A - C E N T R E C A B L E S
+₹242 Cr
+23% of Q2 revenue — an 
+independent product line from the 
+new copper cable line; nil in Q1
+M V 1 1 – 3 3 k V
+79%
+of cable revenue ex data-centre, ₹327 
+Cr; 50% of all cables including data-
+centre
+
+--- page 11 ---
+
+--- page 12 ---
+
+--- page 13 ---
+
+--- page 14 ---
+
+--- page 15 ---
+
+--- page 16 ---
+
+--- page 17 ---
+Source: sales MIS, Sep-26 — pending value of live orders on variable-price basis. Live orders total ₹4,829 cr, of which ₹1,094 cr already executed. 
+Conductors include ₹974 cr of AL-59 Lapwing for the HVDC programme. Data-centre orders of ₹485 cr basic (~₹620 cr with the 28% PV clause), ₹242 
+cr executed in Q2 FY27, are shown as a separate data-centre line. All orders carry price-variation clauses; at present market prices the outstanding 
+book is worth about 15% more than its quoted value, ~₹4,300 cr.
+
+--- page 18 ---
+Data-centre orders of ₹485 cr basic (₹435 cr + 
+₹50 cr AurionPro), ~₹620 cr with the 28% PV 
+clause; ₹242 cr executed in Q2 — L&T, 
+AurionPro, Sterling & Wilson and Blue Star 
+EPC orders
+
+--- page 19 ---
+Orders won vs revenue executed (₹ cr) — inflow keeps running ahead of execution
+2,043
+3,122
+2,217
+1,115
+1,910
+1,722
+FY25
+FY26
+H1 FY27
+Order inflow (implied)
+Revenue executed
+Implied inflow = closing firm order book – opening book + revenue for the period. Order book at quoted value; revenue includes PV pass-through and other sales — indicative only. Source: sales MIS; order book Mar-24 ₹1,100 cr, 
+Mar-25 ₹2,028 cr, Mar-26 ₹3,240 cr, Sep-26 ₹3,735 cr.
+Order inflow and book-to-bill behind the firm order book · ₹ crore
+
+--- page 20 ---
+
+--- page 21 ---
+
+--- page 22 ---
+
+--- page 23 ---
+
+--- page 24 ---
+
+--- page 25 ---
+
+--- page 26 ---
+
+--- page 27 ---
+
+--- page 28 ---
+
+--- page 29 ---
+HOW THE PROJECT WAS BUILT
+Board Capex Sub-committee evaluation since August 2026 · Polymer Expert mandated to prepare the report from first principles · Dr G L Gupta as HOD, Polymer Project · machinery frozen at the Project Review 
+of 28 September 2026 · Phase I machinery price finalised 12 October · Phase II line quotation received 29 September
+
+--- page 30 ---
+
+--- page 31 ---
+
+--- page 32 ---
+
+--- page 33 ---
+
+--- page 34 ---
+Revenue (₹ crore)
+1,115
+1,910
+1,722
+4,300
+7,500
+10,000
+FY25
+FY26
+H1 FY27 (actual)
+FY27 (guidance)
+FY28 (target)
+FY29 (target)
+
+--- page 35 ---
+
+--- page 36 ---
+Registered office: 17th Floor, Westgate, S.G. Highway, Ahmedabad, Gujarat, India
+Key contacts:
+
+===== FILE: cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/OverallSummary_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.txt (concall_summary) =====
+Management’s message was that the company has moved into a new scale phase, with Q2 FY27 becoming its first INR1,000 crore quarter and showing sharp year-over-year and sequential growth. Revenue momentum was supported by a major mix shift into data-centre cables, which contributed INR242 crore, while operating leverage improved as employee and other expenses fell to 5.7% of revenue and EBITDA margin expanded by 240 basis points. Management also emphasised that the balance sheet has been reset after the July QIP, with net worth turning positive at INR764 crore and net debt shifting to net cash of INR572 crore, and said the order book remains strong at about INR3,735 crore with book-to-bill above 1.0x. At the same time, it stressed that top-line growth is being inflated by metal pass-through and should be assessed on volumes, while margins are being protected through contract price variation clauses. Looking ahead, management kept its FY27 revenue guide of INR4,300 crore to INR4,500 crore intact, said the second half must be much stronger than the first, and expected order inflows to accelerate further through Q3 and Q4.
+
+===== FILE: cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (concall_summary) =====
+- Record Revenue and Profit Scaling: The company delivered a major step-up in financial performance, posting its first INR1,000 crore quarter with Q2 FY27 revenue of INR1,032 crores, up 135% year over year and 50% sequentially. EBITDA including other income rose to INR133 crores at a 12.9% margin, while PAT increased to INR108 crores from INR28 crores a year earlier. First-half revenue reached INR1,722 crores, already equal to 90% of last year’s full-year revenue, and H1 PAT of INR166 crores exceeded the entire FY26 profit base, showing that the business has moved into a much larger earnings scale.
+- Improving Operating Leverage and Margin Quality: Profitability improved not only from higher revenue but also from better cost efficiency and mix. Employee and other expenses fell to 5.7% of revenue from 8.2% a year earlier, supporting EBITDA margin expansion despite commodity-driven revenue dilution. Management also emphasized that a meaningful share of top-line growth came from real volume expansion rather than only metal pass-through, and that contract structures protect absolute contribution per ton. This indicates that the business is gaining scale benefits while preserving underlying profitability.
+- Shift Toward Higher-Value Cable and Conductor Mix: The company is increasingly focused on higher-barrier, more attractive product categories such as medium-voltage cables, extra-high-voltage cables, and AL59 conductors. These segments accounted for the bulk of growth, with cables contributing 40% of revenue and conductors 31%, while management highlighted their qualification-led nature and lower competitive intensity. The mix shift toward premium products is also expected to support stronger margins over time and reduce reliance on lower-value tonnage.
+- Data Centre Business Becoming a Major Growth Engine: Data centre cables have emerged as a meaningful new revenue stream, generating INR242 crores or 23% of quarterly revenue, with INR240 crores delivered in a single month in September. The copper cable line that was absent earlier is now live and being scaled, and management said the company is already a preferred vendor with approvals from leading consultants. Orders are already in hand, with current-year data centre revenue expected to be about INR750 crores, while the company is actively covering opportunities across 66 cities and more than 230 developers, suggesting a sizeable runway for future growth.
+- Strong Order Book and Visibility: Demand visibility remains strong, supported by a firm order book of INR3,735 crores at quoted value and around INR4,300 crores at current market prices. Half-year inflow of INR2,217 crores exceeded revenue, producing a 1.29x book-to-bill ratio, and management expects inflows to strengthen further in the second half as government tenders convert through EPC channels. The order book is well diversified across conductors, MV cables, EHV cables, solar, underground cabling, and data centres, giving the business a solid base for continued execution.
+- Capacity Expansion and Backward Integration as Future Margin Upside: The company is investing heavily in capacity and backward integration to strengthen its competitive position and improve profitability. A sixth CCV line has been ordered, copper cable capacity is being expanded, and an integrated polymer complex is under development with Phase 1 adding 66,500 tons of captive capacity and Phase 2 targeted for super-clean EHV compounds. Management expects the polymer initiative alone to lift EBITDA by roughly 3.5%, with additional margin upside from captive sourcing and higher-value products, making this a major future earnings driver.
+- Balance Sheet Repair and Financial Flexibility: The company has undergone a dramatic balance sheet turnaround, with net worth moving from negative INR604 crores to positive INR764 crores and net debt of INR527 crores turning into net cash of INR572 crores. This improvement was driven by the July QIP raising INR1,614 crores, promoter loan repayment, and profit generation. In addition, the September resolution plan was prepaid in full a year ahead of schedule, enabling the company to exit the NCLT process, with lender charge releases and fresh credit facilities now expected to follow.
+- Broadening Market Reach and Export Optionality: The company is building a more diversified commercial platform by expanding beyond its historical strongholds and reducing customer concentration over time. Management has created a national marketing organization, city teams, key-account coverage, a separate conductor desk, and a dedicated export team, while appointing distributors in the UAE and Middle East. Export pre-qualification is already underway for the US and Europe, and management expects exports to contribute materially in FY27-28, creating an important new growth avenue.
+- Favorable Industry Demand Drivers: Management sees strong structural support for demand across transmission, renewable evacuation, underground cabling, data centres, and railway-related infrastructure. The MV and EHV opportunity set is expanding quickly, with about INR32,000 crores of live enquiries expected to convert over the next 90 days and a sharp rise in EHV tendering activity from major utilities. This backdrop supports both near-term order conversion and a longer runway for growth as India continues to invest in electrification and grid upgrades.
+- Future Profitability Uplift from EHV and Advanced Product Capability: The company is positioning itself deeper into EHV cables and advanced polymer capabilities, where pricing and margins are structurally better than lower-voltage products. Management described EHV margins as roughly 5% to 6% above MV and close to 10% above LV, and expects EHV to become a double-digit contributor to revenue in upcoming quarters. The planned super-clean polymer capability is seen as a key differentiator for approvals and long-life EHV performance, with meaningful upside in both margins and strategic positioning.
+
+===== FILE: cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (concall_summary) =====
+- Metal Price Lag Compressing Margins: The company remains exposed to short-term margin volatility because contract pricing is linked to commodity escalation with roughly a 30-day pass-through lag. When metal prices fall, this delay can temporarily compress contribution and EBITDA margins, with management indicating the impact can move margins by about 1% depending on the direction of aluminum prices. While the underlying contract economics are unchanged, reported profitability can still weaken in periods of adverse raw material movement.
+- Policy and Geopolitical Dependence in Infrastructure Markets: The business faces structural risk from its reliance on infrastructure end markets such as power and roads, where demand and execution are heavily influenced by government activity, regulation, and broader geopolitical conditions. Management explicitly flagged this exposure as a key risk, indicating that adverse policy shifts, public-sector spending delays, or external geopolitical disruption could negatively affect orders and operating visibility.
+- HTLS Remains a Niche and Strategically Limited Opportunity: Management sees HTLS as a small, non-core market rather than a meaningful growth engine, estimating it at only 2% to 4% of the conductor market and expecting it to stay below 5% of topline even at best. The company has shifted away from ACSR production entirely and is focusing on AL59 eco-conductors instead, while keeping only a minimal team on HTLS. It also views underground MV and EHV cables as stronger substitutes because they can reduce power theft, which limits the long-term attractiveness of the HTLS opportunity despite tender activity in the market.
+- Legacy Receivables Recovery Risk: The company has a substantial legacy receivables overhang of INR957 crores, and recovery remains uncertain and likely protracted. Although management is confident about recovering INR300 crores and has quantified about INR116 crores as acknowledged payable by customers, the remainder is still subject to reconciliation, arbitration, and negotiation over an expected timeline of roughly 24 months. This creates ongoing balance-sheet and cash collection risk until the outstanding amounts are fully resolved.
+- Competitive Pressure and Pricing Undercut in Cable Markets: The company is operating in a market it describes as facing serious quality issues and significant undercutting, particularly in medium-voltage and extra-voltage cables. This suggests ongoing competitive pressure on pricing and margins, even as the company emphasizes product quality over heavier branding spend. The environment may constrain profitability and make it harder to defend realizations if aggressive competitors continue to win business through lower pricing.
+
+===== FILE: cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (concall_summary) =====
+planned_actions:
+  - Management plans to leverage a large distributor already in place in the UAE and Middle East to make exports a material contributor in FY2027-28, while building a broader export franchise in medium- and extra-high-voltage cables.
+  - The company intends to maintain a premium conductor strategy centered on AL59, ECO conductor and HTLS through its TS Conductor partnership, while deliberately avoiding ACSR tonnage and continuing the shift toward medium-voltage and extra-high-voltage cables.
+  - Management expects exports to contribute materially in FY27-28 and is broadening the customer base through a national sales organization, dedicated key accounts, conductor and export teams, and reduced reliance on Adani Group sales, which are now below 30% of topline versus a stated long-term cap of 20%.
+  - The company plans to build a 1,000 kilometre-per-month single-core 3.3 kV cable plant, expected to come on stream in the next 18 months, to capture growing solar-related cable demand.
+  - Management is pursuing a back-to-back arrangement at the pre-bid stage to improve its chances of winning TBCB-related orders, and it expects very large order inflows from Tata Power Solar while also servicing Waaree, ACME, CleanMax and Enrich through dedicated teams.
+  - The company is expanding into newer markets in the south and east, including more than 5,000 kilometres of 33 kV tenders emerging in Bengal, as part of a broader plan to build a geographically diversified pan-India franchise.
+  - Management is prioritizing green hydrogen and offshore cables and expects to share positive developments in these markets shortly, while also advancing export pre-qualifications in Europe and the US following earlier efforts in the Middle East.
+  - The company plans an integrated polymer complex with INR170 crore of investment in a 1.5 lakh sq. ft. building on existing land, with total capacity of 84,500 tons; Phase 1 will cost INR78 crore, include six compounding lines, add 66,500 tons of annual capacity, and be fully captive, with the PVC and catalyst line commissioned first and the remainder of Phase 1 scheduled progressively between June and December 2027.
+  - Phase 2 of the polymer project is planned as a Swiss-engineered reciprocating line for super-clean peroxide XLPE insulation for 66 kV to 400 kV cables, with 18,000 tons of capacity and commissioning targeted for early 2028 after pilot trials.
+  - Management expects the EHV compounding plant to be a first-of-its-kind capability, likely the sixth of its kind globally, and believes it can generate an additional INR120 crore of EBITDA through captive use, with a projected 30% post-tax IRR.
+  - The project funding is planned to come from INR78 crore from the QIP GCP account, INR100 crore from internal accruals, and a small amount of debt if required, while the LV cable project is scheduled for commissioning before April 2027 and the single-core solar cable project is already on stream.
+  - Management reaffirmed FY27 revenue guidance of INR4,300 crore to INR4,500 crore, implying about INR2,580 crore of H2 revenue after INR1,722 crore delivered in H1, and said seasonal demand should help deliver the second-half ramp.
+  - The company has initiated succession planning through a director’s office to involve the next generation in decision-making over the next five to seven years.
+  - Management expects order inflows to rise materially in Q3 and Q4 as government tenders finalized in Q2 and early Q3 are converted through EPC contractors, with monthly order intake running at INR350 crores to INR400 crores and a goal of securing about 50% of next year’s target by the end of Q3 and the full next-year order book by the end of Q4.
+  - The company is actively expanding its data centre pipeline across 66 Indian cities and more than 230 developers, and management expects about INR750 crore of current-year topline from data centre customers, with opportunities spanning projects from 40 MW to gigawatt scale.
+  - Management plans to accelerate delivery of the sixth CCV line to under one year by taking over an existing order, versus the typical two-year lead time for such equipment.
+  - The company is pursuing backward integration into polymers, which represent 35% to 40% of MV and EHV cable cost, and management expects the initiative to add about 3.5% to EBITDA, while retaining roughly 10% additional profit on the polymer portion even after passing 3% to 5% of the benefit to customers.
+  - Management expects the 2028 to 2032 roadmap to be outlined by the end of Q4 and says the company should remain ahead of other domestic cable players in MV and EHV capacity and capabilities, while negotiations continue with global players on the number of lines, pricing and assured delivery.
+  - The company expects carry-forward tax losses of INR1,432 crores as of 31 March to shield earnings until it begins paying normal corporate taxes from Q1 2029.
+  - Management targets EHV cables to contribute double-digit percentages of topline in Q3 and Q4 as the product mix shifts toward higher-voltage applications.
+  - The company expects about INR32,000 crore of live enquiries across MV and EHV cables to be finalized within the next 90 days, supporting a robust near-term bidding pipeline.
+  - Management expects the conductors-to-cables mix to move from roughly 30%–31% conductors today toward about 25% conductors and 75% cables over time, with cables growing faster than conductors.
+  - The company said its existing capex and infrastructure are already sufficient to support the planned top-line expansion, and the incremental INR366 crore investment across six to seven projects is mainly intended to improve margins through backward integration and higher value-added products, with only about INR75 crore earmarked for balancing equipment to add materially to volumes.
+  - Management expects cables and related equipment demand to remain strong as solar and wind capacity expands and grid evacuation needs rise, supporting the company’s long-term growth outlook.
+  - EBITDA margins are expected to remain in the 11% to 13% range until the polymer plant starts operating in December 2027, after which management expects a 14% to 16% margin band, with return on investment and return on capital employed improving further as the business scales.
+  - HTLS remains a limited priority, with only a two-person focus team and a target for the segment to remain below 5% of topline at its best, while the remaining legacy receivables recovery process is expected to take about 24 months.
+  - Management expects to recover a legacy receivables pool of INR957 crores, with INR300 crores viewed as positive for recovery and about INR116 crores already quantified and confirmed payable by customers.

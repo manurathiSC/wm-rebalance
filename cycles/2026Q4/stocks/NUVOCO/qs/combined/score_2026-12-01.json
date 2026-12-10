@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "NUVOCO",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Cement and building materials",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 8,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Commissioned 2 MTPA grinding unit at Limla, Surat during the quarter; ramping at ~3,500–3,600 t/day vs ~5,500 t/day nameplate, immediately expanding Western India presence and freeing Rajasthan capacity for the North",
+      "Guided Gujarat volumes to rise from ~1.5 MTPA annualized to ~2.0 MTPA in Q4, with Kutch clinker line and jetty targeted by early December to enable lowest-cost clinker movement and support further ramp",
+      "Record premiumization at 45% and trade mix at 75% alongside delivered growth (volumes +9% YoY, revenue +14%, EBITDA +11%), evidencing commercial traction",
+      "Price increases executed in late Sep/Oct (e.g., INR20–25 per unit in North non-trade; INR20 in East trade and non-trade) expected to hold and lift realizations vs Q2",
+      "46.4 MW wind–solar hybrid PPA signed in Rajasthan (~100 MU/yr) to structurally lower and stabilize power costs over time",
+      "Long-term platform ambition reiterated: targeting 35 MTPA capacity by FY28 with optionality at Gulbarga/North and secured limestone resources"
+    ],
+    "rss": [
+      "Material input-cost inflation: Q2 fuel rate rose to INR1.59/mn kcal (energy cost ~INR1,080/t), with management guiding Q3 fuel cost to ~INR1.8/mn kcal and total Q3 inflation of INR100–120/t vs Q2",
+      "Petcoke spot described above prior peaks (~$187–200/t) with scenario risk that sustained highs could push energy cost toward INR2.5–3.0/mn kcal, pressuring margins",
+      "Net debt increased above INR5,000 crore at September-end (vs ~INR4,500 crore in March) due to working-capital build and front-loaded capex (~INR780 crore H1; FY27 capex raised to ~INR1,200 crore)",
+      "Transition costs from ramp: Surat expected to add INR30–40 crore in Q3 interest/depreciation; interim reliance on higher-cost purchased/transferred clinker until Kutch is operational",
+      "Uneven market conditions: softer East demand and weaker-than-expected pricing in some regions, partly offset by robust North, indicating non-uniform pricing power",
+      "Elevated effective tax rate (~41%) under old regime with decision on moving to new regime pending, creating a near-term PAT headwind",
+      "Mitigations are articulated but still developing: price hikes to offset cost inflation, fuel coverage into Q3/Q4, Kutch jetty targeted early December to lower logistics/clinker cost, and expected H2 working-capital release to normalize debt by year-end"
+    ],
+    "bos": [
+      "no broker score for NUVOCO in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NUVOCO in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Renewable Energy Partnership item (2026-09-29) reports a company-specific deal with Clean Max Enviro Energy Solutions for a 46.4 MW wind-solar hybrid project in Bhikamkhore, Rajasthan",
+      "Project specifics: 20 MW wind + 26.4 MW solar with a 2 MWh battery energy storage system, via a group captive structure for Nuvoco’s long-term power needs",
+      "Theme implies potential long-term energy cost savings and sustainability benefits for cement operations; margin filter cleared strongly (positive 0.9 − negative 0.05 = +0.85)",
+      "Duplicate articles on the same partnership were treated as one underlying event per the deduplication rule"
+    ],
+    "nns": [
+      "Tax Show Cause Notice item (2026-10-01) indicates a potential tax demand of INR 249.9 million for a Nuvoco unit; company-specific regulatory exposure",
+      "A second Tax Show Cause Notice (2026-09-29) cites an additional INR 107 million potential demand; both are notices, not finalized penalties or raids",
+      "Severity is moderated by the ‘show cause’ (non-final) nature and absence of enforcement actions or penalties; margin filter for these items is clearly negative (e.g., 0.0 − 0.7 = −0.7)",
+      "Quarterly results in the same window report INR 27.9 billion revenue (2026-10-22), providing context that the potential liability appears limited relative to scale"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 33,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 33,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NUVOCO/concall/Q2FY27/score_6ae411a261c4c8ff4b324502.json",
+      "anchor_date": "2026-10-29T14:43:12.000Z",
+      "age_days": 33,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae411a261c4c8ff4b324502",
+        "run_name": "NUVOCO_Q2FY27_6ae411a261c4c8ff4b324502"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NUVOCO in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NUVOCO/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

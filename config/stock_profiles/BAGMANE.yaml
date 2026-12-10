@@ -1,5 +1,7 @@
 ticker: BAGMANE
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/BAGMANE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (figures as of 30 Sep 2026)", doc_date: unknown}
@@ -55,7 +57,23 @@ guidance:
   - {item: "Cost of debt sensitivity", status: given, value: "+50 bps in cost of debt would cut distribution by about 3 to 4 bps, with a lag", source: "concall: transcript_Nov_2026.txt p.17"}
   - {item: "DPU or distribution for FY27 or later", status: not_in_this_document, value: null, source: "deck (whole), concall (whole) read; no DPU guidance found"}
   - {item: "Acquisitions (ROFO and third-party)", status: none_stated_by_company, value: "no timeline; management cannot commit to any acquisition", source: "concall: transcript_Nov_2026.txt p.13"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, distribution_yield_dpu]
+  cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
+  not_used:
+    - "pe_ltm (depreciation and fair-value items distort REIT earnings)"
+    - "dividend_yield from screener (counts only the dividend part of the distribution, so it understates the payout)"
+  reason: "Office campus owner structured as a REIT: value rests on NAV per unit and what unitholders are paid; hotels and solar under development are small and stay inside NAV."
+  follows: "office_reits note section 4: nav and distribution yield from deck DPU; cross-checks cap rate on NOI, net debt to GAV, P/B"
+  needs_input:
+    - "cap_rate_on_noi: NOI and EV not computed by code (no net debt for this trust in valuation_metrics.csv)"
+    - "nav: NAV per unit is in valuation_inputs (deck p.10) but not computed by code"
+    - "distribution_yield_dpu: annual DPU from the deck (code only has the screener dividend_yield proxy); distribution per unit not in valuation_inputs, only total distribution"
+    - "net_debt_to_gav: gross and net debt and GAV are in valuation_inputs (deck p.4, p.10, p.43) but not computed by code"
+    - "net_debt_cr, ev_cr, ev_ebitda_ttm: status not_found in valuation_metrics.csv (REIT not in data bank), so no cap rate on NOI from code"
+    - "pe_on_5y_avg_eps and ebitda_ttm_cr: not_found in valuation_metrics.csv (recent listing)"
 valuation_inputs:
   - {fact: "Units outstanding 3,400 mn at 30 Sep 2026", source: "deck p.9, p.10"}
   - {fact: "NAV: net assets attributable to unitholders Rs 386,257 mn / 3,400 mn units = Rs 113.6 (d: 386,257 / 3,400 = 113.6); net assets Rs 387,474 mn, less NCI Rs 1,217 mn", share_count: "3,400 mn units (after the IPO; no later issue in pack)", source: "deck p.10"}
@@ -74,8 +92,4 @@ break_signals:
   - {signal: "Committed occupancy 99% leaves little room for occupancy-led growth; growth relies on MTM, escalations and development (analyst question; management answer)", source: "concall: transcript_Nov_2026.txt p.14-15"}
   - {signal: "100% floating-rate borrowings; management says a rate move has a small effect at 4% LTV", source: "deck p.11; concall: transcript_Nov_2026.txt p.17"}
 web_facts: []
-flags:
-  - {type: total_mismatch, detail: "Offer expenses (fresh issue): FOD Rs 783 mn (deck p.40, column 'As per FOD') vs achieved Rs 172 mn plus 'yet to be spent' Rs 661 mn = Rs 833 mn (d); gap Rs 50 mn. Net proceeds row (Rs 23,117 mn) does not reconcile to the achieved column (23,900 - 172 - 661 = 23,067)."}
-  - {type: total_mismatch, detail: "GAV Rs 416 bn (deck p.4, p.10, concall p.6) vs total market value Rs 417,481 mn (deck p.39, with Rio at 100%). Footnote deck p.4 fn 3 says GAV excludes 7% of BRPL NCI, but the bridge is not shown in the pack."}
-  - {type: total_mismatch, detail: "Balance cost to complete: about Rs 11 bn per management (concall p.6) vs deck line items 1.4 + 0.7 + 8.2 = Rs 10.3 bn (d) (deck p.23, p.24). Adding Rs 0.8 bn pending cost on recently completed projects (deck p.23) gives Rs 11.1 bn (d). The split is not stated."}
-  - {type: basis, detail: "Q1 FY27 revenue and NOI are unaudited management estimates (deck p.4 fn 2, p.7 fn 1); Q1 comparisons in the deck are not audited."}
+flags: []

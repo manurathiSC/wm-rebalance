@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "TATACOMM",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Telecom — enterprise connectivity and digital infrastructure/services",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 7,
+  "brs": 5,
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Reported revenue up 10.5% YoY to INR 6,583 crore; data revenue up 11.3% YoY",
+      "Normalized EBITDA margin improved to 19.4% with normalized EBITDA growth of 12.7% YoY; EBITDA growth >10% on average over the last two quarters",
+      "Next‑gen connectivity platforms (MCC Fabric, ThreadSpan, MCN) grew ~31% YoY; interaction business up 32%; connectivity posted its highest growth in 10 quarters",
+      "Q1 delivered several multimillion‑dollar marquee deals (ThreadSpan wins with a leading global card network and a large Indian conglomerate; Commotion enterprise voice AI wins; industrial connectivity for a gigafactory)",
+      "Completed a dedicated NLD network build for a large hyperscaler; strong DC‑to‑DC momentum with dynamic resilient connectivity as a growth engine",
+      "Large installed base and reach: connected to 102 carrier‑neutral and 6 captive DCs in India; platform positioned to connect customers to ~80% of global cloud locations",
+      "Management expects stronger EBITDA growth than in prior periods (while avoiding formal guidance) and describes demand/order book as robust"
+    ],
+    "rss": [
+      "One‑off operational incident: PAT reduced by INR 106 crore due to provisions from a fire at a co‑located third‑party data centre and related contractual obligations; insurance expected to cover replacement but earnings were still hit",
+      "Free cash flow negative INR 443 crore in Q1 due to seasonal working‑capital outflow, creating near‑term cash conversion pressure despite solid operating trends",
+      "Persistent underperformance in parts of the digital portfolio: cloud and security declining YoY for 4–6 quarters; media volatile; digital EBITDA margin still negative at −6.9% (improved from −9.6%)",
+      "Leverage to monitor: net debt at INR 10,400 crore with net debt/EBITDA of 2.12x",
+      "No legal, regulatory, or governance issues acknowledged; management emphasizing capital discipline and profitability improvement as mitigants"
+    ],
+    "bos": [
+      "Broker maintains Buy and raises 12-month TP to INR2,300 (from INR2,000) versus CMP INR1,799, signalling conviction on upside",
+      "Thesis anchored to a concrete execution lever: management targeting double‑digit EBITDA growth with an explicit pivot to Digital profitability; Digital losses narrowed from -9.6% to -6.9%",
+      "Specific operational catalyst identified: restructuring of the contract that caused a INR510mn one‑off, expected to restore EBITDA run‑rate",
+      "Underlying growth support cited with figures — Data revenue +11.3% YoY and Digital +17.1% YoY — alongside CPaaS/Next‑gen demand",
+      "Valuation context provided: stock at ~8x FY28E EV/EBITDA with SOTP framework (including STT Telemedia stake) implying room for re‑rating if margin recovery is delivered"
+    ],
+    "brs": [
+      "Worst broker‑flagged risk is a large contingent liability of INR77bn for AGR dues, a material regulatory overhang relative to modeled earnings/cash flows",
+      "Execution risk explicitly flagged: the call is conditional on delivering margin recovery and a Digital turnaround; failure would meaningfully reduce returns and RoCE",
+      "Earnings volatility highlighted with a INR510mn one‑off charge; broker cautions repeat exceptional items or weak execution would negate margin recovery",
+      "Regulatory change risk in the telecom sector, competitive intensity, and technology disruption cited as ongoing structural risks",
+      "Valuation sensitivity acknowledged: SOTP depends on target multiples and a USD5bn reference value/26% stake for STT Telemedia; adverse changes would cut the TP",
+      "Macro risk: weak global tech spending could defer enterprise technology purchases, pressuring growth"
+    ],
+    "nps": [
+      "Strategic subsea investments to build an AI‑ready India–Singapore digital corridor: integration of a new submarine cable system on the Mumbai–Singapore route, plus participation in the I‑2SEA consortium connecting Hyderabad/Chennai to Malaysia/Singapore with RFS by end‑2029",
+      "Capacity uplift detailed: adding 20 Tbps on the MIST Cable System and expanding Tata Global Network (TGN) capabilities to over 100 data centers, positioning the firm to capture AI/hyperscaler traffic",
+      "Product expansion: launch of a unified AI platform stack for SMBs with TTBS, leveraging Tata Communications’ ‘Commotion’ on ‘Vayu AI Cloud’ to reduce adoption barriers for enterprise‑grade AI",
+      "Adjacencies/partnerships: collaboration with Tata Motors Passenger Vehicles on software‑defined vehicles, signaling deeper entry into connected/automotive IoT ecosystems",
+      "Operational resilience messaging: company highlights continuity via alternative, low‑latency routes amid undersea cable disruptions, reinforcing network differentiation"
+    ],
+    "nns": [
+      "Severe operational incident: June 5 Delhi data centre fire (facility co‑owned with ST Telemedia/STT GDC India) caused extensive damage to a single data hall and created ‘significant challenges’ for data/system recovery",
+      "Customer impact cited: clients (e.g., Matrix Cellular) reported losing decades of data; Google experienced intermittent network disruptions linked to the incident; force majeure invoked and recovery protocols activated",
+      "Scope bounded: remainder of the facility continued operating; later company update said majority of customer data recovered and overall business impact deemed not material, indicating containment to part of the business",
+      "Additional negative datapoint: separate article notes net profit halved q/q in the new CEO’s first quarter, highlighting near‑term profitability pressure (though less severe than the fire incident)",
+      "No enforcement action, fraud, or default reported in the window — hence no automatic cap applies; the fire remains the single most material negative item driving the score"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 41,
+      "broker": 47,
+      "news": 0
+    },
+    "max_age_days": 47,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TATACOMM/concall/Q1FY27/score_6a69761c01da9335ffc72dd7.json",
+      "anchor_date": "2026-07-28T15:22:30.000Z",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a69761c01da9335ffc72dd7",
+        "run_name": "TATACOMM_Q1FY27_6a69761c01da9335ffc72dd7"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TATACOMM/broker/Q1FY27/score_39c4b68dc6d73ce2757b385f_n1.json",
+      "anchor_date": "2026-07-22",
+      "age_days": 47,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "39c4b68dc6d73ce2757b385f"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TATACOMM/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

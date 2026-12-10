@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "RVNL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 4,
+  "brs": 6,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 5.5,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 4
+  },
+  "qs": 5.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for RVNL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for RVNL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Single broker (PL Capital) maintains SELL with TP INR 153 vs CMP INR 196 (-22%), indicating low upside conviction despite some potential catalysts",
+      "Specific near-term catalyst cited: management expects ~INR 100bn awards in the next 1–2 months, which could improve revenue visibility",
+      "Named project trigger: resolution/approval of the Vande Bharat Sleeper prototype (INR 144bn, 120 sets) and subsequent manufacturing ramp could unlock revenues",
+      "H2 execution seasonality identified as a window to validate revised guidance and support estimates",
+      "International awards (Tel Aviv/Serbia) referenced but described as not imminent, weakening near-term catalyst strength",
+      "Thesis states valuation is full versus trimmed FY27 guidance; upside is explicitly contingent on improved inflows and timely execution"
+    ],
+    "brs": [
+      "Worst risk flagged: weak bidding win rate and award timing uncertainty — management notes competitive win rate is low; inflows have trailed execution leading to FY27 guidance cuts",
+      "Execution delays on key projects (e.g., Vande Bharat Sleeper prototype/manufacturing) could defer revenue recognition",
+      "Concentration risk: railways comprise ~63% of the INR 901bn order book, heightening exposure to sector-specific slowdowns",
+      "Earnings quality sensitivity: reliance on JV/subsidiary profit share and other income variability has driven PAT volatility",
+      "Working-capital sensitivity and volatile cash flows — Net CFO FY26 INR (18,940) mn improving to FY27E INR 21,907 mn; collections and WC discipline critical",
+      "Valuation risk: elevated multiples vs revised earnings trajectory (e.g., FY26 PER 46.8x; EV/EBITDA 58.1x) limit downside protection",
+      "No governance, fraud, or regulatory enforcement actions flagged by the broker"
+    ],
+    "nps": [
+      "2026-09-04: RVNL secured new projects — a firm order worth ₹9.03 billion and emerged L1 for an East Coast Railway project of ~₹4.06 billion (30‑month scope); shares rose ~2.33% on the update",
+      "2026-11-23: RVNL emerged L1 for a ₹348.48 crore upgrade of the Vadlapudi Wagon Workshop (doubling overhaul capacity from 300 to 600 wagons; 24‑month timeline)",
+      "2026-11-27: Major execution milestone — Tunnel‑14 (6.59 km) breakthrough on the ₹37,119 crore Rishikesh–Karnaprayag project; 79% overall progress and 97% tunnel excavation completed, indicating strong project execution",
+      "2026-10-15: MOU with Damodar Valley Corporation to develop rail connectivity to DVC power plants and coal mining areas, signaling incremental pipeline development"
+    ],
+    "nns": [
+      "2026-11-18: Coverage highlights company-wide headwinds — order book at ₹901 billion down 3.6% QoQ, H1 inflows well below a lowered FY27 target, and management cutting FY27 revenue growth guidance to ~10% (from ~15%) and PAT growth to 8–10% (from 15–20%); PL Capital retains Sell with TP ₹153 citing rich ~38x FY28E EPS and slower execution",
+      "2026-11-20: Vande Bharat Sleeper train prototype faces another delay (target pushed back to next year), indicating slippage on a flagship manufacturing project timeline",
+      "2026-11-13: Quarterly revenue declined 8.2% YoY to ₹4,701 crore with a 3.01% stock drop on the day; valuation noted as elevated (forward 12‑month PE ~44.3x vs industry median ~15.7x)",
+      "2026-10-01: Cancellation of an LoA for an IP‑based video surveillance system from East Coast Railway — a specific contract reversal, albeit bounded in scope"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 14,
+      "news": 0
+    },
+    "max_age_days": 14,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for RVNL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RVNL/broker/Q2FY27/score_2a18b12427bba9ca50dc0998_n1.json",
+      "anchor_date": "2026-11-17",
+      "age_days": 14,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "2a18b12427bba9ca50dc0998"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RVNL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

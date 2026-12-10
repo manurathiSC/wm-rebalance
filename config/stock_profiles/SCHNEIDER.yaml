@@ -1,5 +1,7 @@
 ticker: SCHNEIDER
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/SCHNEIDER.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
@@ -40,7 +42,7 @@ kpis:
   - {id: export_share, name_in_document: "Export share of revenue", unit: "%", disclosed: yes, where: "concall Pos, Plan", kind: own, latest: {value: "12-13", period: "not stated in summary", base: "revenue", source: "concall: Pos_SCHNEIDER_Q2FY27 (Export Capability)"}}
   - {id: pass_through_protectable, name_in_document: "Share of project business protectable by price variation", unit: "%", disclosed: yes, where: "concall Neg", kind: own, latest: {value: "20-25", period: "Q2 FY27 call", base: "project business", source: "concall: Neg_SCHNEIDER_Q2FY27 (Exposure to Firm-Price Contracting)"}}
   - {id: kmvc_capacity, name_in_document: "Kolkata MV components capacity", unit: "units per year", disclosed: yes, where: "concall Pos", kind: own, latest: {value: 375000, period: "planned (up to)", base: "n/a", source: "concall: Pos_SCHNEIDER_Q2FY27 (Export Capability and Capacity Expansion)"}}
-  - {id: data_centre_operating_gw, name_in_document: "Installed data-centre capacity (India market)", unit: "GW", disclosed: yes, where: "deck p.5; concall Pos, Plan", kind: market, latest: {value: "1.5-1.7", period: "current (three sources differ)", base: "India market", source: "deck p.5 (~1.6); concall: Pos_SCHNEIDER_Q2FY27; Plan_SCHNEIDER_Q2FY27"}}
+  - {id: data_centre_operating_gw, name_in_document: "Installed data-centre capacity (India market)", unit: "GW", disclosed: yes, where: "deck p.5; concall Pos, Plan", kind: market, latest: {value: 1.6, period: "current", base: "India market", source: "deck p.5 (~1.6)"}}
 guidance:
   - {item: "H2 FY27 operating leverage from higher revenue", status: given, value: null, source: "concall: Plan_SCHNEIDER_Q2FY27 (H2 improve through operational leverage); no number stated"}
   - {item: "EBIT margin level", status: none_stated_by_company, value: null, source: "deck p.16 and concall Pos/Plan give direction only (sequential improvement from Q1); no margin number stated"}
@@ -49,7 +51,15 @@ guidance:
   - {item: "Order inflow or revenue for FY27 (full year)", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read; full transcript not in pack"}
   - {item: "Total capex plan beyond KMVC", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read"}
   - {item: "Commodity cost recovery timing", status: none_stated_by_company, value: null, source: "concall: Neg_SCHNEIDER_Q2FY27 and Plan (escalation clauses sought; no timing stated)"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak; earnings are thin against the price)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Switchgear, breaker and transformer maker on a growing order book, so P/E on the 5-year average EPS read with order cover; thin current profit makes EV/EBITDA a needed cross-check."
+  follows: "infra/heavy_electrical note section 4"
+  needs_input: ["order_book_cover: backlog in valuation_inputs (deck p.16), metric not computed by code", "share of firm-priced tender and ETO work in the order book not in the documents (deck, concall)", "KMVC capex of Rs 211 cr: finance cost and depreciation are rising (deck p.17); check EBITDA trend before reading EV/EBITDA"]
 valuation_inputs:
   - {fact: "Order backlog Rs 2,701 cr at Sep-26, +49.6% YoY", source: "deck p.16"}
   - {fact: "H1 FY27 PAT Rs 42 cr; Q2 FY27 PAT Rs 30 cr; Q2 FY26 PAT Rs 52 cr", source: "deck p.17, p.18"}
@@ -66,10 +76,4 @@ break_signals:
   - {signal: "One recordable accident in Sep-26 (management called it minor)", source: "deck p.14; concall: Neg_SCHNEIDER_Q2FY27 (Residual Operational)"}
   - {signal: "Finance cost up 36.7% YoY with no incremental borrowing (higher rate)", source: "deck p.17; concall: Neg_SCHNEIDER_Q2FY27"}
 web_facts: []
-flags:
-  - {type: data_centre_figures_differ, detail: "Current capacity: deck p.5 ~1.6 GW; Pos 1.6-1.7 GW today; Plan 1.5-1.6 GW. Target: deck p.5 ~8 GW (no year); Pos 6.5-8 GW by 2030; Plan 7-8 GW over 3-4 years"}
-  - {type: energy_storage_figures_differ, detail: "Deck p.5 BESS ~9 GWh -> 208 GWh; Plan 'push toward 90 GWh of energy storage'"}
-  - {type: vande_bharat_figures_differ, detail: "Deck p.5 Vande Bharat 164 -> 800 trainsets; Plan 82 -> 400"}
-  - {type: ebitda_sum_mismatch, detail: "H1 FY27 deck p.18: EBITDA 106 vs (d) 1,442 - 930 - 198 - 209 = 105 (rounding, probably)"}
-  - {type: q1_margin_mismatch, detail: "Concall OverallSummary: Q1 EBIT margin 'roughly 4%'; deck p.18 less p.17 gives Q1 EBIT (d) 88 - 56 = 32 on sales (d) 1,430 - 779 = 651, i.e. 4.9%"}
-  - {type: gdp_outlook_differs, detail: "Deck p.5 2030(F) GDP growth 6.8-7.2%; Pos 'expected growth of 6.5% to 7%' (no year)"}
+flags: []

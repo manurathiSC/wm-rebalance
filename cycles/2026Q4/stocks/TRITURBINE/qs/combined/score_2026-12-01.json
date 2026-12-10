@@ -1,0 +1,116 @@
+{
+  "part": "combined",
+  "ticker": "TRITURBINE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / industrial machinery — steam turbines",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 8,
+  "brs": 7,
+  "nps": 3,
+  "nns": 6,
+  "qs_weighted": 6.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [],
+  "caps_applied": [
+    "Composite ceiling: worst dimension NPS=3 capped QS at 5.9 (uncapped would be 6.0)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Highest-ever quarterly order booking of ₹7.64 billion in Q2, up 17.2% YoY, indicating strong demand momentum",
+      "Export order bookings rose >49% and formed a larger share of total; closing order book up 10.5% YoY to ₹24.53 billion, improving visibility",
+      "Secured a long-duration South African utility refurbishment engagement with total potential value of $80–90 million over 4–5 years",
+      "Won marquee international orders including a combined-cycle application for a U.S. data-center project and a 50 MW steam turbine add-on, with pricing aligned to higher-margin export realizations",
+      "Management guides to a materially stronger H2 with Q4 > Q3 and margin recovery as export/aftermarket mix improves"
+    ],
+    "rss": [
+      "EBITDA margin compressed to 17.5% from 26.3% a year earlier; PBT and PAT down 39.2% and 41.7% YoY respectively",
+      "Export revenue declined 46.6% YoY in the quarter, reducing export mix to 30% from 55%, pressuring top line and margins",
+      "Aftermarket revenue fell 16.7% in the quarter, weakening a key recurring-profitability stream",
+      "A large strategic NTPC order executed earlier was low to negative margin, creating a specific drag on profitability (though largely accounted for per management)",
+      "Mitigations are articulated but not yet proven: deferred export dispatches expected to lift H2, mix to shift back toward exports/aftermarket, and new platforms to improve cost structure; no legal or governance issues disclosed"
+    ],
+    "bos": [
+      "Both brokers reiterate Buy with explicit upside: Centrum TP Rs635 (+25%) on 40x H1FY29E EPS; Motilal Oswal TP Rs610 (+20%) after revision",
+      "Named, dated catalysts with trigger conditions: completion/commissioning and billing of the NTPC CO2 order \"within quarters\"; H2 mix improvement as export share and aftermarket contribution rise",
+      "Cross-broker corroboration of execution-led recovery: export execution ramp-up and aftermarket/services scaling cited by both as drivers of margin normalisation",
+      "Specific growth levers beyond generic optimism: qualification/wins in combined-cycle and data-center opportunities (MOFS), CCPP packages and SADC refurbishment contract providing multi-year aftermarket visibility (Centrum)",
+      "Orderbook strength underpins visibility with figures: Q2FY27 order inflow Rs7.6bn; all-time high backlog Rs24.5bn (turbines backlog Rs18.1bn) supporting revenue runway"
+    ],
+    "brs": [
+      "Most severe broker-flagged risk is execution on a low-to-negative margin NTPC CO2 project — delays or lower-than-expected billing would extend margin pressure (both brokers)",
+      "Deferred export dispatches and logistics disruptions shift revenue recognition, depressing near-term margins and earnings (MOFS, Centrum)",
+      "Adverse product mix (lower export/aftermarket share) and higher input/logistics costs compress margins in the near term (Centrum Q2FY27 commentary)",
+      "Working-capital pressure from advance billing/inventory could weaken FCF and returns if conversion/collections lag (MOFS and Centrum valuation/cash-flow discussions)",
+      "Despite estimate cuts and MOFS TP reduction (INR680 to INR610), broker sentiment remains aligned on Buy with no governance or regulatory actions flagged"
+    ],
+    "nps": [
+      "No company-specific positive catalysts (e.g., order wins, commissioning, partnerships, acquisitions) reported; coverage focused on Q2 results showing declines",
+      "Positive angle is limited to analyst sentiment (average 'buy' rating) and a ₹665 median 12-month target (~29.3% implied upside), which is sentiment/valuation rather than a new business development",
+      "Enhancement of a corporate guarantee for the South African subsidiary’s working-capital facility is administrative, not a growth driver"
+    ],
+    "nns": [
+      "Q2 consolidated performance weakened: net profit at INR 533m with profit before tax down to INR 754m from INR 1.25b YoY, attributed to higher materials costs — a company-specific earnings deterioration",
+      "Company did not provide specific future guidance in the articles, adding a cautious undertone alongside the profit decline",
+      "Both retrieved articles are duplicates of the same Q2-results development and report no enforcement actions, fraud, or defaults, so the negative is real but moderate in severity"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 13,
+      "broker": 19,
+      "news": 0
+    },
+    "max_age_days": 19,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRITURBINE/concall/Q2FY27/score_6afe6f95513529a3b5063b6f.json",
+      "anchor_date": "2026-11-18T18:11:35.000Z",
+      "age_days": 13,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6afe6f95513529a3b5063b6f",
+        "run_name": "TRITURBINE_Q2FY27_6afe6f95513529a3b5063b6f"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRITURBINE/broker/Q2FY27/score_56d1371e43b71c12bcb2a770_n2.json",
+      "anchor_date": "2026-11-12",
+      "age_days": 19,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "56d1371e43b71c12bcb2a770",
+          "95bf1211a37e98322b6f3ccf"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRITURBINE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

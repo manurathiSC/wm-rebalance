@@ -1,0 +1,67 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,mcap_cr,member,427154.0,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,mcap_cr,member,8254.7,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,mcap_cr,member,82926.0,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,net_debt_cr,member,51495.5,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 10927.47 Rs cr at 2026-09-30 not used
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,net_debt_cr,member,-818.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 963.58 Rs cr at 2026-09-30 not used
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,net_debt_cr,member,4406.0,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 7672.71 Rs cr at 2026-09-30 not used
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,ebitda_ttm_cr,member,24866.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/ADANIPORTS/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,ebitda_ttm_cr,member,603.7,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,ebitda_ttm_cr,member,2761.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/JSWINFRA/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,ev_cr,member,478649.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,ev_cr,member,7436.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,ev_cr,member,87332.0,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,ev_ebitda_ttm,member,19.25,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,ev_ebitda_ttm,member,12.32,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,ev_ebitda_ttm,member,31.63,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,pe_ltm,member,31.351,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,pe_ltm,member,14.9897,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,pe_ltm,member,57.51,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,pe_on_5y_avg_eps,member,45.27,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 40.9564 (DB freeze 2026-12-04)
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,pe_on_5y_avg_eps,member,22.68,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 7.5303 (DB freeze 2026-12-04)
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,pe_on_5y_avg_eps,member,66.93,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 5.3263 (DB freeze 2026-12-04)
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,ltm_vs_5y_avg_eps,member,1.489,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 40.9564 (DB freeze 2026-12-04)
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.513,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 7.5303 (DB freeze 2026-12-04)
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,ltm_vs_5y_avg_eps,member,1.261,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 5.3263 (DB freeze 2026-12-04)
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,pb,member,4.4437,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,pb,member,3.4561,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,pb,member,7.6236,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,dividend_yield,member,0.39,%,ok,,,yes,screener,stocks/ADANIPORTS/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,dividend_yield,member,0.26,%,ok,,,yes,screener,stocks/JSWINFRA/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,ports,ADANIPORTS,Adani Ports and Special Economic Zone Ltd,held,,pe_median,member,21.0603,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Transportation
+infra,ports,GPPL,Gujarat Pipavav Port Ltd,eligible,,pe_median,member,21.0603,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Transportation
+infra,ports,JSWINFRA,JSW Infrastructure Limited,held,,pe_median,member,21.0603,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Transportation
+infra,ports,MEDIAN,,,,mcap_cr,median,82926.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,mcap_cr,min,8254.7,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,mcap_cr,max,427154.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,net_debt_cr,median,4406.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,net_debt_cr,min,-818.1,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,net_debt_cr,max,51495.5,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,ebitda_ttm_cr,median,2761.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,ebitda_ttm_cr,min,603.7,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,ebitda_ttm_cr,max,24866.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,ev_cr,median,87332.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,ev_cr,min,7436.6,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,ev_cr,max,478649.5,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,ev_ebitda_ttm,median,19.25,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,ev_ebitda_ttm,min,12.32,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,ev_ebitda_ttm,max,31.63,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,pe_ltm,median,31.35,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,pe_ltm,min,14.99,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,pe_ltm,max,57.51,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,pe_on_5y_avg_eps,median,45.27,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,pe_on_5y_avg_eps,min,22.68,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,pe_on_5y_avg_eps,max,66.93,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.49,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,ltm_vs_5y_avg_eps,min,1.26,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,ltm_vs_5y_avg_eps,max,1.51,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,pb,median,4.44,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,pb,min,3.46,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,pb,max,7.62,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,dividend_yield,median,0.33,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,dividend_yield,min,0.26,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,dividend_yield,max,0.39,%,ok,2,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MEDIAN,,,,pe_median,median,21.06,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MIN,,,,pe_median,min,21.06,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,ports,MAX,,,,pe_median,max,21.06,x,ok,3,,,,,,"members with status ok, holding companies excluded"

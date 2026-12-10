@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "CAPINVIT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for CAPINVIT"
+    ],
+    "rss": [
+      "no concall score found for CAPINVIT"
+    ],
+    "bos": [
+      "no broker score found for CAPINVIT"
+    ],
+    "brs": [
+      "no broker score found for CAPINVIT"
+    ],
+    "nps": [
+      "2026-08-17: Approved acquisition of 100% stakes in six companies with a total adjusted enterprise value of Rs 29.21 billion — a clear, company-specific expansion of the InvIT’s portfolio",
+      "2026-08-17: Board-approved plan to raise up to Rs 26.75 billion, plausibly to fund growth and the announced acquisitions, indicating execution support",
+      "2026-07-27: Planned Rs 5–10 billion three-year bond issuance rated AAA (stable) by CRISIL and CARE, reinforcing access to low-cost capital for expansion",
+      "Deduplicated repeat articles on the acquisition and capital raise confirm the same underlying positives rather than additional separate events"
+    ],
+    "nns": [
+      "No articles in the window have margin ≤ −0.2; there are no company-specific negative items to evaluate",
+      "No news mentions enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or default/bankruptcy — no auto-cap triggers present",
+      "The CFO appointment (2026-08-17) is neutral/administrative (margin ~0.0) and does not indicate a negative development",
+      "Capital raise and AAA-rated bond plan (2026-07-27) are framed as funding growth with strong credit quality; no adverse terms or distress indicators reported"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for CAPINVIT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for CAPINVIT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CAPINVIT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

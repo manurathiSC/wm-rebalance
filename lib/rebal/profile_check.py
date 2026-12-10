@@ -31,8 +31,18 @@ for f in sorted(pdir.glob("*.yaml")):
         issues.append(f"ticker_field={d.get('ticker')}")
     if d.get("business_type") not in TYPES:
         issues.append(f"bad_type={d.get('business_type')}")
-    if d.get("valuation") != "TO_BE_SET":
-        issues.append("valuation_not_TO_BE_SET")
+    # valuation: TO_BE_SET (Haiku draft) or a block set in step B3 (agents/valuation_section.md)
+    v = d.get("valuation")
+    if isinstance(v, dict):
+        if v.get("status") not in ("proposed", "approved"):
+            issues.append(f"valuation_status={v.get('status')}")
+        for k in ("primary", "not_used", "reason", "follows"):
+            if not v.get(k):
+                issues.append(f"valuation_missing:{k}")
+        if (d.get("holding_company") is True) and not v.get("sotp_parts"):
+            issues.append("valuation_holding_company_without_sotp")
+    elif v != "TO_BE_SET":
+        issues.append("valuation_bad_form")
     st = d.get("status")
     if st not in ("draft_haiku", "draft_haiku_web", "approved"):
         issues.append(f"status={st}")
@@ -61,8 +71,8 @@ for f in sorted(pdir.glob("*.yaml")):
     wf = len(d.get("web_facts") or [])
     if wf and st not in ("draft_haiku_web", "approved"):
         issues.append(f"web_facts_without_web_status={wf}")
-    # banned valuation words outside valuation_inputs
-    dd = {k: v for k, v in d.items() if k not in ("valuation_inputs", "flags")}
+    # banned valuation words outside valuation_inputs and the valuation block itself
+    dd = {k: v for k, v in d.items() if k not in ("valuation", "valuation_inputs", "flags")}
     hits = sorted(set(m.group(0) for m in BAN.finditer(yaml.safe_dump(dd, allow_unicode=True))))
     if hits:
         issues.append("val_words=" + "|".join(hits))

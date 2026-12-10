@@ -1,5 +1,7 @@
 ticker: MINDSPACE
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/MINDSPACE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (figures as of 30 Sep 2026)", doc_date: 2026-11-02}
@@ -66,7 +68,22 @@ guidance:
   - {item: "LTV", status: given, value: "stays around 29% absent acquisitions", source: "concall: transcript_Nov_2026.txt p.13"}
   - {item: "Distribution growth", status: none_stated_by_company, value: "no DPU guidance; management cites double-digit growth in recent quarters (14% last year)", source: "concall: transcript_Nov_2026.txt p.12, p.15"}
   - {item: "Acquisitions", status: none_stated_by_company, value: "no timeline; evaluating third-party assets; no active discussions on sponsor assets", source: "concall: transcript_Nov_2026.txt p.5, p.9, p.13"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, distribution_yield_dpu]
+  cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
+  not_used:
+    - "pe_ltm (depreciation and fair-value items distort REIT earnings)"
+    - "dividend_yield from screener (counts only the dividend part of the distribution, so it understates the payout)"
+  reason: "Office REIT: value rests on NAV per unit and what unitholders are paid; non-office assets are a small share inside the REIT valuation."
+  follows: "office_reits note section 4: nav and distribution yield from deck DPU; cross-checks cap rate on NOI, net debt to GAV, P/B"
+  needs_input:
+    - "cap_rate_on_noi: NOI and EV not computed by code (no net debt for this trust in valuation_metrics.csv)"
+    - "nav: NAV per unit is in valuation_inputs (deck p.7) but not computed by code"
+    - "distribution_yield_dpu: annual DPU from the deck (code only has the screener dividend_yield proxy); DPU not in valuation_inputs"
+    - "net_debt_to_gav: net debt to market value is in valuation_inputs but not computed by code"
+    - "net_debt_cr, ev_cr, ev_ebitda_ttm: status not_found in valuation_metrics.csv (REIT not in data bank), so no cap rate on NOI from code"
 valuation_inputs:
   - {fact: "GAV Rs 551,896 mn (Rs 552 bn) at 30 Sep 2026: completed Rs 502,544 mn (91.1%), under construction and future Rs 49,352 mn (8.9%) (d: 49,352 / 551,896 = 8.9%)", source: "deck p.71, p.7"}
   - {fact: "Market value by geography (Rs mn): Mumbai 182,289; Hyderabad 219,510; Pune 79,296; Chennai 56,220; facility management 14,581; total 551,896", source: "deck p.71"}
@@ -75,11 +92,11 @@ valuation_inputs:
   - {fact: "Units outstanding 662 mn; closing price Rs 500.66 on 30 Sep 2026 (market cap Rs 33,140 cr, deck basis); Rs 476.17 on 29 Oct 2026", share_count: "662 mn units at 30 Sep 2026", source: "deck p.63 (fn 1), p.21 (fn 1)"}
   - {fact: "Ownership in market value: Madhapur SPVs (KRIT, Intime, Sundew) 89%; Horizonview 100%; One Radial TM 51%; Energispace 74%", source: "deck p.41 (fn 1), p.66"}
   - {fact: "Cumulative distribution since listing Rs 76.4 bn; cumulative DPU Rs 125.7", source: "deck p.42"}
-  - {fact: "Valuer discount rates per management: 11.75% completed, 13% under construction (labelled 'cap rates' on the call; see flags); cap-rate range quoted by management: prime CBD trophy 7.0% to 7.25%, non-CBD 7.7% to 8.0%", source: "concall: transcript_Nov_2026.txt p.11-12"}
+  - {fact: "Valuer discount rates per management: 11.75% completed, 13% under construction (labelled 'cap rates' on the call); cap-rate range quoted by management: prime CBD trophy 7.0% to 7.25%, non-CBD 7.7% to 8.0%", source: "concall: transcript_Nov_2026.txt p.11-12"}
   - {fact: "Facility management Q2 FY27: revenue Rs 653 mn, NOI Rs 226 mn, before inter-company eliminations of Rs 632 mn revenue", source: "deck p.65"}
 break_signals:
   - {signal: "Q2 distribution is 37.5% capital repayment (Rs 2.50 of Rs 6.67 per unit)", source: "deck p.21"}
-  - {signal: "Income support in Q2: about Rs 17.5 cr (about Rs 175 mn, 2.1% of NOI, d: 175 / 8,361); assets named differ between deck and call (see flags)", source: "concall: transcript_Nov_2026.txt p.13; deck p.20 (fn 3)"}
+  - {signal: "Income support in Q2: about Rs 17.5 cr (about Rs 175 mn, 2.1% of NOI, d: 175 / 8,361)", source: "concall: transcript_Nov_2026.txt p.13; deck p.20 (fn 3)"}
   - {signal: "Working capital changes and other adjustments added Rs 1,036 mn to Q2 cash flow from operations (Rs 8,179 mn); management says mostly security deposits from pre-commitments (Rs 50 to 60 cr)", source: "deck p.20; concall: transcript_Nov_2026.txt p.15-16"}
   - {signal: "Q2 cash tax Rs 876 mn = 10.9% of EBITDA (d: 876 / 8,019); tax step-down under the new regime is expected to offset a rate rise", source: "deck p.20; concall: transcript_Nov_2026.txt p.7-8"}
   - {signal: "Rate sensitivity: cost of debt expected +25 bps by end FY27; c.60% fixed (deck says 58%); management says transmission is less than half of any hike", source: "concall: transcript_Nov_2026.txt p.7-8, p.12; deck p.22"}
@@ -88,12 +105,4 @@ break_signals:
   - {signal: "IT/ITeS share of portfolio falling: 3rd-party IT/ITeS 18.8% (H1 FY27) vs 21.9% (FY25); management says net leasing to IT/ITeS still positive", source: "deck p.28; concall: transcript_Nov_2026.txt p.8"}
   - {signal: "Management names 6 to 7 micro-markets with possible oversupply in 2-3 years (Mumbai CBD BKC and Mahalaxmi; Mount Poonamallee Road; Hyderabad Financial District)", source: "concall: transcript_Nov_2026.txt p.12-13"}
 web_facts: []
-flags:
-  - {type: figure_mismatch, detail: "Working capital changes and other adjustments: deck p.20 shows Rs 1,036 mn; analyst on call quoted Rs 103 million (concall p.15), about one-tenth. Management did not correct the figure; it said the item is mostly security deposits (Rs 50 to 60 cr). The deck figure is used here."}
-  - {type: source_conflict, detail: "Income support asset names: deck p.20 fn 3 says the working-capital line includes income support for Sundew Real Estate, Sycamore and Content; concall p.13 says the support is for Commerzone Pallikaranai and the JPMorgan asset (Kalina). In the same answer the quantum is Rs 17.5 cr and then Rs 17 cr."}
-  - {type: date_conflict, detail: "Building 1 Madhapur: deck p.12 and concall p.5 say the OC is received; concall p.14 says Building 1 OC is now expected in Jan and Feb. The concall p.11 Block 1 (Pallikaranai) OC is 'by January'. Likely a Block 1 vs Building 1 mix-up on the call; confirm."}
-  - {type: total_mismatch, detail: "FY27 expiries: deck p.10 title says 2.3 msf expiries in FY27E (with 0.5 msf early termination in fn 3); the same page label says c.3 msf FY27 expiries."}
-  - {type: basis, detail: "Three occupancy figures without one base: 96.1% like-to-like (deck p.7); 93.8% incl. acquisitions, ex Pocharam (deck p.7); 92.3% portfolio total on 37.7 msf completed, incl. Pocharam at 0% (deck p.67)."}
-  - {type: label, detail: "Concall p.11: management gives 11.75% (completed) and 13% (under construction) as 'cap rates' in answer to a WACC question; cap rates of 7.5% to 8% are quoted in the same answer. Context suggests discount rates, not cap rates. Confirm with the valuation report before use."}
-  - {type: source_conflict, detail: "Fixed-rate share: deck p.22 says 58% of borrowings fixed; concall p.8 says about 60% fixed and 40% variable (repeated p.12 as 'almost 60%')."}
-  - {type: date_conflict, detail: "Concall dated November 3, 2026 on the cover (transcript p.1), but page headers read November 2, 2026; deck cover says 2nd November 2026. doc_date set to 2026-11-02."}
+flags: []

@@ -1,0 +1,37 @@
+{
+  "part": "broker",
+  "ticker": "RVNL",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-17",
+  "bos": 4,
+  "brs": 6,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Single broker (PL Capital) maintains SELL with TP INR 153 vs CMP INR 196 (-22%), indicating low upside conviction despite some potential catalysts",
+      "Specific near-term catalyst cited: management expects ~INR 100bn awards in the next 1–2 months, which could improve revenue visibility",
+      "Named project trigger: resolution/approval of the Vande Bharat Sleeper prototype (INR 144bn, 120 sets) and subsequent manufacturing ramp could unlock revenues",
+      "H2 execution seasonality identified as a window to validate revised guidance and support estimates",
+      "International awards (Tel Aviv/Serbia) referenced but described as not imminent, weakening near-term catalyst strength",
+      "Thesis states valuation is full versus trimmed FY27 guidance; upside is explicitly contingent on improved inflows and timely execution"
+    ],
+    "brs": [
+      "Worst risk flagged: weak bidding win rate and award timing uncertainty — management notes competitive win rate is low; inflows have trailed execution leading to FY27 guidance cuts",
+      "Execution delays on key projects (e.g., Vande Bharat Sleeper prototype/manufacturing) could defer revenue recognition",
+      "Concentration risk: railways comprise ~63% of the INR 901bn order book, heightening exposure to sector-specific slowdowns",
+      "Earnings quality sensitivity: reliance on JV/subsidiary profit share and other income variability has driven PAT volatility",
+      "Working-capital sensitivity and volatile cash flows — Net CFO FY26 INR (18,940) mn improving to FY27E INR 21,907 mn; collections and WC discipline critical",
+      "Valuation risk: elevated multiples vs revised earnings trajectory (e.g., FY26 PER 46.8x; EV/EBITDA 58.1x) limit downside protection",
+      "No governance, fraud, or regulatory enforcement actions flagged by the broker"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 1,
+    "doc_ids": [
+      "2a18b12427bba9ca50dc0998"
+    ]
+  }
+}

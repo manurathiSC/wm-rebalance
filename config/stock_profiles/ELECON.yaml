@@ -1,0 +1,76 @@
+ticker: ELECON
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ELECON/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-14}
+  - {path: "cycles/2026Q4/stocks/ELECON/concall/Q2FY27/OverallSummary_ELECON_Q2FY27_6adad7127338a8ce7d439b81.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/ELECON/concall/Q2FY27/Pos_ELECON_Q2FY27_6adad7127338a8ce7d439b81.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/ELECON/concall/Q2FY27/Neg_ELECON_Q2FY27_6adad7127338a8ce7d439b81.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/ELECON/concall/Q2FY27/Plan_ELECON_Q2FY27_6adad7127338a8ce7d439b81.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Gear division (78% of H1 FY27 revenue) is an equipment maker. MHE (22%) is project-based bulk equipment with order-mix pricing, closer to order_book_contractor. The company does not describe an upcycle."
+template_fit_source: "deck p.15, p.30; concall: Neg_ELECON_Q2FY27 (pass-through bullet)"
+segments:
+  - {name: "Gear division", what_it_does: "industrial gearboxes: helical and bevel helical, worm, planetary, marine, high-speed, central drive mill gearboxes", share: "78% of H1 FY27 revenue (Rs 903 of Rs 1,159 cr (d))", base: "H1 FY27 consolidated revenue", source: "deck p.15, p.28"}
+  - {name: "CP business (within a division not stated; abbreviation not defined in pack)", what_it_does: "monthly price resets, shorter manufacturing cycles, per management", share: "roughly half of revenue", base: "not stated", source: "concall: Neg_ELECON_Q2FY27 'Margin Pressure from Input Cost Pass-Through Limits'"}
+  - {name: "MHE division (material handling equipment)", what_it_does: "bulk MHE: stockyard machines, wagon tipplers, stackers and reclaimers, feeders, weighing, port equipment, conveyors; project-based", share: "22% of H1 FY27 revenue (Rs 256 of Rs 1,159 cr (d))", base: "H1 FY27 consolidated revenue", source: "deck p.15, p.30"}
+  - {name: "Overseas subsidiaries: Benzlers (Sweden, Netherlands) and Radicon (UK, USA)", what_it_does: "screw jacks, shaft-mounted gearboxes, industrial reducers; plants at Helsingborg, Venlo, Elland, Elgin; assembly and repair centres in UK, Sweden, USA, Netherlands", share: "not_in_document", base: "n/a", source: "deck p.22, p.23, p.25"}
+  - {name: "EIMCO Elecon (India) Ltd stake", what_it_does: "reclassified from associate to financial asset w.e.f. 23 Apr 2025; the pack does not say what it does", share: "not_in_document", base: "n/a", source: "deck p.18 footnote ***"}
+  - {name: "Overseas acquisitions (under evaluation, none announced)", what_it_does: "small and medium companies in America and Europe, supplied and supported from India; no target size stated", share: "n/a", base: "n/a", source: "concall: Plan_ELECON_Q2FY27 (inorganic bullets)"}
+company_leads_with:
+  - {fact: "Open order book Rs 1,635 cr at 30-Sep-26, +33.4% YoY vs Rs 1,226 cr. Gear Rs 1,056 cr (+37.0%), MHE Rs 579 cr (+27.3%)", period: "30-Sep-26", base: consolidated, source: "deck p.16; Gear p.13; MHE p.14"}
+  - {fact: "MHE order intake Rs 253 cr in Q2 (+32.5% YoY) and Rs 438 cr in H1 (+34.8%)", period: "Q2 FY27 / H1 FY27", base: "MHE division", source: "deck p.14, p.16"}
+  - {fact: "Gear EBIT Rs 108 cr in Q2, +27.2%; EBIT margin 22.1%, +290 bps. Gear order intake Rs 493 cr in Q2, -0.8% YoY (flat)", period: "Q2 FY27", base: "Gear division", source: "deck p.13"}
+  - {fact: "Overseas export order inflow Rs 230 cr in Q2 vs Rs 172 cr a year earlier (d: +34%); H1 Rs 420 cr vs Rs 291 cr", period: "Q2 FY27 / H1 FY27", base: "exports (management figure, not in deck)", source: "concall: Pos_ELECON_Q2FY27 (Overseas Expansion bullet)"}
+  - {fact: "Consolidated Q2 revenue Rs 639 cr, +10.5% YoY; EBITDA Rs 148 cr, +17.7%; EBITDA margin 23.1%, +140 bps", period: "Q2 FY27", base: consolidated, source: "deck p.10, p.18"}
+  - {fact: "Overseas revenue (exports and overseas subsidiaries) Rs 159 cr in Q2, +30.6% YoY; 27% of H1 FY27 revenue (Rs 309 cr)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.11 (Q2); deck p.15 (H1 split)"}
+  - {fact: "H1 FY27 revenue Rs 1,160 cr, +11.1% vs ADJUSTED H1 FY26 Rs 1,043 cr (excl. Rs 25 cr arbitration income); +8.5% vs reported Rs 1,069 cr", period: "H1 FY27", base: consolidated, source: "deck p.10, p.12, p.18"}
+  - {fact: "P-17 Bravo defence order: budgetary offers submitted, final ordering deferred; award expected around the start of FY29 after the next RFP step; Elecon expected as single bidder, 2-3 years execution", period: "next financial year", base: "defence (Indian Navy follow-on to P-17 Alpha)", source: "concall: Plan_ELECON_Q2FY27 (P-17 Bravo bullets)"}
+kpis:
+  - {id: order_intake, name_in_document: "Order intake (consolidated), Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.16", kind: own, latest: {value: 746, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: open_order_book, name_in_document: "Open order as on 30 Sep 2026, Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.16", kind: own, latest: {value: 1635, period: "30-Sep-26", base: consolidated, source: "deck p.10"}}
+  - {id: gear_ebit_margin, name_in_document: "EBIT margin, Gear division", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 22.1, period: "Q2 FY27", base: "Gear division", source: "deck p.13"}}
+  - {id: mhe_ebit_margin, name_in_document: "EBIT margin, MHE division", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 20.2, period: "Q2 FY27", base: "MHE division", source: "deck p.14"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.10, p.18", kind: own, latest: {value: 23.1, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: overseas_revenue_share, name_in_document: "Consolidated revenue split, overseas", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 27, period: "H1 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: export_order_inflow, name_in_document: "Export order inflow (management figure)", unit: "Rs cr", disclosed: yes, where: "concall: Pos_ELECON_Q2FY27 (Overseas Expansion bullet)", kind: own, latest: {value: 230, period: "Q2 FY27", base: "exports", source: "concall: Pos_ELECON_Q2FY27 (Overseas Expansion bullet)"}}
+  - {id: working_capital_days, name_in_document: "Working capital cycle (days)", unit: "days", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 89, period: "H1 FY27", base: consolidated, source: "deck p.17 (FY26: 98)"}}
+  - {id: borrowings_ex_leases, name_in_document: "Borrowings (current and non-current), Rs cr", unit: "Rs cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 0, period: "30-Sep-26", base: consolidated, source: "deck p.19 (dash in both rows)"}}
+  - {id: capacity_utilisation, name_in_document: "Capacity utilisation (about 60%, per management)", unit: "%", disclosed: yes, where: "concall: Plan_ELECON_Q2FY27 (capacity bullets)", kind: own, latest: {value: 60, period: "Q2 FY27 call (Oct 2026)", base: "not stated", source: "concall: Plan_ELECON_Q2FY27 (capacity bullets)"}}
+  - {id: industry_heavy_gearbox_cagr, name_in_document: "Heavy-duty industrial gearbox market CAGR through FY30 (industry estimate cited by management)", unit: "%", disclosed: yes, where: "concall: Plan_ELECON_Q2FY27 (market bullet 1); Pos_ELECON_Q2FY27", kind: industry, latest: {value: 8, period: "through FY30", base: "market, not company", source: "concall: Plan_ELECON_Q2FY27 (market bullet 1)"}}
+guidance:
+  - {item: "Revenue growth, FY27 full year. Perimeter: consolidated (per Plan file). Status conflicts across files: see flags", status: given, value: "around 15% (mid-double-digit)", source: "concall: Plan_ELECON_Q2FY27 'Full-year revenue growth guidance'; OverallSummary 'roughly 15% full-year growth'"}
+  - {item: "Revenue growth, rest of FY27 (H2). Perimeter: consolidated (per Plan file)", status: given, value: "medium double-digit (OverallSummary); double-digit (Plan)", source: "concall: OverallSummary; Plan_ELECON_Q2FY27 'double-digit consolidated revenue growth for the remaining part of the year'"}
+  - {item: "EBITDA margin, rest of FY27. Perimeter not stated", status: given, value: "at least last year's level (FY26 22.1%, deck p.42); H1 FY27 22.2%", source: "concall: OverallSummary; Plan_ELECON_Q2FY27 (margin bullets); deck p.42 for FY26"}
+  - {item: "MHE EBIT margin. Perimeter: MHE division", status: given, value: "22% to 24%; Plan says full-year, Pos says 'over time'; expected to improve in Q3 and Q4", source: "concall: Plan_ELECON_Q2FY27 (MHE margin bullets); Pos_ELECON_Q2FY27 (Material Handling bullet)"}
+  - {item: "Gear EBIT margin target. Perimeter: Gear division", status: given, value: "20% to 22% (reaffirmed); Q2 actual 22.1% (deck p.13)", source: "concall: Plan_ELECON_Q2FY27 (gear margin bullet)"}
+  - {item: "Overseas share of turnover by FY30. Perimeter not stated; current 27% H1 FY27 (deck p.15)", status: given, value: "50%", source: "concall: Plan_ELECON_Q2FY27 'confident of reaching 50% of turnover from overseas markets by FY30'"}
+  - {item: "Revenue by FY30. Perimeter not stated; management confidence, not a formal guidance", status: given, value: "Rs 5,000 cr", source: "concall: Plan_ELECON_Q2FY27 ('confidence in reaching INR 5,000 crore of revenue by FY30')"}
+  - {item: "Three-year capex programme. Amount not in this document", status: not_in_this_document, value: null, source: "deck (whole): no capex amount; concall: Plan_ELECON_Q2FY27 'three-year capital expenditure program remains on track' (no figure)"}
+  - {item: "Overseas acquisitions. Target size not given", status: none_stated_by_company, value: null, source: "concall: Plan_ELECON_Q2FY27 (inorganic bullets: 'no further detail on target size')"}
+  - {item: "P-17 Bravo award timing. Perimeter: defence order to Elecon", status: given, value: "award expected around the start of FY29", source: "concall: Plan_ELECON_Q2FY27 (P-17 Bravo bullets)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Implied share count: Q2 FY27 PAT Rs 96 cr / EPS Rs 4.29 = 22.4 cr shares (d)", share_count: "not stated in pack; no fundraise seen in pack, so count is current", source: "deck p.18"}
+  - {fact: "Cash Rs 125 cr; bank balances other than cash Rs 172 cr; current investments Rs 687 cr; non-current investments Rs 229 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.19"}
+  - {fact: "Lease liabilities Rs 361 cr (non-current 274 + current 87) (d); borrowings excluding leases nil", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.19; debt definition incl. leases in deck p.17 footnote 3"}
+  - {fact: "Management says net cash about Rs 700 cr; not reconciled to the deck balance sheet (see flags)", balance_sheet_date: "not stated", base: "not stated", source: "concall: Pos_ELECON_Q2FY27 (Strengthened Balance Sheet bullet); OverallSummary"}
+  - {fact: "Shareholders' funds Rs 2,509 cr; FY26 PAT Rs 341 cr, FY26 EPS Rs 15.20", balance_sheet_date: "30-Sep-26 (funds); FY26 (PAT, EPS)", base: consolidated, source: "deck p.19 (funds); deck p.42 (FY26 PAT, EPS)"}
+  - {fact: "H1 FY27 consolidated: revenue Rs 1,160 cr, EBITDA Rs 257 cr, EBIT Rs 236 cr, PAT Rs 167 cr", period: "H1 FY27", base: consolidated, source: "deck p.18"}
+  - {fact: "Interim dividend declared Rs 0.50 per share", period: "Q2 FY27 call", base: "per share", source: "concall: Pos_ELECON_Q2FY27 (Capital Allocation bullet)"}
+  - {fact: "EIMCO Elecon stake: carrying value not in pack; non-current investments of Rs 229 cr at 30-Sep-26 (composition not stated)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.18 footnote ***, deck p.19"}
+  - {fact: "Overseas subsidiaries (Benzlers, Radicon): revenue and profit not disclosed in pack", period: "n/a", base: "n/a", source: "deck p.22-p.25 (footprint only)"}
+  - {fact: "Broker target price: none in pack", period: "n/a", base: "n/a", source: "no broker report in pack"}
+break_signals:
+  - {signal: "MHE Q2 EBIT Rs 31 cr vs Rs 35 cr a year ago; EBIT margin 20.2% vs 25.7% (d: 5.5-point drop)", source: "deck p.14"}
+  - {signal: "Gear order intake flat in Q2 (Rs 493 cr vs Rs 497 cr, -0.8%); H1 +8.8%", source: "deck p.13"}
+  - {signal: "H1 FY27 EBIT Rs 236 cr, -5.8% YoY; H1 gross margin 45.8% vs 47.5%, -160 bps", source: "deck p.18"}
+  - {signal: "FY26 operating cash flow Rs 312 cr vs Rs 425 cr in FY25; FY26 working-capital change Rs -117 cr", source: "deck p.44"}
+  - {signal: "Input-cost pass-through limits: CP business (roughly half of revenue) and MHE; margin pressure already visible", source: "concall: Neg_ELECON_Q2FY27 'Margin Pressure from Input Cost Pass-Through Limits'"}
+  - {signal: "Execution slowed by monsoon-related project lethargy; capacity utilisation about 60% with bottlenecks", source: "concall: Neg_ELECON_Q2FY27 'Execution Delays'; Plan_ELECON_Q2FY27 (capacity bullets)"}
+  - {signal: "Macro, geopolitical and rupee/steel input-cost risks named by management", source: "concall: Neg_ELECON_Q2FY27 'External and Macro Input Cost Risk'"}
+web_facts: []
+flags:
+  - {type: guidance_conflict, detail: "FY27 revenue growth about 15% full year (Plan, OverallSummary) vs 15% for H2 only (Plan), about +12% full year."}
+  - {type: net_cash_mismatch, detail: "Net cash about Rs 700 cr (concall) vs Rs 623-852 cr from the deck p.19 balance sheet; deck defines no net cash."}

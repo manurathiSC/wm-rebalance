@@ -1,0 +1,16 @@
+{
+  "ticker": "WAAREEENER",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/WAAREEENER/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=723ec5d6-e4f5-41fc-86b7-1ea8c0fceb7c.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23361222/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee210958-931a-4f2e-a92e-d07ebeeccdf2.pdf",
+    "rec": "https://www.waaree.com/upload/media/waaree_energies_limited_q2_h1_fy27_concall_audio_1793192904.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

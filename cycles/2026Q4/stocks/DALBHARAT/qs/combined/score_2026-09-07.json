@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "DALBHARAT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement (building materials)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Jaypee Cement assets acquisition closed on 29 May 2026 (EV ₹2,850 cr), adding 5.2 MT cement and 3.3 MT clinker capacity in Central India — a step-change footprint expansion",
+      "Rapid integration and restart: Chunar GU operations commenced and Rewa clinker unit trial production started within ~50 days; first grinding unit brought online within 20 days",
+      "Belgaum expansion progressing ahead of schedule with commercial production expected within the next six months, indicating near-term organic capacity addition",
+      "Clear capacity trajectory communicated: ~67 MT by Q3 FY28, ~70 MT soon after, and long-term ambition of 110–130 MT by FY31",
+      "Delivered operating momentum: volumes up 9% YoY; EBITDA/ton improved sequentially to ₹1,055 driven by >₹150/ton savings and pricing actions; premium products now 25% of the portfolio"
+    ],
+    "rss": [
+      "Management explicitly flagged worsening Q2 visibility with expected additional input-cost increases of ~₹70–80/ton, signaling near-term margin pressure",
+      "Fuel and energy inflation: pet coke spiked near $160/t and remains elevated at $130–135; blended fuel cost rose QoQ from ₹1.36 to ₹1.47 per Kcal; power & fuel cost/ton at ₹1,045 (+10% YoY) with further rise expected in Q2",
+      "Raw-material cost/ton increased 12% QoQ to ₹823, and packing bag costs remain well above historical levels, compressing margins despite pricing steps",
+      "Higher financial burden from acquisition: finance cost up 36% YoY to ₹147 cr; exceptional items of ₹182 cr related to the transaction; incremental depreciation of ₹100 cr in FY27 and ₹100–150 cr in FY28 expected",
+      "Integration/ramp-up risk at acquired assets: old plant, long shutdown, catch-up/efficiency capex required; EBITDA breakeven only in a couple of quarters and 7–8 quarters to align EBITDA/ton with company averages",
+      "Mitigation steps exist but are partial: >₹150/ton savings from procurement/fuel-mix optimization and 48% renewable power share; leverage at 1.47x ND/EBITDA below 2x threshold — yet management still guides for higher Q2 power & fuel costs"
+    ],
+    "bos": [
+      "Specific, dated catalysts: brokers cite JAL (Jaypee) asset ramp-up beginning Q3FY27 and commissioning that lifts capacity to ~67 MTPA by Q3FY28 (~12 MTPA scheduled by Q3FY28)",
+      "Cross-broker corroboration of the same thesis: all three reports anchor upside to capacity additions plus fast JAL integration (Choice notes Chunar dispatches started within 22 days)",
+      "Quantified operating levers: PL highlights targeted cost savings of INR 50–100/t and premiumisation/price hikes lifting NSR (Q1FY27 NSR INR 5,118/t) as margin drivers",
+      "Clear capex roadmap supporting volume-led growth: FY27 capex guidance of INR 32–34bn (Geojit: INR 3,200–3,400cr with ~INR 2,200cr for expansion) tied to execution milestones",
+      "Aligned Buy stance with meaningful upside: target prices INR 2,079–2,405 vs CMP ~INR 1,811–1,826 implying +25% to +33.5% return potential, framed on EV/EBITDA or EV/CE-based valuations",
+      "Longer-term scale ambition (110–130 MTPA) provides structural rerating context while near-term commissioning/integration provides tangible triggers"
+    ],
+    "brs": [
+      "Execution risk is explicitly the “single point of failure”: slippage in commissioning or pricing would undermine the EBITDA outlook and valuation (Choice Investment Thesis)",
+      "Leverage/financing burden from the debt-funded JAL acquisition: Geojit flags higher depreciation/interest with FY27E Debt Funds ~INR 8,686cr and notes coverage risk if cash flows lag",
+      "Input-cost inflation is pressuring margins: brokers cite rising petcoke, diesel and packing costs; PL quantifies P&F cost/t at INR 1,120 and expects Q2 opex to rise INR 70–80/t",
+      "Cash-flow/incentive risks: PL highlights outstanding incentives (~INR 8.22bn) and collection dynamics that could affect net cash flow alongside heavy capex (FY27 capex ~INR 32–34bn)",
+      "Despite these real operational and financial risks, broker sentiment is aligned on Buy (no rating divergence) and leverage appears manageable (Choice cites Net Debt/EBITDA ~1.47x), indicating material but manageable risk rather than severe governance/regulatory issues"
+    ],
+    "nps": [
+      "Dalmia Bharat announced INR 31 billion capex to set up a second manufacturing unit in Kadapa, Andhra Pradesh — a clear, company-specific capacity expansion (margin ≈ +0.95).",
+      "Subsidiary’s resolution plan for Bhilai Jaypee Cement received approval, indicating a credible acquisition/restructuring step that could add capacity or resolve an existing investment (margin ≈ +0.80).",
+      "Entered a shareholders agreement to acquire 51% of EAHL (Eagle Agrotech) with up to $19.7 million additional investment — strategic but smaller in scale (margin ≈ +0.60).",
+      "Duplicate articles reflect the same underlying events; score is anchored on the most material item (Kadapa expansion) rather than article count."
+    ],
+    "nns": [
+      "No articles in the window met the negative margin filter (margin ≤ −0.2); all news items were strongly positive-leaning.",
+      "No enforcement actions, fraud/accounting issues, or major defaults reported in theme_name/theme_details (no CBI/IT/SEBI/ED mentions).",
+      "No company-specific negatives such as operational disruptions, customer disputes, guidance misses, or executive exits were reported.",
+      "After deduplicating repeated stories, the remaining coverage is exclusively about expansion/investment initiatives, with no offsetting negative developments."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 41,
+      "broker": 28,
+      "news": 0
+    },
+    "max_age_days": 41,
+    "concall_minus_broker_days": -13
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DALBHARAT/concall/Q1FY27/score_6a69761501da9335ffc62d92.json",
+      "anchor_date": "2026-07-28T17:27:10.000Z",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a69761501da9335ffc62d92",
+        "run_name": "DALBHARAT_Q1FY27_6a69761501da9335ffc62d92"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DALBHARAT/broker/Q1FY27/score_6527f6e3e995ebe36259d50e_n3.json",
+      "anchor_date": "2026-08-10",
+      "age_days": 28,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "6527f6e3e995ebe36259d50e",
+          "07f4a455fc8a3ed198db6504",
+          "fea6395dc85a543233d8f2c6"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DALBHARAT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

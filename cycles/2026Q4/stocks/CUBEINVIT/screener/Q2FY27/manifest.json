@@ -1,0 +1,15 @@
+{
+  "ticker": "CUBEINVIT",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/CUBEINVIT/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.cubehighwaystrust.com/uploads/Outcometranscriptsigned.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23438501/",
+    "ppt": "https://www.cubehighwaystrust.com/uploads/Intimation_SE_-_Investor_presentation.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

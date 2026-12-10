@@ -1,5 +1,7 @@
 ticker: LT
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 review: "sonnet spot check 2026-12-10, fixes applied"
 built_on: 2026-12-10
 sources_used:
@@ -64,7 +66,22 @@ guidance:
   - {item: "Oman PDO framework", status: given, value: "estimated prospects USD 6-7 bn over 4-5 years; bidding competitive", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
   - {item: "Green hydrogen and ammonia", status: given, value: "proceed only with long-term take-or-pay; no dilution to ROE", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
   - {item: "Capacity (group)", status: not_in_this_document, value: null, source: "deck (whole); concall read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [order_book_cover, pe_on_5y_avg_eps]
+  cross_check: [ev_ebitda_ttm, working_capital_days]
+  not_used: ["pb (asset-light contractor; default)", "one group multiple (listed finance and IT arms plus a new data-centre platform sit inside)"]
+  reason: "L&T is an order-book contractor with a listed finance arm, listed IT services arms and a data-centre build-out, so the core is valued on order cover and P/E and the rest as parts, with cash conversion beside the multiple."
+  follows: "differs from infra/epc note: group ev_ebitda_ttm includes L&T Finance, so it is a cross-check for the core only; also ai_dc/construction_mep note (DC platform valued separately)"
+  sotp_parts:
+    - {part: "Core projects and manufacturing (EPC)", method: "order_book_cover with P/E and EV/EBITDA excluding Financial Services", input: "segment revenue and margins Q2 FY27 (deck); order book not_in_profile"}
+    - {part: "L&T Finance", method: "market value of stake with a holdco discount", input: "financial services PAT attributable H1 FY27 (deck p.21); stake % and market price not_in_profile"}
+    - {part: "LTM and LTTS (listed IT services)", method: "market value of stake with a holdco discount", input: "technology segment 18.8% of Q2 FY27 revenue (deck); stake % and market price not_in_profile"}
+    - {part: "Data centre (Vyoma.AI, LTN Compute)", method: "EV per MW or DCF of contracted rent (dc_platforms method)", input: "plan of about USD 750 mn for 10,000 GPUs, planned not spent (concall: Plan_LT_Q2FY27); contracted MW not_in_profile"}
+    - {part: "Realty (Lakshya L31)", method: "NAV of the development portfolio", input: "71 mn sq ft portfolio (deck p.22); NAV not_in_profile"}
+    - {part: "Hyderabad Metro stake (held for sale)", method: "expected sale value", input: "not_in_profile (sale value not in pack)"}
+  needs_input: ["order_book_cover: order book not in valuation_inputs, metric not computed by code", "working_capital_days: not computed by code", "ev_ebitda_ttm for the core: needs EBITDA and net debt excluding Financial Services", "sotp_parts: stake percentages and market prices of L&T Finance, LTM and LTTS; DC contracted MW; Realty NAV; Metro sale value", "share count and market cap: not in pack"]
 valuation_inputs:
   - {fact: "Equity and reserves Rs 1,130 bn; non-controlling interest Rs 202 bn; borrowings (Financial Services) Rs 1,233 bn; others Rs 130 bn; total sources Rs 2,695 bn", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.27"}
   - {fact: "Cash and current investments Rs 974 bn: standalone 455, LTM and LTTS 187, L&T Finance 135, other subsidiaries 197 (d sum 974); Mar-26 Rs 804 bn", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.28"}
@@ -86,5 +103,4 @@ break_signals:
   - {signal: "Financial Services borrowings up Rs 134 bn to Rs 1,233 bn (Mar-26 to Sep-26); gross debt / equity 0.95 to 1.02", source: "deck p.27"}
   - {signal: "Realty Q2 FY27 revenue Rs 2.2 bn (-43%) and margin 54.3% (from 67.6%) on lower handovers", source: "deck p.22"}
 web_facts: []
-flags:
-  - {type: stale_date, detail: "Hyderabad Metro divestment: concall Plan says it was previously communicated for 30-Sep-2026 and is now expected by 31-Dec-2026. The earlier deadline was past at the document date (2-Nov-2026)."}
+flags: []

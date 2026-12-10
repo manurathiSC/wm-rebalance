@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "CESC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for CESC"
+    ],
+    "rss": [
+      "no concall score found for CESC"
+    ],
+    "bos": [
+      "Broker retains BUY with TP INR220 vs CMP INR165, citing a re-rated SOTP on renewables scale-up",
+      "Named, dated catalyst: agreement to acquire ReNew’s 1.4GW operational renewable portfolio, expected close by Oct-26",
+      "Raised FY29 renewable capacity target to 4.5GW with PPAs reportedly secured for ~4.3GW, improving contracted cash-flow visibility",
+      "Management guidance that a meaningful tranche will be operational by end-FY27, providing a clear commissioning/earnings trigger",
+      "Upward revisions to FY27/28 EBITDA incorporated into estimates; thesis centered on PPA monetisation and renewable-led rerating rather than generic growth"
+    ],
+    "brs": [
+      "Execution/closing risk on the 1.4GW ReNew portfolio is central: broker states the investment case hinges on successful closure and timely commissioning, else SOTP/EBITDA trajectory and TP are at risk",
+      "Operational drag already visible: consolidated PAT INR4.2bn below estimates due to elevated Malegaon losses; Malegaon DF T&D losses at 36% highlighted",
+      "Dependence on PPA wins and transmission availability to monetise capacity; timing-sensitive revenue recognition could force estimate cuts if delayed",
+      "Cost and regulatory headwinds flagged: rising personnel/power purchase costs compressing EBITDA and decline in regulatory income pressuring profitability",
+      "Financing/FCF sensitivity: FY27E free cash flow projected at INR-40,614 mn with reliance on debt, making returns contingent on commissioning and cash generation",
+      "Valuation sensitivity: SOTP depends on renewable EBITDA delivery and a 10x multiple; under-delivery or multiple compression would materially reduce TP; despite these, broker maintains BUY, implying risks are viewed as manageable rather than severe"
+    ],
+    "nps": [
+      "Purvah Green Power (CESC platform) agreed to acquire a 1.4 GWp operational solar/wind portfolio from ReNew Solar Power for ~INR 48.59 billion; >90% capacity backed by long-term SECI PPAs, providing contracted revenue visibility",
+      "The transaction is described as not subject to governmental/regulatory clearance and expected to close by Oct 31, indicating high credibility; it boosts Purvah’s operational capacity to >1.8 GWp and contracted capacity to >4.8 GWp, aligning with a 10 GW platform ambition",
+      "SECI LoA for a 175 MW wind project at Rs 3.85/kWh for 25 years adds long-duration contracted growth",
+      "SECI LoA for 70 MW renewable power supply further expands the company’s renewables footprint (additional contracted capacity)",
+      "Quarter result disclosure with Rs 4.02 billion net profit and Rs 6/share dividend supports financial solidity while the platform is scaled"
+    ],
+    "nns": [
+      "No enforcement, fraud, default, or bankruptcy-related items reported in the window; no SEBI/CBI/ED/IT actions referenced",
+      "Administrative items (NCD approval/consideration; internal amalgamation of RPSG Energy with Purvah) are routine corporate actions rather than negative developments",
+      "Large M&A and multiple SECI LoAs are framed as growth/expansion with contracted PPAs; no adverse operational incidents or disputes reported",
+      "Across the entire window, negative-margin (≤ −0.2) news items are absent, and company-specific coverage does not cite missed milestones or executive exits"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 24,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for CESC"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CESC/broker/Q1FY27/score_209a5fde5094243a11e81ce1_n1.json",
+      "anchor_date": "2026-08-14",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "209a5fde5094243a11e81ce1"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CESC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

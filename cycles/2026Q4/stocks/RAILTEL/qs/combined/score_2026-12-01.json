@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "RAILTEL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Telecom infrastructure / ICT services (Railways PSU)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 7,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 6.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at INR 12,282 crores with H1 FY27 order inflow of INR 2,458 crores, providing strong execution visibility",
+      "Management reiterated FY execution ambition of ~INR 3,500 crores from the backlog with INR 1,282 crores already converted to revenue",
+      "Q2 FY27 operating revenue rose 28% QoQ to INR 1,146 crores (from INR 893 crores), and PBT before exceptionals increased to INR 124 crores from INR 96 crores",
+      "Seasonally stronger H2 execution called out, with management remaining aligned to full-year targets despite quarterly volatility",
+      "Data centre growth guide: ~INR 300 crores revenue this year and ~INR 500 crores next year; Noida 10 MW facility expected to go live by May 2027",
+      "Edge data centres commissioned last year are already close to sold out, supporting utilization and demand for the platform"
+    ],
+    "rss": [
+      "A INR 32 crore expected credit loss charge on debtors hit profitability in Q2, indicating collection-related stress despite being labeled non-recurring",
+      "Muted monetization in RailWire/ISP despite subscriber growth, attributed to competition and pricing pressure",
+      "No visible progress on railway 4G/5G and 700 MHz initiatives (no RFPs or intents yet), deferring a potentially meaningful revenue stream",
+      "Edge data centre rollout slower than earlier plans due to weaker-than-anticipated demand and government customers moving to on-premise solutions",
+      "Management expects margins to hold a floor around 8%–10% even with partner-assisted delivery, offering some buffer but not a resolution to the above risks",
+      "No legal, regulatory, or governance actions were acknowledged on the call"
+    ],
+    "bos": [
+      "Specific, dated catalyst: Noida 10 MW data centre targeted for commissioning by May'27 with guided revenue ramp of INR 3bn in FY27 and INR 5bn in FY28",
+      "Kavach implementation identified as the next major driver with FY28 framed as the key year for installations/commissioning; near-term execution of INR 0.5–1bn indicated",
+      "Large projects orderbook of ~INR 122bn (INR 24.6bn added in H1FY27) supports accelerated execution in H2FY27",
+      "Incremental growth vectors cited: new NLD customer additions, diversification into data‑centre/cybersecurity, and evaluation of GPU infrastructure/SLMs for Indian Railways",
+      "Context tempering conviction: broker cut TP to INR 240 and rates Hold with only +4% upside from CMP, signaling catalysts are credible but not yet de‑risked"
+    ],
+    "brs": [
+      "Execution/timing risk on flagship Kavach projects: broker notes timing uncertainty with some execution possibly extending beyond Mar'27; FY28 likely the key installation year",
+      "Program risk: proposed railway 4G/5G network rollout yet to gain traction, potentially delaying project revenues",
+      "Collections/working-capital risk: exceptional credit loss provisions reduced reported PAT; debtor days ~175 in FY26 with volatile CFO/FCF, making cash conversion a key dependency",
+      "Demand risk for new vertical: potential slower‑than‑expected data‑centre uptake if government clients prefer on‑prem infrastructure",
+      "Risk profile is operational, not governance/regulatory; no enforcement actions flagged and company in net cash, hence risks materially temper but do not undermine the thesis"
+    ],
+    "nps": [
+      "Oct 14, 2026: Repeat order from State Bank of India (SBI) for MPLS and P2P links worth ₹197.18 crore over five years (Apr 2026–Mar 2031) — a large, named, multi‑year contract renewal indicating durable revenue",
+      "Sep 17, 2026: Prasar Bharati contract awarded to RailTel worth ₹631.5 million for WAVES OTT enhancements with execution through Feb 11, 2029; stock rose 2.1%–4.12% on the news",
+      "Oct 8–20, 2026: Multiple discrete work orders announced (e.g., ₹638.1m on Oct 8; ₹489.8m on Oct 13; ₹474m LOA on Oct 20) — additional named revenue wins reinforcing momentum (deduplicated where headlines repeat the same LOA)",
+      "Oct 6 & Oct 14, 2026: Government/PSU wins highlight breadth (e.g., ₹48.40 crore OPEPA vocational labs; ₹48.98 crore Odisha Higher Education digital modules; ₹19.45 crore Ministry of Railways EnHM platform; ₹63.81 crore Northern Coalfields MPLS VPN connectivity over five years) — company‑specific, revenue‑generating orders"
+    ],
+    "nns": [
+      "Sep 3, 2026: Cancellation of a Letter of Acceptance by the Directorate of Higher Education, Himachal Pradesh — a company‑specific loss of a potential project/revenue stream",
+      "Two separate items report the same LoA cancellation; treated as one underlying event (deduplicated) to assess severity",
+      "No enforcement actions (CBI/SEBI/ED/IT), fraud/accounting allegations, or defaults reported in the window — no auto‑caps triggered",
+      "Contract value and broader operational impact of the cancellation are not disclosed, suggesting a bounded, one‑off setback rather than a severe, business‑wide issue"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 28,
+      "broker": 32,
+      "news": 0
+    },
+    "max_age_days": 32,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAILTEL/concall/Q2FY27/score_6aeaa91bbf0d3c9c42bbf585.json",
+      "anchor_date": "2026-11-03T15:59:26.000Z",
+      "age_days": 28,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aeaa91bbf0d3c9c42bbf585",
+        "run_name": "RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAILTEL/broker/Q2FY27/score_02682e58783617f44f6f8826_n1.json",
+      "anchor_date": "2026-10-30",
+      "age_days": 32,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "02682e58783617f44f6f8826"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RAILTEL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

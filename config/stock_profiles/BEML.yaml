@@ -1,0 +1,70 @@
+ticker: BEML
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BEML/screener/Q2FY27/ppt_Dec_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (data to 30-Sep-26); FY22-FY26 history in the chart pages", doc_date: 2026-12-04}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Mining & Construction and Defence & Aerospace are equipment makers (fits). Rail & Metro (45% of H1 FY27 revenue) is rolling stock plus supply and maintenance contracts on long orders (e.g. 16 high-speed trains with maintenance, Rs 5,432 cr); the deck does not give the service share of revenue. Nearest label chosen."
+template_fit_source: "deck p.4; deck p.14; deck p.21"
+segments:
+  - {name: "Mining & Construction (parent line)", what_it_does: "earth-moving and mining equipment (dumpers, shovels, excavators, graders), engines, hydraulics and powerline equipment; made in the Earth Moving (KGF), Truck (Mysuru) and Engine (Mysuru) divisions", share: "26% of H1 FY27 revenue (H1 FY26 about 43%); 41% of FY26 revenue", base: "H1 FY27 revenue Rs 2,011 cr; FY26 Rs 4,351 cr", source: "deck p.4; deck p.21; deck p.16"}
+  - {name: "  > International business (within Mining & Construction)", what_it_does: "exports of mining and construction equipment; West Asia, Africa, CIS and SE Asia", share: "not_in_document (export order book USD 115.1 M at 30-Sep-26; share of revenue not given)", base: "export order book", source: "deck p.14; deck p.15"}
+  - {name: "Defence & Aerospace (parent line)", what_it_does: "high mobility vehicles, armoured recovery vehicles, trailers and military wagons, pontoon bridges, 1500 hp engine for main battle tanks, aerospace structures (e.g. LCH fuselage), Su-30 sub-assemblies, missile motor casings", share: "29% of H1 FY27 revenue (H1 FY26 about 40%); 35% of FY26 revenue", base: "H1 FY27 revenue Rs 2,011 cr; FY26 Rs 4,351 cr", source: "deck p.4; deck p.9; deck p.21; deck p.14"}
+  - {name: "Rail & Metro (parent line)", what_it_does: "metro cars, rail coaches, Vande Bharat sleeper trains, high-speed rail trains, rail grinding machine, sustenance (maintenance) of rail and metro", share: "45% of H1 FY27 revenue (H1 FY26 about 17%); 24% of FY26 revenue", base: "H1 FY27 revenue Rs 2,011 cr; FY26 Rs 4,351 cr", source: "deck p.4; deck p.8; deck p.14; deck p.21"}
+  - {name: "  > Export rail and metro (within Rail & Metro)", what_it_does: "Africa metro order and Tel Aviv / UAE metro rolling-stock pursuits", share: "not_in_document (Africa metro order USD 59.7 M in the export order book)", base: "export order book", source: "deck p.15"}
+  - {name: "Maritime, SEZ and other business units (Strategic Business Units)", what_it_does: "listed among the 14 SBUs (2 micro SBUs); no revenue shown", share: "not_in_document", base: "n/a", source: "deck p.5"}
+  - {name: "Subsidiaries and joint ventures", what_it_does: "none named in the deck", share: "not_in_document", base: "n/a", source: "deck (whole); no subsidiary or JV named"}
+company_leads_with:
+  - {fact: "Order book at a record Rs 21,388 cr at 30-Sep-26, up Rs 5,492 cr (d) (+35%) from Rs 15,896 cr at FY26 end and +31% from Rs 16,342 cr at Sep-25. Largest win: NHSRCL supply and maintenance of 16 high-speed trains, Rs 5,432 cr (highest ever single order)", period: "30-Sep-26", base: "company (BEML Ltd)", source: "deck p.26; deck p.14"}
+  - {fact: "Rail & Metro revenue H1 FY27 Rs 899 cr vs Rs 253 cr in H1 FY26, (d) +Rs 646 cr; now 45% of revenue. The deck does not state the project driver of the revenue; the Vande Bharat sleeper and high-speed rail production pages show the products", period: "H1 FY27", base: "Rail & Metro segment", source: "deck p.21; deck p.4; deck p.8; deck p.12"}
+  - {fact: "Export order book USD 115.1 M at 30-Sep-26, the highest ever: West Asia USD 41.7 M (36%, (d)), Africa USD 66.3 M (58%, (d): excavators, bulldozers and metro order); a further USD 8.5 M booked in Oct and Nov 2026", period: "30-Sep-26, plus Oct-Nov 26", base: "exports", source: "deck p.14; deck p.15"}
+  - {fact: "Mining & Construction revenue H1 FY27 Rs 531 cr vs Rs 637 cr H1 FY26, (d) -17%; FY26 Rs 1,789 cr vs Rs 2,179 cr FY25, (d) -18%. Largest fall of the three groups", period: "H1 FY27 and FY26", base: "Mining & Construction segment", source: "deck p.21"}
+  - {fact: "Revenue from operations H1 FY27 Rs 2,011 cr, +36.5% (d) vs Rs 1,473 cr; Q2 FY27 Rs 1,192 cr vs Rs 839 cr (+42%, d); Q1 FY27 Rs 820 cr vs Rs 634 cr (+29%, d)", period: "H1 FY27, Q2 FY27", base: "company", source: "deck p.20; deck p.22"}
+  - {fact: "Gross margin (EBITDA) H1 FY27 Rs 89 cr, 4.41% of revenue, vs Rs 39 cr (2.68%) in H1 FY26 (+128%); PBT Rs 13 cr vs Rs (20) cr; PAT Rs 6 cr vs Rs (9) cr. Margin still below FY25 (13.20%) and FY26 (7.54%)", period: "H1 FY27", base: "company", source: "deck p.20; deck p.24; deck p.25"}
+  - {fact: "Capex H1 FY27 Rs 239 cr vs Rs 129 cr in H1 FY26, (d) +85%; FY26 capex Rs 379 cr", period: "H1 FY27", base: "company", source: "deck p.20"}
+kpis:
+  - {id: order_book, name_in_document: "ORDER BOOK (highest ever)", unit: "Rs cr", disclosed: yes, where: "deck p.14; deck p.26", kind: own, latest: {value: 21388, period: "30-Sep-26", base: "company", source: "deck p.26"}}
+  - {id: export_order_book, name_in_document: "International business order booking", unit: "USD M", disclosed: yes, where: "deck p.14; deck p.15", kind: own, latest: {value: 115.1, period: "30-Sep-26", base: "exports", source: "deck p.15"}}
+  - {id: revenue_h1, name_in_document: "Revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.20; deck p.21; deck p.22", kind: own, latest: {value: 2011, period: "H1 FY27", base: "company", source: "deck p.20"}}
+  - {id: rail_metro_share, name_in_document: "Business group share of revenue, Rail & Metro", unit: "% of revenue", disclosed: yes, where: "deck p.4; deck p.21", kind: own, latest: {value: 45, period: "H1 FY27", base: "company", source: "deck p.4"}}
+  - {id: ebitda_margin, name_in_document: "Gross Margin (EBITDA) as % of revenue from operations", unit: "%", disclosed: yes, where: "deck p.20; deck p.25", kind: own, latest: {value: 4.41, period: "H1 FY27", base: "company", source: "deck p.20"}}
+  - {id: pat, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.20; deck p.24", kind: own, latest: {value: 6, period: "H1 FY27", base: "company", source: "deck p.20"}}
+  - {id: capex, name_in_document: "CAPEX", unit: "Rs cr", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 239, period: "H1 FY27", base: "company", source: "deck p.20"}}
+  - {id: working_capital, name_in_document: "Working Capital", unit: "Rs cr", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 2747, period: "30-Sep-26", base: "company", source: "deck p.20"}}
+  - {id: net_worth, name_in_document: "Net Worth", unit: "Rs cr", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 2848, period: "30-Sep-26", base: "company", source: "deck p.20"}}
+  - {id: employee_cost_share, name_in_document: "Employee Remuneration (% of Revenue from Operation)", unit: "%", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 21, period: "H1 FY27", base: "company", source: "deck p.27"}}
+  - {id: collections_half, name_in_document: "Collection - Half Yearly", unit: "Rs cr", disclosed: yes, where: "deck p.27 (series mapped by chart order; labels not clean in the pack)", kind: own, latest: {value: 2738, period: "H1 FY27", base: "company", source: "deck p.27"}}
+  - {id: govt_holding, name_in_document: "Government of India shareholding", unit: "%", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 54.03, period: "30-Nov-26", base: "company", source: "deck p.18"}}
+  - {id: dividend_pct_fv, name_in_document: "Dividend % to face value (FV Rs 5 basis)", unit: "%", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 279, period: "FY26", base: "company", source: "deck p.19"}}
+guidance:
+  - {item: "Revenue FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no revenue guidance; H1 FY27 revenue Rs 2,011 cr (deck p.20)"}
+  - {item: "EBITDA margin FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no margin guidance"}
+  - {item: "Capex FY27", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no capex guidance; H1 capex Rs 239 cr (deck p.20)"}
+  - {item: "Order inflow or order book target", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck (whole): no target; order book Rs 21,388 cr at 30-Sep-26 (deck p.26)"}
+  - {item: "Indicative pipeline for 2026-27 (opportunities, not orders)", status: given, value: "USD 90.3 M of indicative potential (d): West Asia bulldozer repeat USD 46.8 M, North Africa USD 24 M, CIS USD 10 M, SE Asia BrahMos HMV USD 7.9 M, West Asia HMV USD 1.6 M", perimeter: "exports, opportunities only", source: "deck p.15"}
+  - {item: "Strategic pursuits beyond 2026-27 (not orders)", status: given, value: "Tel Aviv metro rolling stock USD 400 M; UAE metro rolling stock USD 90 M; Africa and West Asia defence products USD 15 M", perimeter: "exports, pursuits only; period heading unclear in the pack", source: "deck p.15"}
+  - {item: "Manufacturing capacity expansion", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck p.6 (148 acres allotted for a rail manufacturing facility; no capacity figure)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Share price Rs 1,992 and market capitalisation Rs 16,591 cr at Sep-26 (chart points; basis pre- or post-split not stated)", balance_sheet_date: "Sep-26", source: "deck p.19"}
+  - {fact: "Stock split on 3-Nov-2025: one Rs 10 share into two Rs 5 shares; the price and market cap series imply 8.33 crore shares in every year (d) 16,591 / 1,992 = 8.33", share_count: "not stated; implied 8.33 cr (d)", source: "deck p.19"}
+  - {fact: "Net worth Rs 2,848 cr at Sep-26 (Rs 2,909 cr at Mar-26); capital employed Rs 4,202 cr at Sep-26 (Rs 4,121 cr at Mar-26); total assets Rs 7,201 cr at Sep-26 (Rs 6,986 cr at Mar-26)", base: "company", balance_sheet_date: "30-Sep-26", source: "deck p.20"}
+  - {fact: "Net debt or cash at Sep-26: not in this document (borrowings and cash not shown); working capital Rs 2,747 cr at Sep-26 (Rs 2,876 cr at Mar-26)", base: "company", balance_sheet_date: "30-Sep-26", source: "deck p.20"}
+  - {fact: "Order book Rs 21,388 cr at Sep-26 (Rs 15,896 cr at FY26 end; Rs 16,342 cr at Sep-25)", base: "company", source: "deck p.26"}
+  - {fact: "Defence & Aerospace, H1 FY27: revenue about Rs 581 cr (29%); H1 FY26 about Rs 583 cr (d) 40% share; above 5% of revenue", base: "company", source: "deck p.21"}
+  - {fact: "Rail & Metro, H1 FY27: revenue about Rs 899 cr (45%); H1 FY26 about Rs 253 cr (d) 17% share; above 5% of revenue", base: "company", source: "deck p.21"}
+  - {fact: "Mining & Construction, H1 FY27: revenue about Rs 531 cr (26%); H1 FY26 about Rs 637 cr (d) 43% share; above 5% of revenue", base: "company", source: "deck p.21"}
+  - {fact: "EBITDA H1 FY27 Rs 89 cr; PBT Rs 13 cr; PAT Rs 6 cr. FY26: EBITDA Rs 328 cr; PBT Rs 199 cr; PAT Rs 148 cr", base: "company", source: "deck p.20"}
+  - {fact: "Dividend FY26 279% of face value (FV Rs 5 basis); 2025-26 is the latest year shown", base: "company", source: "deck p.19"}
+  - {fact: "Shareholding at 30-Nov-26: Government of India 54.03% (unchanged since 31-Mar-26); mutual funds 18.34% (17.55%); resident individuals 15.89% (18.21%); AIFs 2.31% (0.15%)", source: "deck p.18"}
+break_signals:
+  - {signal: "Mining & Construction revenue down 17% in H1 FY27 (Rs 531 cr vs Rs 637 cr, (d)) and down 18% in FY26 (Rs 1,789 cr vs Rs 2,179 cr, (d))", source: "deck p.21"}
+  - {signal: "Margin still thin: EBITDA 4.41% of revenue in H1 FY27 vs 13.20% in FY25 and 7.54% in FY26", source: "deck p.20"}
+  - {signal: "Rail & Metro concentration: 45% of H1 FY27 revenue; one order (NHSRCL, Rs 5,432 cr) is about a quarter of the record order book (d) 5,432 / 21,388 = 25%", source: "deck p.21; deck p.14; deck p.26"}
+  - {signal: "Net worth fell Rs 61 cr (d) in H1 FY27 (Rs 2,909 cr to Rs 2,848 cr) while H1 PAT was Rs 6 cr; the deck does not explain the difference (dividend or other equity movement not shown)", source: "deck p.20"}
+  - {signal: "ROCE 1.00% in H1 FY27 vs 5.93% in FY26 and 11.57% in FY25 (basis for the half-year figure not stated)", source: "deck p.20"}
+  - {signal: "Capex up 85% in H1 FY27 (Rs 239 cr vs Rs 129 cr, (d)) while PBT is Rs 13 cr", source: "deck p.20"}
+  - {signal: "Defence & Aerospace revenue flat in H1 FY27 (Rs 581 cr vs Rs 583 cr, (d) -0.3%) after 41% growth in FY26 (Rs 1,522 cr vs Rs 1,083 cr in FY25, (d))", source: "deck p.21"}
+web_facts: []
+flags: []

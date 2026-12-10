@@ -1,0 +1,98 @@
+{
+ "ticker": "RVNL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 2,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 18,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/RVNL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/RVNL/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/RVNL/combined/score_2026-09-07.json",
+   "bytes": 5807,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/RVNL/combined/score_2026-12-01.json",
+   "bytes": 5491,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/RVNL/broker/Q2FY27/score_2a18b12427bba9ca50dc0998_n1.json",
+   "bytes": 2213,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/Clusters_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 5916,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/Exec_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 4081,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/Main_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 248331,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/Neg_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 654,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/OverallSummary_RVNL_Q1FY27_6a8525988509acd766aba7e6.txt",
+   "bytes": 1266,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/Plan_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 5236,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/Pos_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 5541,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RVNL/Q1FY27/TTMetaData_RVNL_Q1FY27_6a8525988509acd766aba7e6.json",
+   "bytes": 291,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RVNL/Q2FY27/Main_RVNL_Q2FY27_2a18b12427bba9ca50dc0998.json",
+   "bytes": 72769,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RVNL/Q2FY27/Metadata_RVNL_Q2FY27_2a18b12427bba9ca50dc0998.json",
+   "bytes": 366,
+   "status": "downloaded"
+  }
+ ]
+}

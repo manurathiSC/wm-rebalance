@@ -1,0 +1,112 @@
+# Default valuation by business type: a STARTING DRAFT for a stock's profile `valuation:` section, not a decision.
+# The profile's own `valuation:` (set per stock, approved at S1) overrides it. Never a mark, never a weight.
+# Metric ids refer to config/valuation_metrics.yaml. Names in CAPS or lower-case with no id (nav, order_book_cover, ...) are NOT computed
+# by code; they come from company documents (deck, concall) and are listed under `from_documents`.
+# Every entry is status: proposed until the manager approves it (S1). 11 labels = the list in agents/stock_profile.md.
+
+business_types:
+  regulated_return:
+    status: proposed
+    description: Regulated asset owner; allowed return on an equity base (transmission, regulated utilities).
+    primary: P/B against the regulated RoE
+    cross_check: P/E on 5-year average EPS; EV/EBITDA; dividend yield
+    not_used: EV/EBITDA as the main measure (debt is financing a regulated base, so it is not a spread business)
+    metric_ids: [pb, pe_ltm, pe_on_5y_avg_eps, ev_ebitda_ttm, dividend_yield]
+    from_documents: [regulated equity base, allowed RoE]
+
+  contracted_cash_flow:
+    status: proposed
+    description: Long contracts with fixed or take-or-pay cash flows (InvITs, tower rentals, PPAs, tolls).
+    primary: Distribution yield against the risk-free rate; EV/EBITDA
+    cross_check: NAV (DCF of the contracts); remaining contract life
+    not_used: P/E (depreciation and amortisation distort earnings; cash is distributed, not earned)
+    metric_ids: [dividend_yield, ev_ebitda_ttm, pb]
+    from_documents: [distribution per unit, NAV per unit, remaining concession life]
+
+  volume_asset_owner:
+    status: proposed
+    description: Owner of capacity sold as volume x tariff (ports, airports, roads with traffic risk).
+    primary: EV/EBITDA
+    cross_check: EV per unit of capacity or volume; P/E on 5-year average EPS
+    not_used: P/B (book value is historic cost of the asset, not what it earns)
+    metric_ids: [ev_ebitda_ttm, pe_on_5y_avg_eps, pe_ltm]
+    from_documents: [volume and tariff guidance, capacity]
+
+  order_book_contractor:
+    status: proposed
+    description: EPC and construction firms that bill against an order book.
+    primary: Order-book cover (order book / revenue) with P/E
+    cross_check: EV/EBITDA; P/E on 5-year average EPS; working capital days
+    not_used: P/B (asset-light; book value is not the earning base)
+    metric_ids: [pe_ltm, pe_on_5y_avg_eps, ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+    from_documents: [order book, order inflow, execution guidance]
+
+  equipment_upcycle:
+    status: proposed
+    description: Equipment maker in a long order and capacity upcycle (grid, motors, cooling, electricals).
+    primary: P/E against the 5-year average EPS, read with order growth
+    cross_check: EV/EBITDA; LTM vs 5-year average EPS (shows how far earnings sit above the cycle's average)
+    not_used: P/E LTM alone (flatters at a cycle peak); P/B
+    metric_ids: [pe_ltm, pe_on_5y_avg_eps, ltm_vs_5y_avg_eps, ev_ebitda_ttm, pe_median]
+    from_documents: [order book, capacity addition plan]
+
+  commodity_converter:
+    status: proposed
+    description: Earns a spread on a commodity input (cement, steel, aluminium, cables, pipes).
+    primary: EV/EBITDA
+    cross_check: EV per tonne (or per unit of capacity); P/E on 5-year average EPS
+    not_used: P/E LTM alone (flatters at a margin peak)
+    metric_ids: [ev_ebitda_ttm, pe_on_5y_avg_eps, ltm_vs_5y_avg_eps, pe_ltm]
+    from_documents: [installed capacity (for EV per tonne), EBITDA per tonne]
+
+  policy_protected_manufacturer:
+    status: proposed
+    description: Maker whose margin rests on duties, ALMM or similar policy (solar modules, some wind).
+    primary: EV/EBITDA
+    cross_check: P/E on 5-year average EPS; margin with and without the protection (from the deck)
+    not_used: P/E LTM on peak margins (the protection can be withdrawn); P/B
+    metric_ids: [ev_ebitda_ttm, pe_on_5y_avg_eps, pe_ltm]
+    from_documents: [policy end date, margin sensitivity]
+
+  compute_systems_integration:
+    status: proposed
+    description: Servers, GPUs and systems integrators; lumpy projects, thin margins, working-capital heavy.
+    primary: P/E against the 5-year average EPS and the order book
+    cross_check: EV/EBITDA; ROCE; receivable days
+    not_used: P/B (asset-light); EV/EBITDA alone (net cash and working capital swing it)
+    metric_ids: [pe_ltm, pe_on_5y_avg_eps, ltm_vs_5y_avg_eps, ev_ebitda_ttm]
+    from_documents: [order book, receivable days]
+
+  commodity_miner:
+    status: proposed
+    description: Iron ore, manganese, coal and other mined output sold at market prices.
+    primary: EV/EBITDA at mid-cycle price
+    cross_check: P/E on 5-year average EPS; EV per tonne of reserves; dividend yield
+    not_used: P/E LTM alone (peak price flatters it); P/B
+    metric_ids: [ev_ebitda_ttm, pe_on_5y_avg_eps, ltm_vs_5y_avg_eps, dividend_yield]
+    from_documents: [reserves, volume guidance, realisation]
+
+  realty_developer:
+    status: proposed
+    description: Sells homes and offices; earnings follow project completion, cash follows sales.
+    primary: NAV (price vs NAV) and pre-sales
+    cross_check: P/B; EV against pre-sales; net debt on the books
+    not_used: P/E (revenue is recognised on completion, so earnings lag the business); EV/EBITDA (inventory distorts EBITDA)
+    metric_ids: [pb, net_debt_cr, pe_ltm, pe_median]
+    from_documents: [NAV, pre-sales (bookings), launch pipeline]
+
+  rent_owner:
+    status: proposed
+    description: REITs, malls and leased offices that earn rent.
+    primary: NAV and distribution yield
+    cross_check: EV/EBITDA (cap rate on NOI); P/B; net debt to value
+    not_used: P/E (depreciation and fair-value items distort earnings)
+    metric_ids: [dividend_yield, pb, ev_ebitda_ttm, net_debt_cr]
+    from_documents: [NAV per unit, distribution per unit, occupancy, net debt to asset value]
+
+# Overlay, not a type: profiles with `holding_company: true` (value sits in listed or unlisted stakes, e.g. Grasim).
+overlays:
+  holding_company:
+    status: proposed
+    rule: Value as separate businesses (sum of the parts, with `sotp_parts` in the profile). Do not apply one business's multiple to the group.
+    not_used: a single group P/E or P/E on 5-year average EPS (manager, 2026-12-09, Grasim)

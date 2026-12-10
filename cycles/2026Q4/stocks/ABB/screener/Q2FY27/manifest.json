@@ -1,0 +1,16 @@
+{
+  "ticker": "ABB",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/ABB/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5e6ca5b9-d561-4bc5-9e11-6338abcbf134.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23419815/",
+    "ppt": "https://nsearchives.nseindia.com/corporate/ABB_14112026183836_Investor_presentationQ32026.pdf",
+    "rec": "https://concalls.screener.in/concalls/059a3b1d-4cdf-4347-963f-83512884a112/recording.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

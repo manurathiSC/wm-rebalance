@@ -1,0 +1,1553 @@
+# KPI EXTRACTION FORM: ENGINERSIN
+ticker: ENGINERSIN
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/ENGINERSIN.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/ENGINERSIN/screener/Q2FY27/ppt_Oct_2026.txt (deck) pages 1-24 (24 page markers)
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/OverallSummary_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Pos_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Neg_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | total_turnover_consult_plus_turnkey | Consultancy + Turnkey | Rs mn | own | deck p.5, p.7 | Q2 FY27 | standalone
+K02 | consultancy_turnover | Consultancy Total | Rs mn | own | deck p.5, p.6 | Q2 FY27 | standalone
+K03 | turnkey_turnover | Turnkey | Rs mn | own | deck p.5, p.6 | Q2 FY27 | standalone
+K04 | consultancy_segment_margin | Segment profit % (Consulting) | % | own | deck p.9, p.12 | Q2 FY27 | standalone
+K05 | turnkey_segment_margin | Segment profit % (Turnkey) | % | own | deck p.9, p.12 | Q2 FY27 | standalone
+K06 | pat | PAT | Rs mn | own | deck p.8, p.9 | Q2 FY27 | standalone
+K07 | eps | EPS | Rs | own | deck p.8 | Q2 FY27 | standalone
+K08 | other_income | Other Income | Rs mn | own | deck p.5, p.7 | Q2 FY27 | standalone
+K09 | order_book | Total Order Book | Rs mn | own | deck p.14, p.21 | 30-Sep-26 | standalone | SHARED (infra/epc): Order book and book-to-bill
+K10 | order_book_overseas_share | Overseas share of order book | % | own | deck p.14 (d), p.16 | 30-Sep-26 | standalone
+K11 | consultancy_share_order_book | Consultancy % of order book | % | own | deck p.14 | 30-Sep-26 | standalone
+K12 | business_secured_quarter | Total Business secured | Rs mn | own | deck p.14 | Q2 FY27 | standalone
+K13 | fy26_turnover | Consultancy + Turnkey (annual) | Rs mn | own | deck p.20 | FY26 | standalone
+K14 | fy26_pat | PAT (annual) | Rs mn | own | deck p.20 | FY26 | standalone
+K15 | consultancy_inflow_h1 | Consultancy (domestic and overseas) business secured | Rs mn | own | deck p.14 | H1 FY27 | standalone
+K16 | lstk_share_h1 | Turnkey % of turnover (H1) | % | own | deck p.10 | H1 FY27 | standalone
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow | Order inflow | as printed | PPT, concall | Q2 FY27 | infra/epc: YoY; vs the FY inflow guide
+S03 | revenue_growth | Revenue growth vs guidance | as printed | quarterly_pnl, PPT | Q2 FY27 | infra/epc: execution vs the FY guide
+S04 | ebitda_margin | EBITDA margin vs guidance | as printed | quarterly_pnl | Q2 FY27 | infra/epc: core EPC margin
+S05 | nwc_pct_revenue | Working capital | as printed | PPT, balance sheet | Q2 FY27 | infra/epc: NWC % of revenue; government receivables; arbitration claims
+S06 | net_debt | Net debt | as printed | PPT (half-year balance sheet); DB net debt at FY-end (same date) | Q2 FY27 | infra/epc: standalone net debt trend
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_revenue | FY27 revenue | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (FY27 revenue item); concall: OverallSummary | as stated by the company
+G02 | guidance_fy27_order_inflow | FY27 order inflow | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (order inflow item); concall: OverallSummary | as stated by the company
+G03 | guidance_next_year_order_and_revenue_run_rate | Next-year order and revenue run-rate | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (run-rate items); concall: Pos json (healthy outlook item) | as stated by the company
+G04 | guidance_consultancy_segment_margin_annual | Consultancy segment margin (annual) | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (margin items) | as stated by the company
+G05 | guidance_consultancy_share_of_fy27_revenue | Consultancy share of FY27 revenue | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (mix items); deck p.10 | as stated by the company
+G06 | guidance_lstk_share_of_revenue_in_h2_fy27 | LSTK share of revenue in H2 FY27 | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (LSTK item); concall: Pos json (LSTK item) | as stated by the company
+G07 | guidance_turnkey_margin_on_new_projects | Turnkey margin on new projects | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (turnkey margin item) | as stated by the company
+G08 | guidance_nuclear_orders | Nuclear orders | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (nuclear item) | as stated by the company
+G09 | guidance_change_orders_under_negotiation | Change orders under negotiation | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (change orders item) | as stated by the company
+G10 | guidance_dangote_project | Dangote project | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (Dangote item); deck p.17 | as stated by the company
+G11 | guidance_order_book_composition | Order book composition | given | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (order book items); deck p.14, p.16 | as stated by the company
+G12 | guidance_middle_east_saudi_arabia | Middle East (Saudi Arabia) | none_stated_by_company | concall: Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (Middle East item) | as stated by the company
+G13 | guidance_pay_revision_cost_impact_cpse | Pay revision cost impact (CPSE) | not_in_this_document | concall: Neg_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (pay revision item) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: ENGINERSIN
+ticker: ENGINERSIN
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/ENGINERSIN/screener/Q2FY27/ppt_Oct_2026.txt | deck | Q2FY27 | 2026-10 (screener call month)
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/OverallSummary_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.txt | concall_summary | Q2FY27 | 2026-11-04
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Pos_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json | concall_summary | Q2FY27 | 2026-11-04
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Neg_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json | concall_summary | Q2FY27 | 2026-11-04
+- cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json | concall_summary | Q2FY27 | 2026-11-04
+
+===== FILE: cycles/2026Q4/stocks/ENGINERSIN/screener/Q2FY27/ppt_Oct_2026.txt (deck) =====
+--- page 1 ---
+ 
+ईमेल/e-mail: company.secretary@eil.co.in, दूरभाष /Phone: 011-26763451 
+कंपनी सचिवालय/ COMPANY SECRETARIAT 
+ 
+ 
+ 
+ 
+सं.सचिव/No. Secy/906/9/10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+30.10.2026 
+ 
+The BSE Limited 
+Phiroze Jeejeebhoy Towers 
+Dalal Street, Fort 
+Mumbai – 400 023 
+The National Stock Exchange of India Limited 
+Exchange Plaza, 5th Floor 
+Bandra Kurla Complex 
+Bandra (East), Mumbai-400051 
+Scrip Code-532178 
+Symbol-ENGINERSIN 
+ 
+ 
+Sub: 
+Investor Presentation: Highlights on Quarterly Results for the Quarter ended 30 
+September, 2026 
+ 
+प्रिय महोदय/महोदया, 
+Dear Sir/Madam, 
+ 
+Pursuant to the Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015, 
+the Investor Presentation highlighting the business and Financial Results for the Quarter ended 30 September, 
+2026 is enclosed herewith. This is for your records and for the purpose of dissemination of information widely 
+to the members. 
+ 
+The 
+copy 
+of 
+the 
+presentation 
+is 
+also 
+being 
+hosted 
+on 
+the 
+website 
+of 
+the 
+Company 
+at 
+https://engineersindia.com/Investor/Landing.  
+ 
+धन्यवाद/Thanking you, 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+भवदीय/Very truly yours, 
+ 
+कर्त इंजीनियर्स इंडिया लिमिटेड  
+For Engineers India Limited 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+एस. के. पाढ़ी/ S.K. Padhi 
+कंपनी सचिव एवं अनुपालन अधिकारी/ 
+      Company Secretary & Compliance officer
+ 
+ 
+ 
+ 
+ 
+संलग्न: यथोपरि/Encl: as above 
+ 
+SUVEN
+DU 
+KUMAR 
+PADHI
+Digitally signed by SUVENDU 
+KUMAR PADHI 
+DN: c=IN, st=Delhi, 
+2.5.4.20=5b67787d20a2ad162166e
+d4e27734d8040d55074880af0c69b
+a9d6f679f34b12, 
+postalCode=110070, street=CO 
+Late Puma Kumar Padhi Flat 
+No8018 SectorDPocket8 Vasant 
+Kunj, 
+pseudonym=cd95fbca-67f9-4936-8
+574-d495caf8f712, title=3111, 
+serialNumber=aa5157e72ce33d6ac
+f106af9994e4d29c12a89497a0b75
+ee8c1ea94e1565f0a0, o=Personal, 
+cn=SUVENDU KUMAR PADHI 
+Date: 2026.10.30 16:23:17 +05'30'
+
+--- page 2 ---
+Engineers India Limited
+Delivering Excellence Through People
+October 30, 2026
+1
+Investor Presentation
+2nd Quarter Results : FY 26-27
+
+--- page 3 ---
+Delivering Excellence Through People
+2
+Quarterly Financial Performance
+Quarterly Business Secured and Order Book
+Annual Performance Summary
+Contents
+3
+Page #
+3
+12
+18
+2
+1
+
+--- page 4 ---
+Quarterly Financial 
+Performance
+1
+
+--- page 5 ---
+Delivering Excellence Through People
+4
+Q2 FY26-27 Performance Summary - Standalone
+TURNOVER
+Q2 26-27
+Q1 26-27
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Consultancy – Domestic
+3747.19
+3458.26
+3340.68
+3414.32
+3830.47
+3728.42
+Consultancy – Overseas
+2196.70
+1531.84
+740.60
+698.65
+904.87
+1162.46
+Consultancy Total
+5943.89
+4990.10
+4081.28
+4112.97
+4735.34
+4890.88
+Turnkey
+2079.72
+3018.58
+4490.20
+4891.06
+7201.01
+4095.80
+Consultancy + Turnkey
+8023.61
+8008.68
+8571.48
+9004.03
+11936.35
+8986.68
+Other Income
+769.86
+370.81
+349.64
+478.37
+579.56
+682.51
+Total Income
+8793.47
+8379.49
+8921.11
+9482.40
+12515.91
+9669.19
+SEGMENT PROFIT
+Q2 26-27
+Q1 26-27
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Consultancy
+1836.34
+1196.61
+682.17
+1164.13
+1042.99
+1347.37
+Turnkey
+90.04
+226.65
+249.71
+243.45
+2736.87
+330.96
+Total
+1926.38
+1423.26
+931.88
+1407.58
+3779.86
+1678.33
+Note: All figures are on standalone basis
+Rs Mn
+Standalone
+
+--- page 6 ---
+Delivering Excellence Through People
+5
+Q2 FY26-27 Quarterly Performance - Standalone
+Turnover - Consultancy
+Turnover – Turnkey 
+INR  Mn
+INR Mn
+INR Mn
+INR Mn
+Turnover Mix (Consultancy Vs Turnkey)
+Total Income
+Note: All figures are on standalone basis
+3456 
+3611 
+3830 
+4113 
+5944 
+0
+1,000
+2,000
+3,000
+4,000
+5,000
+6,000
+7,000
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+Turnover - Consultancy
+4364 
+4161 
+2935 
+4891 
+2080 
+0
+1,000
+2,000
+3,000
+4,000
+5,000
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+Turnover - Turnkey
+44%
+46%
+57%
+46%
+74%
+56%
+54%
+43%
+54%
+26%
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+0%
+20%
+40%
+60%
+80%
+100%
+Consulting
+Turnkey
+8489 
+8238 
+7294 
+9482 
+8793 
+0
+2,000
+4,000
+6,000
+8,000
+10,000
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+Total Income
+
+--- page 7 ---
+Delivering Excellence Through People
+6
+H1 FY 26-27:  Half Yearly Performance Summary – Standalone 
+Note: All figures are on standalone basis
+TURNOVER
+H1 26-27
+H1 25-26
+H2 25-26
+Consultancy – Domestic
+7205.46
+6755.00
+7558.89
+Consultancy – Overseas
+3728.54
+1439.25
+2067.33
+Consultancy Total
+10934.00
+8194.25
+9626.22
+Turnkey
+5098.29
+9381.26
+11296.81
+Consultancy + Turnkey
+16032.29
+17575.51
+20923.03
+Other Income
+1140.67
+828.01
+1262.07
+Total Income
+17172.96
+18403.51
+22185.10
+SEGMENT PROFIT
+H1 26-27
+H1 25-26
+H2 25-26
+Consultancy
+3032.95
+1846.3
+2390.36
+Turnkey
+316.69
+493.16
+3067.82
+Total
+3349.64
+2339.46
+5458.18
+Rs Mn
+
+--- page 8 ---
+Delivering Excellence Through People
+7
+Q2 & H1 FY26-27: Performance Summary – Standalone
+Note: All figures are on standalone basis
+Rs Mn
+Q2 26-27
+Q1 26-27
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+PBT
+2294.56
+1453.56
+937.63
+1495.79
+3953.66
+1947.95
+PAT
+1797.50
+1085.94
+700.8
+1149.08
+3017.36
+1520.16
+EPS#
+3.20
+1.93
+1.25
+2.04
+5.37
+2.70
+H1 26-27
+H1 25-26
+H2 25-26
+PBT
+3748.12
+2433.42
+5901.61
+PAT
+288.35
+1849.88
+4537.52
+EPS#
+5.13
+3.29
+8.07
+
+--- page 9 ---
+Delivering Excellence Through People
+8
+Q2 FY26-27: Quarterly Performance - Standalone
+INR Mn
+Note: All figures are on standalone basis
+INR Mn
+Segment Profit - Consultancy
+Segment Profit - Turnkey
+670
+822
+741
+1164
+1836
+0
+1,000
+2,000
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+136
+492
+165
+243
+90
+0
+200
+400
+600
+800
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+INR Mn
+Segment Profit % 
+PAT
+851
+1022
+791
+1149
+1798
+0
+1,000
+2,000
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+19%
+23%
+19%
+28%
+31%
+3%
+12%
+6%
+5%
+4%
+Q2 22-23
+Q2 23-24
+Q2 24-25
+Q2 25-26
+Q2 26-27
+-20%
+0%
+20%
+40%
+60%
+Consulting
+Turnkey
+
+--- page 10 ---
+Delivering Excellence Through People
+9
+H1 FY26-27: Half Yearly Performance – Standalone
+INR Mn
+Note: All figures are on standalone basis
+INR Mn
+INR Mn
+Turnover - Consultancy
+Turnover – Turnkey 
+6962 
+7068 
+7295 
+8194 
+10934 
+0
+2,000
+4,000
+6,000
+8,000
+10,000
+12,000
+H1 2022-23
+H1 2023-24
+H1 2024-25
+H1 2025-26
+H1 2026-27
+Turnover - Consultancy
+8908
+8788
+5576
+9381
+5098
+0
+2,000
+4,000
+6,000
+8,000
+10,000
+H1 2022-23
+H1 2023-24
+H1 2024-25
+H1 2025-26
+H1 2026-27
+44%
+45%
+57%
+47%
+68%
+56%
+55%
+43%
+53%
+32%
+H1 2022-23
+H1 2023-24
+H1 2024-25
+H1 2025-26
+H1 2026-27
+0%
+20%
+40%
+60%
+80%
+100%
+Consulting
+Turnkey
+Turnover Mix (Consultancy Vs Turnkey)
+Total Income
+16811
+17248
+13777
+18404
+17173
+0
+3,000
+6,000
+9,000
+12,000
+15,000
+18,000
+H1 2022-23
+H1 2023-24
+H1 2024-25
+H1 2025-26
+H1 2026-27
+
+--- page 11 ---
+Delivering Excellence Through People
+10
+3,465 
+3,830 
+4,068 
+5,425 
+4,081 
+4,113 
+4,735 
+4,891 
+4,990 
+5,944 
+2641
+2935
+3434
+4487
+4490
+4891
+7201
+4096
+3019
+2080
+377
+529
+370
+420
+350
+478
+580
+683
+371
+770
+0
+2,000
+4,000
+6,000
+8,000
+10,000
+Q1 24-25
+Q2 24-25
+Q3 24-25
+Q4 24-25
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Q1 26-27
+Q2 26-27
+Consultancy
+Turnkey
+Other Income
+Total Income 
+Quarterly Performance Track Record - Standalone
+57%
+57%
+54%
+55%
+48%
+46%
+40%
+54%
+62%
+74%
+43%
+43%
+46%
+45%
+52%
+54%
+60%
+46%
+38%
+26%
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+70%
+Q1 24-25
+Q2 24-25
+Q3 24-25
+Q4 24-25
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Q1 26-27
+Q2 26-27
+Consulting
+Turnkey
+Revenue Mix (Consultancy Vs Turnkey)
+INR Mn
+Note: All figures are on standalone basis
+
+--- page 12 ---
+Delivering Excellence Through People
+11
+522 
+741 
+1,048 
+2,785 
+682 
+1,164 
+1,043 
+1,347 
+1,197 
+1,836 
+212
+165
+189
+488
+250
+243
+2737
+331
+227
+90
+0
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+Q1 24-25
+Q2 24-25
+Q3 24-25
+Q4 24-25
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Q1 26-27
+Q2 26-27
+Consultancy
+Turnkey
+INR Mn
+Segment Wise Operating Profit
+Quarterly Performance Track Record – Standalone
+15%
+19%
+26%
+51%
+17%
+28%
+22%
+28%
+24%
+31%
+8%
+6%
+6%
+11%
+6%
+5%
+38%
+8%
+8%
+4%
+-10%
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+Q1 24-25
+Q2 24-25
+Q3 24-25
+Q4 24-25
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Q1 26-27
+Q2 26-27
+Consulting
+Turnkey
+Segment Wise Profit %
+Note: All figures are on standalone basis
+INR Mn
+
+--- page 13 ---
+Quarterly Business Secured 
+and Order Book
+2
+
+--- page 14 ---
+Delivering Excellence Through People
+13
+Quarterly Business Secured and Order Book – Standalone
+Order Book
+As on 
+Sep 26
+As on 
+Jun 26
+As on 
+Jun 25
+As on 
+Sep 25
+As on 
+Dec 25
+As on
+Mar 26
+Consultancy (Domestic)
+38944
+40,463
+44,916
+44,551
+43,723
+43,736
+Consultancy (Overseas)
+114176
+64,518
+23,217
+32,305
+31,289
+64,912
+Turnkey
+51085
+39,261
+53,310
+54,455
+50,367
+42,445
+Total Order Book
+204205
+144,242
+121,443
+131,311
+125,379
+151,093
+Consultancy %
+75%
+73%
+56%
+59%
+60%
+72%
+Turnkey %
+25%
+27%
+44%
+41%
+40%
+28%
+Business Secured 
+H1 26-27
+Q2 26-27
+Q1 26-27
+Q1 25-26
+Q2 25-26
+Q3 25-26
+Q4 25-26
+Consultancy (domestic)
+2,800 
+2,014 
+786 
+1,318 
+2,819
+2,967
+3,694 
+Consultancy (overseas)
+54,819 
+51,933 
+2,886 
+4,765 
+11,085
+723
+32,724 
+Consultancy Total 
+57,619 
+53,947 
+3,672 
+6,083 
+13,904
+3,690
+36,418 
+Turnkey 
+16,664 
+15,200 
+1,464 
+8,209 
+9,445
+1,337
+695 
+Total Business secured
+74,283 
+69,147 
+5,136 
+14,292 
+23,349
+5,027
+37,113 
+Rs Mn
+
+--- page 15 ---
+Delivering Excellence Through People
+14
+Quarterly Business Secured Break up – Standalone
+5%
+95%
+Domestic
+Overseas
+Consultancy 
+Domestic Vs  Overseas
+Domestic
+Overseas
+78%
+22%
+Consultancy
+LSTK
+Consultancy Vs LSTK
+Consultancy
+LSTK
+Note : Data on standalone basis
+
+--- page 16 ---
+Delivering Excellence Through People
+15
+Quarterly Order Book Break up – Standalone
+44%
+56%
+Domestic
+Overseas
+Consultancy
+Domestic Vs Overseas
+Domestic
+Overseas
+75%
+25%
+Consultancy
+LSTK
+Consultancy Vs LSTK
+Consultancy
+LSTK
+Note : Data on standalone basis
+
+--- page 17 ---
+Delivering Excellence Through People
+16
+Q2 FY26-27 : Salient Orders Secured
+Service Type
+Project scope
+Client
+Contract Value
+(Rs.  Million)
+Award Date
+Completion Date
+Domestic
+Depository
+Project Management Consultancy for Establishment of a 
+Commercial Data Centre at Chennai
+Powergrid Teleservices 
+Ltd
+10900
+July 2026
+March 2029
+LSTK-OBE
+Convention Centre at ONGC Goa, at ATI ONGC, Goa 
+on EPC Reimbursable  / OBE Basis (Change Order)
+Oil and Natural Gas 
+Corporation (ONGC)
+803
+July 2026
+July 2026
+Consultancy
+EPCM for 5MMSCMD Integrated Gas Compressor 
+Station with GDU and DPDU to supply PNGRB 
+complaint gas to IGGL Pipeline at Duliajan
+Oil India Limited (OIL)
+985
+August 2026
+January 2029
+Consultancy
+Appointment of Independent Engineer in Terms of 
+Operation, Maintenance and Development Agreement 
+(OMDA) between AAI & DIAL at IGI Airport, New Delhi 
+Airports Authority Of India
+112
+August 2026
+August 2029
+Consultancy
+Consultancy Services for Coke Drum Replacement at 
+Panipat Refinery & Petrochemical Complex (PRPC) 
+(Change Order)
+Indian Oil Corporation 
+Limited (IOCL)
+436
+September 2026
+December 2026
+Depository 
+Construction of Multi storied Building for Integrated 
+Office cum Data Centre Complex (Change Order)
+Intelligence Bureau (IB)
+3496
+September 2026
+December 2029
+Overseas
+Consultancy
+PMC Services for "Umm Shaif Gas Cap Phase 1 and 
+SPB
+ADNOC Offshore
+4820
+July 2026
+January 2030
+Consultancy
+DPRP Expansion Project Nigeria  - PMC & EPCM 
+Services for 400 KTPA Linear Alkyl Benzene (LAB) 
+Complex (Change Order)
+Dangote Petroleum 
+Refinery & 
+Petrochemicals FZE
+2872
+July 2026
+January 2029
+Consultancy
+PMC & EPCM Services for Greenfield Refinery and 
+Petrochemical Plant at Mokowe, Kenya
+Dangote Petroleum 
+Refinery & 
+Petrochemicals FZE
+44086
+September 2026
+Mar 2031
+
+--- page 18 ---
+Delivering Excellence Through People
+17
+Q1 FY26-27 : Salient Orders Secured
+Service Type
+Project scope
+Client
+Contract Value
+(Rs.  Million)
+Award Date
+Completion Date
+Domestic
+LSTK-OBE
+Upgrading of IPSHEM to World-Class Facility at 
+IPSHEM, Goa (Change Order)
+Oil and Natural Gas 
+Corporation (ONGC)
+117
+May 2026
+May 2026
+Consultancy
+PMC Services for Old Naphtha Isomerization Unit (NIU) 
+revamp Project at , Vizag Refinery Visakh Refinery 
+Modernization Project (VRMP)
+Hindustan Petroleum 
+Corporation Limited 
+(HPCL)
+340
+May 2026
+July 2028
+Consultancy
+PMC of New Domestic Terminal Building & Associated 
+Works at Leh Airport, J&K (Change Order)
+Airports Authority of India 
+(AAI) 
+120
+May 2026
+August 2026
+LSTK-OBE
+Replacement of 3 Nos. CSU Off-Gas Compressor and 6 
+Nos. Regeneration Gas Compressor installation of CBD 
+Vessel of CFU-II at Uran (Change Order)
+Oil and Natural Gas 
+Corporation (ONGC)
+1346
+June 2026
+September 2026
+Overseas
+Consultancy
+PMC & EPCM Services for new Fertiliser Plant in 
+Ethiopia 
+Dangote Fertilizer Ltd.
+2860
+May 2026
+May 2028
+
+--- page 19 ---
+Annual Performance 
+Summary
+3
+
+--- page 20 ---
+Delivering Excellence Through People
+19
+Annual Performance Summary – Standalone
+Rs Mn
+Note: All figures are on standalone basis and rounded off to nearest digit
+TURNOVER
+2025-26
+2024-25
+2023-24
+2022-23
+2021-22
+Consultancy
+17,821
+16,788
+14,543
+14,179
+14,575
+Turnkey
+20,678
+13,496
+17,779
+18,659
+14,129
+Consultancy + Turnkey
+38,499
+30,284
+32,322
+32,838
+28,704
+Other Income
+2,090
+1,696
+2,246
+1,691
+1,367
+Total Income
+40,589
+31,980
+34,568
+34,529
+30,071
+PAT
+2025-26
+2024-25
+2023-24
+2022-23
+2021-22
+PAT
+6,387
+4,652
+3,570
+3,422
+3,444
+PAT %
+17%
+15%
+11%
+10%
+12%
+SEGMENT PROFITS
+2025-26
+2024-25
+2023-24
+2022-23
+2021-22
+Consultancy
+4,237
+5,096
+3,253
+3,830
+4,085
+Turnkey
+3,561
+1054
+1,024
+521
+356
+Consultancy %
+24%
+30%
+22%
+27%
+28%
+Turnkey %
+17%
+8%
+6%
+3%
+3%
+
+--- page 21 ---
+Delivering Excellence Through People
+20
+Business Secured and Order Book – Standalone
+Order Book
+March 26
+March 25
+March 24
+March 23
+March 22
+Consultancy 
+(Domestic)
+43,736
+47,151
+31,155
+34,922
+40,282
+Consultancy 
+(Overseas)
+64,912
+19,331
+15,212
+13,382
+8,701
+Turnkey
+42,445
+50,691
+31,868
+28,641
+27,566
+Total Order Book
+151,093
+117,173
+78,235
+76,945
+76,549
+Consultancy %
+72%
+57%
+59%
+63%
+64%
+Turnkey %
+28%
+43%
+41%
+37%
+36%
+Business Secured 
+FY 25-26
+FY 24-25
+FY 23-24
+FY 22-23
+FY 21-22
+Consultancy 
+(Domestic)
+10,798 
+34,996 
+7,964
+6,477 
+16,515
+Consultancy 
+(Overseas)
+49,297 
+10,768 
+4,985 
+6,138 
+356
+Consultancy Total 
+60,095 
+45,764 
+12,949 
+12,615 
+16,871
+Turnkey 
+19,686 
+36,377 
+21,113 
+34,463 
+0
+Total Business 
+secured
+79,781 
+82,141 
+34,062 
+47,078 
+16,871
+100%
+27%
+38%
+56%
+75%
+0%
+73%
+62%
+44%
+25%
+0%
+20%
+40%
+60%
+80%
+100%
+2021-22
+2022-23
+2023-24
+2024-25
+2025-26
+Consultancy
+Turnkey
+Rs Mn
+64%
+63%
+59%
+57%
+72%
+36%
+37%
+41%
+43%
+28%
+0%
+20%
+40%
+60%
+80%
+100%
+2021-22
+2022-23
+2023-24
+2024-25
+2025-26
+Consultancy
+Turnkey
+
+--- page 22 ---
+Delivering Excellence Through People
+21
+Capital Investments – as on 30th Sept 2026
+Description
+Investment 1
+Investment 2
+Investment 3
+Investment 4
+Investment 5
+Name
+Ramagundam Fertilizer 
+Project
+NELP IX : Two Upstream Assets
+Minority stake in 
+Numaligarh Refinery 
+Ltd.
+LLC-BEO (Bharat 
+Energy Office)
+CBG Plant at Kohlapur, 
+Maharashtra (Under 
+Construction)
+(CB-ONN-2010 / 8)
+CB-ONN-2010 / 11 
+Implementing 
+agency 
+M/s Ramagundam Fertiliser 
+& Chemical Ltd. 
+M/s Bharat Petro 
+Resources Ltd. (BPRL)
+M/s GAIL India Ltd.
+-
+-
+EIL
+JV Partners / 
+Share-holding
+NFL- 26%; EIL- 26%; 
+FCIL- 11%; GAIL- 14.3%; 
+Telangana Govt- 11%; 
+HTAS Consortium- 11.7%
+BPRL- 25%, GAIL- 25%, 
+EIL- 20%, BFIL- 20%, 
+MIEL- 10%
+BPRL- 25%, GAIL- 25%, 
+EIL- 20%, BFIL- 15%,
+MIEL- 15%
+EIL stake 4.37%
+20% each by 
+OIL, OVL, GAIL, 
+IOCL & EIL
+-
+State / Country
+Telengana
+Gujarat
+Gujarat
+Assam
+Moscow, Russia
+Maharashtra
+Size / Capacity / 
+Area
+Urea: 3850 MTPD 
+Ammonia: 2200 MTPD 
+Exploration Acreage 
+42 Sq. Km. 
+Exploration Acreage 
+131 Sq. Km.
+3 MMTPA Refinery
+(under expansion to 
+9 MMTPA)
+-
+5TPD Plant
+Approximate 
+project cost/ 
+investment at 
+start
+Rs. 6388 Crore
+Rs. 300 Crore / USD 50 Million 
+(During Bidding Stage)
+-
+USD 500,000/-
+Rs. 68.20 Crore 
+(Planned Expenditure)
+Under Construction       
+(Rs. 3.30 Crore 
+Expenditure till date)
+Total Equity 
+Investment by 
+EIL
+Rs. 491 Crore
+-
+Rs 838.41 Crore
+USD 100,000/-
+-
+
+--- page 23 ---
+Delivering Excellence Through People
+22
+Disclaimer
+This presentation report is for distribution only under such circumstances as may be permitted by applicable law. It is published solely for information purposes, it does not constitute an
+advertisement and is not to be construed as a solicitation or an offer to buy or sell any securities or related financial instruments in any jurisdiction. No representation or warranty, either
+express or implied, is provided in relation to the accuracy, completeness or reliability of the information contained herein, except with respect to information concerning EIL’s past
+performance, its subsidiaries and affiliates, nor is it intended to be a complete statement or summary of the future proposals , strategies and projections referred to in the report. EIL does
+not undertake that investors will obtain profits, nor will it share with investors any investment profits nor accept any liability for any investment losses. Investments involve risks and
+investors should exercise prudence in making their investment decisions. The report should not be regarded by recipients as a substitute for the exercise of their own judgment. Past
+performance is not necessarily a guide to future performance. The value of any investment or income may go down as well as up and you may not get back the full amount invested. Any
+opinions expressed in this report are subject to change without notice and may differ or be contrary to opinions expressed by other business groups of EIL as a result of using different
+assumptions and criteria.
+This presentation report may contain certain “forward-looking statements”. These forward-looking statements generally can be identified by words or phrases such as “aim”, “anticipate”,
+“believe”, “expect”, “estimate”, “intend”, “objective”, “plan”, “project”, “shall”, “will”, “will continue”, “will pursue” or other words or phrases of similar import. Similarly, statements that
+describe our strategies, objectives, plans or goals are also forward-looking statements. All forward-looking statements are subject to risks, uncertainties and assumptions about us that
+could cause actual results to differ materially from those contemplated by the relevant statement. These forward looking statements are based on our current plans and expectations.
+Actual results may differ materially from those suggested by the forward-looking statements due to risks or uncertainties associated with our expectations with respect to, but not limited
+to, regulatory changes pertaining to the industries in which we have our businesses and our ability to respond to them, our ability to successfully implement our strategy, our growth and
+expansion, technological changes, our exposure to market risks, general economic and political conditions which have an impact on our business activities or investments, the monetary
+and fiscal policies of India, inflation, deflation, unanticipated turbulence in interest rates, foreign exchange rates, equity prices or other rates or prices, the performance of the financial
+markets in India and globally, changes in Indian laws, regulations and taxes and changes in competition in our industry etc.
+EIL reserves the right to alter, modify or otherwise change the presentation without notifying any person of such changes or revision. Neither the author or EIL shall be liable for any
+direct or indirect damages that may arise due to any act or omission on the part of the user due to any reliance placed or guidance taken from this presentation report. Further, EIL is
+under no obligation to update or keep current the information contained herein.
+The disclosures contained in this presentation report produced by EIL shall be governed by and construed in accordance with laws of India. EIL specifically prohibits the redistribution of
+this material in whole or in part without the written permission of EIL and EIL accepts no liability whatsoever for the actions of third parties in this respect. Images may depict objects or
+elements which are protected by third party copyright, trademarks and other intellectual property rights. All rights reserved.
+
+--- page 24 ---
+Delivering Excellence Through People
+23
+
+===== FILE: cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/OverallSummary_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.txt (concall_summary) =====
+Management struck a confident but measured tone, saying the business is entering the next phase with a record backlog and improving profitability, even as some segments still lag. The order book reached an all-time high of INR 20,421 crores at the end of September 2026, up sharply from INR 14,424 crores in June, while first-half order inflow stood at INR 7,428 crores, led by consultancy. Revenue was broadly steady at INR 802 crores for the quarter, but profit before tax rose to INR 229 crores and profit after tax to INR 180 crores as operating and EBITDA margins improved. Consultancy now makes up a much larger share of turnover, helping lift first-half EBITDA margin to 23% from 14% a year earlier, while turnkey margins remain temporarily subdued at about 4% to 5% as execution ramps up. Management reiterated FY27 revenue guidance of about INR 4,200 crores to INR 4,300 crores, expects full-year order inflow to exceed INR 8,000 crores, and said the existing order book supports that outlook despite continued weakness in the Middle East and an early-stage nuclear pipeline.
+
+===== FILE: cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Pos_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (concall_summary) =====
+- Record Order Book and Sustained Inflow Momentum: The company’s backlog reached an all-time high of INR 20,421 crores as of 30 September 2026, rising sharply from INR 14,424 crores at the end of June. Order inflow also remained strong at INR 7,428 crores in the first half of FY27 and later strengthened further to about INR 8,100 crores, showing healthy booking momentum and improving visibility for future revenue conversion. Management also indicated that this level is on track to exceed the full-year target, reinforcing confidence in the order pipeline.
+- Sharp Profitability and Margin Expansion: Profitability improved materially across quarterly and half-year comparisons, supported by better operating leverage and a stronger revenue mix. Quarterly PBT rose to INR 229 crores from INR 145 crores sequentially, PAT increased to INR 180 crores from INR 109 crores, and EPS improved to INR 3.20 from INR 1.93. For the half year, PBT increased to INR 375 crores and PAT to INR 288 crores, while EBITDA rose to INR 395 crores and EBITDA margin expanded to 23% from 14% in the prior-year period. Operating margin also improved meaningfully, indicating stronger underlying execution quality.
+- Higher-Margin Consultancy Mix Supporting Earnings Quality: The company continued to shift its business mix toward consultancy, which carries higher margins than turnkey and execution-heavy work. Consultancy accounted for 68% of first-half revenue versus 47% in the prior-year period, while turnkey fell to 32% from 53%. Management said this mix shift was the key driver of margin improvement and that there was no one-time benefit behind the stronger performance. Consultancy margin reached about 30% in the quarter, with half-year margin at 27.7%, and management expects the segment to remain structurally profitable even after normalization.
+- Healthy Outlook for Revenue and Order Conversion: Management reaffirmed a full-year revenue outlook of around INR 4,200–4,300 crores and indicated roughly 10% further growth ahead, supported by the existing order book. The company expects next-year revenue and order run-rate to stay at least around INR 8,100 crores, with potential upside if market conditions remain stable. This suggests solid near-term visibility and confidence that the current backlog can continue converting into revenue at a healthy pace.
+- Second-Half Execution Upside in LSTK and Project Ramp-Up: While consultancy remains the dominant and higher-margin engine, management expects LSTK execution to improve in the second half, with the segment’s contribution projected to rise to at least 40% from 32% in the first half. The company also highlighted that new turnkey and large project work should gain momentum as execution progresses, which should support both revenue progression and margin normalization. This creates a constructive second-half operating outlook as newer projects ramp up.
+- Emerging Growth Opportunities Across New Segments and Geographies: The company is broadening its opportunity set beyond hydrocarbons into infrastructure, strategic storage, fertilizers, ferrous and nonferrous sectors, and data centers. It has already secured fertilizer work in both the Middle East and India, won a data center project, and highlighted upcoming strategic storage opportunities. Management also pointed to a strengthening nuclear pipeline and expects future orders from that segment next financial year, supported by internal capability building, systems development, and manpower training.
+- Large Projects and Overseas Wins Supporting Future Profitability: Major projects are beginning to translate into execution momentum, most notably the Dangote order, where engineering work is underway and client-side ordering is active. Management expects the fuller margin and profit contribution from this project to become more visible in the second half and next year as the job gains pace. In addition, strong overseas consultancy wins have supported current performance and are expected to help lift profitability further over time as the order book converts into revenue.
+- Improving Project-Level Performance and Asset Contributions: The Ramagundam project is showing better profitability, delivering INR 20 crores in quarterly profit and INR 63 crores for the half year, with management expecting further improvement ahead. This, along with steady dividend-linked other income and ongoing project execution, adds incremental support to earnings. The improvement suggests that specific legacy or operating assets are contributing more positively to results and may continue to do so.
+
+===== FILE: cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Neg_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (concall_summary) =====
+- Lower Revenue Despite Improved Profitability: The company’s top line declined in the first half of FY26-27, with turnover falling to INR1,603 crores from INR1,758 crores in the prior-year period. Although EBITDA and margins improved materially, the revenue contraction shows that overall business volume weakened, with the mix skewing more toward consultancy and away from turnkey work. This indicates that profitability gains were achieved despite lower turnover rather than because of broad-based growth.
+- Middle East and Saudi Arabia Weakness Delaying Orders: Management repeatedly highlighted that the Middle East remains unsettled, with Saudi Arabia especially affected by ongoing attacks and no clear normalization yet. This has delayed major order wins, and in several updates management noted that expected large orders had not materialized. While the company continues to bid actively and has seen some recovery in Africa, the region remains a source of near-term uncertainty and could constrain order conversion and revenue visibility until conditions improve.
+- Limited Near-Term Opportunity in Hydrogen and Biorefinery: Management indicated that hydrogen and biorefinery opportunities are still not meaningfully developed, with no major significant work currently underway in either area. This suggests that these are not yet contributing to growth or diversification, leaving the company dependent on its existing consultancy and infrastructure-related businesses. The lack of active traction in these newer segments is a negative for medium-term expansion prospects.
+- Project Execution Delays on Key Refinery and Industrial Opportunities: Several large projects remain stuck in early or dependent stages, limiting near-term revenue recognition. IOCL Paradip Phase 2 is still waiting on land clearance and client-government decisions, while the AP refinery opportunity remains in the license collection and study phase with final tender or implementation decisions expected only toward year-end. These delays highlight execution and approval bottlenecks that could push out order conversion and defer future earnings.
+- Uncertain Timing of Pay Revision Cost Impact: There is currently no commission in place for CPSE pay revision, and management said it cannot estimate when any labor cost impact may arise because the timing depends on government action. This creates an open-ended risk to future employee costs, with no visibility on when the expense may begin or how material it may become. The uncertainty is negative because it could pressure margins if implemented, but the company cannot yet quantify or plan around the timing.
+
+===== FILE: cycles/2026Q4/stocks/ENGINERSIN/concall/Q2FY27/Plan_ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0.json (concall_summary) =====
+planned_actions:
+  - Management expects consultancy segment profit margins to normalize at 24%–25% on a yearly basis, rather than sustaining the around 30% quarterly level, and said the annual margin floor could still be around 25% with upside from overseas orders and project execution.
+  - The company expects to cross the INR8,000 crore order-inflow target, while management also indicated it may revise guidance later if outperformance persists; it further reiterated order inflow expectations of at least INR8,100 crore, or INR8,000 crore or more, for the next financial year.
+  - Revenue guidance remains around INR4,200 crore for the current financial year, with management also citing FY27 revenue guidance of INR4,200 crore to INR4,300 crore, implying about 10% additional growth versus the current-year outlook.
+  - The current-year business mix is expected to tilt toward consultancy, with consultancy contributing more than 60% and possibly around 60% to 65% of revenue, while LSTK/turnkey remains lower because large projects have already been completed and newer projects are still ramping up.
+  - Turnkey margins on new projects are currently around 4% to 5%, below the usual 6% to 7% range, but management expects profitability to improve as execution momentum builds.
+  - LSTK execution is expected to accelerate in the second half, with the segment’s contribution rising from 32% in the first half to at least 40%.
+  - Nuclear opportunities are still in early stages of study, environmental impact assessment, and initial tendering, with management expecting no material contribution in the current financial year and only some meaningful orders next financial year, potentially taking around a year to materialize.
+  - The company expects its nuclear role to focus on engineering services, including balance-of-plant engineering consultancy, construction supervision, and owner’s engineering, but said the addressable opportunity remains too difficult to quantify at this stage.
+  - Management said multiple change orders are under negotiation and expects them to be settled within the current financial year.
+  - The company expects profitability to strengthen in coming years as Dangote and depository orders ramp up, supported by an order book of more than INR20,000 crores and higher revenue conversion.
+  - Management expects margins to remain above the conservative 25% level, but would not commit to 30%, and said the bottom line should become progressively healthier over the coming years as the more than INR20,000 crore order book converts into revenue.
+  - The company is deliberately maintaining a mix of roughly 60% to 65% consultancy and the balance in LSTK/depository work, rather than exiting execution-heavy segments entirely.
+  - Management said next year’s revenue/order run rate should stay at least around INR8,100 crores if market and political conditions remain supportive, and that order inflows could be at least INR8,000 crore to INR8,100 crore or more.
+  - The company is bidding on numerous projects across India and overseas, including multiple EPC tenders in the Middle East, but management said specific near-term conversions remain uncertain because of long decision cycles and unstable market conditions.
+  - Middle East business remains delayed by regional instability, including Saudi Arabia, with no major order expected yet; however, management continues to bid for contracts there and expects to revisit the situation later in the year.
+  - Coal gasification remains an active growth opportunity, with studies underway, bids submitted for multiple projects, and one assignment being executed for NTPC after the government announced an additional INR34,000 crore VGF gap funding package; management expects studies to be completed toward year-end, after which projects may move to financial closure and implementation.
+  - Hydrogen and biorefinery activity remains limited at present, but the company is implementing one CBG plant with its own investment and is evaluating a second CBG project in line with government guidance.
+  - Strategic crude storage opportunities are expected to emerge from ISPRL’s planned expansion across multiple locations, including MP Bina and other sites, and the company plans to bid for these projects given its strength in strategic storage.
+  - Current business intake stands at about INR8,100 crore, with management expecting additional inflows and a similar level to be maintained next year, while the overall order book is around INR20,000 crore with roughly 60% from overseas business and 40% from domestic markets.
+  - The consultancy-heavy order book remains supportive of margins, with about 75% of the INR20,000 crore order book in consultancy and around 55% overseas, and execution expected over the next three to four years.
+  - The INR4,000 crore Dangote project is expected to be executed over four to five years, with management expecting margins from the project to move higher as it gains traction and the fuller profit impact to show up in the second half and next year.
+  - IOCL Paradip Phase 2 remains pending land clearance and client-government decision-making, while the AP refinery project is still in the license collection and study phase, with potential tender or final implementation updates expected toward the end of the year.
+  - Management expects a stabilization in global geopolitical conditions to revive project capex, expand tendering activity, and increase bidding opportunities across the company’s core markets, viewing the current weakness as temporary.
+  - The company is investing in employee training and capability upgrades to prepare for opportunities from new segments and new players over the next two to three years, including refining, strategic storage, nonferrous, infrastructure, and data centers.

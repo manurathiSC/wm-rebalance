@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "TRANSRAILL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / EPC — power transmission (towers, conductors, EPC)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at INR16,035 crore including L1 (INR15,635 crore firm orders), with 24–30 month EPC timelines providing 18–24 months’ execution visibility",
+      "Commercial production commenced at the new eco‑friendly tower facility in Butibori, Nagpur; brownfield conductor expansion Phase 1 ready with approvals pending — tangible capacity ramp to support growth",
+      "A 500 kV HVDC order from a reputed Indian developer was secured, adding high‑voltage transmission exposure to the backlog",
+      "FY27 guidance maintained at ~20% revenue growth and 11%+ EBITDA margin; Q1 EBITDA margin at 11.7% already above the 11% guidance, reinforcing credibility",
+      "Quoted tender pipeline >INR20,000 crore expected to be awarded in Q2/Q3, with full‑year new order intake guidance >INR10,000 crore"
+    ],
+    "rss": [
+      "Management flagged supply‑chain and operating headwinds (fuel/gas/logistics/labor constraints; diesel/LDO procurement delays) that weighed on Q1 execution and topline",
+      "International revenue declined YoY due to delayed projects and global input constraints, highlighting exposure to external disruptions",
+      "Net debt increased on delayed collections and higher working capital; management guides normalization in Q2 and by year‑end with Net Debt/EBITDA ~0.33",
+      "Related‑party ‘Burberry’ loan of INR80 crore outstanding ~3 years (INR30 crore received); balance plus interest contractually due by Sep 30, 2026 — management asserts full recoverability",
+      "Conductor expansion start slipped by 1–2 months pending approvals, indicating execution‑timing risk",
+      "Mitigants articulated: Bangladesh project collections on schedule with only INR300 crore of INR4,500 crore remaining; long‑dated order book with 24–30 month conversions; no legal/regulatory issues acknowledged; long‑term credit rating upgraded to AA- Stable"
+    ],
+    "bos": [
+      "no broker score found for TRANSRAILL"
+    ],
+    "brs": [
+      "no broker score found for TRANSRAILL"
+    ],
+    "nps": [
+      "New international orders worth INR 4.59 billion (article dated 2026-06-26) — a concrete, company-specific win that directly supports future revenue",
+      "Acquisition of Gactel Turnkey Projects (100% stake; ~USD 1.05m / INR 100m) to strengthen cooling tower EPC/MRO capabilities (articles dated 2026-06-25 and 2026-06-22) — strategic but smaller in size",
+      "Board-approved QIP of up to INR 6 billion (2026-07-28) — credible growth financing, though potentially dilutive and still at the approval stage",
+      "Interim dividend of INR 3 per share (2026-07-28) — shareholder return signal alongside profitability",
+      "June-quarter results: consolidated revenue INR 17.02 billion and net profit INR 1.08 billion (2026-08-06) — positive results disclosure without beat context",
+      "Further investment of AED 15.3 million in subsidiary Transrail Trading (2026-07-28) — supports Middle East expansion; duplicates of the same items were not double-counted"
+    ],
+    "nns": [
+      "No articles with margin ≤ −0.2; the negative-candidate pool is empty across the window",
+      "No enforcement, fraud, default, or bankruptcy keywords (CBI/IT/SEBI/ED, accounting issues, default) appear in any theme_details",
+      "Executive leadership reappointment (2026-08-06) is neutral/administrative, not a negative development",
+      "Duplicated positive items were treated as one situation and do not imply hidden negatives in the coverage set"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 26,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRANSRAILL/concall/Q1FY27/score_6a7e087c4f55f13979b0caf1.json",
+      "anchor_date": "2026-08-12T16:12:38.000Z",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e087c4f55f13979b0caf1",
+        "run_name": "TRANSRAILL_Q1FY27_6a7e087c4f55f13979b0caf1"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for TRANSRAILL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TRANSRAILL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

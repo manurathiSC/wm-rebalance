@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "NBCC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / EPC / real estate (construction/PMC)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 6,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Consolidated order book at INR 1,27,000 crore (standalone INR 1,12,000 crore) provides multi-year execution visibility",
+      "Bharat Business Park fully sold via three auctions, generating about INR 10,000 crore; management expects INR 30,000–35,000 crore of redevelopment fund generation this year",
+      "FY27 guidance reaffirmed: revenue INR 15,000–17,000 crore and consolidated PAT INR 1,100–1,200 crore; margin guidance 6.5%–7% EBITDA and 6%–6.5% PAT with redevelopment/Amrapali >60% of revenue mix",
+      "Execution momentum: Amrapali Phase 1 completed; Phase 2 fully awarded and advancing; 7 GPRA fully awarded with ~INR 10,000 crore work orders; Netaji Nagar GPO completed and handover underway; Goa redevelopment launched",
+      "Pipeline conversion credibility: secured INR 1,600 crore new business in Q1 with additional wins in July–August; management guides to INR 50,000–60,000 crore annual order inflow and INR 18,000–20,000 crore of awards over next 2–3 quarters; 5 GPRA colonies (~INR 30,000 crore) awaiting Cabinet approval"
+    ],
+    "rss": [
+      "Management acknowledged roughly INR 50,000 crore of pending work is delayed due to approvals/clearances (land, DPR, environmental), affecting major projects such as MAHAPREIT, J&K, Supertech, Goa, and Naveen Nagpur, creating execution-timing uncertainty",
+      "MAHAPREIT redevelopment specifically remains stalled with approvals/funding pending and resolution expected only around Q3, reinforcing timing risk",
+      "Consolidated performance pressure from subsidiary execution issues and foreclosure of a low-margin Maharashtra contract; management also exited uneconomic bids, sacrificing ~INR 300 crore of top line",
+      "Project starts face funding and permitting constraints: some projects require 18–20 clearances; environmental approvals alone can take ~6 months; reliance on client/state financing can delay commencement",
+      "Delhi GRAP-related construction stoppages in winter can temporarily halt activity and defer billing, adding seasonal execution risk",
+      "Mitigations articulated but not fully de-risked: HUDCO MOU used to arrange ~INR 3,500 crore seed funding for Naveen Nagpur; strong monetization (INR 10,000 crore from Bharat Business Park) and guidance maintained, yet approvals/funding remain external dependencies"
+    ],
+    "bos": [
+      "no broker score for NBCC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NBCC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Ghitorni land dispute resolution (2026-06-16) unlocks 21.23 acres in South Delhi with estimated revenue potential of ~₹8,500 crore and profit of ~₹4,000–₹5,000 crore, with profit recognition guided for FY28–FY29 — a thesis-elevating, company-specific catalyst",
+      "Commercial space sale in Delhi (2026-06-17) for ₹28.57 billion represents a large, consummated asset monetization and immediate cash inflow",
+      "International order win in Seychelles (2026-07-29): agreement to construct 1,008 affordable housing units valued at USD 75 million, funded by EXIM Bank — credible, named project",
+      "Regulatory clearance for Sarojini Nagar GPRA redevelopment (2026-07-08) from Delhi’s Department of Forests & Wildlife removes a material hurdle, enabling construction to proceed",
+      "Multiple discrete domestic order inflows during the window (e.g., ₹8.01 billion on 2026-08-05; ₹5.01 billion on 2026-07-14) and successful e-auction sales of 111 residential units in Noida generating ~₹4.17 billion (2026-08-25) reinforce forward revenue visibility"
+    ],
+    "nns": [
+      "Cancellation of the e-auction for 262 ultra-luxury apartments at Sarojini Nagar (2026-08-19) citing 'administrative reasons'; expected to raise ~₹4,400 crore, with EMD and non-refundable processing fee to be refunded — a real, company-specific setback",
+      "Mitigant noted in subsequent coverage (2026-08-24): NBCC to issue a fresh e-auction with revised terms aimed at end-users, indicating the issue is likely a timing/administrative delay rather than a lost opportunity",
+      "A Supreme Court plea for RERA exemption on Supertech projects (2026-08-17) is under examination; coverage is mixed and not an enforcement action, so it does not escalate severity in this window",
+      "No articles in the window report SEBI/CBI/ED/IT enforcement action, fraud/accounting issues, or defaults — no auto-cap triggers"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 21,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 21,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NBCC/concall/Q1FY27/score_6a83d4168509acd76665787e.json",
+      "anchor_date": "2026-08-17T12:00:03.000Z",
+      "age_days": 21,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a83d4168509acd76665787e",
+        "run_name": "NBCC_Q1FY27_6a83d4168509acd76665787e"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NBCC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NBCC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 ticker: NMDC
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/NMDC/ppt/Q2FY27/PPT_NMDC_Q2FY27_ddd46c4d76d864d6e03fbe0a.json", kind: deck, period: "Q2 FY27 / H1 FY27 (pages 4-13 are Q2 vs Q2 CPLY, H1 vs H1, Q2 vs Q1)", doc_date: 2026-11-12}
@@ -45,7 +47,15 @@ guidance:
   - {item: "Realisation outlook", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
   - {item: "Capex", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
   - {item: "Royalty and levy outlook", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, dividend_yield]
+  not_used: ["pe_ltm alone (peak price flatters it)", "pb (book value is not the earning base for a mine)"]
+  reason: "Iron ore miner selling at market prices: EV/EBITDA at a mid-cycle price, with dividend yield weighted more because the company is cash-rich and pays out."
+  follows: "metal/mining_iron_ore_manganese note section 4. The note's EV adjustment for receivables discounted with recourse and booked as borrowings is kept as an input need. Metal rules M1-M7 and D2 (metal_tracker/PLAN.md) are open; none changes the method."
+  needs_input: ["ev_ebitda_ttm: mid-cycle iron ore price is not in valuation_inputs (realisation history needed); code computes TTM only", "ev_ebitda_ttm: EV adjustment for receivables discounted with recourse and booked as borrowings (note section 4, LEARN s.4) is not in the profile", "ev_ebitda_ttm: net debt, cash and market cap not in the deck (not_in_this_document); EV uses Mar-26 freeze", "ev_per_tonne_reserves: reserves not in valuation_inputs, so not used as a cross-check"]
 valuation_inputs:
   - {fact: "Top 25 shareholders hold 6,608,947,177 shares = 75.14% of equity", share_count: "as on 30-09-2026; total shares not stated on the page", source: "deck p.13"}
   - {fact: "Implied total shares about 8,792 mn: (d) 5,344,900,713 / 60.79% (rounding of 60.79% gives about +/-1 mn)", share_count: "as on 30-09-2026", source: "deck p.13 (d)"}
@@ -64,6 +74,4 @@ break_signals:
   - {signal: "Quarterly production fell from 162.72 LT (Q4 FY26) to 121.55 LT (Q2 FY27); KDL 64.71 to 40.95 LT and BCH 57.48 to 35.80 LT", source: "deck p.10"}
   - {signal: "Quarterly sales fell from 152.99 LT (Q4 FY26) to 104.83 LT (Q2 FY27); KDL 36.57 LT and BCH 34.74 LT in Q2 FY27", source: "deck p.11"}
 web_facts: []
-flags:
-  - {type: ebitda_does_not_reconcile, detail: "Q2 FY27: Total Income 7,132 (p.8) - Total Expenses 4,872 (p.8) = 2,260 (d), which equals PBT on p.8; EBITDA stated 2,436 (p.5, p.8); gap 176 (d). No D&A or finance-cost line is shown. H1 FY27 (p.7): 14,274 - 9,321 = 4,953 (d) = PBT; EBITDA stated 5,253; gap 300 (d)."}
-  - {type: label_vs_figure, detail: "Additional Amount labelled '150% of Royalty' (p.7, p.8) but Q2 1,499 / 1,331 = 112.6% (d) (p.8); H1 3,349 / 2,976 = 112.5% (d) (p.7)."}
+flags: []

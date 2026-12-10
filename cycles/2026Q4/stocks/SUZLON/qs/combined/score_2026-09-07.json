@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "SUZLON",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / renewables",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 6,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at 6.1 GW with ~1 GW new orders booked in the first four months of FY27, indicating sustained demand visibility",
+      "Record Q1 India deliveries of 506 MW; consolidated revenue up 23% YoY to INR 3,819 crores, evidencing execution momentum",
+      "Erected backlog of 1,257+ MW awaiting commissioning supports higher COD conversions in coming quarters",
+      "Average selling price improved to INR 6.3 crore/MW from INR 5.6 crore/MW on a richer EPC mix (EPC share up to 32%)",
+      "Launched S175 5 MW platform and secured maiden customer order in India, adding a next-gen product growth vector",
+      "DevCo model gaining traction: >600 MW orders in four months; ~60% of new orders via DevCo, improving conversion speed and commercial terms",
+      "Manufacturing capacity of 4.5 GW fully operational with AI-enabled smart factories, positioning for scale",
+      "EBITDA margin framework of 17%–18% reiterated with H2 improvement expected, reinforcing confidence in near-term operating leverage"
+    ],
+    "rss": [
+      "Geopolitical disruptions in West Asia deferred ~10%–20% of deliveries and constrained logistics (cranes/transport), impacting near-term execution",
+      "EBITDA/margin pressure from upfront Suzlon 2.0 investments and lower operating leverage in the quarter",
+      "Adverse mix shift toward lower-margin RE Solutions diluted gross margins versus higher-margin AMS",
+      "Working-capital and financing pressure from DevCo investment (INR 200–300 crores deployed vs INR 500 crores revolving plan)",
+      "Foundry segment demand weakened due to geopolitical issues affecting key customers, particularly in the Gulf region",
+      "Management mitigation articulated: margins expected within ±1%–2% of the 17%–18% framework with H2 improvement; disruptions termed temporary",
+      "Erected backlog of 1,257+ MW and strong order book provide recovery path for deferred executions; pricing described as stable with cost optimization and supplier diversification",
+      "Balance sheet strength (net cash INR 2,322 crores; adequate working-capital limits) provides cushion against near-term pressures"
+    ],
+    "bos": [
+      "Both brokers reiterate Buy with explicit upside: ICICI TP INR 65 at 32x FY28E EPS (~+35% vs CMP 48) and Anand Rathi TP INR 56 at 15x FY28e EBITDA",
+      "Named, time-bound catalysts corroborated across brokers: S175/5MW platform production slated by end-FY27 and commercial rollout over the next 18–24 months",
+      "Order intake/visibility as a trigger: ~1GW OI YTD-FY27 and OB ~6.1GW (book-to-bill ~2.5x) with thesis anchored on converting backlog to commissioned assets",
+      "Execution inflection as a catalyst: faster commissioning to narrow the execution/commissioning gap and H2 execution-driven operating leverage for margin recovery",
+      "Differentiated thesis: ‘Suzlon 2.0’ shift to a full-stack RE solutions platform (DevCo + equipment + EPC + AMS) expected to enhance growth visibility; DevCo pipeline ~602MW cited"
+    ],
+    "brs": [
+      "Core risk flagged as material execution/commissioning risk: brokers cite a commissioning gap due to logistics/geopolitical disruptions that could delay revenue recognition",
+      "Margin risk tied to mix and upfront investments: richer EPC mix and Suzlon 2.0 upfront spend (~Rs500m in the quarter) depress WTG margins; dependence on favourable project mix for realisations",
+      "Funding/working-capital sensitivity around DevCo: capex/DevCo funding (DevCo earmarked ~Rs5bn) and WC build could pressure cash flows; exhibits show volatile FCF",
+      "Severity explicitly acknowledged: ICICI notes that if order conversion and WTG margin recovery do not play out, the valuation case would be at risk/‘collapse’",
+      "Despite these risks, broker sentiment remains aligned on Buy with no governance/regulatory flags, indicating operational (manageable) rather than structural risk"
+    ],
+    "nps": [
+      "2026-08-25: Standout catalyst — Suzlon commenced operations at 1,325 MW wind projects in Ananthapur, AP (≈₹10,500 crore investment) and inaugurated an expanded smart blade facility adding two lines — a large, company-specific commissioning plus capacity expansion",
+      "2026-07-04/06-25: Secured a 400 MW EPC order from Tata Power Renewable Energy (127 S144 turbines, DevCo-led model), reinforcing execution capabilities and order visibility in Andhra Pradesh",
+      "2026-08-25: Won a 250 MW turbine supply and long-term O&M deal from Torrent Green Energy (76 S144, 3.3 MW each), taking FY order book additions to 1.1 GW and deepening a key customer relationship"
+    ],
+    "nns": [
+      "2026-07-28/07-29: Q1 FY27/FY26 results showed profitability pressure — net profit down 6% YoY to ₹305 crore; EBITDA margin fell to ~15.5% (vs ~19.2% YoY); WTG contribution margin declined to 23.4% (from 26%); EPC mix rose to ~32% and commissioning lagged deliveries",
+      "2026-07-29/08-01: Market reaction to the weak margins was sharp — shares fell about 10% on Tuesday and a further ~3–7% over subsequent sessions",
+      "2026-06-15: Analysts flagged execution risks (land acquisition, right-of-way, grid connectivity, manpower), emphasizing the need for evidence of delivery on the expanded strategy"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 34,
+      "broker": 40,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SUZLON/concall/Q1FY27/score_6a72b0974e7abff3c6043cab.json",
+      "anchor_date": "2026-08-04T14:22:41.000Z",
+      "age_days": 34,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a72b0974e7abff3c6043cab",
+        "run_name": "SUZLON_Q1FY27_6a72b0974e7abff3c6043cab"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SUZLON/broker/Q1FY27/score_142b42435e260750590b9b79_n2.json",
+      "anchor_date": "2026-07-29",
+      "age_days": 40,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "142b42435e260750590b9b79",
+          "599575f564da44dd5c432d4d"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SUZLON/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

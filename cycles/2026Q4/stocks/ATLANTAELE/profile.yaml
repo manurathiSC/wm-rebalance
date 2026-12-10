@@ -1,0 +1,78 @@
+ticker: ATLANTAELE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ATLANTAELE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-31}
+  - {path: "cycles/2026Q4/stocks/ATLANTAELE/concall/Q2FY27/OverallSummary_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/ATLANTAELE/concall/Q2FY27/Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/ATLANTAELE/concall/Q2FY27/Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-06}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Made-to-order transformers with an order book fit an equipment maker in an upcycle. Firm-price contracts (about 15% of quarterly revenue) and copper, steel and transformer-oil pass-through behave like a commodity converter, so the label fits only in part."
+template_fit_source: "deck p.6, p.9; concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"
+segments:
+  - {name: "Power transformers (T&D and generation)", what_it_does: "power transformers from 11 kV to 765 kV; largest product line", share: "69% of Q2 FY27 revenue (read by label order; the five product shares sum to 100)", base: "Q2 FY27 revenue, product mix", source: "deck p.9"}
+  - {name: "Auto transformers", what_it_does: "auto transformers 66 kV to 400 kV", share: "13% of Q2 FY27 revenue", base: "Q2 FY27 revenue, product mix", source: "deck p.9, p.17"}
+  - {name: "Inverter duty transformers (IDT)", what_it_does: "0.60-33 kV inverter duty transformers; dedicated IDT facility (about 5,000 MVA) due before end Q3 FY27", share: "4% of Q2 FY27 revenue", base: "Q2 FY27 revenue, product mix", source: "deck p.9, p.6; concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {name: "Traction transformers", what_it_does: "traction transformers", share: "4% of Q2 FY27 revenue", base: "Q2 FY27 revenue, product mix", source: "deck p.9"}
+  - {name: "Others (product mix residual)", what_it_does: "residual product-mix line; contents not split in the deck", share: "10% of Q2 FY27 revenue", base: "Q2 FY27 revenue, product mix", source: "deck p.9"}
+  - {name: "400 kV and 765 kV class products (high-voltage push)", what_it_does: "400 kV and above is the stated strategic focus; first 315 MVA 400 kV unit due short-circuit test in Q3 FY27; 765 kV reactor in design", share: "400 kV class is 8.6% of order book; 220 kV is about 47-50%", base: "order book", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json; deck p.18"}
+  - {name: "Atlanta Trafo Limited (100% subsidiary, formerly BTW Atlanta, Gujarat)", what_it_does: "400 kV and 765 kV class power transformers and reactors; installed capacity 15,780 MVA; acquired 90% from BTW and 10% from Atlanta UHV Transformers LLP; plant under preventive maintenance to turn around in a quarter", share: "not_in_this_document (subsidiary revenue not split)", base: "n/a", source: "deck p.13, p.18, p.21"}
+  - {name: "Tank and radiator backward integration (project)", what_it_does: "Rs 196 cr tank fabrication project with robotics; funded mostly from internal accruals; term loans arranged but undrawn", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {name: "Exports (US market entry)", what_it_does: "first US order received; own brand and selected partners, not white label; initial focus 220 kV and below; Nepal and Africa named as controlled-market targets", share: "not_in_this_document; target about 15% of revenue within two years", base: "consolidated revenue (target)", source: "deck p.6, p.25; concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+company_leads_with:
+  - {fact: "About Rs 180 cr of deliveries pushed out by monsoon and weather disruption; about 70% now dispatched, remainder due in Q3 FY27; finished-goods stock about Rs 180 cr at quarter end", period: "Q2 FY27 (deferral); Q3 FY27 (remainder)", base: consolidated, source: "concall: Overall_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.txt; concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json; concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {fact: "Inventory Rs 632.9 cr at 30 Sep 2026, up 74% from Rs 364.1 cr at 31 Mar 2026 (d) 632.9 / 364.1 - 1", period: "H1 FY27 vs FY26", base: consolidated, source: "deck p.31"}
+  - {fact: "Revenue Rs 390.1 cr, +23.1% YoY but -16.3% QoQ from Rs 466.3 cr in Q1 FY27 (d)", period: "Q2 FY27", base: consolidated, source: "deck p.7"}
+  - {fact: "Order book Rs 3,196.97 cr at 30 Sep 2026, up 54.5% from Rs 2,069 cr a year earlier (d) 3,197 / 2,069 - 1", period: "30 Sep 2026", base: "company", source: "deck p.6, p.9"}
+  - {fact: "Gross margin 26.6% vs 30.9% a year earlier (d) -4.3 points; EBITDA margin 15.3% vs 17.3%; firm-price orders and input costs (transformer oil, copper, steel) cited", period: "Q2 FY27", base: consolidated, source: "deck p.7, p.10; concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {fact: "First US order secured; export strategy launched with own brand; exports target about 15% of revenue in two years", period: "Q2 FY27 (order); two years (target)", base: consolidated, source: "deck p.6; concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+memory_draft_check: []
+kpis:
+  - {id: revenue, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.8, p.10", kind: own, latest: {value: 390.1, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: revenue_h1, name_in_document: "Revenue from Operations (H1)", unit: "Rs cr", disclosed: yes, where: "deck p.8, p.10", kind: own, latest: {value: 856.4, period: "H1 FY27", base: consolidated, source: "deck p.8"}}
+  - {id: ebitda, name_in_document: "EBITDA (excluding other income)", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.10", kind: own, latest: {value: 59.6, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.7, p.10", kind: own, latest: {value: 15.3, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: pat, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.8, p.10", kind: own, latest: {value: 32.1, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: order_book, name_in_document: "Order Book", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.9, p.12", kind: own, latest: {value: 3196.97, period: "30 Sep 2026", base: company, source: "deck p.6"}}
+  - {id: gross_margin, name_in_document: "Gross Profit %", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 26.6, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: sector_mix, name_in_document: "Revenue - Sector Mix (not a business line)", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: "T&D 58; renewable solar 28; renewable wind 2; renewable hybrid 2; generation thermal 0; others 10", period: "Q2 FY27", base: consolidated, source: "deck p.9 (read by label order; sums to 100)"}}
+  - {id: customers, name_in_document: "Number of customers", unit: "count", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 285, period: "Q2 FY27", base: company, source: "deck p.12"}}
+  - {id: nwc_days, name_in_document: "Net Working Capital (Days)", unit: "days", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 64, period: "FY26", base: consolidated, source: "deck p.29"}}
+  - {id: cfo, name_in_document: "Cash flow from operations", unit: "Rs cr", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 184.33, period: "FY26", base: consolidated, source: "deck p.29"}}
+guidance:
+  - {item: "Revenue growth", status: given, value: "about 40% CAGR over FY27 and FY28, described as a minimum target; perimeter not stated", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {item: "EBITDA margin", status: given, value: "16-18% for FY27 and FY28; expected to improve in H2 as utilisation and repriced orders come through; perimeter not stated", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json; concall: Overall_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.txt"}
+  - {item: "Firm-price orders", status: given, value: "remaining firm-price contracts (10-12% of order book) substantially executed in Q3 FY27; no firm-price exposure by Q4; no negative margin impact expected; perimeter: order book", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {item: "Deferred deliveries", status: given, value: "remaining deferred dispatch (about 30% of Rs 180 cr) in Q3 FY27 subject to customer readiness; perimeter: deferred orders", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json; concall: Overall_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.txt"}
+  - {item: "IDT facility", status: given, value: "commissioning before end Q3 FY27; about 5,000 MVA; capex Rs 65 cr; 33 kV IDT moves out of Unit 2; perimeter: IDT facility", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {item: "400 kV programme", status: given, value: "first 315 MVA 400 kV unit tested in Q3 FY27, commercial contribution Q4 if tests pass; 765 kV reactor production Q4 FY27, testing Q4 FY27 to Q1 FY28; perimeter: 400 and 765 kV products", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {item: "Exports", status: given, value: "about 15% of overall revenue within two years; perimeter: consolidated", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {item: "Capacity utilisation", status: given, value: "rise toward an optimum 80% as H2 volume builds; perimeter: company", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {item: "Tank project funding", status: given, value: "Rs 196 cr, largely internal accruals; no other major capex beyond small staff housing; perimeter: company", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Order book Rs 3,196.97 cr (order intake solid; Rs 2,069 cr a year earlier)", balance_sheet_date: "30 Sep 2026", base: company, source: "deck p.6, p.9"}
+  - {fact: "Atlanta Trafo acquisition: enterprise value about INR 2,600 mn (Rs 260 cr), mix of debt and internal accruals, including about INR 800 mn (Rs 80 cr) of BTW borrowings; revenue and profit of the subsidiary not in this document", source: "deck p.18 footnote"}
+  - {fact: "Borrowings Rs 69.1 cr (d) 2.0 non-current + 67.1 current; lease liabilities Rs 3.9 cr (d) 2.2 + 1.7", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31"}
+  - {fact: "Cash and cash equivalents Rs 4.5 cr plus bank balances Rs 96.3 cr (d) = Rs 100.8 cr; implied net cash about Rs 31.7 cr (d) 100.8 - 69.1", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31"}
+  - {fact: "Total equity Rs 1,007.8 cr", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31"}
+  - {fact: "Share count not stated in this pack; implied weighted count about 7.67 mn (d) H1 PAT Rs 79.0 cr / H1 EPS Rs 10.30", share_count: "not stated; implied about 7.67 mn", source: "deck p.8"}
+  - {fact: "FY26 consolidated: revenue Rs 1,851.5 cr; EBITDA Rs 344.4 cr (18.6%); PAT Rs 201.8 cr; cash from operations Rs 184.33 cr", base: consolidated, source: "deck p.28, p.29, p.30"}
+  - {fact: "H1 FY27 consolidated: revenue Rs 856.4 cr; EBITDA Rs 136.7 cr (16.0%); PAT Rs 79.0 cr", base: consolidated, source: "deck p.8, p.10"}
+  - {fact: "Tank and radiator project Rs 196 cr; IDT facility capex Rs 65 cr", source: "concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+break_signals:
+  - {signal: "Inventory Rs 632.9 cr vs Rs 364.1 cr at FY26 (+74%, d); finished goods awaiting dispatch about Rs 180 cr", source: "deck p.31; concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {signal: "Trade payables Rs 513.2 cr vs Rs 397.8 cr at FY26 (+29%, d); payables up alongside inventory", source: "deck p.31"}
+  - {signal: "Gross margin 26.6% vs 30.9% a year earlier; EBITDA margin 15.3% vs 17.3%", source: "deck p.10"}
+  - {signal: "Q2 revenue -16.3% QoQ (d) 390.1 / 466.3 - 1 after the weather disruption", source: "deck p.7"}
+  - {signal: "Firm-price contracts about 15% of quarterly revenue (concall Neg) and 10-12% of the order book (concall Plan); input costs not fully passed on", source: "concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json; concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {signal: "A proposed international technology partnership has stalled on sanctions-related constraints", source: "concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {signal: "Order finalisation delayed by commodity volatility, including tenders where the company was lowest bidder", source: "concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+  - {signal: "Container shortages and typhoons disrupted supply; raw-material buying covers about one quarter of near-term needs", source: "concall: Neg_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json; concall: Plan_ATLANTAELE_Q2FY27_6aef69815fc8280d73ce48c1.json"}
+web_facts: []
+flags: []
+gaps:
+  - "Subsidiary Atlanta Trafo revenue and profit are not in the pack."
+  - "Market cap and share count are not stated in the pack."
+  - "Deck p.24 market-sizing chart labels are not clean enough to quote; not used."

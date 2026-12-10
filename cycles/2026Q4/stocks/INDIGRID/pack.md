@@ -2,9 +2,182 @@
 
 **Gaps this cycle:** concall_s3 (filled from screener.in transcript (raw text, no S3 summary)); broker (none this quarter); ppt_s3 (filled from screener.in PDF (raw text))
 
-**IndiGrid Infrastructure Trust**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/INDIGRID/`.
+**IndiGrid Infrastructure Trust**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/INDIGRID/`.
 
 - **infra** (SCTR_0005): held, start weight 5.32%; sub-sector **transmission** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/INDIGRID.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+
+```yaml
+ticker: INDIGRID
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 (quarter to 30-Sep-26); portfolio at 30-Sep-26", doc_date: unknown}
+  - {path: "cycles/2026Q4/stocks/INDIGRID/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27", doc_date: 2026-11-06}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "Transmission (fixed tariff TSA, about 76 per cent of operating AUM (d) 245,635 / 324,959), solar PPAs (about 20 per cent) and BESS take-or-pay contracts (about 4 per cent) are contracted. Transmission could also be labelled regulated_return; contracted_cash_flow is the nearest label for the trust as a whole."
+template_fit_source: "deck p.21 (AUM and tariff type by asset; sums are (d)); concall: transcript_Nov_2026.txt p.10 (BESS take-or-pay)"
+segments:
+  - {name: "Transmission (operating)", what_it_does: "about 8,965 ckms and 25,050 MVA across 18 states and 2 UTs (68 elements); fixed tariff, TSA; CODs from Mar-2012 onward (p.21); availability 99.4 per cent in Q2 FY27", share: "about 76 per cent of operating AUM (d); Q2 FY27 operational revenue is not split by segment in the deck", base: "operating AUM at 30-Sep-26 (Rs 245,635 mn of Rs 324,959 mn, d)", source: "deck p.6, p.11, p.21"}
+  - {name: "Solar (operating)", what_it_does: "19 projects in 14 SPVs, 1,501 MWdc / 1,150 MWac in 8 states; PPAs with SECI, NVVN, GUVNL, MPPMCL, UPPCL, TANGEDCO, PSPCL; 25-year tenures; Q2 FY27 generation 562.3 MU at 22 per cent CUF", share: "about 20 per cent of operating AUM (d) 65,606 / 324,959", base: "operating AUM at 30-Sep-26", source: "deck p.11, p.22; concall: transcript_Nov_2026.txt p.5"}
+  - {name: "BESS (operating)", what_it_does: "three standalone projects: KBPL Delhi 20 MW / 40 MWh (Apr-25), GBPL Gujarat 180 MW / 360 MWh (Mar-26), RBPL Rajasthan 250 MW / 500 MWh (Oct-26); take-or-pay annuity contracts (mgmt); round-trip efficiency 88.6 per cent", share: "about 4 per cent of operating AUM (d) 13,651 / 324,959", base: "operating AUM at 30-Sep-26", source: "deck p.6, p.21; concall: transcript_Nov_2026.txt p.2, p.10"}
+  - {name: "EnerGrid acquisitions signed and under construction", what_it_does: "definitive agreements to buy two transmission assets after commissioning: Shongtong (about 450 ckms, 630 MVA, EV up to Rs 5,300 cr, COD Q4 FY29 per deck) and Luhri (about 104 ckms, 1,050 MVA, EV up to Rs 1,350 cr, COD Q3 FY30 per deck); IPTL and RBPL already commissioned and to be acquired", share: "not_in_this_document (no current revenue or AUM)", base: "EV, not revenue", source: "deck p.6, p.23; concall: transcript_Nov_2026.txt p.3"}
+  - {name: "EnerGrid under-construction portfolio", what_it_does: "9 projects: transmission (about 1,225 ckms, about 9,180 MVA) and BESS (SJVN 187.5 MW / 750 MWh; NVVN 125 MW / 500 MWh; about 1.25 GWh in total); proposed acquisition EV about Rs 12,310 cr in total", share: "not_in_this_document", base: "proposed EV, not revenue", source: "deck p.23; concall: transcript_Nov_2026.txt p.11"}
+  - {name: "EnerGrid pipeline (greenfield, not yet owned)", what_it_does: "about 2.5 GW of projects in development across the IndiGrid and EnerGrid group; mgmt plans to add about Rs 2,000 cr of assets from the EnerGrid pipeline in FY27", share: "n/a", base: "n/a", source: "deck p.4, p.18; concall: transcript_Nov_2026.txt p.3, p.7"}
+  - {name: "Bid pipeline (not owned)", what_it_does: "active transmission and BESS bids about Rs 1,24,644 cr (incl. about Rs 92,594 cr bid pipeline); mgmt has stopped bidding on aggressive utility-scale BESS and targets 12-13 per cent IRR on BESS", share: "n/a", base: "n/a", source: "deck p.10; concall: transcript_Nov_2026.txt p.4, p.9, p.10"}
+  - {name: "Investment manager (IndiGrid Investment Managers Ltd, IIML)", what_it_does: "manages the trust; shown at 100 per cent on the deck's structure chart (ownership of IIML otherwise not stated); fee income not in pack", share: "not_in_this_document", base: "n/a", source: "deck p.24"}
+company_leads_with:
+  - {fact: "Q2 FY27 reported revenue Rs 1,315 cr, +59.0% YoY (Q2 FY26 Rs 827 cr); the growth comes from acquisitions over the past year (mgmt)", period: "Q2 FY27", base: "trust, reported", source: "deck p.13; concall: transcript_Nov_2026.txt p.5-6"}
+  - {fact: "Of reported revenue Rs 1,315 cr, operational revenue Rs 872 cr (+8.4% YoY) and service concession accounting contribution Rs 443 cr (d 34 per cent of the total); operational EBITDA Rs 782 cr (+7.9%), margin 85.4 per cent", period: "Q2 FY27", base: "trust", source: "deck p.6, p.13"}
+  - {fact: "Q2 FY27 DPU Rs 4.12, +3.0% YoY (Q2 FY26 Rs 4.00); FY27 DPU guidance Rs 16.48 kept", period: "Q2 FY27 / FY27", base: "unit", source: "deck p.6, p.13, p.14"}
+  - {fact: "Q2 FY27 NDCF generated Rs 380 cr, +4.7% YoY (Q2 FY26 Rs 363 cr); NDCF at SPV level Rs 810 cr", period: "Q2 FY27", base: "trust / SPV", source: "deck p.13, p.15; concall: transcript_Nov_2026.txt p.6"}
+  - {fact: "AUM Rs 33,667 cr (independent valuation, 30-Sep-26); net debt to AUM 60.4 per cent; cost of debt 7.46 per cent; 86 per cent of Rs 215 bn gross borrowing fixed-rate; EBITDA to interest 1.99x", period: "30-Sep-26", base: "trust", source: "deck p.6, p.16; concall: transcript_Nov_2026.txt p.6-7"}
+  - {fact: "NAV per unit Rs 138.5 at Q2 FY27 vs Rs 148.4 at Q2 FY26, -6.7 per cent YoY (d); mgmt puts about 50 per cent of the fall on the risk-free rate increase and 25-30 per cent on the SPV tax-rate change (analyst cites 6.8 to 7.2 per cent for the risk-free rate)", period: "Q2 FY27 vs Q2 FY26", base: "trust, valuation", source: "deck p.14; concall: transcript_Nov_2026.txt p.6, p.8"}
+  - {fact: "Transmission collections 103 per cent (Q2 FY26 108 per cent); solar collections 94 per cent (89 per cent); transmission DSO 37 days (35 days Sep-25)", period: "Q2 FY27", base: "trust, by segment", source: "deck p.13; concall: transcript_Nov_2026.txt p.6"}
+kpis:
+  - {id: dpu, name_in_document: "DPU (Rs per unit)", unit: "Rs per unit", disclosed: yes, where: "deck p.6, p.13, p.14", kind: own, latest: {value: 4.12, period: "Q2 FY27", base: unit, source: "deck p.13"}}
+  - {id: reported_revenue, name_in_document: "Reported Revenue", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.13", kind: own, latest: {value: 1315, period: "Q2 FY27", base: trust, source: "deck p.13"}}
+  - {id: operational_revenue, name_in_document: "Operational Revenue", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.13", kind: own, latest: {value: 872, period: "Q2 FY27", base: trust, source: "deck p.13"}}
+  - {id: operational_ebitda_margin, name_in_document: "operational EBITDA margin", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 85.4, period: "Q2 FY27", base: trust, source: "deck p.6"}}
+  - {id: ndcf_generated, name_in_document: "NDCF Generated", unit: "Rs cr", disclosed: yes, where: "deck p.13, p.15", kind: own, latest: {value: 380, period: "Q2 FY27", base: trust, source: "deck p.13"}}
+  - {id: net_debt_to_aum, name_in_document: "Net Debt/AUM", unit: "%", disclosed: yes, where: "deck p.6, p.16", kind: own, latest: {value: 60.4, period: "30-Sep-26", base: trust, source: "deck p.16"}}
+  - {id: avg_cost_of_debt, name_in_document: "Average Cost of Debt", unit: "%", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 7.46, period: "30-Sep-26", base: trust, source: "deck p.16"}}
+  - {id: ebitda_to_interest, name_in_document: "EBITDA/Interest", unit: "x", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 1.99, period: "Q2 FY27", base: trust, source: "deck p.16"}}
+  - {id: nav_per_unit, name_in_document: "NAV per Unit (Rs)", unit: "Rs per unit", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 138.5, period: "30-Sep-26", base: trust, source: "deck p.14"}}
+  - {id: units_outstanding, name_in_document: "Outstanding Units (Cr)", unit: "crore units", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 95.26, period: "Q2 FY27", base: trust, source: "deck p.14"}}
+  - {id: transmission_availability, name_in_document: "Weighted average transmission availability (revenue basis)", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 99.37, period: "Q2 FY27", base: transmission, source: "deck p.11"}}
+  - {id: solar_cuf, name_in_document: "CUF", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 22, period: "Q2 FY27", base: solar, source: "deck p.11"}}
+  - {id: bess_rte, name_in_document: "Round Trip Efficiency (RTE)", unit: "%", disclosed: yes, where: "deck p.6, p.11", kind: own, latest: {value: 88.56, period: "Q2 FY27", base: BESS, source: "deck p.11"}}
+  - {id: collections_transmission, name_in_document: "Collections (transmission)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 103, period: "Q2 FY27", base: transmission, source: "deck p.13"}}
+guidance:
+  - {item: "DPU FY27", status: given, value: "Rs 16.48 per unit for FY27; mgmt says it is most likely to stay at least Rs 16.48", source: "deck p.6, p.14, p.18; concall: transcript_Nov_2026.txt p.12"}
+  - {item: "DPU FY28 and beyond", status: none_stated_by_company, value: "no decision until the Q4 board meeting; mgmt aims to raise DPU over time but gives no five-year guidance", source: "concall: transcript_Nov_2026.txt p.11-13"}
+  - {item: "Acquisitions FY27", status: given, value: "add about Rs 2,000 cr of assets from the EnerGrid pipeline during FY27", source: "deck p.18; concall: transcript_Nov_2026.txt p.7"}
+  - {item: "EnerGrid signed projects", status: given, value: "about Rs 12,000 cr of EnerGrid projects under agreements, to be acquired over 3-4 years, not in current NAV (mgmt)", source: "concall: transcript_Nov_2026.txt p.11; deck p.23"}
+  - {item: "Leverage ceiling and capital raising", status: given, value: "leverage cap 70 per cent (deck vision page); mgmt goes to market for capital at 64-65 per cent net debt/AUM; no capital raise planned now", source: "deck p.3; concall: transcript_Nov_2026.txt p.8"}
+  - {item: "Shongtong and Luhri commissioning", status: given, value: "Shongtong COD Q4 FY29; Luhri COD Q3 FY30", source: "deck p.6"}
+  - {item: "GPTL Sohna substation ICT replacement", status: given, value: "full operations expected by May 2027; insurance claim filed; cost in latest valuation", source: "deck p.11; concall: transcript_Nov_2026.txt p.4"}
+  - {item: "Availability target", status: given, value: "sustain 99.5 per cent or more across operating transmission", source: "deck p.18; concall: transcript_Nov_2026.txt p.11"}
+  - {item: "Return threshold on BESS", status: given, value: "12-13 per cent IRR target on BESS (mgmt); recent projects above that", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {item: "Capex plan (augmentation and greenfield)", status: not_in_this_document, value: null, source: "deck p.18 (execution of augmentation and greenfield named, no amount); concall read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [distribution_yield_dpu, nav_per_unit]
+  cross_check: [ev_ebitda_ttm, remaining_concession_life]
+  not_used: ["pe_ltm (depreciation distorts; cash is distributed)", "pb on workbook equity (trust book value is not a valuation base; NAV is)"]
+  reason: "An InvIT pays out cash flow, so distribution per unit against the 10-year G-sec and the price against NAV per unit are the measures; EV/EBITDA and concession life support."
+  follows: "infra/transmission note section 4 (InvIT branch)"
+  needs_input: ["distribution_yield_dpu: not computed by code; DPU in the deck (p.14, p.15) but unit market price not in pack; screener dividend_yield only counts the dividend part", "nav_per_unit: NAV in profile (deck p.14) but not computed by code; unit price not in pack", "ev_ebitda_ttm: status not_found (no DB net debt for trusts); gross borrowings and cash are in the deck (p.16)", "remaining_concession_life: not in valuation_inputs", "10-year G-sec reference yield: not in profile"]
+valuation_inputs:
+  - {fact: "Units outstanding 95.26 crore at Q2 FY27 (83.45 crore a year earlier), after a fundraise earlier this year (mgmt)", share_count: "95.26 cr (Q2 FY27); 83.45 cr (Q2 FY26)", source: "deck p.14; concall: transcript_Nov_2026.txt p.6"}
+  - {fact: "NAV Rs 138.5 per unit at Q2 FY27 (independent valuation); Rs 148.4 at Q2 FY26", share_count: "NAV basis: valuation report (not in pack)", source: "deck p.14, p.4"}
+  - {fact: "AUM Rs 33,667 cr at 30-Sep-26 (independent valuation); operating AUM about Rs 324,959 mn (d sum of deck p.21 and p.22 operating tables)", base: "trust, valuation", source: "deck p.4, p.21, p.22"}
+  - {fact: "Gross borrowings about Rs 215 bn (69 per cent NCDs, 31 per cent term loans and ECB); cash balance Rs 15.68 bn; FY27 refinancing Rs 8.5 bn", balance_sheet_date: "30-Sep-26", base: trust, source: "deck p.16; concall: transcript_Nov_2026.txt p.6-7"}
+  - {fact: "Net debt to AUM 60.4 per cent (equity raised at 64-65 per cent per mgmt)", balance_sheet_date: "30-Sep-26", base: trust, source: "deck p.6; concall: transcript_Nov_2026.txt p.8"}
+  - {fact: "Q2 FY27 operational revenue Rs 872 cr, operational EBITDA Rs 782 cr; reported EBITDA Rs 858 cr (Q2 FY26 Rs 725 cr)", period: "Q2 FY27", base: trust, source: "deck p.6, p.13"}
+  - {fact: "NDCF at SPV Rs 810 cr; NDCF generated at trust level Rs 380 cr; distribution Rs 392 cr (waterfall) vs about Rs 396 cr (distribution table); NDCF reserve balance about Rs 510 cr", period: "Q2 FY27", base: trust, source: "deck p.14, p.15"}
+  - {fact: "Distributions since listing Rs 125.56 per unit, Rs 8,433 cr including Q2 FY27", base: trust, source: "deck p.14"}
+  - {fact: "EV of signed EnerGrid transmission acquisitions: Shongtong up to Rs 5,300 cr; Luhri up to Rs 1,350 cr; cumulative up to about Rs 6,650 cr", source: "deck p.6; concall: transcript_Nov_2026.txt p.3"}
+  - {fact: "EnerGrid under-construction portfolio proposed acquisition EV about Rs 12,310 cr (single total in deck, Rs 1,23,100 mn)", source: "deck p.23"}
+  - {fact: "Total return since listing 203 per cent (13 per cent annualised); beta 0.09 vs NSE 500 (sponsor-supplied Bloomberg data)", source: "deck p.17"}
+  - {fact: "Market price of the unit, market capitalisation and traded yield: not in pack", source: "gap"}
+  - {fact: "Investment manager fee and sponsor fee terms: not in pack", source: "gap"}
+break_signals:
+  - {signal: "Q2 FY27 DPU has no dividend component: interest Rs 3.1878 and capital repayment Rs 0.9322 (total Rs 4.12); Q2 FY26 had dividend Rs 0.0907 and capital repayment Rs 0.7465", source: "deck p.14"}
+  - {signal: "NAV down 6.7 per cent YoY (Rs 148.4 at Q2 FY26 to Rs 138.5 at Q2 FY27); mgmt calls the fall non-cash valuation movement, not NAV growth", source: "deck p.14; concall: transcript_Nov_2026.txt p.8, p.11"}
+  - {signal: "Q2 FY27 NDCF distributed Rs 392 cr vs NDCF generated Rs 380 cr; Rs 12 cr taken from reserves, leaving about Rs 510 cr (about 1.5 quarters of distribution)", source: "deck p.15; concall: transcript_Nov_2026.txt p.6"}
+  - {signal: "Net debt to AUM 60.4 per cent; mgmt says it goes to market for capital at 64-65 per cent and has no plan to do so now; EBITDA to interest 1.99x", source: "deck p.16; concall: transcript_Nov_2026.txt p.8"}
+  - {signal: "Mgmt does not track PAT; PAT has fallen as acquisition interest comes before the acquired EBITDA (mgmt)", source: "concall: transcript_Nov_2026.txt p.12-13"}
+  - {signal: "Transmission collections fell to 103 per cent from 108 per cent YoY; transmission DSO 37 days vs 35 days", source: "deck p.13"}
+  - {signal: "Reported revenue includes Rs 443 cr of service concession accounting contribution (34 per cent of Q2 FY27 reported revenue); the deck does not explain the line", source: "deck p.13"}
+  - {signal: "GPTL Sohna substation fire (8-Aug-26) impaired ICTs; GPTL availability 95.32 per cent; full operations by May 2027", source: "deck p.11, p.21; concall: transcript_Nov_2026.txt p.4-5"}
+  - {signal: "Competition on BESS bids: mgmt has stopped bidding on aggressive utility-scale BESS; more competition in the sector (mgmt)", source: "concall: transcript_Nov_2026.txt p.9, p.14"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for INDIGRID (`cycles/2026Q4/data/kpi/kpi_values.csv`, 41 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 1315 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 814 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 62 | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 70 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 431 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 306 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 146 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 79 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 0.79 | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM |  | Rs |  | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c |  | code | not_found | ticker not in DB freeze |
+| code_net_income_ltm |  | LTM |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | not_found | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 1.1133 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| dpu | yes | Q2 FY27 | 4.12 | Rs per unit | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
+| reported_revenue |  | Q2 FY27 | 1,315 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
+| operational_revenue |  | Q2 FY27 | 872 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok |  |
+| operational_ebitda_margin |  | Q2 FY27 | 85.4% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok |  |
+| ndcf_generated |  | Q2 FY27 | 380 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
+| net_debt_to_aum |  | 30-Sep-26 | 60.4% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok |  |
+| avg_cost_of_debt |  | 30-Sep-26 | 7.46% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11 | extract | ok |  |
+| ebitda_to_interest |  | Q2 FY27 | 1.99 | x | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11 | extract | ok |  |
+| nav_per_unit |  | 30-Sep-26 | 138.5 | Rs per unit | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11 | extract | ok |  |
+| units_outstanding |  | Q2 FY27 | 95.26 | crore units | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11 | extract | ok |  |
+| transmission_availability |  | Q2 FY27 | 99.37% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | p.6 prints 99.4% (rounded) |
+| solar_cuf |  | Q2 FY27 | 22% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | Q2 FY27 column on p.11; p.6 prints 20.9%, which is the Q2 FY26 column on p.11 |
+| bess_rte |  | Q2 FY27 | 88.56% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | p.6 prints 88.6% (rounded) |
+| collections_transmission |  | Q2 FY27 | 103% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
+| capex_capitalisation | yes | Q2 FY27 |  |  |  |  | 2026-11 | extract | not_disclosed | searched deck and concall |
+| project_wins_tbcb | yes | Q2 FY27 | 1,24,644 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-11 | extract | ok | active bids worth (pipeline), not projects won in the quarter |
+| availability | yes | Q2 FY27 | 99.37% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | same figure as K11 (transmission revenue-basis availability) |
+| leverage | yes | Q2 FY27 | 60.4% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok | Net Debt/AUM as printed; no net debt/EBITDA printed |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_dpu_fy27 | Rs 16.48 per unit (annual DPU guidance) | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11 | ok |  |
+| guidance_dpu_fy28_and_beyond | Will it remain INR16.48? Yes, most likely it will remain at least INR16.48. | next year | screener/Q2FY27/transcript_Nov_2026.txt: p.12 | 2026-11 | ok | profile said none stated; FY28 implied by next year; any increase decided at Q4 board |
+| guidance_acquisitions_fy27 | Add assets worth INR 2,000 crore from EnerGrid's identified pipeline during the fiscal | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11 | ok |  |
+| guidance_energrid_signed_projects | INR12,000 crores of projects EnerGrid is executing, for which we have signed agreements | next three, four years | screener/Q2FY27/transcript_Nov_2026.txt: p.11 | 2026-11 | ok |  |
+| guidance_leverage_ceiling_and_capital_raising | Cap on leverage at 70% | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.3 | 2026-11 | ok | concall p.8: capital raised typically at 64%-65% leverage; no plan to raise now |
+| guidance_shongtong_and_luhri_commissioning | Shongtong COD expected in Q4 FY29; Luhri COD expected in Q3 FY30 | Q4 FY29; Q3 FY30 | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | ok |  |
+| guidance_gptl_sohna_substation_ict_replacement | ICT being replaced; full operations expected by May, 2027 | May, 2027 | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | ok |  |
+| guidance_availability_target | Sustain 99.5%+ availability across the operational portfolio | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11 | ok |  |
+| guidance_return_threshold_on_bess | We would like to still make 12%-13% IRR on battery project. | not stated | screener/Q2FY27/transcript_Nov_2026.txt: p.10 | 2026-11 | ok |  |
+| guidance_capex_plan_augmentation_and_greenfield | Execution of augmentation work in existing assets as well as all the greenfield under-construction projects | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11 | ok | no amount printed |
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['distribution_yield_dpu', 'nav_per_unit']; cross-check: ['ev_ebitda_ttm', 'remaining_concession_life']; not used: ['pe_ltm (depreciation distorts; cash is distributed)', 'pb on workbook equity (trust book value is not a valuation base; NAV is)']
+- reason: An InvIT pays out cash flow, so distribution per unit against the 10-year G-sec and the price against NAV per unit are the measures; EV/EBITDA and concession life support.; follows: infra/transmission note section 4 (InvIT branch); needs input: ['distribution_yield_dpu: not computed by code; DPU in the deck (p.14, p.15) but unit market price not in pack; screener dividend_yield only counts the dividend part', 'nav_per_unit: NAV in profile (deck p.14) but not computed by code; unit price not in pack', 'ev_ebitda_ttm: status not_found (no DB net debt for trusts); gross borrowings and cash are in the deck (p.16)', 'remaining_concession_life: not in valuation_inputs', '10-year G-sec reference yield: not in profile']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 18663.0 | Rs cr | ok | screener | stocks/INDIGRID/screener/page.html top ratios Market Cap | 2026-12-09 |  |
+| net_debt_cr |  | Rs cr | not_found |  | stock_master.csv net_debt_flag |  | no rebal_data_bank row |
+| ebitda_ttm_cr | 3336.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/INDIGRID/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr |  | Rs cr | not_found |  | derived |  | no net debt (no rebal_data_bank row) |
+| ev_ebitda_ttm |  | x | not_found |  | derived |  | no net debt (no rebal_data_bank row) |
+| pe_ltm | 31.2 | x | ok | screener | stocks/INDIGRID/screener/page.html top ratios Stock P/E | 2026-12-09 | screener basis, not the workbook |
+| pe_on_5y_avg_eps |  | x | not_found |  | stock_master.csv eps_fy22_26 |  | no rebal_data_bank row |
+| ltm_vs_5y_avg_eps |  | x | not_found |  | stock_master.csv eps_fy22_26 |  | no rebal_data_bank row |
+| pb | 2.78 | x | ok | screener | stocks/INDIGRID/screener/page.html top ratios Current Price / Book Val | 2026-12-09 | screener basis, not the workbook |
+| dividend_yield | 6.85 | % | ok | screener | stocks/INDIGRID/screener/page.html top ratios Dividend Yield | 2026-12-09 | screener counts only the dividend part of REIT/InvIT distributions; may understate: check distribution per unit in the d |
+| pe_median |  | x | not_found |  | stock_master.csv pe_median |  | no GICS industry group in the workbook |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
 
 ## 1. Model workbook (input of record)
 
@@ -104,13 +277,14 @@ Not in S3. PPT text from screener.in: `stocks/INDIGRID/screener/Q2FY27/ppt_Nov_2
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Capex and capitalisation** (infra / transmission): capex spent and assets capitalised vs the FY guide. Source: PPT
-- **Project wins (TBCB)** (infra / transmission): projects won in the quarter (cost, count); bid pipeline. Source: PPT, concall, news
-- **System availability** (infra / transmission): availability % vs the incentive threshold. Source: PPT
-- **DPU (InvIT)** (infra / transmission): distribution per unit vs guidance. Source: trust IR
-- **Leverage** (infra / transmission): net debt / EBITDA (LTV for InvIT). Source: PPT, trust IR
+- **Capex and capitalisation** (`capex_capitalisation`, shared; infra / transmission): capex spent and assets capitalised vs the FY guide. row in B:   (Q2 FY27, not_disclosed)
+- **Project wins (TBCB)** (`project_wins_tbcb`, shared; infra / transmission): projects won in the quarter (cost, count); bid pipeline. row in B: 1,24,644 Rs cr (Q2 FY27, ok)
+- **System availability** (`availability`, shared; infra / transmission): availability % vs the incentive threshold. row in B: 99.37% % (Q2 FY27, ok)
+- **DPU (InvIT)** (`dpu`, shared; infra / transmission): distribution per unit vs guidance. row in B: 4.12 Rs per unit (Q2 FY27, ok)
+- **Leverage** (`leverage`, shared; infra / transmission): net debt / EBITDA (LTV for InvIT). row in B: 60.4% % (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

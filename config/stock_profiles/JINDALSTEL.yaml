@@ -1,5 +1,7 @@
 ticker: JINDALSTEL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/JINDALSTEL/ppt/Q2FY27/PPT_JINDALSTEL_Q2FY27_7f50db146f2964adc3f9e6f1.json", kind: deck, period: "Q2 FY27 (quarter to 30.09.2026); H1 FY27; Q1 FY27 and Q2 FY26 comparatives", doc_date: 2026-10-23}
@@ -16,10 +18,10 @@ segments:
   - {name: "Captive coal mining and coal imports", what_it_does: "Gare Palma IV/6, Utkal C, Utkal B1 and B2 (Utkal B1 5.5 MTPA commissioned), Mozambique 5 MTPA, South Africa 1.2 MTPA; captive coal covers about 50 to 55% of coal need now; Saradhapur block (awarded Mar 2025) not in capacity", share: "not_in_document; captive share of coal need about 50 to 55%", base: "n/a", source: "deck p.5 and notes *, @; concall: Plan_JINDALSTEL bullets 11, 16, 25"}
   - {name: "Iron making (blast furnace and DRI)", what_it_does: "Blast furnace 7.30 MTPA now, 11.90 post-expansion; DRI 3.12 MTPA now, 5.12 post-expansion (2 MTPA DRI plant expected June 2027, may slip)", share: "not_in_document", base: "n/a", source: "deck p.5; concall: Plan_JINDALSTEL bullet 24"}
   - {name: "Liquid steel (steel melting shop)", what_it_does: "SMS 9.60 MTPA now, 15.60 post-expansion; new Angul blast furnace ramping from about 10,000 t/day toward 12,000 t/day by December", share: "not_in_document", base: "n/a", source: "deck p.5; concall: Plan_JINDALSTEL bullet 4"}
-  - {name: "Flat steel (plate, hot strip, cold roll)", what_it_does: "Plate mill 2.5 MTPA now, 3.0 post-expansion; hot strip mill expansion (see flags, printed as 56.0); cold roll mill 1.2 MTPA (planned); RUBM 1.0 MTPA; plates sold to defence, shipbuilding, merchant vessels and windmills", share: "61% of Q2 FY27 sales volume (flats); target about 65% (concall Plan bullet 7 says 60/40 today)", base: "sales volume, Q2 FY27", source: "deck p.11 (share of flats chart); deck p.5; concall: Pos_JINDALSTEL bullet 5; concall: Plan_JINDALSTEL bullet 7"}
+  - {name: "Flat steel (plate, hot strip, cold roll)", what_it_does: "Plate mill 2.5 MTPA now, 3.0 post-expansion; hot strip mill expansion; cold roll mill 1.2 MTPA (planned); RUBM 1.0 MTPA; plates sold to defence, shipbuilding, merchant vessels and windmills", share: "61% of Q2 FY27 sales volume (flats); target about 65% (concall Plan bullet 7 says 60/40 today)", base: "sales volume, Q2 FY27", source: "deck p.11 (share of flats chart); deck p.5; concall: Pos_JINDALSTEL bullet 5; concall: Plan_JINDALSTEL bullet 7"}
   - {name: "Long steel (TMT, bars, wire rod)", what_it_does: "Bar and rod mill 2.40 MTPA; wire rod 0.6 MTPA; special profiling 0.75 MTPA; TMT sold 65% retail and 35% project in Q2 FY27 (volume figure flagged); deck p.13 lists highlighted infrastructure projects (Adani Connex data centre, Versova Bandra Sea Link, Amaravati Secretariat, Project Varsha, Gorakhpur nuclear plant, high-speed rail) without stating the supply role", share: "39% of Q2 FY27 sales volume (d) = 100 - 61", base: "sales volume, Q2 FY27", source: "deck p.5, p.11, p.12, p.13"}
   - {name: "Coal gasification and syngas", what_it_does: "Switched from propane to coal gas (syngas) for heating; three more gasifiers of 35,000 Nm3/h each (105,000 Nm3/h total), commissioning expected June; company calls it the world's first and largest coal gasification plant for steel-making (company claim)", share: "not_in_document", base: "n/a", source: "deck p.4; concall: Pos_JINDALSTEL bullet 4; concall: Plan_JINDALSTEL bullets 18, 26"}
-  - {name: "Iron ore slurry pipeline (Barbil to Angul)", what_it_does: "192 km pipeline commissioned; 18 MTPA capacity per deck; management says it cuts freight by about INR 700/t and removes about 2,000 trucks a day (capacity basis differs, see flags)", share: "not_in_document", base: "n/a", source: "deck p.6, p.16; concall: Plan_JINDALSTEL bullet 10, bullet 17"}
+  - {name: "Iron ore slurry pipeline (Barbil to Angul)", what_it_does: "192 km pipeline commissioned; 18 MTPA capacity per deck; management says it cuts freight by about INR 700/t and removes about 2,000 trucks a day", share: "not_in_document", base: "n/a", source: "deck p.6, p.16; concall: Plan_JINDALSTEL bullet 10, bullet 17"}
   - {name: "Pellet plant (new)", what_it_does: "New pellet plant: installation by March, trials late March or April, commercial production June next year", share: "not_in_document", base: "n/a", source: "concall: Pos_JINDALSTEL bullet 8; concall: Plan_JINDALSTEL bullet 21"}
   - {name: "Subsidiaries including JSOL", what_it_does: "Consolidated minus standalone: H1 FY27 adjusted EBITDA Rs 5,171 cr vs Rs 4,092 cr standalone (d) = Rs 1,079 cr; PBT Rs 2,288 cr vs Rs 2,644 cr (d) = Rs (356) cr. JSOL projects are lifting consolidated turnover and EBITDA; JSOL business is not described in the pack", share: "not_in_document", base: "H1 FY27", source: "deck p.20, p.22; concall: Plan_JINDALSTEL bullet 22"}
   - {name: "Exports", what_it_does: "Export shipments of HRC and plates; about 100,000 t a month in Q2 per management; not a separate business line", share: "8% of Q2 FY27 sales volume (0.19 of 2.38 MT (d))", base: "sales volume, Q2 FY27", source: "deck p.11; concall: Pos_JINDALSTEL bullet 6"}
@@ -50,7 +52,7 @@ kpis:
   - {id: cash_balance, name_in_document: "Cash balance (also called liquidity)", unit: "INR cr", disclosed: yes, where: "deck p.4, p.25; concall Pos bullet 7", kind: own, latest: {value: 7237, period: "30.09.2026", base: consolidated, source: "deck p.25"}}
 guidance:
   - {item: "FY27 production", status: given, value: "about 11 MT; about 6 MT in H2; H1 4.79 MT", source: "concall: Plan_JINDALSTEL bullets 1, 8"}
-  - {item: "FY27 sales volume", status: given, value: "lower end of guidance achievable; management also says it expects mid-range (see flags); the guidance number is not in the pack", source: "concall: Plan_JINDALSTEL bullets 8, 23"}
+  - {item: "FY27 sales volume", status: given, value: "lower end of guidance achievable; management also says it expects mid-range; the guidance number is not in the pack", source: "concall: Plan_JINDALSTEL bullets 8, 23"}
   - {item: "Annual sales run-rate", status: given, value: "INR 1 lakh cr as soon as possible; implied run-rate from Q2 about INR 80,000 cr (basis not stated)", source: "concall: Plan_JINDALSTEL bullet 2; concall: Overall_JINDALSTEL"}
   - {item: "Q3 and Q4 production and realisations", status: given, value: "record production in Q3 (Dec-26 quarter end), Q4 above Q3; realisations up sequentially as monsoon effect fades; no figure", source: "concall: Plan_JINDALSTEL bullets 3, 19"}
   - {item: "Angul blast furnace ramp", status: given, value: "about 10,000 t/d now; 10,500 t/d in 7 days; 11,000 t/d in November; 12,000 t/d in December", source: "concall: Plan_JINDALSTEL bullet 4"}
@@ -63,7 +65,15 @@ guidance:
   - {item: "Dividend", status: given, value: "declared 200% dividend for FY26 (deck); no FY27 dividend policy in the pack", source: "deck p.25"}
   - {item: "Full-year EBITDA or PAT guidance", status: not_in_this_document, value: null, source: "deck (whole) and all concall files read"}
   - {item: "No new capital commitment until utilisation reaches 100%", status: given, value: "earn-and-invest approach; further expansion to be reviewed only at 100% utilisation", source: "concall: Plan_JINDALSTEL bullet 28"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pe_ltm alone (trailing earnings are below the 5-year average, so it reads high without saying the stock is dear)"]
+  reason: "Integrated steelmaker mid-way through a large growth capex plan; EV/EBITDA on mid-cycle earnings, with P/E on 5-year average EPS to correct for trough-level trailing earnings."
+  follows: "metal/integrated_steel note section 4 (mid-cycle or forward EBITDA basis is the note's choice; code computes TTM only)"
+  needs_input: ["ev_per_tonne: total installed capacity not in valuation_inputs (only the Angul BF expansion is named), metric not computed by code", "mid-cycle or forward EBITDA: code computes TTM only", "capex: pellet plant, DRI, gasifier and BF expansion amounts not given in the pack, so EV does not yet reflect committed spend", "net debt: deck figure (30-Sep-26); gross borrowings not stated, implied only"]
 valuation_inputs:
   - {fact: "Consolidated H1 FY27: gross revenue Rs 37,282 cr; net revenue Rs 32,205 cr; adjusted EBITDA Rs 5,171 cr; D&A Rs 1,873 cr; finance cost Rs 1,114 cr; PBT Rs 2,288 cr; PAT Rs 1,614 cr", base: consolidated, source: "deck p.20"}
   - {fact: "Standalone H1 FY27: net revenue Rs 30,581 cr; adjusted EBITDA Rs 4,092 cr; finance cost Rs 288 cr; PBT Rs 2,644 cr; PAT Rs 1,947 cr", base: standalone, source: "deck p.22"}
@@ -83,11 +93,4 @@ break_signals:
   - {signal: "Roida mine offline until forest right-of-way approval (couple of months per Neg; December end or January per Plan)", source: "concall: Neg_JINDALSTEL bullet 2; concall: Plan_JINDALSTEL bullet 13"}
   - {signal: "ROCE about 8% vs 18 to 20% project target; cumulative capex Rs 43,637 cr", source: "deck p.24, p.25"}
 web_facts: []
-flags:
-  - {type: garbled_figures, detail: "Deck p.5 capacity figures look decimal-shifted: Roida-I 53 MTPA, Gare Palma IV/6 54, Utkal C 53.37, Utkal B1 and B2 58, hot strip mill 56.0, cold roll mill 51.2. Footnote @ gives Utkal B1 as 5.5 MTPA. (d) Iron ore top 13.61 = base 10.61 + 3.0, so Roida-I is about 3.0 MTPA; (d) finished top 13.75 = base 7.25 + plate 0.5 (3.0 - 2.5) + hot strip 6.0, so HSM is 6.0. Printed values are not used."}
-  - {type: total_mismatch, detail: "TMT sales 6,010 thousand t in Q2 FY27 (deck p.12) vs total company sales 2.38 MT in Q2 FY27 (deck p.11, p.19). TMT cannot exceed total; Q2 FY26 5,003 kt vs 1.87 MT. Unit or definition error; TMT volume not used."}
-  - {type: not_reconciled, detail: "HRC premium to TMT: deck p.10 table Q2 FY27 Dom Mum HRC 59,669 less TMT 53,594 = 6,075 INR/t (d), vs chart on deck p.10 showing 1,700 at Sep-26. Different basis or period; not reconciled."}
-  - {type: capacity_basis, detail: "Slurry pipeline capacity: 18 MTPA (deck p.16) vs 20,000 t/d basis for the Rs 700/t freight benefit (concall Plan bullet 10). 20,000 t/d x 365 = about 7.3 MTPA (d). Basis not reconciled."}
-  - {type: bridge_not_reconciled, detail: "PBT bridge Q2 FY27: adjusted EBITDA 2,504 less D&A 947 less finance 566 = 991 (d) vs PBT 1,084 (deck p.20). Adding back the Rs 68 cr FX gain removes the adjustment: 2,572 - 947 - 566 = 1,059 (d), still Rs 25 cr short. Q1: 2,667 - 926 - 548 = 1,193 (d) vs 1,205; after the FX loss adjustment residual Rs 18 cr. Not reconciled in the pack."}
-  - {type: basis_unclear, detail: "Sales run-rate target INR 1 lakh cr (concall Overall, Pos bullet 1, Plan bullet 2) vs implied run-rate about INR 80,000 cr (Plan bullet 2). (d) Q2 gross 19,448 x 4 = 77,792; net 16,704 x 4 = 66,816. The target's revenue basis (gross or net) is not stated."}
-  - {type: internal_contradiction, detail: "Plan bullet 8 says the H2 saleable run-rate reaches the lower end of annual guidance; Plan bullet 23 says management expects sales to land in the mid-range of guidance. Both in the same concall summary; the guidance range itself is not in the pack."}
+flags: []

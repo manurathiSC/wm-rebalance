@@ -1,5 +1,7 @@
 ticker: TECHNOE
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/TECHNOE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter ended 30-Sep-26)", doc_date: unknown}
@@ -48,7 +50,19 @@ guidance:
   - {item: "Data-centre portfolio", status: given, value: "250 MW planned by FY32", source: "deck p.16"}
   - {item: "Revenue, order inflow, margin (group)", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
   - {item: "Capex plan and funding for DC and TBCB", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [order_book_cover, pe_on_5y_avg_eps]
+  cross_check: [ev_ebitda_ttm]
+  not_used: ["pb (asset-light contractor; default)", "pe_ltm alone (cash and investments earn treasury income, and the data-centre build-out is not yet earning)"]
+  reason: "Techno is a transmission EPC order-book contractor with a large treasury and a separate data-centre platform, so the EPC core is valued on order cover and P/E and the platform and TBCB assets as parts."
+  follows: "differs from infra/epc note: sum of the parts is required (note names Techno), and DC is valued apart per ai_dc/construction_mep note"
+  sotp_parts:
+    - {part: "Transmission EPC and smart metering (core)", method: "order_book_cover with P/E and EV/EBITDA", input: "EPC order book Rs 66,023 Mn, about 65% of order book (deck)"}
+    - {part: "Data centres (Techno Digital, Engine II)", method: "EV per MW or DCF of contracted rent (dc_platforms method)", input: "cumulative capex Rs 658 Cr, 250 MW plan by FY32 (deck p.16, p.18); contracted MW and rent not_in_profile"}
+    - {part: "TBCB transmission assets (Engine I)", method: "monetisation value or book value of equity", input: "TBCB order book Rs 4,235 Mn (deck); sale proceeds not stated (deck p.12, p.13)"}
+  needs_input: ["order_book_cover: metric not computed by code", "sotp_parts: DC contracted MW and rent, TBCB equity invested and monetisation proceeds", "borrowings figure and share count: not in deck"]
 valuation_inputs:
   - {fact: "Balance sheet 30-Sep-26 (consolidated): cash and equivalents Rs 2,657 Mn; current investments Rs 20,580 Mn; non-current financial liabilities Rs 9 Mn; current borrowings not shown in deck", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.8"}
   - {fact: "Debt-free balance sheet claimed; no borrowings figure given in deck", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.12"}
@@ -66,8 +80,4 @@ break_signals:
   - {signal: "Build-out is back-loaded per CEA data quoted by company; company's own execution slide cites September share of H1 output", source: "deck p.22"}
   - {signal: "Data centres: capex Rs 658 Cr cumulative with no DC revenue disclosed in this document", source: "deck p.18; concall not read"}
 web_facts: []
-flags:
-  - {type: column_ambiguous, detail: "Standalone P&L p.9: 'PAT - Discontinued Operations' shows 252 in one column only; the extracted layout does not show whether it is Q2/H1 FY27 or FY26 column. Not used as a fact."}
-  - {type: basis_mismatch, detail: "Andhra Pradesh DC: 2 MW (facility load) on p.5 and p.6 vs 1.35 MW on p.17 (IT-load basis per p.17 footnote). Both figures kept; basis to confirm."}
-  - {type: basis_unstated, detail: "Key customers table p.10 labelled 'Vertical Share'; the basis (order book, revenue or receivables) is not stated."}
-  - {type: missing_document, detail: "Concall for Q2FY27 not in pack (no S3 summary, no transcript); guidance, revenue split and capex plans are unverified."}
+flags: []

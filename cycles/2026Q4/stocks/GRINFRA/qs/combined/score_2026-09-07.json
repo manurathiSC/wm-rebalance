@@ -1,0 +1,121 @@
+{
+  "part": "combined",
+  "ticker": "GRINFRA",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / EPC / infrastructure (roads, transmission, oil & gas)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 7,
+  "brs": 7,
+  "nps": 8,
+  "nns": 5,
+  "qs_weighted": 6.7,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Delivered strong execution: standalone revenue up 32.71% YoY to ~INR2,423 crore; consolidated revenue up 40% to INR2,784 crore in Q1 FY27",
+      "Order book at ~INR25,300 crore as of 1 July 2026 with ~INR32,000 crore of bids yet to be opened, indicating solid near-term conversion potential",
+      "FY27 standalone revenue growth guidance of 15%–20% reiterated; FY28 revenue targeted at INR11,000–12,000 crore (~20% growth) with 10%–11% margin range",
+      "Operational milestones achieved: PCOD received for Amritsar–Bathinda and Yamuna Bridge projects; appointed dates for three HAM projects worth ~INR7,250 crore expected by Oct–Dec",
+      "New/existing projects moving into execution: BharatNet O&M started with ~INR300 crore capex-side revenue expected in FY27; BESS and a railway project have commenced",
+      "Balance sheet strength (standalone D/E 0.03x; consolidated D/E 0.55x) supports ability to pursue EPC/HAM/BOT opportunities and larger, capital-intensive bids",
+      "Management confident on annual inflow target of INR20,000–25,000 crore; targeting ~INR14,000 crore roads inflow and planning InvIT asset transfers (3–4 assets) to recycle capital"
+    ],
+    "rss": [
+      "Margin compression acknowledged: standalone EBITDA margin fell to 11.01% (vs 12.17% YoY) and group EBITDA margin to 16.8% (vs 20%) due to higher construction/material and energy costs; diesel/electricity not fully covered by escalation",
+      "Working capital strain: WC days increased to 148 (from 128); standalone trade receivables at INR2,655 crore (incl. INR1,784 crore HAM debtors); unbilled revenue INR938 crore standalone (INR498 crore consolidated); inventories up to INR863 crore",
+      "Execution and cash realization delays: BharatNet capex deferred pending right-of-way; oil & gas project payments tied to completion with realization expected by May 2027, keeping receivables elevated",
+      "Input-cost exposure in T&D: aluminum/copper price volatility not covered by escalation in current quarter; normalization expected only over 3–6 months to 1–2 years",
+      "Roads award conversion weak despite pipeline, creating uncertainty on near-term inflows from the core segment",
+      "Mitigations exist but are partial/unproven: bitumen costs compensated by government circular; tower manufacturing capacity set up to de-bottleneck supply; strong balance sheet provides cushion, yet management guides only to 10%–11% margins and acknowledges lingering cost pressures"
+    ],
+    "bos": [
+      "Both Axis Direct and Motilal Oswal reiterate BUY with double‑digit upside (Axis TP Rs 1,020, +17%; MO TP Rs 1,100, +26%) anchored to execution and monetisation catalysts",
+      "Specific, dated catalysts: FY27 order inflow guidance of Rs 200–250b (MO) / Rs 20,000–22,000 Cr with ~Rs 14,000 Cr from roads (Axis) and transfer of 4 HAM assets targeted during FY27 (Axis)",
+      "Large order book ~Rs 253b (MO) / Rs 25,319 Cr as of 30-Jun-26 (Axis) provides visible backlog conversion runway",
+      "Cross‑broker corroboration on diversification into oil & gas, railways, power transmission, tunneling as a driver of margin mix improvement and outer‑year earnings",
+      "Valuation frameworks (SoTP at MO; 7x FY28E EPS plus asset value at Axis) explicitly tied to asset monetization and backlog conversion — identifiable triggers rather than generic growth"
+    ],
+    "brs": [
+      "Working capital strain highlighted as material: WC days rose to 148 vs 109 (MO), with Axis flagging lengthening cash conversion and need for improved collections",
+      "Large equity commitments to HAM/BOT (~INR33.5b balance; ~INR10b required in FY27) and consolidated net debt of INR54.1b (as of Jun’26) could pressure cash if monetisation/tender conversion lags (MO)",
+      "Execution/tender-conversion risk: failure to achieve FY27 order inflow guidance or delays in obtaining appointed dates would undermine revenue/margin trajectory (both brokers)",
+      "Margin sensitivity to input costs: ~40% of raw materials linked to crude; sharp commodity/diesel/energy price increases could compress EBITDA margins (MO/Axis)",
+      "Competitive intensity in bidding remains high, which may cap margin improvements despite execution (MO)"
+    ],
+    "nps": [
+      "Aug 7 coverage: Q1 results show PAT up ~46% YoY and revenue up ~40% YoY, driven by >3x growth in EPC revenue — a clear, company-specific operating positive",
+      "Market reaction noted the same day: share price rose ~2.9–3% to ~₹915, indicating positive reception to the results",
+      "Analysts referenced in the news maintained a 'buy' rating with a median target of ~₹1,207, reinforcing the positive outlook communicated in the press",
+      "Aug 7 and Aug 13 items report a new Letter of Award/order of ~₹916 million, adding to the order book; near-identical articles are treated as one underlying win",
+      "All cited items exceed the +0.2 margin filter and specifically name G R Infraprojects and concrete figures/events"
+    ],
+    "nns": [
+      "Aug 26–27 items: receipt of a tax show-cause notice from the Office of the Joint Commissioner of State Tax (Ratlam Division, Indore) proposing a demand of ~₹321.6 crore (₹3.22 billion)",
+      "The proposed amount is potentially material, signaling a regulatory challenge and possible financial liability, and is company-specific",
+      "Multiple articles describe the same notice; these are deduplicated as one underlying situation per the rubric",
+      "This is a show-cause/proposed demand, not a finalized penalty or raid, and not an action by CBI/IT/SEBI/ED; therefore no automatic NNS cap applies",
+      "Severity assessed as a real but non-final regulatory issue, anchoring NNS in the mid band rather than severe"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 28,
+      "broker": 28,
+      "news": 0
+    },
+    "max_age_days": 28,
+    "concall_minus_broker_days": 0
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GRINFRA/concall/Q1FY27/score_6a7a99984f55f139790dc536.json",
+      "anchor_date": "2026-08-10T18:49:23.000Z",
+      "age_days": 28,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7a99984f55f139790dc536",
+        "run_name": "GRINFRA_Q1FY27_6a7a99984f55f139790dc536"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GRINFRA/broker/Q1FY27/score_3a06ad62f290d6c9ca5f0307_n2.json",
+      "anchor_date": "2026-08-10",
+      "age_days": 28,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "3a06ad62f290d6c9ca5f0307",
+          "852698b87ce8cf2c77bdd1a8"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GRINFRA/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

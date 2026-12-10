@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "RELIANCE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Diversified — energy (O2C), telecom (Jio), retail/new energy",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 10,
+  "nns": 6,
+  "qs_weighted": 7.7,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record consolidated EBITDA of Rs.62,409 crores (+24% YoY) and PAT close to Rs.30,000 crores (+34% YoY) — both all-time highs, with management saying the downstream is on track for a very strong year",
+      "O2C EBITDA at Rs.25,203 crores (+68% YoY) aided by tight gasoline/diesel/jet markets and delivered execution (record crude runs, higher-netback exports, flexible crude sourcing across regions)",
+      "Jio scaled to 542 million subscribers (300 million 5G users), with capex now tapering post 5G/UBR rollout — management guides to improving cash generation over coming quarters",
+      "New energy buildout advancing: solar module capacity already >6 GW and targeted to reach 20 GW early next year; solar cells to 20 GW in H1 next year; BESS pack-and-container commissioning in the next half year — tangible capacity additions underway",
+      "Jio’s listing completed, debuting at a 26.7% premium with ~US$137 billion day-one valuation, alongside reiterated ambition to double EBITDA in two years (timeline may slip), reinforcing multi-engine growth visibility"
+    ],
+    "rss": [
+      "Retail/digital commerce profitability under pressure from heavy discounting, customer acquisition spend, and dark-store expansion; management acknowledges lower retail PAT and ongoing margin dilution near term",
+      "Operating margin headwinds cited: EBITDA from operations down 11% YoY, margin compression of 140 bps, and PAT down 24% due to higher depreciation/finance costs from a larger asset base",
+      "Macro headwinds flagged for consumer: high inflation, currency depreciation, and a monsoon deficit reducing purchasing power and raising landed costs, pressuring discretionary demand",
+      "O2C faces cost/volatility risks — higher crude premiums, freight, insurance, and potential domestic under-recoveries — plus persistent geopolitical disruptions to supply chains and feedstocks",
+      "Mitigations articulated and partly proven: crude-grade/sourcing flexibility and a 20–25 vessel time-charter fleet enabling record crude runs despite Strait of Hormuz disruptions; selective store rationalization (closure of ~500 unviable stores) and strict unit-economics criteria for dark-store expansion with an expectation of accretion from next year"
+    ],
+    "bos": [
+      "Buy rating reiterated with SOTP TP Rs1,550 vs CMP Rs1,164 (+33.2% upside); blended target multiple set at 11.5x",
+      "FY27/28/29E EPS raised by 15%/8%/3% on a 2QFY27 beat led by O2C margin capture and stronger Jio performance, tying upside to identifiable drivers",
+      "Named catalysts include sustained refining margin capture and petchem delta strength supporting O2C earnings",
+      "Jio monetization via ARPU/subscriber growth and digital-services revenue is highlighted as a structural driver; Jio ARPU Rs218.8, subs 542.4mn, EBITDA margin 51.6%",
+      "Finance-cost reduction and FCF uplift from using ~Rs275bn IPO proceeds to repay ECBs is a tangible trigger already in motion",
+      "New Energy ramp has dated milestones (module 20GW by early CY27; cell 20GW and 40GWh BESS by 1HCY27) with expected start of RE generation, providing medium-term catalysts"
+    ],
+    "brs": [
+      "Worst risk flagged: earnings dependence on cyclical O2C spreads/petchem deltas — broker states a reversal would rapidly erase recent estimate upgrades and undermine the thesis",
+      "Execution/monetization risk at Jio — any slowdown in ARPU/subscriber growth would compress margins and cash generation embedded in forecasts",
+      "Retail headwinds (RM inflation, festive shift, digital commerce investments) caused EBITDA decline; analysts cut blended multiple from 13x to 11.5x acknowledging volatility",
+      "Model sensitivity to commodity/currency and policy risks and to working-capital assumptions explicitly flagged in risk factors and forecasts",
+      "Upstream variability (lower KG-D6 volumes/levies) cited as a swing factor adding earnings volatility",
+      "No governance, fraud, or enforcement actions flagged; rating remains Buy, indicating brokers see risks as real but manageable"
+    ],
+    "nps": [
+      "Jio Platforms IPO completed at Rs 30,213 crore (US$3.2bn), the largest in India, oversubscribed 22.19x with a 21–27% listing premium, valuing Jio at ~US$106–137bn; RIL retains ~64–66% stake and proceeds are used to prepay Reliance Jio Infocomm debt",
+      "Multiple news items explicitly link the Jio listing to value-unlocking for RIL (e.g., estimates of Rs ~350–500 per RIL share, potential re-rating of SOTP and reduced holdco discount)",
+      "Record Q2 FY27 results: consolidated PAT Rs 29,550 crore (+33.8% YoY) and EBITDA Rs 62,409 crore (+23.9% YoY), with O2C EBITDA up ~67.9% — reinforcing operational strength alongside the capital-markets milestone",
+      "Incremental positives: partnership with WhatsApp to sell international travel eSIM data plans via WhatsApp (expands Jio distribution reach) and reaffirmed credit strength (ICRA AAA for bank lines; S&P A- on USD notes, stable outlook)"
+    ],
+    "nns": [
+      "Reliance Retail weakness in the reported quarter: PAT down ~24.3% YoY and EBITDA down ~8.6–11.1% YoY with ~120 bps margin compression (bounded to the Retail segment but a real company-specific negative)",
+      "GST-related penalty of Rs 14 million from the Deputy Commissioner of State Tax, Jamnagar, over alleged incorrect input tax credit claims; company to appeal and states no operational impact (minor but formal adverse order)",
+      "Multiple petrochemical price cuts (e.g., PTA, PE/PP, MX/Toluene reductions through Nov–Dec) indicate softer spreads and potential near-term margin pressure in parts of O2C/petchem",
+      "No CBI/IT/SEBI/ED enforcement action, fraud allegations, or default/bankruptcy reported in the window — therefore no severe-news auto-cap trigger applies"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 30,
+      "broker": 29,
+      "news": 0
+    },
+    "max_age_days": 30,
+    "concall_minus_broker_days": -1
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RELIANCE/concall/Q2FY27/score_6aea237abf0d3c9c423af3f5.json",
+      "anchor_date": "2026-11-01T00:00:00.000Z",
+      "age_days": 30,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aea237abf0d3c9c423af3f5",
+        "run_name": "RELIANCE_Q2FY27_6aea237abf0d3c9c423af3f5"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RELIANCE/broker/Q2FY27/score_27fe98e6736c31724d58cfb3_n1.json",
+      "anchor_date": "2026-11-02",
+      "age_days": 29,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "27fe98e6736c31724d58cfb3"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RELIANCE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

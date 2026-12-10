@@ -19,8 +19,8 @@ stages:
     stocks: 49
     rows: 53
   pull:
-    ran_at: '2026-12-08T18:41:27'
-    stocks: 54
+    ran_at: '2026-12-10T14:42:59'
+    stocks: 126
     errors: []
     outputs: stocks/, stage2/pull_summary.csv
   regress_dec26:
@@ -65,18 +65,19 @@ stages:
         members: 47
         dropped_since_last: []
   screener_fill:
-    ran_at: '2026-12-09T18:20:16'
-    tickers: 38
-    concall_filled: 9
-    ppt_filled: 22
+    ran_at: '2026-12-10T14:51:15'
+    tickers: 111
+    concall_filled: 20
+    ppt_filled: 85
     window: 2026-10-01..2026-12-01
   quarterly:
-    ran_at: '2026-12-09T13:19:45'
-    stocks: 54
+    ran_at: '2026-12-10T17:30:04'
+    stocks: 132
     check:
-      differs: 21
-      match: 26
-      no workbook series: 7
+      differs: 60
+      match: 59
+      no workbook series: 12
+      screener has fewer quarters: 1
   redash_freeze:
     ran_at: '2026-12-09T13:17:27'
     '1235':
@@ -137,12 +138,14 @@ stages:
       qs_as_of: 3
     kpis_to_extract: 178
   review_plan:
-    ran_at: '2026-12-09T13:32:35'
+    ran_at: '2026-12-10T17:49:13'
     portfolios:
+    - metal
+    - realty
     - infra
     - ai_dc
-    stocks: 25
-    groups: 13
+    stocks: 49
+    groups: 15
   funnel:
     ran_at: '2026-12-09T13:32:54'
     portfolios:
@@ -169,3 +172,109 @@ stages:
       rows: 3067
       rebal_date: '2026-12-04'
       workbook_rows_without_db_row: 21
+  valuation:
+    ran_at: '2026-12-10T14:16:48'
+    rows: 13343
+    tickers: 1213
+    profiled: 49
+    file: cycles\2026Q4\data\valuation\valuation_metrics.csv
+    db_freeze: '2026-12-04'
+  profiles_holdings:
+    ran_at: '2026-12-10T00:00:00'
+    profiles: 49
+    status: approved
+    approved_by: manager (review sheet)
+    approvals_file: cycles/2026Q4/profiles/approvals.csv
+    flags_kept: 18
+    flags_cleanup_logs:
+    - cycles/2026Q4/profiles/flags_cleanup_g1.md
+    - cycles/2026Q4/profiles/flags_cleanup_g2.md
+    - cycles/2026Q4/profiles/flags_cleanup_g3.md
+    fixes:
+    - ADANIPORTS
+    - ANANTRAJ
+    valuation_section: TO_BE_SET (step B3)
+  subsector_notes:
+    ran_at: '2026-12-10T14:28:57'
+    notes: 33
+    portfolios:
+      infra: 15
+      ai_dc: 9
+      metal: 6
+      realty: 3
+    dir: config/subsector_notes
+    brief: config/subsector_notes/_BRIEF.md
+    status: proposed (valuation method + ranking rule approved at S1)
+  valuation_sections:
+    ran_at: '2026-12-10T14:28:57'
+    profiles: 49
+    status: proposed (S1)
+    brief: agents/valuation_section.md
+  s1_sheet:
+    ran_at: '2026-12-10T14:28:57'
+    file: cycles/2026Q4/profiles/s1_sheet.html
+    open_points: cycles/2026Q4/profiles/s1_open_points.md
+    export_to: cycles/2026Q4/profiles/s1_approvals.csv
+    rows:
+      valuation: 49
+      notes: 33
+      open_points: 27
+  profiles_can_add:
+    ran_at: '2026-12-10T15:12:54'
+    pulled: 77
+    gapfill:
+      ppt_filled: 85
+      concall_filled: 20
+    profiles: 83
+    status: draft_haiku (INDUSINVIT, IRBINVIT draft_haiku_web)
+    agents: 28 haiku
+    flags_kept: 38
+    flags_cleanup_logs:
+    - cycles/2026Q4/profiles/flags_cleanup_can_add_g1.md
+    - cycles/2026Q4/profiles/flags_cleanup_can_add_g2.md
+    - cycles/2026Q4/profiles/flags_cleanup_can_add_g3.md
+    spot_check: cycles/2026Q4/profiles/spot_check_sonnet_can_add.md
+    rebuild_before_shortlist:
+    - ACC
+    note: 'pull run via pull.pull() directly; the stage-0 input re-check needs the
+      G: Drive share, which is not on this machine'
+  subsector_workbook:
+    ran_at: '2026-12-10T17:42:05'
+    subsectors: 24
+    kpi_values_found: true
+    kpi_values_rows: 5754
+    outputs: subsectors/<p>/<sub>/ (6 CSVs + xlsx), subsectors/index.csv
+    note: macro.csv rows are 'to fetch' (no web in this build)
+  kpi_fetch:
+    ran_at: '2026-12-10T17:41:57'
+    outputs: data/kpi/kpi_values.csv, recheck.csv
+    scope: tickers
+    tickers: 80
+    rows: 5754
+    by_method_status:
+      code/not_disclosed: 15
+      code/not_found: 237
+      code/ok: 2470
+      extract/definition_changed: 57
+      extract/not_disclosed: 292
+      extract/not_found: 6
+      extract/ok: 2677
+    recheck: 0
+    not_found_after_recheck: 0
+    no_extract_file: 0
+    skipped_no_profile: []
+  trial_s2:
+    ran_at: '2026-12-10T18:10:08'
+    agents: 13 sonnet (6 cards, 6 checks, 1 sub-sector)
+    stocks:
+    - POWERGRID
+    - CGPOWER
+    - ULTRACEMCO
+    - INDIGRID
+    - NETWEB
+    - ANANTRAJ
+    subsector: infra/cement
+    checks: 6 fail, 0 wrong numbers
+    tokens_total: 1393022
+    summary: cycles/2026Q4/review/trial/SUMMARY.md
+    status: awaiting manager (S2)

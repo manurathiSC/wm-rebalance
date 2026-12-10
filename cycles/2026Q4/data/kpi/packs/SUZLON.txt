@@ -1,0 +1,1328 @@
+# KPI EXTRACTION FORM: SUZLON
+ticker: SUZLON
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/SUZLON.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/SUZLON/broker/Q2FY27/Main_SUZLON_Q2FY27_cb62535b74bc374f803a5156.json (broker) pages 1-9 (9 page markers)
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/OverallSummary_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Pos_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Neg_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | revenue_quarter | Total revenue | INR mn | own | broker p.1 (headline); broker p.3 (exhibit 1 components) | Q2 FY27 | not stated (broker); concall Rs 4,869 cr
+K02 | ebitda_quarter | EBITDA | INR mn | own | broker p.1; concall Pos and Neg files | Q2 FY27 | not stated (broker); concall Rs 720 cr
+K03 | adj_pat | Adj. Net profit | INR mn | own | broker p.1 | Q2 FY27 | not stated
+K04 | order_book_mw | Order book (MW) | MW | own | broker p.3 (exhibit 1) | 30-Sep-26 | company
+K05 | deliveries_mw | Wind turbines delivered (MW) | MW | own | broker p.3 (exhibit 1) | Q2 FY27 | company
+K06 | commissioning_mw | Commissioning (MW) | MW | own | concall Pos file | Q2 FY27 | company
+K07 | wtg_revenue | Wind Turbine Generator revenue | INR mn | own | broker p.3 (exhibit 1) | Q2 FY27 | company segment
+K08 | om_revenue | O&M revenue | INR mn | own | broker p.3 (exhibit 1) | Q2 FY27 | company segment
+K09 | net_cash | Net cash | Rs cr | own | broker p.1; concall Pos file | 30-Sep-26 | not stated
+K10 | net_worth | Net worth | Rs cr | own | concall Pos file | 30-Sep-26 | not stated
+K11 | encumbered_cash | Encumbered share of cash | % | own | concall Neg file | Q2 FY27 | not stated
+K12 | debtor_days | Debtors (days) | days | own | broker p.6 | FY26A | not stated
+K13 | inventory_days | Inventory (days) | days | own | broker p.6 | FY26A | not stated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_book | Order book | as printed | PPT | Q2 FY27 | infra/renewable_equipment: GW / MW order book; growth; customer mix | same as profile kpi order_book_mw? (fill from it if it is the same item)
+S02 | execution_mw | Execution | as printed | PPT, concall | Q2 FY27 | infra/renewable_equipment: MW delivered/commissioned vs guidance
+S03 | manufacturing_capacity | Manufacturing capacity | as printed | PPT | Q2 FY27 | infra/renewable_equipment: module/cell/wafer capacity and backward integration on schedule
+S04 | ebitda_margin | EBITDA margin | as printed | quarterly_pnl | Q2 FY27 | infra/renewable_equipment: vs guidance; module price pass-through
+S05 | receivable_days | Receivables and working capital | as printed | balance sheet | Q2 FY27 | infra/renewable_equipment: debtor days; advances | same as profile kpi debtor_days? (fill from it if it is the same item)
+S06 | dc_green_power_orders | DC / C&I green-power orders | as printed | PPT, news | Q2 FY27 | ai_dc/renewable_power_for_dc: named DC or C&I captive orders (MW)
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_ebitda_margin | FY27 EBITDA margin | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (guidance bullets); broker p.1 | as stated by the company
+G02 | guidance_normalised_ebitda_margin | Normalised EBITDA margin | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (normalised margin bullet); concall: Pos file (margin bullet) | as stated by the company
+G03 | guidance_h2_fy27_deliveries | H2 FY27 deliveries | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (H2 bullet); broker p.1 | as stated by the company
+G04 | guidance_wtg_contribution_margin_fy27 | WTG contribution margin FY27 | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (WTG margin bullet); broker p.5 | as stated by the company
+G05 | guidance_suzlon_2_0_targets_to_fy31 | Suzlon 2.0 targets to FY31 | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (FY31 bullets) | as stated by the company
+G06 | guidance_exports_to_fy31 | Exports to FY31 | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (export bullets) | as stated by the company
+G07 | guidance_devco | DevCo | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (DevCo bullets); concall: Pos file (allocation) | as stated by the company
+G08 | guidance_india_wind_installations_sector_view | India wind installations (sector view) | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (sector bullet) | as stated by the company
+G09 | guidance_market_share_target | Market share target | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (share bullets); broker p.5 | as stated by the company
+G10 | guidance_solar_and_bess_capex | Solar and BESS capex | none_stated_by_company | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (solar and BESS bullet) | as stated by the company
+G11 | guidance_deferred_tax_asset_on_unabsorbed_losses | Deferred tax asset on unabsorbed losses | given | concall: Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (DTA bullet) | as stated by the company
+G12 | guidance_dividend | Dividend | none_stated_by_company | broker p.6 | as stated by the company
+G13 | guidance_fy28_and_fy29_revenue_and_ebitda | FY28 and FY29 revenue and EBITDA | not_in_this_document | broker p.2, p.6 (estimates) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: SUZLON
+ticker: SUZLON
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/SUZLON/broker/Q2FY27/Main_SUZLON_Q2FY27_cb62535b74bc374f803a5156.json | broker | Q2FY27 | 2026-10-29; broker Centrum Broking
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/OverallSummary_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.txt | concall_summary | Q2FY27 | 2026-11-04
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Pos_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json | concall_summary | Q2FY27 | 2026-11-04
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Neg_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json | concall_summary | Q2FY27 | 2026-11-04
+- cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json | concall_summary | Q2FY27 | 2026-11-04
+NOTE: no deck for Q2FY27; the latest broker report is used instead (Centrum Broking, processed_at 2026-10-30T13:10:50.599040+00:00)
+
+===== FILE: cycles/2026Q4/stocks/SUZLON/broker/Q2FY27/Main_SUZLON_Q2FY27_cb62535b74bc374f803a5156.json (broker) =====
+broker_name: Centrum Broking
+report_date: 2026-10-29
+analysts: Piyush Pandey, Heet Shah
+rating: Buy; target_price: 68 INR; previous_target_price: 74; current_market_price: 37
+investment_hypothesis (machine-written): Suzlon's near-term thesis rests on a strong order book and improving delivery momentum, underpinned by a 6 GW order book and 710 MW of deliveries that drove revenue of ₹48.8 bn in the latest quarter. Management's Suzlon 2.0 initiatives — including higher-capacity turbines, DevCo wins and exports — plus a net cash position of ₹20.48 bn support the view that medium-term growth can be delivered. Margin recovery is expected from operating leverage in H2 and optimisation measures, and the buy rating is anchored to a revised target price of Rs68 at a 30x Sept'28E multiple. The call therefore depends on execution of commissioning and cost recovery to convert backlog into profitable revenue.
+risk_factors (machine-written):
+- Commodity and forex volatility impacting input costs and margins
+- Execution and commissioning delays that delay revenue recognition
+- High working-capital intensity (receivables and inventory) linked to commissioning timelines
+- Customer and EPC mix shifting towards lower-margin work
+- Dependence on successful rollout of Suzlon 2.0 initiatives (DevCo, higher-capacity turbines, exports)
+catalysts (machine-written):
+- Strong 6 GW order book providing multi-quarter visibility
+- Commissioning ramp-up and higher H2 deliveries as guided by management
+- DevCo order wins (900 MW) and deployment of DevCo assets
+- Higher-capacity turbine launches and localisation improvements
+- Growth in exports and repowering opportunities
+
+--- page 1 ---
+Please see Disclaimer for analyst certifications and all other important disclosures.  
+Energy 
+  Piyush Pandey, CFA  
+    +91-22-4215 9864  
+piyush.pandey@centrum.co.in 
+Heet Shah  
++91-22-4215 9864  
+heet.shah@centrum.co.in 
+ 
+Institutional Research 
+Result Update 
+India I Energy 
+29 October, 2026 
+BUY 
+Price: Rs37 
+Target Price: Rs68 
+Forecast return: 84% 
+Suzlon Energy 
+Healthy operating performance; Order book at 6GW stays strong 
+Financial and valuation summary 
+Suzlon reported broadly inline Q2FY27 results, with revenue of ₹48.8 bn (+27.3% QoQ, 
++26.0% YoY), led by WTG (+32.7% QoQ, +30.0% YoY; 86.5% of revenue) and Foundry & 
+Forging (+32.8% QoQ, +38.4% YoY), while O&M grew 1.2% QoQ and 11.2% YoY. 
+Deliveries rose to 710 MW (vs 506 MW in Q1FY27 and 565 MW in Q2FY26), 
+commissioning increased to 454 MW (+69% QoQ, +196% YoY), and the 6.01 GW order 
+book had 78% exposure to PSUs and C&I, with EPC share at 38% (target: 50% by FY28). 
+EBITDA margin fell 80 bps QoQ to 15.0%, below estimates, amid higher direct costs and 
+an increasing EPC mix, while adjusted PAT stood at ₹3.94 bn (vs ₹3.05 bn in Q1FY27 
+and ₹12.8 bn in Q2FY26); net cash was ₹20.48 bn. The 6 GW order book provides 18-
+month visibility, with 1.5 GW of orders secured in H1FY27 and 1.3 GW of erected 
+turbines supporting commissioning. Management expects H2 deliveries at 1.5–1.65x 
+H1 levels, with operating leverage supporting margins. Suzlon 2.0 initiatives—
+including higher-capacity turbines, DevCo (900 MW orders), exports, repowering and 
+renewable asset management—offer medium-term growth potential, with export 
+orders expected from FY28; commodity/forex volatility, execution delays and working-
+capital intensity remain key monitorables. We expect Revenue/EBITDA/PBT to clock 
+21.4%/19.6%/21.6% CAGR over FY26-FY29E. We have revised our FY27E/FY28E/FY29E
+EPS by (9.1%)/ (9.4%)/ (4.0%) due to lower operating margin. We maintain our BUY 
+rating with a revised target price of Rs68/share (vs Rs74 earlier) at unchanged PE of 
+30x on Sept’28E.  
+Strong Order Book Drives Revenue Visibility 
+Suzlon’s Q2FY27 revenue grew 26% YoY to ₹48.8 bn on 710 MW deliveries. The 6.01 GW 
+order book provides 18-month visibility, with 1.5 GW of H1 orders and 1.3 GW of erected 
+turbines supporting execution. H2 deliveries are expected at 1.5–1.65x H1, with 
+operating leverage, DevCo and higher-capacity turbines supporting growth.  
+Margins Under Pressure from Mix and Costs 
+EBITDA margin declined 80 bps QoQ to 15.0%, impacted by customer and EPC mix, 
+commodity and forex volatility, and non-recurring Suzlon 2.0 expenses. Management 
+expects FY27 margins of 15% plus ~1% upside from H2 operating leverage, with cost 
+optimisation initiatives supporting recovery; commodity volatility remains a key risk.   
+Maintain BUY rating 
+Suzlon is poised to benefit from rising wind capacity additions in India, backed by a 
+sizeable order backlog, robust tender activity and improving execution. Growth will be 
+driven by higher turbine deliveries, commissioning ramp-up and expansion into 
+advanced turbines, DevCo, repowering and exports. Its established O&M franchise and 
+strong net cash position provide recurring earnings support and financial flexibility, while 
+margin normalisation and timely project execution remain key to sustaining growth.  We 
+expect Revenue/EBITDA/PBT to clock 21.4%/19.6%/21.6% CAGR over FY26-FY29E. We 
+have revised our FY27E/FY28E/FY29E EPS by (9.1%)/ (9.4%)/ (4.0%) due to lower 
+operating margin. We maintain our BUY rating with a revised target price of Rs68/share 
+(vs Rs74 earlier) at unchanged PE of 30x on Sept’28E. 
+Market Data 
+Bloomberg: 
+SUEL IN 
+52 week H/L: 
+62/36 
+Market cap: 
+ Rs505.7bn 
+Shares Outstanding: 
+13746.6mn 
+Free float: 
+ 84% 
+Avg. daily vol. 3mth: 
+ 6,68,81,447 
+Source: Bloomberg 
+Changes in the report 
+Rating: 
+Unchanged 
+Target price: 
+Rs 68 from Rs 74 
+EPS: 
+FY27E: Rs 1.7 from Rs 1.9 
+FY28E: Rs 2.2 from Rs.2.4 
+Source: Centrum Broking 
+Shareholding pattern 
+Sep-26 Jun-26 Mar-26 Dec-25 
+Promoter 
+11.7 
+11.7 
+11.7 
+11.7 
+FIIs 
+23.6 
+24.2 
+23.9 
+23.7 
+DIIs 
+10.2 
+11.1 
+9.2 
+9.2 
+Public/other 
+54.5 
+53.0 
+55.2 
+55.4 
+Source: BSE 
+Centrum estimates vs Actual results 
+YE Mar 
+(Rs mn) 
+Centrum 
+Q2FY27 
+Actual 
+Q2FY27 
+Variance 
+(%) 
+Revenue 
+45,152 48,757 
+8.0% 
+EBITDA 
+7,044 
+7,298 
+3.6% 
+EBITDA margin 
+15.6% 
+15.0% 
+60 bps 
+Rep. PAT 
+3,944 
+3,942 
+-0.2% 
+Source: Bloomberg, Centrum Broking 
+YE Mar (Rs mn)     2QFY27A 2QFY26A 
+YoY (%) 1QFY27A QoQ (%) 
+FY27E 
+FY28E 
+FY29E 
+Revenues 
+48,757 
+38,708 
+26.0 
+38,291 
+27.3 
+2,27,614 
+2,69,738 
+2,99,297 
+EBITDA 
+7,298 
+7,273 
+0.3 
+6,040 
+20.8 
+36,673 
+46,174 
+52,403 
+EBITDA margin (%) 
+15.0 
+18.8 
+(20.3) 
+15.8 
+(5.1) 
+16.1 
+17.1 
+17.5 
+Adj. Net profit 
+3,942 
+12,794 
+(69.2) 
+3,052 
+29.1 
+22,975 
+29,505 
+32,788 
+Adj. EPS (Rs) 
+0.3 
+0.9 
+(69.2) 
+0.2 
+29.1 
+1.7 
+2.2 
+2.4 
+EPS growth (%) 
+  
+ 
+ 
+  
+  
+(26.1) 
+28.4 
+11.1 
+PE (x) 
+  
+ 
+ 
+  
+  
+22.0 
+17.1 
+15.4 
+EV/EBITDA (x) 
+  
+ 
+ 
+  
+  
+13.2 
+10.2 
+8.8 
+PBV (x) 
+  
+ 
+ 
+  
+  
+4.3 
+3.4 
+2.8 
+RoE (%) 
+  
+ 
+ 
+  
+  
+21.6 
+22.3 
+20.1 
+RoCE (%) 
+  
+ 
+ 
+  
+  
+27.1 
+28.1 
+26.2 
+Source: Company, Centrum Broking
+
+--- page 2 ---
+Suzlon Energy 
+29 October, 2026 
+Centrum Institutional Research 
+2 
+Thesis Snapshot 
+Estimate revision 
+Valuations 
+YE Mar (Rs mn) 
+FY27E 
+New 
+FY27E 
+Old 
+% chg 
+FY28E 
+New 
+FY28E 
+Old 
+% chg 
+Revenue 
+2,27,614 2,23,092 
+2.0% 2,69,738 2,59,249 
+4.0% 
+EBITDA 
+36,673 
+38,798 
+-5.5% 
+46,174 
+47,183 
+-2.1% 
+EBITDA margin 
+16.1% 
+17.4% -130 bps 
+17.1% 
+18.20% -110 bps 
+Adj. PAT 
+22,975 
+25,415 
+-9.1% 
+29,505 
+32,562 
+-9.4% 
+Diluted EPS (Rs) 
+1.7 
+1.9 
+-9.1% 
+2.15 
+2.4 
+-9.4% 
+Source: Centrum Broking 
+Suzlon Energy versus NIFTY 50 
+1m 
+6m 
+1 year 
+SUEL IN 
+(6.9) 
+(35.2) 
+(36.8) 
+NIFTY 50 
+(2.5) 
+(3.3) 
+(3.8) 
+Source: Bloomberg, NSE 
+Key assumptions 
+Y/E Mar(Rs mn) 
+FY27E 
+FY28E 
+FY29E 
+Revenue 
+2,27,614 
+2,69,738 
+2,99,297 
+EBITDA 
+36,673 
+46,174 
+52,403 
+PAT 
+22,975 
+29,505 
+32,788 
+Source: Centrum Broking 
+We value it at PE of 30x on Sept 28E EPS to arrive at target price of 
+Rs 68/share 
+Valuations 
+Rs/share 
+Sept 28E EPS 
+2.3 
+Target PE Multiple 
+30.0 
+Target share price 
+68/share 
+P/E mean and standard deviation 
+Source: Bloomberg, Centrum Broking 
+ 
+ 
+0
+10
+20
+30
+40
+50
+Oct-21
+Apr-22
+Oct-22
+Apr-23
+Oct-23
+Apr-24
+Oct-24
+Apr-25
+Oct-25
+Apr-26
+Oct-26
+(x)
+P/E
+Mean
++1sd
+-1sd
++2sd
+-2sd
+
+--- page 3 ---
+Suzlon Energy 
+29 October, 2026 
+Centrum Institutional Research 
+3 
+ 
+Result Analysis 
+Exhibit 1: Operating metrics 
+2QFY26 
+3QFY26 
+4QFY26 
+1QFY27 
+2QFY27 
+Wind turbines delivered (MW) 
+565 
+617 
+830 
+506 
+710 
+ 
+ 
+ 
+ 
+ 
+ 
+2QFY26 
+3QFY26 
+4QFY26 
+1QFY27 
+2QFY27 
+Order book (MW) 
+6,222 
+6,160 
+5,697 
+5,933 
+6,009 
+ 
+ 
+ 
+ 
+ 
+ 
+Revenue breakup (Rs mn) 
+2QFY26 
+3QFY26 
+4QFY26 
+1QFY27 
+2QFY27 
+Wind Turbine Generator  
+32,406 
+35,634 
+47,417 
+31,743 
+42,116 
+Foundry & Forging 
+1,208 
+1,614 
+1,678 
+1,259 
+1,672 
+O&M 
+5,750 
+6,292 
+6,952 
+6,319 
+6,396 
+Others 
+32 
+17 
+14 
+22 
+31 
+Less: Inter segment revenue 
+741 
+1,275 
+1,380 
+1,149 
+1,524 
+Total revenue 
+38,655 
+42,282 
+54,681 
+38,194 
+48,961 
+Source: Company Data 
+ 
+Exhibit 2: Revenue grew 26.0% YoY sequentially 
+Source: Centrum Broking, Company Data 
+ 
+Exhibit 3: EBITDA margin declined by 80 bps QoQ 
+Source: Centrum Broking, Company Data 
+ 
+84.0%
+42.4%
+44.9%
+22.3%
+26.0%
+0.0%
+10.0%
+20.0%
+30.0%
+40.0%
+50.0%
+60.0%
+70.0%
+80.0%
+90.0%
+2QFY26
+3QFY26
+4QFY26
+1QFY27
+2QFY27
+Revenue growth(%)
+18.8%
+17.5%
+18.0%
+15.8%
+15.0%
+0.0%
+2.0%
+4.0%
+6.0%
+8.0%
+10.0%
+12.0%
+14.0%
+16.0%
+18.0%
+20.0%
+2QFY26
+3QFY26
+4QFY26
+1QFY27
+2QFY27
+EBITDA Margin(%)
+
+--- page 4 ---
+Suzlon Energy 
+29 October, 2026 
+Centrum Institutional Research 
+4 
+Exhibit 4: Deliveries were 710 MW for Q2FY27 
+ 
+Source: Centrum Broking, Company Data 
+ 
+Exhibit 5: Order book stood at 6.0 GW as of Q2FY27 
+Source: Centrum Broking, Company Data 
+ 
+ 
+ 
+565
+617
+830
+506
+710
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+2QFY26
+3QFY26
+4QFY26
+1QFY27
+2QFY27
+Wind turbines delivered(MW)
+6,222
+6,160
+5,697
+5,933
+6,009
+5,400
+5,500
+5,600
+5,700
+5,800
+5,900
+6,000
+6,100
+6,200
+6,300
+2QFY26
+3QFY26
+4QFY26
+1QFY27
+2QFY27
+Order book(MW)
+
+--- page 5 ---
+Suzlon Energy 
+29 October, 2026 
+Centrum Institutional Research 
+5 
+Concall Highlights 
+▪ 
+Deliveries and commissioning: Q2 deliveries rose 40% QoQ to 710 MW, while H1 
+deliveries increased 21% YoY to 1,217 MW. Around 1.25 GW of erected turbines await 
+commissioning. 
+▪ 
+Order book: The 6 GW order book provides ~18 months of visibility, with 1.5 GW of 
+fresh orders secured in H1. Management sees strong demand and expects order 
+inflows to remain healthy. 
+▪ 
+Financial performance and margins: Q2 revenue rose 27% QoQ to ₹4,869 crore, 
+EBITDA reached ₹720 crore and PAT ₹394 crore. EBITDA margin declined to 14.8% due 
+to customer mix, commodity/forex pressures and ₹50 crore of additional Suzlon 2.0 
+expenses. 
+▪ 
+Margin outlook: FY27 consolidated EBITDA margin guidance stands at approximately 
+15.1%, with potential improvement from H2 operating leverage. WTG contribution 
+margins are expected at 22–23%; normalised consolidated margins could reach 16.5–
+17% if cost pressures ease. 
+▪ 
+Execution outlook: Management expects H2 deliveries at 1.5–1.65x H1 levels. 
+Approximately 3.9 GW of delivered turbines remain pending installation; regional 
+project leadership changes are expected to improve commissioning over the next 12–
+18 months. 
+▪ 
+Working capital: Higher receivables and inventory reflect commissioning timelines and 
+preparation for H2 volumes. Management expects commissioning-linked receivables 
+to convert into cash as execution improves. 
+▪ 
+Cost management: Commodity inflation is only partly pass-through. Alternative 
+sourcing, procurement optimisation and manufacturing efficiencies are being pursued 
+to mitigate cost pressures. 
+▪ 
+Competition and market share: H1 market share was approximately 28–29% of orders. 
+Management targets 30–40% domestic market share by FY31, supported by its 
+installed base, technology, customer relationships and O&M capabilities. 
+▪ 
+Suzlon 2.0 strategy: Targets include 25% CAGR and a 15 GW order book by FY31, with 
+annual sales approaching 10 GW over the longer term. Growth will be supported by 
+higher-capacity turbines, DevCo and exports. 
+▪ 
+DevCo and FDRE: DevCo has secured ~900 MW of orders, with ₹125–130 crore 
+deployed against a ₹500 crore capital allocation. Solar, battery storage and integrated 
+FDRE offerings remain under development, following an asset-light approach. 
+▪ 
+Technology and localisation: The S175 5 MW prototype was commissioned, with a 105 
+MW initial order secured. Local content exceeds 80%, and localisation requirements 
+are expected to strengthen domestic OEM competitiveness. 
+▪ 
+Exports and repowering: Export opportunities for high-capacity and smaller turbines 
+are progressing through certification and customer engagement. Management sees a 
+~25 GW domestic repowering opportunity and has secured an initial Tata project. 
+▪ 
+O&M and acquired business: The O&M business has an installed base exceeding 16.5 
+GW and EBITDA margins above 40%. Management sees scope to scale the acquired 
+EPC-related business into a multi-gigawatt operation as renewable installations 
+expand.
+
+--- page 6 ---
+Suzlon Energy 
+29 October, 2026 
+Centrum Institutional Research 
+6 
+P&L 
+YE Mar (Rs mn)       
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+FY29E 
+Revenues 
+1,08,897 1,67,318 2,27,614 2,69,738 2,99,297 
+Operating Expense 
+68,866 1,08,027 1,51,828 1,78,247 1,96,612 
+Employee cost 
+9,415 
+11,005 
+14,713 
+17,533 
+19,454 
+Others 
+12,348 
+17,665 
+24,400 
+27,783 
+30,828 
+EBITDA 
+18,269 
+30,622 
+36,673 
+46,174 
+52,403 
+Depreciation & Amortisation 
+2,592 
+3,185 
+4,088 
+4,752 
+5,278 
+EBIT 
+15,677 
+27,437 
+32,584 
+41,423 
+47,126 
+Interest expenses 
+2,548 
+4,622 
+4,851 
+5,128 
+5,424 
+Other income 
+1,338 
+701 
+1,321 
+1,604 
+1,809 
+PBT 
+14,466 
+23,517 
+29,054 
+37,899 
+43,511 
+Taxes 
+(6,250) 
+(7,417) 
+6,078 
+8,394 
+10,723 
+Effective tax rate (%) 
+43.2 
+31.5 
+20.9 
+22.1 
+24.6 
+PAT 
+20,716 
+30,934 
+22,975 
+29,505 
+32,788 
+Minority/Associates 
+4 
+0 
+0 
+0 
+0 
+Recurring PAT 
+20,720 
+30,934 
+22,975 
+29,505 
+32,788 
+Extraordinary items 
+0 
+(700) 
+0 
+0 
+0 
+Reported PAT 
+20,720 
+31,634 
+22,975 
+29,505 
+32,788 
+Ratios 
+YE Mar       
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+FY29E 
+Growth (%) 
+ 
+ 
+ 
+ 
+ 
+Revenue 
+66.8 
+53.6 
+36.0 
+18.5 
+11.0 
+EBITDA 
+76.0 
+67.6 
+19.8 
+25.9 
+13.5 
+Adj. EPS 
+195.7 
+50.1 
+(26.1) 
+28.4 
+11.1 
+Margins (%) 
+ 
+ 
+ 
+ 
+ 
+Gross 
+36.8 
+35.4 
+33.3 
+33.9 
+34.3 
+EBITDA 
+16.8 
+18.3 
+16.1 
+17.1 
+17.5 
+EBIT 
+14.4 
+16.4 
+14.3 
+15.4 
+15.7 
+Adjusted PAT 
+19.0 
+18.9 
+10.1 
+10.9 
+11.0 
+Returns (%) 
+ 
+ 
+ 
+ 
+ 
+ROE 
+41.3 
+39.7 
+21.6 
+22.3 
+20.1 
+ROCE 
+27.4 
+30.4 
+27.1 
+28.1 
+26.2 
+ROIC 
+14.6 
+19.6 
+23.5 
+25.3 
+23.8 
+Turnover (days) 
+ 
+ 
+ 
+ 
+ 
+Gross block turnover ratio (x) 
+14.8 
+16.4 
+15.1 
+15.4 
+15.3 
+Debtors 
+95 
+111 
+119 
+126 
+130 
+Inventory 
+146 
+131 
+114 
+107 
+106 
+Creditors 
+125 
+135 
+144 
+155 
+160 
+Net working capital 
+117 
+119 
+119 
+129 
+141 
+Solvency (x) 
+ 
+ 
+ 
+ 
+ 
+Net debt-equity 
+(0.1) 
+(0.1) 
+(0.2) 
+(0.2) 
+(0.2) 
+Interest coverage ratio 
+7.2 
+6.6 
+7.6 
+9.0 
+9.7 
+Net debt/EBITDA 
+(0.5) 
+(0.3) 
+(0.5) 
+(0.7) 
+(0.9) 
+Per share (Rs) 
+ 
+ 
+ 
+ 
+ 
+Adjusted EPS 
+1.5 
+2.3 
+1.7 
+2.2 
+2.4 
+BVPS 
+4.5 
+6.9 
+8.6 
+10.7 
+13.1 
+CEPS 
+1.7 
+2.5 
+2.0 
+2.5 
+2.8 
+DPS 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+Dividend payout (%) 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+Valuation (x) 
+ 
+ 
+ 
+ 
+ 
+P/E 
+24.4 
+16.2 
+22.0 
+17.1 
+15.4 
+P/BV 
+8.3 
+5.3 
+4.3 
+3.4 
+2.8 
+EV/EBITDA 
+27.2 
+16.2 
+13.2 
+10.2 
+8.8 
+Dividend yield (%) 
+0.0 
+0.0 
+0.0 
+0.0 
+0.0 
+Source: Company, Centrum Broking 
+Balance sheet 
+YE Mar (Rs mn)      
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+FY29E 
+Equity share capital 
+27,318 
+27,450 
+27,450 
+27,450 
+27,450 
+Reserves & surplus 
+33,739 
+67,185 
+90,161 1,19,665 1,52,454 
+Shareholders fund 
+61,057 
+94,635 1,17,611 1,47,115 1,79,903 
+Minority Interest 
+0 
+0 
+0 
+0 
+0 
+Total debt 
+2,833 
+2,640 
+2,775 
+2,921 
+3,079 
+Non Current Liabilities 
+8,100 
+11,155 
+11,908 
+12,717 
+13,587 
+Def tax liab. (net) 
+0 
+0 
+0 
+0 
+0 
+Total liabilities 
+71,991 1,08,430 1,32,294 1,62,754 1,96,570 
+Net block 
+7,356 
+10,188 
+15,085 
+17,502 
+19,520 
+Capital WIP 
+887 
+1,763 
+2,603 
+3,338 
+3,968 
+Net fixed assets 
+17,725 
+21,203 
+26,741 
+29,659 
+32,055 
+Non Current Assets 
+12,651 
+18,292 
+18,043 
+25,738 
+37,577 
+Investments 
+258 
+242 
+245 
+247 
+250 
+Inventories 
+32,336 
+45,118 
+49,630 
+54,593 
+60,053 
+Sundry debtors 
+38,664 
+62,692 
+85,284 1,01,068 1,12,143 
+Cash & Cash Equivalents 
+11,128 
+12,457 
+22,826 
+35,217 
+47,631 
+Loans & advances 
+0 
+0 
+0 
+0 
+0 
+Other current assets 
+10,390 
+14,740 
+16,166 
+17,758 
+19,541 
+Trade payables 
+29,351 
+50,826 
+69,141 
+81,937 
+90,916 
+Other current liab. 
+22,616 
+22,417 
+22,725 
+23,042 
+23,369 
+Provisions 
+5,637 
+7,017 
+7,718 
+8,490 
+9,339 
+Net current assets 
+34,912 
+54,749 
+74,322 
+95,166 1,15,744 
+Total assets 
+71,991 1,08,430 1,32,294 1,62,754 1,96,570 
+Cashflow 
+YE Mar (Rs mn)         
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+FY29E 
+Profit Before Tax 
+14,466 
+24,217 
+29,054 
+37,899 
+43,511 
+Depreciation & Amortisation 
+2,592 
+3,185 
+4,088 
+4,752 
+5,278 
+Net Interest 
+1,210 
+3,920 
+3,530 
+3,523 
+3,615 
+Net Change – WC 
+(4,487) (16,094) 
+(8,881) 
+(8,107) 
+(7,790) 
+Direct taxes 
+(93) 
+(160) 
+(5,078) 
+(7,394) 
+(9,722) 
+Net cash from operations 
+13,689 
+15,067 
+22,714 
+30,674 
+34,892 
+Capital expenditure 
+(7,591) 
+(9,209) (10,642) 
+(7,625) 
+(7,637) 
+Acquisitions, net 
+0 
+0 
+0 
+0 
+0 
+Investments 
+(333) 
+(3,896) 
+2,019 
+(165) 
+(176) 
+Others 
+(635) 
+(220) 
+317 
+(6,230) (10,160) 
+Net cash from investing 
+(8,559) (13,325) 
+(8,306) (14,020) (17,973) 
+FCF 
+5,130 
+1,742 
+14,407 
+16,655 
+16,918 
+Issue of share capital 
+101 
+132 
+0 
+0 
+0 
+Increase/(decrease) in debt 
+1,734 
+(193) 
+135 
+146 
+158 
+Dividend paid 
+0 
+0 
+0 
+0 
+0 
+Interest paid 
+(2,548) 
+(4,622) 
+(4,851) 
+(5,128) 
+(5,424) 
+Others 
+2,443 
+4,269 
+678 
+718 
+762 
+Net cash from financing 
+1,730 
+(413) 
+(4,039) 
+(4,264) 
+(4,504) 
+Net change in Cash 
+6,860 
+1,329 
+10,369 
+12,391 
+12,414 
+Source: Company, Centrum Broking
+
+--- page 7 ---
+
+
+--- page 8 ---
+
+
+--- page 9 ---
+
+===== FILE: cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/OverallSummary_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.txt (concall_summary) =====
+Management presented the quarter as one of strong execution in a wind market they see entering a structural upcycle, while also acknowledging that margin pressure from external volatility tempered the near-term earnings profile. Deliveries reached 710 MW in Q2 FY27, the highest second quarter in India for the company, and commissioning rose to 454 MW, while the order book ended at 6 GW with about 18 months of visibility. They emphasised that India’s wind sector is expanding on the back of policy support, stronger transmission readiness and a growing project pipeline, with annual installations expected to move beyond 10 GW near term. Strategic priorities centred on scaling the 4.5 GW manufacturing base, improving product mix with new turbine platforms, and maintaining discipline on order quality rather than chasing volume. At the same time, Q2 EBITDA margins were hit by lower turbine contribution margins, mix effects and higher non-recurring opex, and full-year EBITDA margin guidance was reset to around 15% plus or minus 1%. Management said second-half volumes should be materially stronger, supporting operating leverage and cost recovery.
+
+===== FILE: cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Pos_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (concall_summary) =====
+- Sector Inflection Point and Policy-Backed Wind Growth: India’s wind sector is being positioned as a strategic pillar for energy security, domestic manufacturing, and decarbonization, marking a clear long-term positive shift in industry relevance. The policy environment is also improving, with Green Energy Corridor Phase-III approved to strengthen intrastate transmission and enable evacuation of up to 135 GW of renewable energy capacity, which should reduce project execution risk and support India’s FY30 goals for 100 GW of wind and 300 GW of solar capacity. This backdrop reinforces demand visibility for the sector and supports a multi-year growth cycle.
+- Strong Industry Demand, Localization, and Export Opportunity: The broader wind market continues to show healthy expansion, supported by more than 40 GW of projects under implementation, annual manufacturing capacity above 20 GW, and nearly 8 to 9 GW of wind RTC, FDRE, and wind-dominated tenders awarded in H1 FY27. India has crossed 59 GW of installed wind capacity and maintains one of the world’s largest indigenized wind manufacturing ecosystems, while exports exceeded INR12,000 crores in FY26, highlighting improving global competitiveness. Localization rules under ALMM further strengthen the domestic supply chain, narrow the price gap versus imported equipment, and support Indian OEMs that already have high local content.
+- Record Execution Momentum and Improving Delivery Visibility: Suzlon delivered strong operational performance in Q2 FY27, with deliveries of 710 MW rising 40% sequentially and setting a second-quarter India record despite monsoon seasonality. Commissioning also accelerated to 454 MW from 269 MW in the prior quarter, while H1 deliveries reached 723 MW and commissioning rose sharply to 723 MW, demonstrating materially better execution. Visibility remains strong with about 1.25 GW of erected turbines in the pipeline and roughly 3,900 MW pending installation, including around 1,300 MW already erected, supporting an expected step-up in deliveries over the coming quarters.
+- Robust Order Book and Multi-Year Demand Visibility: The company’s order position remains a key strength, with a 6 GW order book, about 1.5 GW of new orders booked in H1 FY27, and roughly 18 months of backlog visibility. Demand is coming from a healthy mix of C&I and PSU utility-scale customers, with around 78% of the order book tied to these segments and supported by repeat relationships, end-to-end EPC engagement, and DevCo participation. Management also expects the pipeline to remain strong through FY28 to FY31, underpinned by corporate decarbonization demand and a healthy run rate of order inflow.
+- Improving Financial Performance and Strong Balance Sheet: Suzlon showed strong sequential financial momentum in Q2 FY27, with revenue up 27% quarter on quarter to INR4,869 crores, EBITDA up 21% to INR720 crores, and PAT up 29% to INR394 crores. For H1 FY27, revenue increased 24% to INR8,688 crores, while EBITDA reached INR1,315 crores and PAT was INR699 crores, indicating broad-based operating improvement. The balance sheet remains a major strength, with net worth crossing INR10,277 crores and a net cash position of INR2,048 crores, reinforcing liquidity, resilience, and financial flexibility.
+- High-Return Services and Manufacturing Platform Strength: Suzlon’s services and manufacturing ecosystem continues to support profitable scaling, with RE AMS India remaining a high-margin business on an installed base of more than 16.5 GW and EBITDA margins above 40%. Foundry and forging also scaled well, delivering INR167 crores of revenue and INR50 crores of EBITDA in Q2, supported by both domestic and export demand. Fully operational 4.5 GW manufacturing capacity, alongside three AI-enabled smart blade factories, strengthens the company’s ability to support current execution and future growth.
+- Technology-Led Product Expansion and Competitive Differentiation: The company is broadening its turbine portfolio with newer S175 5.x and S163 6.x platforms designed to deliver higher yields, better reliability, and lower LCOE, which should support both repowering and new-build opportunities. The prototype of the S175 5 MW turbine has already been commissioned, and the first customer order for 21 turbines totaling 105 MW has been secured, showing early market acceptance. These product upgrades, together with strong reliability and O&M execution, support Suzlon’s positioning as a preferred partner over the project life cycle.
+- Operational Reorganization Driving Faster Execution: Management has reorganized the India business into three regional project leadership teams and is already seeing efficiency gains from the new structure. This operating reset is intended to improve commissioning speed, sharpen field execution, and support stronger throughput over the next 12 to 18 months. The company also highlighted 169% growth in on-ground activity and said execution on the ground has materially improved, which should help convert the existing pipeline more efficiently.
+- Margin Recovery Supports from Volume Leverage and Cost Actions: Although margins faced some near-term pressure from mix, commodity, FX, and non-recurring costs, management expects these effects to be partly offset by higher second-half volumes and ongoing COGS improvement initiatives. H2 volumes are typically 1.5x to 1.65x of H1, and management expects this seasonal step-up to add roughly 100 basis points of operating leverage. Excluding one-offs and external pressures, normalized EBITDA margin is indicated at around 16.5% to 17%, suggesting underlying profitability remains healthy.
+- Strategic Optionality from DevCo, Renom, and New Growth Adjacencies: The DevCo model continues to add meaningful commercial traction, with about 900 MW of orders booked in H1 FY27 and a broader capital allocation framework that remains well below the total INR500 crore plan. Renom is also emerging as a growth platform, with 178 MW added in H1 and close to 200 MW won in the last quarter, supported by a large opportunity as market installations rise. In parallel, solar, BESS, export, and repowering initiatives provide additional optionality for future scaling, with certification and customer engagement already underway in several areas.
+
+===== FILE: cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Neg_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (concall_summary) =====
+- Margin Compression from Mix, Cost, and External Input Headwinds: The core negative theme is sustained pressure on profitability, with EBITDA and contribution margins weakening from a combination of lower-margin customer and scope mix, a higher share of wind turbine business, non-recurring operating expenses, and volatility in foreign exchange and commodity costs. Reported EBITDA margin fell to 14.8% from 18.8% year over year, while WTG contribution margin declined from 26.9% to 21.2%. Management indicated that the combined impact from customer/scope mix, segment mix, opex, and commodity/FX headwinds was meaningful enough to reduce margins by roughly 1.5 percentage points, and full-year margin expectations were revised down to around 15% plus or minus 1% from earlier higher expectations. Although some of the pressure is described as non-recurring or mix-related, near-term profitability remains constrained and normalization depends partly on external conditions improving.
+- Persistent Input-Cost Inflation and Uncertain Normalization: A second negative theme is the ongoing exposure to commodity and foreign exchange volatility, which management linked to the West Asia crisis and described as difficult to time or reverse with confidence. Commodity and FX movements were estimated to have caused about 50 basis points of margin drag, and pricing remains dynamic because only partial pass-through is possible in a competitive bidding environment. The company is pursuing supplier diversification, manufacturing initiatives, and broader cost-out programs to reduce the impact, but these measures only mitigate rather than eliminate the near-term pressure. This leaves margins vulnerable until external input costs stabilize, making the recovery path uncertain.
+- Elevated Operating Costs and Working-Capital Strain: Another clear negative development is the rise in operating expenses and tighter working-capital dynamics. Operating expenses increased by about INR80 crores year over year, mainly from branding, travel, and SG&A-related costs, and management said these costs reduced EBITDA margin by roughly 1% before they phase down. At the same time, working capital remained under pressure because inventories were built to support higher second-half deliveries and receivable days increased sequentially. This suggests that the company is funding growth through higher short-term capital usage, which can weigh on cash conversion even when operational execution is strong.
+- Execution and Competitive Mix Pressure in a Crowded Wind Market: The business also faced margin headwinds from customer, site, and execution mix changes in a competitive wind market. Management repeatedly pointed to mix shifts, site availability issues, and a larger wind turbine share as reasons profitability came in below expectations despite strong deliveries and ground execution. The discussion also highlighted that competition in the Indian wind market remains open, with pricing pressure limiting the ability to pass through costs fully. While demand is expanding, the combination of competition and mix sensitivity means that revenue growth does not translate cleanly into profit expansion, leaving operating leverage less certain than top-line momentum might suggest.
+- Acquisition Payback and Encumbrance Concerns: Investor concern was also raised around the Renom acquisition, with the implied acquisition cost of roughly INR700 crores contrasting with only INR3 crores to INR4 crores of FY26 profitability, indicating weak near-term returns and a long payback period. In addition, cash encumbrance remains significant, with roughly 40% to 50% of cash still encumbered according to the discussion, limiting the full flexibility of an otherwise strong cash position. Although management views Renom as a long-term platform and balance sheet strength remains intact, the combination of low current profitability at the acquired asset and substantial encumbrance suggests some capital is tied up with limited immediate benefit.
+
+===== FILE: cycles/2026Q4/stocks/SUZLON/concall/Q2FY27/Plan_SUZLON_Q2FY27_6aecc67bbf0d3c9c4245130c.json (concall_summary) =====
+planned_actions:
+  - Management said improved transmission readiness from Green Energy Corridor Phase-III should reduce evacuation risk, provide greater certainty for project execution, and support India’s FY30 targets of 100 GW of wind capacity and 300 GW of solar capacity.
+  - The commercial and industrial pipeline is expected to support a multi-year growth cycle, with annual wind installations projected to rise above 10 GW near term and reach 15 GW by FY31, backed by more than 40 GW of projects under implementation, annual manufacturing capacity above 20 GW, and nearly 8-9 GW of wind RTC, FDRE and wind-dominated tenders awarded in H1 FY27.
+  - Suzlon expects 1.25 GW of erected turbines in the pipeline to provide additional upside to near-term execution, while prioritizing quality orders over quarterly run-rate growth.
+  - The company is expanding its turbine portfolio with S175 5.x and S163 6.x models, which are intended to deliver higher yields, better reliability, and lower LCOE while opening opportunities in repowering and new-build projects.
+  - Exports are expected to gain traction over the next few quarters as customer orders are received, with the Blue-Sky 5 MW and 6.3 MW platforms in certification, active customer engagement in 2.1 MW small turbines, and FDRE partnership terms being actively discussed and finalized.
+  - Operating expenses are expected to phase down in subsequent quarters after increasing by about INR80 crores year on year in Q2 FY27, including around INR50 crores of Suzlon 2.0 branding, travel and SG&A-related costs, which management said reduced EBITDA margin by about 1%.
+  - Adequate working capital limits are in place to support execution of the current order book, while higher net working capital is being driven mainly by seasonality and preparation for higher H2 volumes.
+  - Management is pursuing initiatives to normalize the impact of FX and commodity volatility and optimize COGS, and expects WTG contribution margins to remain in the 22% to 23% range for FY27 until external conditions improve.
+  - Management expects the recurring portion of non-recurring opex not to persist in future periods and is accelerating COGS improvement programs to offset part of the margin pressure.
+  - Higher H2 volumes are expected to be 1.5x to 1.65x of H1 and to contribute about 100 basis points of operating leverage, while normalized EBITDA margin is expected to be about 16.5% to 17% after adjusting for non-recurring Suzlon 2.0 costs, FX, commodity impacts and the West Asia crisis.
+  - The company is pursuing an asset-light solar and BESS strategy, with no capex yet committed as teams are built and negotiations are prepared over the next couple of quarters before capex begins.
+  - Renom is being targeted for scale-up to multi-gigawatt levels over time, with management expecting operating leverage to improve as the business expands and seeing a large opportunity ahead as market installations rise to 8 GW to 10 GW over the next 3 to 4 years.
+  - Full-year EBITDA margin guidance was reset to about 15% plus or minus 1%, with H1 margin at 15.1% and H2 expected to be 1.5x to 1.65x of H1; management said margins could move back toward 17% if commodity conditions improve.
+  - The export and repowering pipeline is progressing, with the Blue-Sky 5 MW and 6.3 MW platforms in certification, interest in 2.1 MW turbines, and active customer engagements supported by the Germany-based technical center; management expects first orders to begin showing next year.
+  - Repowering is viewed as a substantial medium- to long-term opportunity, with management estimating a 25 GW market in India and additional international opportunity over time.
+  - Management believes the current localization policy already covers key turbine cost components and could reach about 85% of cost coverage, with a view that 100% localization in India is achievable and should be the roadmap ahead.
+  - Management expects ALMM to narrow the cost advantage of China-based competitors, support a more level playing field, and potentially increase Suzlon’s market share after a key deadline referenced as January 2027.
+  - Management targets 40% market share by FY31, up from about 28% to 29% currently, and cited an order book above 6 GW after record first-half deliveries of 1,200 MW and 1,500 MW of new orders from marquee, repeat, and new customers.
+  - The company described a healthy pipeline and ongoing dialogue with C&I and other customers for business spanning FY28 to FY31, supporting its longer-term growth outlook.
+  - Management believes the current INR 12,000 crore export base from India could eventually triple, while supplier diversification, manufacturing initiatives and broader COGS programs are being used to mitigate commodity risk.
+  - Management said the DevCo model will help maintain pipeline momentum, and the company intends to focus on closing quality orders at regular intervals rather than pursuing a rush to meet quarterly run-rate targets.
+  - The 900 MW of announced DevCo orders are expected to reach COD within the next 18 months and are backed by land already available, while year 3 to 5 opportunities will be announced later.
+  - The company has reorganized the business by appointing three regional chief project officers with independent teams, and expects this structure to improve efficiencies and sharpen commissioning over the next 12 to 18 months.
+  - Management expects sharper commissioning on the ground over the next 12 to 18 months and said capacity should not constrain growth, with project pull, the healthy order book and the future DevCo strategy expected to support utilization and the guided 25% CAGR.
+  - Suzlon outlined FY31 targets under its Suzlon 2.0 plan, including increasing India market share from 30% to 33% to 40%, expanding the order book from 6 GW to 15 GW, and lifting annual sales to close to 10 GW.
+  - Management also targeted a 3 GW export order book and 1 GW of export sales by FY31, while saying the company’s 4,500 MW manufacturing base built on 3.3 MW turbines can be expanded further with new blade plants as it moves to higher turbine sizes.
+  - Deferred tax asset recognition on unabsorbed losses will be assessed as an annual exercise, with the next evaluation expected in March 2027 based on profitability projections and auditor discussions.
+  - Management expects export order reporting to improve next year as technical issues are resolved, with the Blue Sky 5 MW and 6.3 MW turbines in advanced certification and local grid-requirement studies in Europe and the 2 MW turbine seeing demand in repowering and selected geographies, but still requiring local-country certification before orders can be reported.

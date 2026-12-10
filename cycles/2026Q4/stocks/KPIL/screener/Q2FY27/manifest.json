@@ -1,0 +1,16 @@
+{
+  "ticker": "KPIL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/KPIL/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://kalpataruprojects.com/api/view-file/Earnings%20Call%20Transcript%20Q2%20FY27.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23431098/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aa471fd5-764a-4c79-9732-96785b3ad1cc.pdf",
+    "rec": "https://kalpataruprojects.com/api/view-file/Earnings%20Call%20Audio%20Q2%20&%20H1%20FY27.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

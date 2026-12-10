@@ -1,0 +1,16 @@
+{
+  "ticker": "WABAG",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/WABAG/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c8a0024b-1f14-4ee2-9b1b-2eedf097b909.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23406099/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3a5a4f6d-cc4f-4d77-95be-5a58abf10bd4.pdf",
+    "rec": "https://www.wabag.com/wp-content/uploads/2026/11/Q2-H1-FY27_Conference-call-audio.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

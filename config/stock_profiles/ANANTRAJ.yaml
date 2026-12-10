@@ -1,5 +1,7 @@
 ticker: ANANTRAJ
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/ANANTRAJ/ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json", kind: deck, period: "Q2 FY27 / H1 FY27 (deck; cover letter dated 28 Oct 2026)", doc_date: 2026-10-28}
@@ -8,13 +10,13 @@ template_fit: partly_fits
 template_fit_reason: "Residential and commercial projects are realty (sold or leased), valued on NAV. Data centres and cloud (Ashok Cloud) are about 17% of Q2 revenue (d) 115.41 / 661.53 and are a separate infrastructure business. Hotels and leased commercial space (annuity) are not split out in revenue, so the rent_owner part is not sized."
 template_fit_source: "deck p.8 (DC revenue); deck p.14, p.23-24 (annuity assets)"
 segments:
-  - {name: "Residential (Sector 63A Gurugram and other sites)", what_it_does: "Luxury apartments, independent floors, plots and villas, group housing (The Estate Floors, Ashok Estate, The Estate Apartments, The Estate Residences, Birla Navya JV, Anant Raj Estate Phases IV and V, The Estate One upcoming)", share: "not_in_this_document (no split of revenue by segment)", base: "n/a", source: "deck p.16, p.18-20"}
+  - {name: "Residential (Sector 63A Gurugram and other sites)", what_it_does: "Luxury apartments, independent floors, plots and villas, group housing (The Estate Floors, Ashok Estate, The Estate Apartments, The Estate Residences, Anant Raj Estate Phases IV and V, The Estate One upcoming)", share: "not_in_this_document (no split of revenue by segment)", base: "n/a", source: "deck p.16, p.18-20"}
   - {name: "Affordable housing (Aashray II, Tirupati, AP)", what_it_does: "Affordable housing: 1,848 units on 10.14 acres; completion expected June 2027; 2,663 affordable units already completed", share: "not_in_this_document", base: "n/a", source: "deck p.14, p.20"}
   - {name: "Commercial leasing (Ashok Tower, Sector 44, Anant Raj Tech Park Panchkula)", what_it_does: "Leased commercial space; Sector 44 building fully leased; Panchkula part leased; Ashok Tower under development", share: "not_in_this_document", base: "n/a", source: "deck p.23"}
   - {name: "Hotels (Bel-La Monde, Chattarpur; Bellanta Resorts)", what_it_does: "Operating hotels with leased space: 70,000 sq ft and 90,000 sq ft operational; FSI expansion planned", share: "not_in_this_document", base: "n/a", source: "deck p.24"}
   - {name: "Data centres and cloud (Ashok Cloud, to be demerged)", what_it_does: "Colocation and cloud (IaaS, AI-ready), MeitY sovereign cloud empanelment; 28 MW IT load live (21 MW Manesar + 7 MW Panchkula)", share: "Rs 115.41 cr = 17.4% of Q2 revenue (d) 115.41 / 661.53; H1 Rs 205.41 cr", base: "Q2 FY27 revenue from operations (incl. DC)", source: "deck p.8, p.10, p.29"}
   - {name: "Anant Raj Cloud Singapore Pte. Ltd.", what_it_does: "Wholly owned subsidiary to source clients from Singapore and Southeast Asia; MoU with Government of Haryana and Orange Business Services Singapore", share: "not_in_this_document", base: "n/a", source: "deck p.10, p.11"}
-  - {name: "Birla Navya (JV with Birla Estate Pvt Ltd)", what_it_does: "JV residential project: 191 plots and 764 luxury independent floors in 4 phases", share: "not_in_this_document (JV stake not stated)", base: "n/a", source: "deck p.20"}
+  - {name: "Joint development receipts (Birla Navya, developed and sold by Birla Estates)", what_it_does: "Anant Raj's share of a project developed and sold by Birla Estates; company estimate Rs 1,000 cr across all phases", share: "not_in_this_document", base: "n/a", source: "deck p.20"}
 company_leads_with:
   - {fact: "Q2 FY27 revenue Rs 661.53 cr, +4.87% YoY; EBITDA Rs 215.37 cr, +21.04% YoY (EBITDA includes other income); PAT Rs 156.49 cr, +13.25% YoY", period: "Q2 FY27", base: "not stated (includes DC)", source: "deck p.8"}
   - {fact: "Data centre, infrastructure and allied services revenue Rs 115.41 cr in Q2 and Rs 205.41 cr in H1", period: "Q2 FY27 / H1 FY27", base: "not stated", source: "deck p.8"}
@@ -26,13 +28,13 @@ company_leads_with:
 kpis:
   - {id: revenue_q2, name_in_document: "Revenue from Operations (including income from Data Centers)", unit: "Rs cr", disclosed: yes, where: "deck p.5 (chart), p.8", kind: own, latest: {value: 661.53, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
   - {id: ebitda_q2, name_in_document: "EBITDA (includes other income)", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.8", kind: own, latest: {value: 215.37, period: "Q2 FY27", base: "includes other income", source: "deck p.8"}}
-  - {id: ebitda_margin_q2, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 31.72, period: "Q2 FY27", base: "not stated (see flags)", source: "deck p.8"}}
+  - {id: ebitda_margin_q2, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 31.72, period: "Q2 FY27", base: "total income incl. other income (implied, d)", source: "deck p.8"}}
   - {id: pbt_q2, name_in_document: "PBT", unit: "Rs cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 187.78, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
   - {id: pat_q2, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.8", kind: own, latest: {value: 156.49, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
-  - {id: pat_margin_q2, name_in_document: "PAT margin", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 23.05, period: "Q2 FY27", base: "not stated (see flags)", source: "deck p.8"}}
+  - {id: pat_margin_q2, name_in_document: "PAT margin", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 23.05, period: "Q2 FY27", base: "total income incl. other income (implied, d)", source: "deck p.8"}}
   - {id: dc_revenue_q2, name_in_document: "Revenue from Data Center, Infrastructure and Allied services", unit: "Rs cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 115.41, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
   - {id: dc_revenue_h1, name_in_document: "Revenue from Data Center, Infrastructure and Allied services (H1)", unit: "Rs cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 205.41, period: "H1 FY27", base: "not stated", source: "deck p.8"}}
-  - {id: revenue_h1, name_in_document: "H1 revenue", unit: "Rs cr", disclosed: yes, where: "deck p.6 (chart), p.8 (text)", kind: own, latest: {value: 1293, period: "H1 FY27 (chart value)", base: "not stated", source: "deck p.6"}, alt_value: {value: 1223.20, period: "labelled H1 FY27 on deck p.8 text; the p.6 chart labels 1,223 as H1 FY26", source: "deck p.8 (see flags)"}}
+  - {id: revenue_h1, name_in_document: "H1 revenue", unit: "Rs cr", disclosed: yes, where: "deck p.6 (chart), p.8 (text)", kind: own, latest: {value: 1293, period: "H1 FY27", base: "not stated", source: "deck p.6"}}
   - {id: ebitda_h1, name_in_document: "EBITDA H1 (includes other income)", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.8", kind: own, latest: {value: 418.11, period: "H1 FY27", base: "includes other income", source: "deck p.8"}}
   - {id: pat_h1, name_in_document: "PAT H1", unit: "Rs cr", disclosed: yes, where: "deck p.6, p.8", kind: own, latest: {value: 305.68, period: "H1 FY27", base: "not stated", source: "deck p.8"}}
   - {id: operational_dc_capacity, name_in_document: "Operationalised data centre campuses (combined capacity)", unit: "MW IT load", disclosed: yes, where: "deck p.10, p.29", kind: own, latest: {value: 28, period: "Oct 2026", base: "IT load", source: "deck p.10"}}
@@ -51,10 +53,22 @@ guidance:
   - {item: "Ashok Tower completion", status: given, value: "FY2029; lease rental expected Rs 100 per sq ft per month", source: "deck p.23"}
   - {item: "Another group housing licence", status: given, value: "expected in Q3 of the current year (deck Oct 2026); not confirmed in pack", source: "deck p.9"}
   - {item: "Anant Raj Estate Phase V approvals (9.11875 acres)", status: given, value: "expected in Q4 FY27", source: "deck p.9"}
-  - {item: "Birla Navya Phase III deliveries", status: given, value: "planned by end FY28 (deck p.9); completion by April 2027 (deck p.20): see flags", source: "deck p.9, p.20"}
-  - {item: "Expected cash flow, Avarna / Birla Navya", status: given, value: "Rs 1,000 cr across all phases (incl. received and to be received, company's estimate)", source: "deck p.20"}
+  - {item: "Birla Navya Phase III deliveries (project of Birla Estates; drives Anant Raj's joint development receipts)", status: given, value: "planned by end FY28 (deck p.9); third phase completion by April 2027 (deck p.20)", source: "deck p.9, p.20"}
+  - {item: "Anant Raj's expected cash flow from the Birla Navya joint development (Avarna)", status: given, value: "Rs 1,000 cr across all phases (incl. received and to be received, company's estimate)", source: "deck p.20"}
   - {item: "Capacity of 50 MW Andhra Pradesh DC: direct investment", status: given, value: "about Rs 4,500 cr by ARCPL in 2 phases", source: "deck p.29"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, presales_vs_guide]
+  cross_check: [pb, implied_dc_value]
+  not_used: ["pe_ltm and pe_on_5y_avg_eps (group P/E mixes a developer with a data centre business; revenue booked on completion)", "ev_ebitda_ttm on group numbers (inventory and non-DC income distort it)"]
+  reason: "Developer with a data centre business to be demerged: value the realty and the data centre parts separately, not on one group multiple."
+  follows: "realty/residential_developers note section 4 for the realty part and ai_dc/dc_platforms note section 4 for the DC part (sum of the parts, implied DC value as cross-check). Birla Navya is a Birla Estates project: Anant Raj holds only joint-development receipts, kept as a small separate part, not read as pre-sales."
+  sotp_parts:
+    - {part: "Realty (residential, affordable, hotels, commercial leasing, land bank)", method: "nav and pre-sales", input: "project estimated revenue, hotel expansion rentals, land bank (deck p.14, p.19-24); no pre-sales guide in profile"}
+    - {part: "Data centres and cloud (Ashok Cloud, to be demerged)", method: "ev per contracted MW against build cost, or DCF of contracted rent", input: "live MW and AP 50 MW project cost (deck p.29); demerger ratio (deck p.12); contracted MW and DC revenue not_in_profile"}
+    - {part: "Birla Navya joint-development receipts (Birla Estates project)", method: "present value of the company's estimated receipts across phases, small part at most", input: "company estimate across all phases (deck p.20); timing of receipts not_in_profile"}
+  needs_input: ["nav: company NAV not computed by code; not in valuation_inputs", "presales_vs_guide: from deck/concall, not computed by code; no guide in profile", "implied_dc_value: not computed by code; needs share price and share count, not in profile (code uses workbook market cap)", "sotp: DC contracted MW (as against live MW) and DC EBITDA not_in_profile", "sotp: Birla Navya receipt timing and discount basis not_in_profile", "net_debt_cr: only FY25 net debt in deck (p.7); FY26 not in deck, code uses Mar-26 freeze", "demerger: record date not stated; the holder's split after the demerger is unconfirmed"]
 valuation_inputs:
   - {fact: "Net debt Rs 50 cr at FY25 (FY24 Rs 306 cr, FY21 Rs 1,626 cr); FY26 net debt not in the deck", balance_sheet_date: "FY25 (March year-end not stated in deck)", base: "not stated", source: "deck p.7"}
   - {fact: "Estimated revenue (company estimates, not guidance): The Estate One Rs 2,180 cr (0.90 msf saleable); another luxury group housing Rs 2,886 cr (1.20 msf saleable); The Estate Apartments Rs 750 cr; Aashray II Rs 350 cr", base: "project level", source: "deck p.19, p.20"}
@@ -75,9 +89,4 @@ break_signals:
   - {signal: "Scheme of arrangement: NOCs from stock exchanges and SEBI still awaited", source: "deck p.10"}
 web_facts: []
 flags:
-  - {type: total_mismatch, detail: "H1 FY27 revenue: deck p.6 chart shows H1FY26=1,223 and H1FY27=1,293 (Rs cr); deck p.8 text labels Rs 1,223.20 cr as the H1 FY27 revenue and reads 'grew by Rs 1,292.93 % YoY' (garbled); the H1 FY26 EBITDA margin wording on p.8 also says H1 FY26 for the H1 FY27 figures"}
-  - {type: total_mismatch, detail: "Margins do not match the stated revenue: Q2 EBITDA 215.37 / 661.53 = (d) 32.55% vs stated 31.72% (deck p.8); Q2 PAT 156.49 / 661.53 = (d) 23.66% vs stated 23.05%. Both stated margins imply a denominator of about Rs 679 cr (d) 215.37 / 0.3172 = 678.9 and 156.49 / 0.2305 = 678.9. H1: 418.11 / 0.3144 = (d) 1,330 vs H1 revenue 1,293 or 1,223. Q2 FY26 base: 178 / 631 = (d) 28.2% vs stated 27.76% (deck p.5, p.8)"}
-  - {type: total_mismatch, detail: "Birla Navya Phase III timing: 'deliveries planned by end of FY28' (deck p.9) vs 'completion of third phase by April 2027' (deck p.20)"}
-  - {type: total_mismatch, detail: "Birla Navya Phase IV launch: 2024 'Launched Birla Phase 4' (deck p.15 timeline) vs 'fourth phase launched in March 2025' (deck p.20)"}
   - {type: total_mismatch, detail: "Leasable area: deck p.34 says 1.92 msf commercial leasable, 'fully leased under long-term agreements'; deck p.23 says Anant Raj Tech Park Panchkula part of building is leased, and Ashok Tower is not built. Listed operating leasable areas on p.23-24 sum to (d) 0.12 + 0.44 + 0.07 + 0.09 = 0.72 msf"}
-  - {type: total_mismatch, detail: "Ashok Estate status: 'nearing completion' (deck p.9) vs 'development of infrastructure completed; possession delivered in record time' (deck p.19)"}

@@ -1,0 +1,16 @@
+{
+  "ticker": "PGINVIT",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/PGINVIT/consolidated/",
+  "entry": {
+    "period": "Dec 2026",
+    "period_dt": "2026-12-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=91665792-fafd-4b44-9c9a-a9c5ba299d8f.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23436030/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bfa24768-f3e6-4130-a4a1-dc27f0fe6090.pdf",
+    "rec": "https://www.pginvit.in/uploads/84b8f924-135f-419b-aab8-1bd1c3f88ef3/ICICISec-PowergridInfra-Nov25-2026%20%281%29.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

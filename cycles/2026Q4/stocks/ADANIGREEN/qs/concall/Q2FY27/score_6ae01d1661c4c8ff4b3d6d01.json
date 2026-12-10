@@ -1,0 +1,33 @@
+{
+  "part": "concall",
+  "ticker": "ADANIGREEN",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-26T16:18:09.000Z",
+  "mgs": 8,
+  "rss": 6,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Operational capacity crossed 20 GW, reaching 20.8 GW; energy sales up 32% YoY to 25.7 BUs, revenue from power supply up 36% to INR 8,299 crores, and EBITDA up 41% to INR 7,957 crores with a 93% margin",
+      "Delivered commissioning of 3 GWh BESS in the quarter, taking installed storage to 6.6 GWh (>50% of India’s operational BESS), with confidence to exceed 10 GWh this year",
+      "Q2 power-supply revenue grew 45% YoY to INR 4,019 crores and EBITDA from power supply rose 51% to INR 3,835 crores (92% margin), evidencing operating momentum",
+      "FY27 commissioning target of 4.5–5 GW reiterated with readiness to accelerate once corridors are available; BOS and infrastructure already in place to enable rapid module installation",
+      "Balance-sheet/contracting de-risking: 25-year PPAs replacing merchant exposure, 72–73% fixed-rate loans, and rating improvements expected to lower borrowing costs by 20–25 bps on upgraded assets"
+    ],
+    "rss": [
+      "Curtailment has already reduced realized earnings: H1 FY27 EBITDA reported at INR 8,276 crores would have been close to INR 9,000 crores absent curtailment",
+      "Transmission/evacuation delays at Khavda: Phase 3 lines pushed to next quarter from year-end; second 7 GW line also slipping with ROW issues, timing outside the company’s control",
+      "Exposure to unscheduled power remains uncompensated; payment applies only to scheduled volumes, directly impacting revenue realization during curtailments",
+      "Mitigations are in progress but not fully proven: accelerated BESS (3 GWh commissioned in quarter; 6.6 GWh total, targeting >10 GWh this year) positioned as ‘virtual transmission’ to absorb curtailed output",
+      "Contractual and operational buffers exist (take-or-pay PPAs with deemed generation when grid backs down for scheduled power; BOS readiness), but full normalization depends on external corridor readiness"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:56:48+00:00",
+  "source": {
+    "ann_id": "6ae01d1661c4c8ff4b3d6d01",
+    "run_name": "ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01"
+  },
+  "sector": "Renewable energy / power utility"
+}

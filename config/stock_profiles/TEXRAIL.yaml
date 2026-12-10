@@ -1,0 +1,74 @@
+ticker: TEXRAIL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TEXRAIL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (standalone; order book at 30-Sep-26)", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/TEXRAIL/concall/Q2FY27/OverallSummary_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-17}
+  - {path: "cycles/2026Q4/stocks/TEXRAIL/concall/Q2FY27/Pos_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-17}
+  - {path: "cycles/2026Q4/stocks/TEXRAIL/concall/Q2FY27/Neg_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-17}
+  - {path: "cycles/2026Q4/stocks/TEXRAIL/concall/Q2FY27/Plan_TEXRAIL_Q2FY27_6afd1e17513529a3b5cf89b5.json", kind: concall_summary, period: "Q2 FY27 and outlook", doc_date: 2026-11-17}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Freight cars and wagons are an equipment maker's core, but Indian Railways orders have fallen from 65% to 1% of the book, so there is no upcycle in the core. Infra-Electrical (about 28% of Q2 revenue) is contracting, and steel foundry is a commodity-input converter. Nearest label used."
+template_fit_source: "deck p.7, p.9, p.3, p.14"
+segments:
+  - {name: "Freight Car Division (wagons and rolling stock; Indian Railways, private and export)", what_it_does: "Freight wagons (20+ variants), locomotive and component supply; export and private wagons now the bulk of the book", share: "62.3% of Q2 FY27 standalone revenue (d) 538 / 863", base: "standalone Q2 FY27 revenue Rs 538 Cr", source: "deck p.7, p.10"}
+  - {name: "Steel foundry (within Freight Car Division)", what_it_does: "Railway castings for freight cars; exports a major part of volume", share: "not_in_document (revenue split not given)", base: "capacity 33,000 MTPA Belgharia and 15,000 MTPA Raipur (d) = 48,000 MTPA", source: "deck p.14, p.3; concall: Plan_TEXRAIL bullet on H1 dispatches"}
+  - {name: "Export rolling stock (within Freight Car Division)", what_it_does: "South Africa turnkey wagons, locomotives and components (Tsiko Africa Logistics / Barberry Holdings); locomotives from India under Make in India", share: "not_in_document; order values Rs 4,045 Cr and Rs 1,282 Cr", base: "order book Rs 5,327 Cr (d) 4,045 + 1,282", source: "deck p.8, p.9; concall: Plan_TEXRAIL bullet on South African contracts"}
+  - {name: "Infra - Electrical (electrical contracting, signalling and telecom works)", what_it_does: "Electrical and signalling contracts for railways (e.g. South Central Railway Rs 192 Cr); EPC business turned marginally profitable", share: "27.9% of Q2 FY27 standalone revenue (d) 240 / 863", base: "standalone Q2 FY27 revenue Rs 240 Cr", source: "deck p.7, p.8, p.10; concall: OverallSummary_TEXRAIL (electrical contracting)"}
+  - {name: "Infra - Rail & Green Energy (rail infrastructure, track, interlocking, green energy)", what_it_does: "Interlocking, ballastless track and rail infra contracts (e.g. Southern Railway Rs 187 Cr, Kochi Metro Rs 130 Cr); renewable energy entry announced", share: "9.8% of Q2 FY27 standalone revenue (d) 85 / 863", base: "standalone Q2 FY27 revenue Rs 85 Cr", source: "deck p.7, p.8, p.10, p.12"}
+  - {name: "Touax Texmaco Railcar Leasing (34%, within other subsidiaries and JVs)", what_it_does: "Long-term leasing of freight cars to private logistics and industrial companies in India; Trinity Rail added as JV partner", share: "34% stake", base: "not in revenue split; order book share 8.8% for other subsidiaries and JVs", source: "deck p.14, p.5, p.7"}
+  - {name: "Nymwag Texmaco (51%, within other subsidiaries and JVs)", what_it_does: "Freight wagons and railway components for IR, private and export markets", share: "51% stake", base: "as above", source: "deck p.14"}
+  - {name: "Wabtec Texmaco (40%, within other subsidiaries and JVs)", what_it_does: "Braking systems and components for Indian and US markets", share: "40% stake", base: "as above", source: "deck p.14"}
+  - {name: "Saira Asia (51%, within other subsidiaries and JVs)", what_it_does: "Passenger coach railway interiors in Vadodara; passenger mobility is a stated growth area", share: "51% stake", base: "as above", source: "deck p.14, p.12"}
+  - {name: "Defence (Texmaco Defence Technologies Ltd, TDTL)", what_it_does: "Entry into defence manufacturing; Vagus Def Tech and Aerospace Fund acquired 30% of TDTL; around Rs 200 Cr capex earmarked for defence", share: "Texmaco's remaining stake not stated", base: "n/a", source: "deck p.5, p.12; concall: Plan_TEXRAIL bullet on defence capex"}
+  - {name: "Wheels and wheelsets JV (planned, with Bochumer Verein Verkehrstechnik, Germany)", what_it_does: "MoU of 27-Aug-26 to explore an India JV for wheels, wheelsets and axles; 12-month exclusivity; concall says a more complete integrated JV is intended", share: "not_in_document", base: "n/a", source: "deck p.12; concall: Plan_TEXRAIL bullet on wheel business"}
+  - {name: "RVNL JV (named in concall only)", what_it_does: "JV in place; waiting for a right-sized tender; possible meaningful order within the current fiscal year", share: "not_in_document", base: "n/a", source: "concall: Plan_TEXRAIL bullet on RVNL JV"}
+  - {name: "Kavach signalling and safety systems (adjacency, not yet a revenue line)", what_it_does: "Building capabilities in rail signalling and train protection; Kavach solutions for India", share: "not_in_document", base: "n/a", source: "deck p.5, p.12"}
+  - {name: "Renewable energy (adjacency, entry stage)", what_it_does: "Entry into renewable energy; 10 MW captive solar plant at Raipur for the group", share: "not_in_document", base: "n/a", source: "deck p.12, p.13"}
+company_leads_with:
+  - {fact: "Indian Railways share of the order book fell from 65% in FY23 (Rs 5,618 Cr) to 1% at Sep-26 (Rs 109 Cr of Rs 9,983 Cr); the non-IR book is Rs 9,874 Cr", period: "FY23 to Sep-26", base: "standalone order book (excludes subsidiaries and JVs)", source: "deck p.9"}
+  - {fact: "Two South African orders in the book: Rs 4,045 Cr (Tsiko Africa Logistics and Barberry Holdings; wagons, locomotives, components) and Rs 1,282 Cr (Wabtec ES43ACi locomotives), together Rs 5,327 Cr, about 49% of the Rs 10,940 Cr consolidated book (d); award date not given", period: "order book at 30-Sep-26", base: "consolidated order book", source: "deck p.8, p.6"}
+  - {fact: "Growth engines in the standalone book: export wagons Rs 5,883 Cr, private wagons Rs 1,207 Cr, rail infra and electrification Rs 2,589 Cr (total Rs 9,679 Cr, d); FCD Rs 195 Cr extra", period: "Sep-26", base: "standalone order book", source: "deck p.9"}
+  - {fact: "Q2 FY27 revenue Rs 863 Cr: -31.3% YoY (Rs 1,257 Cr) and +14.6% QoQ (Rs 753 Cr); Freight Car +3.8% QoQ, Infra-Electrical +37.6%, Infra-Rail +41.7%", period: "Q2 FY27", base: "standalone", source: "deck p.16, p.5, p.10"}
+  - {fact: "Consolidated order book Rs 10,940 Cr at 30-Sep-26, up 10.2% in the quarter; 1,106 wagons sold in Q2", period: "Q2 FY27 / 30-Sep-26", base: "consolidated order book; wagons standalone", source: "deck p.6, p.7, p.4 footnote"}
+  - {fact: "Q2 FY27 PAT Rs 36 Cr vs Rs 62 Cr in Q2 FY26 (-41.6%) and Rs 52 Cr in Q1 (Q1 included a Rs 20 Cr deferred tax reversal); EBITDA Rs 88 Cr, margin 10.2% (down 69 bps YoY)", period: "Q2 FY27", base: "standalone", source: "deck p.4, p.16"}
+  - {fact: "CRISIL upgraded long-term bank facilities to A+/Stable (Oct-26); CRISIL ESG score 51 (Oct-25) to 59", period: "Oct-26", base: "company", source: "deck p.11, p.6, p.13"}
+memory_draft_check: []
+kpis:
+  - {id: revenue_standalone, name_in_document: "Revenue from operations", unit: "Rs Cr", disclosed: yes, where: "deck p.4, p.16", kind: own, latest: {value: 863, period: "Q2 FY27", base: "standalone", source: "deck p.16"}}
+  - {id: ebitda_standalone, name_in_document: "EBITDA (includes other income)", unit: "Rs Cr", disclosed: yes, where: "deck p.4, p.16", kind: own, latest: {value: 88, period: "Q2 FY27", base: "standalone", source: "deck p.16"}}
+  - {id: pat_standalone, name_in_document: "Profit after tax", unit: "Rs Cr", disclosed: yes, where: "deck p.4, p.16", kind: own, latest: {value: 36, period: "Q2 FY27", base: "standalone", source: "deck p.16"}}
+  - {id: order_book_consolidated, name_in_document: "Consolidated order book", unit: "Rs Cr", disclosed: yes, where: "deck p.6, p.7", kind: own, latest: {value: 10940, period: "30-Sep-26", base: "consolidated", source: "deck p.7"}}
+  - {id: order_book_standalone, name_in_document: "Order book excluding subsidiaries and JVs", unit: "Rs Cr", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 9983, period: "30-Sep-26", base: "standalone", source: "deck p.9"}}
+  - {id: ir_share_order_book, name_in_document: "Indian Railways share of total order book", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 1, period: "30-Sep-26", base: "standalone", source: "deck p.9"}}
+  - {id: net_debt_equity, name_in_document: "Net debt / equity", unit: "x", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 0.23, period: "30-Sep-26", base: "standalone", source: "deck p.11"}}
+guidance:
+  - {item: "Phasing of FY27", status: given, value: "H1 muted; H2 much stronger rebound; results to improve from next quarter", perimeter: "perimeter not stated", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (H1 and H2 bullets)"}
+  - {item: "EBITDA margin", status: given, value: "retained or improved from current levels", perimeter: "perimeter not stated", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (margin bullet)"}
+  - {item: "Order execution", status: given, value: "about Rs 8,000 Cr freight rolling stock and Rs 3,000-3,500 Cr infra and components orders to execute across FY27 and FY28; rolling stock executable over next 10 quarters", perimeter: "order book as described by company (consolidation not stated)", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions; Pos_TEXRAIL_Q2FY27 (order visibility)"}
+  - {item: "Steel foundry dispatches H1 FY27", status: given, value: "35,000-40,000 MT, exports 25%-30% of volume", perimeter: "steel foundry, H1 FY27", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (foundry bullet)"}
+  - {item: "Core and adjacency topline", status: given, value: "core Rs 4,000-5,000 Cr topline; adjacencies Rs 5,000-6,000 Cr targeted", perimeter: "company core vs adjacencies; consolidation not stated", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (diversification bullet)"}
+  - {item: "South African order timing", status: given, value: "turnkey wagon and locomotive deliveries across FY27, FY28 and one further quarter, then 15 years maintenance; revenue from SA starts next fiscal year", perimeter: "South Africa export contracts", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (South Africa bullets)"}
+  - {item: "Capex and funding", status: given, value: "about Rs 200 Cr earmarked for defence; growth and maintenance capex funded from operating surplus; no short-term debt need", perimeter: "perimeter not stated", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (capex bullets)"}
+  - {item: "Indian Railways orders", status: none_stated_by_company, value: "demand expected to persist; no timing given for future orders", perimeter: "Indian Railways", source: "concall: Plan_TEXRAIL_Q2FY27 planned_actions (IR bullet)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Standalone total debt Rs 744 Cr (long-term 185 + short-term 559); cash and equivalents Rs 196 Cr; net debt Rs 548 Cr (d) 744 - 196; deck cash 196 = cash 56 + other bank balances 126 + current investments 14 (d) per balance sheet", balance_sheet_date: "30-Sep-26", base: "standalone", source: "deck p.11, p.17"}
+  - {fact: "Standalone equity Rs 2,389 Cr (equity share capital Rs 41 Cr; other equity Rs 2,349 Cr)", balance_sheet_date: "30-Sep-26", base: "standalone", source: "deck p.11, p.17"}
+  - {fact: "H1 FY27 standalone PAT Rs 88 Cr with basic EPS Rs 2.16; implied share count about 40.7 Cr (d) 88 / 2.16; share count not stated in deck", share_count: "not stated; implied about 40.7 Cr (d)", source: "deck p.16"}
+  - {fact: "Consolidated order book Rs 10,940 Cr at 30-Sep-26; standalone Rs 9,983 Cr; difference about Rs 957 Cr from subsidiaries and JVs (d)", balance_sheet_date: "30-Sep-26", base: "consolidated and standalone", source: "deck p.6, p.7, p.9"}
+  - {fact: "Q2 FY27 standalone revenue by division: Freight Car Rs 538 Cr (62.3%); Infra-Electrical Rs 240 Cr (27.9%); Infra-Rail and Green Energy Rs 85 Cr (9.8%); sums to Rs 863 Cr (d)", base: "standalone Q2 FY27", source: "deck p.7, p.10"}
+  - {fact: "H1 FY27 standalone: revenue Rs 1,616 Cr (-25.4% YoY), EBITDA Rs 169 Cr, PBT Rs 95 Cr (d) 51 + 44, PAT Rs 88 Cr", base: "standalone H1 FY27", source: "deck p.16, p.4"}
+  - {fact: "Ratings: CRISIL long-term bank facilities A+/Stable (Oct-26); CARE long-term A (Stable) (Jul-26); CARE short-term A1", base: "company", source: "deck p.11"}
+  - {fact: "Net debt / EBITDA 1.60x (Sep-26 annualised, deck) vs 0.80x (Mar-26) and 1.40x (Mar-25)", base: "standalone, annualised", source: "deck p.11"}
+  - {fact: "Group stakes: Touax Texmaco 34%; Nymwag Texmaco 51%; Wabtec Texmaco 40%; Saira Asia 51%; TDTL 30% sold to Vagus Def Tech and Aerospace Fund (Texmaco's residual stake not stated)", base: "stakes as stated", source: "deck p.14, p.5"}
+break_signals:
+  - {signal: "Indian Railways order book down Rs 5,509 Cr since FY23 (Rs 5,618 Cr to Rs 109 Cr); core wagon demand now export and private", source: "deck p.9"}
+  - {signal: "Revenue down 31.3% YoY in Q2 (Rs 1,257 Cr to Rs 863 Cr) and 25.4% in H1; EBITDA margin down 69 bps YoY to 10.2%", source: "deck p.16"}
+  - {signal: "Debt up: standalone net debt Rs 342 Cr (Mar-26) to Rs 548 Cr (Sep-26); cash down from Rs 392 Cr to Rs 196 Cr; total debt Rs 734 Cr to Rs 744 Cr (d)", source: "deck p.11"}
+  - {signal: "Receivables: trade receivables Rs 1,247 Cr at Sep-26 vs H1 revenue Rs 1,616 Cr, about 141 days on annualised H1 (d) 1,247 / (1,616 x 2) x 365; trade payables down from Rs 597 Cr to Rs 505 Cr (d) -15%", source: "deck p.17, p.16"}
+  - {signal: "Current provisions Rs 744 Cr (Sep-26) and Rs 739 Cr (Mar-26); concall reports a Rs 700 Cr provision made for geopolitical uncertainty, but the deck has no note on it and the rationale is not in the pack", source: "deck p.17; concall: Neg_TEXRAIL_Q2FY27 (provisioning bullet)"}
+  - {signal: "Q1 PAT Rs 52 Cr included a Rs 20 Cr deferred tax liability reversal; underlying Q1 PAT about Rs 32 Cr (d)", source: "deck p.4"}
+web_facts: []
+flags: []

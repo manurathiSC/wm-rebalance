@@ -6,6 +6,9 @@ Tier B = the stocks pulled in stage 2 (stage2/pull_summary.csv). For each one:
                                returns, concall, QS rationales, brokers, PPT, news, manager comments, sub-sector KPIs
                                to extract. Every section names its source file. Nothing is summarised or scored here.
   stage3/gaps.csv              all gaps, one row per (ticker, field)
+Revision 2026-12-10 (stock-first): the pack also carries A the stock profile, B this stock's rows of kpi_values.csv
+(the fixed fetch: the card no longer extracts numbers) and C the computed valuation block (valuation_metrics.csv + the
+profile's valuation method, shown as PROPOSED until the manager approves it). `build_card_packs` rebuilds only some stocks.
 Order of sources is the data contract: S3 first (frozen in stage 2), screener.in only where S3 lacks the quarter
 (stage 3a), DB for news / comments / prices. finlens and DB concall_data are copies of S3 and are not read.
 """
@@ -13,7 +16,7 @@ import csv
 import datetime as dt
 import json
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from . import config, sources
 
@@ -158,6 +161,112 @@ def _opt_in_lines(row, metrics):
             "Sub-sector opt-in metric; context, not a mark."]
 
 
+# ---- stock-first sections: profile, KPI values, valuation block --------------------------------------------------
+KPI_STATUS_GAP = ("not_found", "not_disclosed")
+
+
+def _short(src):
+    """cycles/2026Q4/stocks/POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt -> screener/Q2FY27/ppt_Nov_2026.txt"""
+    return re.sub(r"^cycles/[^/]+/stocks/[^/]+/", "", str(src or "").replace("\\", "/"))
+
+
+def shared_ids(roles):
+    """{kpi id: sub-sector} of `shared: true` KPIs in the sector yaml for this stock's sub-sector(s)."""
+    out = {}
+    for r in roles:
+        for kp in _kpis(r["portfolio"], r["subsector"]) or []:
+            if kp.get("shared") and kp.get("id"):
+                out[kp["id"]] = r["subsector"]
+    return out
+
+
+def kpi_rows(cycle, t):
+    p = config.cycle_dir(cycle) / "data" / "kpi" / "kpi_values.csv"
+    return [r for r in _csv(p) if r["ticker"] == t]
+
+
+def valuation_rows(cycle, t):
+    p = config.cycle_dir(cycle) / "data" / "valuation" / "valuation_metrics.csv"
+    return [r for r in _csv(p) if r["ticker"] == t]
+
+
+def _cell(x, n=140):
+    return str(x or "").replace("|", "/").replace("\n", " ")[:n]
+
+
+def profile_section(t):
+    """A. the stock profile, verbatim (config/stock_profiles/<T>.yaml)."""
+    pf = config.CONFIG / "stock_profiles" / f"{t}.yaml"
+    if not pf.exists():
+        return ["## A. Stock profile", "", f"No profile file `config/stock_profiles/{t}.yaml`. Say so on the card; mark from the KPI rows only.", ""], {}
+    txt = pf.read_text(encoding="utf-8")
+    d = config.load_yaml(pf) or {}
+    val = d.get("valuation") or {}
+    L = ["## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/%s.yaml`)" % t, "",
+         f"Profile status: **{d.get('status')}**" + (f" (approved {d.get('approved_on')})" if d.get("approved_on") else "")
+         + f"; valuation section status: **{val.get('status', 'none')}**. Use `kpis` for what to mark, `guidance` for the company's own "
+         "targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. "
+         "A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.", "",
+         "```yaml", txt.rstrip(), "```", ""]
+    return L, d
+
+
+def kpi_section(cycle, t, roles, rows):
+    """B. this stock's rows of kpi_values.csv (the fixed fetch). Valuation ids (val_*) are shown in C."""
+    sh = shared_ids(roles)
+    kp = [r for r in rows if not r["kpi_id"].startswith("val_")]
+    L = [f"## B. KPI values for {t} (`cycles/{cycle}/data/kpi/kpi_values.csv`, {len(kp)} rows; the fixed quarterly fetch)", "",
+         "Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were "
+         "read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | "
+         "definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers "
+         "(you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.", ""]
+    if not kp:
+        return L + ["**No rows for this stock.** Mark nothing from memory; say \"no fetched KPI values\" under Data gaps.", ""]
+    own = [r for r in kp if not r["kpi_id"].startswith("guidance_") and r["kpi_id"] != "profile_may_be_stale"]
+    gd = [r for r in kp if r["kpi_id"].startswith("guidance_")]
+    stale = [r for r in kp if r["kpi_id"] == "profile_may_be_stale"]
+    L += ["| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in own:
+        L.append(f"| {r['kpi_id']} | {'yes' if r['kpi_id'] in sh else ''} | {_cell(r['period'], 30)} | {_cell(r['value'], 30)} | {_cell(r['unit'], 16)} | "
+                 f"{_cell(r['basis'], 30)} | {_cell(_short(r['source_file']), 60)}{': p.' + r['page'] if r.get('page') else ''} | {r['source_date']} | "
+                 f"{r['method']} | {r['status']} | {_cell(r['note'])} |")
+    if gd:
+        L += ["", "**Company guidance rows** (the company's own targets; compare the numbers above with these)", "",
+              "| guidance id | guidance | for period | source: page | source date | status | note |", "|---|---|---|---|---|---|---|"]
+        for r in gd:
+            L.append(f"| {r['kpi_id']} | {_cell(r['guidance_value'], 260) or 'not given'} | {_cell(r['guidance_period'], 30)} | "
+                     f"{_cell(_short(r['source_file']), 60)}{': p.' + r['page'] if r.get('page') else ''} | {r['source_date']} | {r['status']} | {_cell(r['note'])} |")
+    for r in stale:
+        L += ["", f"**Profile may be stale** (fetch agent, {r['source_date']}): {_cell(r['note'], 400)} (source {_short(r['source_file'])}). Say on the card whether it changes the thesis."]
+    L.append("")
+    return L
+
+
+def valuation_section(cycle, t, prof, vrows):
+    """C. computed valuation block + the profile's valuation method, labelled PROPOSED unless approved."""
+    val = (prof or {}).get("valuation") or {}
+    st = val.get("status", "none")
+    L = [f"## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **{st.upper()}**", ""]
+    if st != "approved":
+        L += ["**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. "
+              "Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**", ""]
+    if val:
+        L += [f"- primary: {val.get('primary')}; cross-check: {val.get('cross_check')}; not used: {val.get('not_used')}",
+              f"- reason: {val.get('reason')}; follows: {val.get('follows')}; needs input: {val.get('needs_input')}", ""]
+    else:
+        L += ["No valuation section in the profile (say so; show the metrics below as plain context).", ""]
+    if vrows:
+        L += ["| metric | value | unit | status | basis | source | date | note |", "|---|---|---|---|---|---|---|---|"]
+        for r in vrows:
+            L.append(f"| {r['metric_id']} | {_cell(r['value'], 20)} | {r['unit']} | {r['status']} | {_cell(r['basis'], 50)} | {_cell(r['source'], 70)} | {r['date']} | {_cell(r['note'], 120)} |")
+        L += ["", "Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). "
+              "`pe_median` is the GICS industry-group median, not the stock's own history."]
+    else:
+        L.append("No computed rows for this stock.")
+    L.append("")
+    return L
+
+
 def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
     inp = config.load_inputs(cycle)
     q, pq = inp["results_quarter"], config.prev_quarter(inp["results_quarter"])
@@ -180,6 +289,12 @@ def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
     for p, st, banner in _status_banners(cycle, t):
         L.append(f"- **{p} candidate status: {st}.** {banner}")
     L.append("")
+    kv, vr = kpi_rows(cycle, t), valuation_rows(cycle, t)
+    pa, prof = profile_section(t)
+    L += pa + kpi_section(cycle, t, roles, kv) + valuation_section(cycle, t, prof, vr)
+    for r in kv:
+        if r["status"] in KPI_STATUS_GAP and not r["kpi_id"].startswith(("val_", "guidance_")):
+            gap(f"kpi:{r['kpi_id']}", "fetched KPI row", "kpi-fetch", r["status"])
 
     # ---- 1. workbook ----
     L += ["## 1. Model workbook (input of record)", ""]
@@ -385,24 +500,27 @@ def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
     if not cm:
         L += ["none", ""]
 
-    # ---- 10. KPIs to extract ----
-    L += ["## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)", ""]
+    # ---- 10. KPIs to mark (values are in section B; nothing is extracted by the card) ----
+    L += ["## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)", ""]
     seen = set()
+    byid = {}
+    for r in kv:
+        byid.setdefault(r["kpi_id"], r)
     for r in roles:
         k = _kpis(r["portfolio"], r["subsector"])
         if k is None:
             L.append(f"- {r['portfolio']}: sector config not ported yet; use the KPI table in `{config.portfolios()[r['portfolio']]['folder']}/CLAUDE.md`.")
             continue
         for kp in k:
-            key = (kp.get("name"), r["subsector"])
+            key = (kp.get("id") or kp.get("name"), r["subsector"])
             if key in seen:
                 continue
             seen.add(key)
-            L.append(f"- **{kp.get('name')}** ({r['portfolio']} / {r['subsector']}): {kp.get('def', '')}. Source: {kp.get('source', '')}")
-            st = "to extract by the stock agent"
-            if "net debt" in str(kp.get("name", "")).lower() and row and row.get("net_debt_fy_cr") not in ("", None, "n/m"):
-                st += f" (pack has the FY-end DB figure at {_d(row.get('net_debt_fy_date'))}; the company's later figure is still needed)"
-            gap(f"kpi:{kp.get('name')}", f"{r['subsector']} mark", "", st)
+            row = byid.get(kp.get("id"))
+            have = (f"row in B: {row['value']} {row['unit']} ({row['period']}, {row['status']})" if row
+                    else "no row with this id in B (look for the profile KPI that covers it; else `n/d` and list under Data gaps)")
+            L.append(f"- **{kp.get('name')}** (`{kp.get('id', '')}`{', shared' if kp.get('shared') else ''}; {r['portfolio']} / {r['subsector']}): {kp.get('def', '')}. {have}")
+    L.append("")
     L += ["", "## 11. Last cycle", "", "No thesis register or previous card yet (setup quarter for this system)." if not
           any((config.ROOT / config.portfolios()[r["portfolio"]]["folder"] / "thesis_register.csv").exists() for r in roles)
           else "See `<portfolio>/thesis_register.csv` and the previous cycle's card.", ""]
@@ -413,9 +531,10 @@ def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
     return gaps, len("\n".join(L))
 
 
-def run(cycle, extra=()):
+def run(cycle, extra=(), only=None):
+    """All tier-B packs (+ extra); with `only` (a ticker list) rebuild just those packs and leave stage3/gaps.csv alone."""
     from . import quarterly
-    tickers = quarterly.tier_b(cycle, extra)
+    tickers = sorted(set(only)) if only else quarterly.tier_b(cycle, extra)
     mem = membership(cycle)
     wb = {r["ticker"]: r for r in _csv(config.cycle_dir(cycle) / "data" / "workbook" / "stock_master.csv")}
     qchk = {r["ticker"]: r for r in _csv(config.cycle_dir(cycle) / "stage3" / "quarterly_check.csv")}
@@ -432,11 +551,12 @@ def run(cycle, extra=()):
         g, n = build_one(cycle, t, mem, wb, qchk, rets, scr)
         allg += g
         sizes[t] = n
+    if only:
+        return tickers, Counter(g["field"] for g in allg if not g["field"].startswith("kpi:")), sizes
     out = config.cycle_dir(cycle) / "stage3" / "gaps.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["ticker", "field", "why_needed", "tried", "status"]); w.writeheader(); w.writerows(allg)
-    from collections import Counter
     hard = Counter(g["field"] for g in allg if not g["field"].startswith("kpi:"))
-    config.record_stage(cycle, "packs", stocks=len(tickers), gaps=dict(hard), kpis_to_extract=sum(1 for g in allg if g["field"].startswith("kpi:")))
+    config.record_stage(cycle, "packs", stocks=len(tickers), gaps=dict(hard), kpi_rows_not_found=sum(1 for g in allg if g["field"].startswith("kpi:")))
     return tickers, hard, sizes

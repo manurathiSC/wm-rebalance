@@ -1,0 +1,38 @@
+{
+  "part": "broker",
+  "ticker": "LTTS",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-22",
+  "bos": 6,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Cross-broker corroboration of specific growth engines: AI/EI-led revenue at an annualised USD 120mn (~9.5% of revenue) and Q2 large-deal TCV of USD 203mn (PL, Nuvama, Mirae)",
+      "Named execution catalyst with scale/pace: management targeting ~USD 200mn quarterly large-deal intake and pipeline up ~25% YoY (Nuvama)",
+      "Margin aspiration achieved near-term (EBIT ~16.3%) with productivity/offshore mix and fixed-price engagements supporting upside (all three brokers)",
+      "Partnership flywheel cited (Anthropic/NVIDIA/Databricks) as a driver for AI-led solution scaling (Mirae)",
+      "But upside conviction tempered by valuation: all brokers at HOLD; Nuvama values at 20x FY28–29E PE while stock trades ~22x FY28E; PL/Mirae cite upside already reflected",
+      "Targets cluster near or below CMP (TPs: INR 3,390–4,100 vs CMP ~INR 3,611–3,950), indicating limited re-rating conviction despite identified catalysts"
+    ],
+    "brs": [
+      "Most material broker-flagged risk is sectoral: potential reduction in ER&D spends and rise of captive R&D centres that could structurally pressure demand (Nuvama risk_factors)",
+      "Execution dependence on large deals: slower conversion/ramp-downs would materially impact near-term revenue and margins (PL risk_factors; all three in page_themes)",
+      "Near-term profitability headwinds from company-wide wage hikes and transition costs (PL and Mirae risk_factors), making margin trajectory contingent on mix/productivity",
+      "End-market softness cited: European auto weakness and a scheduled MedTech ramp-down weighing on Hi-Tech/Tech verticals (Mirae and PL risk_factors)",
+      "Client concentration noted (Top 5/10/20 at 15.7%/26.7%/41.0%) increases sensitivity to top-client trends (PL page_themes)",
+      "No governance, legal, or accounting irregularities flagged by any broker; sentiment aligned at HOLD with risks framed as manageable execution/sector headwinds rather than severe"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 3,
+    "doc_ids": [
+      "33ad9d09e707975abf3a20e0",
+      "2cb4be58f8893e057fe122c9",
+      "10c0d491b891aaba11ab7051"
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 ticker: EMBASSY
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/EMBASSY/ppt/Q2FY27/PPT_EMBASSY_Q2FY27_bb6d9d244def741cbaf77723.json", kind: deck, period: "Q2 FY27 / H1 FY27 (Sep-26 balance sheet and valuation)", doc_date: 2026-10-28}
@@ -57,7 +59,26 @@ guidance:
   - {item: "FY27 refinancing", status: given, value: "About Rs 4,000 cr due in FY27; Rs 1,100 cr refinanced; about Rs 1,450 cr tied up, expected within a week of call", source: "concall: transcript_Oct_2026.txt p.6"}
   - {item: "Capacity to be leased (Pune, EBH, pipeline)", status: not_in_this_document, value: null, source: "deck (whole), concall read; no leasing target beyond occupancy"}
   - {item: "Revenue or margin split by segment", status: not_in_this_document, value: null, source: "deck (whole), concall read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, distribution_yield_dpu]
+  cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
+  not_used:
+    - "pe_ltm (depreciation and fair-value items distort REIT earnings)"
+    - "dividend_yield from screener (counts only the dividend part of the distribution, so it understates the payout)"
+  reason: "Office REIT: value rests on NAV per unit and what unitholders are paid; hotels are a separate business and get their own part."
+  follows: "office_reits note section 4: nav and distribution yield from deck DPU; cross-checks cap rate on NOI, net debt to GAV, P/B"
+  sotp_parts:
+    - {part: "Offices, retail and other rent assets", method: "NAV and distribution yield (REIT template)", input: "NAV per unit and GAV (deck p.35)"}
+    - {part: "Hospitality (hotels)", method: "valuer GAV of the hotels, shown separately; not on rent yield", input: "hotels GAV sum of rows (deck p.48)"}
+  needs_input:
+    - "cap_rate_on_noi: NOI and EV not computed by code (no net debt for this trust in valuation_metrics.csv)"
+    - "nav: NAV per unit and GAV are in valuation_inputs (deck p.35) but not computed by code"
+    - "distribution_yield_dpu: annual DPU from the deck (code only has the screener dividend_yield proxy); DPU not in valuation_inputs"
+    - "net_debt_to_gav: net debt and GAV are in valuation_inputs (deck p.33, p.46) but not computed by code"
+    - "net_debt_cr, ev_cr, ev_ebitda_ttm: status not_found in valuation_metrics.csv (REIT not in data bank), so no cap rate on NOI from code"
+    - "unit price on the card date, to compare NAV and DPU with: not in the pack (screener mcap exists in the csv)"
 valuation_inputs:
   - {fact: "NAV per unit Rs 524.74 at 30-Sep-26 (Mar-26 Rs 491.62); GAV Rs 73,990 cr at Sep-26 (independent valuer L. Anuradha, C&W review)", share_count: "Units outstanding 94.8 cr (deck p.32, Q2 distribution); about 95 cr (deck p.37, Sep-26)", source: "deck p.35 note 1, p.48, p.32, p.37"}
   - {fact: "Net debt Rs 22,389 cr at 30-Sep-26; gross debt about Rs 24k cr (deck p.33); gross debt about Rs 23.3k cr after post-quarter refinance (deck p.34)", balance_sheet_date: "30-Sep-26", base: "REIT", source: "concall: transcript_Oct_2026.txt p.5; deck p.33, p.34"}
@@ -68,7 +89,7 @@ valuation_inputs:
   - {fact: "Hotels GAV (sum of rows): Four Seasons 910, Hilton GolfLinks 882, Manyata 1,918, TechVillage 734, Spark 25 = Rs 4,469 cr (d)", source: "deck p.48"}
   - {fact: "MAT credit re-recognised Rs 601.5 cr; expected cash tax saving Rs 120-130 cr per year", source: "concall: transcript_Oct_2026.txt p.5"}
   - {fact: "FIFC retail purchase consideration Rs 48.3 cr, 8.1% below independent valuations (Sep-26); closed Oct-26", source: "deck p.9"}
-  - {fact: "Development capex for ongoing office developments Rs 3.3k cr; company-stated NOI upside Rs 600 cr", source: "deck p.24, p.11 (see flags)"}
+  - {fact: "Development capex for ongoing office developments Rs 3.3k cr; company-stated NOI upside Rs 600 cr", source: "deck p.24, p.11"}
   - {fact: "Interest sensitivity: 25 bps on floating debt about Rs 20 cr per year; 25 bps on about Rs 4,200 cr fixed debt maturing FY28 about Rs 8 cr per year", source: "concall: transcript_Oct_2026.txt p.10"}
   - {fact: "Market price, market capitalisation and unit count at a market price: not in the pack", source: "not_in_this_document"}
 break_signals:
@@ -84,11 +105,4 @@ break_signals:
   - {signal: "Rising rates: valuers wait 1-2 quarters before reflecting rate moves; management says cap rates not yet widening", source: "concall: transcript_Oct_2026.txt p.7"}
   - {signal: "Debt maturing FY28 about Rs 4,248 cr (17% of total debt book) at about 7.5% average fixed rate", source: "deck p.33; concall: transcript_Oct_2026.txt p.6"}
 web_facts: []
-flags:
-  - {type: ebitda_mismatch, detail: "Q2 FY27 EBITDA Rs 996 cr (Q2 FY26 Rs 899 cr) on deck p.7 vs Rs 1,036 cr (Q2 FY26 Rs 936 cr) on deck p.36; H1 FY27 Rs 1,974 cr (H1 FY26 Rs 1,741 cr) on deck p.31 vs Rs 2,050 cr (H1 FY26 Rs 1,810 cr) on deck p.36"}
-  - {type: total_mismatch, detail: "GAV total Rs 73,990 cr (deck p.48) vs sum of rows: offices 68,586 (Bangalore 49,985 + Mumbai 7,213 + Pune 4,665 + Noida 4,225 + Chennai 2,498) + infrastructure 4,914 = Rs 73,500 cr (d), gap about Rs 490 cr"}
-  - {type: arithmetic_mismatch, detail: "Development pipeline: implied yield on cost 15% (deck p.24) vs NOI upside Rs 600 cr on capex Rs 3.3k cr = 18.2% (d); NOI upside Rs 600 cr also shown deck p.11 for 5.6 msf"}
-  - {type: prelease_mismatch, detail: "Business Hub Phase 2 (1.0 msf): 23% pre-leased to a flex operator (deck p.28, about 0.23 msf) vs concall: Philips about 0.5 msf anchor, about 0.2 msf pre-leased, about 1 msf balance (concall p.12), which sums to 1.7 msf vs total Business Hub area 1.4 msf (deck p.48)"}
-  - {type: market_figure_mismatch, detail: "India top-7 city 9M CY26 gross absorption 64 msf (deck p.39; concall p.4) vs 66 msf (concall p.7 and p.10)"}
-  - {type: percent_sum_mismatch, detail: "Share of rents expiring FY27-FY30: 2% + 5% + 7% + 4% = 18% (d) on deck p.21, but 19% of leases expiring till FY2030 stated on deck p.21 and p.11"}
-  - {type: refinance_arithmetic, detail: "FY27 maturities about Rs 4,000 cr less Rs 1,100 cr refinanced = Rs 2,900 cr (d), but concall p.6 says balance Rs 2,800 cr"}
+flags: []

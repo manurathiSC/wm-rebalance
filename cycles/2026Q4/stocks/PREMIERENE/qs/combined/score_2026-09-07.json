@@ -1,0 +1,123 @@
+{
+  "part": "combined",
+  "ticker": "PREMIERENE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / renewables — solar PV manufacturing (cells/modules), transformers, BESS",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order inflow of INR3,011 crores in the quarter; total order book at INR15,000 crores with DCR effectively sold out and visibility extending into FY28",
+      "Step-change capacity: 5.6 GW fully automated module plant operational; 7 GW TOPCon cell line in advanced commissioning with first revenue targeted for September and utilization guided to 50–60% by November and ≥70% by March",
+      "Record financial delivery: revenue INR2,508 crores (+34% YoY), EBITDA INR759 crores (+27% YoY), PAT INR472 crores (+53% YoY) with EBITDA margin ~30.3% broadly stable",
+      "Operational execution strength evidenced by 92% utilization at Telangana cell plants, supporting rapid ramp and operating leverage",
+      "Margin outlook reiterated at ~29–30% (+/–100–150 bps) with management citing backward integration, DCR mix, and transformer margins as supports"
+    ],
+    "rss": [
+      "Management explicitly stated the non-DCR module business is currently unprofitable due to structural industry oversupply and weak pricing, being run mainly for utilization",
+      "Rising operating expenses tied to capacity build-out and ramp (other expenses up from INR120 crore to INR180 crore) weigh on near-term profitability",
+      "Acknowledged grid/transmission constraints and a steeper duck curve as solar penetration rises, posing execution/integration risks",
+      "Mitigations articulated: strong DCR demand (order book largely locked at current prices for 12–15 months), shift in mix toward DCR, backward integration and internal cell consumption, and EBITDA margin guidance maintained at ~29–30%",
+      "No legal, regulatory, or governance issues were disclosed; risks are operational/industry in nature but with only partly proven mitigations to offset structural non-DCR weakness"
+    ],
+    "bos": [
+      "Specific, dated ramp catalysts: 7GW TOPCon cell line trial runs and first revenue targeted for Sep'26, CUF 50–60% by Nov'26 and ~70% by Mar'27/4QFY27",
+      "Commissioned 5.6GW Seetharampur module facility (operational module capacity cited at ~5.1–11.1GW across notes) and advanced 7GW cell plant underpin volume-led growth",
+      "Large, quantified order book of INR150b (plus INR30.1b new orders) and 9.9GW as of Jun'26 provide near-term revenue visibility",
+      "Cross-broker corroboration: both PL Capital (Accumulate, TP INR1,131) and Motilal Oswal (Buy, TP INR1,240) anchor the thesis on capacity commissioning and order-book conversion with explicit timelines",
+      "Margin guidance reiterated at ~29–30% EBITDA, with scale/operating leverage and DCR mix as identified drivers in both reports",
+      "Option-value catalysts: US cell-manufacturing JV (production in 24–30 months) and a European sales platform; BESS Phase-I (6GWh) and transformer business scaling (Q1FY27 revenue INR1.1b) add potential upsides",
+      "Valuation frameworks (SoTP: 14x FY28E EBITDA for domestic modules; 10–13.6x EV/EBITDA cited) tie target prices to execution of the named catalysts"
+    ],
+    "brs": [
+      "Worst broker-flagged risk centers on execution and cash conversion: heavy near-term capex drives negative FCF (PL: FY27E FCF −INR23.6b; MO: FY27E FCFF −INR25.5b), with ‘single point of failure’ being operating cash conversion post-ramp; potential need for additional financing if timelines slip",
+      "Execution risk on commissioning/ramp-up of the 7GW cell plant and order-book conversion explicitly cited as key dependencies by both brokers",
+      "Industry oversupply has softened non-DCR module realizations, creating margin pressure if pricing does not stabilize (PL Capital warning)",
+      "Policy dependence and DCR/ALMM-II uncertainty could alter demand mix and pricing; regulatory timing for PM Kusum/PM Suryaghar and ALMM-II flagged as material variables",
+      "Additional sensitivities: commodity/forex (silver and USD exposure), competition from lower-cost imports, and working-capital build tied to inventory/receivables",
+      "Despite these risks, broker sentiment is aligned (Buy/Accumulate) with sustained 29–30% margin guidance, indicating risks are viewed as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "Commissioned a new 5.6-GW solar module factory in Telangana, taking total module capacity to 11.1 GW with advanced G12R TOPCon lines — a consummated, scale-up event",
+      "Broke ground on a 6-GWh BESS factory and an 18,000 t/yr aluminium frames unit, marking diversification and supply-chain strengthening",
+      "Announced an INR 125 billion, 3-year investment program to more than double solar manufacturing capacity and expand into ingots/wafers, inverters, transformers, and battery systems — a step-change plan",
+      "Won new orders totaling INR 30.11 billion in Q1 FY27, providing demand visibility for expanded capacity",
+      "Reported consolidated net profit of INR 4.63 billion for the June quarter, evidencing profitability alongside growth",
+      "Seeking shareholder approval to raise up to INR 50 billion, indicating a funding pathway for the expansion (reinforces the commissioning-led positive)"
+    ],
+    "nns": [
+      "No article met the negative-margin filter (margin ≤ -0.2); all items carried clearly positive margins",
+      "No enforcement action, fraud/accounting allegation, default, or bankruptcy reported in any theme_details; no auto-caps triggered",
+      "Capital raise proposal, while potentially dilutive, was framed as growth funding with positive margin and not a company-specific setback",
+      "Coverage centered on commissioning, order wins, profitability, and a BIS deadline extension; no disputes, missed milestones, or regulatory penalties reported",
+      "Duplicate articles reflect the same positive developments; no separate negative incident appears within the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PREMIERENE/concall/Q1FY27/score_6a7e8e134f55f13979cb36a7.json",
+      "anchor_date": "2026-08-13T16:23:46.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e134f55f13979cb36a7",
+        "run_name": "PREMIERENE_Q1FY27_6a7e8e134f55f13979cb36a7"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PREMIERENE/broker/Q1FY27/score_4071bb12253bb0d4c17ac5b3_n3.json",
+      "anchor_date": "2026-08-07",
+      "age_days": 31,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "4071bb12253bb0d4c17ac5b3",
+          "658936eb423430bdefbc5e05",
+          "7f7d8c8ca4df5c5de9a611d9"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PREMIERENE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

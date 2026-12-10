@@ -1,0 +1,34 @@
+{
+  "part": "broker",
+  "ticker": "CEMPRO",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-09",
+  "bos": 7,
+  "brs": 8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Broker maintains Buy with TP INR 1,550 (+16% upside) anchored to execution of a visible order book and deployment of QIP proceeds",
+      "Specific structural catalyst: acquisition by Adani group, giving access to group capex and driving order inflows (INR 200bn over last 4 quarters, 60% from group companies)",
+      "Funding catalyst already executed: INR 14bn QIP to purchase TBMs and enable larger tunnelling projects",
+      "Execution momentum evidenced: YTD order intake INR 145bn vs FY27 guidance INR 250bn; order book at 3.1x; Q2 revenue INR 27.5bn with 9.7% EBITDA margin indicating order-to-revenue conversion underway",
+      "Thesis framed around sustained OI outlook and margin expansion from scale (expected earnings CAGR 27%) rather than generic sector growth"
+    ],
+    "brs": [
+      "Explicit broker risk factors: 'Lower than anticipated order inflows' and 'Execution risk'",
+      "Thesis dependency called out: revenue/margin trajectory hinges on order-to-revenue conversion and effective deployment of QIP-funded capex",
+      "Working-capital volatility and free-cash-flow pressure flagged; failure to normalise WC or execute capex could worsen leverage and force estimate cuts",
+      "Valuation sensitivity to group pipeline and margin improvement noted; a miss here would weaken the case",
+      "No governance, regulatory, or enforcement-action risks flagged; broker sentiment remains Buy, indicating risks seen as manageable"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 1,
+    "doc_ids": [
+      "c94001791b6e1a3211d42683"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "KIRLOSENG",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / industrial machinery (engines & gensets)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 7,
+  "brs": 7,
+  "nps": 9,
+  "nns": 8,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Secured first hyperscale data center order of ~192 MW; management highlighted near-term genset revenue plus 5–6 years of O&M income and called it a strategic, non–one-off entry into a structural growth segment",
+      "Domestic momentum strong: standalone revenue +16% YoY to INR 1,461 cr; consolidated revenue +13% to ~INR 2,000 cr with power generation +18%, industrial +19%, and distribution/aftermarket +20%",
+      "Market share gains in India’s largest genset segment (sub-750 kVA) described as overwhelming after a portfolio redesign; early gains also above 750 kVA",
+      "Industrial diversification evidenced by a landmark oil & gas order for natural-gas gensets up to 500 kVA and sharp growth in marine (+125%) and railways (+62%), validating CPCB IV-compliant gas capabilities",
+      "Data center Optiprime modular platform already executing orders across edge and enterprise; NPCIL order has moved to execution with revenue starting this year",
+      "Financial capacity to back growth: borrowings reduced to INR 77 cr, net cash INR 485 cr, and credit rating upgraded to AA, supporting execution of new platforms"
+    ],
+    "rss": [
+      "International business under pressure: exports down 11% YoY; Middle East logistics bottlenecks delaying fulfillment and keeping the region below normal operating levels",
+      "Profitability compressed: standalone EBITDA margin fell to 11.2% (from 13.5%); standalone EBITDA -4% YoY; consolidated PAT -17% YoY to INR 111 cr despite higher revenue",
+      "Broad-based profit pressure: B2B PBIT -18%, B2C PBIT -7%, Financial Services PBT -31%, indicating earnings strain beyond a single pocket",
+      "Input cost inflation (commodities, freight, supply chain) with delayed price pass-through weighing on margins; management guides only gradual recovery as realizations flow through",
+      "Mitigations articulated but still in progress: pricing actions implemented, cost optimization and operational excellence underway, gross margins broadly stable; export logistics expected to normalize in 3–6 months; strong net cash (INR 485 cr) and AA rating enhance resilience"
+    ],
+    "bos": [
+      "Buy rating with TP INR2,800 vs CMP INR2,162 (+30%) indicates upside conviction despite near-term margin pressure",
+      "Named, company-specific catalyst: execution and revenue recognition from the first ~192 MW hyperscale data-center order with potential O&M/service revenue",
+      "Product-led upside: progress on OptiPrime hybrid power systems adoption in AI data centers and other high-growth verticals",
+      "Market-share gains in powergen (below-750 kVA) and traction in high-horsepower/data-center segments support a differentiated thesis beyond generic sector growth",
+      "Exports recovery catalyst tied to normalization of Middle East logistics, which would aid mix and operating leverage",
+      "Valuation framework (SoTP; core at 35x two-year forward EPS) tied to execution of large orders and margin recovery, giving a concrete pathway rather than generic growth language"
+    ],
+    "brs": [
+      "Most material broker-flagged risk: execution risk on the large hyperscale/data-center project (HyperNext) — delays would undermine credibility and near-term revenue conversion",
+      "Export weakness due to West Asia geopolitical/logistics disruptions; if normalization is slower, export recovery and operating leverage are delayed",
+      "Margin recovery risk from rising employee costs and timing lag between cost inflation and price realization",
+      "Explicit estimate cuts of 7%/4%/2% for FY27/FY28/FY29 signal real operating headwinds embedded into the outlook",
+      "Valuation sensitivity: SoTP depends on margin improvement and subsidiary value realization (Arka Financial Services); slippage would pressure the target",
+      "No governance, fraud, or regulatory enforcement actions flagged by the broker; risks are operational/manageable rather than structural"
+    ],
+    "nps": [
+      "Landmark HyperNext order: 192 MW comprising 96 units of 2500 kVA power systems for an AI-focused hyperscale data center in India — one of the largest deployments of its kind, clearly company-specific and quantified (2026-06-22/19)",
+      "Market reaction underscores materiality: shares hit the 20% upper circuit and an all-time high on the HyperNext win, indicating thesis-impacting significance (2026-06-22)",
+      "Strategic expansion narrative: coverage highlights KOEL’s push into high-horsepower data center power systems and planned capex of ₹7b (FY25) and ₹14b (FY26) to scale capacity and advanced engines (up to 3300 kVA/6 MW marine) — reinforcing durability of the positive (2026-06-22)",
+      "Additional positive catalyst: strategic co-operation agreement with DEUTZ focused on a 1.6-litre engine platform, supporting product development/manufacturing collaboration (2026-09-02)",
+      "Minor but supportive wins: contracts for DEF oil supply and ‘B Check’ maintenance kits reflect ongoing parts/services demand from the installed base (2026-06-16, 2026-06-28)"
+    ],
+    "nns": [
+      "Broker downgrade: Axis Capital cut KOEL to ‘add’ from ‘buy’ citing limited upside/valuation (forward 12M PE ~62 vs industry ~34), prompting ~3.6% share price decline (2026-06-30)",
+      "Negative-toned coverage reiterates rating cut and stock fall, framing valuation as the key concern rather than operational underperformance (2026-06-30)",
+      "No enforcement actions, fraud allegations, or defaults reported in the window — the downgrade stands as the sole notable negative, making it a moderate, non-recurring issue rather than a severe one"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KIRLOSENG/concall/Q1FY27/score_6a7e8e174f55f13979cbafd0.json",
+      "anchor_date": "2026-08-13T22:28:48.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e174f55f13979cbafd0",
+        "run_name": "KIRLOSENG_Q1FY27_6a7e8e174f55f13979cbafd0"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KIRLOSENG/broker/Q1FY27/score_c7fac5dfebb3a4de63dc103a_n1.json",
+      "anchor_date": "2026-08-07",
+      "age_days": 31,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "c7fac5dfebb3a4de63dc103a"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KIRLOSENG/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

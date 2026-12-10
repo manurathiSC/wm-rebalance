@@ -1,6 +1,34 @@
 [
  {
   "ticker": "INDIGRID",
+  "field": "kpi:code_eps_ltm",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "INDIGRID",
+  "field": "kpi:code_net_income_ltm",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "INDIGRID",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "INDIGRID",
+  "field": "kpi:capex_capitalisation",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "INDIGRID",
   "field": "concall_s3",
   "why_needed": "management narrative",
   "tried": "S3; screener.in",
@@ -19,40 +47,5 @@
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "INDIGRID",
-  "field": "kpi:Capex and capitalisation",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "INDIGRID",
-  "field": "kpi:Project wins (TBCB)",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "INDIGRID",
-  "field": "kpi:System availability",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "INDIGRID",
-  "field": "kpi:DPU (InvIT)",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "INDIGRID",
-  "field": "kpi:Leverage",
-  "why_needed": "transmission mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

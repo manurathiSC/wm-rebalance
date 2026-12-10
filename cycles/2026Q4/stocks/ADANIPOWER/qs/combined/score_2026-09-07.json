@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "ADANIPOWER",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Power generation / utilities",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record quarterly generation of 31.0 BU with dispatch of 28.8 BU (+17% YoY) and PLF up to 78% from 67%, evidencing strong operational ramp-up",
+      "Continuing revenue from operations ₹17,936 crore (+27% YoY), continuing EBITDA ₹6,983 crore (+22% YoY) and PAT ₹4,867 crore (+47% YoY), demonstrating delivered profitability momentum",
+      "Revenue profile de-risked with ~95% of capacity tied under long-term PPAs; PPA volumes up ~30% to 25 BU while merchant volumes fell to ~4 BU",
+      "Executed 25-year 1,600 MW PPA with Maharashtra and fully tied previously merchant Butibori (600 MW) and Tuticorin (600 MW), with fixed capacity charges recognized in the quarter",
+      "Expansion milestones: target lifted to 45 GW within an >₹2 lakh crore capex program; Korba Phase-II on track this year, Mahan Phase-II Unit 1 in Q1 next fiscal; Raipur/Raigarh Phase-II >62%/54% complete; Mirzapur execution started; 24 GW BTG pre-ordered and land secured; 56% of upcoming capacity already tied under long-term PPAs",
+      "Cash generation supports growth: annual FFO ~₹20,000 crore (cumulative >₹1.4 lakh crore over the program) and steady Bangladesh collections (~USD 100m/month) aiding liquidity"
+    ],
+    "rss": [
+      "Fuel expense rose ~30% to ₹9,513 crore on higher dispatch and imported coal indices, increasing exposure to coal-price volatility despite EBITDA growth",
+      "Large multi-year capex (>₹2 lakh crore) with interim external funding need of ~₹60,000 crore; QIP enabling approved but no execution timeline/dilution guidance, leaving financing/dilution timing risk; leverage guided to 2x–3x with current net debt/EBITDA slightly above 2x (mitigation articulated but not yet proven)",
+      "Korba Phase‑II currently without a long-term PPA and may operate merchant for 1–2 years, adding near-term price volatility; the acquired 180 MW plant is non-operational and needs ~6 months of revival, limiting near-term contribution — risks are project-specific, not companywide",
+      "Operational/contractual uncertainty around RTC renewable–thermal integration and cycling costs; Maharashtra structure places RTC exposure with PTSL, suggesting partial mitigation but approach is still evolving",
+      "Nuclear build-out delayed by pending implementing rules (~6 months), deferring a non-core, long-lead initiative rather than impairing current operations",
+      "Receivables risk from Bangladesh is easing with outstanding near USD 400m and ~USD 100m monthly inflows; only undisputed amounts recognized — a mitigating factor on counterparty risk"
+    ],
+    "bos": [
+      "no broker score found for ADANIPOWER"
+    ],
+    "brs": [
+      "no broker score found for ADANIPOWER"
+    ],
+    "nps": [
+      "25-year PPA with MSEDCL for 1,600 MW (2x800 MW ultra-supercritical) under DBFOO model, with SHAKTI coal linkage secured — a large, company-specific contracted offtake providing long-term revenue visibility (2026-07-15/16)",
+      "Uttarakhand cabinet approval for a 25-year PPA of 1,320 MW at Rs 5.746/unit (Adani Power as L1; 1,234 MW contracted), pending UERC approvals — another sizable, named contract win (2026-08-25)",
+      "APTEL set aside a prior MERC order and directed recomputation of Change-in-Law compensation for Adani Power, removing a regulatory overhang and improving receivables visibility (2026-08-20/21)",
+      "Declared successful resolution applicant with Letter of Intent to acquire GVK Energy, signaling asset base expansion through acquisition (2026-09-07)"
+    ],
+    "nns": [
+      "Stock fell ~6.5% amid MSCI reshuffle and broader market weakness; coverage attributes the decline to external flows/macro rather than a company-specific operational issue (2026-08-31)",
+      "Draft nuclear regulatory framework may delay industry investment decisions; Adani Power is named among companies awaiting clarity, implying only a deferral of optionality rather than a realized setback (2026-08-27)",
+      "Farmers’ protest over transmission project compensation references Adani Energy Solutions (AESL), not Adani Power — group-level reputational noise, not a direct APL operational issue (2026-07-02)",
+      "No news items in the window report enforcement actions, fraud/accounting issues, or defaults affecting Adani Power"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 40,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIPOWER/concall/Q1FY27/score_6a6ac79601da9335ffee8f40.json",
+      "anchor_date": "2026-07-29T21:41:44.000Z",
+      "age_days": 40,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6ac79601da9335ffee8f40",
+        "run_name": "ADANIPOWER_Q1FY27_6a6ac79601da9335ffee8f40"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for ADANIPOWER"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIPOWER/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

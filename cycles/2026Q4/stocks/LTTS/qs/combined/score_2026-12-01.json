@@ -1,0 +1,123 @@
+{
+  "part": "combined",
+  "ticker": "LTTS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "IT services / engineering R&D (ER&D)",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 6,
+  "brs": 7,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Large deal TCV at $203 million for the quarter, with more than half AI-led, indicating sustained bookings momentum",
+      "Several prior-quarter large wins now converting into revenue, improving backlog monetization and near-term visibility",
+      "EBIT margin expanded 60 bps qoq to 16.3%, reaching the mid-16% aspiration earlier than planned and guided to remain around mid-16%",
+      "Engineering Intelligence (EI) annualized run-rate disclosed at about $120 million; AI-led revenue ~9.5% of quarterly revenue, signaling tangible scale in new growth engines",
+      "Pipeline described as up more than 25% year on year, alongside sustained ~$200 million quarterly deal-win pace",
+      "H2 expected to outperform H1 sequentially and year on year, pointing to acceleration ahead",
+      "SWC divestment completed on schedule (one-time gain ₹165 crores), sharpening portfolio focus and improving growth quality; Sustainability now 30% of revenue and most profitable"
+    ],
+    "rss": [
+      "Auto Europe weakness explicitly flagged as a near-term drag, with normalization and recovery expected over 9–12 months",
+      "Hi-Tech/Medical softness due to a large Med Tech program ramp-down and delayed follow-on work; recovery guided to Q4 after a muted Q3",
+      "Wage hikes in Q3 expected to pressure margins by 50–80 bps, though management still expects to hold mid-16% EBIT margins",
+      "Mitigations articulated: diversified Mobility exposure (Auto U.S., aerospace, rail, trucks/off-highway), added logo wins and strategic renewals, and system engineering capability build-out in Europe",
+      "Bookings and pipeline support cited (Q2 TCV $203 million and additional $100 million from prior quarter to be delivered in H2), underpinning revenue resilience despite pockets of softness",
+      "No legal, regulatory, or governance issues acknowledged on the call; balance sheet strength and liquidity highlighted (cash/investments ₹4,197 crores; FCF at 108% of net income)",
+      "Management guides H2 to outperform H1 with margins around mid-16%, indicating risks are contained with a credible, ongoing response"
+    ],
+    "bos": [
+      "Cross-broker corroboration of specific growth engines: AI/EI-led revenue at an annualised USD 120mn (~9.5% of revenue) and Q2 large-deal TCV of USD 203mn (PL, Nuvama, Mirae)",
+      "Named execution catalyst with scale/pace: management targeting ~USD 200mn quarterly large-deal intake and pipeline up ~25% YoY (Nuvama)",
+      "Margin aspiration achieved near-term (EBIT ~16.3%) with productivity/offshore mix and fixed-price engagements supporting upside (all three brokers)",
+      "Partnership flywheel cited (Anthropic/NVIDIA/Databricks) as a driver for AI-led solution scaling (Mirae)",
+      "But upside conviction tempered by valuation: all brokers at HOLD; Nuvama values at 20x FY28–29E PE while stock trades ~22x FY28E; PL/Mirae cite upside already reflected",
+      "Targets cluster near or below CMP (TPs: INR 3,390–4,100 vs CMP ~INR 3,611–3,950), indicating limited re-rating conviction despite identified catalysts"
+    ],
+    "brs": [
+      "Most material broker-flagged risk is sectoral: potential reduction in ER&D spends and rise of captive R&D centres that could structurally pressure demand (Nuvama risk_factors)",
+      "Execution dependence on large deals: slower conversion/ramp-downs would materially impact near-term revenue and margins (PL risk_factors; all three in page_themes)",
+      "Near-term profitability headwinds from company-wide wage hikes and transition costs (PL and Mirae risk_factors), making margin trajectory contingent on mix/productivity",
+      "End-market softness cited: European auto weakness and a scheduled MedTech ramp-down weighing on Hi-Tech/Tech verticals (Mirae and PL risk_factors)",
+      "Client concentration noted (Top 5/10/20 at 15.7%/26.7%/41.0%) increases sensitivity to top-client trends (PL page_themes)",
+      "No governance, legal, or accounting irregularities flagged by any broker; sentiment aligned at HOLD with risks framed as manageable execution/sector headwinds rather than severe"
+    ],
+    "nps": [
+      "Five-year Nokia R&D contract (2026-10-26): LTTS to set up a dedicated Offshore Development Center and specialized engineering team supporting Nokia’s global Technology Center across 5G, AI infrastructure and intelligent automation — a marquee, multi-year client win, though financial terms were undisclosed",
+      "Q2FY27 deal momentum (2026-10-21/22): $203 million in large deals in the quarter with 50% AI-led; Engineering Intelligence-led revenues annualized at ~$120 million (≈9.5% of revenue), evidencing tangible traction in AI-led engineering services",
+      "Product launch SDVault.ai for Software-Defined Vehicles (2026-11-23): AI-powered engineering/assurance toolchain with >250 domain-aware AI agents across 12 domains; pilots indicate 30–40% additional engineering capacity; 15 patents filed — substantive innovation aimed at a large end-market (automotive SDVs)",
+      "Stronger-than-expected Q2FY27 performance (2026-10-19/21/22): revenue growth (2.7% QoQ cc), EBIT margin expansion (+60 bps to 16.3%), interim dividend declared, and broad-based positive broker/market reaction — reinforcing, company-specific operating strength"
+    ],
+    "nns": [
+      "Cybersecurity incident reports and alleged data exfiltration acknowledged (2026-11-23): company-specific negative item entering the NNS pool (margin ≤ −0.2)",
+      "Management response (2026-11-23): LTTS stated systems are secure and operations remain normal with no service disruption indicated, mitigating severity",
+      "No enforcement action, fraud, or default reported in the window — no SEBI/CBI/ED actions or bankruptcy items to trigger auto-caps",
+      "Other coverage skewed positive or mixed (valuation takes, outlook) and did not introduce additional company-specific operational negatives within the period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 37,
+      "broker": 40,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/LTTS/concall/Q2FY27/score_6ae01d1661c4c8ff4b3d73d2.json",
+      "anchor_date": "2026-10-25T17:32:34.000Z",
+      "age_days": 37,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae01d1661c4c8ff4b3d73d2",
+        "run_name": "LTTS_Q2FY27_6ae01d1661c4c8ff4b3d73d2"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/LTTS/broker/Q2FY27/score_33ad9d09e707975abf3a20e0_n3.json",
+      "anchor_date": "2026-10-22",
+      "age_days": 40,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "33ad9d09e707975abf3a20e0",
+          "2cb4be58f8893e057fe122c9",
+          "10c0d491b891aaba11ab7051"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/LTTS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

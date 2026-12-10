@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "TARIL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / electrical equipment (power transformers)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 8,
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Unexecuted order book at Rs 7,237 crore, up 32% YoY, providing 18–24 months of execution visibility",
+      "Quarterly order inflows of Rs 1,169 crore, up 97% YoY; management guides for ~Rs 1,100 crore per quarter as sustainable",
+      "Breakthrough first nuclear order from NPCIL (Kaiga Units 5 & 6) and a large PGCIL order of ~Rs 1,000 crore, reinforcing medium-term growth",
+      "Capacity expansion at Changodar near completion, adding ~35,000 MVA to lift total capacity to ~75,000 MVA",
+      "Strong operational delivery: Q2FY27 revenue Rs 709 crore (+66% YoY), EBITDA Rs 114 crore (+203% YoY), EBITDA margin expanded to 16.1% from 8.8%",
+      "Backward integration expected to add 200–300 bps to margins over time, with 80%–85% self-sufficiency targeted on expanded capacity",
+      "FY27 guidance reaffirmed (revenue ~Rs 3,200 crore; PAT margin 9%–10%), indicating confidence backed by recent execution"
+    ],
+    "rss": [
+      "Working capital elevated at ~154 days, driven by ~93 inventory days and ~117 receivable days versus ~56 payable days",
+      "Large cash tied up: inventory ~INR 654 crore and receivables ~INR 1,053 crore, reflecting long manufacturing/billing cycles",
+      "Management mitigation: expects WC days to decline by year-end; targets ~120–130 days near term with focus on collections and milestone execution",
+      "Funding risk limited: debt-to-equity ~0.35x; unutilized QIP proceeds and bank balances available; no additional funding expected for current expansion",
+      "Input-cost overhang expected to ease as backward integration becomes fully functional, with no margin pressure anticipated in FY28–FY29 from earlier high-cost inventory",
+      "No legal, regulatory, or governance issues acknowledged on the call"
+    ],
+    "bos": [
+      "ICICI Direct upgraded the stock from Reduce to Buy with a target price of ₹430 vs CMP ₹356 (+21%) based on execution-led re-rating (30x FY28E EPS)",
+      "Named catalysts with timing: Changodar capacity expansion to 35,000 MVA with commercial production around Diwali 2026",
+      "Backward-integration via a 3,000 MTPA CTC plant to improve raw-material availability and margins (cited as central to medium-term EBITDA lift)",
+      "All-time high unexecuted order book of ₹7,237 crore and a ₹21,000 crore enquiry pipeline underpin 18–24 month revenue visibility",
+      "Strong order inflows of ₹1,169 crore in Q2FY27, up 97% YoY, plus recent wins (NPCIL Kaiga, Megha Engineering, DVC, GETCO) de-risk near term",
+      "Differentiators noted: in-house design, JV-enabled 765 kV capability, and a healthy utility/industrial mix; management reiterates FY27 growth and PAT margin guidance"
+    ],
+    "brs": [
+      "Execution risk on capacity expansion (Changodar) and commissioning/ramp-up of the CTC backward-integration project flagged as key to margin assumptions",
+      "Elevated standalone working capital (~154 days; target ~130) could strain cash flows if not reduced",
+      "Order conversion risk: failure to translate the ₹21,000 crore enquiry pipeline or timing of large orders (NPCIL, DVC, GETCO) may impact revenue visibility",
+      "Input cost/raw-material inflation risk acknowledged (partially mitigated by price-variation clauses) and utilisation shortfall vs ~90% target could pressure earnings",
+      "Broker sentiment remains aligned and constructive (rating upgraded to Buy), with no governance/regulatory actions or fraud flags mentioned"
+    ],
+    "nps": [
+      "Announced Rs 12.50 billion investment in three greenfield manufacturing plants in Gujarat, with construction already begun (Dec 2025) and commercial operations targeted for Q1 FY27-28 — a quantified, credible capacity build-out",
+      "Management/press quantified a step-change impact: ~Rs 20 billion annual revenue potential from these new plants once fully operational",
+      "Strong Q2 FY27 operational performance reinforces execution: revenue up 60.7% YoY to Rs 739.4 crore; EBITDA Rs 128.8 crore with 17.4% margin; order inflow Rs 1,169 crore; unexecuted order book Rs 7,237 crore (18–24 months visibility); inquiry pipeline ~Rs 21,000 crore",
+      "Company-specific growth catalysts: entry into the nuclear power segment via NPCIL Kaiga Units 5 & 6 (order via Megha Engineering), plus a large Damodar Valley Corporation order (Rs 1–5 billion) and an order from GETCO",
+      "Positive market validation: shares jumped 9.5–14% post-results and up to 7.4% after the capex announcement, indicating investor confidence in these developments"
+    ],
+    "nns": [
+      "No articles met the negative margin filter (margin ≤ −0.2); the coverage in the window was positive or neutral",
+      "No enforcement actions (CBI/SEBI/ED/IT), fraud/accounting allegations, defaults, or operational incidents were reported in theme_details",
+      "The Q2 item noted an exceptional gain component in profit, but the same piece emphasized robust underlying revenue/EBITDA growth — not a company-specific adverse event",
+      "Price/technical commentary (e.g., prior drawdown, consolidation) reflects market movement rather than a fundamental negative development at the company"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 41,
+      "broker": 48,
+      "news": 0
+    },
+    "max_age_days": 48,
+    "concall_minus_broker_days": 7
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TARIL/concall/Q2FY27/score_6ad985957338a8ce7d7d7ca0.json",
+      "anchor_date": "2026-10-21T23:45:37.000Z",
+      "age_days": 41,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ad985957338a8ce7d7d7ca0",
+        "run_name": "TARIL_Q2FY27_6ad985957338a8ce7d7d7ca0"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TARIL/broker/Q2FY27/score_b49dc0b20f875a645b4e5d7f_n1.json",
+      "anchor_date": "2026-10-14",
+      "age_days": 48,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "b49dc0b20f875a645b4e5d7f"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TARIL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

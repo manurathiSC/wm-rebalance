@@ -1,0 +1,72 @@
+ticker: AHLUCONT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/AHLUCONT/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (order book as on 30 Sep 2026)", doc_date: 2026-11-14}   # deck p.1 dated 14 Nov 2026; pack header says 2026-11
+  - {path: "cycles/2026Q4/stocks/AHLUCONT/concall/Q2FY27/OverallSummary_AHLUCONT_Q2FY27_6affc113513529a3b51869dc.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-19}
+  - {path: "cycles/2026Q4/stocks/AHLUCONT/concall/Q2FY27/Neg_AHLUCONT_Q2FY27_6affc113513529a3b51869dc.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-19}
+  - {path: "cycles/2026Q4/stocks/AHLUCONT/concall/Q2FY27/Plan_AHLUCONT_Q2FY27_6affc113513529a3b51869dc.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-19}
+business_type: order_book_contractor
+template_fit: fits
+template_fit_reason: "Turnkey engineering, design and construction contracts for residential, commercial, institutional, infrastructure, hospital and hotel clients; the unexecuted order book (Rs 19,628 cr) is all construction contracts. Standalone financials only in the deck."
+template_fit_source: "deck p.4; deck p.12; deck p.14"
+segments:
+  - {name: "Residential construction", what_it_does: "housing and residential complexes; Commonwealth Games village (historic); current large jobs include The Dahlias DLF 5 (unexecuted Rs 18,433 mn) and DLF City Centre Downtown (unexecuted Rs 9,195 mn)", share: "40.1% of unexecuted order book (Rs 78,747 mn)", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.12; deck p.8"}
+  - {name: "Commercial and industrial construction", what_it_does: "offices, IT parks, industrial complexes; India Jewellery Park Mumbai (order value Rs 21,570 mn, nothing executed yet per deck p.8)", share: "19.2% of unexecuted order book (Rs 37,663 mn)", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.12; deck p.8"}
+  - {name: "Institutional construction", what_it_does: "government and institutional buildings; Central Vista (Common Central Secretariat Building) is the largest project at Rs 25,341 mn unexecuted (order value Rs 26,014 mn excl GST); Bihar Animal Science University (unexecuted Rs 1,419 mn)", share: "18.1% of unexecuted order book (Rs 35,518 mn); Central Vista alone 12.9% of total (d) 25,341 / 196,279", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.12; deck p.8; deck p.5 (Central Vista Rs 30,697 mn incl GST)"}
+  - {name: "Infrastructure", what_it_does: "railway station redevelopment (CSMT Mumbai, unexecuted Rs 13,971 mn; 2023 award valued at Rs 24,500 mn incl GST), Lal Bahadur airport Varanasi (unexecuted Rs 3,131 mn; completion targeted before UP elections, contract deadline June 2027 per concall)", share: "16.7% of unexecuted order book (Rs 32,814 mn)", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.12; deck p.8; deck p.5; concall: Plan_AHLUCONT_Q2FY27 (Varanasi)"}
+  - {name: "Hospital construction", what_it_does: "hospital buildings; Gurgaon hospital is an exempt project that adds about Rs 50 cr to Q3 turnover (concall)", share: "5.4% of unexecuted order book (Rs 10,643 mn)", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.12; concall: Plan_AHLUCONT_Q2FY27"}
+  - {name: "Hotel construction", what_it_does: "hotel buildings", share: "0.5% of unexecuted order book (Rs 894 mn)", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.12"}
+  - {name: "Overseas project (Nepal)", what_it_does: "one project overseas (Nepal), government client; the concall does not discuss it", share: "0.5% of unexecuted order book (Rs 1,073 mn)", base: "unexecuted order book 30 Sep 2026, excl GST", source: "deck p.13; deck p.3"}
+  - {name: "Other project types (named, not sized)", what_it_does: "automated car parking, townships, BOT projects, metro station and depot, data centres (named in the deck's list of completed work); no figures given", share: "not_in_document", base: "n/a", source: "deck p.4"}
+company_leads_with:
+  - {fact: "Q3 FY27 turnover guided at about Rs 1,300 cr, a sequential fall of up to 10% (d: 1,300 vs Q2 Rs 1,463.7 cr is -11.2% on the printed figure), because of GRAP restrictions in NCR for at least 1 to 1.5 months; exempt projects (Central Vista about Rs 150 cr, Gurgaon hospital about Rs 50 cr) partly offset", period: "Q3 FY27 (guidance)", base: "standalone (not stated; deck financials are standalone)", source: "concall: Neg_AHLUCONT_Q2FY27 (NCR and GRAP); concall: Plan_AHLUCONT_Q2FY27 (Q3 about Rs 1,300 cr)"}
+  - {fact: "Unexecuted order book Rs 19,628 cr at 30 Sep 2026, down Rs 1,468 cr (-7.0%) from Rs 21,096 cr at FY26 (d) 196,279 vs 210,963 mn; gross order book Rs 29,872 cr, up 0.7% (d) 298,724 vs 296,757 mn", period: "30 Sep 2026 vs FY26", base: "excl GST", source: "deck p.3; deck p.11"}
+  - {fact: "Q2 FY27 income from operations Rs 14,637 mn, +24.3% YoY (+Rs 2,864 mn) and +30.0% QoQ (d) vs Rs 11,258 mn in Q1", period: "Q2 FY27", base: "standalone", source: "deck p.15"}
+  - {fact: "Q2 FY27 EBITDA Rs 1,109 mn, margin 7.6% vs 10.9% a year ago (-3.3 pp; EBITDA -Rs 177 mn YoY) and 4.3% in Q1 FY27", period: "Q2 FY27", base: "standalone", source: "deck p.15; concall: Overall (7.6%)"}
+  - {fact: "Q2 FY27 PAT Rs 559 mn, -29.3% YoY (Rs 791 mn) and up from Rs 114 mn in Q1 FY27; PAT margin 3.8%", period: "Q2 FY27", base: "standalone", source: "deck p.15"}
+  - {fact: "FY28 EBITDA margin 8.5-9.0% (or at least +100 bps); FY27 margin for the rest of the year around Q2 level (7.6%); management does not commit to double-digit margins", period: "FY27 to FY28 (guidance)", base: "not stated", source: "concall: Plan_AHLUCONT_Q2FY27"}
+  - {fact: "Capex cut to Rs 220-225 cr for FY27 from earlier expectations of more than Rs 300 cr (about Rs 75-80 cr lower (d)); FY28 capex Rs 220-250 cr", period: "FY27 and FY28 (guidance)", base: "not stated", source: "concall: Plan_AHLUCONT_Q2FY27"}
+kpis:
+  - {id: unexecuted_order_book_mn, name_in_document: "Unexecuted order book (Rs mn, excl GST)", unit: "Rs mn", disclosed: yes, where: "deck p.3; deck p.11; deck p.12", kind: own, latest: {value: 196279, period: "30 Sep 2026", base: "standalone, excl GST", source: "deck p.3"}}
+  - {id: gross_order_book_mn, name_in_document: "Gross order book (Rs mn, excl GST)", unit: "Rs mn", disclosed: yes, where: "deck p.3; deck p.11", kind: own, latest: {value: 298724, period: "30 Sep 2026", base: "standalone, excl GST", source: "deck p.3"}}
+  - {id: order_inflow_ytd_mn, name_in_document: "YTD order inflows (Rs mn, excl GST)", unit: "Rs mn", disclosed: yes, where: "deck p.3; concall: Overall", kind: own, latest: {value: 5581, period: "to 30 Sep 2026", base: "standalone, excl GST", source: "deck p.3"}}
+  - {id: income_from_ops_q2_mn, name_in_document: "Income from operations (Rs mn)", unit: "Rs mn", disclosed: yes, where: "deck p.15; deck p.14", kind: own, latest: {value: 14637, period: "Q2 FY27", base: standalone, source: "deck p.15"}}
+  - {id: ebitda_margin_q2, name_in_document: "EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.15; deck p.14", kind: own, latest: {value: 7.6, period: "Q2 FY27", base: standalone, source: "deck p.15"}}
+  - {id: pat_q2_mn, name_in_document: "Net profit after tax (Rs mn)", unit: "Rs mn", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 559, period: "Q2 FY27", base: standalone, source: "deck p.15"}}
+  - {id: north_share_unexecuted, name_in_document: "Region-wise unexecuted order book: North (%)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 52.9, period: "30 Sep 2026", base: "unexecuted order book", source: "deck p.13"}}
+  - {id: ncr_share_unexecuted, name_in_document: "Unexecuted value of NCR projects (% of order book)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 48.6, period: "30 Sep 2026", base: "unexecuted order book", source: "deck p.13"}}
+  - {id: private_share_unexecuted, name_in_document: "Sector-wise unexecuted: Private (%)", unit: "%", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 63.9, period: "30 Sep 2026", base: "unexecuted order book", source: "deck p.12"}}
+guidance:
+  - {item: "FY27 revenue growth", status: given, value: "15% (unchanged)", source: "concall: Overall (kept at 15%); concall: Plan_AHLUCONT_Q2FY27; perimeter not stated (deck financials are standalone)"}
+  - {item: "FY27 year-end revenue", status: given, value: "approach about Rs 5,500 cr (see flags)", source: "concall: Plan_AHLUCONT_Q2FY27; perimeter not stated"}
+  - {item: "FY28 revenue growth", status: given, value: "15-20%", source: "concall: Overall; concall: Plan_AHLUCONT_Q2FY27; perimeter not stated"}
+  - {item: "FY27 full-year order intake", status: given, value: "about Rs 4,000 cr (YTD: Rs 558 cr to 30 Sep per concall Overall and deck p.3; about Rs 1,000 cr at the call date per concall Plan)", source: "concall: Overall; concall: Plan_AHLUCONT_Q2FY27; deck p.3; perimeter standalone (not stated)"}
+  - {item: "Q3 FY27 turnover", status: given, value: "about Rs 1,300 cr (down up to 10% QoQ)", source: "concall: Plan_AHLUCONT_Q2FY27; concall: Neg_AHLUCONT_Q2FY27; perimeter not stated"}
+  - {item: "CST billing", status: given, value: "about Rs 150 cr in Q3; close to Rs 200 cr in Q4", source: "concall: Plan_AHLUCONT_Q2FY27; perimeter: CST Mumbai project"}
+  - {item: "Central Vista revenue", status: given, value: "about Rs 43 cr in Oct; about Rs 60 cr in Nov; Rs 60-70 cr in Dec; more than Rs 200 cr in Q4", source: "concall: Plan_AHLUCONT_Q2FY27; perimeter: Central Vista project"}
+  - {item: "Mumbai Gems and Jewellery Park", status: given, value: "no turnover in Q3; about 3 months to ramp up after notice to proceed (not yet received)", source: "concall: Plan_AHLUCONT_Q2FY27; concall: Neg_AHLUCONT_Q2FY27; perimeter: project"}
+  - {item: "Depreciation", status: given, value: "about Rs 35 cr per quarter this year (inferred from deck: Q1 Rs 32.2 cr, Q2 Rs 34.8 cr); Rs 37-38 cr next year", source: "concall: Plan_AHLUCONT_Q2FY27; deck p.15 (quarterly figures); period basis per quarter (d)"}
+  - {item: "Capex", status: given, value: "Rs 220-225 cr FY27; Rs 220-250 cr FY28", source: "concall: Plan_AHLUCONT_Q2FY27; concall: Neg_AHLUCONT_Q2FY27; perimeter not stated"}
+  - {item: "Material cost share of revenue", status: given, value: "to decline over 6-9 months as Central Vista and CSMT near completion (no number)", source: "concall: Plan_AHLUCONT_Q2FY27; perimeter not stated"}
+  - {item: "Sustainable double-digit margin", status: none_stated_by_company, value: "management views it as a multi-year outcome (3-5 years for standardisation; 1-2 years for skills)", source: "concall: Plan_AHLUCONT_Q2FY27"}
+  - {item: "Varanasi airport project", status: given, value: "completion targeted before UP elections; contract deadline June 2027", source: "concall: Plan_AHLUCONT_Q2FY27; perimeter: Varanasi project"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net worth Rs 20,600 mn at FY26 (crossed Rs 20 bn); FY26 PAT Rs 2,643 mn; FY26 PBT before exceptional gains Rs 3,575 mn", base: standalone, balance_sheet_date: "FY26 (31 Mar 2026 assumed)", source: "deck p.14; deck p.5"}
+  - {fact: "FY26 income from operations Rs 45,652 mn; other income Rs 715 mn; EBITDA Rs 4,345 mn (9.5%); FY26 EBITDA includes no exceptional gains (FY24 had Rs 1,950 mn, Rs 1,449 mn net of tax)", base: standalone, source: "deck p.14; deck p.3"}
+  - {fact: "Top 10 ongoing projects: unexecuted Rs 119,018 mn, 60.6% of the total unexecuted book (d) 119,018 / 196,279", base: "standalone, excl GST, 30 Sep 2026", source: "deck p.8"}
+  - {fact: "Interest-bearing share of mobilisation advance 32%; mobilisation advance, retention money and unbilled revenue described as sizeable (no figures)", source: "concall: Neg_AHLUCONT_Q2FY27"}
+  - {fact: "Capex Rs 220-225 cr FY27 and Rs 220-250 cr FY28; depreciation about Rs 37-38 cr per quarter next year (per concall)", source: "concall: Plan_AHLUCONT_Q2FY27"}
+  - {fact: "Share count, share price, market capitalisation, 52-week range and any broker target are not in the pack", source: "not in pack"}
+break_signals:
+  - {signal: "Q2 EBITDA margin 7.6% vs 10.9% a year ago; Q2 PAT -29.3% YoY; FY27 H1 EBITDA margin about 6.1% (d) (482 + 1,109) / (11,258 + 14,637)", source: "deck p.15"}
+  - {signal: "Unexecuted order book down 7.0% in H1 while gross order book rose 0.7% (d)", source: "deck p.3; deck p.11"}
+  - {signal: "NCR concentration: North 52.9% of unexecuted book, NCR about 48.6%; GRAP restrictions cut NCR site activity for 1-1.5 months", source: "deck p.13; concall: Neg_AHLUCONT_Q2FY27"}
+  - {signal: "India Jewellery Park (order value Rs 21,570 mn, 100% unexecuted) listed under 'ongoing' projects; notice to proceed not yet received", source: "deck p.8; concall: Neg_AHLUCONT_Q2FY27"}
+  - {signal: "Cost inflation: labour, staff, PF and material and electromechanical costs; escalation clauses may not fully recover them in the next two quarters", source: "concall: Neg_AHLUCONT_Q2FY27; concall: Plan_AHLUCONT_Q2FY27"}
+  - {signal: "Procurement lead times extended for steel, cement and electromechanical equipment after repeated disruptions", source: "concall: Neg_AHLUCONT_Q2FY27"}
+  - {signal: "Depreciation up about Rs 2.5 cr QoQ (Q1 Rs 32.2 cr to Q2 Rs 34.8 cr) and set to rise to Rs 37-38 cr per quarter next year", source: "deck p.15; concall: Plan_AHLUCONT_Q2FY27"}
+web_facts: []
+flags:
+  - {type: revenue_guidance_mismatch, detail: "FY27 revenue growth 15% (about Rs 5,250 cr on FY26 Rs 45,652 mn) vs year-end revenue 'about INR5,500 crore' (+20.5%), both concall Overall/Plan; no deck guidance."}

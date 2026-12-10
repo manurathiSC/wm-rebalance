@@ -1,0 +1,99 @@
+ticker: ULTRACEMCO
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ULTRACEMCO/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2FY27 (quarter ended 30-Sep-26); H1FY27 and FY26 columns on some pages", doc_date: 2026-10-19}
+  - {path: "cycles/2026Q4/stocks/ULTRACEMCO/concall/Q2FY27/OverallSummary_ULTRACEMCO_Q2FY27_6ae16e9961c4c8ff4ba39529.txt", kind: concall_summary, period: "Q2FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/ULTRACEMCO/concall/Q2FY27/Pos_ULTRACEMCO_Q2FY27_6ae16e9961c4c8ff4ba39529.json", kind: concall_summary, period: "Q2FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/ULTRACEMCO/concall/Q2FY27/Neg_ULTRACEMCO_Q2FY27_6ae16e9961c4c8ff4ba39529.json", kind: concall_summary, period: "Q2FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/ULTRACEMCO/concall/Q2FY27/Plan_ULTRACEMCO_Q2FY27_6ae16e9961c4c8ff4ba39529.json", kind: concall_summary, period: "Q2FY27 with forward items to FY28 and March 2029", doc_date: 2026-10-27}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Core grey cement and the wires and cables venture (Ultravolt) fit commodity_converter. Ready-mix concrete, construction chemicals and overseas cement are downstream or separate businesses; Ultravolt is at an early build-out stage with its capex still being spent."
+template_fit_source: "deck p.20 (segment revenue), deck p.16 (Ultravolt capex), concall Plan (Ultravolt maturity FY28)"
+segments:
+  - {name: "Grey cement, domestic (includes India Cements Ltd from restatement)", what_it_does: "Grey cement sold by bag (78.8% of Q2FY27 sales) and bulk (21.2%); trade 65.1%, non-trade 34.9%", share: "~81% of consolidated revenue, (d) 18,603 / 23,024 = 80.8%", base: "Q2FY27 consolidated, after inter-company elimination", source: "deck p.20; deck p.11"}
+  - {name: "White cement, domestic", what_it_does: "White cement; new product 'Birla White' launched (deck p.18 lists its features: salt-migration protection, silicone polymer water resistance, premium packaging)", share: "~3.0%, (d) 693 / 23,024", base: "Q2FY27 consolidated", source: "deck p.20, p.10 (0.52 MnT), p.18"}
+  - {name: "Ready-mix concrete (RMC)", what_it_does: "485 plants in 179 cities; 4.65 Mn m3 sold; consumes 1.33 MnT cement (3.5% of cement volume)", share: "~10.2%, (d) 2,338 / 23,024", base: "Q2FY27 consolidated", source: "deck p.20, p.12"}
+  - {name: "Construction chemicals", what_it_does: "Not described in the documents read", share: "~1.8%, (d) 421 / 23,024", base: "Q2FY27 consolidated", source: "deck p.20"}
+  - {name: "Overseas (grey and white cement)", what_it_does: "Overseas cement operations; volume 1.75 MnT, down 1.4% YoY; the plants are not named in the pack", share: "~5.7%, (d) 1,302 / 23,024", base: "Q2FY27 consolidated", source: "deck p.20, p.10"}
+  - {name: "Export and others", what_it_does: "Export and other sales; volume 0.13 MnT; no growth figure shown", share: "~1.4%, (d) 318 / 23,024", base: "Q2FY27 consolidated", source: "deck p.20, p.10"}
+  - {name: "Ultravolt (wires and cables, launched 3-Sep-26)", what_it_does: "PVC insulated cables, insulated e-beam crosslinked cables, flexible cord and multi-core cables, submersible, solar DC, coaxial, CCTV and LAN cables; planned consumption 78,000 mt copper and 24,000 mt aluminium; 15,000+ serviceable pin codes and 80,000+ retailers and electricians onboarded", share: "not_in_this_document (no revenue figure in the documents read)", base: "n/a", source: "deck p.16, p.17; concall: Pos_ULTRACEMCO bullet 'Ultravolt launch'"}
+  - {name: "India Cements Ltd (ICL)", what_it_does: "Cement plants; included in domestic operations, and prior-year figures are restated to include it; refurbishment, WHRS cooler and preheater work planned", share: "not_in_this_document (no separate figure)", base: "n/a", source: "deck p.20 footnote, p.14 (ICL capacity); concall: Plan_ULTRACEMCO 'India Cements' bullet"}
+  - {name: "Wonder Wall Care", what_it_does: "Named only as an investment line; the nature of the business is not described in the documents read", share: "not_in_this_document; H1FY26 investment Rs 234 cr, nil in H1FY27", base: "Consolidated cash flow", source: "deck p.34"}
+  - {name: "JVs and associates", what_it_does: "Share of profit or loss from JVs and associates; names not in the documents read", share: "not_in_this_document; Q2FY27 consolidated share of loss Rs (2) cr", base: "Q2FY27 consolidated", source: "deck p.32"}
+company_leads_with:
+  - {fact: "Consolidated operating EBITDA Rs 3,721 cr, +20.3% YoY from Rs 3,094 cr; PAT Rs 1,501 cr, printed as +21.3% YoY (d) 1,501 / 1,238 = +21.2%", period: "Q2FY27", base: consolidated, source: "deck p.3, p.31, p.22"}
+  - {fact: "Ultravolt launched 3-Sep-26; about Rs 1,100 cr of the Rs 1,800 cr plan spent or committed; mature performance expected in FY28", period: "Sep-26 to FY28", base: "n/a", source: "deck p.16; concall: Plan_ULTRACEMCO bullet 'Ultravolt' and 'wires and cables business' bullets"}
+  - {fact: "Consolidated sales volume 38.22 MnT in Q2FY27, +12.9% YoY; grey domestic volume 35.94 MnT, +13.8% YoY. Concall puts industry growth at about 10%", period: "Q2FY27", base: consolidated, source: "deck p.10; concall: OverallSummary_ULTRACEMCO (industry growth ~10%)"}
+  - {fact: "Capacity utilisation 71%, up from 66% a year earlier; East region at about 60%", period: "Q2FY27", base: "not stated on page", source: "deck p.3; concall: Pos_ULTRACEMCO bullet 'Strong operating leverage'; concall: Neg_ULTRACEMCO bullet 'Fuel and input cost inflation' (East ~60%)"}
+  - {fact: "Grey fuel cost Rs 1,030 per tonne, +14% YoY (from Rs 901) and +12% QoQ (from Rs 918). Management cites pet coke at about $180; cost per bag rose from Rs 45 to Rs 51.5, which matches Rs 1,030 per tonne at 20 bags (d) 1,030 / 20 = 51.5", period: "Q2FY27", base: "domestic operations incl. ICL", source: "deck p.25; concall: OverallSummary_ULTRACEMCO (pet coke, per-bag fuel cost)"}
+  - {fact: "Capacity: 4.6 mtpa commissioned in September; grey capacity 210.1 mtpa at 30-Sep-26; company says it is on track for 240 mtpa", period: "Sep-26 and FY27 to FY28", base: "consolidated grey cement", source: "deck p.9; concall: Plan_ULTRACEMCO bullet '240 million tons'; concall: Pos_ULTRACEMCO bullet 'Capacity expansion'"}
+  - {fact: "Pricing: trade prices up 7% to 10% per bag month on month in some periods in late September; exit pricing about 3% above the Q1 average; spot about 5% above the Q2 average. Q2FY27 grey realisation itself was Rs 5,176/t, down 0.8% QoQ", period: "Q2FY27 and Q3FY27 run-rate", base: "grey domestic", source: "concall: Pos_ULTRACEMCO bullet 'Pricing improvement'; concall: Plan_ULTRACEMCO bullet 'spot realizations'; deck p.21"}
+memory_draft_check: []
+kpis:
+  - {id: consolidated_volume, name_in_document: "Consolidated sales volume (MnT)", unit: "MnT", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 38.22, period: "Q2FY27", base: consolidated, source: "deck p.10"}}
+  - {id: grey_domestic_volume, name_in_document: "Grey Cement (Domestic) volume (MnT)", unit: "MnT", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 35.94, period: "Q2FY27", base: "domestic incl. ICL", source: "deck p.10"}}
+  - {id: capacity_utilisation, name_in_document: "Capacity utilisation", unit: "%", disclosed: yes, where: "deck p.3; concall Pos", kind: own, latest: {value: 71, period: "Q2FY27", base: "not stated on page", source: "deck p.3"}}
+  - {id: grey_realisation, name_in_document: "Sales realisation, Grey Cement (Domestic) (Rs/t)", unit: "Rs/t", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 5176, period: "Q2FY27", base: "domestic incl. ICL (restated)", source: "deck p.21 (Q2FY26 5,076; Q1FY27 5,218)"}}
+  - {id: op_ebitda_ebitda_per_t, name_in_document: "Op. EBITDA per tonne (Rs)", unit: "Rs/t", disclosed: yes, where: "deck p.3", kind: own, latest: {value: 974, period: "Q2FY27", base: "not stated on page (deck p.3 header)", source: "deck p.3 (+Rs 60 YoY)"}}
+  - {id: consolidated_operating_ebitda, name_in_document: "Operating EBITDA (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 3721, period: "Q2FY27", base: consolidated, source: "deck p.31 (standalone 3,304)"}}
+  - {id: consolidated_pat, name_in_document: "PAT (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.22, p.31, p.32", kind: own, latest: {value: 1501, period: "Q2FY27", base: consolidated, source: "deck p.32 (standalone 1,332)"}}
+  - {id: grey_fuel_cost_per_t, name_in_document: "Fuel cost (Rs/t), grey domestic", unit: "Rs/t", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 1030, period: "Q2FY27", base: "domestic incl. ICL", source: "deck p.25 (Q2FY26 901; Q1FY27 918)"}}
+  - {id: grey_power_cost_per_t, name_in_document: "Power cost (Rs/t), grey domestic", unit: "Rs/t", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 337, period: "Q2FY27", base: "domestic incl. ICL", source: "deck p.26 (Q2FY26 382)"}}
+  - {id: grey_logistics_cost_per_t, name_in_document: "Logistics cost (Rs/t), grey domestic", unit: "Rs/t", disclosed: yes, where: "deck p.23, p.24", kind: own, latest: {value: 1136, period: "Q2FY27", base: "domestic incl. ICL", source: "deck p.24 (Q2FY26 1,134; Q1FY27 1,151; Q2FY27 1,136); deck p.23 (1,136 cost indicator tile)"}}
+  - {id: readymix_volume, name_in_document: "RMC volume (Mn m3)", unit: "Mn m3", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 4.65, period: "Q2FY27", base: "RMC segment", source: "deck p.12"}}
+  - {id: consolidated_net_debt, name_in_document: "Net debt (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.33", kind: own, latest: {value: 23536, period: "30-Sep-26", base: consolidated, source: "deck p.33 (Mar-26 16,620; standalone Sep-26 21,305)"}}
+  - {id: h1_operating_cash_flow, name_in_document: "Operating cash flow (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.34", kind: own, latest: {value: 6181, period: "H1FY27", base: consolidated, source: "deck p.34 (H1FY26 4,875)"}}
+  - {id: green_power_mix, name_in_document: "Green power mix (% of total power)", unit: "%", disclosed: yes, where: "deck p.36; concall Pos", kind: own, latest: {value: 46.4, period: "H1FY27", base: "consolidated, H1FY27, unaudited (the ^Excluding ICL marker on p.36 sits on other rows, not on this line; base not confirmed)", source: "deck p.36 (concall Pos gives about 47%)"}}
+  - {id: ubs_outlets, name_in_document: "UBS outlets", unit: "count", disclosed: yes, where: "deck p.9; concall Plan", kind: own, latest: {value: 6289, period: "Q2FY27", base: "n/a", source: "deck p.9 (concall Plan: about 6,500)"}}
+guidance:
+  - {item: "Capacity target 240 mtpa", status: given, value: "240 mtpa; organic growth beyond it in the next phase", source: "concall: Plan_ULTRACEMCO bullet 'on track to reach 240 million tons'; concall: Pos_ULTRACEMCO bullet 'Capacity expansion'"}
+  - {item: "Capacity additions FY27 and FY28", status: given, value: "FY27 +16.3 mtpa; FY28 +29.8 mtpa (grey capacity path 213.1 then 242.9 mtpa)", source: "deck p.13, p.14"}
+  - {item: "EBITDA per tonne exit-March 2028", status: given, value: "Rs 1,400/t, reaffirmed as achievable under business-as-usual conditions", source: "concall: Pos_ULTRACEMCO bullet 'Disciplined capital deployment'; concall: Plan_ULTRACEMCO bullet 'Rs 1,400'"}
+  - {item: "EBITDA per tonne higher YoY in next two quarters", status: given, value: "expected higher YoY", source: "concall: Plan_ULTRACEMCO bullet 'EBITDA per ton remains higher year over year'"}
+  - {item: "Fuel cost", status: given, value: "about INR 2.2 per kCal through Q3 and Q4 if conditions unchanged", source: "concall: Plan_ULTRACEMCO bullet 'Fuel cost is expected'"}
+  - {item: "Net debt to EBITDA", status: given, value: "to fall below 1x by the end of March (year not stated in the text)", source: "concall: Plan_ULTRACEMCO bullet 'net debt to EBITDA'"}
+  - {item: "Ultravolt capex", status: given, value: "Rs 1,800 cr plan; about Rs 1,100 cr spent; remainder over next two quarters; no board approval beyond Rs 1,800 cr", source: "concall: Plan_ULTRACEMCO bullets 'On Ultravolt' and 'wires and cables'; deck p.16"}
+  - {item: "Ultravolt maturity and revenue", status: given, value: "mature performance in FY28; original Rs 10,000 cr revenue target set on Feb-2025 copper prices, may rise if copper stays high", source: "concall: Plan_ULTRACEMCO bullet 'The cables and wires business is expected to reach matured performance'"}
+  - {item: "UBS retail network", status: given, value: "from about 6,500 to 10,000 stores in three years", source: "concall: Plan_ULTRACEMCO bullet 'UBS retail network'; concall: Pos_ULTRACEMCO bullet 'Cement channel expansion'"}
+  - {item: "Trade mix", status: given, value: "trade ratio 65% to 67%", source: "concall: Plan_ULTRACEMCO bullet 'trade ratios'"}
+  - {item: "Q3 run rate", status: given, value: "materially better entering Q3; further price improvement expected over next couple of months", source: "concall: Plan_ULTRACEMCO bullet 'run rate entering Q3'"}
+  - {item: "North capacity expansion", status: given, value: "detailed plans to be announced before end of FY27", source: "concall: Plan_ULTRACEMCO bullet 'detailed capacity expansion plans in the North'"}
+  - {item: "Industry demand", status: given, value: "industry growth about 8% in H1FY27 (Q1 6.5%, Q2 about 9%); management expects better from November", source: "concall: Plan_ULTRACEMCO bullet 'The cement industry is expected to deliver'"}
+  - {item: "Green power and emissions", status: given, value: "85% green power by FY30 (target); Scope 1 CO2 462 kg/t FY32 target (H1FY27 534)", source: "deck p.36"}
+  - {item: "Dividend, buyback, share count", status: not_in_this_document, value: null, source: "deck (whole); concall Pos, Neg, Plan read for it"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm, pe_on_5y_avg_eps]
+  cross_check: [ev_per_tonne]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "group multiple on Ultravolt (new wires and cables business, no earnings yet)"]
+  reason: "Cement is a capacity-heavy commodity converter, so EV/EBITDA and P/E on average EPS smooth the margin cycle; capacity per tonne is a cross-check."
+  follows: "infra/cement note section 4"
+  sotp_parts:
+    - {part: "Ultravolt (wires and cables, launched 3-Sep-26)", method: "capital spent at cost until earning", input: "capex about Rs 1,100 cr spent or committed against a Rs 1,800 cr plan (deck p.16)"}
+  needs_input: ["ev_per_tonne: capacity not in valuation_inputs, metric not computed by code", "sotp_parts: Ultravolt revenue and EBITDA once reported"]
+valuation_inputs:
+  - {fact: "Grey domestic revenue Rs 18,603 cr in Q2FY27, +16.0% YoY (about 81% of consolidated; (d) 80.8%)", perimeter: "domestic incl. ICL, restated", period: "Q2FY27", source: "deck p.20"}
+  - {fact: "Ready-mix revenue Rs 2,338 cr, +29.1% YoY (about 10.2%, (d) 10.2%)", perimeter: "RMC segment", period: "Q2FY27", source: "deck p.20"}
+  - {fact: "Overseas (grey and white) revenue Rs 1,302 cr, +27.2% YoY (about 5.7%, (d) 5.7%)", perimeter: "overseas", period: "Q2FY27", source: "deck p.20"}
+  - {fact: "Ultravolt capex: about Rs 1,100 cr spent or committed (deck) / spent (concall) against a Rs 1,800 cr plan; no revenue figure in the documents read", perimeter: "Ultravolt", period: "till Sep-26", source: "deck p.16; concall: Plan_ULTRACEMCO bullet 'On Ultravolt'"}
+  - {fact: "Consolidated net debt Rs 23,536 cr at 30-Sep-26 (gross debt 28,411 less treasury surplus 4,875); Mar-26 consolidated 16,620", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.33"}
+  - {fact: "Standalone net debt Rs 21,305 cr at 30-Sep-26 (gross 24,756 less treasury 3,452)", balance_sheet_date: "30-Sep-26", base: standalone, source: "deck p.33"}
+  - {fact: "Shareholders' funds (incl. minority) Rs 77,702 cr consolidated, Rs 71,186 cr standalone; non-current investments Rs 1,779 cr consolidated, Rs 12,567 cr standalone", balance_sheet_date: "30-Sep-26", source: "deck p.33"}
+  - {fact: "Share count and market cap: not in the documents read", share_count: "not_in_this_document", source: "deck (whole); concall read"}
+  - {fact: "Consolidated PAT Rs 1,501 cr in Q2FY27; H1FY27 operating cash flow Rs 6,181 cr; H1FY27 free cash flow to equity Rs 388 cr", base: consolidated, source: "deck p.31, p.34"}
+  - {fact: "Broker target price: no broker report in the pack", source: "not in pack"}
+break_signals:
+  - {signal: "Grey realisation down QoQ: Rs 5,176/t in Q2FY27 vs Rs 5,218/t in Q1FY27 (d) -0.8%; YoY +2% (Rs 5,076)", source: "deck p.21"}
+  - {signal: "Grey fuel cost Rs 1,030/t, +14% YoY (d) 1,030/901 and +12% QoQ (d) 1,030/918", source: "deck p.25"}
+  - {signal: "Consolidated net debt up from Rs 16,620 cr (Mar-26) to Rs 23,536 cr (Sep-26), (d) +41.6%", source: "deck p.33"}
+  - {signal: "Free cash flow to equity H1FY27 Rs 388 cr vs Rs 599 cr in H1FY26, with capex and investments Rs 5,882 cr", source: "deck p.34"}
+  - {signal: "Ultravolt execution: production not ramping as fast as distribution; stock-outs already happened; company declined to say whether it has low-cost fuel or polymer contracts", source: "concall: Neg_ULTRACEMCO bullet 'Operational bottlenecks'"}
+  - {signal: "East region capacity utilisation around 60% after floods and rain; rural demand may soften after a weak monsoon and drought pockets", source: "concall: Neg_ULTRACEMCO bullet 'Fuel and input cost inflation'; concall: Plan_ULTRACEMCO bullet 'Rural demand is expected to soften'"}
+web_facts: []
+flags: []

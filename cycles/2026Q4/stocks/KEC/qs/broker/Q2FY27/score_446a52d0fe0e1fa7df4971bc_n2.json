@@ -1,0 +1,38 @@
+{
+  "part": "broker",
+  "ticker": "KEC",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-03",
+  "bos": 7,
+  "brs": 6,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Both brokers maintain Buy ratings with upside to TP (PL: TP INR 406 vs CMP 316; MO: TP INR 365 at 14x two-year forward EPS, 20% discount to KPIL)",
+      "Named, specific catalyst: resumption and execution of PGCIL/Power Grid orders including an INR 30bn award in Oct’26 after a 15‑month gap, expected to drive an India T&D ramp",
+      "Cross‑broker corroboration that order inflows and a ~INR 399b order book (~INR 435b incl. L1) provide multi‑quarter revenue visibility contingent on conversion",
+      "Collections/working‑capital improvement as a tangible catalyst, with MO citing release of Saudi retention and Afghanistan recoveries to aid deleveraging",
+      "Dated recovery milestones on legacy exits (MO: all loss‑making legacy projects closed by 2QFY28; 2–3 railway projects by Mar’27; 15–20 civil projects to be closed this year) underpin margin recovery thesis",
+      "Product/manufacturing levers (aluminium conductor expansion; elastomeric cable/EVM start; strength in cables/SAE towers) cited to improve mix and margins",
+      "Policy/execution enablers like Ministry of Power RoW reforms highlighted to improve T&D execution visibility"
+    ],
+    "brs": [
+      "Execution risk flagged as central: Middle East/RoW supply‑chain disruptions and India land/Right‑of‑Way hurdles delaying revenue recognition (both brokers)",
+      "Balance‑sheet strain highlighted: elevated net debt and higher interest burden; working‑capital deterioration and collections slippage are key downside risks",
+      "Margin compression is material (EBITDA margin ~5%) and tied to legacy project losses and cost overruns; closure/claims timing risk could prolong weak profitability",
+      "Near‑term fundamentals reset lower: FY27 revenue guidance cut to 8–10% (from 12–15%); MO cuts estimates by 28%/29%/25% for FY27/28/29, and PL reduces TP",
+      "Conversion risk: large order book may not translate into profits without supply‑chain normalisation and execution improvements, per page themes",
+      "No governance, fraud, or regulatory enforcement actions flagged; broker sentiment remains aligned on Buy, indicating risks are operational/financial rather than existential"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "446a52d0fe0e1fa7df4971bc",
+      "b1bc62690967273148c9733b"
+    ]
+  }
+}

@@ -1,0 +1,1517 @@
+# KPI EXTRACTION FORM: RAMCOCEM
+ticker: RAMCOCEM
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/RAMCOCEM.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/RAMCOCEM/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-40 (40 page markers)
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | revenue_standalone_total | Revenue (Total Revenue, incl. other income) | Rs cr | own | deck p.8, p.13 | Q2 FY27 | standalone
+K02 | ebitda_standalone | EBITDA | Rs cr | own | deck p.8, p.10, p.14 | Q2 FY27 | standalone
+K03 | ebitda_per_tonne | EBITDA / Ton | Rs/t | own | deck p.10 | Q2 FY27 | cement plus construction chemicals volume | SHARED (infra/cement): EBITDA per tonne
+K04 | pbt_standalone | Profit Before Tax | Rs cr | own | deck p.8, p.14 | Q2 FY27 (incl. exceptional Rs 4.80 cr) | standalone
+K05 | pat_standalone | Profit After Tax | Rs cr | own | deck p.8, p.14 | Q2 FY27 | standalone
+K06 | cash_profit | Cash profit (PBT + depreciation - current tax) | Rs cr | own | deck p.8, p.9 | Q2 FY27 | not labelled; deck headline
+K07 | cement_volume | Cement Sales (Lac Tons) | lakh t | own | deck p.6, p.7 | Q2 FY27 | company
+K08 | cc_volume | Construction Chemicals Sales (Lac Tons) | lakh t | own | deck p.6, p.7 | Q2 FY27 | company
+K09 | power_fuel_cost_per_tonne | Power and Fuel Cost per ton | Rs/t | own | deck p.8, p.18 | Q2 FY27 | company
+K10 | effective_interest_rate | Effective rate of interest | % | own | deck p.11 | Q2 FY27 | company
+K11 | net_debt | Net Debt (borrowings less cash and cash equivalents) | Rs cr | own | deck p.26 | 30 Sep 2026 | not labelled; borrowings identical in standalone and consolidated columns of p.23 | SHARED (infra/cement): Net debt
+K12 | cement_capacity | Total cement capacity | MTPA | own | deck p.26 | Q2 FY27 (after debottlenecking) | company
+K13 | green_power_share | Green power share of total power | % | own | deck p.18, p.19 | Q2 FY27 | power use
+K14 | eps_quarter | EPS, not annualised | Rs | own | deck p.25 | Q2 FY27 | standalone
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | Volume growth | as printed | PPT | Q2 FY27 | infra/cement: MT sold YoY; vs industry growth | same as profile kpi cement_volume? (fill from it if it is the same item)
+S02 | capacity_utilisation | Capacity utilisation | as printed | PPT, concall | Q2 FY27 | infra/cement: %
+S04 | realisation_cost_per_tonne | Realisation and cost per tonne | as printed | PPT | Q2 FY27 | infra/cement: price per tonne; power and fuel cost per tonne
+S05 | capacity_additions | Capacity additions | as printed | PPT | Q2 FY27 | infra/cement: MTPA added vs plan; acquisitions integrated
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_cement_capacity | Cement capacity | given | deck p.26 | as stated by the company
+G02 | guidance_capex_fy27 | Capex FY27 | given | deck p.26 | as stated by the company
+G03 | guidance_construction_chemicals_unit | Construction chemicals unit | given | deck p.26 | as stated by the company
+G04 | guidance_non_core_asset_disposals | Non-core asset disposals | given | deck p.26 | as stated by the company
+G05 | guidance_karnataka_greenfield_project | Karnataka greenfield project | not_in_this_document | deck p.26 (land progress only: 61% mining land, 13% factory land) | as stated by the company
+G06 | guidance_mineral_bearing_land_tax_refund_or_rever | Mineral-bearing land tax refund or reversal | not_in_this_document | deck p.8, p.10, p.16 (company disputes the levy from 22 Aug 2026; no amount or timing of recovery stated) | as stated by the company
+G07 | guidance_fy27_ebitda_pbt_or_per_tonne_outlook | FY27 EBITDA, PBT or per-tonne outlook | none_stated_by_company | deck p.4, p.5 | as stated by the company
+G08 | guidance_group_net_debt_target | Group net debt target | not_in_this_document | deck p.26 (net debt at 30 Sep 2026 shown; no target stated) | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: RAMCOCEM
+ticker: RAMCOCEM
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck only
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/RAMCOCEM/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+MISSING: concall for Q2FY27: no S3 OverallSummary/Pos/Neg/Plan, no screener transcript
+
+===== FILE: cycles/2026Q4/stocks/RAMCOCEM/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+THE RAMCO CEMENTS LIMITED 
+5 November 2026 
+National Stock Exchange of India Limited, 
+Exchange Plaza, 
+Bandra-Kurla Complex, 
+Bandra (E}, Mumbai - 400 051. 
+BSE Limited, 
+Floor 25, "P.J.Towers", 
+Dalal Street, 
+Mumbai -400 001. 
+Dear Sirs, 
+Symbol : RAMCOCEM 
+Scrip Code: 500260 
+Sub: Investor Update 
+Corporate Office: 
+Auras Corporate Centre, V Floor, 
+98-A, Dr. Radhakrishnan Salai, Mylapore, 
+Chennai - 600 004, India. 
+Tel: +91 44 2847 8666 Fax: +91 44 2847 8676 
+Website: www.ramcocements.in 
+Corporate Identity Number: L26941 TN 1957PLC003566 
+Pursuant to Regulation 30, read with Schedule Ill of SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, we enclose a copy of the Investor Update on the 
+performance of the Company for 1HFY27. 
+Thanking you, 
+Yours faithfully, 
+For THE RAMCO CEMENTS LIMITED, 
+K.SELVANAYAGAM 
+SECRETARY 
+Encl : As above 
+Registered Office: 'Ramamandiram', Rajapalayam - 626 117 Tamil Nadu. 
+KUNJITHAPADHAM 
+SELVANAYAGAM
+Digitally signed by 
+KUNJITHAPADHAM 
+SELVANAYAGAM 
+Date: 2026.11.05 18:34:15 +05'30'
+
+--- page 2 ---
+T H E R A M C O C E M E N T S L I M I T E D
+Investor Update
+1HFY27  |  2QFY27
+from STRENGTH
+to STRENGTH
+HARD WORKER  ·  CONSTRUCTION CHEMICALS
+
+--- page 3 ---
+                          
+Contents
+Overview
+TRCL’s Market update
+Sales & Capacity Utilization
+Financial Analysis & Key Ratios
+Capex & Borrowings update
+Key Performance
+ESG Update
+Brand Campaigns, Awards & Accolades
+Ariyalur Integrated Plant
+01
+02
+03
+04
+05
+06
+07
+08
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 4 ---
+Overview
+▪
+GDP +7.8% YoY in Q1 FY27; RBI raised FY27 
+growth forecast to 7.1% (from 6.7%), Q2 seen 
+at 7.2%
+▪
+Industrial production +8.0% YoY in Aug-26, led 
+by manufacturing (+9%)
+▪
+CPI rose every month of 2026 to 5.54% in 
+Sep-26, highest since Oct-24; food at 7.74%
+▪
+RBI hiked repo 25 bps to 5.50%, first hike 
+since Feb-23; stance now “calibrated 
+tightening”
+▪
+Monsoon 12.6% below normal, weakest 
+since 2015
+▪
+Brent at ~USD 115/bbl on Houthi strikes; INR 
+at ~95.3/USD raises imported input costs
+▪
+Cement production +9.8% YoY in Sep-26 and 
++10.1% in H1 FY27; core sector growth at 
+series-high 7.9%, supported by steady 
+housing demand, and sustained infrastructure 
+spending
+▪
+FY27 Union capex of ₹ 12.2 lakh crores, 
+bank credit +18.1% YoY and upgraded GDP 
+outlook support demand
+▪
+₹ 20,000 crores budgeted outlay for Carbon 
+Capture, Utilization and Storage (CCUS) over 
+5 years improves decarbonization economics 
+for cement
+▪
+City Economic Regions: ₹ 5 crores per region 
+for Tier II/III cities and temple towns drives 
+urban infra and housing demand
+▪
+West Asia conflict: Houthi strikes on Saudi 
+oil assets and Hormuz tanker attacks lift 
+energy, freight and insurance costs
+▪
+Higher costs for kiln fuel (pet coke, coal), 
+diesel-led logistics, polymers and imported 
+capex
+▪
+Volatile USD, crude and commodity prices; 
+tighter monetary policy
+▪
+Reservoirs below 10-year average; South 
+India ~43% below, northeast monsoon critical 
+in view of prevailing El-Nino conditions
+▪
+Capacity additions and competition test price 
+sustainability; fuel inflation compresses 
+EBITDA/t
+Investor Update  |  2QFY27 / 1HFY27
+Macro Economics
+Positives
+Watch Out
+
+--- page 5 ---
+                          
+TRCL’s Market update for 2QFY27
+South
+Volume (B2C & B2B)
+Despite rains in Kerala & Karnataka
+Grew YoY
+Premium product share
+2QFY26: 30%
+32%
+Volume share
+2QFY26: 83%
+83%
+Trade prices
+vs Jun-26 exit price
++1%
+East
+Volume (B2C & B2B)
+Despite rains in Odisha & West Bengal
+Grew YoY
+Premium product share
+2QFY26: 24%
+23%
+Volume share
+2QFY26: 17%
+17%
+Trade prices
+vs Jun-26 exit price
+Flat
+The company continues to focus on right products for right applications to make its brand stronger
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 6 ---
+                          
+Sales & Capacity utilization for 2QFY27
+44.00 
+47.38 
+44.80 
+2QFY26
+2QFY27
+1QFY27
+Cement Sales (Lac Tons)
++8%
++6%
+Cement Capacity Utilization %
+1.48 
+2.04 
+1.35 
+2QFY26
+2QFY27
+1QFY27
+Construction Chemicals Sales (Lac Tons)
++38%
++51%
+Investor Update  |  2QFY27 / 1HFY27
+2QFY26
+71%
+35%
+OPC share
+31%
+B2B share
+1.41x
+CC ratio
+2QFY27
+72%
+34%
+OPC share
+31%
+B2B share
+1.37x
+CC ratio
+1QFY27
+70%
+34%
+OPC share
+33%
+B2B share
+1.39x
+CC ratio
+
+--- page 7 ---
+                          
+Sales & Capacity utilization for 1HFY27
+83.98 
+92.18 
+1HFY26
+1HFY27
+Cement Sales (Lac Tons)
++10%
+Cement Capacity Utilization %
+Construction Chemicals Sales (Lac Tons)
+2.68 
+3.39 
+1HFY26
+1HFY27
++26%
+Investor Update  |  2QFY27 / 1HFY27
+1HFY26
+69%
+33%
+OPC share
+31%
+B2B share
+1.43x
+CC ratio
+1HFY27
+71%
+34%
+OPC share
+32%
+B2B share
+1.38x
+CC ratio
+
+--- page 8 ---
+                          
+2,242 
+2,466 
+2,276 
+2QFY26
+2QFY27
+1QFY27
+Revenue
+Key Performance for 2QFY27  
+ 
+ 
+■
+Power & fuel cost / T has increased by 36% YoY and 5% QoQ in view of fuel price 
+increase due to West Asia War
+■
+Profitability impacted due to levy of mineral bearing land tax @ ` 160 per ton of limestone 
+in TN, amounting to ~ ` 33 Crores for 2QFY27; The levy has been disputed effective from 
+22-8-2026, in view of the cessation of such levy through MMDR Amendment Act, 2026.
+■
+Sale volume increased by 9% YoY and 7% QoQ despite demand disruption due to 
+monsoon; Average Cement prices improved by 2% YoY & 1% QoQ
+■
+Profit on sale of non-core assets of ` 5 Crores recognized under Exceptional Items 
+during 2QFY27
++10%
++8%
+282 
+242 
+228 
+2QFY26
+2QFY27
+1QFY27
+Cash profit
+-14%
+100 
+52 
+42 
+2QFY26
+2QFY27
+1QFY27
+Profit Before Tax
+74 
+38 
+32 
+2QFY26
+2QFY27
+1QFY27
+Profit After Tax
++6%
+-48%
++25%
+-49%
++20%
+Cash profit  = PBT +  Depreciation – Current Tax (including Exceptional Items)
+` in Crores
+(including Exceptional Items)
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 9 ---
+                          
+4,319 
+4,742 
+1HFY26
+1HFY27
+Revenue
+581 
+470 
+1HFY26
+1HFY27
+Cash Profit
+217 
+94 
+1HFY26
+1HFY27
+Profit Before Tax
+160 
+70 
+1HFY26
+1HFY27
+Profit After Tax
+Key Performance for 1HFY27  
+ 
+ 
+ 
+                 
+■
+Company registered a total sale volume of 9.56 MnT in 1HFY27 with growth of 10% 
+YoY; Average cement price in 1HFY27 remained flat YoY
+■
+Profit on sale of non-core assets of `17 Crores recognized under Exceptional Items 
+during 1HFY27
+■
+Power & fuel cost / T has increased by 22% YoY in view of fuel price increase due to West 
+Asia War
+■
+Profitability impacted due to levy of mineral bearing land tax @ ` 160 per ton of limestone 
+in TN, amounting to ~ ` 72 Crores for 1HFY27; The levy has been disputed effective from 
+22-8-2026, in view of the cessation of such levy through MMDR Amendment Act, 2026.
++10%
+Cash profit  = PBT +  Depreciation – Current Tax (including Exceptional Items)
+-19%
+-57%
+-56%
+` in Crores
+(including Exceptional Items)
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 10 ---
+                          
+EBITDA                                                                                                      
+394 
+331 
+314 
+ -
+ 100
+ 200
+ 300
+ 400
+ 500
+2QFY26
+2QFY27
+1QFY27
+` 866 / T
+` 669 / T
+` 681 / T
+EBITDA / Ton
+798 
+645 
+ -
+ 200
+ 400
+ 600
+ 800
+ 1,000
+1HFY26
+1HFY27
+` 921 / T
+` 675 / T
+-16%
++5%
+-19%
+■
+Average cement price in 1HFY27 remained flat YoY; however, improved by 2% YoY & 1% 
+QoQ
+■
+Power and fuel cost for 1HFY27 & 2QFY27 up by ` 243 / Ton & ` 368 / Ton YoY 
+respectively and ` 71 / Ton in 2QFY27 QoQ
+■
+Rupee depreciation by 10% YoY during 1HFY27 impacted the fuel cost
+■
+EBITDA impacted due to levy of Mineral bearing Land tax on limestone in TN from 
+Apr-25. The impact is ~ ` 33 Crores for 2QFY27 & ~ ` 72 Crores for 1HFY27. 
+The levy has been disputed effective from 22-8-2026, in view of the cessation of 
+such levy through MMDR Amendment Act, 2026.
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 11 ---
+                          
+Interest
+Effective rate of interest decreased by 37 bps YoY in 1HFY27 & 14 bps YoY in Q2FY27 due to reduction in borrowings YoY
+111 
+93 
+96 
+7.18%
+7.04%
+7.03%
+0.00%
+2.00%
+4.00%
+6.00%
+8.00%
+10.00%
+12.00%
+14.00%
+16.00%
+ -
+ 20
+ 40
+ 60
+ 80
+ 100
+ 120
+ 140
+ 160
+2QFY26
+2QFY27
+1QFY27
+-17%
+-3%
+216 
+189 
+7.41%
+7.04%
+0.00%
+2.00%
+4.00%
+6.00%
+8.00%
+10.00%
+12.00%
+14.00%
+16.00%
+ -
+ 50
+ 100
+ 150
+ 200
+1HFY26
+1HFY27
+-13%
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 12 ---
+                          
+Depreciation
+Depreciation increased due to commissioning of manufacturing facilities viz. WHRS at RR Nagar, Railway Siding at Kolimigundla during previous year
+182 
+190 
+190 
+ -
+ 20
+ 40
+ 60
+ 80
+ 100
+ 120
+ 140
+ 160
+ 180
+ 200
+2QFY26
+2QFY27
+1QFY27
++4%
+Flat
+365 
+380 
+1HFY26
+1HFY27
++4%
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 13 ---
+                          
+Standalone Revenue  
+ 
+ 
+ 
+    
+1HFY27
+1HFY26
+Variance %
+Particulars
+2QFY27
+2QFY26
+Variance %
+4,510.37
+4,139.32
+9%
+Cement
+2,327.51
+2,147.58
+8%
+216.88
+165.65
+31%
+Construction Chemicals (Note)
+130.77
+87.26
+50%
+14.77
+13.53
+9%
+Other Income
+7.56
+7.05
+7%
+4,742.02
+4,318.50
+10%
+Total Revenue
+2,465.84
+2,241.89
+10%
+` in Crores
+Note: Revenue from Construction Chemicals does not include the below:
+3.07
+7.81
+61%
+Captive consumption used in cement division *
+2.66
+1.98
+34%
+* Eliminated at company level  for reporting purpose in accordance with Ind AS 
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 14 ---
+                          
+Income Statement for 2QFY27    
+ 
+ 
+ 
+ 
+    
+Standalone
+Particulars
+Consolidated
+2QFY27
+2QFY26
+Variance %
+2QFY27
+2QFY26
+Variance %
+2,465.84
+2,241.89
+10%
+Revenue
+2,469.80
+2,245.88
+10%
+2,135.30
+1,847.93
+16%
+Less: Operating Expenses
+2,136.41
+1,850.73
+15%
+330.54
+393.96
+16%
+EBITDA
+333.39
+394.55
+16%
+92.93
+111.38
+17%
+Less: Finance Costs
+92.93
+111.38
+17%
+190.27
+182.34
+4%
+Less: Depreciation
+190.24
+183.34
+4%
+47.34
+100.24
+53%
+Profit Before Tax (before Exceptional Items)
+50.22
+99.83
+50%
+Exceptional Items:
+4.80
+-
+100%
+Add: Profit on sale of non-core assets
+4.80
+-
+100%
+52.14
+100.24
+48%
+Profit Before Tax 
+55.02
+99.83
+45%
+0.34
+0.95
+64%
+Less: Current Tax Expenses
+0.53
+0.95
+44%
+13.62
+24.98
+45%
+Less: Deferred Tax Expenses
+14.16
+23.08
+39%
+38.18
+74.31
+49%
+Profit After Tax
+40.33
+75.80
+47%
+38.18
+72.98
+48%
+Total Comprehensive Income
+39.92
+75.16
+47%
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 15 ---
+                          
+Income Statement for 1HFY27    
+ 
+ 
+ 
+ 
+    
+Standalone
+Particulars
+Consolidated
+1HFY27
+1HFY26
+Variance %
+1HFY27
+1HFY26
+Variance %
+4,742.02
+4,318.50
+10%
+Revenue
+4,749.59
+4,325.28
+10%
+4,097.10
+3,520.42
+16%
+Less: Operating Expenses
+4,103.01
+3,527.22
+16%
+644.92
+798.08
+19%
+EBITDA
+646.58
+798.06
+19%
+188.51
+216.12
+13%
+Less: Finance Costs
+188.51
+216.12
+13%
+380.14
+365.25
+4%
+Less: Depreciation
+380.08
+367.24
+3%
+76.27
+216.71
+65%
+Profit Before Tax (before Exceptional Items)
+77.99
+214.70
+64%
+Exceptional Items:
+17.42
+-
+100%
+Add: Profit on sale of non-core assets
+17.42
+-
+100%
+93.69
+216.71
+57%
+Profit Before Tax 
+95.41
+214.70
+56%
+3.79
+0.95
+299%
+Less: Current Tax Expenses
+4.00
+0.95
+321%
+19.86
+55.44
+64%
+Less: Deferred Tax Expenses
+20.06
+53.54
+63%
+70.04
+160.32
+56%
+Profit After Tax
+71.35
+160.21
+55%
+70.04
+164.77
+57%
+Total Comprehensive Income
+71.01
+165.96
+57%
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 16 ---
+                          
+Cost of raw materials per ton
+995 
+950 
+1,013 
+2QFY26
+2QFY27
+1QFY27
+In `
++5%
+-6%
+1,024 
+980 
+1HFY26
+1HFY27
+-4%
+Raw material cost per ton include impact of on levy of mineral bearing land tax in TN from Apr-2025, which has an impact of ` 77 per ton of cement for 1HFY27 (amounting to ` 72 
+Crores) & ` 69 per ton of cement for 2QFY27 at Company level (amounting to ` 33 Crores); The levy has been disputed effective from 22-8-2026, in view of the cessation of such 
+levy through MMDR Amendment Act, 2026.
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 17 ---
+                          
+Logistics cost per ton
+■Rail Co-efficient for cement despatches: 2QFY27 is 9% vs. 7% in 2QFY26 & 9% in 
+1QFY27
+■Avg. lead distance for cement despatches: 2QFY27 is 255 KMs vs 253 KMs in 
+2QFY26 & 264 KMs in 1QFY27
+1,044 
+1,065 
+1,061 
+2QFY26
+2QFY27
+1QFY27
++2%
+Flat
+1,041 
+1,063 
+1HFY26
+1HFY27
++2%
+■Rail Co-efficient for cement despatches: 1HFY27 is 9% vs. 8% in 1HFY26
+■Avg. lead distance for cement despatches: 1HFY27 is 259 KMs vs 252 KMs in 1HFY26
+■Diesel prices increased by 6% YoY in 1HFY27
+In `
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 18 ---
+                          
+Power and Fuel Cost per ton
+1,029 
+1,397 
+1,326 
+2QFY26
+2QFY27
+1QFY27
+■
+Blended Fuel consumption (incl. TPP) per T of material: 2QFY27: $ 140; 2QFY26: $ 122; 1QFY27: $ 127; 1HFY27: $ 134; 1HFY26: $ 125
+■
+Blended Fuel cost per Kcal: 2QFY27: ` 1.99; 2QFY26: ` 1.49; 1QFY27: ` 1.85; 1HFY27: ` 1.92; 1HFY26: ` 1.52
+■
+50% of total power in 2QFY27 (2QFY26: 48%) and 44% of total power in 1HFY27 (1HFY26: 39%) are green power
+■
+Fuel cost impacted by rupee depreciation ~10% during 1HFY27 YoY
++36%
++5%
+1,120 
+1,363 
+1HFY26
+1HFY27
++22%
+In `
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 19 ---
+                          
+Power Mix
+12%
+50%
+38%
+Grid power
+Green Power
+Thermal Power
+13%
+48%
+39%
+2QFY26
+2QFY27
+18%
+37%
+45%
+1QFY27
+Focus on Green Power; Surpassing 50% in 2QFY27
+16%
+39%
+45%
+1HFY26
+15%
+44%
+41%
+1HFY27
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 20 ---
+                          
+Fuel Mix
+72%
+1%
+27%
+Coal
+Alternate Fuel
+Pet coke
+49%
+1%
+50%
+2QFY26
+2QFY27
+83%
+1%
+16%
+1QFY27
+Optimal usage of fuel based on Cost per CV
+46%
+2%
+52%
+1HFY26
+77%
+1%
+22%
+1HFY27
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 21 ---
+                          
+Employee Cost per ton
+318 
+310 
+329 
+2QFY26
+2QFY27
+1QFY27
+-3%
+331 
+319 
+1HFY26
+1HFY27
+-4%
+-6%
+In `
+Despite annual increments & ramping up of manpower for construction chemicals business, employee cost per ton reduced by 4% YoY 
+in1HFY27 due to operating leverage
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 22 ---
+                          
+Other Expenditure per ton
+578 
+620 
+634 
+2QFY26
+2QFY27
+1QFY27
++7% 
+-2%
+582 
+627 
+1HFY26
+1HFY27
++8%
+Other Expenditure increased due to increase in packing material cost per ton by 30% YoY in H1FY27 in view of increase in polymer prices due to West Asia War
+In `
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 23 ---
+                          
+Standalone
+Particulars
+Consolidated
+30-09-2026
+31-03-2026
+30-09-2026
+31-03-2026
+13,892.54
+13,905.87
+Fixed Assets including CWIP
+13,894.72
+13,907.98
+103.82
+103.82
+Investments
+59.66
+59.94
+640.66
+624.03
+Loans and Advances
+636.17
+617.97
+1,130.39
+1,028.08
+Inventories
+1,131.92
+1,029.72
+774.27
+791.94
+Trade Receivables
+774.74
+792.69
+80.62
+226.78
+Cash and Bank Balances
+83.35
+227.29
+16,622.30
+16,680.52
+Total Assets
+16,580.56
+16,635.59
+23.63
+23.63
+Equity Share Capital
+23.63
+23.63
+8,129.65
+8,118.74
+Reserves & Surplus, including NCI
+8,082.16
+8,070.25
+3,963.14
+3,852.05
+Borrowings
+3,963.14
+3,852.05
+1,233.49
+1,213.63
+Deferred Tax Liabilities, net
+1,233.15
+1,213.26
+1,284.78
+1,199.03
+Trade Payables
+1,286.02
+1,200.53
+139.38
+152.63
+Provisions
+141.38
+154.32
+1,848.23
+2,120.81
+Other Current / Non-current Liabilities
+1,851.08
+2,121.55
+16,622.30
+16,680.52
+Total Equity and Liabilities
+16,580.56
+16,635.59
+Summarized Financial Position                      
+ 
+ 
+ 
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 24 ---
+                          
+Particulars
+1HFY27
+1HFY26
+Operating Profit
+644.92
+798.08
+Changes in working capital
+(-) 352.00
+(-) 150.17
+Direct Tax paid
+(-) 14.80
+(-) 7.83
+Others
+(-) 6.16
+5.58
+Net cash flow from Operating Activities
+271.96
+645.66
+Capital Expenditure
+(-) 372.57
+(-) 600.61
+Proceeds from sale of non-core assets
+29.11
+42.63
+Investments in Equity shares of Subsidiary
+-
+(-) 0.28
+Others
+10.39
+11.55
+Net cash flow used in Investing Activities
+(-) 333.07
+(-) 546.71
+Availment of Borrowings
+88.38
+3.19
+Interest including payment of lease liabilities
+(-) 134.53
+(-) 158.81
+Dividend
+(-) 59.13
+(-) 47.31
+Net cash flow used in Financing Activities
+(-) 105.28
+(-) 202.93
+Net increase in Cash and Cash Equivalents
+(-) 166.39
+(-) 103.98
+Summarized Cash flow                           
+ 
+ 
+ 
+Based on Standalone figures
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 25 ---
+                          
+Key Ratios
+Particulars
+UOM
+1HFY27
+1HFY26
+2QFY27
+2QFY26
+1QFY27
+FY26
+EBITDA Ratio
+%
+14%
+18%
+13%
+18%
+14%
+16%
+PBT Ratio including Exceptional Items
+%
+2%
+5%
+2%
+4%
+1%
+10%
+PAT Ratio
+%
+1%
+4%
+2%
+3%
+1%
+8%
+EPS, Not Annualized
+`
+2.96
+6.78
+1.61
+3.14
+1.35
+29.33
+Debt-Equity Ratio
+Multiples
+0.49
+0.61
+0.49
+0.61
+0.49
+0.47
+Debt Service Cover Ratio
+Multiples
+1.60
+0.94
+1.23
+1.18
+2.43
+1.19
+Interest Service Cover Ratio
+Multiples
+3.03
+3.23
+3.14
+3.24
+2.92
+3.05
+Current Ratio
+Multiples
+1.08
+1.11
+1.08
+1.11
+1.12
+1.20
+Ratios computed based on Standalone figures
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 26 ---
+                          
+Capex update & Borrowings
+Particulars
+30-09-2026
+31-03-2026
+Interest-bearing Borrowings
+3,932.22
+3,813.07
+Interest Free / Soft Loans
+30.92
+38.98
+Total Borrowings
+3,963.14
+3,852.05
+Less: Cash & Cash Equivalents
+41.77
+187.81
+Net Debt
+3,921.37
+3,664.24
+Particulars
+Rating
+ICRA Rating
+- Long Term Debt
+AA+
+- Short Term Debt
+A1+
+- Non-Convertible Debentures
+AA+
+CRISIL Rating
+- Short Term Debt
+A1+
+Borrowings
+Credit Ratings
+■
+During the 2QFY27, the Company had completed the debottlenecking activities at Jayanthipuram 
+which resulted in an increase in capacity by 0.73 MTPA; Currently, the total cement capacity stands 
+at 27.17 MTPA. The company plans to achieve cement capacity of ~31 MTPA by Mar-27 with the 
+commissioning of Line-2 at Kolimigundla. Clinkering unit at Kolimigundla with a capacity of 3.15 
+MTPA is expected to be commissioned ahead of schedule by Dec-26.
+■
+WHRS capacity of 15 MW, which is expected to be commissioned in Kolimigundala, along with Line-
+2, would bolster the company’s green power generation potential.
+■
+It is proposed to establish a Construction Chemicals manufacturing unit at Kolimigundla 
+Plant, with a production capacity of 1.2 lac tons p.a. at a cost of ₹ 20 Crores. The project is 
+expected to be completed by 2QFY28. 
+■
+Over the past two years upto Mar-26, the Company has monetized ₹1,098 Crores through the sale 
+of non-core assets. Active steps are under progress to dispose of the remaining identified non-core 
+assets, valued at ~₹ 150 Crores, in the near term. Out of ₹ 150 Crores, the Company has realized 
+₹ 29 Crores during 1HFY27.
+■
+61% of total mining lands and 13% of total factory lands have been acquired so far, for 
+Karnataka Green Field project.
+Capex incurred during 2QFY27: ` 197 Crores; 1HFY27: ` 373 Crores
+` in Crores
+Investor Update  |  2QFY27 / 1HFY27
+Capex for FY27 is estimated at ₹ 800 Crores
+
+--- page 27 ---
+                          
+ESG Update
+572 Kg / T of Cement
+4.5x
+CO2 Emission
+Water Positive
+CSR
+7k + Beneficiaries
+Green energy
+50%
+Firm and Focussed for a sustainable future
+66%
+Blended Cement
+Based on 2QFY27 figures
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 28 ---
+                          
+Investor Update  |  1QFY27
+Hard Worker – Year One at a Glance
+₹390 Cr
+Net Revenue within 
+the first 12 months of 
+launch
+25.9 Cr
+Lifetime YouTube 
+views on the brand 
+channel
+30
+Industry awards 
+across six award 
+shows
+2
+Grand Prix wins at 
+Kyoorius Creative and 
+Design
+Hard Worker crossed ₹390 Crores in net revenue within 12 months of launch, backed by strong reach and industry recognition
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 29 ---
+                          
+Investor Update  |  1QFY27
+Hard worker: Brand Reach – YouTube and Instagram
+YouTube
+25.9 Cr
+lifetime views
+25.7 L
+watch hours
+91.5%
+avg. share of film viewed
+19.54
+3.01
+2.29
+1.03
+Tile Fix – Dangerously Perfect
+Brand film – Hard Work Always Wins
+Eco Plaster – Don’t Waste Water
+Eco Plaster vs Ordinary Plaster
+Views by campaign film (Cr)
+Instagram followers – @ramcohardworker
+3,300
+18,200
+30 Jun 26
+31 Oct 26
+5.5x
+25.9 Cr YouTube views with 91.5% of each film watched on average; Instagram followers up 5.5x in 16 weeks
+Investor Update  |  2QFY27 / 1HFY27
+
+--- page 30 ---
+                          
+Investor Update  |  1QFY27
+Industry Recognition – Awards for Hard Worker
+Kyoorius Creative
+6 wins
+incl. Grand Prix for best 
+film, direction, music and 
+humour
+Good Ads Matter
+7 wins
+for best editing, color 
+grading, direction, 
+cinematography, director & 
+campaign of the year
+MADDYS
+6 wins 
+for Client of the Year, TV, 
+Integrated and digital 
+campaigns
+Kyoorius Design
+3 wins
+incl. Grand Prix for Design 
+and best packaging
+Love of Advertising
+8 wins
+across TV, digital and  
+design for packaging and 
+brand identity
+Each win announced through a dedicated creative, amplified across the brand’s social channels
+Mumbai
+Mumbai
+Chennai
+Goa
+Kovalam
+Investor Update  |  2QFY27 / 1HFY27
+ET Shark Awards
+2 Gold wins
+TV and humour 
+campaigns
+Chennai
+
+--- page 31 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+1st
+Site in Peninsular India with 
+Advanced Certification
+GLOBAL BIODIVERSITY STANDARD · ADVANCED SITE CERTIFICATION
+The Ecological restoration carried out by the Company in the limestone mine in Pandalgudi, Virudhunagar 
+District, Tamil Nadu, has received international recognition. The restored limestone mine in Tamil Nadu 
+becomes the first site in Peninsular India to receive Advanced Certification from The Global Biodiversity 
+Standard
+
+--- page 32 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+CII NATIONAL AI AWARDS · GLOBAL ARTIFICIAL INTELLIGENCE SUMMIT
+The Company has received recognition at the Global Artificial Intelligence (AI) Summit & CII National AI Awards 
+under “Winner – Excellence in Best Industry AI Application” & “Most Innovative Category – Excellence in Best AI 
+Solution Showcase”
+The event received 296 nominations, with only a select few recognised, from participants including leading IT companies 
+and major healthcare organisations.
+2
+National AI Awards at the CII 
+Global AI Summit
+
+--- page 33 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+Winner
+“Best Performing Windfarms”
+BEST PERFORMING WINDFARMS
+Windfarms Unit had received the "Best Performing Windfarms" Award from Indian Wind Power Association, 
+in recognition of the outstanding performance of our windmills for the Financial Year 2025–2026.
+
+--- page 34 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+2
+National Energy Awards for 
+Jayanthipuram Works
+CII NATIONAL ENERGY EXCELLENCE AWARDS · JAYANTHIPURAM WORKS
+Jayanthipuram unit had been awarded “Excellent Energy Efficient Unit” and “National Energy Leader” at 
+the 27th National Energy Excellence Awards and 25th Energy Efficiency Summit, conducted by Confederation 
+of Indian Industry during 16th to 18th September 2026
+
+--- page 35 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+Winner
+Best CSR Project of the Year
+UNIQUE BUSINESS SESSION FORUM · ARIYALUR UNIT
+Ariyalur Unit had received the "Best CSR Project of the Year" Award from Unique Business Session Forum, 
+for the successful implementation of the KALVI 40 Programme.
+
+--- page 36 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+12
+Gold awards for RR Nagar 
+Unit
+QUALITY CIRCLE FORUM OF INDIA, MADURAI CHAPTER · RR NAGAR UNIT
+RR Nagar Unit had won 12 Gold awards at Quality Circles Competitions on Quality Concepts conducted by 
+Quality Circle Forum of India, Madurai Chapter, on 26th September 2026.
+
+--- page 37 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+JAYANTHIPURAM UNIT · 4 AWARDS
+Jayanthipuram Unit had received the “Best Organization Award 
+supporting QC Movement” and 3 Gold awards at the 40th Annual 
+Convention on Quality Concepts held on 9th September 2026, 
+conducted by Quality Circle Forum of India, Hyderabad Chapter.
+KURNOOL UNIT · 2 AWARDS
+Kurnool Unit had received 2 awards for Overall Mines Safety 
+Performance from Mines Safety & Productivity Association. The 
+Unit has Overall 2nd Prize (Zone-III, Group-C2) in three occasions 
+and Overall 3rd Prize (Zone-III, Group-B1) on one occasion
+
+--- page 38 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+25
+awards for Ariyalur Unit: 11 
+Quality Circle Gold and 14 
+Mines Safety
+QUALITY CIRCLES & MINES SAFETY WEEK 2026 · ARIYALUR UNIT
+Ariyalur Unit had won 11 Gold awards at Quality Circles Competitions on Quality Concepts conducted by Quality Circle Forum of India, Coimbatore 
+Chapter, on 21st September 2026 and also won 14 awards at the Mines Safety Week 2026 competitions, conducted by Tamil Nadu Mines Safety 
+Association
+
+--- page 39 ---
+                          
+Awards & Accolades
+Investor Update  |  2QFY27 / 1HFY27
+7
+Gold awards for Alathiyur 
+Unit at Quality Circles
+QUALITY CIRCLE FORUM OF INDIA, COIMBATORE CHAPTER · ALATHIYUR UNIT
+Alathiyur Unit had won 7 Gold awards at Quality Circles Competitions on Quality Concepts conducted by Quality Circle Forum of India, 
+Coimbatore Chapter, on 21st and 22nd September 2026.
+
+--- page 40 ---
+                          
+FORWARD-LOOKING STATEMENTS
+This communication, except for the historical information, may contain statements which reflect the Management’s current views and estimates 
+and could be construed as forward-looking statements. The future involves certain risks and uncertainties that could cause actual results to differ 
+materially from the current views being expressed. Potential risks and uncertainties include such factors as general economic conditions, foreign 
+exchange and commodity price fluctuations, competitive product and pricing pressures, regulatory changes, economic developments within India 
+and other countries within which the Company conducts business and other factors such as litigation and labour negotiations. The Company 
+assumes no responsibility to publicly amend, modify or revise any forward-looking statement, due to any subsequent development, information or 
+events, or otherwise.
+LISTED ON
+BSE: 500260
+NSE: RAMCOCEM
+WEBSITE
+www.ramcocements.in
+CORPORATE OFFICE
+No.98A, Auras Corporate Center, 5th Floor,
+Dr. Radhakrishnan Salai, Mylapore,
+Chennai 600004
+Disclaimer

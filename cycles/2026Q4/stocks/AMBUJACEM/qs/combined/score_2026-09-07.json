@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "AMBUJACEM",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement (building materials)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 7.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Installed capacity guided to reach 119 MT by year-end with trial runs already underway at Dahej and Jodhpur; Salai Banwa and Bhatinda started/commissioned",
+      "EBITDA margin expanded 331 bps to 16.7% with EBITDA/ton at INR 931, underpinned by delivered cost reductions",
+      "Net operating cost reduced to INR 4,241/ton, down INR 206 qoq, with clinker factor ~64% and blended cement share 85% — in line with FY27 cost guidance of INR 4,250/ton",
+      "Mix upgrade executed: trade share increased to 78% and premium products reached 34% of trade sales; non-trade volumes pruned",
+      "Energy transition delivered: RE capacity 973 MW and WHRS 228 MW, cutting power cost to ~INR 4.9/kWh; green power monetization contributed ~INR 140 crore in the quarter",
+      "Execution on capex: ~25% of INR 6,500 crore FY capex spent in Q1, with clear multi-year visibility to 8–10 MT p.a. expansions from FY28"
+    ],
+    "rss": [
+      "External cost and logistics pressures: West Asia escalation impacted costs by ~INR 110/ton with risk of an additional ~INR 100/ton if conditions persist",
+      "Operational disruptions drove YoY volume decline; capacity utilization only ~65% amid diesel and packing material shortages",
+      "Project slippages and temporary capacity loss: Maratha clinker line pushed to next year/FY28; multiple plants kept shut for ~6 months",
+      "Regional profitability stress: South portfolio curtailed by ~1 MT of low/negative-EBITDA production; some acquired-asset volumes at marginal/negative EBITDA",
+      "RMC margin deterioration to ~7% EBITDA vs ~14–15% in prior quarters, indicating pressure in an ancillary segment",
+      "Mitigations articulated and partly evidenced: inventory buffers (1 month clinker, 3 months coal), maintained FY27 cost guidance (INR 4,250/ton), July trade volumes +8% YoY, and ongoing WHRS/AFR/green power and channel initiatives"
+    ],
+    "bos": [
+      "Buy rating with TP INR504 vs CMP INR435; valuation anchored on Mar'28E EBITDA (INR90,491) at 15x EV/EBITDA indicating identified upside if execution lands",
+      "Specific commissioning/ramp catalysts named: Kalamboli 1 mtpa, Warisaliganj 2.4 mtpa, trial runs at Dahej/Salai Banwa/Bathinda/Jodhpur; target capacity 119 mtpa by FY27-end",
+      "Quantified cost-reduction roadmap: structural savings of INR130–150/t from logistics, renewable power and lower clinker factor",
+      "Clear operational levers with targets: AFR adoption 12–15% in FY27; renewable/WHRS build-out (973MW renewables with target 1,122MW by FY28; WHRS 228MW to 376MW)",
+      "Thesis differentiated on mix/efficiency: deliberate curtailment of low/negative-margin volumes, temporary shutdown of older capacity to protect margins and stabilise acquired assets (Orient, Penna, Sanghi)"
+    ],
+    "brs": [
+      "Core downside hinges on execution/valuation sensitivity: TP highly dependent on delivering Mar'28E EBITDA and sustaining a 15x multiple; under-delivery or failure to stabilise acquired assets would materially cut value",
+      "Execution risk on named projects: delays/underperformance at Kalamboli, Warisaliganj, Marwar clinker would slow capacity-led growth",
+      "Commercial risk: near-term market-share loss in South may not recover, risking volume normalisation and guidance",
+      "Cost risk: imported fuel and packaging inflation could offset operational savings and pressure unit margins",
+      "Operational timing risk: temporary shutdown of ~3.5 mtpa older capacity and renewable power sales dependent on transmission connectivity may delay revenue/margin recovery",
+      "No governance, fraud, or regulatory enforcement actions flagged; broker sentiment remains Buy, indicating risks seen as manageable rather than structural"
+    ],
+    "nps": [
+      "2026-08-10: Commissioned a 1.2 MTPA brownfield expansion at the Dahej grinding unit — a consummated, company-specific capacity addition (articles cleared the +0.2 margin filter with margins ~+0.75 to +0.80)",
+      "2026-07-28: Announced plans to lift total capacity from 109 MTPA to 119 MTPA by FY27 — a quantified medium-term expansion target (margin ~+0.90), reinforcing growth visibility",
+      "2026-06-22/23: Signed a Joint Development Agreement with Calix/Leilac for a commercial-scale low‑carbon cement project at the Sanghi plant in Gujarat — a strategic, company-named partnership (multiple articles with margins ≥ +0.6 deduplicated to one underlying event)",
+      "Brokerage-driven positive coverage on 2026-07-29 noted cost efficiencies and sequential EBITDA/ton recovery with several 'buy' stances; supportive but secondary to the concrete commissioning/partnership catalysts"
+    ],
+    "nns": [
+      "2026-07-28: Q1 profit declined ~36.6–36.8% YoY (PAT ~Rs 504 crore) with revenue down ~7.3% YoY to ~Rs 9,474 crore; sales volumes fell 7% to 17.1 MMT; EBITDA/ton contracted YoY to ~Rs 931 (articles carried margins around −0.9)",
+      "2026-07-28: Outlook flagged elevated fuel (incl. petcoke) and freight costs and seasonally weak Q2 (monsoon) likely pressuring profitability; industry demand expected soft (~5% for FY27) — margin ~−0.95",
+      "2026-07-28: Competitive context negative — only major peer among cited names to post declines in both volumes and revenue; market share impacted by strategic shutdowns — margin ~−0.6",
+      "2026-07-28: Additional coverage reiterated continued cost inflation and soft demand expected into Q2/FY27, limiting price realization (margin ~−0.85); no enforcement/fraud/default items identified"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 35,
+      "broker": 40,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/AMBUJACEM/concall/Q1FY27/score_6a715f124e7abff3c6ea1447.json",
+      "anchor_date": "2026-08-03T19:41:22.000Z",
+      "age_days": 35,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a715f124e7abff3c6ea1447",
+        "run_name": "AMBUJACEM_Q1FY27_6a715f124e7abff3c6ea1447"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/AMBUJACEM/broker/Q1FY27/score_511ec04e9c8c23740937c4c4_n1.json",
+      "anchor_date": "2026-07-29",
+      "age_days": 40,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "511ec04e9c8c23740937c4c4"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/AMBUJACEM/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

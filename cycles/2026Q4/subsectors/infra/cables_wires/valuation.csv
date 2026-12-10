@@ -1,0 +1,122 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,mcap_cr,member,58629.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,mcap_cr,member,21270.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,mcap_cr,member,18461.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,KEI,KEI Industries Ltd,held,,mcap_cr,member,36058.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,mcap_cr,member,114404.0,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,mcap_cr,member,20303.6,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),mcap_cr,member,3881.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",mcap_cr,member,3988.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,net_debt_cr,member,87.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1665.08 Rs cr at 2026-09-30 not used
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,net_debt_cr,member,2417.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 648.06 Rs cr at 2026-09-30 not used
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,net_debt_cr,member,-2050.3,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 2225.84 Rs cr at 2026-09-30 not used
+infra,cables_wires,KEI,KEI Industries Ltd,held,,net_debt_cr,member,-1279.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 717.88 Rs cr at 2026-09-30 not used
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,net_debt_cr,member,-49.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 4851.73 Rs cr at 2026-09-30 not used
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,net_debt_cr,member,200.6,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 118.5 Rs cr at 2026-09-30 not used
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),net_debt_cr,member,1139.6,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 39.92 Rs cr at 2026-09-30 not used
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",net_debt_cr,member,204.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 5.75 Rs cr at 2026-09-30 not used
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,ebitda_ttm_cr,member,2427.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/APARINDS/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ebitda_ttm_cr,member,193.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,ebitda_ttm_cr,member,562.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cables_wires,KEI,KEI Industries Ltd,held,,ebitda_ttm_cr,member,1475.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/KEI/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,ebitda_ttm_cr,member,4685.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/POLYCAB/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,ebitda_ttm_cr,member,673.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),ebitda_ttm_cr,member,228.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",ebitda_ttm_cr,member,176.3,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,ev_cr,member,58716.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ev_cr,member,23687.8,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,ev_cr,member,16411.0,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,KEI,KEI Industries Ltd,held,,ev_cr,member,34779.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,ev_cr,member,114354.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,ev_cr,member,20504.1,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),ev_cr,member,5020.9,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",ev_cr,member,4193.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,ev_ebitda_ttm,member,24.19,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ev_ebitda_ttm,member,122.71,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,ev_ebitda_ttm,member,29.2,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,KEI,KEI Industries Ltd,held,,ev_ebitda_ttm,member,23.58,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,ev_ebitda_ttm,member,24.41,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,ev_ebitda_ttm,member,30.47,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),ev_ebitda_ttm,member,22.02,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",ev_ebitda_ttm,member,23.79,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,pe_ltm,member,42.5744,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pe_ltm,member,76.8819,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,pe_ltm,member,20.2778,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,KEI,KEI Industries Ltd,held,,pe_ltm,member,34.1539,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,pe_ltm,member,36.2478,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,pe_ltm,member,30.2138,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),pe_ltm,member,17.9272,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",pe_ltm,member,,x,not_found,,,no,,,,no pe in workbook or screener page
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,pe_on_5y_avg_eps,member,77.69,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 180.2107 (DB freeze 2026-12-04)
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pe_on_5y_avg_eps,member,573.85,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.6198 (DB freeze 2026-12-04)
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,pe_on_5y_avg_eps,member,29.14,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 41.4187 (DB freeze 2026-12-04)
+infra,cables_wires,KEI,KEI Industries Ltd,held,,pe_on_5y_avg_eps,member,57.22,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 65.8873 (DB freeze 2026-12-04)
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,pe_on_5y_avg_eps,member,66.59,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 113.9888 (DB freeze 2026-12-04)
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,pe_on_5y_avg_eps,member,66.65,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 26.9331 (DB freeze 2026-12-04)
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),pe_on_5y_avg_eps,member,35.35,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 31.642 (DB freeze 2026-12-04)
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",pe_on_5y_avg_eps,member,110.24,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 2.4691 (DB freeze 2026-12-04)
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,ltm_vs_5y_avg_eps,member,1.935,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 180.2107 (DB freeze 2026-12-04)
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,ltm_vs_5y_avg_eps,member,8.184,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.6198 (DB freeze 2026-12-04)
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,ltm_vs_5y_avg_eps,member,1.437,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 41.4187 (DB freeze 2026-12-04)
+infra,cables_wires,KEI,KEI Industries Ltd,held,,ltm_vs_5y_avg_eps,member,1.675,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 65.8873 (DB freeze 2026-12-04)
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,ltm_vs_5y_avg_eps,member,1.841,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 113.9888 (DB freeze 2026-12-04)
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,ltm_vs_5y_avg_eps,member,2.268,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 26.9331 (DB freeze 2026-12-04)
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),ltm_vs_5y_avg_eps,member,1.974,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 31.642 (DB freeze 2026-12-04)
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",ltm_vs_5y_avg_eps,member,,x,not_meaningful,,,no,,stock_master.csv eps_fy22_26,,mean of FY22-26 EPS <= 0
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,pb,member,10.8706,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pb,member,,x,not_found,,,no,,,,no pb_derived and no screener page
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,pb,member,3.0335,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,KEI,KEI Industries Ltd,held,,pb,member,5.4102,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,pb,member,9.5269,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,pb,member,7.8867,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),pb,member,2.0525,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",pb,member,13.7768,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,dividend_yield,member,0.38,%,ok,,,yes,screener,stocks/APARINDS/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cables_wires,KEI,KEI Industries Ltd,held,,dividend_yield,member,0.12,%,ok,,,yes,screener,stocks/KEI/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,dividend_yield,member,0.61,%,ok,,,yes,screener,stocks/POLYCAB/screener/page.html top ratios Dividend Yield,2026-12-09,
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,cables_wires,APARINDS,APAR Industries Limited,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,DIACABS,Diamond Power Infrastructure Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,FINCABLES,Finolex Cables Limited,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,KEI,KEI Industries Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,POLYCAB,Polycab India Limited,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,RRKABEL,R R Kabel Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,UNIVCABLES,Universal Cables Ltd,blocked,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5),pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,VMARCIND,V-Marc India Ltd,blocked,"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)",pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+infra,cables_wires,MEDIAN,,,,mcap_cr,median,20787.0,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,mcap_cr,min,3881.4,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,mcap_cr,max,114404.0,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,net_debt_cr,median,144.0,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,net_debt_cr,min,-2050.3,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,net_debt_cr,max,2417.4,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,ebitda_ttm_cr,median,617.5,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,ebitda_ttm_cr,min,176.3,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,ebitda_ttm_cr,max,4685.0,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,ev_cr,median,22095.95,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,ev_cr,min,4193.2,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,ev_cr,max,114354.6,Rs cr,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,ev_ebitda_ttm,median,24.3,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,ev_ebitda_ttm,min,22.02,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,ev_ebitda_ttm,max,122.71,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,pe_ltm,median,34.15,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,pe_ltm,min,17.93,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,pe_ltm,max,76.88,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,pe_on_5y_avg_eps,median,66.62,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,pe_on_5y_avg_eps,min,29.14,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,pe_on_5y_avg_eps,max,573.85,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.94,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,ltm_vs_5y_avg_eps,min,1.44,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,ltm_vs_5y_avg_eps,max,8.18,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,pb,median,7.89,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,pb,min,2.05,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,pb,max,13.78,x,ok,7,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,dividend_yield,median,0.38,%,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,dividend_yield,min,0.12,%,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,dividend_yield,max,0.61,%,ok,3,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MEDIAN,,,,pe_median,median,26.01,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MIN,,,,pe_median,min,26.01,x,ok,8,,,,,,"members with status ok, holding companies excluded"
+infra,cables_wires,MAX,,,,pe_median,max,26.01,x,ok,8,,,,,,"members with status ok, holding companies excluded"

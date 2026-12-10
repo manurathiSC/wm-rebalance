@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "GPPL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for GPPL"
+    ],
+    "rss": [
+      "no concall score found for GPPL"
+    ],
+    "bos": [
+      "no broker score found for GPPL"
+    ],
+    "brs": [
+      "no broker score found for GPPL"
+    ],
+    "nps": [
+      "ITOCHU Corporation acquired equity in Aegis Terminal (Pipavav) Ltd to participate in an ammonia storage terminal located at Port Pipavav — a company-specific development tied to GPPL’s port asset",
+      "Project specifics: India’s first independent ammonia storage terminal with a 36,000 MT tank plus integrated logistics (cargo handling, pipelines, truck loading/unloading) at the port",
+      "Time-bound milestone: scheduled to be operational by August 10, 2026, lending credibility to commissioning",
+      "Direct port-level impact: strengthens logistics infrastructure and supply chain at Port Pipavav, potentially enhancing throughput and revenue streams for the port operator",
+      "This article’s sentiment margin is strongly positive (~+0.85), clearing the NPS candidate filter; other items in the window are neutral and do not change the positive read"
+    ],
+    "nns": [
+      "No articles met the NNS candidate filter (no item had margin ≤ −0.2); coverage was positive or neutral within the window",
+      "No enforcement, fraud/accounting irregularities, defaults, or bankruptcy reported in any article — no auto-cap triggers present",
+      "Neutral factual items (Q1 FY27 container volume 168,000 TEUs; June-quarter net profit INR 1.48b and revenue INR 3.32b) do not constitute negative developments",
+      "The ITOCHU ammonia terminal coverage contains no adverse details for GPPL; it is a positive infrastructure addition at its port, leaving the news flow clean of negatives"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for GPPL"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for GPPL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GPPL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

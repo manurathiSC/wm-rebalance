@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "GMRAIRPORT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 6,
+  "brs": 5,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 5
+  },
+  "qs": 6.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for GMRAIRPORT in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for GMRAIRPORT in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Named, specific catalysts: commissioning of Bhogapuram and addition/ramp-up of Nagpur (operations began Jun'26; Q2FY27 ramp cited)",
+      "Regulatory upside articulated: Bhogapuram expected final YPP INR 1,700–1,900 vs ad-hoc ~INR 1,200, a concrete yield trigger",
+      "Commercial levers identified: Delhi duty-free space expansion of 400–500 sq m and stronger non-aero income",
+      "Asset monetisation timeline provided (management expects monetisation in FY28) and dividend flows from Hyderabad/Delhi flagged as cash inflow drivers",
+      "Operational recovery evidence: net revenue up ~25% YoY to ~INR 30bn; EBITDA ~INR 14.5bn; adjusted PAT turned positive to INR 910mn",
+      "Thesis framed as SoTP-led and medium-term project execution-dependent; broker maintains Hold with TP INR 99 vs CMP INR 103 (−4%), tempering upside conviction"
+    ],
+    "brs": [
+      "Regulatory risk is material: adverse tariff order risk for Hyderabad (AERA proposing lower YPP) and uncertainty around HRAB order for Delhi; broker notes outcomes could deteriorate SoTP support and cash flows",
+      "Demand/traffic risk: Hyderabad pax fell to 7.1mn in Q1FY27, with group profitability sensitive to traffic recovery and yields",
+      "Competitive threat: rising competition for Delhi from Jewar (Noida) airport could pressure aero and non-aero economics at the key asset",
+      "Financing/leverage risk: standalone debt INR 74bn (net INR 65bn) at 11.5% cost; reliance on refinancing INR 15bn below 10% to manage finance costs",
+      "Equity dilution/per-share sensitivity: large share issuances and potential OCRPS conversion (issued shares 10.6bn; up to 13.2bn post-conversion) pressure per-share value; SoTP highly sensitive to CoE/multiple inputs",
+      "Broker stance is Hold with SoTP-based TP, reflecting that these risks materially temper the thesis despite operational improvements"
+    ],
+    "nps": [
+      "Aug 27: Company-specific expansion — GMR took over Nagpur airport in July and operationalized Bhogapuram in August; management highlights these new assets will contribute to revenue and raise per‑passenger yields",
+      "Sep 7: Fitch upgraded GHIAL’s Long-Term IDR and notes to BBB- (from BB+) with Stable Outlook, citing leverage <5.0x, higher aeronautical tariffs, traffic rebound from 2H FY27, long concession to 2068, and capex to 60m pax capacity by mid‑FY30",
+      "Aug 25: Announced ~US$2.03bn (Rs194bn) capex over 5–7 years — Rs138bn at Hyderabad and Rs56bn at Delhi — to expand capacity and modernize infrastructure, funded at project level",
+      "Jul 16: CCI dismissed anti-competition complaint against DIAL regarding security contracts, clearing GMR group of allegations and affirming compliance with OMDA"
+    ],
+    "nns": [
+      "Aug 26: Analyst coverage (Jefferies) flags delayed tariff upside at Hyderabad — although FY27–FY31 tariffs approved (effective Sep 1, 2026), benefits tied to commissioning push meaningful uplift to FY30–FY31; stock fell ~1.5% on the update",
+      "Aug 26: Macquarie notes proposed caps on airport awards to a single bidder could restrict GMR’s ability to win incremental assets, creating a policy overhang on inorganic growth",
+      "Jun 9: Near-term operating softness — company anticipates flat H1 FY27 traffic; April saw a 4% YoY decline across Indian airports with Hyderabad down 15%, driven by industry-wide capacity and geopolitical headwinds"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 24,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for GMRAIRPORT in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GMRAIRPORT/broker/Q1FY27/score_9e50e32c5283b1c9986de0f7_n1.json",
+      "anchor_date": "2026-08-14",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "9e50e32c5283b1c9986de0f7"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GMRAIRPORT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

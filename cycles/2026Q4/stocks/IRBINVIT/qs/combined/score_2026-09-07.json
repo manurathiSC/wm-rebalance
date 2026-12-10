@@ -1,0 +1,88 @@
+{
+  "part": "combined",
+  "ticker": "IRBINVIT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for IRBINVIT"
+    ],
+    "rss": [
+      "no concall score found for IRBINVIT"
+    ],
+    "bos": [
+      "no broker score found for IRBINVIT"
+    ],
+    "brs": [
+      "no broker score found for IRBINVIT"
+    ],
+    "nps": [
+      "2026-07-06: IRB Infrastructure Developers transferred two premium BOT highway assets to IRB InvIT Fund",
+      "Transaction size explicitly quantified: Rs27.44bn sale value with Rs46.05bn enterprise value",
+      "Consummated asset transfer that scales and strengthens the InvIT’s publicly listed portfolio (company-specific, actionable development)",
+      "IRB continues as project manager, supporting O&M continuity as assets move into the InvIT",
+      "Two near-identical articles on the same date describe the same underlying event and are treated as one development"
+    ],
+    "nns": [
+      "2026-06-10: RBI tightened bank lending norms for InvITs effective April 1, 2027, a sector-wide regulatory change",
+      "Key restrictions include financing largely limited to completed, revenue-generating assets (≥80% of InvIT assets) and a 49% cap on aggregate bank credit exposure to the InvIT and its SPVs (below SEBI’s 70% leverage)",
+      "All bank lending must be fully secured with specified risk weights, potentially making financing more challenging or costly",
+      "Coverage frames implications for InvITs in general (\"InvITs like IRB InvIT Fund\"), with no company-specific incident, dispute, default, or enforcement action named for IRB InvIT",
+      "No fraud, bankruptcy, or regulator raid reported; thus no auto-cap applies and the negative tone is generic rather than company-specific"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for IRBINVIT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for IRBINVIT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/IRBINVIT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

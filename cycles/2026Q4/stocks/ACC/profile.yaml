@@ -1,0 +1,82 @@
+ticker: ACC
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ACC/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (deck is titled AMBUJA CEMENTS, consolidated; pack header says 2026-11, deck letter dated 29-Oct-26)", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/ACC/concall/Q2FY27/OverallSummary_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/ACC/concall/Q2FY27/Pos_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/ACC/concall/Q2FY27/Neg_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/ACC/concall/Q2FY27/Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json", kind: concall_summary, period: "Q2 FY27 and FY27 outlook", doc_date: 2026-11-03}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Cement and clinker are a commodity converter (fuel and power spread on clinker and grinding). Ready-mix (about 125 plants), captive and renewable power (973 MW), fly ash sales and the merger are further parts; the pack gives no revenue split for them."
+template_fit_source: "deck p.9, p.12, p.26; concall Pos file (fly ash, RMC)"
+segments:
+  - {name: "Grey cement, trade and non-trade, blended", what_it_does: "integrated and grinding units; 113.5 MTPA capacity; 82% blended share of sales", share: "not_in_document", base: "n/a", source: "deck p.9, p.18"}
+  - {name: "Clinker (net sales to others)", what_it_does: "net clinker sales, mainly from kiln units", share: "0.2 of 16.7 MnT net CLC volume, Q2 FY27 (d) 1.2%", base: "volume, Ambuja consolidated", source: "deck p.26"}
+  - {name: "Ready-mix concrete", what_it_does: "about 125 RMC plants; quarterly volume 1.07 mn cu m, +19% YoY", share: "not_in_document", base: "n/a", source: "deck p.9 (plants); concall: Pos_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (RMC volume bullet)"}
+  - {name: "Green power and waste-heat recovery", what_it_does: "973 MW green power capacity and 228 MW WHRS; green share of power 61% (consolidated, Q2 FY27)", share: "not_in_document", base: "n/a", source: "deck p.9, p.12, p.21"}
+  - {name: "Fly ash sourcing and sales", what_it_does: "about 20 mn t fly ash secured through group tie-ups; used internally, sold externally and as value-added products", share: "not_in_document", base: "n/a", source: "concall: Pos_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (fly ash bullet)"}
+  - {name: "ACC Limited (this stock)", what_it_does: "cement and clinker; 50.05% held by Ambuja Cements; Adani directly holds 6.64%; CLC volume 9.9 MnT in Q2 FY27 (incl Rajpura)", share: "9.9 of 22.9 MnT gross volume, Q2 FY27 (d) 43%", base: "gross CLC sales, Ambuja group table", source: "deck p.5, p.26"}
+  - {name: "Ambuja Cements (parent; issuer of the deck)", what_it_does: "owns 50.05% of ACC; the Adani cement holding in Ambuja is 67.29% (deck p.5 note 3); 11.5 MnT Q2 FY27 volume incl Sanghi and Penna; Sanghi and Penna kilns being revamped in Q3-Q4 (concall)", share: "11.5 of 22.9 MnT gross volume, Q2 FY27 (d) 50%", base: "gross CLC sales, Ambuja group table", source: "deck p.5, p.26; concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (Penna and Sanghi bullet)"}
+  - {name: "Orient Cement (stake, merging into Ambuja)", what_it_does: "cement; 72.66% held by Ambuja; amalgamation with Ambuja under NCLT", share: "1.5 of 22.9 MnT gross volume, Q2 FY27 (d) 7%", base: "gross CLC sales, Ambuja group table", source: "deck p.5, p.13, p.26"}
+  - {name: "Cemindia Projects (ex ITD Cementation) and PSP Projects", what_it_does: "construction and site-development companies shown in the group value chain; total shareholding 67.46% and 34.41% (holder not stated on the page)", share: "not_in_document", base: "n/a", source: "deck p.7 note 1 and value chain"}
+  - {name: "Adani Enterprises (small stake held by Ambuja)", what_it_does: "0.35% stake received by Ambuja as consideration for the transfer of Adani Cementation", share: "0.35% stake", base: "n/a", source: "deck p.5 footnote 2"}
+company_leads_with:
+  - {fact: "14 cement projects in the pipeline add 29.7 MTPA (26% on 113.5 MTPA current) and 10.3 MTPA clinker; commissioning dates May 27 to Dec 28", period: "as of 30 Sep 26", base: "consolidated, Ambuja group incl ACC", source: "deck p.11 (d) 29.7 / 113.5 = 26%"}
+  - {fact: "Consolidated EBITDA Rs 1,271 cr, -28% YoY (Rs 1,762 cr); Rs 376 cr of the Rs 490 cr fall is the West Asia geopolitical cost impact", period: "Q2 FY27 vs Q2 FY26", base: "consolidated, Ambuja group incl ACC", source: "deck p.25; p.23"}
+  - {fact: "ACC and Orient amalgamate into Ambuja; shareholders approved on 29 Sep 26 (ACC) and 28 Sep 26 (Orient); NCLT sanction pending; completion expected by Jan 27 (deck) and within FY27 (concall)", period: "as of 30 Sep 26", base: "corporate structure", source: "deck p.13; concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (merger bullet)"}
+  - {fact: "Reported PAT Rs 236 cr, -90% YoY; normalised Rs 300 cr, -54%; the base quarter carries a Rs 1,697 cr income-tax provision reversal in the reconciliation", period: "Q2 FY27 vs Q2 FY26", base: "consolidated, Ambuja group", source: "deck p.23; deck p.24"}
+  - {fact: "Power and fuel cost Rs 1,463/t, +13% YoY; kiln fuel Rs 1.87 per 1,000 kcal vs Rs 1.60 a year earlier (d) 1.87 / 1.60 = +17%", period: "Q2 FY27 vs Q2 FY26", base: "consolidated, Ambuja group", source: "deck p.21"}
+  - {fact: "Trade share 74% (+6 pp YoY), blended cement 82% (+5 pp), premium 37% of trade sales (+2 pp)", period: "Q2 FY27 vs Q2 FY26", base: "consolidated, Ambuja group", source: "deck p.18, p.19"}
+  - {fact: "Cement volume 16.5 MnT, -1% YoY; H1 33.6 MnT, -4%; NSP Rs 255/bag, -1%", period: "Q2 FY27 vs Q2 FY26", base: "consolidated, Ambuja group", source: "deck p.23; p.19"}
+  - {fact: "ACC CLC sales volume 9.9 MnT vs 10.2 MnT a year earlier (-3%), and 10.2 MnT in Jun-26 quarter", period: "Q2 FY27 vs Q2 FY26", base: "ACC incl Rajpura, group table", source: "deck p.26 (d) 9.9 / 10.2 = -3%"}
+memory_draft_check: []
+kpis:
+  - {id: cement_volume, name_in_document: "Sales volume (net cement)", unit: "MnT", disclosed: yes, where: "deck p.19, p.23", kind: own, latest: {value: 16.5, period: "Q2 FY27", base: consolidated, source: "deck p.23"}}
+  - {id: acc_clc_volume, name_in_document: "Net CLC sales volume, ACC (incl Rajpura)", unit: "MnT", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 9.9, period: "Q2 FY27", base: "ACC incl Rajpura, group table", source: "deck p.26"}}
+  - {id: ebitda_pmt, name_in_document: "EBITDA PMT (inc RMX)", unit: "Rs/t", disclosed: yes, where: "deck p.19, p.23", kind: own, latest: {value: 770, period: "Q2 FY27", base: consolidated, source: "deck p.23"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.23", kind: own, latest: {value: 13.8, period: "Q2 FY27", base: consolidated, source: "deck p.23"}}
+  - {id: cement_cost_pmt, name_in_document: "Cement cost", unit: "Rs/t", disclosed: yes, where: "deck p.12, p.17", kind: own, latest: {value: 4410, period: "Q2 FY27", base: consolidated, source: "deck p.17"}}
+  - {id: kiln_fuel_cost, name_in_document: "Kiln fuel cost", unit: "Rs per 1,000 kcal", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 1.87, period: "Q2 FY27", base: consolidated, source: "deck p.21"}}
+  - {id: trade_share, name_in_document: "Trade sale share", unit: "%", disclosed: yes, where: "deck p.17, p.18", kind: own, latest: {value: 74, period: "Q2 FY27", base: consolidated, source: "deck p.18"}}
+  - {id: blended_share, name_in_document: "Blended cement share", unit: "%", disclosed: yes, where: "deck p.9, p.18, p.21", kind: own, latest: {value: 82, period: "Q2 FY27", base: consolidated, source: "deck p.18"}}
+  - {id: clinker_factor, name_in_document: "Clinker factor", unit: "%", disclosed: yes, where: "deck p.9, p.17, p.21", kind: own, latest: {value: 66.3, period: "Q2 FY27", base: consolidated, source: "deck p.21"}}
+  - {id: green_power_share, name_in_document: "Green power share of total power", unit: "%", disclosed: yes, where: "deck p.21, p.30", kind: own, latest: {value: 61, period: "Q2 FY27", base: "consolidated (Ambuja, incl ACC)", source: "deck p.12, p.21"}}
+  - {id: acc_green_power_share, name_in_document: "Green power share of total power, ACC", unit: "%", disclosed: yes, where: "deck p.30", kind: own, latest: {value: 34.4, period: "Q2 FY27", base: "ACC", source: "deck p.30 (ACC column)"}}
+  - {id: acc_scope1_co2, name_in_document: "Gross scope 1 CO2 per tonne of cement", unit: "kg CO2/t", disclosed: yes, where: "deck p.30", kind: own, latest: {value: 541, period: "Q2 FY27", base: "ACC", source: "deck p.30 (ACC column)"}}
+  - {id: normalised_pat, name_in_document: "Normalised PAT", unit: "Rs cr", disclosed: yes, where: "deck p.23, p.24", kind: own, latest: {value: 300, period: "Q2 FY27", base: consolidated, source: "deck p.23"}}
+  - {id: cash_and_equivalents, name_in_document: "Cash and cash equivalents", unit: "Rs cr", disclosed: yes, where: "deck p.27, p.37", kind: own, latest: {value: 1070, period: "30 Sep 26", base: consolidated, source: "deck p.37"}}
+  - {id: capex_cash_h1, name_in_document: "Capex (cash flow)", unit: "Rs cr", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 2963, period: "H1 FY27", base: consolidated, source: "deck p.27"}}
+  - {id: cement_capacity, name_in_document: "Cement capacity", unit: "MTPA", disclosed: yes, where: "deck p.9, p.10", kind: own, latest: {value: 113.5, period: "30 Sep 26", base: consolidated, source: "deck p.9"}}
+  - {id: utilisation, name_in_document: "Capacity utilisation (company-wide)", unit: "%", disclosed: yes, where: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json; Neg file", kind: own, latest: {value: 61, period: "Q2 FY27 (about 61-62%)", base: "company-wide, concall", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (utilisation bullet)"}}
+guidance:
+  - {item: "Cement capacity", status: given, value: "149 MTPA firmed up with the +29.7 MTPA pipeline; debottlenecking to 155 MTPA; deck gives FY27 target 119 MTPA and FY30 target 155 MTPA; no year is printed for 149", perimeter: "perimeter not stated; 113.5 MTPA base is Ambuja consolidated (deck p.9)", source: "deck p.12, p.11"}
+  - {item: "Cost per tonne", status: given, value: "Rs 4,250/t in FY27E and Rs 4,000/t in FY28E; Q2 FY27 actual Rs 4,410/t", perimeter: "per tonne on combined existing and new capacity (concall)", source: "deck p.12, p.18; concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (cost bullet)"}
+  - {item: "Capex, FY27", status: given, value: "Rs 6,500-7,000 cr for the full year; about 35% incurred; Rs 3,000-3,500 cr in H2 (concall); H1 cash capex Rs 2,963 cr (deck p.27); a later bullet says about Rs 7,000 cr", perimeter: "perimeter not stated", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (capex bullets); deck p.27"}
+  - {item: "Expansion capex, 30 MTPA programme", status: given, value: "about Rs 14,500 cr, to be funded from internal cash flows over three years (about Rs 7,500 cr a year)", perimeter: "group expansion; ACC share not stated", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (capex and funding bullets)"}
+  - {item: "Volume growth, H2 FY27", status: given, value: "higher single digits, aiming above double digits; ahead of industry; trade and B2B volumes positive in Q3 and Q4", perimeter: "perimeter not stated", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (volume bullets)"}
+  - {item: "Utilisation", status: given, value: "about 75% by FY27 end from about 61-62% in Q2", perimeter: "company-wide, not stated per plant", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (utilisation bullet)"}
+  - {item: "Merger completion", status: given, value: "by Jan 27 (deck, p.13); within FY27 (concall)", perimeter: "ACC and Orient amalgamated into Ambuja", source: "deck p.13; concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (merger bullet)"}
+  - {item: "Renewable and WHRS capacity", status: given, value: "RE 1,122 MW and WHRS 376 MW targeted by FY28 (973 MW and 228 MW at 30 Sep 26)", perimeter: "perimeter not stated", source: "deck p.12"}
+  - {item: "Pricing", status: given, value: "Rs 10/t price rise realised in the first month; further gradual hikes expected to offset cost escalation", perimeter: "perimeter not stated", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (pricing bullets)"}
+  - {item: "ACC standalone targets", status: not_in_this_document, value: null, source: "deck and concall report Ambuja consolidated figures; no ACC-only target is in the pack"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Ambuja holds 50.05% of ACC; Adani directly holds 6.64% of ACC and of Ambuja (ownership as on 30 Sep 26)", source: "deck p.5"}
+  - {fact: "Non-controlling interest Rs 12,566 cr at 30 Sep 26 (Rs 12,500 cr at 31 Mar 26), Ambuja consolidated", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.37"}
+  - {fact: "Cash and cash equivalents Rs 1,070 cr; borrowings Rs 55 cr (Ambuja consolidated)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.37; p.27"}
+  - {fact: "Goodwill Rs 13,546 cr (Ambuja consolidated)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.37"}
+  - {fact: "H1 FY27 normalised PAT Rs 895 cr vs reported Rs 896 cr; H1 other income Rs 227 cr; H1 EPS (diluted, reported) Rs 3.08", base: consolidated, period: "H1 FY27", source: "deck p.23; p.36"}
+  - {fact: "Expansion capex about Rs 14,500 cr for 30 MTPA; FY27 capex Rs 6,500-7,000 cr", base: "group, perimeter not stated", source: "concall: Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (capex bullets)"}
+break_signals:
+  - {signal: "Cement volume -1% YoY in Q2 and -4% in H1; ACC CLC volume 9.9 vs 10.2 MnT (-3%)", source: "deck p.23; deck p.26"}
+  - {signal: "EBITDA per tonne Rs 770 vs Rs 1,061 (-27%); cement cost Rs 4,410/t vs Rs 4,155/t (+6%) (d) 4,410 / 4,155 = 1.061", source: "deck p.19; deck p.17"}
+  - {signal: "H1 cash capex Rs 2,963 cr exceeded H1 operating cash flow Rs 2,916 cr; cash fell from Rs 1,770 cr to Rs 1,070 cr", source: "deck p.27"}
+  - {signal: "Kiln fuel Rs 1.87 per 1,000 kcal vs Rs 1.60 a year earlier (+17%); power and fuel cost Rs 1,463/t, +13%", source: "deck p.21"}
+  - {signal: "Utilisation about 61% in Q2; Penna and Sanghi about 50%", source: "concall: Neg_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (utilisation bullet); Plan_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (utilisation bullet)"}
+  - {signal: "Drought and weak monsoon in Maharashtra, Karnataka, Andhra Pradesh and Rajasthan; impact expected Q3-Q4, none seen yet", source: "concall: Neg_ACC_Q2FY27_6aeaa913bf0d3c9c42baceea.json (demand bullet)"}
+  - {signal: "Commissioning on time so far: 4.6 MTPA commissioned in Q2; 3.2 MTPA ramping up; 2.4 MTPA (Warisaliganj) due in H2 FY27", source: "deck p.10; deck p.18"}
+web_facts: []
+flags:
+  - {type: perimeter_mismatch, detail: "Documents are another company's: the deck and concall are Ambuja Cements' (deck p.1-2; Ambuja owns 50.05% of ACC, p.5) and report Ambuja consolidated figures; no ACC standalone P&L or balance sheet in the pack."}

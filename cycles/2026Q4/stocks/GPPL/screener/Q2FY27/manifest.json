@@ -1,0 +1,15 @@
+{
+  "ticker": "GPPL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/GPPL/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://cms-cd.apmterminals.com/pipavav/-/media/mainsite/asia-and-pacific/Pipavav/investors-quarterly-results/fy-2027/q-2-fy-2027/Transcript.pdf?rev=80cb5f306e7c40978dc02718e1028164&hash=693F118887C6A86BF5FF22859A21A526",
+    "ai_summary": "https://www.screener.in/concalls/summary/23404001/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7ac95de8-995f-48a9-a2a4-9eed9abcba92.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

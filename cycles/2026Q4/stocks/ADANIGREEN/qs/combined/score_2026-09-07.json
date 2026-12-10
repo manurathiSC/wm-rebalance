@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "ADANIGREEN",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Renewables / power utility (IPP)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 3,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "NNS capped at 3: fraud/bribery allegation reported in news theme_details (U.S. DOJ/SEC case naming AGEL)",
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions",
+    "Composite ceiling: worst dimension NNS=3 capped QS at 5.9 (uncapped would be 6.5)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered execution: energy sales up 30% YoY to 13.7 BU on a 4.3 GW (+27%) capacity addition; Q1 power-supply revenue INR 4,280 cr (+29% YoY) and EBITDA INR 4,122 cr (+33% YoY) at 94% margin",
+      "Commissioned ~1.9 GW of battery storage at Khavda in the quarter, taking installed storage to ~3.5 GWh, and guiding to 10+ GWh BESS in FY27 (50 GWh ambition by FY30)",
+      "Surpassed 20 GW portfolio milestone with group operational RE capacity >10 GW; management asserts scale leadership and continued 5 GW greenfield additions this year",
+      "Capital deployment visibility: FY27 capex guidance ~INR 42,000 cr; Q1 capex INR 8,800 cr (+41% YoY) to support growth",
+      "Run-rate EBITDA expected to rise from ~INR 17,000 cr now to ~INR 21,000 cr by end-FY27 as evacuation and storage ramp",
+      "De-risked cash flows: ~4 GW merchant converted to contracted C&I via arm’s-length AESL agreements (15-year fixed-price BESS; 25-year fixed-price solar/wind); 31% of annual PPA requirement secured in Q1 with a 109–110% average coverage over 2–3 years",
+      "Clarity on storage unit economics: FY27 BESS EBITDA guidance ~INR 25–30 lakh per MWh, capex thumb rule ~INR 1.5 cr/MWh, expected arbitrage ~INR 4–5/unit"
+    ],
+    "rss": [
+      "Transmission/curtailment risk is currently impacting results: management disclosed Khavda and other transmission limits are reducing consolidated EBITDA by ~5–7%",
+      "Mitigation path articulated: expects ~7 GW of additional evacuation capacity by CY-end and remaining within 1–2 subsequent quarters; flexibility to defer/accelerate capex and commissioning based on grid readiness",
+      "Merchant exposure on early-operational assets acknowledged; mitigated by converting ~4 GW to contracted C&I via arm’s-length AESL agreements with fixed pricing and audit-committee oversight",
+      "Structural insulation from transmission-cost variability executed (including ~INR 0.50/unit ISTS savings allocation to AESL), aiming to stabilize AGEL returns once PPAs commence",
+      "BESS execution/economics uncertainties admitted (commissioning/stabilization timelines, cycling frequency, quarterly visibility), with partial mitigations via Tier‑1 OEMs, insurance underwriting, and safety systems; recent incidents attributed to PCS/inverter IGBT failure, not battery cell fires",
+      "Policy/subsidy changes (e.g., ISTS charges, ALMM/ALCM) flagged as execution and margin risks but incorporated into five-year planning and project sequencing"
+    ],
+    "bos": [
+      "no broker score for ADANIGREEN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for ADANIGREEN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q1 FY27 operational update names company-specific metrics: energy sales up 30% YoY to 13.7 billion units and operational capacity up 27% YoY to 20,142 MW — a concrete performance and scale-up signal",
+      "Commissioning milestone: 139 MW solar project operationalized at Khavda, adding to live capacity (credible, already-consummated capacity addition)",
+      "Progress on the 30 GW Khavda renewable complex (positioned as the world’s largest) underscores long-duration growth visibility and execution at marquee site",
+      "Post-settlement funding access improving: preliminary talks for a US$1 billion offshore loan to fund capex indicate returning international market access and support growth financing"
+    ],
+    "nns": [
+      "June 29 item reports U.S. bribery/fraud charges involving AGEL alongside Azure, detailing an alleged scheme and SEC civil action — a direct, company-specific legal allegation",
+      "July 10 ESG piece ties the group’s SEC case to potential ESG/regulatory risks for Adani Green, signaling reputational and financing overhang concerns",
+      "Although Aug 10–11 coverage notes the U.S. criminal case was dismissed and the civil judgment imposed penalties on individuals (company not a party, no material adverse impact stated), the presence of a reported fraud/bribery allegation within the window triggers the NNS auto-cap",
+      "No reports of default or bankruptcy in the window; the most severe negative item is the legal/fraud allegation and enforcement context rather than financial distress"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 42,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 42,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIGREEN/concall/Q1FY27/score_6a68249301da9335ff47ffe7.json",
+      "anchor_date": "2026-07-27T15:05:55.000Z",
+      "age_days": 42,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a68249301da9335ff47ffe7",
+        "run_name": "ADANIGREEN_Q1FY27_6a68249301da9335ff47ffe7"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for ADANIGREEN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIGREEN/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

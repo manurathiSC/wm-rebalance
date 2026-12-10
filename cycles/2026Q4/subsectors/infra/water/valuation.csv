@@ -1,0 +1,45 @@
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,mcap_cr,member,11216.0,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,net_debt_cr,member,-878.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1264.7 Rs cr at 2026-09-30 not used
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,ebitda_ttm_cr,member,469.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,ev_cr,member,10337.2,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,ev_ebitda_ttm,member,22.0,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,pe_ltm,member,27.0461,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,pe_on_5y_avg_eps,member,46.06,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 38.9366 (DB freeze 2026-12-04)
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,ltm_vs_5y_avg_eps,member,1.704,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 38.9366 (DB freeze 2026-12-04)
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,pb,member,4.3668,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
+infra,water,WABAG,VA TECH WABAG LIMITED,eligible,,pe_median,member,18.3366,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Utilities
+infra,water,MEDIAN,,,,mcap_cr,median,11216.0,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,mcap_cr,min,11216.0,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,mcap_cr,max,11216.0,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,net_debt_cr,median,-878.8,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,net_debt_cr,min,-878.8,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,net_debt_cr,max,-878.8,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,ebitda_ttm_cr,median,469.8,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,ebitda_ttm_cr,min,469.8,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,ebitda_ttm_cr,max,469.8,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,ev_cr,median,10337.2,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,ev_cr,min,10337.2,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,ev_cr,max,10337.2,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,ev_ebitda_ttm,median,22.0,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,ev_ebitda_ttm,min,22.0,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,ev_ebitda_ttm,max,22.0,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,pe_ltm,median,27.05,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,pe_ltm,min,27.05,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,pe_ltm,max,27.05,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,pe_on_5y_avg_eps,median,46.06,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,pe_on_5y_avg_eps,min,46.06,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,pe_on_5y_avg_eps,max,46.06,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.7,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,ltm_vs_5y_avg_eps,min,1.7,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,ltm_vs_5y_avg_eps,max,1.7,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,pb,median,4.37,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,pb,min,4.37,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,pb,max,4.37,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,dividend_yield,median,,%,not_found,0,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,dividend_yield,min,,%,not_found,0,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,dividend_yield,max,,%,not_found,0,,,,,,"members with status ok, holding companies excluded"
+infra,water,MEDIAN,,,,pe_median,median,18.34,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MIN,,,,pe_median,min,18.34,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+infra,water,MAX,,,,pe_median,max,18.34,x,ok,1,,,,,,"members with status ok, holding companies excluded"

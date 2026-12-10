@@ -1,0 +1,2144 @@
+# KPI EXTRACTION FORM: RAILTEL
+ticker: RAILTEL
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/RAILTEL.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/RAILTEL/broker/Q2FY27/Main_RAILTEL_Q2FY27_02682e58783617f44f6f8826.json (broker) pages 1-9 (9 page markers)
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/OverallSummary_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Pos_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Neg_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Plan_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | order_book | Orderbook | INR mn | own | broker p.3 | Q2 FY27 | consolidated | SHARED (ai_dc/connectivity): Order book (equipment makers)
+K02 | revenue_q2 | Revenue | INR mn | own | broker p.3 | Q2 FY27 | consolidated
+K03 | ebitda_margin | EBITDA (%) | % | own | broker p.3 | Q2 FY27 | consolidated | SHARED (ai_dc/connectivity): Margin
+K04 | telecom_ebit_margin | EBIT (%) telecom | % | own | broker p.3 | Q2 FY27 | telecom segment
+K05 | projects_ebit_margin | EBIT (%) projects | % | own | broker p.3 | Q2 FY27 | projects segment
+K06 | ecl_exceptional | Exceptional items (ECL) | INR mn | own | broker p.1; broker p.3 | Q2 FY27 | consolidated
+K07 | debtor_days | Debtor days | days | own | broker p.5 | FY26 | consolidated
+K08 | nld_revenue | NLD revenue | INR mn | own | broker p.3 | Q2 FY27 | telecom
+K09 | data_centre_revenue | Data-centre revenue | INR mn | own | not split from IP-1 (broker p.2 gives targets only) | Q2 FY27 | n/a
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | dc_enterprise_revenue | DC / enterprise revenue | as printed | PPT | Q2 FY27 | ai_dc/connectivity: Nxtra MW and revenue (Bharti); data / enterprise segment (Tata Comm)
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_revenue_growth | FY27 revenue growth | given | broker p.1 | as stated by the company
+G02 | guidance_ebit_margins_fy27_both_segments | EBIT margins FY27, both segments | given | broker p.1 | as stated by the company
+G03 | guidance_projects_execution_fy27 | Projects execution FY27 | given | concall: Pos_RAILTEL_Q2FY27; concall: Plan_RAILTEL_Q2FY27 | as stated by the company
+G04 | guidance_data_centre_revenue | Data-centre revenue | given | concall: Plan_RAILTEL_Q2FY27; broker p.2 | as stated by the company
+G05 | guidance_data_centre_margin | Data-centre margin | given | concall: Pos_RAILTEL_Q2FY27 (stable margin bullet); broker p.2 | as stated by the company
+G06 | guidance_noida_10_mw_data_centre | Noida 10 MW data centre | given | broker p.2; concall: Plan_RAILTEL_Q2FY27 | as stated by the company
+G07 | guidance_edge_data_centres_fy27 | Edge data centres FY27 | given | broker p.2; concall: Plan_RAILTEL_Q2FY27 | as stated by the company
+G08 | guidance_kavach_revenue_fy27 | Kavach revenue FY27 | given | concall: Plan_RAILTEL_Q2FY27; broker p.2 (INR 0.5-1 bn) | as stated by the company
+G09 | guidance_railway_4g_5g_and_700_mhz | Railway 4G/5G and 700 MHz | none_stated_by_company | concall: Neg_RAILTEL_Q2FY27 (4G/5G bullet): no timeline, no RFPs seen | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: RAILTEL
+ticker: RAILTEL
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/RAILTEL/broker/Q2FY27/Main_RAILTEL_Q2FY27_02682e58783617f44f6f8826.json | broker | Q2FY27 | 2026-10-30; broker ICICI Securities
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/OverallSummary_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.txt | concall_summary | Q2FY27 | 2026-11-03
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Pos_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json | concall_summary | Q2FY27 | 2026-11-03
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Neg_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json | concall_summary | Q2FY27 | 2026-11-03
+- cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Plan_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json | concall_summary | Q2FY27 | 2026-11-03
+NOTE: no deck for Q2FY27; the latest broker report is used instead (ICICI Securities, processed_at 2026-10-30T12:47:59.647284+00:00)
+
+===== FILE: cycles/2026Q4/stocks/RAILTEL/broker/Q2FY27/Main_RAILTEL_Q2FY27_02682e58783617f44f6f8826.json (broker) =====
+broker_name: ICICI Securities
+report_date: 2026-10-30
+analysts: Sanjesh Jain, Mohit Mishra, Vandan Dave
+rating: Hold; target_price: 240 INR; previous_target_price: 270; current_market_price: 230
+investment_hypothesis (machine-written): RailTel's short-term earnings momentum is driven by a stronger projects orderbook and steady project execution, while its telecom segment benefits from new NLD customers and diversification into data‑centre and cybersecurity businesses. Management expects continued execution on projects and sees Kavach rollout and data‑centre commissioning as the next drivers of revenue, and guidance assumes ~20% revenue growth for FY27. The analyst thesis relies on orderbook conversion and timely execution of Kavach and data‑centre launches; if project execution or collections slip, the revenue and cashflow profile that underpins the target price will be at risk.
+risk_factors (machine-written):
+- Higher-than-expected revenue and margin from the Indian Railways’ LTE and Kavach projects
+- Consistently high growth in telecom revenues
+- Timing uncertainty in Kavach execution (some execution could extend beyond management's expected window)
+- Proposed railway 4G/5G network rollout yet to gain traction
+- Slower-than-expected data-centre demand because government organisations opt for on-premises infrastructure
+- Unusually high credit loss provision driven by delayed payments
+catalysts (machine-written):
+- Large projects orderbook (stated orderbook strength) and further order additions that accelerate execution in H2FY27
+- Kavach implementation progressing and management guidance that FY28 will be a key year for Kavach installations and commissioning
+- Noida 10 MW data centre targeted for commissioning by May'27 and company guidance of data centre revenue ramp (INR 3bn in FY27 and INR 5bn in FY28)
+- New customer additions in NLD and expansion into newer businesses including data‑centre and cybersecurity
+- Management evaluation/implementation of GPU infrastructure and SLMs for Indian Railways
+- Continued international exploration and incremental project wins that add to the OB
+
+--- page 1 ---
+Please refer to important disclosures at the end of this report 
+ 
+ 
+HOLD (Upgrade from REDUCE)  
+CMP: INR 230 Target Price: INR 240 (INR 270)  4% 
+ICICI Securities Limited is the author and distributor of this report
+ 
+30 October 2026 
+India | Equity Research | Results Update
+ 
+RailTel Corporation of India 
+Telecom 
+Steady execution in projects business 
+Railtel Corporation of India’s (Railtel) Q2FY27 EBITDA rose 13.9% YoY. The company expects its Telecom segment 
+revenue to benefit from new customer additions in its NLD business and expansion into newer businesses, including 
+Data Centre and cybersecurity. It is also evaluating the implementation of GPU infrastructure and SLMs for Indian 
+Railways. Its Projects segment order book remains robust at INR 122bn, with management expecting execution to 
+accelerate in H2FY27. Kavach implementation is progressing, with execution expected to commence soon, although 
+FY28 is likely to be the key year for installations and commissioning. For FY27, its guidance for 20% revenue growth 
+and stable EBIT margins for both segments remains unchanged. We tweak our FY27–28E EPS by ~2% and lower the 
+TP to INR 240 (from INR 270), as we reduce the P/E multiple to 16x (vs. 18x) FY28E. Upgrade to HOLD (from Reduce). 
+EBITDA grows 13.9% YoY to INR 1.8bn 
+Railtel’s revenue rose 20.5% YoY to INR 11.5bn. Telecom services revenue was
+up 8% YoY at INR 4bn. Projects business revenue grew 28.3% YoY to INR 
+7.5bn, led by the execution of a strong OB. Employee costs fell 0.3%
+QoQ/+9.5% YoY to INR 601mn, while other expenses were up 33% QoQ/down
+8.1% YoY to INR 163mn. Access charges rose 4.6% YoY. Other income
+dropped 79.7% YoY to INR 29mn. ECL provisions, an exceptional item, stood
+at INR 322mn (vs. INR 161mn in Q2FY26), leading to a 9.9% YoY drop in net
+profit to INR 686mn. 
+ECL is largely an accounting entry for Railtel, as the receivables are mainly
+from government organisations, and are unlikely to turn bad. None of these
+balances pertain to disputes, and the company remains confident of receiving
+these overdues in the coming quarters.  
+Telecom revenue rises 8% YoY to INR 4bn 
+Within telecom, NLD revenue stood at INR 1.7bn, up 13.7% YoY, aided by an
+armed forces order (defence), which has started contributing to revenue, and
+a railway CCTV connectivity project. ISP revenue was INR 1.1bn, down 0.9%
+YoY, with Railwire subs growing but ARPU remaining under pressure. IP-1
+(including DC) stood at INR 1.1bn, up 9.7% YoY. Railtel is increasing its focus
+on growing its data centre and cybersecurity businesses. The telecom
+segment’s EBIT was up 9.6% YoY to INR 1.1bn, and the EBIT margin jumped
+to 28.3% (up 41bp YoY). 
+Financial Summary 
+Y/E  March (INR mn)     
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Net Revenue 
+34,775 
+42,775 
+49,323 
+56,994 
+EBITDA 
+5,335 
+6,365 
+7,088 
+7,918 
+EBITDA Margin (%) 
+15.3 
+14.9 
+14.4 
+13.9 
+Net Profit 
+3,163 
+3,646 
+4,191 
+4,776 
+EPS (INR) 
+9.3 
+10.8 
+13.1 
+14.9 
+EPS % Chg YoY 
+21.8 
+15.5 
+21.0 
+13.9 
+P/E (x) 
+24.6 
+21.3 
+17.6 
+15.5 
+EV/EBITDA (x) 
+12.1 
+10.4 
+8.8 
+7.6 
+RoCE (%) 
+14.0 
+15.8 
+16.0 
+16.3 
+RoE (%) 
+15.7 
+16.3 
+17.4 
+17.5 
+Sanjesh Jain 
+sanjesh.jain@icicisecurities.com 
++91 22 6807 7153 
+ 
+Mohit Mishra 
+mohit.mishra@icicisecurities.com 
+Vandan Dave 
+vandan.dave@icicisecurities.com 
+V 
+V 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Market Data 
+Market Cap (INR) 
+74bn 
+Market Cap (USD) 
+776mn 
+Bloomberg Code 
+RAILTEL IN 
+Reuters Code 
+RAIT BO 
+52-week Range (INR) 
+391 /221 
+Free Float (%) 
+27.0 
+ADTV-3M (mn) (USD) 
+2.6 
+ 
+ 
+Price Performance (%) 
+3m 
+6m 12m 
+Absolute 
+(21.6) (29.5) (38.8) 
+Relative to Sensex 
+(17.1) (25.2) (26.0) 
+ 
+ 
+ 
+ESG Score 
+2025 
+2026 
+Change 
+ESG score 
+61.3 
+61.3 
+0.0 
+Environment 
+41.5 
+43.3 
+1.8 
+Social 
+65.8 
+70.3 
+4.5 
+Governance 
+71.3 
+67.4 
+(3.9) 
+Note - Score ranges from 0 - 100 with a higher 
+score indicating higher ESG disclosures. 
+Source: SES ESG, I-sec research 
+ 
+ 
+Earnings Revisions (%) 
+FY27E 
+FY28E 
+Revenue 
+(0.1) 
+(0.1) 
+EBITDA 
+(1.3) 
+(1.2) 
+EPS 
+(2.0) 
+(1.8) 
+ 
+ 
+Previous Reports 
+01-08-2026: Q1FY27 results review 
+03-05-2026: Q4FY26 results review
+
+--- page 2 ---
+RailTel Corporation of India | Results Update | 30 October 2026 
+India | Institutional Equity Research 
+2
+Projects OB at INR 122bn, up 48.4% YoY 
+Projects revenue rose 28.3% YoY to INR 7.5bn in Q2FY27, thanks to a strong jump in 
+its OB. Railtel has an OB worth INR 122bn (vs. INR 117bn in Q1FY27), with railway-
+related projects accounting for 23% of the OB, and the remaining 77% being non-
+railway projects. In H1FY27, it added INR 24.6bn worth of projects to the OB, and has 
+maintained its momentum. Projects EBIT improved 18.3% YoY to INR 271mn; EBIT 
+margin was 3.6% (4.5% in Q1FY27; 3.9% in Q2FY26).  
+The Kavach project is continuing to progress well, with approvals for drawings and 
+designs under way. The company expects executions worth INR 0.5–1bn from these 
+projects, although the timing remains uncertain and some execution could extend 
+beyond Mar’27. RailTel expects FY28 to be a key year for Kavach coverage installation 
+and commissioning. However, the proposed railway 4G/5G network rollout is yet to 
+gain traction. 
+Data centre remains a focus area 
+RailTel’s 10 MW data centre in Noida is targeted for commissioning by May’27, and its 
+civil construction is nearing completion. The two existing edge data centres are close 
+to being fully utilised. The company is targeting two additional edge data centres in 
+FY27, compared with its earlier plan of five facilities, as demand has been slower than 
+anticipated. The slower rollout is partly due to government organisations opting for 
+their own on-premises infrastructure.  
+The company expects its data centre business to generate revenues of INR 3bn in FY27 
+and INR 5bn in FY28, supported by its existing facilities in Mumbai and other locations, 
+and the upcoming Noida facility. Data centre margins are expected to remain at 8–
+10%. 
+Other highlights 
+• 
+The company believes the Q2FY27 credit loss provision was unusually high, driven 
+by delayed payments rather than disputes.  
+• 
+RailTel continues to explore opportunities in international markets but has not 
+secured any new international orders in the past 2-3 months.  
+Risks 
+1) Higher-than-expected revenue and margin from the Indian Railways’ LTE and 
+Kavach projects; and 2) consistently high growth in telecom revenues.
+
+--- page 3 ---
+RailTel Corporation of India | Results Update | 30 October 2026 
+India | Institutional Equity Research 
+3
+ Railtel (consolidated) financials 
+INR mn 
+ Q2FY26  
+ Q3FY26  
+ Q4FY26  
+ Q1FY27  
+ Q2FY27  
+ QoQ (%)  
+ YoY (%)  
+Revenue 
+        9,514  
+        9,135  
+      16,689  
+        8,933  
+      11,461  
+           28.3  
+           20.5  
+ 
+ 
+ 
+ 
+Expenses on projects 
+        5,609  
+        5,451  
+      11,738  
+        5,084  
+        7,221  
+           42.0  
+           28.7  
+Access charges 
+        1,412  
+        1,407  
+        1,783  
+        1,591  
+        1,477  
+          (7.2)  
+             4.6  
+Licence fees 
+            221  
+            225  
+            253  
+            217  
+            239  
+           10.2  
+             8.0  
+Admin & other exp 
+            178  
+            132  
+            130  
+            123  
+            163  
+           33.0  
+          (8.1)  
+Employee costs 
+            548  
+            586  
+            458  
+            602  
+            601  
+          (0.3)  
+             9.5  
+Total expenses 
+        7,969  
+        7,800  
+      14,362  
+        7,617  
+        9,701  
+           27.4  
+           21.7  
+ 
+ 
+ 
+ 
+EBITDA 
+        1,545  
+        1,334  
+        2,327  
+        1,316  
+        1,760  
+           33.8  
+           13.9  
+EBITDA (%) 
+          16.2  
+          14.6  
+          13.9  
+          14.7  
+          15.4  
+ 
+ 
+Depreciation 
+            469  
+            489  
+            494  
+            504  
+            530  
+             5.1  
+           13.0  
+EBIT 
+        1,076  
+            845  
+        1,833  
+            812  
+        1,230  
+           51.6  
+           14.3  
+Finance cost 
+                6  
+                9  
+              17  
+              10  
+              15  
+           43.7  
+        164.3  
+Other income 
+            144  
+            106  
+            108  
+            163  
+              29  
+        (82.1)  
+        (79.7)  
+PBT 
+        1,214  
+            942  
+        1,924  
+            965  
+        1,245  
+           29.0  
+             2.5  
+Exceptional items 
+         (161)  
+           (92)  
+           (25)  
+           (70)  
+         (322)  
+ 
+ 
+Tax expenses 
+            292  
+            226  
+            482  
+            237  
+            237  
+             0.3  
+        (18.8)  
+ETR (%) 
+          24.1  
+          24.0  
+          25.1  
+          24.5  
+          19.1  
+ 
+ 
+PAT 
+            761  
+            624  
+        1,418  
+            658  
+            686  
+             4.2  
+          (9.9)  
+Adj PAT 
+            882  
+            693  
+        1,436  
+            711  
+            927  
+           30.4  
+             5.1  
+EPS (INR) 
+             2.9  
+             2.2  
+             4.5  
+             2.3  
+             3.1  
+           38.3  
+             9.3  
+Source: I-Sec research, Company data 
+ 
+ Railtel segmental performance 
+INR mn 
+ Q2FY26  
+ Q3FY26  
+ Q4FY26  
+ Q1FY27  
+ Q2FY27  
+ QoQ (%)  
+ YoY (%)  
+Telecom services 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Revenue 
+        3,675  
+        3,495  
+        4,489  
+        3,608  
+        3,969  
+           10.0  
+             8.0  
+EBIT 
+        1,025  
+            789  
+        1,501  
+            694  
+        1,123  
+           61.9  
+             9.6  
+EBIT (%) 
+          27.9  
+          22.6  
+          33.4  
+          19.2  
+          28.3  
+ 
+ 
+ 
+ 
+ 
+ 
+Projects 
+  
+  
+  
+  
+  
+  
+  
+Revenue 
+        5,838  
+        5,639  
+      12,200  
+        5,325  
+        7,492  
+           40.7  
+           28.3  
+EBIT 
+            229  
+            188  
+            462  
+            241  
+            271  
+           12.4  
+           18.3  
+EBIT (%) 
+            3.9  
+            3.3  
+            3.8  
+            4.5  
+            3.6  
+  
+  
+Source: I-Sec research, Company data 
+ 
+ OB grew 48.4% YoY 
+INR mn 
+ Q2FY26  
+ Q3FY26  
+ Q4FY26  
+ Q1FY27  
+ Q2FY27  
+ QoQ (%)  
+ YoY (%)  
+Orderbook 
+      82,510  
+      84,970  
+   1,07,660  
+   1,17,470  
+   1,22,480  
+             4.3  
+           48.4  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Telecom revenue break-up 
+  
+  
+  
+  
+  
+  
+  
+NLD 
+        1,530  
+        1,550  
+        1,820  
+        1,340  
+        1,740  
+           29.9  
+           13.7  
+ISP 
+        1,110  
+        1,130  
+        1,200  
+        1,120  
+        1,100  
+          (1.8)  
+          (0.9)  
+IP-1 
+        1,030  
+            790  
+            300  
+        1,148  
+        1,129  
+          (1.6)  
+             9.7  
+Total 
+        3,670  
+        3,470  
+        3,320  
+        3,608  
+        3,969  
+           10.0  
+             8.2  
+Source: I-Sec research, Company data 
+ 
+ Earnings revision 
+ INR mn 
+Revised 
+Old 
+Change (%) 
+FY26E 
+FY27E 
+FY26E 
+FY27E 
+FY26E 
+FY27E 
+Revenue 
+      49,323  
+      56,994  
+      49,365  
+      57,052  
+          (0.1)  
+          (0.1)  
+EBITDA 
+        7,088  
+        7,918  
+        7,180  
+        8,012  
+          (1.3)  
+          (1.2)  
+EBITDA (%) 
+          14.4  
+          13.9  
+          14.5  
+          14.0  
+ 
+ 
+PAT 
+        4,191  
+        4,776  
+        4,277  
+        4,863  
+          (2.0)  
+          (1.8)  
+EPS (INR) 
+           13.1  
+           14.9  
+           13.3  
+           15.2  
+          (2.0)  
+          (1.8)  
+Source: I-Sec research, Company data
+
+--- page 4 ---
+RailTel Corporation of India | Results Update | 30 October 2026 
+India | Institutional Equity Research 
+4
+Financials 
+ Segmental performance 
+(INR mn) 
+ FY22  
+ FY23  
+ FY24  
+ FY25  
+ FY26  
+ FY27E  
+ FY28E  
+ CAGR (%, 
+FY2-28E)  
+Telecom services 
+  
+  
+  
+  
+  
+  
+  
+  
+Revenue 
+         10,361  
+         11,635  
+         12,614  
+         13,509  
+         14,919  
+         15,914  
+         16,920  
+               6.5  
+EBITDA 
+           3,194  
+           3,372  
+           3,668  
+           4,394  
+           5,270  
+           5,874  
+           6,339  
+               9.7  
+EBITDA (%) 
+30.8 
+29.0 
+29.1 
+32.5 
+35.3 
+36.9 
+37.5 
+ 
+  
+  
+  
+  
+  
+  
+  
+  
+Projects 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Revenue 
+           5,069  
+           7,940  
+         13,026  
+         21,150  
+         27,768  
+         33,321  
+         39,986  
+             20.0  
+EBITDA 
+              474  
+              392  
+              703  
+              940  
+           1,095  
+           1,214  
+           1,579  
+             20.1  
+EBITDA (%) 
+9.4 
+4.9 
+5.4 
+4.4 
+3.9 
+3.6 
+3.9 
+ 
+Total revenue 
+         15,430  
+         19,576  
+         25,640  
+         34,659  
+         42,687  
+         49,235  
+         56,906  
+             15.5  
+  
+  
+  
+  
+  
+  
+  
+  
+Revenue Mix (%) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Telecom 
+67.1 
+59.4 
+49.2 
+39.0 
+34.9 
+32.3 
+29.7 
+ 
+Project 
+32.9 
+40.6 
+50.8 
+61.0 
+65.1 
+67.7 
+70.3 
+ 
+Source: I-Sec research, Company data 
+ 
+ 
+ P&L 
+(INR mn) 
+ FY22  
+ FY23  
+ FY24  
+ FY25  
+ FY26  
+ FY27E  
+ FY28E  
+ CAGR (%, 
+FY26-28E)  
+Revenue 
+         15,485  
+         19,635  
+         25,678  
+         34,775  
+         42,775  
+         49,323  
+         56,994  
+             15.4  
+Growth (%) 
+            12.4  
+            26.8  
+            30.8  
+            35.4  
+            23.0  
+            15.3  
+            15.6  
+Expenses on projects 
+           4,595  
+           7,548  
+         12,323  
+         20,209  
+         26,673  
+         32,108  
+         38,407  
+             20.0  
+Access charges 
+           4,326  
+           5,150  
+           5,441  
+           5,699  
+           6,043  
+           6,358  
+           6,614  
+               4.6  
+Licence fees 
+              668  
+              773  
+              821  
+              995  
+              916  
+              977  
+           1,039  
+               6.5  
+Admin & other exp 
+              370  
+              448  
+              675  
+              439  
+              622  
+              528  
+              571  
+             (4.2)  
+Employee costs 
+           1,858  
+           1,953  
+           2,045  
+           2,097  
+           2,157  
+           2,265  
+           2,446  
+               6.5  
+Total expenses 
+         11,816  
+         15,871  
+         21,307  
+         29,440  
+         36,410  
+         42,235  
+         49,076  
+             16.1  
+   Growth (%) 
+            12.5  
+            34.3  
+            34.3  
+            38.2  
+            23.7  
+            16.0  
+            16.2  
+EBITDA 
+           3,668  
+           3,764  
+           4,372  
+           5,335  
+           6,365  
+           7,088  
+           7,918  
+             11.5  
+   EBITDA (%) 
+            23.7  
+            19.2  
+            17.0  
+            15.3  
+            14.9  
+            14.4  
+            13.9  
+Growth (%) 
+            12.1  
+               2.6  
+            16.1  
+            22.0  
+            19.3  
+            11.4  
+            11.7  
+D&A 
+           1,602  
+           1,543  
+           1,577  
+           1,804  
+           1,889  
+           1,931  
+           1,984  
+               2.5  
+EBIT 
+           2,066  
+           2,221  
+           2,795  
+           3,531  
+           4,476  
+           5,157  
+           5,934  
+             15.1  
+   Growth (%) 
+            23.2  
+               7.5  
+            25.8  
+            26.3  
+            26.8  
+            15.2  
+            15.1  
+Other income 
+              795  
+              387  
+              544  
+              735  
+              502  
+              483  
+              488  
+             (1.3)  
+Finance cost 
+                55  
+                60  
+                57  
+                31  
+                38  
+                38  
+                38  
+                  -   
+PBT 
+           2,806  
+           2,548  
+           3,281  
+           4,235  
+           4,939  
+           5,603  
+           6,385  
+             13.7  
+   Growth (%) 
+            42.3  
+             (9.2) 
+            28.8  
+            29.1  
+            16.6  
+            13.4  
+            13.9  
+Exceptional item 
+                  -   
+                  -   
+                  -               (217)  
+            (244)  
+                  -   
+                  -   
+Tax 
+              717  
+              657  
+              819  
+           1,020  
+           1,233  
+           1,412  
+           1,609  
+             14.3  
+   ETR (%) 
+            25.5  
+            25.8  
+            25.0  
+            24.1  
+            25.0  
+            25.2  
+            25.2  
+Minority Interest 
+                  -   
+                  -   
+                  -   
+                  -   
+                  -   
+                  -   
+                  -   
+PAT 
+           2,089  
+           1,891  
+           2,462  
+           2,998  
+           3,463  
+           4,191  
+           4,776  
+             17.4  
+   Growth (%) 
+            46.7  
+             (9.5) 
+            30.2  
+            21.8  
+            15.5  
+            21.0  
+            13.9  
+EPS (INR) 
+               6.5  
+               5.9  
+               7.4  
+               9.9  
+             11.4  
+             13.1  
+             14.9  
+  
+Source: I-Sec research, Company data
+
+--- page 5 ---
+RailTel Corporation of India | Results Update | 30 October 2026 
+India | Institutional Equity Research 
+5
+ Balance sheet parameters 
+(INR mn) 
+ FY22  
+ FY23  
+ FY24  
+ FY25  
+ FY26  
+ FY27E  
+ FY28E  
+ CAGR (%, 
+FY26-28E)  
+Capital productivity 
+  
+  
+  
+  
+  
+  
+  
+  
+Gross block  
+         19,358  
+         21,101  
+         23,356  
+         26,476  
+         29,614  
+         32,610  
+         35,906  
+             10.1  
+Revenue/ GB (x) 
+               0.8  
+               0.9  
+               1.1  
+               1.3  
+               1.4  
+               1.5  
+               1.6  
+Capex 
+           1,158  
+           1,771  
+           2,097  
+           3,251  
+           2,724  
+           2,996  
+           3,296  
+             10.0  
+Intensity (% of revenue) 
+               7.5  
+               9.0  
+               8.2  
+               9.3  
+               6.4  
+               6.1  
+               5.8  
+Dep/ capex (x) 
+               1.4  
+               0.9  
+               0.8  
+               0.6  
+               0.7  
+               0.6  
+               0.6  
+Capital employed 
+         15,267  
+         16,489  
+         18,272  
+         19,996  
+         22,616  
+         25,608  
+         29,018  
+             13.3  
+pre-tax ROCE (%) 
+            14.1  
+            14.1  
+            16.1  
+            18.5  
+            21.0  
+            21.4  
+            21.7  
+Leverage 
+  
+  
+  
+  
+ 
+ 
+ 
+ 
+Net debt 
+        (7,120)  
+        (7,056)  
+      (10,081)  
+        (9,105)  
+        (7,773)  
+      (11,313)  
+      (13,639)  
+ 
+   ND/ EBITDA (x) 
+             (1.9) 
+             (1.9) 
+             (2.3) 
+             (1.7) 
+             (1.2) 
+             (1.6) 
+             (1.7) 
+ 
+Cash conversion 
+  
+  
+  
+  
+  
+  
+  
+ 
+Inventory days 
+                  -   
+                  -   
+                  -   
+                  -   
+                  -   
+                  -   
+                  -   
+ 
+Debtor days 
+              161  
+              195  
+              180  
+              166  
+              175  
+              158  
+              154  
+ 
+Creditor days 
+              116  
+              106  
+              110  
+              150  
+              143  
+              143  
+              143  
+ 
+Cash conversion 
+                45  
+                89  
+                71  
+                16  
+                32  
+                15  
+                11  
+ 
+Source: I-Sec research, Company data 
+ 
+ 
+ Concise cashflow statement 
+(INR mn) 
+ FY22  
+ FY23  
+ FY24  
+ FY25  
+ FY26  
+ FY27E  
+ FY28E  
+ CAGR (%, 
+FY26-28E)  
+Ops CF (after tax & lease) 
+           2,383  
+           2,768  
+           3,529  
+           3,766  
+           4,294  
+           5,676  
+           6,309  
+             21.2  
+% of EBITDA 
+            65.0  
+            73.5  
+            80.7  
+            70.6  
+            67.5  
+            80.1  
+            79.7  
+Chg. in WC 
+              165  
+            (567)  
+           1,919  
+        (1,424)  
+        (1,716)  
+           1,614  
+              227  
+CFO 
+           2,549  
+           2,201  
+           5,448  
+           2,342  
+           2,578  
+           7,290  
+           6,537  
+             59.2  
+% of revenue 
+            16.5  
+            11.2  
+            21.2  
+               6.7  
+               6.0  
+            14.8  
+            11.5  
+Capex 
+        (1,158)  
+        (1,771)  
+        (2,097)  
+        (3,251)  
+        (2,724)  
+        (2,996)  
+        (3,296)  
+FCF 
+           1,390  
+              430  
+           3,351  
+            (909)  
+            (145)  
+           4,294  
+           3,241  
+  
+Source: I-Sec research, Company data 
+ 
+Peer Comparison 
+ 
+ Telecom valuation snapshot 
+ 
+ CMP 
+(INR)  
+ MCap  
+ (INR 
+bn)  
+TP  
+(INR) 
+Rating 
+Revenue (INR bn) 
+ CAGR (%)  
+FY26-28E  
+Cash EBITDA (INR bn) 
+CAGR (%) 
+FY26-28E 
+FY26 
+FY27E 
+FY28E  
+FY26 
+FY27E 
+FY28E  
+Bharti Airtel 
+1,972 
+11,346 
+2,410 
+BUY 
+2,110 
+2,433 
+2,685 
+12.8 
+1,029 
+1,165 
+1,326 
+13.5 
+Bharti Hexacom 
+1,666 
+833 
+1,885 
+BUY 
+94 
+106 
+121 
+13.7 
+42 
+51 
+61 
+21.0 
+Vodafone Idea 
+12.1 
+865 
+11 
+REDUCE 
+449 
+497 
+559 
+11.7 
+92 
+102 
+132 
+19.8 
+Tata Comm 
+1,709 
+487 
+2,130 
+BUY 
+248 
+268 
+292 
+8.5 
+48 
+54 
+62 
+13.8 
+Indus Towers 
+384 
+1,035 
+360 
+REDUCE 
+325 
+346 
+372 
+7.0 
+135 
+137 
+146 
+4.2 
+Railtel Corp 
+230 
+74 
+240 
+HOLD 
+43 
+49 
+57 
+15.4 
+6 
+7 
+8 
+11.5 
+Source: I-Sec research, Company data 
+ 
+ 
+ Telecom valuation snapshot 
+ 
+PE (x) 
+EV/EBITDA (x) 
+FCF yield (%) 
+ROCE (pre-tax, %) 
+ND/ cash EBITDA (x) 
+Capex (% of revenue) 
+FY27E 
+FY28E 
+FY27E 
+FY28E 
+FY27E 
+FY28E 
+FY27E 
+FY28E 
+FY27E 
+FY28E 
+FY27E 
+FY28E 
+Bharti Airtel 
+33.6 
+25.7 
+10.1 
+8.6 
+6.0 
+7.3 
+26.1 
+31.0 
+0.4 
+0.0 
+19.4 
+17.0 
+Bharti Hexacom 
+36.9 
+27.1 
+16.4 
+13.2 
+4.1 
+5.1 
+33.0 
+41.6 
+0.0 
+(0.3) 
+11.8 
+11.4 
+Vodafone Idea 
+23.9 
+18.7 
+(1.9) 
+2.6 
+(0.3) 
+2.7 
+15.4 
+12.2 
+30.2 
+17.9 
+Tata Comm 
+31.0 
+21.6 
+10.6 
+9.1 
+2.9 
+3.8 
+17.9 
+23.1 
+1.7 
+1.3 
+9.5 
+9.2 
+Indus Towers 
+13.9 
+13.0 
+7.2 
+6.7 
+2.7 
+3.7 
+16.9 
+17.1 
+(0.3) 
+(0.4) 
+22.5 
+20.4 
+Railtel Corp 
+17.6 
+15.5 
+8.8 
+7.6 
+6.9 
+5.4 
+21.4 
+21.7 
+(1.6) 
+(1.7) 
+6.1 
+5.8 
+Source: I-Sec research, Company data
+
+--- page 6 ---
+RailTel Corporation of India | Results Update | 30 October 2026 
+India | Institutional Equity Research 
+6
+Band Chart 
+ Railtel’s one-year forward PE 
+Source: I-Sec research, Bloomberg 
+ 
+ 
+ Shareholding pattern 
+ Price chart 
+ % 
+Mar‘26 
+Jun‘26 
+Sep‘26 
+Promoters 
+72.8 
+72.8 
+72.8 
+Institutional investors 
+4.7 
+5.0 
+5.0 
+  MFs and others 
+0.3 
+0.3 
+0.3 
+  FIs/Banks 
+0.0 
+0.0 
+0.0 
+  Insurance 
+0.7 
+0.7 
+0.7 
+  FIIs 
+3.7 
+4.0 
+4.0 
+Others 
+22.5 
+22.2 
+22.2 
+ 
+ 
+Source: Bloomberg, I-Sec research 
+Source: Bloomberg, I-Sec research 
+ 
+ 
+ 
+0
+10
+20
+30
+40
+50
+60
+70
+Oct-21
+Jan-22
+Apr-22
+Jul-22
+Oct-22
+Jan-23
+Apr-23
+Jul-23
+Oct-23
+Jan-24
+Apr-24
+Jul-24
+Oct-24
+Jan-25
+Apr-25
+Jul-25
+Oct-25
+Jan-26
+Apr-26
+Jul-26
+Oct-26
+PER
+Std dev (+1)
+Mean
+Std dev (-1)
+
+--- page 7 ---
+RailTel Corporation of India | Results Update | 30 October 2026 
+India | Institutional Equity Research 
+7
+Financial Summary 
+ Profit & Loss 
+(INR mn, year ending March) 
+Source Company data, I-Sec research 
+ Balance sheet 
+(INR mn, year ending March) 
+Source Company data, I-Sec research 
+ Quarterly trend 
+(INR mn, year ending March) 
+Source Company data, I-Sec research 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Net Sales 
+34,775 
+42,775 
+49,323 
+56,994 
+Operating Expenses 
+29,440 
+36,410 
+42,235 
+49,076 
+EBITDA 
+5,335 
+6,365 
+7,088 
+7,918 
+EBITDA Margin (%) 
+15.3 
+14.9 
+14.4 
+13.9 
+Depreciation & Amortization 
+1,804 
+1,889 
+1,931 
+1,984 
+EBIT 
+3,531 
+4,476 
+5,157 
+5,934 
+Interest expenditure 
+31 
+38 
+38 
+38 
+Other Non-operating 
+Income 
+660 
+479 
+483 
+488 
+Recurring PBT 
+4,235 
+4,939 
+5,603 
+6,385 
+Profit / (Loss) from 
+Associates 
+- 
+- 
+- 
+- 
+Less: Taxes 
+1,020 
+1,233 
+1,412 
+1,609 
+PAT 
+2,998 
+3,463 
+4,191 
+4,776 
+Less: Minority Interest 
+- 
+- 
+- 
+- 
+Extraordinaries (Net) 
+(217) 
+(244) 
+- 
+- 
+Net Income (Reported) 
+2,998 
+3,463 
+4,191 
+4,776 
+Net Income (Adjusted) 
+3,163 
+3,646 
+4,191 
+4,776 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Total Current Assets 
+34,800 
+41,958 
+48,644 
+56,248 
+of which cash & cash eqv. 
+5,264 
+6,541 
+10,082 
+12,407 
+Total Current Liabilities & 
+Provisions 
+23,105 
+24,144 
+27,827 
+32,140 
+Net Current Assets 
+11,695 
+17,814 
+20,818 
+24,108 
+Investments 
+3,841 
+1,232 
+1,232 
+1,232 
+Net Fixed Assets 
+10,356 
+11,367 
+12,432 
+13,744 
+ROU Assets 
+1,690 
+2,253 
+2,253 
+2,253 
+Capital Work-in-Progress 
+1,237 
+814 
+814 
+814 
+Total Intangible Assets 
+133 
+496 
+- 
+- 
+Other assets 
+263 
+734 
+846 
+977 
+Deferred Tax Assets 
+662 
+757 
+757 
+757 
+Total Assets 
+51,612 
+58,300 
+66,164 
+75,212 
+Liabilities 
+ 
+ 
+ 
+ 
+Borrowings 
+6,290 
+8,647 
+9,478 
+10,382 
+Deferred Tax Liability 
+- 
+- 
+- 
+- 
+Provisions 
+- 
+- 
+- 
+- 
+Other Liabilities 
+1,868 
+2,345 
+2,703 
+3,124 
+Equity Share Capital 
+3,209 
+3,209 
+3,209 
+3,209 
+Reserves & Surplus 
+16,787 
+19,407 
+22,399 
+25,808 
+Total Net Worth 
+19,996 
+22,616 
+25,608 
+29,018 
+Minority Interest 
+- 
+- 
+- 
+- 
+Total Liabilities 
+51,612 
+58,300 
+66,164 
+75,212 
+ 
+Dec-25 
+Mar-26 
+Jun-26 
+Sep-26 
+Net Sales 
+        9,135       16,689        8,933       11,461 
+% growth (YOY) 
+19.0           27.6          20.1 
+20.5 
+EBITDA 
+        1,334         2,327        1,316         1,760 
+Margin % 
+14.6          13.9          14.7 
+15.4 
+Other Income 
+106 
+108           163               29 
+Extraordinaries 
+           (92)            (25)           (70)          (322) 
+Adjusted Net Profit 
+693         1,436           711 
+927 
+ Cashflow statement 
+(INR mn, year ending March) 
+Source Company data, I-Sec research 
+ Key ratios 
+(Year ending March) 
+Source Company data, I-Sec research 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Operating Cashflow 
+3,978 
+4,880 
+5,676 
+6,309 
+Working Capital Changes 
+(1,424) 
+(1,716) 
+1,614 
+227 
+Capital Commitments 
+(3,251) 
+(2,724) 
+(2,996) 
+(3,296) 
+Free Cashflow 
+(697) 
+441 
+4,294 
+3,241 
+Other investing cashflow 
+523 
+(61) 
+483 
+488 
+Cashflow from Investing 
+Activities 
+2,428 
+1,954 
+483 
+488 
+Issue of Share Capital 
+- 
+- 
+- 
+- 
+Interest Cost 
+- 
+- 
+(38) 
+(38) 
+Inc (Dec) in Borrowings 
+(212) 
+(586) 
+- 
+- 
+Dividend paid 
+(915) 
+(915) 
+(1,199) 
+(1,366) 
+Others 
+- 
+- 
+- 
+- 
+Cash flow from Financing 
+Activities 
+(1,127) 
+(1,501) 
+(1,237) 
+(1,404) 
+Chg. in Cash & Bank 
+balance 
+604 
+894 
+3,541 
+2,325 
+Closing cash & balance 
+3,080 
+3,975 
+10,082 
+12,407 
+  
+FY25A 
+FY26A 
+FY27E 
+FY28E 
+Per Share Data (INR) 
+ 
+ 
+ 
+ 
+Reported EPS 
+9.3 
+10.8 
+13.1 
+14.9 
+Adjusted EPS (Diluted) 
+9.3 
+10.8 
+13.1 
+14.9 
+Cash EPS 
+15.0 
+16.7 
+19.1 
+21.1 
+Dividend per share (DPS) 
+2.8 
+3.3 
+3.7 
+4.3 
+Book Value per share (BV) 
+62.3 
+70.5 
+79.8 
+90.4 
+Dividend Payout (%) 
+30.5 
+30.1 
+28.6 
+28.6 
+ 
+ 
+ 
+ 
+ 
+Growth (%) 
+ 
+ 
+ 
+ 
+Net Sales 
+35.4 
+23.0 
+15.3 
+15.6 
+EBITDA 
+22.0 
+19.3 
+11.4 
+11.7 
+EPS (INR) 
+21.8 
+15.5 
+21.0 
+13.9 
+ 
+ 
+ 
+ 
+ 
+Valuation Ratios (x) 
+ 
+ 
+ 
+ 
+P/E 
+24.6 
+21.3 
+17.6 
+15.5 
+P/CEPS 
+15.4 
+13.8 
+12.1 
+10.9 
+P/BV 
+3.7 
+3.3 
+2.9 
+2.5 
+EV / EBITDA 
+12.1 
+10.4 
+8.8 
+7.6 
+EV / Sales 
+186.3 
+154.5 
+126.9 
+105.7 
+Dividend Yield (%) 
+1.2 
+1.4 
+1.6 
+1.8 
+ 
+ 
+ 
+ 
+ 
+Operating Ratios 
+ 
+ 
+ 
+ 
+Gross Profit Margins (%) 
+- 
+- 
+- 
+- 
+EBITDA Margins (%) 
+15.3 
+14.9 
+14.4 
+13.9 
+Effective Tax Rate (%) 
+22.9 
+26.2 
+25.2 
+25.2 
+Net Profit Margins (%) 
+9.1 
+8.5 
+8.5 
+8.4 
+NWC / Total Assets (%) 
+22.7 
+30.6 
+31.5 
+32.1 
+Net Debt / Equity (x) 
+(0.5) 
+(0.3) 
+(0.4) 
+(0.5) 
+Net Debt / EBITDA (x) 
+(1.7) 
+(1.2) 
+(1.6) 
+(1.7) 
+ 
+ 
+ 
+ 
+ 
+Profitability Ratios 
+ 
+ 
+ 
+ 
+RoCE (%) 
+14.0 
+15.8 
+16.0 
+16.3 
+RoE (%) 
+15.7 
+16.3 
+17.4 
+17.5 
+RoIC (%) 
+37.0 
+34.8 
+35.4 
+40.0 
+Fixed Asset Turnover (x) 
+1.3 
+1.4 
+1.5 
+1.6 
+Inventory Turnover Days 
+- 
+- 
+- 
+- 
+Receivables Days 
+166.0 
+175.2 
+158.3 
+153.7 
+Payables Days 
+150.1 
+142.9 
+142.9 
+142.9
+
+--- page 8 ---
+
+
+--- page 9 ---
+
+===== FILE: cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/OverallSummary_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.txt (concall_summary) =====
+Management struck a generally confident tone, saying the quarter reflected broad-based growth even as earnings were temporarily distorted by a large credit provision. Operating revenue rose to INR1,146 crores in Q2 FY27 from INR893 crores in Q1 FY27, while profit before tax before exceptional items increased to INR124 crores from INR96 crores; however, a INR32 crore expected credit loss charge held back the translation into reported profit. Projects remained the larger business at INR749 crores of turnover versus INR397 crores from telecom, and the company said stronger project execution, along with a higher order book of INR12,282 crores and H1 order inflow of INR2,458 crores, improves visibility for the next phase. Management also outlined an active build-out in data centres, with the Noida 10 MW facility expected to go live by May 2027 and revenue targets of around INR300 crores this year and INR500 crores next year. Near term, it said execution typically accelerates in the second half, with the company still aligned to its full-year targets despite quarterly volatility.
+
+===== FILE: cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Pos_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json (concall_summary) =====
+- Strong Revenue and Profit Growth: RailTel delivered a strong quarter in Q2 FY27, with operating revenue rising 28% quarter on quarter to INR1,146 crores from INR893 crores. Growth was broad based across its two main segments, with Projects contributing INR749 crores and Telecom contributing INR397 crores. Profit before tax before exceptional items also improved to INR124 crores from INR96 crores sequentially, while H1 FY27 revenue reached INR2,039 crores, up 20% year on year, showing sustained operating momentum.
+- Healthy Order Inflow and Backlog Expansion: The company recorded strong order momentum in H1 FY27 with INR2,458 crores of new orders booked and an order book that expanded to more than INR12,000 crores, including a reported INR12,282 crores overall order book. This provides strong visibility into future execution and supports management’s confidence in continued conversion of the pipeline into revenue.
+- Second-Half Execution Momentum and Revenue Visibility: Management expects project execution to accelerate in the second half of the year, consistent with historical seasonality, and remains hopeful of meeting the annual execution target of around INR3,500 crores from the order book. The company has already converted about INR1,282 crores of targeted execution into revenue, and the combination of seasonally stronger activity and a larger backlog points to improving operating income in coming quarters.
+- Data Centre Growth Opportunity: RailTel sees a meaningful growth runway in data centres, with revenue projected at about INR300 crores this year and targeted to rise to around INR500 crores next year. The company is also supported by multiple facilities rather than a single asset, and management reiterated confidence in achieving the current year target. Existing edge data centres commissioned last year are already close to sold out, which indicates strong utilization and validates demand for the platform.
+- Resilient Long-Term Demand for Secure Digital Infrastructure: Management remains constructive on the long-term outlook for sovereign-controlled and secure data centre infrastructure, supported by rising cyber risks and growing demand for data-security compliant solutions. The company also highlighted a favorable customer need for geographically distributed capacity and disaster-recovery setups, which should support future demand as new facilities come online.
+- Stable Margin Profile Amid Delivery Flexibility: Even when RailTel uses partner infrastructure to meet immediate customer requirements, management expects margins to remain around 8% to 10% and has not indicated any downside below that range. This suggests the company can flexibly serve demand while preserving a minimum profitability floor, supporting earnings resilience as the business scales.
+- Execution-Driven Segment Strength: NLD performance benefited from execution of an armed forces order received last year, with additional contribution from railway connectivity work linked to CCTV deployments. This demonstrates the company’s ability to translate prior order wins into revenue and to benefit from ongoing project execution across its telecom and connectivity businesses.
+
+===== FILE: cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Neg_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json (concall_summary) =====
+- Debtor-related credit loss hurting profitability: The quarter’s profitability was negatively affected by an unusual INR32 crore expected credit loss charge tied to debtors, which caused PAT growth to lag revenue growth. Management described the charge as non-recurring and said it distorted the quarterly earnings profile, but it still reflects a material deterioration in reported profitability for the period and highlights collection-related stress that could recur if debtor quality weakens further.
+- Muted monetization in RailWire/ISP despite subscriber growth: RailWire/ISP revenue remained broadly flat even as customer numbers increased, indicating that the business is struggling to convert volume growth into meaningful revenue growth. Management attributed the weak monetization to competition, suggesting the segment continues to face pricing or market-share pressure that is limiting operating leverage and restraining growth despite an expanding customer base.
+- Delay in railway 4G/5G and 700 MHz opportunity: There has been no visible progress on the broader railway 4G/5G rollout or the 700 MHz initiative, with management stating that it has not seen any RFPs, intents, or related discussions so far. This means a potentially important future revenue stream is not yet moving, creating uncertainty around timing and deferring any financial contribution from what could otherwise have been a large opportunity.
+- Slower-than-expected edge data centre scale-up and weaker demand: Edge data centre expansion is progressing more slowly than earlier expected, with management indicating that the company had once contemplated a faster rollout but now anticipates a more conservative buildout. Demand has been weaker than initially anticipated, and the shift by many government organizations toward their own on-premise infrastructure is dampening uptake. Although the existing two commissioned facilities are close to sold out and additional sites are planned, the slower pace of adoption suggests a softer near-term growth trajectory for this segment.
+
+===== FILE: cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Plan_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json (concall_summary) =====
+planned_actions:
+  - Management expects substantial growth in operating income in the coming quarters, with project execution cited as the key driver of future visibility.
+  - The company expects quarterly results to be skewed by temporary aberrations at times, but management believes the annual outcome will look better by year-end.
+  - Project execution is expected to accelerate in the second half of the year, in line with historical seasonality, supporting the previously stated target of executing around INR3,500 crore of revenue from the order book.
+  - Management remains hopeful of meeting the full-year revenue execution target originally set at the start of the financial year, with about INR1,282 crores already converted from the targeted INR3,500 crores and an order book now above INR12,000 crores.
+  - The Noida 10 MW data centre is expected to be commissioned by May 2027, with civil construction in its final phase and internal fittings still remaining.
+  - Data centre revenue is expected to be around INR300 crores this year and targeted to rise to about INR500 crores next year, with management noting that the contribution will come from multiple facilities rather than only the Noida project.
+  - Management cautioned that the new data centre assets, including Noida, will take time to build momentum after launch.
+  - KAVACH execution is progressing through drawing and design approvals, with financial progress expected to be modest near term and likely limited to about INR50 crores to INR100 crores this year, while the larger installation and commissioning cycle is expected in 2027-28.
+  - Management is targeting two additional edge data centre commissions in the current financial year, though rollout is expected to be slower than earlier plans because demand has been weaker than anticipated and some government customers are building their own on-premise solutions.
+  - The company expects demand for sovereign-controlled data centres to remain resilient, supported by cyber-breach risk, data-security concerns, and the need for geographically diverse disaster-recovery capacity.
+  - Management expects the INR300 crore data centre revenue target for this year to be achievable, while the mix and revenue contribution across facilities will remain dependent on customer demand and deployment requirements.
+  - The 10 MW data centre is scheduled to come online in May next year, but management cannot yet break out revenue by asset type because customer needs vary by location, rack count, and disaster-recovery requirements.
+  - RailTel plans to prioritize its own IT infrastructure for compute and storage when available, while using partners to bridge capacity gaps or long hardware lead times and meet immediate customer demand.
+  - Management guided that margins should remain around 8% to 10% at the low end even in outsourced or partner-assisted delivery models, and they do not expect profitability to fall below that range.

@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "INOXGREEN",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Renewables — wind OEM and O&M",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 5,
+  "nns": 10,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 5
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Backlog disclosed at ~4.4–4.5 GW, providing 24–36 months of execution visibility; includes a 1.5 GW MOU (with 500 MW already firmed) and a 200 MW LOA from NLC India",
+      "Q1 FY27 delivery: revenue INR 872 crore, adjusted EBITDA INR 237 crore, PAT INR 64 crore, cash profit INR 153 crore; EBITDA margin at 27% vs ~18% a year ago",
+      "Order mix pivot toward equipment supply at ~59% of third-party book (60–70% of total order book) expected to accelerate revenue recognition and cash conversion from Q2/Q3",
+      "Guidance reaffirmed: full-year revenue growth of ~75% and EBITDA margin of 20%–22% (business typically H2-heavy), reinforcing near-term growth trajectory",
+      "4X turbine program advancing: prototype installation targeted for August with commercial launch by end of FY26; localization already ~80%–90%, moving toward near-100% for ALMM readiness",
+      "NCLT approval for Wind World India acquisition (O&M) with completion expected in Q2 FY27, signaling portfolio expansion and future revenue contribution"
+    ],
+    "rss": [
+      "Core execution risk acknowledged in EPC/turnkey model (RoW, customer readiness, weather) leading to persistent disruptions — primary driver of strategic shift",
+      "Near-term revenue pressure linked to mix shift away from EPC; management noted flat YoY revenue and transitional operational disruption",
+      "Margin volatility from one-offs and previously unbilled work (infrastructure enhancement, life-extension activity) suppressing reported margins and creating quarterly lumpiness",
+      "Working-capital/receivables pressure acknowledged, with management expecting visible improvement from Q2/Q3 as equipment-supply share rises",
+      "Exposure to external shocks (e.g., Middle East crisis) identified as key downside risk despite reduced execution complexity",
+      "Mitigations articulated and in progress: higher share of equipment-supply orders (already 60–70% of book), separate billing for life-extension/overhauls going forward, increasing indigenization to de-risk supply under ALMM; no legal/regulatory or governance issues flagged on the call"
+    ],
+    "bos": [
+      "no broker score found for INOXGREEN"
+    ],
+    "brs": [
+      "no broker score found for INOXGREEN"
+    ],
+    "nps": [
+      "2026-07-28: NCLT approved a resolution plan for Wind World (India) proposed by a consortium of Inox Neo and Authum; Inox Green reported this development, suggesting potential strategic benefits to the Inox group’s wind ecosystem though not a direct IGESL contract/order",
+      "This approval is company-adjacent and credible but lacks quantified impact or direct linkage to IGESL revenues or operations, making it an incremental rather than thesis-changing positive",
+      "2026-07-17: IGESL said it will consider a fund-raise; the method/amount/purpose are undisclosed, so it is a thin, early-stage positive signal of growth optionality rather than a concrete catalyst",
+      "Duplicate coverage on the NCLT approval appears twice but represents a single underlying event and is counted once for materiality"
+    ],
+    "nns": [
+      "No articles in the window meet the negative-margin filter (margin ≤ −0.2), indicating an absence of company-specific adverse coverage",
+      "No mentions of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or default/bankruptcy in any item — no auto-cap triggers",
+      "The fund-raising coverage is exploratory and neutral-to-positive in tone, with no dilution or stress framing reported",
+      "Overall news flow contains no concrete negative events such as disputes, missed milestones, executive exits, or regulatory penalties"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 26,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INOXGREEN/concall/Q1FY27/score_6a7e087d4f55f13979b0d8e4.json",
+      "anchor_date": "2026-08-12T18:14:05.000Z",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e087d4f55f13979b0d8e4",
+        "run_name": "INOXGREEN_Q1FY27_6a7e087d4f55f13979b0d8e4"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for INOXGREEN"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INOXGREEN/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

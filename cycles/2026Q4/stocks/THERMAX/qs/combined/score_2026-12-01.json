@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "THERMAX",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 7,
+  "brs": 7,
+  "nps": 6,
+  "nns": 5,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for THERMAX in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for THERMAX in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Nuvama anchors a specific, near-term catalyst: H2FY27 revenue guidance of INR70bn-plus with 9–10% EBITDA margins, tied to conversion of deferred international (US) shipments and closure of legacy projects by FY27",
+      "Cross-broker reinforcement on the same drivers — both notes hinge the upside on backlog execution, margin normalisation and revival in large-order inflows (Mirae cites need for fresh large orders; Nuvama ties Buy to execution of legacy Infra and shipment timing)",
+      "Additional identifiable catalysts include TBWES backlog additions and planned capacity expansion (~INR1bn) and potential US data-centre order conversions",
+      "Order book visibility is highlighted (order book ~INR1,42,500 crore/INR14,250 crore cited) supporting the execution-led recovery thesis",
+      "Ratings context is mixed (Mirae Hold at TP INR3,100 vs CMP INR2,839; Nuvama Buy at TP INR3,150 after a sharp TP cut), tempering overall upside conviction despite specific triggers"
+    ],
+    "brs": [
+      "Worst broker-flagged risk is execution/timing slippage on deferred international shipments and closure of legacy projects by FY27, which Nuvama states could force further estimate cuts if missed",
+      "Green Solutions (FEPL) project losses and dependence on a strategic partner transaction by FY27-end create downside until resolved; Mirae also notes an impairment in a hybrid renewable project (Rs. 15 crore) highlighting project-specific risk",
+      "Order inflow risk: tepid private capex and absence of large orders could weaken growth, making near-term performance sensitive to fresh wins (Mirae)",
+      "Commodity/input-cost volatility and supply-side constraints (steel, gas, vendor/manpower availability) are cited as margin/capacity utilisation risks",
+      "Valuation risk is explicitly flagged: premium multiples (e.g., 58x/45x FY27/28 per Mirae; FY28E PE ~39.7 in peer table) leave limited room for negative surprises; sentiment is not fully aligned (Hold vs Buy), indicating real but manageable risks rather than trivial ones"
+    ],
+    "nps": [
+      "Exploratory majority (>51%) stake sale in renewable subsidiary First Energy reported with an estimated ₹3,000 crore EV and ~800 MW portfolio; seen as value-unlocking/operational de-bottlenecking (margin filter cleared at +0.4 to +0.85 across two Oct 9 items)",
+      "Share price rose ~7% on the stake-sale reports the same day, indicating a market-validated positive reaction to a company-specific potential transaction",
+      "Kotak Institutional Equities double-upgraded the stock to Buy from Sell, citing margin improvement as legacy orders roll off and growth in higher-margin segments including US data-center cooling (strongly positive news item; margin ~+0.85)",
+      "Secondary, minor positive: Thermax named as an acceptable manufacturer in a contract award specification (did not clear +0.2 margin filter; supportive but not thesis-moving)"
+    ],
+    "nns": [
+      "Q2FY27 underperformance: revenue growth ~11% YoY but order inflows declined 8% YoY in Q2 (4% in H1); FY27 order-inflow guidance cut from >10% to high single digits; EBITDA margin flat at ~7% amid cost inflation and shipment delays (negative-margin items on Nov 12)",
+      "Operational headwinds identified as chronic execution issues (notably in PSU projects), exposure to fixed-price contracts during commodity inflation, and delayed international shipments (Nov 12 negative article, margin ≈ −0.9)",
+      "Green Solutions segment stress: project impairment and a specific ₹15 crore impairment on a hybrid renewable project; segment continued losses (Nov 6 negative article, margin ≈ −0.7)",
+      "Market/estimates impact: stock fell about 15% on results, nearing a 52-week low; analysts cut FY27–FY29 earnings by 10–20% and reduced forward valuation multiples; re-rating seen as unlikely without clear execution/margin improvements (Nov 6–12 coverage, margins ≤ −0.7)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 22,
+      "news": 0
+    },
+    "max_age_days": 22,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for THERMAX in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/THERMAX/broker/Q2FY27/score_3662025ca8ebddcbc2555c4b_n2.json",
+      "anchor_date": "2026-11-09",
+      "age_days": 22,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "3662025ca8ebddcbc2555c4b",
+          "5bff59506341ebd7362ecc4f"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/THERMAX/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

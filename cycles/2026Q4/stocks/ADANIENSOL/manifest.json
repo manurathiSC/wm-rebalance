@@ -1,0 +1,138 @@
+{
+ "ticker": "ADANIENSOL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 27,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/ADANIENSOL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/ADANIENSOL/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/ADANIENSOL/combined/score_2026-09-07.json",
+   "bytes": 8374,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ADANIENSOL/combined/score_2026-12-01.json",
+   "bytes": 5973,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ADANIENSOL/concall/Q2FY27/score_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 2376,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/Clusters_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 6094,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/Exec_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 5415,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/Main_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 451031,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/Neg_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 1211,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/OverallSummary_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.txt",
+   "bytes": 1263,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/Plan_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 5849,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/Pos_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 4968,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q2FY27/TTMetaData_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json",
+   "bytes": 297,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/Clusters_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 7769,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/Exec_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 3744,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/Main_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 332201,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/Neg_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 4360,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/OverallSummary_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.txt",
+   "bytes": 1243,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/Plan_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 6446,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/Pos_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 4811,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/ADANIENSOL/Q1FY27/TTMetaData_ADANIENSOL_Q1FY27_6a69761501da9335ffc636a8.json",
+   "bytes": 297,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ADANIENSOL/Q1FY27/Main_ADANIENSOL_Q1FY27_50c20deb9d0d43eccf597a6a.json",
+   "bytes": 94937,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ADANIENSOL/Q1FY27/Metadata_ADANIENSOL_Q1FY27_50c20deb9d0d43eccf597a6a.json",
+   "bytes": 405,
+   "status": "downloaded"
+  }
+ ]
+}

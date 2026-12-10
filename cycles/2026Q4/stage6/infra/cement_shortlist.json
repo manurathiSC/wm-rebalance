@@ -1,0 +1,68 @@
+{
+ "portfolio": "infra",
+ "group": "cement",
+ "weakest": {
+  "cement": "ULTRACEMCO"
+ },
+ "labels": [
+  {
+   "ticker": "ULTRACEMCO",
+   "kpi_id": "capacity_utilisation",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "UltraTech 71% vs 66% a year ago; only SHREECEM has a year-ago value (49% vs 46%); other peers single-quarter, JKCEMENT plant-only and JSWCEMENT region-only bases; 4 peers not_disclosed (pack workbook 1, 2026-10 to 2026-11 decks)"
+  },
+  {
+   "ticker": "ULTRACEMCO",
+   "kpi_id": "ebitda_per_tonne",
+   "mark": "A",
+   "label": "mixed",
+   "evidence": "UltraTech 974 vs 914 a year ago (+Rs 60); AMBUJACEM -27.4% (d), BIRLACORPN -30%, JKLAKSHMI -29.4% (d), SHREECEM -15.3% are down; INDIACEM printed 177 YoY, sign unstated. A rests on a miss against the company's own Q1 guide, which peers cannot test"
+  },
+  {
+   "ticker": "ULTRACEMCO",
+   "kpi_id": "realisation_cost_per_tonne",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "UltraTech price flat QoQ (-0.8%), fuel +12% QoQ, +14% YoY; peer rows are different items (realisation or power and fuel) for one period with no prior period; NUVOCO not_disclosed"
+  },
+  {
+   "ticker": "ULTRACEMCO",
+   "kpi_id": "net_debt",
+   "mark": "A",
+   "label": "sector-wide",
+   "evidence": "UltraTech +41.6% since Mar-26 (d); INDIACEM +25.2%, JKCEMENT +35.6%, JKLAKSHMI +60.1%, NUVOCO about +11% or more (all d, lower-bound for NUVOCO); AMBUJACEM debt free and SHREECEM net cash have no comparator; bases mixed; BIRLACORPN +1.3% vs Jun-26"
+  }
+ ],
+ "cycle_call": {
+  "cement": {
+   "phase": "volume strengthening, margins weakening (group earnings weak; UltraTech EBITDA/t above year-ago)",
+   "numbers": "peer median EBITDA margin 13.8% vs 16.6% a year ago, Sep 2026 (-2.8 pp d); peer median revenue growth +9.7%, median PAT growth -37.5% (pack workbook 5, 2026-12-10); EBITDA/t YoY down 15-30% at 4 of 5 peers with a print, UltraTech +Rs 60. Macro not available"
+  }
+ },
+ "shortlist": [
+  {
+   "ticker": "NUVOCO",
+   "subsector": "cement",
+   "status": "eligible",
+   "banner": "",
+   "vs_weakest": "ULTRACEMCO",
+   "reason": "Funnel default, rank 1 (score 60.5); fundamentals rank 6 with margin about flat YoY (-0.3 pp vs group median -2.8 pp); EBITDA/t, utilisation, realisation not_disclosed"
+  },
+  {
+   "ticker": "JKCEMENT",
+   "subsector": "cement",
+   "status": "eligible",
+   "banner": "",
+   "vs_weakest": "ULTRACEMCO",
+   "reason": "Swapped in for GRASIM; fundamentals rank 2: volume +19% vs UltraTech +12.9%, EBITDA/t Rs 852 standalone; bases differ (grey+white, standalone)"
+  }
+ ],
+ "dropped": [
+  {
+   "ticker": "GRASIM",
+   "reason": "Holding company, kept out of rankings (design 7a); its cement rows repeat UltraTech's figures (974 Rs/t, +12.9%, 5,176 Rs/t, 4.6 mtpa), so not an independent peer"
+  }
+ ],
+ "d_items": []
+}

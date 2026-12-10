@@ -1,0 +1,38 @@
+{
+  "part": "broker",
+  "ticker": "SUZLON",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-30",
+  "bos": 8,
+  "brs": 8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "All three brokers rate Buy with sizable implied upside: ICICI TP 55 vs CMP 37 (+49%), Motilal Oswal TP 65 vs CMP 38 (+73%), Centrum TP 68 vs CMP 37 (+84%)",
+      "Specific near-term catalysts repeatedly cited: 6 GW order book providing ~18 months visibility, H2 commissioning ramp and operating leverage, and erected turbines ~1.25 GW awaiting commissioning to convert to revenue/cash",
+      "DevCo model highlighted across reports with ~900 MW of orders, alongside higher‑capacity turbine launches, rising EPC share, and export traction as incremental growth drivers",
+      "Management margin guide called out by ICICI (15–16% FY27) with thesis tied to margin normalization on delivery/commissioning catch‑up",
+      "Policy and market tailwinds corroborated by Motilal Oswal (ALMM/local content, MNRE 7.5–8.0 GW FY27 additions, stronger evening merchant prices) supporting medium‑term demand",
+      "Cross‑broker convergence on the same thesis: backlog conversion and 2H delivery ramp as the anchor for EBITDA growth and multiple support, despite trimmed estimates and TP resets"
+    ],
+    "brs": [
+      "Worst risk flagged is execution/commissioning timing: delays in converting the 6 GW order book into deliveries and revenue would compromise the expected earnings recovery (explicit across ICICI, Centrum, Motilal)",
+      "Brokers emphasize 2H seasonality with 60–65% EBITDA skew, heightening sensitivity to H2 delivery slippage (Motilal Oswal)",
+      "Margin headwinds noted: commodity/FX cost pressures and a mix shift toward lower‑margin EPC could keep EBITDA in mid‑teens if not reversed (ICICI, Centrum)",
+      "Working‑capital intensity (receivables/inventory tied to commissioning) flagged as a constraint that could pressure cash flow and debt/valuation metrics if normalization lags (ICICI, Centrum)",
+      "External enablers cited as dependencies rather than structural threats: policy/transmission readiness and evening merchant prices sustaining project economics (Motilal Oswal)",
+      "No governance, fraud, or enforcement actions mentioned; sentiment aligned across three Buys and Centrum points to a net cash position of ₹20.48 bn providing flexibility"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 3,
+    "doc_ids": [
+      "c4fed4b2850f567be97c42ee",
+      "cb62535b74bc374f803a5156",
+      "7f04194f639152df0f5b4bb7"
+    ]
+  }
+}

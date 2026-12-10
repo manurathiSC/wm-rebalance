@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "ADANIGREEN",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Renewable energy / power utility",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Operational capacity crossed 20 GW, reaching 20.8 GW; energy sales up 32% YoY to 25.7 BUs, revenue from power supply up 36% to INR 8,299 crores, and EBITDA up 41% to INR 7,957 crores with a 93% margin",
+      "Delivered commissioning of 3 GWh BESS in the quarter, taking installed storage to 6.6 GWh (>50% of India’s operational BESS), with confidence to exceed 10 GWh this year",
+      "Q2 power-supply revenue grew 45% YoY to INR 4,019 crores and EBITDA from power supply rose 51% to INR 3,835 crores (92% margin), evidencing operating momentum",
+      "FY27 commissioning target of 4.5–5 GW reiterated with readiness to accelerate once corridors are available; BOS and infrastructure already in place to enable rapid module installation",
+      "Balance-sheet/contracting de-risking: 25-year PPAs replacing merchant exposure, 72–73% fixed-rate loans, and rating improvements expected to lower borrowing costs by 20–25 bps on upgraded assets"
+    ],
+    "rss": [
+      "Curtailment has already reduced realized earnings: H1 FY27 EBITDA reported at INR 8,276 crores would have been close to INR 9,000 crores absent curtailment",
+      "Transmission/evacuation delays at Khavda: Phase 3 lines pushed to next quarter from year-end; second 7 GW line also slipping with ROW issues, timing outside the company’s control",
+      "Exposure to unscheduled power remains uncompensated; payment applies only to scheduled volumes, directly impacting revenue realization during curtailments",
+      "Mitigations are in progress but not fully proven: accelerated BESS (3 GWh commissioned in quarter; 6.6 GWh total, targeting >10 GWh this year) positioned as ‘virtual transmission’ to absorb curtailed output",
+      "Contractual and operational buffers exist (take-or-pay PPAs with deemed generation when grid backs down for scheduled power; BOS readiness), but full normalization depends on external corridor readiness"
+    ],
+    "bos": [
+      "no broker score for ADANIGREEN in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for ADANIGREEN in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Signed Power Sale Agreements for 10.26 GWh of BESS capacity at a tariff of Rs 4.94/kWh with Powerpulse Trading Solutions, covering six SPVs totaling 11.35 GWh — a concrete monetization step for AGEL’s storage build-out (2026-11-30/12-01; clears +0.2 margin filter)",
+      "MSCI India Standard Index inclusion in the November 2026 rebalance with estimated ~$348 million of passive inflows, a capital-markets milestone increasing liquidity and visibility (2026-11-12)",
+      "Operational milestones reinforce execution: BESS capacity operationalized to 6.63 GWh at Khavda, making AGEL India’s largest BESS operator (>50% of national operational capacity), alongside 481.9 MW RE projects commissioned (2026-10-01 and 2026-10-21)",
+      "Brokerage support: Jefferies maintained a bullish rating with ~35–43% upside cited, aligning with growth and BESS expansion narratives (2026-10-12 and 2026-11-20)"
+    ],
+    "nns": [
+      "Severe project-specific regulatory action: Maharashtra Forest Department ordered an immediate halt to the 1,500 MW Tarali Pumped Storage Project for lack of prior NBWL approval and issued a show-cause notice threatening legal/punitive action if non-compliance continued (2026-11-17; margin ≤ −0.2)",
+      "Maharashtra Pollution Control Board issued a stop-work order for excavation/development at the same Tarali PSP site over missing permissions/environmental clearance, indicating formal regulatory non-compliance and likely delays (2026-11-21/11-22; margin ≤ −0.2)",
+      "Additional scrutiny and reputational overhang: allegations around drastic project cost revision (Rs 5,675 crore to Rs 56.75 crore) tied to wildlife deposit obligations prompted ministerial intervention; AGEL disputes the allegation but the inquiry heightens risk (2026-11-18/11-21; margin ≤ −0.2)",
+      "Local community complaints over blasting-related water resource impacts remain unresolved, reinforcing potential operational delays and cost escalation at Tarali (2026-11-21; margin ≤ −0.2)",
+      "These items represent a single, severe, bounded issue (the Tarali PSP), not a company-wide failure; no CBI/SEBI/ED action, fraud, or default reported in this window, so no auto-cap applies"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 36,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 36,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIGREEN/concall/Q2FY27/score_6ae01d1661c4c8ff4b3d6d01.json",
+      "anchor_date": "2026-10-26T16:18:09.000Z",
+      "age_days": 36,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae01d1661c4c8ff4b3d6d01",
+        "run_name": "ADANIGREEN_Q2FY27_6ae01d1661c4c8ff4b3d6d01"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for ADANIGREEN in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIGREEN/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

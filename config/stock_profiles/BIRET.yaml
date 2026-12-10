@@ -1,5 +1,7 @@
 ticker: BIRET
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/BIRET/ppt/Q2FY27/PPT_BIRET_Q2FY27_a7e65833362596ff6954c8be.json", kind: deck, period: "Q2 FY27 / H1 FY27 (figures at 30-Sep-26 unless stated)", doc_date: 2026-11-02}
@@ -43,7 +45,7 @@ kpis:
   - {id: ltv, name_in_document: "LTV excluding shareholder instruments", unit: "%", disclosed: yes, where: "deck p.4 (dry powder at 32.5 per cent LTV), p.23", kind: own, latest: {value: 26.7, period: "30-Sep-26", base: "GAV basis; 50 per cent of North Commercial GAV", source: "deck p.23"}}
   - {id: avg_cost_of_debt, name_in_document: "AVERAGE INTEREST RATE", unit: "%", disclosed: yes, where: "deck p.23, p.34", kind: own, latest: {value: 7.3, period: "30-Sep-26", base: "portfolio", source: "deck p.23"}}
   - {id: dividend_share, name_in_document: "DIVIDEND AS % OF DPU", unit: "%", disclosed: yes, where: "deck p.4, p.8, p.9", kind: own, latest: {value: 30, period: "Q2 FY27", base: "REIT", source: "deck p.9"}}
-  - {id: top10_tenant_share, name_in_document: "TOP 10 TENANTS", unit: "% gross contracted rentals", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 29, period: "30-Sep-26", base: "gross contracted rentals (see flags on the row sum)", source: "deck p.14"}}
+  - {id: top10_tenant_share, name_in_document: "TOP 10 TENANTS", unit: "% gross contracted rentals", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 29, period: "30-Sep-26", base: "gross contracted rentals", source: "deck p.14"}}
 guidance:
   - {item: "Dividend component", status: given, value: "deck title p.9: initiatives slated to further improve dividends in the near term; Rs 4,800 mn reserves held for further upside (p.4)", source: "deck p.4, p.9"}
   - {item: "Interest rate impact", status: given, value: "repo rate +25 bps impact expected after Q2 FY27 (not quantified in deck)", source: "deck p.23 (fn 2)"}
@@ -52,7 +54,24 @@ guidance:
   - {item: "Distribution policy and DPU guidance", status: not_in_this_document, value: null, source: "deck (whole); concall not in pack"}
   - {item: "Capex and development spend", status: not_in_this_document, value: null, source: "deck (whole); K1 2.7 MSF potential shown with no capex"}
   - {item: "Leasing and occupancy outlook", status: not_in_this_document, value: null, source: "deck (whole); 6M FY27/28 commitments shown (p.28) but no target"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, distribution_yield_dpu]
+  cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
+  not_used:
+    - "pe_ltm (depreciation and fair-value items distort REIT earnings)"
+    - "dividend_yield from screener (counts only the dividend part of the distribution, so it understates the payout)"
+  reason: "Office REIT: value rests on NAV per unit and what unitholders are paid."
+  follows: "office_reits note section 4: nav and distribution yield from deck DPU; cross-checks cap rate on NOI, net debt to GAV, P/B"
+  needs_input:
+    - "cap_rate_on_noi: NOI and EV not computed by code (no net debt for this trust in valuation_metrics.csv)"
+    - "nav: NAV per unit is in valuation_inputs (deck p.8) but its basis is not stated and not computed by code"
+    - "distribution_yield_dpu: annual DPU from the deck (code only has the screener dividend_yield proxy); DPU not in valuation_inputs (only Q2 and H1 distributable and DPU quoted in deck p.21)"
+    - "net_debt_to_gav: LTV is in valuation_inputs (deck p.23 fn 1) in two bases (excl. and incl. shareholder instruments); manager or card to pick one"
+    - "net_debt_cr, ev_cr, ev_ebitda_ttm: status not_found in valuation_metrics.csv (REIT not in data bank), so no cap rate on NOI from code"
+    - "units outstanding: not stated in deck, only implied"
+    - "Q2 FY27 concall not in the pack, so NAV basis not confirmed"
 valuation_inputs:
   - {fact: "NAV Rs 392 per unit at 30-Sep-26 (basis not stated in deck)", source: "deck p.8"}
   - {fact: "GAV Rs 604 bn (portfolio assets, 30-Sep-26); North Commercial Portfolio at 50 per cent not shown in this total", base: "portfolio assets", source: "deck p.8, p.12"}
@@ -76,12 +95,4 @@ break_signals:
   - {signal: "Concentration: Ecoworld 29 per cent and Downtown Powai 17 per cent of at-share GAV; top 10 tenants 29 per cent of rentals; BFSI 24 per cent of rentals by sector", source: "deck p.13, p.14"}
   - {signal: "Q2 FY27 OLR growth of 52 per cent YoY is mostly perimeter (Rs 2,207 mn of Rs 2,473 mn from Ecoworld and GBKC SPV); organic NOI +7.8 per cent", source: "deck p.18"}
 web_facts: []
-flags:
-  - {type: total_mismatch_text, detail: "H1 FY27 revenue from operations row (deck p.19) says 'Rs 1,396 million YoY (45.5%) increase'. That is the CAM/direct expense change (4,464 - 3,068). The revenue change is Rs 6,554 mn, 49.8 per cent (d): 19,702 - 13,148."}
-  - {type: row_sum_mismatch, detail: "Top 10 tenants (deck p.14): contracted rental shares sum to 31 per cent (6+5+3+3+3+3+2+2+2+2) against 'Total 29%'; leased area shares sum to 30 per cent (7+6+2+2+2+4+2+2+1+2) against 'Total 29%'."}
-  - {type: leasing_early_commitments, detail: "Deck p.4 headline gives '1.6 MSF + 0.6 MSF early leasing', and footnote (1) gives 0.3 MSF plus 0.4 MSF = 0.7 MSF. Deck p.5 footnote (2) says the 1.6 MSF gross leasing includes 0.6 MSF commitments against future expiries. Not reconciled: the early-leasing figure is 0.6 MSF on p.4 and 0.7 MSF by footnote on p.4."}
-  - {type: dpu_composition_vs_cash_flow, detail: "DPU composition (deck p.8): interest on shareholder loan Rs 2.24, repayment of shareholder loan Rs 1.54, dividends Rs 1.72, other income Rs 0.20, total Rs 5.70. Q2 lines (deck p.21) at about 830 mn units (d): interest Rs 1,654 mn = Rs 1.99; repayment Rs 1,859 mn = Rs 2.24; dividends Rs 1,444 mn = Rs 1.74; cash utilisation Rs 170 mn = Rs 0.20. The interest and repayment labels appear swapped and the 1.54 does not map to any line."}
-  - {type: nav_vs_book, detail: "NAV Rs 392 per unit (deck p.8) x about 830 mn units (d, deck p.21) = Rs 325,000 mn. Total equity on the balance sheet is Rs 218,367 mn (Rs 183,997 mn excl. NCI) (deck p.22). The NAV basis is not stated in the deck; the units figure is derived, not disclosed."}
-  - {type: per_unit_pat, detail: "Existing PAT Rs 1,400 mn shown as Rs 1.8 per unit (deck p.9). At about 830 mn units (d, from deck p.21) that is Rs 1.69 per unit. Post-scheme Rs 1,800 mn / Rs 2.2 is consistent with about 830 mn (d Rs 2.17)."}
-  - {type: ltv_two_bases, detail: "Dry powder is quoted at 32.5 per cent LTV (deck p.4) and portfolio LTV is 26.7 per cent excluding shareholder instruments, 28.7 per cent consolidated (deck p.23, fn 1). Bases differ; the pack does not give the 32.5 per cent calculation."}
-  - {type: contact_mismatch, detail: "Research coverage (deck p.36): Morgan Stanley analyst shown as 'Monica Dasoju' with email Monica.Sharma@morganstanley.com."}
+flags: []

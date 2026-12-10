@@ -1,5 +1,7 @@
 ticker: TDPOWERSYS
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/TDPOWERSYS/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter ended 30 Sep 2026)", doc_date: 2026-11-12}
@@ -20,7 +22,7 @@ segments:
   - {name: "Siemens Energy 2-pole generator build-to-print project (4th plant)", what_it_does: "manufacture and supply of large 2-pole generators (125-325 MW range per analyst question) under Siemens Energy orders; new plant, groundbreaking (Bhoomi Puja) 19 Nov 2026, location not stated in pack; ready target CY Q1 2028 (outer limit), ramp FY28-29, 70-80% utilisation by FY30 (management)", share: "not_in_this_document (orders booked, not quantified)", base: "n/a", source: "transcript p.5, p.8-9; deck p.5 (2012 Siemens licence up to 250 MVA)"}
   - {name: "Own-design 100 MW 2-pole generators", what_it_does: "investment in own design and capacity for 2-pole generators of about 100 MW; management sees big growth here", share: "not_in_this_document", base: "n/a", source: "transcript p.9"}
 company_leads_with:
-  - {fact: "Q2 FY27 total income Rs 8,414 mn (Rs 841 cr), +85% YoY; EBITDA Rs 1,737 mn, margin 20.6%, +102% YoY; PAT Rs 1,237 mn, +106% (see flags on PAT definition)", period: "Q2 FY27", base: "consolidated", source: "deck p.28, p.30"}
+  - {fact: "Q2 FY27 total income Rs 8,414 mn (Rs 841 cr), +85% YoY; EBITDA Rs 1,737 mn, margin 20.6%, +102% YoY; PAT Rs 1,237 mn, +106%", period: "Q2 FY27", base: "consolidated", source: "deck p.28, p.30"}
   - {fact: "H1 FY27 total income Rs 14,815 mn, +79% YoY; EBITDA margin 19.9%; H1 consolidated order inflow Rs 15,585 mn, +70% YoY, 90% from exports", period: "H1 FY27", base: consolidated, source: "deck p.26, p.28, p.30"}
   - {fact: "FY27 final revenue guidance upgraded to Rs 2,900-3,000 cr (Rs 29,000-30,000 mn); H1 total income is 51% of the low end (d 14,815 / 29,000)", period: "FY27", base: "not stated in document", source: "deck p.38; transcript p.4"}
   - {fact: "Order inflow Q2 FY27 Rs 8,244 mn, +57% YoY (deck p.26 text reads 8,224); order book Rs 23,187 mn at 30 Sep 2026, of which exports 74.2%", period: "Q2 FY27 / 30 Sep 2026", base: "not stated in document", source: "deck p.26, p.28, p.29"}
@@ -58,7 +60,15 @@ guidance:
   - {item: "Siemens plant timing", status: given, value: "CY Q1 2028 target; June 2028 outer limit; 70-80% utilisation by FY30", source: "transcript p.9"}
   - {item: "Pricing", status: none_stated_by_company, value: "stable; raw-material price variation clauses pass through costs; no price-hike figure", source: "transcript p.6, p.7, p.13, p.15"}
   - {item: "Multi-year long-term guidance", status: none_stated_by_company, value: "management declined yearly or medium-term guidance beyond stated numbers", source: "transcript p.13"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Maker of rotating electrical machines sold on an order book, so P/E on the 5-year average EPS read with order cover; EV/EBITDA and the LTM vs average EPS gap show how far earnings sit above the cycle."
+  follows: "infra/heavy_electrical note section 4"
+  needs_input: ["order_book_cover: order book in valuation_inputs (deck p.29), metric not computed by code", "pe_on_5y_avg_eps: confirm FY22-FY26 EPS in the DB freeze are adjusted for the 1:2 split (note section 6)", "revenue split by segment not in the pack (order book split only)", "share count after the preferential issue not in the pack"]
 valuation_inputs:
   - {fact: "H1 FY27 PAT Rs 2,100.40 mn (P&L); FY26 PAT Rs 2,387.76 mn; FY26 total income Rs 18,694.59 mn", base: consolidated, source: "deck p.30, p.34"}
   - {fact: "Cash and bank Rs 4,185.21 mn (d) at 30 Sep 2026; includes customer advances and preferential share issue money (amount not given in pack)", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.31; transcript p.3"}
@@ -77,10 +87,4 @@ break_signals:
   - {signal: "Capacity: management says existing lines (below 50-60 MW) are being pushed harder but new capacity will be needed around 2029 if customer forecasts hold; average unit size 92 MW", source: "transcript p.9, p.14"}
   - {signal: "Pricing stable; margin protection depends on raw-material price-variation clauses with almost all OEM customers", source: "transcript p.6-7, p.13"}
 web_facts: []
-flags:
-  - {type: pat_definition_mismatch, detail: "deck p.28 shows PAT Q2 Rs 1,236 mn and H1 Rs 2,096 mn; deck p.30 P&L PAT is Rs 1,237.47 mn and Rs 2,100.40 mn. The p.28 numbers equal total comprehensive income on p.30 (Rs 1,236.44 mn and Rs 2,095.97 mn). Deck p.33 PAT chart (FY25 1,734, FY26 2,360) also uses comprehensive income; deck p.34 FY26 P&L PAT is Rs 2,387.76 mn. transcript p.3 also uses the comprehensive-income figure."}
-  - {type: order_inflow_mismatch, detail: "Q2 order inflow Rs 8,224 mn (deck p.26 text) vs Rs 8,244 mn (deck p.28; transcript p.3 says 8.24 bn). Also transcript p.3 calls the 57% growth 'QoQ', but deck p.26 gives it as YoY (Q2 FY26 Rs 5,241 mn); the implied QoQ growth is about 12% (d: Q1 = 15,585 - 8,244 = 7,341; 8,244 / 7,341 = +12%)."}
-  - {type: export_share_mismatch, detail: "H1 FY27 export share of order inflow: 90% (deck p.26; exports Rs 14,057 mn of Rs 15,585 mn = 90.2% (d)) vs 92% (transcript p.3, 'INR14.06bn' is consistent with 90%)."}
-  - {type: consolidated_h1_revenue_mismatch, detail: "H1 FY27 consolidated total income Rs 14,815.21 mn, +79% (deck p.30) vs INR 14.86 bn, +78%, prior year INR 8.33 bn (transcript p.3). Deck prior year H1 FY26 Rs 8,294.88 mn."}
-  - {type: ebitda_basis_difference, detail: "transcript p.3 gives H1 EBITDA margin 20.02%, including other income and excluding exceptional and treasury income, on a standalone basis, vs H1 consolidated 19.94% in deck p.30 (excluding other income). Bases differ; not reconciled in pack."}
-  - {type: country_count_mismatch, detail: "deck p.14 says the company extends product reach to over 98 countries; deck p.24 shows 114 countries in the installed base. Possibly different definitions; not resolved."}
+flags: []

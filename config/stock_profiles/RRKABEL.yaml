@@ -1,0 +1,70 @@
+ticker: RRKABEL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/RRKABEL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated; cover letter dated 28-Oct-2026, pack header says 2026-11)", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/RRKABEL/concall/Q2FY27/OverallSummary_RRKABEL_Q2FY27_6aecc67abf0d3c9c42450662.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/RRKABEL/concall/Q2FY27/Pos_RRKABEL_Q2FY27_6aecc67abf0d3c9c42450662.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/RRKABEL/concall/Q2FY27/Neg_RRKABEL_Q2FY27_6aecc67abf0d3c9c42450662.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/RRKABEL/concall/Q2FY27/Plan_RRKABEL_Q2FY27_6aecc67abf0d3c9c42450662.json", kind: concall_summary, period: "Q2 FY27 / FY27-FY28 outlook", doc_date: 2026-11-04}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Wires and cables (about 92% of Q2 FY27 revenue) fit commodity_converter: copper and aluminium converted into cables and wires with a spread. FMEG (fans, lights, appliances; about 8%) is a consumer electrical business and is not in the label."
+template_fit_source: "deck p.6 and p.7 (segment revenue); deck p.9 (total revenue Q2 32,840 mn)"
+segments:
+  - {name: "Wires and cables (W&C)", what_it_does: "Wires and cables; wires grew double digits and cables single digits in H1 volume; exports rising and now about a third of revenue (see KPIs)", share: "91.7% of Q2 FY27 revenue (d: 30,103 / 32,840); 91.3% of H1 FY27 (d: 58,903 / 64,522)", base: "consolidated revenue", source: "deck p.6; deck p.9"}
+  - {name: "W&C segment profit margin (within wires and cables)", what_it_does: "Segment profit before tax and interest; 9.4% in Q2 FY27, 9.6% in H1 FY27", share: "not_in_document", base: "n/a", source: "deck p.6 (computed check: 2,824 / 30,103 = 9.4%)"}
+  - {name: "Wires (within wires and cables)", what_it_does: "Volume growth in double digits in H1 (management)", share: "not_in_document", base: "n/a", source: "concall: Pos_RRKABEL_Q2FY27 (healthy demand bullet)"}
+  - {name: "Cables (within wires and cables)", what_it_does: "Volume growth in single digits in H1; new cable capacity adding export and domestic opportunities", share: "not_in_document", base: "n/a", source: "concall: Pos_RRKABEL_Q2FY27 (healthy demand and export bullets)"}
+  - {name: "FMEG (fans, lights, appliances)", what_it_does: "Fans are the core category; appliances and new products drove growth; Roorkee relocation adds FMEG capacity", share: "8.3% of Q2 FY27 revenue (d: 2,737 / 32,840); 8.7% of H1 FY27 (d: 5,619 / 64,522)", base: "consolidated revenue", source: "deck p.7; deck p.9; concall: Pos_RRKABEL_Q2FY27 (FMEG bullet); concall: Pos_RRKABEL_Q2FY27 (capacity bullet)"}
+  - {name: "UM Cables optical fibre and related cables undertaking (agreed, not yet controlled)", what_it_does: "Agreed to acquire for about INR 77 cr, subject to post-closing adjustments and completion conditions; control not yet secured; no meaningful FY27 revenue expected", share: "0% in FY27 (not expected to contribute)", base: "n/a", source: "concall: Plan_RRKABEL_Q2FY27 (UM Cables bullets); concall: Neg_RRKABEL_Q2FY27 (UM Cables bullet)"}
+  - {name: "Joint venture (not named in the pack)", what_it_does: "Equity-method joint venture; H1 FY27 share of profit INR 47 mn; investment INR 341 mn at Sep-26", share: "not_in_document", base: "n/a", source: "deck p.9; deck p.10"}
+  - {name: "Rajasthan land, new expansion (not yet a business)", what_it_does: "INR 200 cr land acquisition approved by the board as first step of a new wire and cable capacity plan; detailed capex plan in one to two quarters", share: "0% (land, no revenue)", base: "n/a", source: "concall: Pos_RRKABEL_Q2FY27 (capacity bullet); concall: Plan_RRKABEL_Q2FY27 (land bullet)"}
+company_leads_with:
+  - {fact: "Record H1 FY27 revenue INR 6,452 cr, +53% YoY (+INR 2,230 cr (d)); driver W&C +INR 2,086 cr (+55%, d: 58,903 - 38,047 mn) and FMEG +INR 144 cr (+35%, d: 5,619 - 4,177 mn)", period: "H1 FY27", base: "consolidated", source: "deck p.5; deck p.9; deck p.6; deck p.7"}
+  - {fact: "FY27 volume guidance: wire and cable volume growth 14-15%; Plan summary says it was narrowed to about 15% from 16-18%", period: "FY27", base: "wire and cable volume", source: "concall: Pos_RRKABEL_Q2FY27 (guidance bullet); concall: Plan_RRKABEL_Q2FY27 (volume bullets)"}
+  - {fact: "H1 FY27 operating EBITDA INR 5,714 mn (INR 571 cr), +79% YoY (+INR 252 cr (d)); margin 8.9%, +130 bp; PAT INR 3,858 mn, +87% YoY (+INR 180 cr (d))", period: "H1 FY27", base: "consolidated", source: "deck p.5; deck p.9; concall: Pos_RRKABEL_Q2FY27 (margin bullet)"}
+  - {fact: "Gross margin Q2 FY27 17.9%, down about 100 bp YoY (18.9%) on adverse mix and high raw-material base prices; finance cost Q2 INR 326 mn vs INR 162 mn (2.0x)", period: "Q2 FY27", base: "consolidated", source: "deck p.9; concall: Neg_RRKABEL_Q2FY27 (gross margin and finance cost bullets)"}
+  - {fact: "FY27 capex plan INR 550-600 cr on track; board approved INR 200 cr for Rajasthan land (about 36% of the FY27 capex plan, d: 200 / 550)", period: "FY27", base: "company capex (perimeter not stated)", source: "concall: Pos_RRKABEL_Q2FY27 (capacity bullet); concall: Plan_RRKABEL_Q2FY27 (capex bullets)"}
+  - {fact: "UM Cables: agreed to acquire for about INR 77 cr; no meaningful FY27 revenue because control is not secured and the revenue ramp has not begun", period: "FY27", base: "UM Cables", source: "concall: Plan_RRKABEL_Q2FY27 (UM Cables bullet); concall: Neg_RRKABEL_Q2FY27 (UM Cables bullet)"}
+  - {fact: "FMEG Q2 FY27 segment loss INR 124 mn (-4.5%) after a breakeven Q1; full-year FY27 breakeven target kept", period: "Q2 FY27 / H1 FY27", base: "FMEG segment", source: "deck p.7; concall: Neg_RRKABEL_Q2FY27 (FMEG bullet); concall: Plan_RRKABEL_Q2FY27 (FMEG breakeven bullet)"}
+kpis:
+  - {id: revenue_h1, name_in_document: "Revenue from operations", unit: "INR mn", disclosed: yes, where: "deck p.5; deck p.9", kind: own, latest: {value: 64522, period: "H1 FY27", base: "consolidated", source: "deck p.9"}}
+  - {id: revenue_q2, name_in_document: "Revenue from operations", unit: "INR mn", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 32840, period: "Q2 FY27", base: "consolidated", source: "deck p.9"}}
+  - {id: ebitda_margin, name_in_document: "Operating EBITDA margin", unit: "%", disclosed: yes, where: "deck p.5; deck p.9", kind: own, latest: {value: 8.9, period: "H1 FY27", base: "consolidated", source: "deck p.9"}}
+  - {id: pat_h1, name_in_document: "PAT", unit: "INR mn", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 3858, period: "H1 FY27", base: "consolidated", source: "deck p.9"}}
+  - {id: gross_margin, name_in_document: "GP%", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 17.9, period: "Q2 FY27", base: "consolidated", source: "deck p.9"}}
+  - {id: wc_segment_margin, name_in_document: "Segment profit margin (W&C)", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 9.6, period: "H1 FY27", base: "W&C segment", source: "deck p.6"}}
+  - {id: fmeg_segment_margin, name_in_document: "Segment margin (FMEG)", unit: "%", disclosed: yes, where: "deck p.7", kind: own, latest: {value: -2.2, period: "H1 FY27", base: "FMEG segment", source: "deck p.7"}}
+  - {id: export_share, name_in_document: "Export share of revenue (chart)", unit: "%", disclosed: yes, where: "deck p.8 chart; concall says 'around 35%' (OverallSummary; Pos)", kind: own, latest: {value: 32, period: "Q2 FY27", base: "consolidated", source: "deck p.8 chart (label order in pack text is loose)"}}
+  - {id: working_capital_days, name_in_document: "Working capital days", unit: "days", disclosed: yes, where: "deck p.8; concall: Pos (46 days; 49 Mar; 50 Jun)", kind: own, latest: {value: 46, period: "Sep-26", base: "consolidated", source: "deck p.8; concall: Pos_RRKABEL_Q2FY27 (working capital bullet)"}}
+guidance:
+  - {item: "W&C volume growth FY27", status: given, value: "14-15% (Pos, Plan); Plan summary: narrowed to about 15% from 16-18%", perimeter: "wire and cable volumes (FMEG excluded)", source: "concall: Pos_RRKABEL_Q2FY27 (guidance bullet); concall: Plan_RRKABEL_Q2FY27 (volume bullets)"}
+  - {item: "H2 FY27 volume growth", status: given, value: "mid-teens, against a tougher prior-year base", perimeter: "wire and cable volumes", source: "concall: Plan_RRKABEL_Q2FY27 (H2 bullet)"}
+  - {item: "W&C EBIT margin", status: given, value: "about 9.5% FY27; about 10.5% by FY28", perimeter: "wire and cable business (deck calls it segment profit before tax and interest)", source: "concall: Pos_RRKABEL_Q2FY27 (guidance bullet); concall: Plan_RRKABEL_Q2FY27 (margin bullet)"}
+  - {item: "FMEG profitability", status: given, value: "full-year EBIT breakeven targeted in FY27", perimeter: "FMEG segment", source: "deck p.7; concall: Plan_RRKABEL_Q2FY27 (FMEG bullets)"}
+  - {item: "FY27 capex", status: given, value: "INR 550-600 cr, on track", perimeter: "perimeter not stated (concall calls it core capex)", source: "concall: OverallSummary_RRKABEL_Q2FY27; concall: Plan_RRKABEL_Q2FY27 (capex bullet)"}
+  - {item: "Rajasthan land", status: given, value: "INR 200 cr board-approved; spend this year and in H1 FY28; detailed capex plan in one to two quarters", perimeter: "new wire and cable expansion", source: "concall: Plan_RRKABEL_Q2FY27 (land bullets); concall: Pos_RRKABEL_Q2FY27 (capacity bullet)"}
+  - {item: "FY28 capex", status: given, value: "about INR 300 cr (variance possible)", perimeter: "perimeter not stated", source: "concall: Plan_RRKABEL_Q2FY27 (next year capex bullet)"}
+  - {item: "Working capital", status: given, value: "45-50 days", perimeter: "consolidated", source: "concall: Pos_RRKABEL_Q2FY27 (working capital bullet)"}
+  - {item: "Export share", status: given, value: "30-35% for the rest of FY27", perimeter: "consolidated revenue", source: "concall: Plan_RRKABEL_Q2FY27 (export share bullet)"}
+  - {item: "FY28 volume outlook", status: none_stated_by_company, value: null, perimeter: "wire and cable volumes", source: "concall: Plan_RRKABEL_Q2FY27 (FY28 bullet): management declined a specific FY28 volume outlook"}
+  - {item: "UM Cables FY27 revenue", status: given, value: "no significant revenue contribution in FY27; fuller plan next quarter", perimeter: "UM Cables undertaking", source: "concall: Plan_RRKABEL_Q2FY27 (UM Cables bullets); concall: Neg_RRKABEL_Q2FY27 (UM Cables bullet)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Borrowings INR 4,734 mn (d: non-current 2,431 + current 2,303); cash and equivalents INR 189 mn; bank balances INR 72 mn; current investments INR 200 mn; non-current investments INR 3,422 mn", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.10 (d)"}
+  - {fact: "Total equity INR 30,381 mn (Mar-26: INR 25,744 mn)", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.10"}
+  - {fact: "Share count not stated in pack; implied about 113.1 mn (d: Q2 PAT 1,806 mn / Q2 EPS 15.97); equity share capital INR 566 mn; face value not stated", period: "Q2 FY27", base: "consolidated", source: "deck p.9; deck p.10"}
+  - {fact: "H1 FY27 operating EBITDA INR 5,714 mn; PAT INR 3,858 mn; Q2 EPS INR 15.97; H1 EPS INR 34.11", period: "H1 FY27", base: "consolidated", source: "deck p.9"}
+  - {fact: "UM Cables consideration about INR 77 cr, subject to post-closing adjustments", base: "UM Cables undertaking", source: "concall: Plan_RRKABEL_Q2FY27 (UM Cables bullet)"}
+  - {fact: "Capex: FY27 INR 550-600 cr; Rajasthan land INR 200 cr; FY28 about INR 300 cr", base: "company capex (perimeter not stated)", source: "concall: Plan_RRKABEL_Q2FY27 (capex bullets)"}
+  - {fact: "Market price and market cap are not in the pack", source: "gap (no price source in pack)"}
+break_signals:
+  - {signal: "Gross margin Q2 17.9% vs 18.9% a year earlier; concall ties it to adverse mix and high raw-material base prices", source: "deck p.9; concall: Neg_RRKABEL_Q2FY27 (gross margin bullet)"}
+  - {signal: "Finance cost Q2 INR 326 mn vs INR 162 mn; LC-backed trade financing utilisation about INR 1,290 cr", source: "deck p.9; concall: Neg_RRKABEL_Q2FY27 (finance cost bullet)"}
+  - {signal: "Working capital build: inventory INR 17,706 mn (Mar-26) to 22,237 mn (Sep-26), +26% (d); trade payables 13,490 to 17,954 mn, +33% (d); H1 working-capital outflow INR 3,630 mn", source: "deck p.10; deck p.11"}
+  - {signal: "FY27 volume growth guidance cut from 16-18% to about 15% (Plan summary)", source: "concall: Plan_RRKABEL_Q2FY27 (volume bullet)"}
+  - {signal: "FMEG Q2 loss INR 124 mn after breakeven Q1; cumulative losses about INR 17 cr per concall", source: "deck p.7; concall: Neg_RRKABEL_Q2FY27 (FMEG bullet)"}
+  - {signal: "UM Cables revenue delayed beyond FY27 because control is not secured", source: "concall: Neg_RRKABEL_Q2FY27 (UM Cables bullet)"}
+web_facts: []
+flags: []

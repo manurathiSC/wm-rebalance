@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "INDUSTOWER",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Telecom towers / infrastructure (communications services)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 6,
+  "nns": 10,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Added ~3,100 macro towers and ~4,200 colocations in Q1, taking macro towers to ~267,600 and total towers (incl. lean) to ~446,300; incremental tenancy ratio around 1.37x",
+      "Management stated a very strong order book with visibility for the next 3–4 quarters and expects quarterly deliveries to track the pipeline",
+      "Africa entry materially advanced: regulatory approvals and operating licenses secured in Nigeria, Uganda and Zambia; anchor-customer orders received; rollouts to begin and scale, with metrics expected to appear from Q2",
+      "Core rental revenue up 5.2% YoY to INR 53.7b; gross revenue up 4.6% YoY to INR 84.3b; robust free cash flow of INR 14.4b; ROCE 25.4% and ROE 18.9%",
+      "Favorable sector backdrop with rapid 5G scaling: 563k 5G BTS (+32k in Q1), 5G traffic up 87% YoY and now 43% of total data, and total data consumption up 31% YoY supporting continued densification and loading"
+    ],
+    "rss": [
+      "Energy reimbursement margin deteriorated to -4.6% in Q1 (from -3.6% in Q4 and -4.0% a year ago) due to monsoon-driven diesel usage and higher diesel prices",
+      "Management acknowledged ongoing diesel dependence as a cost exposure, while expecting seasonal H2 improvement; mitigation via renewables and batteries is underway but not yet fully reflected in margins",
+      "Diesel consumption down 13% YoY and solarized sites increased by ~3,700 in the quarter (to ~46,000) with installed RE capacity at 259 MW — concrete but still-developing mitigation",
+      "Rental revenue growth is being diluted by renewal discounts and revenue equalization from older bulk renewals (FY21–FY22), masking underlying growth",
+      "A short-lived supply disruption (geopolitical/LPG) impacted tower manufacturing earlier but was recovered, highlighting some supply-chain sensitivity; no legal/regulatory or governance issues were disclosed"
+    ],
+    "bos": [
+      "no broker score found for INDUSTOWER"
+    ],
+    "brs": [
+      "no broker score found for INDUSTOWER"
+    ],
+    "nps": [
+      "Brokerage coverage: Nomura reiterated a Buy with a ₹505 target (~30% upside), citing 6.1x FY28F EV/EBITDA vs 7.5x target multiple (margin +0.95) — company-specific but opinion-driven rather than a consummated catalyst",
+      "Ownership angle: Nomura expects Bharti Airtel (51.26% holder) to increase its stake by ~4.8% post blackout, a potential supportive signal though not yet executed (margin +0.9)",
+      "Risk reframe: Coverage argues Jio tenancy renewal fears are overdone, with quantified worst-case EBITDA impact of ~7.8–9.2% and ₹45–50 on TP — easing perceived headwinds (margin +0.7 to +0.8)",
+      "Client recovery optionality: Progress on Vodafone Idea’s debt raise flagged as a key positive catalyst for Indus, indicating upside tied to this external event (margin +0.3)",
+      "CSR partnership with Northern Railways (500 IoT-enabled vending machines) highlights execution/brand but is non-core to tower economics (margin +0.5)",
+      "Net: positives are largely analyst outlooks/expectations rather than new orders, capacity additions, or closed deals, so the signal is mid-band rather than a step-change"
+    ],
+    "nns": [
+      "No items met the negative-margin filter (margin ≤ −0.2) — no direct NNS candidates in the window",
+      "No news of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, defaults, or bankruptcies",
+      "Jio tenancy renewal discussion was framed as manageable/overstated risk with limited quantified downside, not a realized negative event",
+      "Quarterly results were reported neutrally (revenue ₹84.31b, profit ₹17.46b) without miss/guide-down language",
+      "CFO appointment coverage was administrative/neutral with no negative tone"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 35,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 35,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDUSTOWER/concall/Q1FY27/score_6a715f144e7abff3c6ea48f3.json",
+      "anchor_date": "2026-08-03T20:38:41.000Z",
+      "age_days": 35,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a715f144e7abff3c6ea48f3",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for INDUSTOWER"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDUSTOWER/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

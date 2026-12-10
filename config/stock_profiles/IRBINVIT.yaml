@@ -1,0 +1,43 @@
+ticker: IRBINVIT
+status: draft_haiku_web
+built_on: 2026-12-10
+sources_used:                       # no deck, broker report or concall for Q2 FY27 in the pack; all sources are web (see web_facts)
+  - {path: "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/irb-invit-declares-q2-distribution-of-rs-1.625-per-unit/99623", kind: web, period: "Q2 FY27", doc_date: unknown}
+  - {path: "https://nsearchives.nseindia.com/corporate/IRBINVIT_29092026085335_IRBINVITFund-Allotment-QIP-Final.pdf", kind: web, period: "Sep 2026 (QIP allotment)", doc_date: 2026-09-29}
+  - {path: "https://nsearchives.nseindia.com/corporate/IRBINVIT_23072026134740_OutcomeofBM_sd.pdf", kind: web, period: "FY27 (board outcome, 23-Jul-2026; snippet only, not opened)", doc_date: 2026-07-23}
+  - {path: "https://www.multibagg.ai/market-pulse/articles/irb-q2fy27-profit-debt-ppt-cmw5l73uc00602bnxvgvqnt0u", kind: web, period: "Q2 FY27 (parent IRB Infrastructure Developers)", doc_date: unknown}
+  - {path: "https://dealroom.co/news/157458-irb-invit-fund-raises-240m-for-highway-asset-acquisitions/", kind: web, period: "Sep 2026", doc_date: unknown}
+  - {path: "https://nsearchives.nseindia.com/corporate/IRBINVIT_25092026145510_DislcosureonallotmentofUnitsforpref.pdf", kind: web, period: "Sep 2026 (preferential allotment)", doc_date: 2026-09-25}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "Portfolio is operational NHAI highway assets held through SPVs (toll and annuity-type cash flows). The toll/annuity split is not stated in what I could read."
+template_fit_source: "web only: constructionworld, dealroom (asset descriptions)"
+segments:
+  - {name: "Operational highway assets (SPVs held by the trust)", what_it_does: "Operating NHAI highway concessions held through SPVs", share: not_in_document, base: "n/a", source: "web: dealroom.co Sep 2026 (asset descriptions)"}
+  - {name: "Solapur Yedeshi NH211 and Chittorgarh Gulabpura NH79 (acquisition from IRB Infrastructure Trust)", what_it_does: "Two operational highway assets acquired from IRB Infrastructure Trust (private InvIT); aggregate EV Rs 4,605 cr for the two acquisitions reported", share: not_in_document, base: "n/a", source: "web: dealroom.co Sep 2026 (asset names); EV from secondary web search summary (not verified)"}
+company_leads_with:                       # all web-sourced; ranked by size of change; no document in pack
+  - {fact: "Acquired two operational highway assets from IRB Infrastructure Trust at aggregate enterprise value Rs 4,605 cr (Q2 FY27 per secondary web summary)", period: "Q2 FY27", base: "trust level", source: "web: secondary web search summary (no single source URL confirmed; EV not verified against an NSE filing)"}
+  - {fact: "Sep 2026 fundraise total Rs 2,351 cr: QIP Rs 2,000 cr (317,460,316 units at Rs 63) plus preferential Rs 351 cr (54,000,000 units at Rs 65 to IRB Infrastructure Developers); proceeds for the two asset acquisitions", period: "Sep 2026", base: "trust level", source: "web: https://nsearchives.nseindia.com/corporate/IRBINVIT_29092026085335_IRBINVITFund-Allotment-QIP-Final.pdf (2026-09-29); (d) 317,460,316 x 63 = Rs 2,000 cr; (d) 54,000,000 x 65 = Rs 351 cr"}
+  - {fact: "Q2 FY27 distribution Rs 1.625 per unit (Rs 2.69 bn), split Rs 1.475 interest + Rs 0.15 return of capital; record date 3 Nov 2026, payment by 11 Nov 2026; Q2 FY26 was Rs 1.92 bn", period: "Q2 FY27", base: "trust level", source: "web: https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/irb-invit-declares-q2-distribution-of-rs-1.625-per-unit/99623 (date not shown)"}
+  - {fact: "Q2 FY27 gross income Rs 5.14 bn vs Rs 2.78 bn a year earlier (secondary summary)", period: "Q2 FY27", base: "trust level", source: "web: https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/irb-invit-declares-q2-distribution-of-rs-1.625-per-unit/99623 (secondary search summary, not verified)"}
+kpis:                                     # none read from a document; where = where the coordinator should look
+  - {id: distribution_per_unit, name_in_document: "Distribution per unit (interest / capital split)", unit: "Rs per unit", disclosed: not_in_document, where: "NSE outcome-of-board filing for each quarter; investor presentation", kind: own}
+  - {id: revenue_ebitda, name_in_document: "Revenue, EBITDA", unit: "Rs cr", disclosed: not_in_document, where: "NSE quarterly results filing (Financial Results - REITs or InvITs)", kind: own}
+  - {id: net_debt_ltv, name_in_document: "Net debt, LTV / gearing at trust level", unit: "Rs cr, %", disclosed: not_in_document, where: "NSE results filing; investor presentation; Q2 FY27 concall (not found)", kind: own}
+  - {id: nav_per_unit, name_in_document: "NAV per unit", unit: "Rs per unit", disclosed: not_in_document, where: "NSE half-yearly valuation report", kind: own}
+  - {id: units_outstanding, name_in_document: "Units outstanding", unit: "units", disclosed: not_in_document, where: "NSE allotment disclosures; results filing", kind: own}
+  - {id: acquisition_ev_funding, name_in_document: "Acquisition EV and funding mix (QIP, preferential, debt)", unit: "Rs cr", disclosed: not_in_document, where: "NSE material-issue and Reg 23 disclosures; Q2 FY27 investor presentation", kind: own}
+guidance:                                 # status: given | not_in_this_document | none_stated_by_company; name the perimeter (rule 17)
+  - {item: "Distribution per unit FY27", status: not_in_this_document, value: null, source: "no document read; perimeter not stated in any web source found"}
+valuation: TO_BE_SET                      # set separately by the manager or a stronger model; do not fill
+valuation_inputs: []                      # no document-sourced facts in this pack; see gaps
+break_signals:                            # web-sourced; no document read
+  - {signal: "Units outstanding up from about 1,281.6 mn to 1,653.1 mn after Sep 2026 QIP and preferential allotment (d) 1,653,060,316 - 317,460,316 - 54,000,000 = 1,281,600,000", source: "web: https://nsearchives.nseindia.com/corporate/IRBINVIT_29092026085335_IRBINVITFund-Allotment-QIP-Final.pdf; https://www.jmfinancialservices.in/market-news-and-insights/1734309 (post-allotment count, secondary)"}
+  - {signal: "Parent-level (IRB Infrastructure Developers) net debt Rs 10,500 cr at Q2 FY27, down from Rs 12,500 cr; not an InvIT figure", source: "web: https://www.multibagg.ai/market-pulse/articles/irb-q2fy27-profit-debt-ppt-cmw5l73uc00602bnxvgvqnt0u (undated)"}
+web_facts:
+  - {fact: "Q2 FY27 distribution Rs 1.625 per unit (Rs 1.475 interest + Rs 0.15 return of capital), Rs 2.69 bn; cumulative since listing Rs 54.99 bn", source: web, url: "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/irb-invit-declares-q2-distribution-of-rs-1.625-per-unit/99623", date: 2026-11-03}
+  - {fact: "NSE board outcome of 23 Jul 2026 declared Rs 1.625 per unit for FY27 split Rs 1.00 interest + Rs 0.625 return of capital, record date 28 Jul 2026 (snippet only; conflicts with the Nov split)", source: web, url: "https://nsearchives.nseindia.com/corporate/IRBINVIT_23072026134740_OutcomeofBM_sd.pdf", date: 2026-07-23}
+  - {fact: "Sep 2026 QIP at Rs 63 per unit (317,460,316 units) and preferential allotment of 54,000,000 units at Rs 65 to IRB Infrastructure Developers, allotted 25 Sep 2026 (filing 29 Sep 2026)", source: web, url: "https://nsearchives.nseindia.com/corporate/IRBINVIT_29092026085335_IRBINVITFund-Allotment-QIP-Final.pdf", date: 2026-09-29}
+  - {fact: "Parent IRB Infrastructure Developers: Q2 FY27 PAT Rs 260.7 cr (up 85% from Rs 140.8 cr), net debt Rs 10,500 cr, net debt to equity 0.50x; parent perimeter, not the InvIT", source: web, url: "https://www.multibagg.ai/market-pulse/articles/irb-q2fy27-profit-debt-ppt-cmw5l73uc00602bnxvgvqnt0u", date: unknown}
+  - {fact: "IRB InvIT acquired two operational highway assets from IRB Infrastructure Trust at aggregate EV Rs 4,605 cr (secondary web search summary; no single URL confirmed; not verified)", source: web, url: "https://dealroom.co/news/157458-irb-invit-fund-raises-240m-for-highway-asset-acquisitions/", date: unknown}
+flags: []

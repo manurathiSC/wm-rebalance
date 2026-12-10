@@ -1,0 +1,16 @@
+{
+  "ticker": "QPOWER",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/QPOWER/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f0eb0f9e-d4b5-4738-8872-8a9b175d7aef.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23375449/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01e01c70-94ed-4e4e-ad75-dd4f791889fe.pdf",
+    "rec": "https://concalls.screener.in/concalls/85679297-223a-4673-b77b-7d84fee87b9e/recording.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

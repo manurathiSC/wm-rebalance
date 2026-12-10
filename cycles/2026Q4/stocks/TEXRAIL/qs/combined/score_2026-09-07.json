@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "TEXRAIL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / rail rolling stock & infrastructure",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at INR 9,923 crore as of June 30, 2026, with order backlog of more than 6,000 wagons, providing multi-year visibility",
+      "Orders worth INR 5,200 crore won during the period, with management indicating major execution from next financial year — a concrete, material business win",
+      "South Africa export order around INR 4,100 crore with a 15-year maintenance component (30%–35% of value), with 50%–60% of this order expected to be recognized next financial year",
+      "Electrical Infrastructure (Bright Power) segment revenue up 76.8% YoY to INR 175 crore; EBIT margin at 10.8%, evidencing profitable growth",
+      "Rail Infra & Green turned around to positive EBIT margin of 1.4% from a loss a year ago, reinforcing core improvement",
+      "Freight Cars order mix sharply shifted to private/export customers (96.4% in Q1 FY27 vs 79% in FY26), supporting margin quality and diversification",
+      "Leasing platform strengthened by TrinityRail joining the Texmaco Touax JV; targeting scale-up from ~35 to ~100 rakes with an estimated INR 1,800 crore investment over 3–5 years",
+      "Management guides near-term revenue growth of 15%–20% and reiterates a Vision 2030 roadmap targeting ~2x topline by 2030 with a steady mid-teen bottom line"
+    ],
+    "rss": [
+      "Execution was negatively impacted by supply-chain disruptions in bogies and critical components, linked to high oil and gas prices, reducing standalone revenue to INR 753 crore",
+      "Mitigation articulated and underway: alternative arrangements in place; management stated output is already improving with further improvement expected in coming quarters",
+      "Wheelset supply not an immediate issue; enough stock to support export and private orders, indicating the disruption is manageable",
+      "Demand risk appears limited: order book remains strong at INR 9,923 crore with >6,000 wagons backlog; management emphasized no lack of orders",
+      "Financial risk eased: finance costs declined 18.2% YoY and 17% QoQ on stronger cash management and debt discipline",
+      "No legal, regulatory, governance, or covenant-related issues were acknowledged on the call"
+    ],
+    "bos": [
+      "no broker score found for TEXRAIL"
+    ],
+    "brs": [
+      "no broker score found for TEXRAIL"
+    ],
+    "nps": [
+      "Sep 1, 2026: Texmaco Rail & Engineering 'secured a new order valued at $135 million' — a single, company-specific, consummated win of substantial size for a rail manufacturer",
+      "Sep 7, 2026: Additional rake orders totaling ₹1.31 billion; immediate share-price reaction (+3% to +4.4%, high volume) supports the materiality of the order intake",
+      "Aug 28, 2026: MoU/partnership with Germany’s BVV (Bochumer Verein Verkehrstechnik) to explore wheels, wheelsets, axles; stock rose ~3.8%, indicating credible expansion optionality in core rail components",
+      "Aug 19, 2026: Capital actions in defence arm — ₹68.8 million investment by parent and 30% stake acquired by VAGUS DEF TECH & AEROSPACE FUND-1 — signaling strategic growth in adjacencies",
+      "Duplicate articles (e.g., the $135m order and the defence-subsidiary transaction) were treated as one underlying event each per the hard rule"
+    ],
+    "nns": [
+      "Jul 14, 2026: CFO Kishor Kumar Rajgaria resigned — a company-specific governance/management negative disclosed in the window",
+      "No enforcement actions (CBI/IT/SEBI/ED), fraud/accounting allegations, or default/bankruptcy reported in the period — no auto-caps triggered",
+      "Apart from the CFO exit, the news flow is dominated by order wins and strategic MoUs, indicating the negative is isolated and non-recurring in nature"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 28,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 28,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TEXRAIL/concall/Q1FY27/score_6a7a99984f55f139790de468.json",
+      "anchor_date": "2026-08-10T14:35:53.000Z",
+      "age_days": 28,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7a99984f55f139790de468",
+        "run_name": "TEXRAIL_Q1FY27_6a7a99984f55f139790de468"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for TEXRAIL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TEXRAIL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

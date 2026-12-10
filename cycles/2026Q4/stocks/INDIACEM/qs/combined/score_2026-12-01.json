@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "INDIACEM",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Cement / building materials",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Volumes up 13.8% YoY versus ~10% industry growth; capacity utilization improved to 71% from 66%, indicating market share gains and better asset sweat",
+      "Clear pricing momentum: trade prices rose 7–10% MoM in late September; exit-September trade prices ~3% above Q1 average; spot realizations ~5% above Q2 average with Q3 run-rate described as materially better",
+      "Commissioned 4.6 MT cement capacity in September (3.6 MT Petnikota greenfield + 1 MT debottlenecking), lifting domestic capacity to 204.7 MT and tracking toward 240 MT",
+      "South region fully sold out with 15–20% volume growth on a large base, supporting forward utilization and mix",
+      "Operating leverage visible: fixed cost/ton down 6% YoY despite new capacity; net profit up 21%",
+      "Distribution strength scaling: UBS network expanded to ~6,500 stores with >25% of trade routed through it, deepening reach",
+      "Energy-cost resilience build-out executed: 116 MW renewable + 10 MW WHRS added; 47% of power from non-fossil sources, aiding long-term cost competitiveness",
+      "Balance sheet trajectory supportive: management expects net debt/EBITDA to fall below 1x by March alongside ~INR 10,000 crore full-year capex to fund growth"
+    ],
+    "rss": [
+      "Input-cost inflation is material: pet coke at ~$180/ton; fuel cost/ton rose ~13% QoQ with bag-level fuel cost moving from ~INR 45 to ~INR 51.5; energy cost guided near INR 2.2/kcal in 3Q–4Q",
+      "Coal availability tight (priority to power plants) and industrial diesel at all-time highs, lifting mining, transport and raw material costs; management does not expect H2 to be free of cost inflation",
+      "Weather disruptions in the East (prolonged monsoons/flooding) cut utilization to ~60% and pressured prices; weak monsoons could dampen rural incomes/housing with a lag",
+      "Operational frictions in ramp-up: periodic stock-outs despite capacity/distribution expansion, indicating near-term execution constraints on fully capturing demand",
+      "A confirmed cost burden booked: Tamil Nadu levy related to India Cements accounted with no reversal expected, cementing a one-time cost without relief",
+      "Mitigation exists but is partial/unproven near term: pet coke mix reduced to ~25% and some inventory cushioning, yet management acknowledges exposure to elevated fuel-related costs will persist into H2"
+    ],
+    "bos": [
+      "no broker score for INDIACEM in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for INDIACEM in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q2 FY27 beat: EBITDA up 78% YoY to ~Rs 140 crore with a 32% beat, OPM +5.4 pp to 13%, PAT up 2.6x to Rs 38.8 crore; triggered a 22% two-day stock rally to ~Rs 359 (articles dated 2026-10-21/22)",
+      "Capacity expansion underway: adding 3.1 mtpa to reach 17.6 mtpa by FY28E; analysts project ~49% EBITDA CAGR over FY26–28 and rising EBITDA/t to ~Rs 568 (FY27) and ~Rs 717 (FY28) (2026-10-22)",
+      "Supreme Court legal win vs Zuari Cement: arbitration award of Rs 264 million plus interest upheld; India Cements to initiate recovery proceedings (2026-11-19/20)",
+      "Energy-cost optimization moves: acquisition of 3.62% in Zenataris Renewable to secure 11 MW and investment of ~INR 209m; plan to acquire 26% in Amplus TN One Energy to bolster captive power and compliance (2026-10-18/21)"
+    ],
+    "nns": [
+      "Near-term operational headwinds flagged (margin filter ≤ −0.2): elevated fuel and freight costs, relatively muted price hikes, and intensifying competition from industry-wide capacity additions likely to pressure margins (2026-10-22)",
+      "Risks cited include external factors (crude oil movements, rural demand variability, and tariff policies), indicating largely sector-wide pressures rather than a company-specific incident",
+      "No reports in the window of enforcement action, fraud, defaults, or operational disruptions specific to India Cements; other mixed-tone items are technical/sectoral rather than event-driven negatives"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 35,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 35,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDIACEM/concall/Q2FY27/score_6ae16e9261c4c8ff4ba32a8d.json",
+      "anchor_date": "2026-10-27T16:44:47.000Z",
+      "age_days": 35,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae16e9261c4c8ff4ba32a8d",
+        "run_name": "INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for INDIACEM in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDIACEM/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

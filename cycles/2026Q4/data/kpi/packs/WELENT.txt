@@ -1,0 +1,1018 @@
+# KPI EXTRACTION FORM: WELENT
+ticker: WELENT
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/WELENT.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/WELENT/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-30 (30 page markers)
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/OverallSummary_WELENT_Q2FY27_6af75279513529a3b579cfe4.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Pos_WELENT_Q2FY27_6af75279513529a3b579cfe4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Neg_WELENT_Q2FY27_6af75279513529a3b579cfe4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | order_book | Order Book as on 30-Sep-26 | Rs cr | own | deck p.5, p.6 | 30-Sep-26 | consolidated | SHARED (infra/epc): Order book and book-to-bill
+K02 | consolidated_revenue | Consolidated revenue | Rs cr | own | concall Pos, Overall | Q2 FY27 | consolidated
+K03 | ebitda_margin | EBITDA margin | % | own | deck p.16 (FY22-FY26); concall Overall, Pos (Q2 and H1) | FY26 | consolidated (deck chart) | SHARED (infra/epc): EBITDA margin vs guidance
+K04 | roce | ROCE (incl. monetisation gains) | % | own | deck p.15, p.16, p.17, p.21 | 5-yr average to FY26 | company, incl. monetisation gains
+K05 | net_worth_cash_debt | Net worth; cash and cash equivalents; net debt | Rs cr | own | concall Pos, Overall; deck p.5, p.17 | not stated in concall summary (cash); deck Mar-26 cash 1,728 | consolidated
+K06 | cash_conversion_cycle | Cash Conversion Cycle (days) | days | own | deck p.17 | FY26 | company (chart value read in order)
+K07 | michigan_order_book | Welspun Michigan order book | Rs cr | own | concall Pos, Plan | Q2 FY27 call (date not stated) | WMEL
+K08 | cash_returned | Cash returned to shareholders (buyback and dividend) | Rs cr | own | deck p.18 | FY21 to FY26 | company
+K09 | smartops_secured | SmartOps cumulative secured value | Rs cr | own | deck p.29 | not stated | SmartOps
+K10 | credit_rating | Credit rating | rating | own | deck p.6; concall Pos | FY26 / Nov-26 | company
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow | Order inflow | as printed | PPT, concall | Q2 FY27 | infra/epc: YoY; vs the FY inflow guide
+S03 | revenue_growth | Revenue growth vs guidance | as printed | quarterly_pnl, PPT | Q2 FY27 | infra/epc: execution vs the FY guide
+S05 | nwc_pct_revenue | Working capital | as printed | PPT, balance sheet | Q2 FY27 | infra/epc: NWC % of revenue; government receivables; arbitration claims
+S06 | net_debt | Net debt | as printed | PPT (half-year balance sheet); DB net debt at FY-end (same date) | Q2 FY27 | infra/epc: standalone net debt trend
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_consolidated_revenue_growth_fy27 | Consolidated revenue growth FY27 | given | concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json; concall: Pos_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | as stated by the company
+G02 | guidance_ebitda_margin_fy27 | EBITDA margin FY27 | given | concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | as stated by the company
+G03 | guidance_order_inflows_fy27 | Order inflows FY27 | given | concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json; concall: OverallSummary_WELENT_Q2FY27_6af75279513529a3b579cfe4.txt | as stated by the company
+G04 | guidance_pune_shirur_revenue | Pune-Shirur revenue | given | concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | as stated by the company
+G05 | guidance_medium_term_growth_and_margin_ambition | Medium-term growth and margin ambition | given | deck p.21 | as stated by the company
+G06 | guidance_welspun_michigan_inflows_and_bids | Welspun Michigan inflows and bids | given | concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json; concall: Pos_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | as stated by the company
+G07 | guidance_project_milestones | Project milestones | given | concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | as stated by the company
+G08 | guidance_awel_first_gas_and_capex_saving | AWEL first gas and capex saving | given | deck p.13; concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: WELENT
+ticker: WELENT
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/WELENT/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/OverallSummary_WELENT_Q2FY27_6af75279513529a3b579cfe4.txt | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Pos_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Neg_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json | concall_summary | Q2FY27 | 2026-11-13
+
+===== FILE: cycles/2026Q4/stocks/WELENT/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+ 
+WEL/SEC/2026 
+ 
+ 
+ 
+ 
+ 
+  
+      
+       November 23, 2026 
+ 
+To, 
+BSE Limited  
+Scrip Code: 532553  
+National Stock Exchange of India Limited  
+NSE Symbol: WELENT  
+ 
+Dear Madam / Sir, 
+ 
+ 
+Sub: Investor Presentation of the Company pursuant to Regulation 30 of the SEBI (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015 on Welspun World - Investor Day 
+ 
+In compliance with SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and 
+with reference to our letter dated November 16, 2026, attached is the investor presentation of the 
+Company, which will be made during investor meeting.  
+ 
+The Welspun World Investor Day is scheduled from 10:00 a.m. to 5:00 p.m., with registration and 
+breakfast available until 10:30 a.m., following which the presentations and subsequent sessions will 
+commence as per the event agenda. 
+ 
+The said presentation is also hosted on the Company’s website at: www.welspunenterprises.com  
+ 
+The same is for your information and record, please. 
+ 
+Thanking you. 
+ 
+Yours faithfully, 
+For Welspun Enterprises Limited 
+ 
+ 
+ 
+Nidhi Tanna 
+Company Secretary  
+ACS-30465 
+ 
+Encl.: As above 
+NIDHI MANAS 
+TANNA
+Digitally signed 
+by NIDHI 
+MANAS TANNA
+
+--- page 2 ---
+ONE LEGACY.
+INFINITE POSSIBILITIES
+INVESTOR DAY 2026
+
+--- page 3 ---
+'
+• Entered water 
+infrastructure with ‘UPJJM’
+• Awarded the multistoried 
+‘Dharavi WWTP’ - 418 MLD
+• Partnered with global water 
+technology leader- ‘Xylem’
+• Discovery of reserve in the 
+‘MB’ Block 
+• Augmented urban tunnelling 
+and pipeline rehabilitation 
+capabilities through ‘Michigan 
+Engineers’
+• Significant water project 
+awards - Bhandup  WTP-
+2,000 MLD and Dharavi 
+Ghatkopar Tunnel
+• Partnered with global water 
+technology ‘Veolia’ 
+• Divested 6 road assets at an 
+EV of  ₹9,000 Cr to Actis
+PRE 2020
+2020-22
+2023-24
+1
+2
+3
+• Divested the non-core 
+businesses
+• Scaled up the Roads and 
+Highways portfolio
+• Set execution benchmarks 
+with India’s first HAM 
+project - Delhi- Meerut 
+Expressway.
+• Initial Investment in Oil & 
+Gas:  ‘MB’ & ‘ B9’ block  in 
+Mumbai High region
+• Distinctive project awards -
+Panjrapur WTP - 910 MLD 
+• Bagged Marquee BOT: 
+Pune-Shirur Road - ~36 Km 
+elevated out ~53 KM 
+• Aunta-Simaria Road Project: Firm 
+agreement to divest to ‘Alpha 
+Alternatives’ at EV of ~‘₹ 1,000 Cr 
+• Expanded Offshore Portfolio with 
+Mumbai ‘C-37’
+2025-26
+4
+2
+Evolution: Roads to a diversified infrastructure company 
+AA- (BWR) 
+FY22 ;  
+₹470 Cr.
+AA- (CRISIL) 
+FY24 ; 
+₹982 Cr.
+AA (CRISIL)  
+AA  (ICRA) 
+FY26 ;
+₹1,728 Cr.
+AA- (BWR) 
+FY20 ; 
+₹542 Cr.
+•
+•
+•
+•
+'
+•
+•
+•
+•
+•
+•
+•
+•
+• Divested the non-core 
+businesses
+• Scaled up the Roads and 
+Highways portfolio
+• Set execution benchmarks 
+with India’s first HAM 
+project - Delhi- Meerut 
+Expressway.
+• Initial Investment in Oil & 
+Gas:  ‘MB’ & ‘ B9’ block  in 
+Mumbai High region
+'
+• Entered water 
+infrastructure with ‘UPJJM’
+• Awarded the multistoried 
+‘Dharavi WWTP’ - 418 MLD
+• Partnered with global water 
+technology leader- ‘Xylem’
+• Discovery of reserve in the 
+‘MB’ Block 
+• Augmented urban tunnelling 
+and pipeline rehabilitation 
+capabilities through ‘Michigan 
+Engineers’
+• Significant water project 
+awards - Bhandup  WTP-
+2,000 MLD and Dharavi 
+Ghatkopar Tunnel
+• Partnered with global water 
+technology ‘Veolia’ 
+• Divested 6 road assets at an 
+EV of  ₹9,000 Cr to Actis
+1
+2
+3
+
+--- page 4 ---
+Infrastructure Company With A Distinctive Edge
+4
+Extensive experience in Utility 
+tunnelling 
+Trenchless Technology – Minimal 
+Surface Disruption
+Dharavi-Ghatkopar Tunnel –
+Among the Longest and Deepest 
+Water Tunnels 
+Specialized 
+Capabilities 
+Presence across 
+the value chain 
+Specialised tie up with global 
+water tech companies
+Long term O&M streams
+Integrated Water 
+Platform 
+Water
+Comprehensive Engineering 
+Capabilities 
+Presence across National 
+Highways & 
+Elevated Corridors 
+Focus on value accretive 
+BOOT assets
+Selective & 
+Value-led growth
+Transportation
+Joint Venture with ‘Adani Group’
+3 offshore blocks in ‘Mumbai 
+High’
+Estimated GIIP of ~1.1 TCF
+(Gas initially in Place)
+Strategic Resource 
+Opportunity
+Oil & Gas
+Proven capabilities supporting value accretive growth 
+Urban Infra Utilities 
+Tunneling, Pipeline Rehabilitation,
+Storm water Management
+
+--- page 5 ---
+Order Book Trend (₹ Cr)
+Strategic Order Book Buildup
+Order Book as on 30-Sep-26 ₹18,708 Cr. 
+7,850
+7,600
+11,300
+9,854
+14,339
+550
+2,500
+2,500
+4,500
+5,400
+8,400
+10,100
+13,800
+14,354
+19,739
+FY22
+FY23
+FY24
+FY25
+FY26
+EPC (₹ Cr.)
+O&M (₹ Cr.)
+Column2
+4
+Strong Order Book leading to Revenue Visibility with Sustainable Margins 
+FY26 - Order Book Mix (₹ Cr)
+O&M
+26%
+30%
+₹5,878
+16%
+₹3,217
+₹ 5,400
+54%
+₹10,644
+Water
+Tunnels
+Transport
+O&M
+EPC
+₹ 5,244
+Total Order Book ₹ 19,739 Cr
+
+--- page 6 ---
+5
+Delivering On Our Commitments
+Order Book
+20–25% 
+annual growth across Water, 
+Transport and Tunnels
+WITH A DIVERSIFIED MIX
+54%
+●Water   ●Transportation
+●Tunnels & Rehabilitation
+Revenue Growth
+15%+ 
+EBITDA Margin
+18-20%
+18-20%
+Financial Strength
+18–20%
+Avg ROCE 
+GUIDED
+DELIVERED
+20% 
+YoY*
+30%
+16%
+Down 2% YoY
+22.8%
+~18%
+Average 5 year
+RoCE
+₹1,728 Cr
+Maintained a strong
+cash position
+AA
+(CRISIL & ICRA)
+₹ 3,615 Cr 
+₹18,708 Cr
+Order Book as on 30-Sep-26
+
+--- page 7 ---
+Water Business 
+Industry Overview
+Demand Drivers
+Climate change
+Rapid urbanisation & 
+lifestyle upgradation
+Expansion of data centers & 
+semiconductor manufacturing
+Industry Landscape
+Only 1/3rd of wastewater 
+treated; major reuse potential
+Budgetary surge for water & 
+wastewater infrastructure
+Stricter environmental 
+regulation
+Our Water Projects
+418 MLD
+Dharavi STP - India’s 1st  
+Multi-storeyed Wastewater 
+Treatment Facility 
+2,000 MLD
+Bhandup WTP · Asia's largest, 
+under construction  water 
+treatment plant
+910 MLD
+Panjrapur WTP: Repeat order 
+from BMC for Water treatment 
+23 MLD
+Dewas industrial bulk  water 
+supply under PPP mode
+2,500+
+UPJJM villages
+150 m deep
+Dharavi–Ghatkopar 
+tunnel
+STP completion → PQ 
+eligibility for large 
+water projects
+Upon completion, WEL to 
+handle  over 50% of potable 
+water & ~15% of wastewater 
+of MMR
+Next Growth Drivers
+Desalination & Waste 
+Water Treatment
+PPP & EPC Models 
+of offerings
+River interlinking 
+& Bulk water 
+transmission
+6
+
+--- page 8 ---
+Urban Infra Utilities 
+Tunnelling, Pipeline Rehabilitation & Storm Water Management 
+Industry Overview
+Industry landscape
+Rising investment in water 
+utilities
+Flood management
+Tunnelling: 3,000 km planned 
+next decade vs ~2,500 km
+Demand drivers
+Rapid urbanisation; 
+limited land availability
+Rising greywater 
+generation
+Ageing pipeline 
+network
+Our Projects  →  Upgrading  City Life
+Tunnels
+Pipeline 
+rehabilitation
+Storm water 
+pumping stations
+PST 1 & 2
+DGT
+Mithi Tunnel
+New Delhi
+Ahmedabad
+Vadodara
+Mumbai
+Haji-Ali
+Mogra
+Love Grove
+Gazarbandh
+Less surface 
+disruption in 
+dense cities
+Reliable, safe 
+water supply
+Flood-resilient 
+neighbourhoods
+Specialised segment, few qualified players; better 
+margins vs other infra
+Urban infra is set to grow 4x and lead infra spend
+Next Growth Drivers
+Geographical 
+Diversification
+Technology 
+improvements.
+Improve operational 
+excellence through 
+AI 
+7
+Source – NaBFID & BCG- Channelizing Domestic and Global Capital for Infrastructure Financing- September 2026
+
+--- page 9 ---
+Transportation
+Our Transport Projects
+Bihar
+Aunta–Simaria
+Road Project 
+(ASRP) 
+Maharashtra
+Pune-Shirur
+Road Project 
+(PSRP)
+UP & Bihar
+Varanasi–
+Aurangabad Road 
+Project (VARP) 
+Tamil Nadu
+Sattanathapuram-
+Nagapattinam
+Project (SNRP) 
+Industry Overview
+Demand Drivers
+Optimizing Logistics cost
+Last Mile Connectivity 
+Integrated Multimodal 
+infrastructure push
+Industry Landscape
+Focus on large-value  PPP 
+projects
+Road network to grow from 
+~1.46 lakh km to ~1.85 lakh 
+km in 5 years
+Push for Underground Tunnels 
+Expressways 
+& Freight 
+Corridors
+Elevated 
+Corridors
+Urban 
+Transportation 
+& Tunnels
+Next Growth Drivers
+8
+
+--- page 10 ---
+Adani Welspun Exploration Ltd (AWEL), a 65:35 JV between the Adani Group and WEL  
+FY29
+Expected start of 
+production 
+Evacuation & Processing 
+On ONGC’s network
+MB
+C-37
+B-9
+Blocks ~1.1 TCF 
+Collective Gas Initially In Place (GIIP)
+Cluster Development
+9
+AWEL: From Exploration To Execution 
+DGH Order for MB block 
+in July 2026
+Agreement with ONGC for sharing 
+of Infrastructure under process
+Policy Changes
+Legislation April 2025
+Order (PNG Rules, 2025)
+December 2025
+
+--- page 11 ---
+Development Concept – Surface Facilities 
+New  Evacuation Plan
+Sunpetro Terminal
+Earlier Evacuation Plan
+(36" X ~180 km)
+ONGC Hazira
+Terminal
+Existing WHP
+C24-P1A/RP
+Existing
+Processing
+PLTF – TCPP
+ONGC Facilities 
+Existing
+WHPB12-11P
+S
+New  Evacuation Plan
+(24" X ~30 km)
+ONGC Facilities 
+10
+Earlier Evacuation Plan
+MBB
+MBA
+B9A
+C37
+~37 km
+
+--- page 12 ---
+Shared Infrastructure to Augment Business Value
+Previous Scenario
+Present Scenario
+Capital Outlay
+Operational Risk
+Revenue Visibility 
+National benefit
+Develop new infrastructure
+With ONGC’s infrastructure
+11
+Lower Capex
+~30 km new pipeline:
+ONGC’s platforms and state of the art 
+processing unit
+Revenue realization within ~2 years 
+Forex savings; optimal utilization of 
+existing energy assets
+High Capex 
+~ 180 km new pipeline:
+platforms and old processing unit 
+Elongated Timeline of ~ 4 years 
+Sub-optimal utilization of existing 
+energy assets
+
+--- page 13 ---
+AWEL: Path to Monetization  
+• Proposed Development in phased 
+manner to optimize overall risk metrics 
+• Phase 1:  Partial development of ‘MB’ 
+block; EDP approval expected shortly 
+Development of Phase 1
+• Implementation of EDP for Phase1 
+• First gas production by FY29
+• Successful implementation of Phase 1 
+development will pave way for  Phase 
+2 development 
+• Strategic call for asset monetization 
+Path To Monetisation
+Revenue Visibility 
+12
+Reduced Capex and mitigation of corresponding risk to optimize value
+
+--- page 14 ---
+WHAT DIFFERENTIATES US?
+13
+
+--- page 15 ---
+OUR DISCIPLINED APPROACH
+Bidding select projects 
+Strategic Technical & 
+Execution Alliances
+Project Management & 
+Governance 
+Build O&M capability
+Capital recycling
+•
+Aggressive bidding 
+•
+Sluggish order activity
+•
+Counter-party risk
+•
+Execution bottlenecks 
+•
+Cost overruns from delays 
+•
+Input cost inflation
+•
+Lack of capital discipline
+•
+Unfair allocation of risk – No 
+Compensation for delays 
+•
+Leveraged balance sheets 
+•
+Stretched receivables
+SECTOR 
+CHALLENGES
+14
+Disciplined Choices Have Created Sustainable Growth
+Revenue CAGR 
+19% over
+5 years 
+EBITDA CAGR 
+22% over 
+5 years 
+2 Capital 
+recycling rounds 
+at high-teen 
+equity IRR
+Average RoCE 18%  
+= EPC margin + 
+Monetization Gain
+OUTCOME
+
+--- page 16 ---
+15
+Consistent Performance
+Order Book (₹ Cr)
+5-yr CAGR 19%
+EBITDA (₹ Cr)
+5-yr CAGR 22%
+Revenue (₹ Cr)
+8,400
+10,100
+13,800
+14,354
+19,739
+Mar 22
+Mar 23
+Mar 24
+Mar 25
+Mar 26
+207
+391
+616
+730
+845
+FY22
+FY23
+FY24
+FY25
+FY26
+1,342
+2,758
+2,874
+3,695
+3,615
+FY22
+FY23
+FY24
+FY25
+FY26
+EBITDA Margin (%)
+14.8%
+13.5%
+20.1%
+19.3%
+22.8%
+FY22
+FY23
+FY24
+FY25
+FY26
+
+--- page 17 ---
+16
+Building Balance Sheet Strength
+* RoCE factors in monetisation gains over the project's lifecycle.
+Debt-to-equity  (x)
+1.40
+0.32
+0.30
+0.55
+0.60
+Mar 22
+Mar 23
+Mar 24
+Mar 25
+Mar 26
+Cash Conversion Cycle (Days)
+24
+-6
+57
+79
+80
+FY22
+FY23
+FY24
+FY25
+FY26
+ROCE* (%)
+5-yr Avg 18%
+Cash & Cash Equivalents  (₹ Cr)
+470
+1,919
+982
+1,155
+1,728
+Mar 22
+Mar 23
+Mar 24
+Mar 25
+Mar 26
+10.7%
+16.7%
+20.9%
+20.4%
+19.1%
+FY22
+FY23
+FY24
+FY25
+FY26
+
+--- page 18 ---
+Leading To Sustainable Value Creation 
+Cash return to shareholder ₹601 Cr; Value appreciation of 17x in 6 Years; Leading value creator in the sector.
+30
+22
+135
+42
+42
+42
+289
+FY21
+FY22
+FY23
+FY24
+FY25
+FY26
+Buyback
+Dividend
+Cash Returned to Shareholders (₹ Cr.)
+17
+290
+Stock Price Performance 
+*Today - Closing Price (as on 20th Nov 2026)
+290
+X
+2X
+4X
+8X
+17X
+
+--- page 19 ---
+OUTLOOK
+18
+
+--- page 20 ---
+19
+Infrastructure Play Across Verticals
+19
+19
+Water
+₹ 4.3 lakh Cr
+Urban Infra Utilities 
+Tunneling, Pipeline Rehabilitation,
+Storm water Management
+Transportation
+TAM
+₹ 2.9 lakh Cr
+TAM
+₹ 5.9 lakh Cr
+TAM
+3 Year Order Book addition target ~ ₹ 30,000 Cr
+
+--- page 21 ---
+~ 20% 
+Order book to grow at CAGR 
+~15% 
+Revenue to grow at CAGR 
+18%+
+EBITDA margins 
+~18% 
+Average RoCE
+Maintain
+Strong Liquidity 
+Position 
+Maintain
+AA Credit Rating
+Medium Term Outlook
+20
+Note- Outlook does not include AWEL’s Oil & Gas business operations 
+
+--- page 22 ---
+www.welspunenterprises.com
+
+--- page 23 ---
+22
+Sandeep Garg
+Managing Director
+Abhishek Chaudhary
+CEO – Transportation
+Saurin Patel
+MD – WMEL
+Yogen Lal
+CEO – Strategy & Business 
+Development
+Asim Chakraborty
+Executive Director
+An Experienced Management Team
+Lalit Jain
+Chief Financial Officer
+Ravi Singh
+CHRO
+Santosh Verma
+CEO – WMEL 
+
+--- page 24 ---
+23
+Balkrishan Goenka
+Executive Chairman
+Rajesh Mandawewala
+Non-Executive Director
+Sandeep Garg
+Managing Director
+S Madhavan
+Lead Independent Director
+Ex-PwC; member of eminent 
+boards
+Dr. Anoop Kumar Mittal
+Independent Director
+Ex-CMD, NBCC
+Dr. Aruna Sharma
+Independent Director
+Ex-Secretary, Steel
+Raghav Chandra
+Independent Director
+Ex-Chairman, NHAI
+Deepak Chauhan
+Director – Legal & Ethics
+An Independent and Experienced Board
+
+--- page 25 ---
+24
+Bhandup Water Treatment Plant
+
+--- page 26 ---
+25
+Dharavi Waste Water Treatment Plant 
+
+--- page 27 ---
+26
+Aunta-Simaria Road Project
+
+--- page 28 ---
+27
+Pune-Shirur Road Project
+
+--- page 29 ---
+28
+SmartOps | From Technology Validation to Project Execution
+Awarded Projects
+8
+• Pandharpur, Durga Kund, 5 Kunds at Varanasi 
+– EPC completed; O&M commenced
+• Dighalipukhuri Lake, Guwahati – EPC 
+completed; O&M commencement 
+being formalised
+Operating Footprint & Recurring Revenue
+Delivered / Handed Over
+EPC-led deployment with multi-year O&M / 
+BOOT contracts; current portfolio spans STPs, 
+ETPs, rivers and urban water bodies such as 
+lakes, kunds & ponds.
+Business Model
+In-house EPC Team along with R&D team; 
+controlled partner manufacturing; Stringent 
+quality monitoring
+Execution Capability Build-out
+EPC Contract Value
+₹126.4 Cr
+O&M Contract Value
+₹20.4 Cr
+Cumulative Secured Value*
+₹146.8 Cr
+Pandharpur
+Guwahati
+Varanasi
+Khammam
+Mathura
+Puri
+Seethanagaram
+Bengaluru
+Madhya Pradesh
+Bengal
+Kolkata
+Chennai
+EPC Completed
+O&M Commenced
+Ongoing
+Ongoing / Delivered Projects
+A growing delivery portfolio across municipal wastewater, water-body rejuvenation and industrial effluent treatment
+
+--- page 30 ---
+29
+SmartOps: Focus Areas
+Industrial Zones and 
+housing facilities
+De-Centralized STPs
+Like ‘Durga Kund’ and ‘Pandharpur’ 
+rejuvenate other water bodies
+Lakes, Ponds & Kund’s 
+Decentralized treatment at source/ 
+channels
+Nallas outflowing into Rivers
+Cost-effective retrofits for non 
+compliant STP & ETP
+Non-Compliant STPs & ETPs 
+Benefits
+Low Land 
+Footprint –
+Up to 1/5th
+Low Deployment
+Time – Up to 
+1/10th
+Low Energy Cost –
+Up to 1/10th
+Low on 
+Capex & Opex
+No Drain 
+Network
+No Pumping 
+Station
+Welspun Smart-
+Ops Trumps 
+Legacy 
+Treatment 
+Technologies
+
+===== FILE: cycles/2026Q4/stocks/WELENT/concall/Q2FY27/OverallSummary_WELENT_Q2FY27_6af75279513529a3b579cfe4.txt (concall_summary) =====
+Management struck a confident tone, saying the quarter underscored strong earnings momentum, disciplined capital recycling and a healthy pipeline of future work. Consolidated revenue rose 32% year on year in Q2 FY27, while EBITDA jumped 122% to produce a 39.5% margin, helped materially by an INR194 crore gain from the completion of the 51% stake divestment in the Mukarba Chowk Panipat Road Project. For H1 FY27, revenue reached INR1,808 crores and EBITDA increased 53% to INR610 crores, with margin expansion reflecting stronger operating leverage and bottom-line improvement. Management emphasized the balance sheet, with cash and cash equivalents of INR1,432 crores and net debt of INR450 crores, alongside a CRISIL upgrade to AA stable. Order visibility remained strong, with an order book of about INR18,700 crores and FY27 inflow guidance reiterated at INR8,000 crore to INR10,000 crore, mostly expected in H2. Looking ahead, management guided Pune-Shirur revenue of INR300 crore to INR400 crore in FY27, rising to INR1,000 crore to INR1,200 crore in FY28, while noting continued execution in water, transport and digital initiatives.
+
+===== FILE: cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Pos_WELENT_Q2FY27_6af75279513529a3b579cfe4.json (concall_summary) =====
+- Strong financial performance and margin expansion: The company delivered materially stronger reported performance, with Q2 FY27 consolidated revenue up 32% year on year to INR1,035 crores, EBITDA up 122% to INR425 crores, and EBITDA margin expanding to 39.5%. H1 FY27 also showed healthy growth, with revenue up 11%, EBITDA up 53%, PBT up 69%, and PAT up 77%, while margins improved to 32.4%. These results indicate strong operating leverage, better profitability, and an improving earnings profile supported by execution and mix benefits.
+- Asset-light monetization and capital recycling: A key positive theme is the company’s successful use of its asset-light model to unlock value and recycle capital. The completion of the 51% stake monetization in the Mukarba Chowk Panipat Road Project contributed meaningfully to reported results and reinforced management’s strategy of monetizing mature assets while retaining execution capability. The approach supports profitability, reduces capital lock-up, and is expected to continue creating value as other road assets mature.
+- Strong balance sheet and financial flexibility: The company’s financial position remains conservative and flexible, with cash and cash equivalents of INR1,432 crores, net debt of only INR450 crores, and net debt-to-equity at 0.2x. Net worth stood at INR3,581 crores, and the long-term credit rating was upgraded by CRISIL to AA stable while ICRA maintained AA stable. This strength provides room to pursue value-accretive opportunities, supports prudent capital allocation, and enhances overall resilience.
+- Healthy order book and growth visibility: Order visibility remains strong across the business, with a consolidated order book of about INR18,700 crores and management expecting FY27 order additions of INR8,000 crores to INR10,000 crores. In Welspun Michigan, the order book stood at INR2,279 crores, described as roughly three years of revenue at the current run rate, and additional inflows of INR700 crores to INR1,200 crores are expected. This backlog provides solid medium-term revenue visibility and supports the growth outlook beyond the current year.
+- Second-half growth and project ramp-up outlook: Management expects H2 FY27 to outperform H1, supported by project milestones, order conversion, and the expected appointed date for Pune-Shirur by Q4 FY27. Revenue guidance of 10% to 20% growth and EBITDA margin guidance above 18% were reaffirmed, while management also expects improved momentum in the Michigan division as delayed orders convert into execution. The outlook is further supported by the expectation that transportation and other project flows will strengthen later in the year.
+- Execution progress across transportation projects: The transportation portfolio continues to demonstrate tangible execution progress, with the Varanasi-Aurangabad project completed and nearing provisional completion, the Sattanathapuram-Nagapattinam project 90% complete, and the 5.84-kilometer Priority Sewer Tunnel Phase-I drive successfully completed. The Vadodara mega drain project is nearing completion almost a year ahead of schedule, while other major tunnels and rehabilitation packages remain on track for FY27 and early FY28 completion. These milestones highlight strong delivery capability on technically complex projects.
+- Water and wastewater pipeline building recurring revenues: The water business is advancing a large pipeline of urban infrastructure projects that should strengthen long-term revenue visibility. The Dharavi 418 MLD wastewater treatment facility remains on track for commissioning by July 2027, with a 15-year O&M contract expected to add recurring annuity revenue, while Panjarpur has completed mobilization and started excavation. The UP Jal Jeevan Mission portfolio is also progressing well, with over 80% physical completion and more than 450 schemes already completed or in trial/O&M phase, supporting future conversion into stable operating income.
+- Oil and gas project derisking and economics improvement: The Mumbai block development received an important strategic boost from DGH approval to use ONGC facilities on a toll basis, which should reduce capital intensity, accelerate milestones toward first gas, and improve project economics. Management also said the revised development plan uses existing infrastructure, potentially cutting capital cost by about $300 million to $400 million and reducing execution risk. If development proceeds as planned, the project could generate early revenue visibility in FY29 and create additional monetization optionality.
+- Operational excellence, technology adoption, and ESG recognition: The company is strengthening its operating model through digital transformation and ESG-led execution. It is deploying AI-based tools for quality assurance, safety monitoring, logistics planning, and project tracking, while also rolling out supply chain and enterprise systems to improve productivity and decision-making. External recognition also supports this theme, including three HSE awards, an improved CRISIL ESG score from 55 to 60, and a Circular Economy Leadership Award, all of which reinforce its execution quality and sustainability positioning.
+- Positive momentum in specialty engineering and rehabilitation orders: Welspun Michigan is showing encouraging order traction, with around INR450 crores of inflows to date from rehabilitation and micro-tunneling projects, including World Bank-funded municipal contracts that improve revenue visibility and receivables quality. Management expects stronger execution momentum in H2 FY27 as recently awarded projects mobilize, and the company continues to pursue a healthy bidding pipeline. The mix of orders and the expected rebound in execution support improved growth prospects for the division.
+
+===== FILE: cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Neg_WELENT_Q2FY27_6af75279513529a3b579cfe4.json (concall_summary) =====
+- Temporary Execution Disruption at Bhandup Water Project: Execution at the Bhandup 2,000 MLD Water Treatment Plant has been temporarily बाधित by debris disposal restrictions and BMC suspensions related to air quality conditions in Mumbai. Although civil works and excavation are progressing after contractor mobilization, these interruptions have slowed site activity and create near-term execution risk until the restrictions ease. The issue is operational rather than structural, but it has already affected progress and could continue to delay work if regulatory or environmental constraints persist.
+
+===== FILE: cycles/2026Q4/stocks/WELENT/concall/Q2FY27/Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json (concall_summary) =====
+planned_actions:
+  - Management expects similar value realization from the Aunta-Simaria Road Project and the Sattanathapuram-Nagapattinam Road Project under its asset-light model, and expects the Aunta-Simaria divestment to close and be reflected in Q3 FY27.
+  - Management expects H2 FY27 to be stronger than H1 FY27, supported by Pune-Shirur receiving its appointed date by Q4 FY27, and reaffirmed guidance for 10% to 20% revenue growth and EBITDA margin above 18%.
+  - The company is targeting incremental orders of INR8,000 crore to INR10,000 crore in FY27, with most inflows expected in H2 and only minor spillover possible, and expects order wins to be concentrated in water, rehabilitation and tunneling with transportation orders beginning by year-end or early next week.
+  - The revised early development plan for the Mumbai block has been submitted to DGH, approval is expected soon, and management expects the change to reduce capital intensity by about $300 million to $400 million, speed up development, and improve early revenue visibility targeted for FY29.
+  - Management expects successful development and production of the Mumbai block asset to create value through monetization or revenue accrual, with revenue ultimately driven by production volumes and realized gas and condensate prices.
+  - The Pune-Shirur Road Project has secured debt sanction of INR 6,334 crores from Union Bank of India and Punjab National Bank, with financial closure and the appointed date expected by Q4 FY27 and construction expected to accelerate toward the end of the financial year.
+  - The company expects the Dharavi Wastewater Treatment facility, a 418 MLD multilevel plant, to be commissioned by July 2027, after which the 15-year O&M contract is expected to provide recurring revenue and strengthen the annuity profile of the business.
+  - Management expects substantial scheme completion by FY27 and plans to continue strengthening execution capability in the water vertical while selectively pursuing technology-led opportunities across the water and wastewater treatment value chain.
+  - Implementation of the e-office platform, unified enterprise application architecture, and AI-led applications for quality assurance, safety monitoring, logistics planning, and project progress tracking is intended to improve governance, internal controls, data security, project visibility, operational productivity, and data-driven decision-making.
+  - Welspun Michigan expects H2 FY27 execution momentum to improve as projects ramp up and recent orders mobilize, while pursuing bidding opportunities of about INR1,500 crores to INR1,800 crores with a margin-focused approach.
+  - PST-1 remains on track for completion by September 2027, the 4.6-kilometer PST-2 tunnel is progressing toward a January 2028 completion, the approximately INR400 crore Mithi tunnel project is moving toward completion by January 2028, and multiple micro-tunneling packages in Mumbai are targeted for completion in FY27.
+  - The company plans to continue selective investment in engineering, digital monitoring and automation to improve productivity and asset utilization, while wastewater and air pollution technologies are expected to expand adjacent capabilities and the addressable market.
+  - Management reaffirmed its medium-term ambition of 15% to 20% revenue growth and EBITDA margins above 20%, supported by the order book, recent wins and execution track record.
+  - Using existing ONGC infrastructure under the DGH order and MoPNG infrastructure-sharing policy is expected to reduce capital cost by roughly $300 million to $400 million, lower capital intensity, shift some spending from capex to revenue expense, and reduce overall project risk.
+  - Management expects the offshore gas and condensate project to be supported by about 0.6 Tcf of recoverable gas and roughly 2 million barrels of oil or condensate, with revenue dependent on eventual gas and condensate pricing assumptions.
+  - Welspun Michigan’s current order book stands at INR2,279 crore, about three years of projected run-rate, and management expects to add INR700 crore to INR1,200 crore of new orders over the next half year.
+  - For the Pune-Shirur Road Project, management expects revenue of INR300 crore to INR400 crore in FY27 depending on the appointed-date timing, and INR1,000 crore to INR1,200 crore in FY28 based on the current forecast.
+  - Management reaffirmed consolidated revenue growth guidance of 10% to 20%, noting that H1 usually contributes about 40% of full-year revenue and that a similar H2 skew is expected this year, while reiterating margin guidance of 18% plus and stating current margins are above 20% excluding MCP sale recognition.

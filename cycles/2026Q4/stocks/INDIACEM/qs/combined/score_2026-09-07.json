@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "INDIACEM",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement / building materials",
+  "mgs": 9,
+  "rss": 7,
+  "bos": 4,
+  "brs": 5,
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 4
+  },
+  "qs": 7.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Commissioned ~12 MT new capacity in the quarter, lifting domestic capacity to 200.1 MT (total 205.5 MT) — a step-change already delivered",
+      "Crossed the 200 MT milestone a year early; consolidated capacity targeted to exceed 242 MT by FY27 with projects fully funded and under construction",
+      "Record Q1 performance: domestic volumes +13.1% YoY, utilization 81%, EBITDA ₹5,146 cr, PAT ₹2,604 cr; management says volume growth outpaced industry (share gain)",
+      "Expansion pipeline backed by ~₹17,000 cr capex over 2–2.5 years and fully secured by limestone — strong visibility to future scale and competitiveness",
+      "Premiumization and retail focus lifting blended realizations; constructive pricing through the quarter supports monetization of growth",
+      "Balance sheet discipline maintained with net debt/EBITDA at 0.87x and growth capex funded via internal accruals"
+    ],
+    "rss": [
+      "War-related fuel/logistics inflation flagged: ocean freight insurance up to 4%–5% from <1%; coal/fuel costs higher with full impact expected in July–September",
+      "Management guides near-term cost step-up of ₹130–140/ton in July–September on maintenance, lower volumes (monsoon), and higher fuel expenses — implying a softer quarter",
+      "Input cost inflation cited: fuel cost up to ₹915/ton (~5%), packing bags up from ~₹9 to ~₹12 per bag, limestone raising cost up 13%–14% QoQ",
+      "Mitigations in place: green power at 47% of total power (1,897 MW) and described as cheaper; reduced lead distance (367→360 km); improved clinker conversion and power consumption",
+      "Inventory coverage expected to limit further coal cost increases; management expects 2H variable costs to be lower if disruptions ease",
+      "No legal/regulatory/governance issues disclosed; leverage to remain <1x with capex funded internally, supporting resilience despite near-term headwinds"
+    ],
+    "bos": [
+      "Broker (MOFSL) maintains a Sell with TP INR350 vs CMP INR410 (-15%), signaling low upside conviction despite operational improvements",
+      "Identified upside drivers are operational (higher clinker conversion, greater renewable power share, lower power consumption/t, higher utilization) but lack a concrete trigger date or event",
+      "Brand migration to UTCEM portfolio and grinding capacity expansion are cited as enablers, yet not tied to time-bound milestones or quantifiable inflection points",
+      "Thesis explicitly conditioned on sustaining recent cost benefits; valuation seen above intrinsic value on current earnings, undermining a bullish setup",
+      "Only one broker’s view available for the period — no cross-broker corroboration of catalysts"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: elevated leverage and cash-flow stress — FCF FY26 INR(1,209)m; FY27E INR(5,674)m before a projected swing, with outcomes sensitive to working capital and capex timing",
+      "Valuation risk highlighted with rich near-term multiples (P/E FY27E 64.8x; FY28E 36.0x), increasing downside if operational gains fade",
+      "Fuel-price volatility and realization pressure flagged as key earnings sensitivities that can quickly compress per-ton margins",
+      "Provisioning for disputed liabilities cited as a risk that can affect reported profitability",
+      "No governance, fraud, or regulatory enforcement actions mentioned by the broker, indicating absence of extreme risk even as financial/operational risks remain material"
+    ],
+    "nps": [
+      "Company-specific development: India Cements to acquire a 26% equity stake in Amplus TN One Energy Private, indicating a concrete investment/partnership",
+      "The article clears the +0.2 margin filter (0.6 positive − 0.1 negative = +0.5) and explicitly names both India Cements and the counterparty",
+      "Potential operational benefit is clear (securing energy resources/enhancing efficiency), which is strategically relevant for a cement producer",
+      "Duplicate articles on 2026-09-02 describe the same underlying event; treated as one positive catalyst per rubric"
+    ],
+    "nns": [
+      "No items enter the NNS pool: both articles have a positive margin of +0.5 (0.6 positive vs 0.1 negative)",
+      "No mention of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, defaults, or bankruptcy in theme details",
+      "No company-specific negative such as disputes, missed milestones, or executive exits reported in the window",
+      "The only covered event is a strategic equity acquisition, which is not adverse, yielding a clean negative news profile for the period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 46,
+      "broker": 50,
+      "news": 0
+    },
+    "max_age_days": 50,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDIACEM/concall/Q1FY27/score_6a62de92da5345b8d9c44395.json",
+      "anchor_date": "2026-07-23T19:12:15.000Z",
+      "age_days": 46,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a62de92da5345b8d9c44395",
+        "run_name": "INDIACEM_Q1FY27_6a62de92da5345b8d9c44395"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDIACEM/broker/Q1FY27/score_6af37a564ecd3ce921b7eb5f_n1.json",
+      "anchor_date": "2026-07-19",
+      "age_days": 50,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "6af37a564ecd3ce921b7eb5f"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDIACEM/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

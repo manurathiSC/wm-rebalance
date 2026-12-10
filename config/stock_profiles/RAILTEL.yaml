@@ -1,0 +1,73 @@
+ticker: RAILTEL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/RAILTEL/broker/Q2FY27/Main_RAILTEL_Q2FY27_02682e58783617f44f6f8826.json", kind: broker, period: "Q2 FY27 / FY26-FY28E (ICICI Securities; no company deck for Q2 FY27)", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/OverallSummary_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Pos_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Neg_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/RAILTEL/concall/Q2FY27/Plan_RAILTEL_Q2FY27_6aeaa91bbf0d3c9c42bbf585.json", kind: concall_summary, period: "Q2 FY27 / FY27 outlook", doc_date: 2026-11-03}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Projects (about 65% of Q2 FY27 revenue) fit order_book_contractor. Telecom services (about 35%: NLD, ISP/RailWire, IP-1 incl. data centre) are a network and service business and are not in the label."
+template_fit_source: "broker p.3 (Q2 segment revenue); broker p.4 (FY26 mix 65.1% projects / 34.9% telecom)"
+segments:
+  - {name: "Projects (turnkey projects for railways, telecom and other customers)", what_it_does: "Order book INR 12,248 cr at Q2 FY27 end: railway 23%, non-railway 77%; H1 additions INR 2,460 cr", share: "65.4% of Q2 FY27 revenue (d: 7,492 / 11,461)", base: "consolidated, Q2 FY27", source: "broker p.3; broker p.2"}
+  - {name: "Kavach (within projects)", what_it_does: "Railway Kavach project line; drawings and designs under approval; FY27 execution INR 50-100 cr; main installation and commissioning expected in FY28", share: "not_in_document", base: "n/a", source: "concall: Plan_RAILTEL_Q2FY27 (KAVACH bullet); broker p.2"}
+  - {name: "Railway LTE projects (within projects)", what_it_does: "Named in broker risk factors as a project line; no size or margin given in pack", share: "not_in_document", base: "n/a", source: "broker p.1 (risk factors)"}
+  - {name: "Telecom services", what_it_does: "NLD, ISP (RailWire) and IP-1 incl. data centre", share: "34.6% of Q2 FY27 revenue (d: 3,969 / 11,461)", base: "consolidated, Q2 FY27", source: "broker p.3"}
+  - {name: "NLD (within telecom services)", what_it_does: "NLD business (term as used in document); armed-forces order and railway CCTV connectivity contributed in Q2", share: "15.2% of Q2 FY27 revenue (d: 1,740 / 11,461)", base: "consolidated, Q2 FY27", source: "broker p.3; concall: Pos_RAILTEL_Q2FY27 (execution-driven segment strength)"}
+  - {name: "ISP / RailWire (within telecom services)", what_it_does: "ISP / RailWire business; subscribers growing but ARPU and revenue flat, management cites competition", share: "9.6% of Q2 FY27 revenue (d: 1,100 / 11,461)", base: "consolidated, Q2 FY27", source: "broker p.3; concall: Neg_RAILTEL_Q2FY27 (RailWire/ISP bullet)"}
+  - {name: "IP-1 incl. data centre (within telecom services)", what_it_does: "IP-1 business including the data-centre line; data-centre revenue not split out", share: "9.9% of Q2 FY27 revenue (d: 1,129 / 11,461)", base: "consolidated, Q2 FY27", source: "broker p.3; broker p.2"}
+  - {name: "Data centre (within IP-1)", what_it_does: "Two existing edge data centres near full; 10 MW Noida facility due May 2027; Mumbai and other sites; expected revenue INR 300 cr FY27 and INR 500 cr FY28; margin 8-10%", share: "not_in_document (not split from IP-1)", base: "n/a", source: "broker p.2; concall: Plan_RAILTEL_Q2FY27 (data centre bullets)"}
+  - {name: "Cybersecurity (new, within telecom or newer businesses)", what_it_does: "Named as a newer business being built out; no revenue or size given", share: "not_in_document", base: "n/a", source: "broker p.1; concall: Pos_RAILTEL_Q2FY27 (data centre and secure infrastructure bullets)"}
+  - {name: "Railway 4G/5G network and 700 MHz (proposed)", what_it_does: "No RFPs, intents or discussions seen so far (management)", share: "0% (no revenue in pack)", base: "n/a", source: "concall: Neg_RAILTEL_Q2FY27 (4G/5G bullet); broker p.2"}
+  - {name: "GPU infrastructure and SLMs for Indian Railways (under evaluation)", what_it_does: "Management evaluating implementation; no size in pack", share: "0% (no revenue in pack)", base: "n/a", source: "broker p.1"}
+  - {name: "International business (exploration)", what_it_does: "Exploring international markets; no new international order in the past 2-3 months", share: "not_in_document", base: "n/a", source: "broker p.2"}
+company_leads_with:
+  - {fact: "Projects order book INR 12,248 cr at Q2 FY27, +48.4% YoY (+INR 3,997 cr (d)), +4.3% QoQ; H1 FY27 order additions INR 2,460 cr", period: "Q2 FY27 / H1 FY27", base: "consolidated", source: "broker p.3 (order book table); broker p.2 (INR 24.6bn H1 additions)"}
+  - {fact: "Edge data-centre plan cut: two additional edge data centres in FY27, against an earlier plan of five, because demand is slower and government bodies build their own on-premise infrastructure", period: "FY27", base: "company plan", source: "broker p.2; concall: Plan_RAILTEL_Q2FY27 (edge data centre bullet)"}
+  - {fact: "Projects execution target about INR 3,500 cr in FY27 from the order book; INR 1,282 cr converted in H1 (d: 5,325 + 7,492 = 12,817 mn), about 37% of target; management 'hopeful' of meeting it", period: "FY27 / H1 FY27", base: "projects segment", source: "concall: Pos_RAILTEL_Q2FY27 (second-half execution bullet); concall: Plan_RAILTEL_Q2FY27; broker p.3 (d)"}
+  - {fact: "Reported PAT INR 686 mn, -9.9% YoY, after an exceptional expected-credit-loss charge of INR 322 mn (INR 161 mn a year earlier); adjusted PAT INR 927 mn, +5.1% YoY", period: "Q2 FY27", base: "consolidated", source: "broker p.1; broker p.3; concall: Neg_RAILTEL_Q2FY27 (credit loss bullet)"}
+  - {fact: "Data-centre revenue target INR 300 cr in FY27 and INR 500 cr in FY28 (broker: INR 3 bn and INR 5 bn); margin 8-10%, no downside below that range", period: "FY27 / FY28", base: "data-centre business", source: "concall: Plan_RAILTEL_Q2FY27 (data centre bullets); broker p.2"}
+  - {fact: "Kavach: FY27 financial progress modest, about INR 50-100 cr; the installation cycle is 2027-28", period: "FY27 / FY28", base: "Kavach projects", source: "concall: Plan_RAILTEL_Q2FY27 (KAVACH bullet); broker p.2 (INR 0.5-1 bn)"}
+  - {fact: "Revenue INR 11,461 mn, +20.5% YoY and +28.3% QoQ; telecom INR 3,969 mn (+8.0%), NLD +13.7%, ISP -0.9%, IP-1 +9.7%", period: "Q2 FY27", base: "consolidated", source: "broker p.3"}
+kpis:
+  - {id: order_book, name_in_document: "Orderbook", unit: "INR mn", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 122480, period: "Q2 FY27", base: "consolidated", source: "broker p.3"}}
+  - {id: revenue_q2, name_in_document: "Revenue", unit: "INR mn", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 11461, period: "Q2 FY27", base: "consolidated", source: "broker p.3"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA (%)", unit: "%", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 15.4, period: "Q2 FY27", base: "consolidated", source: "broker p.3"}}
+  - {id: telecom_ebit_margin, name_in_document: "EBIT (%) telecom", unit: "%", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 28.3, period: "Q2 FY27", base: "telecom segment", source: "broker p.3"}}
+  - {id: projects_ebit_margin, name_in_document: "EBIT (%) projects", unit: "%", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 3.6, period: "Q2 FY27", base: "projects segment", source: "broker p.3"}}
+  - {id: ecl_exceptional, name_in_document: "Exceptional items (ECL)", unit: "INR mn", disclosed: yes, where: "broker p.1; broker p.3", kind: own, latest: {value: 322, period: "Q2 FY27", base: "consolidated", source: "broker p.3"}}
+  - {id: debtor_days, name_in_document: "Debtor days", unit: "days", disclosed: yes, where: "broker p.5", kind: own, latest: {value: 175, period: "FY26", base: "consolidated", source: "broker p.5"}}
+  - {id: nld_revenue, name_in_document: "NLD revenue", unit: "INR mn", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 1740, period: "Q2 FY27", base: "telecom", source: "broker p.3"}}
+  - {id: data_centre_revenue, name_in_document: "Data-centre revenue", unit: "INR mn", disclosed: no, where: "not split from IP-1 (broker p.2 gives targets only)", kind: own, latest: null, source: "gap"}
+guidance:
+  - {item: "FY27 revenue growth", status: given, value: "about 20%, unchanged", perimeter: "perimeter not stated (broker p.3 uses consolidated figures)", source: "broker p.1"}
+  - {item: "EBIT margins FY27, both segments", status: given, value: "stable, unchanged", perimeter: "telecom and projects segments", source: "broker p.1"}
+  - {item: "Projects execution FY27", status: given, value: "about INR 3,500 cr from the order book; management 'hopeful' (H1 converted INR 1,282 cr)", perimeter: "projects segment execution", source: "concall: Pos_RAILTEL_Q2FY27; concall: Plan_RAILTEL_Q2FY27"}
+  - {item: "Data-centre revenue", status: given, value: "INR 300 cr FY27; INR 500 cr FY28 (broker: INR 3 bn; INR 5 bn)", perimeter: "data-centre business across multiple facilities; not split by asset", source: "concall: Plan_RAILTEL_Q2FY27; broker p.2"}
+  - {item: "Data-centre margin", status: given, value: "8-10%; no downside below that range expected", perimeter: "data-centre business, incl. partner-assisted delivery", source: "concall: Pos_RAILTEL_Q2FY27 (stable margin bullet); broker p.2"}
+  - {item: "Noida 10 MW data centre", status: given, value: "commissioning by May 2027", perimeter: "Noida facility", source: "broker p.2; concall: Plan_RAILTEL_Q2FY27"}
+  - {item: "Edge data centres FY27", status: given, value: "two additional (earlier plan five)", perimeter: "edge data centres", source: "broker p.2; concall: Plan_RAILTEL_Q2FY27"}
+  - {item: "Kavach revenue FY27", status: given, value: "about INR 50-100 cr; FY28 key year for installation", perimeter: "Kavach projects", source: "concall: Plan_RAILTEL_Q2FY27; broker p.2 (INR 0.5-1 bn)"}
+  - {item: "Railway 4G/5G and 700 MHz", status: none_stated_by_company, value: null, perimeter: "railway network rollout", source: "concall: Neg_RAILTEL_Q2FY27 (4G/5G bullet): no timeline, no RFPs seen"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap INR 74 bn at CMP INR 230 (broker report date)", share_count: "not stated; implied about 322 mn (d: 74,000 / 230)", source: "broker p.1"}
+  - {fact: "Broker target price INR 240 (previously INR 270)", period: "dated 30-Oct-2026", source: "broker p.1"}
+  - {fact: "FY26 net cash INR 777 cr (broker shows net debt (7,773) mn)", balance_sheet_date: "31-Mar-26", base: "consolidated", source: "broker p.5"}
+  - {fact: "Total net worth FY26 INR 22,616 mn", balance_sheet_date: "31-Mar-26", base: "consolidated", source: "broker p.7"}
+  - {fact: "Capex FY26 INR 2,724 mn (6.4% of revenue); operating cash flow FY26 INR 4,294 mn; FCF FY26 INR (145) mn (d: CFO 2,578 - capex 2,724)", period: "FY26", base: "consolidated", source: "broker p.5"}
+  - {fact: "Free float 27.0%; promoters 72.8% (Sep-26)", base: "shareholding", source: "broker p.1; broker p.6"}
+  - {fact: "Projects order book INR 122,480 mn (railway 23%, non-railway 77%)", base: "consolidated", source: "broker p.2"}
+break_signals:
+  - {signal: "Reported PAT -9.9% YoY (INR 686 mn) on ECL INR 322 mn; debtor days FY26 175 (FY27E 158 per broker)", source: "broker p.1; broker p.5"}
+  - {signal: "Other income -79.7% YoY to INR 29 mn", source: "broker p.3"}
+  - {signal: "ISP revenue -0.9% YoY; RailWire ARPU under pressure; management blames competition", source: "broker p.3; concall: Neg_RAILTEL_Q2FY27 (RailWire/ISP bullet)"}
+  - {signal: "Railway 4G/5G and 700 MHz: no RFPs, intents or talks", source: "concall: Neg_RAILTEL_Q2FY27 (4G/5G bullet)"}
+  - {signal: "Projects EBIT margin 3.6% in Q2 (4.5% in Q1; 3.9% in Q2 FY26)", source: "broker p.3"}
+  - {signal: "Broker FY27E projects revenue INR 33,321 mn (3,332 cr), below the company execution target of about INR 3,500 cr (broker estimate, d)", source: "broker p.4; concall: Pos_RAILTEL_Q2FY27"}
+  - {signal: "No new international order in the past 2-3 months", source: "broker p.2"}
+web_facts: []
+flags: []

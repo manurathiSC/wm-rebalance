@@ -1,0 +1,85 @@
+# KPI EXTRACTION FORM: IRB
+ticker: IRB
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/IRB.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/OverallSummary_IRB_Q2FY27_6af75279513529a3b579cfea.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/Pos_IRB_Q2FY27_6af75279513529a3b579cfea.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/Neg_IRB_Q2FY27_6af75279513529a3b579cfea.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/Plan_IRB_Q2FY27_6af75279513529a3b579cfea.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | toll_revenue_growth | Toll revenue, Private and Public InvITs | % YoY | own | concall only | Q2 FY27 | Private and Public InvITs
+K02 | private_invit_adtc | Average daily toll collections, Private InvIT | INR cr per day | own | concall only | Q2 FY27 | Private InvIT
+K03 | ebitda | EBITDA | INR cr | own | concall only | Q2 FY27 | perimeter not stated
+K04 | finance_cost | Finance costs | INR cr | own | concall only | Q2 FY27 | perimeter not stated
+K05 | depreciation | Depreciation | INR cr | own | concall only (Neg file) | Q2 FY27 | perimeter not stated
+K06 | asset_base | Asset base | INR cr | own | concall only | as at Q2 FY27 (approx.) | not stated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow_book | Order inflow and book | as printed | PPT | Q2 FY27 | infra/roads: as for EPC; HAM vs EPC mix
+S02 | toll_revenue_traffic | Toll revenue / traffic | as printed | PPT | Q2 FY27 | infra/roads: toll collection growth (developers)
+S03 | execution | Execution | as printed | PPT, concall | Q2 FY27 | infra/roads: revenue vs guide; appointed dates received
+S04 | equity_commitment_debt | Equity commitment and debt | as printed | PPT | Q2 FY27 | infra/roads: equity still to invest in HAM/BOT; net debt
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_asset_base_by_2030 | Asset base by 2030 | given | concall: Overall file; concall: Plan file | as stated by the company
+G02 | guidance_net_debt_free | Net debt-free | given | concall: Overall file; concall: Plan file | as stated by the company
+G03 | guidance_o_m_margin | O&M margin | given | concall: Plan file; concall: Pos file | as stated by the company
+G04 | guidance_roe_and_cash_roe_target | ROE and cash ROE target | given | concall: Pos file; concall: Plan file | as stated by the company
+G05 | guidance_project_revenue_growth | Project revenue growth | given | concall: Plan file | as stated by the company
+G06 | guidance_new_opportunities_from_capital_recycling | New opportunities from capital recycling | given | concall: Overall file; concall: Plan file | as stated by the company
+G07 | guidance_interest_cost | Interest cost | given | concall: Plan file | as stated by the company
+G08 | guidance_full_year_fy27_ebitda_or_pat | Full-year FY27 EBITDA or PAT | not_in_this_document | concall summaries read; no figure found | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: IRB
+ticker: IRB
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: concall only
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/OverallSummary_IRB_Q2FY27_6af75279513529a3b579cfea.txt | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/Pos_IRB_Q2FY27_6af75279513529a3b579cfea.json | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/Neg_IRB_Q2FY27_6af75279513529a3b579cfea.json | concall_summary | Q2FY27 | 2026-11-13
+- cycles/2026Q4/stocks/IRB/concall/Q2FY27/Plan_IRB_Q2FY27_6af75279513529a3b579cfea.json | concall_summary | Q2FY27 | 2026-11-13
+MISSING: deck and broker report for Q2FY27
+
+===== FILE: cycles/2026Q4/stocks/IRB/concall/Q2FY27/OverallSummary_IRB_Q2FY27_6af75279513529a3b579cfea.txt (concall_summary) =====
+Management described a quarter in which resilient toll growth, asset monetisation, and lower financing costs combined to strengthen the group’s financial position despite broader macro uncertainty. Toll revenue across the Private and Public InvITs rose about 24% year on year, supported by steady traffic and tariff escalation, while collections on the Mumbai–Pune and Ahmedabad–Vadodara expressways advanced 14% and 16%, respectively. A major asset transfer at an enterprise value of ₹4,605 crore brought in ₹2,000 crore of equity capital and was presented as a capital-light, non-dilutive way to reinforce the balance sheet. Stronger collections and new asset additions lifted distributions, with the Private InvIT’s average daily toll collections rising to ₹13.1 crore from ₹9.2 crore and the Public InvIT expected to contribute nearly ₹43 crore in Q2FY27. Management said the lower interest cost this quarter should now be treated as the new run-rate and that the capital recycling model leaves it positioned for about ₹8,000 crore of new opportunities. Near term, it remained selective on BOT bids, while reiterating its long-term asset base target of ₹1,40,000 crore by 2030 and its net debt-free goal by FY30.
+
+===== FILE: cycles/2026Q4/stocks/IRB/concall/Q2FY27/Pos_IRB_Q2FY27_6af75279513529a3b579cfea.json (concall_summary) =====
+- Resilient toll-led operating momentum: The company delivered strong underlying operating performance across its toll portfolio, with toll revenue across the Private InvIT and Public InvIT rising about 24% year on year, supported by steady traffic growth and inflation-linked tariff mechanisms. Gross toll collections on key assets such as the Mumbai–Pune Expressway and Ahmedabad–Vadodara Expressway also increased 14% and 16% respectively, while the Private InvIT’s average daily toll collections improved materially to ₹13.1 crore from ₹9.2 crore a year earlier. These trends indicate that the core asset base continues to generate healthy and recurring cash flows despite a challenging macro environment.
+- Successful asset monetisation and capital recycling: IRB executed a significant asset transfer from the Private InvIT to the Public InvIT, monetizing two operational highway assets at an enterprise value of ₹4,605 crore and raising ₹2,000 crore of equity capital in the process. The transaction delivered about ₹2,744 crore of equity consideration to the Private InvIT, strengthened the group’s balance sheet through non-dilutive capital, and expanded the O&M order book. Investor demand for the deal also underscored confidence in the platform, while the capital recycling outcome leaves the company positioned to pursue roughly ₹8,000 crore of new opportunities without compromising financial flexibility.
+- Rising distributions and recurring cash flow strength: Both InvIT platforms generated meaningfully higher distributions, reinforcing the company’s recurring cash flow profile. The Private InvIT declared a Q2FY27 distribution of about ₹231 crore, translating into roughly ₹118 crore for IRB’s 51% stake versus ₹26 crore a year earlier, while the Public InvIT distribution expected to accrue to IRB rose to nearly ₹43 crore from ₹32 crore, implying 35% growth. Management attributed the improvement to strong underlying asset performance, new asset additions, and smooth integration, and said the higher distributions materially strengthen financial flexibility and validate the InvIT-led monetisation model.
+- Improving profitability and lower financing burden: Profitability improved sharply as operating momentum combined with lower finance costs. EBITDA increased 13% year on year to ₹1,102 crore, finance costs declined 14% to ₹388 crore, and this flowed through to a 48% increase in PBT and an 85% jump in PAT. Management said interest expense has reset to a lower run-rate after asset transfers, repayments across SPVs, and refinancing, with further declines expected as de-leveraging continues. This creates a favorable setup for stronger earnings conversion going forward.
+- Long-term growth visibility and disciplined capital strategy: The company highlighted a large asset base of about ₹94,000 crore and an average concession life of around 20 years, providing strong long-term visibility even without immediate new project wins. Management reiterated its plan to expand the asset base to ₹1,40,000 crore by 2030 and said growth should continue to flow through the numbers quarter after quarter, with any new project adding incremental upside. It also reaffirmed a disciplined focus on roads and highways, a selective approach to new opportunities, and a preference for high-yield projects that enhance portfolio value.
+- Positive bid pipeline and sector reopening: The long-delayed TOT bidding process has restarted after the compensation mechanism issue was resolved and NHAI communicated a backstop framework. Three previously pending TOT bids have already been awarded, and the next tranche is expected soon, with management indicating the process could conclude before March 2027. This reopening improves near-term sector visibility and supports a constructive opportunity environment for the company’s core infrastructure platform.
+- Clear capital structure and return targets: Management reaffirmed a net debt-free target by FY30 and said falling interest expense shows tangible progress toward that goal. It also maintained its 20% O&M margin guidance and reiterated a longer-term cash ROE target of 8% to 14% by FY32, supported by rising operating leverage as revenues grow and debt declines. These stable targets point to a clearer path for improved return generation and a stronger financial profile over time.
+
+===== FILE: cycles/2026Q4/stocks/IRB/concall/Q2FY27/Neg_IRB_Q2FY27_6af75279513529a3b579cfea.json (concall_summary) =====
+- Rising Depreciation Pressure: Depreciation increased materially, rising 26% year over year to ₹329 crore from ₹262 crore in the comparable quarter. This indicates a higher non-cash cost burden that can weigh on reported profitability even when operating performance improves, creating a drag on earnings quality and limiting the extent of margin expansion.
+- Diminishing Ease of BOT Growth Opportunities: Management indicated that the most accessible BOT toll opportunities are largely exhausted, and future bids will need to be pursued more selectively because upcoming projects are expected to be more complex. This suggests a tougher growth environment ahead for the BOT segment, with fewer straightforward opportunities and potentially higher execution and bidding risk as the company seeks to expand its project pipeline.
+
+===== FILE: cycles/2026Q4/stocks/IRB/concall/Q2FY27/Plan_IRB_Q2FY27_6af75279513529a3b579cfea.json (concall_summary) =====
+planned_actions:
+  - India’s domestic growth and continued government support for public-private partnerships are expected to remain the company’s strongest long-term anchor and to provide a favorable runway for the sector.
+  - Capital recycling from the asset monetisation transaction is expected to position the group to pursue about ₹8,000 crore of new opportunities while maintaining balance sheet strength and financial flexibility.
+  - Management expects the capital-light model to drive the next phase of growth and support IRB’s positioning as a leading infrastructure sponsor and O&M operator.
+  - The company reiterated its plan to expand its asset base from ₹94,000 crore to ₹1,40,000 crore by 2030 and said it remains on track to reach that level.
+  - Three TOT bids that had been pending have already been awarded, and management expects the next tranche to be announced soon and likely completed before March 2027, after NHAI communicated a backstop compensation mechanism for the MLFF framework.
+  - Interest costs are expected to decline further as scheduled repayments continue and the two wholly owned subsidiaries on the listed balance sheet keep de-leveraging, reducing both interest outgo and the outstanding loan book over time.
+  - Management said the low-hanging BOT opportunity is largely behind the company, so future BOT projects will be approached more selectively as they become more complex, while asset monetisation remains the more promising growth avenue.
+  - The company will remain highly selective on future project additions, avoid unrelated ventures, and focus on projects that deliver strong yields, returns, and portfolio value, with no urgency to chase growth for its own sake.
+  - Management said the current capital base can support scaling to a ₹1,40,000 crore opportunity size and that further growth should be achievable within the existing strategy.
+  - Two remaining HAM projects on the balance sheet are nearing completion and are expected to be finished in about six months, after which they could qualify for transfer into the Public InvIT.
+  - Management reaffirmed its net debt-free target by FY30 and said falling interest expense continues to demonstrate progress toward that objective, with interest costs expected to keep declining quarter after quarter.
+  - The company continues to maintain its 20% O&M margin guidance.
+  - Management reaffirmed its ROE target of 8% to 14% by FY32 and its cash ROE target of 8% to 14% over the next 4 to 5 years, supported by higher operating leverage as project revenues grow at a 10% to 12% CAGR while debt gradually declines.

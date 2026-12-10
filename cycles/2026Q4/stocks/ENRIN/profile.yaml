@@ -1,0 +1,77 @@
+ticker: ENRIN
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ENRIN/screener/Q2FY27/ppt_Dec_2026.txt", kind: deck, period: "Q4 FY26 / FY26 (content; pack label says Q2FY27)", doc_date: 2026-11-27}
+  - {path: "cycles/2026Q4/stocks/ENRIN/screener/Q2FY27/transcript_Dec_2026.txt", kind: concall_transcript, period: "Q4 FY26 / FY26 call (call held 2026-11-27)", doc_date: 2026-12-02}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Transformers, switchgear, STATCOM, HVDC and turbines are equipment, but Solutions (project execution) is 41.7% of revenue and Services 22.4%; the project and service parts are not pure equipment sales."
+template_fit_source: "deck p.21 (business mix FY26); transcript p.6"
+segments:
+  - {name: "Power Transmission (PT)", what_it_does: "transformers, switchgear, AIS/GIS substations, STATCOM, HVDC VSC, grid stabilisation", share: "58.7% of FY26 revenue", base: "FY26 revenue Rs 60.1 bn (not stated whether consolidated)", source: "deck p.21, p.22"}
+  - {name: "Power Generation (PG)", what_it_does: "steam turbines, generation service and upgrades, compressor electrification for oil and gas", share: "41.3% of FY26 revenue", base: "FY26 revenue Rs 42.3 bn", source: "deck p.21, p.22; transcript p.4"}
+  - {name: "Products", what_it_does: "equipment sales (business mix line)", share: "35.9% of FY26 revenue (31.7% FY25)", base: "FY26 revenue", source: "deck p.21; transcript p.6"}
+  - {name: "Solutions", what_it_does: "project-based solutions; deck says disciplined project execution drives margin", share: "41.7% of FY26 revenue (42.4% FY25)", base: "FY26 revenue", source: "deck p.21; transcript p.6, p.9"}
+  - {name: "Services", what_it_does: "service on installed fleet in India (Generation and Transmission); management says service is mainly domestic", share: "22.4% of FY26 revenue (25.9% FY25)", base: "FY26 revenue", source: "deck p.21; transcript p.6, p.9"}
+  - {name: "ER&D (engineering, R&D, back-office for Siemens Energy global)", what_it_does: "local-for-global engineering and R&D footprint in India; described as trending well, parent dependent", share: "not_in_this_document", base: "n/a", source: "transcript p.9"}
+  - {name: "Digital Grid (Noedra)", what_it_does: "digital offerings for the grid, named as a development area", share: "not_in_this_document", base: "n/a", source: "deck p.24"}
+  - {name: "HVDC VSC 800 kV", what_it_does: "VSC HVDC technology; management says the first 800 kV VSC project is planned for next year and it does not bid LCC HVDC", share: "not_in_this_document", base: "n/a", source: "transcript p.7, p.9"}
+  - {name: "Exports (geography, not a separate business)", what_it_does: "transformers and reactors, AIS, services and engineering exported, mainly US data centres, Europe and UK renewables, Africa; sales territory South Asia plus export decisions made by Siemens Energy global", share: "30.0% of FY26 revenue (23.0% FY25)", base: "FY26 revenue", source: "deck p.21; transcript p.6, p.8"}
+company_leads_with:
+  - {fact: "FY26 revenue Rs 102.4 bn, +30.9% YoY; profit from operations Rs 22.2 bn, reported margin 21.7%", period: "FY26", base: "not stated in document", source: "deck p.20, p.31"}
+  - {fact: "Order backlog Rs 203.6 bn, +25.6% YoY (date of the figure disputed); FY26 order inflow Rs 145.8 bn, +11.2%", period: "FY26", base: "not stated in document", source: "deck p.20, p.31; transcript p.5"}
+  - {fact: "Power Transmission now 58.7% of revenue (53.5% FY25); PT revenue +43.4% to Rs 60.1 bn; PT backlog +37.3% to Rs 146.1 bn", period: "FY26", base: "not stated in document", source: "deck p.21, p.22; transcript p.6"}
+  - {fact: "Exports 30.0% of revenue (23.0% FY25), management puts it at around Rs 32 bn", period: "FY26", base: "not stated in document", source: "deck p.21; transcript p.6"}
+  - {fact: "STATCOM: company says the FY26 STATCOM market fell about 56% in volume; it kept 50% share and won 3 of 6 projects; first state-implemented STATCOM win", period: "FY26", base: "market, not company", source: "transcript p.4; transcript p.8"}
+  - {fact: "Two large 765 kV AIS substation projects won in Q4 FY26", period: "Q4 FY26", base: "not stated in document", source: "deck p.12; transcript p.4"}
+  - {fact: "Capacity: Kalwa (transformers) and Chhatrapati Sambhajinagar (switchgear) expansions to double capacity, operations start next year; new Ujjain transformer factory land bought, ready around 2031", period: "FY27 onward", base: "n/a", source: "deck p.14; transcript p.4, p.11"}
+  - {fact: "Q4 FY26 revenue Rs 34.5 bn, +30.4% YoY; Q4 order inflow Rs 45.1 bn, +92.1% YoY", period: "Q4 FY26", base: "not stated in document", source: "deck p.31"}
+kpis:
+  - {id: order_backlog, name_in_document: "Order backlog", unit: "Rs bn", disclosed: yes, where: "deck p.9, p.20, p.31; transcript p.5", kind: own, latest: {value: 203.6, period: "FY26 (deck p.20); deck p.9 footnote says as on 30 Sep 2026", base: "not stated in document", source: "deck p.20, p.31"}}
+  - {id: order_inflow, name_in_document: "Order entry / Order inflow", unit: "Rs bn", disclosed: yes, where: "deck p.9, p.20, p.31; transcript p.5", kind: own, latest: {value: 145.8, period: "FY26", base: "not stated in document", source: "deck p.31"}}
+  - {id: revenue, name_in_document: "Revenue", unit: "Rs bn", disclosed: yes, where: "deck p.20, p.31", kind: own, latest: {value: 102.4, period: "FY26", base: "not stated in document", source: "deck p.31"}}
+  - {id: profit_from_operations_margin, name_in_document: "Profit from Operations (% of revenue), reported", unit: "%", disclosed: yes, where: "deck p.20, p.31; transcript p.5", kind: own, latest: {value: 21.7, period: "FY26", base: "not stated in document", source: "deck p.20"}}
+  - {id: profit_from_operations_margin_underlying, name_in_document: "Profit from Operations margin excl. FX/commodity gains and one-time items", unit: "%", disclosed: yes, where: "deck p.20; transcript p.5", kind: own, latest: {value: 20.2, period: "FY26", base: "not stated in document", source: "deck p.20"}}
+  - {id: profit_from_operations, name_in_document: "Profit from Operations", unit: "Rs bn", disclosed: yes, where: "deck p.20, p.31", kind: own, latest: {value: 22.2, period: "FY26", base: "not stated in document", source: "deck p.31"}}
+  - {id: pat, name_in_document: "Profit After Tax", unit: "Rs bn", disclosed: yes, where: "deck p.19, p.31; transcript p.6", kind: own, latest: {value: 17.8, period: "FY26", base: "not stated in document", source: "deck p.31"}}
+  - {id: export_share, name_in_document: "Export share of revenue (Geographic Mix)", unit: "%", disclosed: yes, where: "deck p.21; transcript p.6", kind: own, latest: {value: 30.0, period: "FY26", base: "not stated in document", source: "deck p.21"}}
+  - {id: pt_revenue_share, name_in_document: "Segment mix: Power Transmission share of revenue", unit: "%", disclosed: yes, where: "deck p.21; transcript p.6", kind: own, latest: {value: 58.7, period: "FY26", base: "not stated in document", source: "deck p.21"}}
+  - {id: pt_reported_margin, name_in_document: "PT Profit from Operations (%), reported", unit: "%", disclosed: yes, where: "deck p.22; transcript p.6", kind: own, latest: {value: 21.4, period: "FY26", base: "not stated in document", source: "deck p.22"}}
+  - {id: pg_reported_margin, name_in_document: "PG Profit from Operations (%), reported", unit: "%", disclosed: yes, where: "deck p.22; transcript p.6", kind: own, latest: {value: 22.0, period: "FY26", base: "not stated in document", source: "deck p.22"}}
+  - {id: order_inflow_pg, name_in_document: "PG order inflow", unit: "Rs bn", disclosed: yes, where: "deck p.22; transcript p.6", kind: own, latest: {value: 45.5, period: "FY26", base: "not stated in document", source: "deck p.22"}}
+  - {id: employees, name_in_document: "Employees", unit: "count", disclosed: yes, where: "deck p.9 (footnote 2: as on 30 Sep 2026); transcript p.4 says more than 5,000", kind: own, latest: {value: 5091, period: "as on 30 Sep 2026", base: "n/a", source: "deck p.9"}}
+  - {id: capex_committed, name_in_document: "Capex (investment committed for expansions)", unit: "Rs bn", disclosed: yes, where: "deck p.9, p.14; transcript p.4", kind: own, latest: {value: 28.0, period: "committed, not dated", base: "n/a", source: "deck p.14 (d) 7.4 + 20.6 = 28.0; deck p.9 shows ~30"}}
+guidance:
+  - {item: "Revenue, margin or profit", status: none_stated_by_company, value: null, source: "transcript p.9 (we do not give any forward-looking statements)"}
+  - {item: "Export growth", status: none_stated_by_company, value: null, source: "transcript p.8 (we do not disclose forward any growth in the exports)"}
+  - {item: "Capacity", status: given, value: "Kalwa and Chhatrapati Sambhajinagar capacity doubled, operations start next year; Ujjain transformer factory ready around 2031", source: "transcript p.4, p.11; deck p.14"}
+  - {item: "Service hiring", status: none_stated_by_company, value: null, source: "transcript p.9 (no details of hiring numbers)"}
+  - {item: "Order flow / STATCOM and SynCon tenders", status: not_in_this_document, value: null, source: "transcript p.8: management expects STATCOM market to rise again; no figure given; deck silent"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm, order_book_cover]
+  cross_check: [pe_ltm]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Transmission and generation equipment maker on a large order backlog; only three years of EPS exist after listing, so EV/EBITDA read with order cover leads and P/E LTM is the interim cross-check."
+  follows: "differs from infra/heavy_electrical note section 4: pe_on_5y_avg_eps and ltm_vs_5y_avg_eps are not_found for ENRIN (only FY24-FY26 EPS in DB freeze); P/E on average EPS to take over once five years exist or are rebuilt"
+  needs_input: ["pe_on_5y_avg_eps: not_found (only 3 FY EPS in DB freeze; year ends September)", "ltm_vs_5y_avg_eps: not_found for the same reason", "order_book_cover: backlog in valuation_inputs (deck p.22), metric not computed by code", "ev_ebitda_ttm: TTM window is Dec-25 to Sep-26 and net debt is at 30-Sep-26; confirm against the September fiscal year", "Solutions (41.7% of revenue) is project work: margin split not in the pack (deck p.21)"]
+valuation_inputs:
+  - {fact: "FY26 revenue Rs 102.4 bn; PT Rs 60.1 bn; PG Rs 42.3 bn (d) 60.1 + 42.3 = 102.4", base: "not stated in document", source: "deck p.22, p.31"}
+  - {fact: "FY26 profit after tax Rs 17.8 bn (FY25 Rs 11.0 bn)", base: "not stated in document", source: "deck p.31"}
+  - {fact: "FY26 segment profit from operations: PT 21.4% x 60.1 = 12.9 (d); PG 22.0% x 42.3 = 9.3 (d); sum 22.2 matches deck total", base: "not stated in document", source: "deck p.22, p.31"}
+  - {fact: "Order backlog Rs 203.6 bn: PT Rs 146.1 bn, PG Rs 57.5 bn (d) 146.1 + 57.5 = 203.6", base: "not stated in document", source: "deck p.22"}
+  - {fact: "Capex committed: Rs 7.4 bn ongoing expansions and Rs 20.6 bn new investment (Ujjain); deck p.9 says ~Rs 30 bn", share_count: "n/a", source: "deck p.9, p.14; transcript p.4"}
+  - {fact: "Share count, market cap and net debt or cash: NOT in this pack", source: "pack has no balance sheet or share data"}
+break_signals:
+  - {signal: "Order inflow growth slowed to +11.2% in FY26 while revenue grew +30.9%; backlog cover about 2 years of revenue (management says)", source: "deck p.31; transcript p.3-4"}
+  - {signal: "PG order inflow flat to down: Rs 46.8 bn FY25 to Rs 45.5 bn FY26", source: "deck p.22"}
+  - {signal: "STATCOM market volume down about 56% in FY26; company expects it to recover, no figure given", source: "transcript p.4, p.8"}
+  - {signal: "Reported margin 21.7% includes FX and commodity gains and one-time items; underlying 20.2% (gap 1.5 pts)", source: "deck p.20; transcript p.5"}
+  - {signal: "Exports share up 7 pts to 30%; company says US data-centre exposure is not relevant in the overall numbers, no figure given", source: "deck p.21; transcript p.11"}
+  - {signal: "Analyst question on transformer pricing plateau and a possible overcapacity by FY31-32; management answered with demand visibility to 2036, no pricing figure", source: "transcript p.10-11"}
+web_facts: []
+flags: []

@@ -1,0 +1,85 @@
+{
+  "part": "combined",
+  "ticker": "MARINE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 8,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 8
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for MARINE"
+    ],
+    "rss": [
+      "no concall score found for MARINE"
+    ],
+    "bos": [
+      "no broker score for MARINE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for MARINE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "2026-09-01: Marine Electricals disclosed multiple named orders totaling INR 6.29 billion for power distribution systems, including INR 3.99 billion from Princeton Digital Group & Classic Electric and INR 2.30 billion from Digital Edge DC; ICICI Direct cited stronger pipeline/revenue visibility and the stock rose 6.4% on the day",
+      "Scale context: June-quarter revenue was INR 2.59 billion (2026-08-14), so the INR 6.29 billion intake is well over 2x a quarter’s revenue, indicating step-change materiality rather than routine flow",
+      "Repeat customer element (Princeton Digital Group) in data center power infrastructure adds credibility and visibility to execution and future demand"
+    ],
+    "nns": [
+      "2026-07-07: Company reported a potential cybersecurity incident; assessment indicated risk of data loss is remote and no material impact on operations, suggesting a minor, contained issue",
+      "No news within the window reports enforcement action (CBI/IT/SEBI/ED), fraud/accounting issues, or default/bankruptcy — no auto-cap triggers present",
+      "Other coverage in the period is dominated by order wins and neutral results; no company-specific adverse developments with operational or financial hit were reported",
+      "2026-06-12: Stake sale of 70% in MEL Shipyard was framed as a strategic move; no negative operational consequence was cited in the report"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for MARINE"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for MARINE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MARINE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

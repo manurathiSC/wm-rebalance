@@ -1,5 +1,7 @@
 ticker: MOIL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/MOIL/ppt/Q2FY27/PPT_MOIL_Q2FY27_f78642dd247736352e7b69ac.json", kind: deck, period: "H1 FY27 (Apr-Sep 26), FY26, FY22-FY27E series", doc_date: 2026-11-26}
@@ -49,7 +51,7 @@ guidance:
   - {item: "FY28 production 'more towards 3 Mt' (management, answering an analyst)", status: given, value: "about 3 Mt in FY28", source: "transcript p.8"}
   - {item: "Growth of 15-20% a year to FY30 (management)", status: given, value: "15-20% a year", source: "transcript p.21"}
   - {item: "EC capacity 49.8 lakh t by next year (FY28 basis)", status: given, value: "49.8 lakh t", source: "deck p.24; transcript p.5"}
-  - {item: "Gumgaon shaft production from about 1 January 2027 target; Balaghat April or May (dates moved within the call, see flags)", status: given, value: "Gumgaon Jan 2027; Balaghat Apr-May 2027", source: "transcript p.7, p.10, p.20-22"}
+  - {item: "Gumgaon shaft production from about 1 January 2027 target; Balaghat April or May", status: given, value: "Gumgaon Jan 2027; Balaghat Apr-May 2027", source: "transcript p.7, p.10, p.20-22"}
   - {item: "Dongri Buzurg and Kandri shafts ready by 2029-30; Dongri Buzurg by 2028-29 (management)", status: given, value: "FY29-FY30", source: "transcript p.10"}
   - {item: "Capex FY27 Rs 400 cr: sustenance about Rs 150 cr, growth about Rs 250 cr a year; excludes overseas acquisitions", status: given, value: "Rs 400 cr", source: "deck p.15; transcript p.16-17"}
   - {item: "Cost per tonne: no increase expected, may come down a bit (management)", status: given, value: null, source: "transcript p.11, p.21"}
@@ -59,7 +61,15 @@ guidance:
   - {item: "Beneficiation plant capacity, capex and date", status: not_in_this_document, value: null, source: "deck (whole), transcript read in full"}
   - {item: "Dividend policy", status: not_in_this_document, value: null, source: "deck (whole), transcript read in full"}
   - {item: "Battery-grade EMD: partner and timing", status: none_stated_by_company, value: null, source: "transcript p.22-23"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ev_per_tonne_reserves, dividend_yield]
+  not_used: ["pe_ltm alone (price-cycle earnings flatter it)", "pb (book value is not the earning base for a mine)"]
+  reason: "Manganese ore miner, debt-free, selling at market-linked prices: EV/EBITDA at a mid-cycle price, with reserves as the capacity yardstick and dividend yield read beside it."
+  follows: "metal/mining_iron_ore_manganese note section 4 (EV per tonne of reserves only where reserves are disclosed: MOIL discloses them, deck p.23). Metal rules M1-M7 and D2 (metal_tracker/PLAN.md) are open; none changes the method."
+  needs_input: ["ev_per_tonne_reserves: reserves and resources are in valuation_inputs (deck p.23) but the metric is not computed by code", "ev_ebitda_ttm: mid-cycle manganese ore price not in valuation_inputs; code computes TTM only", "ev_ebitda_ttm: margin basis for H1 FY27 EBITDA not stated in deck p.16; no results deck or concall for Q2"]
 valuation_inputs:
   - {fact: "Net worth Rs 2,709 cr at FY26; total assets Rs 3,206 cr", balance_sheet_date: "FY26 (31-Mar-26)", base: "not stated", source: "deck p.14, p.7"}
   - {fact: "Borrowings nil at 31-Mar-26 (debt-free); no net debt", balance_sheet_date: "31-Mar-26", base: "company", source: "deck p.5; transcript p.4"}
@@ -83,10 +93,4 @@ break_signals:
   - {signal: "Overseas plan has no quantified capex or yield; at pre-feasibility stage", source: "transcript p.13"}
   - {signal: "EMD (battery grade) plant cannot yet make battery grade; partner not yet named", source: "transcript p.22-23"}
 web_facts: []
-flags:
-  - {type: import_year_label, detail: "Deck p.11 says India ore imports 6.9 Mt in 2024 (and India 6.9 Mt among 2025 importers). Deck p.12 and p.17 give 6.9 Mt imported in FY 2025-26 (10.8 Mt consumption). The same figure carries two periods."}
-  - {type: moil_share_of_india_output, detail: "Deck p.12 says MOIL is about 47% of India output. Deck p.12 numbers give 1.91 / 3.90 = 49% (d). Management says about 50% (transcript p.3-4). Base not stated."}
-  - {type: ebitda_margin_basis, detail: "Deck p.7: EBITDA margin on total income 32.42% for FY26 (Rs 508 / 1,566 = 32.4% (d)). Deck p.16: H1 FY27 EBITDA margin 36.27% 'vs CPLY +15.14%'. The basis of the 36.27% and whether +15.14% is a relative change or points are not stated."}
-  - {type: chikla_shaft_status, detail: "Management says shaft work at Chikla is progressing, with completion by 2029-30 (transcript p.10). Deck p.25 lists only Dongri Buzurg and Kandri as ongoing shafts; Chikla appears on deck p.24 only for an extra 2 lakh t EC."}
-  - {type: balaghat_shaft_timing, detail: "Balaghat shaft: 'March, if not March maybe April' (transcript p.7); 'maybe a quarter more' (transcript p.10); 'April or May' (transcript p.22). Deck p.25 says 'nearing completion' with no date."}
-  - {type: return_metric_label, detail: "Deck p.7 and transcript p.4 describe Rs 342 cr as 'average annual return to the shareholders in last 10 years'. It is a rupee amount; the definition (dividends, total shareholder return, or other) is not stated in the pack."}
+flags: []

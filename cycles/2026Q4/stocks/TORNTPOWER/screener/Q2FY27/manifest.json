@@ -1,0 +1,16 @@
+{
+  "ticker": "TORNTPOWER",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/TORNTPOWER/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.torrentpower.com/public/pdf/investors//TorrentPower-Earnings-Nov04-2026.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23427817/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=da3de518-8988-4166-a9fe-09c4a9838193.pdf",
+    "rec": "https://www.torrentpower.com/public/pdf/investors//Audio%20Transcript%20Q2%20FY27.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

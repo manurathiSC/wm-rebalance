@@ -1,0 +1,116 @@
+{
+  "part": "combined",
+  "ticker": "LODHA",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Real estate / property developer (India)",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 8,
+  "brs": 8,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record operating delivery: revenue INR 50 billion (+43% YoY), adjusted EBITDA INR 21.5 billion (+79% YoY), PAT INR 13.7 billion (>2x YoY) with margin step-up (EBITDA 43%, PAT 26.9%)",
+      "Cash-generation-led growth: collections INR 42.1 billion driving INR 18.9 billion OCF and net debt reduced below INR 50 billion; leverage ~0.2x ND/E",
+      "Concrete monetization win: DC park land sold at ~INR 420 million per acre vs ~INR 210 million in prior CY25 deals; total land-sale pre-sales ~INR 1,200 crore with ~INR 600 crore PAT contribution",
+      "Guidance and pipeline: FY27 PAT ~INR 41 billion and pre-sales INR 240 billion reiterated; >20 launches with ~INR 250 billion GDV planned including first NCR launch and expansion in Bangalore/Pune",
+      "Near-term sales visibility: July started well; Q2 pre-sales expected at INR 50 billion or more as launch calendar resumes after Q1 deferral",
+      "Multi-year annuity/data center strategy: plan to monetize ~150 acres over 3–4 years (~INR 10,000 crore sales) with validated demand from AWS/STT/Digital Edge and ~3 GW power availability"
+    ],
+    "rss": [
+      "Input-cost headwind quantified: energy-intensive materials could lift construction costs by ~1%–1.5%, potentially compressing project EBITDA by ~35–75 bps absent price action",
+      "Geopolitical uncertainty (Middle East) acknowledged as creating demand and cost volatility, though management does not see a material FY27 delivery impact currently",
+      "Supply-chain risk moderated: ~95% domestic sourcing and no availability constraints flagged",
+      "Pricing power as mitigation: planned 5%–7% price increases across micro markets to help offset cost inflation while preserving affordability",
+      "Balance-sheet resilience: strong OCF and low leverage (~0.2x ND/E) support capacity to absorb operational volatility; no legal/regulatory/governance issues disclosed on the call"
+    ],
+    "bos": [
+      "Both covering brokers rate Buy with target prices INR 1,430–1,465 vs CMP INR 1,199–1,311, indicating meaningful upside conviction",
+      "Named, company‑specific catalyst: Palava data‑center land monetisation and powered‑shell leasing, including a completed Digital Edge land deal at ~INR 42.5 crore/acre (vs ~INR 21 crore/acre earlier), plus a planned 1GW power‑shell portfolio and annuity income roadmap (>INR 20–30b by FY32)",
+      "FY27 execution triggers are explicit: reiterated pre‑sales guidance of ~INR 240b and a 21‑launch pipeline with stated GDV, with 1HFY27 expected to contribute ~40% of annual sales",
+      "Improving cash generation/deleveraging supports execution of catalysts: collections up 46% YoY to INR 42b and OCF ~INR 18b in 1QFY27; net debt reduced by ~INR 4.5b to INR 42.05b (ND/E ~0.2x) per broker detail",
+      "Cross‑broker corroboration on the same thesis pillars — launch pipeline, Palava land/DC monetisation, and transition to recurring rental/RentCo under a SoTP/NAV‑premium framework"
+    ],
+    "brs": [
+      "Most material broker‑flagged risk: dependency on timely land monetisation and strong collections to fund development and deleveraging — delays or weaker pricing would pressure OCF and reverse the net‑debt trend (explicitly cited by both brokers)",
+      "Execution risk on data‑centre leasing and power‑shell development — leasing discussions and construction timing are critical; if hyperscaler/colocator demand disappoints, the annuity/RentCo thesis weakens",
+      "Macro/market risks flagged: potential slowdown in MMR/Pune housing demand, interest‑rate increases, and geopolitical uncertainty that has already deferred some launches; NRI buyer softness risk noted",
+      "Cost risks: sustained higher energy prices could lift construction costs by 1–1.5%, compressing project‑level EBITDA margins; supply‑chain/construction‑cost inflation cited",
+      "Broker sentiment remains aligned on Buy with no governance/regulatory flags, indicating risks are operational/macro rather than severe or credibility‑related"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 39,
+      "broker": 41,
+      "news": 0
+    },
+    "max_age_days": 41,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/LODHA/concall/Q1FY27/score_6a6c191601da9335ffb5f5d6.json",
+      "anchor_date": "2026-07-30T16:25:04.000Z",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6c191601da9335ffb5f5d6",
+        "run_name": "LODHA_Q1FY27_6a6c191601da9335ffb5f5d6"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/LODHA/broker/Q1FY27/score_1eb8255b77881cf94d3b7f57_n2.json",
+      "anchor_date": "2026-07-28",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "1eb8255b77881cf94d3b7f57",
+          "11e83f0dd5719cada5d8e25b"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/LODHA/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:11+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

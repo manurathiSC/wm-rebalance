@@ -1,5 +1,7 @@
 ticker: CUMMINSIND
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/CUMMINSIND/broker/Q2FY27/Main_CUMMINSIND_Q2FY27_2e88e181aea9dddb798b307a.json", kind: broker, period: "Q2 FY27 (results); FY26-FY29E estimates", doc_date: 2026-11-17}
@@ -10,7 +12,7 @@ template_fit_reason: "Power-gen gensets and industrial engines are equipment. Di
 template_fit_source: "concall: transcript_Nov_2026.txt p.3-4; broker p.1"
 segments:
   - {name: "Power generation (domestic, gensets)", what_it_does: "Diesel gensets; LHP, mid-range, heavy duty and data-centre (incl. high-HP) sales", share: "Rs 1,308 cr = 40% of Q2 sales (d) 1,308 / 3,247", base: "Q2 FY27 sales; consolidated/standalone not stated", source: "concall: transcript_Nov_2026.txt p.3-4"}
-  - {name: "Data-centre gensets (inside power gen)", what_it_does: "High-HP gensets for co-location and hyperscalers; QSK60 engine", share: "30-40% of power-gen sales (range, changes each quarter); see flags", base: "power-gen sales", source: "concall: transcript_Nov_2026.txt p.8, p.14"}
+  - {name: "Data-centre gensets (inside power gen)", what_it_does: "High-HP gensets for co-location and hyperscalers; QSK60 engine", share: "30-40% of power-gen sales (range, changes each quarter)", base: "power-gen sales", source: "concall: transcript_Nov_2026.txt p.8, p.14"}
   - {name: "Distribution", what_it_does: "Sales and service network for the company's products, domestic", share: "Rs 900 cr = 28% of Q2 sales (d) 900 / 3,247; +13% YoY", base: "Q2 FY27 sales; base not stated", source: "concall: transcript_Nov_2026.txt p.3-4"}
   - {name: "Industrials (domestic)", what_it_does: "Construction, railways, compressors, mining, marine, defence, oil and gas, parts", share: "Rs 406 cr = 13% of Q2 sales (d) 406 / 3,247; +5% YoY", base: "Q2 FY27 sales; base not stated", source: "concall: transcript_Nov_2026.txt p.3-4"}
   - {name: "Exports", what_it_does: "High-HP and LHP exports to Europe, LAU, Asia-Pacific, Middle East", share: "Rs 555 cr = 17% of Q2 sales (d) 555 / 3,247; +2% YoY", base: "Q2 FY27 sales", source: "concall: transcript_Nov_2026.txt p.3-4"}
@@ -18,7 +20,7 @@ segments:
 company_leads_with:
   - {fact: "Q2 FY27 operating profit Rs 506 cr, -27.1% YoY; OPM 15.3% vs 21.9% a year earlier (-658 bps); GPM 32.1% vs 36.5%", period: "Q2 FY27", base: "not stated in broker table", source: "broker p.2"}
   - {fact: "Management attributes most of the margin fall to inflationary commodity costs; mix a small part", period: "Q2 FY27", base: "n/a", source: "concall: transcript_Nov_2026.txt p.5"}
-  - {fact: "Sales Rs 3,247 cr, +4% YoY; PBT Rs 601 cr, -28.4% YoY", period: "Q2 FY27", base: "not stated", source: "concall: transcript_Nov_2026.txt p.3 (see flags: broker shows 3,301)"}
+  - {fact: "Sales Rs 3,301 cr, +4% YoY; PBT Rs 641 cr, -22.2% YoY", period: "Q2 FY27", base: "not stated", source: "broker p.2 (concall p.3 shows 3,247 and 601, -28.4%)"}
   - {fact: "Power-gen domestic Rs 1,308 cr, -2% YoY and -8% QoQ; distribution Rs 900 cr, +13% YoY", period: "Q2 FY27", base: "domestic", source: "concall: transcript_Nov_2026.txt p.3-4"}
   - {fact: "Phased price increases taken since last quarter; pricing lags because the company executes orders at contracted prices; price changes apply to new orders", period: "Q2 FY27 and outlook", base: "n/a", source: "concall: transcript_Nov_2026.txt p.3, p.11, p.15"}
   - {fact: "Data centres are 30-40% of power-gen sales (a range; management says the share changes each quarter)", period: "Q2 FY27", base: "power-gen sales", source: "concall: transcript_Nov_2026.txt p.8, p.14"}
@@ -29,10 +31,10 @@ kpis:
   - {id: distribution_sales, name_in_document: "Distribution business sales", unit: "Rs cr", disclosed: yes, where: "concall p.3-4; broker p.2 (+13% y-o-y)", kind: own, latest: {value: 900, period: "Q2 FY27", base: "domestic", source: "concall: transcript_Nov_2026.txt p.3"}}
   - {id: industrial_domestic_sales, name_in_document: "Industrial domestic business sales", unit: "Rs cr", disclosed: yes, where: "concall p.3; broker p.2 (industrials +5%)", kind: own, latest: {value: 406, period: "Q2 FY27", base: "domestic", source: "concall: transcript_Nov_2026.txt p.3"}}
   - {id: exports_sales, name_in_document: "Exports", unit: "Rs cr", disclosed: yes, where: "concall p.3-4; broker p.2 (exports +2% in concall)", kind: own, latest: {value: 555, period: "Q2 FY27", base: "exports", source: "concall: transcript_Nov_2026.txt p.3"}}
-  - {id: total_sales, name_in_document: "Net Sales", unit: "Rs cr", disclosed: yes, where: "concall p.3; broker p.2", kind: own, latest: {value: 3247, period: "Q2 FY27", base: "not stated", source: "concall: transcript_Nov_2026.txt p.3"}, alt_value: {value: 3301, source: "broker p.2 (see flags)"}}
+  - {id: total_sales, name_in_document: "Net Sales", unit: "Rs cr", disclosed: yes, where: "concall p.3; broker p.2", kind: own, latest: {value: 3301, period: "Q2 FY27", base: "not stated", source: "broker p.2"}}
   - {id: operating_margin, name_in_document: "OPM (%)", unit: "%", disclosed: yes, where: "broker p.2 only; not in concall", kind: own, latest: {value: 15.3, period: "Q2 FY27", base: "not stated", source: "broker p.2"}}
   - {id: gross_margin, name_in_document: "GPM (%)", unit: "%", disclosed: yes, where: "broker p.2 only; concall gives direction only", kind: own, latest: {value: 32.1, period: "Q2 FY27", base: "not stated", source: "broker p.2"}}
-  - {id: pbt, name_in_document: "Profit before tax", unit: "Rs cr", disclosed: yes, where: "concall p.3; broker shows PBT in table p.2", kind: own, latest: {value: 601, period: "Q2 FY27", base: "not stated", source: "concall: transcript_Nov_2026.txt p.3"}, alt_value: {value: 641, source: "broker p.2 (see flags)"}}
+  - {id: pbt, name_in_document: "Profit before tax", unit: "Rs cr", disclosed: yes, where: "concall p.3; broker shows PBT in table p.2", kind: own, latest: {value: 641, period: "Q2 FY27", base: "not stated", source: "broker p.2"}}
   - {id: adjusted_pat, name_in_document: "Adjusted PAT", unit: "Rs cr", disclosed: yes, where: "broker p.2 only", kind: own, latest: {value: 453, period: "Q2 FY27", base: "not stated", source: "broker p.2"}}
   - {id: data_centre_share_of_power_gen, name_in_document: "Data centre share of power-gen sales", unit: "%", disclosed: yes, where: "concall p.8, p.14 (range)", kind: own, latest: {value: "30-40 (range)", period: "Q2 FY27", base: "power-gen sales", source: "concall: transcript_Nov_2026.txt p.8, p.14"}}
   - {id: export_geography_mix, name_in_document: "Export split by region", unit: "% of exports (basis not stated)", disclosed: yes, where: "concall p.9", kind: own, latest: {value: "Europe 29, LAU 28, Asia-Pacific 22, Middle East 15 (sum 94; remainder not stated)", period: "Q2 FY27", base: "exports", source: "concall: transcript_Nov_2026.txt p.9"}}
@@ -46,7 +48,15 @@ guidance:
   - {item: "Capacity (QSK60, suppliers)", status: not_in_this_document, value: null, source: "concall: transcript_Nov_2026.txt p.4 (ramp-up, no numbers); broker p.1 (none stated)"}
   - {item: "Delivery lead time (QSK60, imported gensets)", status: none_stated_by_company, value: null, source: "concall: transcript_Nov_2026.txt p.11 ('we can't share lead time')"}
   - {item: "Full-year or FY27 sales / margin guidance", status: none_stated_by_company, value: null, source: "concall: transcript_Nov_2026.txt p.17; broker p.1 ('refrained from offering guidance')"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, end_market_sales_growth]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Gensets and engines for power, infra and data-centre demand; no order book is disclosed, so P/E on the 5-year average EPS is read with end-market sales growth, with power-gen growth shown with and without data centres."
+  follows: "infra/capital_goods note section 4 (end-market sales growth in place of order growth); ai_dc/power_backup uses the same method"
+  needs_input: ["end_market_sales_growth: power-gen sales growth with and without data-centre share (concall p.3-4, p.8, p.14), not computed by code", "data-centre share of power-gen sales is a range that changes each quarter (30-40%); no fixed input", "net debt: cash of about Rs 38-40 bn is an analyst figure on the call, not a company figure (concall p.13); code net debt is the FY-end DB figure", "operating margin fell in Q2 FY27 on input costs (note section 9): read EV/EBITDA against the margin trend"]
 valuation_inputs:
   - {fact: "Market cap Rs 1,12,321 cr at CMP Rs 4,052 (broker report, 2026-11-17)", share_count: "not stated; no fundraise in the documents; (d) 1,12,321 / 4,052 = 27.7 cr shares", source: "broker p.1"}
   - {fact: "Broker target price Rs 5,200, described as a downgrade; previous target not given in the document", date: "2026-11-17", source: "broker p.1"}
@@ -66,10 +76,4 @@ break_signals:
   - {signal: "Broker: 'tepid' revenue, +4%; broker cut FY27E margin estimate (OPM 18.0% vs 21.4% FY26)", source: "broker p.1"}
 web_facts: []
 flags:
-  - {type: total_mismatch, detail: "Q2 FY27 net sales Rs 3,301 cr (broker p.2) vs Rs 3,247 cr (concall p.3); Q2 FY26 Rs 3,170 cr (broker p.2) vs Rs 3,122 cr (concall p.3); Q1 FY27 Rs 3,426 cr (broker p.2) vs Rs 3,375 cr (concall p.3)"}
-  - {type: total_mismatch, detail: "Q2 FY27 PBT Rs 641 cr, -22.2% YoY (broker p.2, from table) vs Rs 601 cr, -28.4% YoY (concall p.3)"}
-  - {type: total_mismatch, detail: "Power-gen split: LHP 98 + mid-range 236 + heavy duty 142 = 476; rest 'all the data center business' = (d) 1,308 - 476 = 832 = 64% of power-gen (concall p.8), against a stated data-centre share of 30-40% (concall p.8 and p.14)"}
-  - {type: total_mismatch, detail: "Domestic: power-gen 1,308 + distribution 900 + industrial 406 = (d) 2,614, against stated domestic 2,692 (concall p.3); exports HHP 268 + LHP 226 = (d) 494, against stated exports 555 (concall p.3-4)"}
-  - {type: total_mismatch, detail: "Broker growth view: CAGR 16% revenue / 14% PAT for FY26-29E (broker p.1, snapshot) vs ~17% / 16% over FY2025-FY2028E (broker p.1, Our Call)"}
-  - {type: suspect, detail: "Broker valuation table rows look shifted (broker p.1): adjusted PAT growth row shows 85.9% for FY26, but (d) 2,380 / 1,906 - 1 = 24.9%; the EPS row shows 24.9 for FY26 and -1.6 for FY27E, which matches the PAT growth (d) 2,343 / 2,380 - 1 = -1.6%"}
-  - {type: total_mismatch, detail: "Construction Rs 130 cr and railways Rs 120 cr (broker p.1) vs construction Rs 131 cr and rail Rs 117 cr (concall p.10)"}
+  - {type: total_mismatch, detail: "Q2 FY27 PBT: Rs 641 cr, -22.2% YoY (broker p.2, used) vs Rs 601 cr, -28.4% YoY (concall p.3)"}

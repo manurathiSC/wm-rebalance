@@ -1,0 +1,1695 @@
+# KPI EXTRACTION FORM: SHREECEM
+ticker: SHREECEM
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/SHREECEM.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/SHREECEM/broker/Q2FY27/Main_SHREECEM_Q2FY27_1f344925db3d8676a8e3c984.json (broker) pages 1-9 (9 page markers)
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/OverallSummary_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | india_volume | Sales volume (India) | mt | own | broker p.3 (Exhibit 1, 2); concall Pos | Q2 FY27 | India
+K02 | consolidated_volume | Consolidated volume | mt | own | broker p.1; concall Pos | Q2 FY27 | consolidated
+K03 | blended_realisation | Blended realisation | Rs/t | own | broker p.3 (Exhibit 1, 3) | Q2 FY27 | standalone
+K04 | ebitda_per_t | Blended EBITDA | Rs/t | own | broker p.3 (Exhibit 1, 4) | Q2 FY27 | standalone
+K05 | ebitda_margin | EBITDA margin | % | own | broker p.3 | Q2 FY27 | standalone
+K06 | power_fuel_pt | Power and fuel cost | Rs/t | own | broker p.3 (Exhibit 1, 5) | Q2 FY27 | standalone
+K07 | freight_pt | Freight cost | Rs/t | own | broker p.3 (Exhibit 1, 6) | Q2 FY27 | standalone
+K08 | landed_fuel | Landed fuel cost | Rs/kcal | own | broker p.2; concall Neg | Q2 FY27 | not stated
+K09 | pet_coke_share | Pet coke share of fuel mix | % | own | broker p.2 | Q2 FY27 | not stated
+K10 | capacity_utilisation | Capacity utilisation | % | own | broker p.3 (Exhibit 1) | Q2 FY27 | not stated | SHARED (infra/cement): Capacity utilisation
+K11 | trade_share_volume | Trade share of volume | % | own | broker p.2 | Q2 FY27 | volume
+K12 | tsr | Thermal substitution rate | % | own | concall Pos, Plan | Q2 FY27 (approx.) | not stated
+K13 | green_electricity_share | Green electricity share of consumption | % | own | concall Pos | Q2 FY27 | not stated
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | Volume growth | as printed | PPT | Q2 FY27 | infra/cement: MT sold YoY; vs industry growth | same as profile kpi india_volume? (fill from it if it is the same item)
+S03 | ebitda_per_tonne | EBITDA per tonne | as printed | PPT | Q2 FY27 | infra/cement: Rs/t vs the previous year and the company's target | same as profile kpi ebitda_per_t? (fill from it if it is the same item)
+S04 | realisation_cost_per_tonne | Realisation and cost per tonne | as printed | PPT | Q2 FY27 | infra/cement: price per tonne; power and fuel cost per tonne
+S05 | capacity_additions | Capacity additions | as printed | PPT | Q2 FY27 | infra/cement: MTPA added vs plan; acquisitions integrated
+S06 | net_debt | Net debt | as printed | PPT (half-year balance sheet); DB net debt at FY-end (same date) | Q2 FY27 | infra/cement: net debt trend through the capex cycle
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_fy27_full_year_volume | FY27 full-year volume | given | concall: Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated | as stated by the company
+G02 | guidance_installed_capacity | Installed capacity | given | concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.1; perimeter not stated | as stated by the company
+G03 | guidance_meghalaya_plant_commissioning | Meghalaya plant commissioning | given | concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; broker p.2; perimeter: this plant | as stated by the company
+G04 | guidance_landed_fuel_cost_next_quarter | Landed fuel cost next quarter | given | broker p.2; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated | as stated by the company
+G05 | guidance_q3_cost_and_realisation_direction | Q3 cost and realisation direction | given | broker p.2; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated | as stated by the company
+G06 | guidance_capex | Capex | given | broker p.1; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated | as stated by the company
+G07 | guidance_effective_tax_rate_fy27 | Effective tax rate FY27 | given | concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated; conflicts with broker FY27E, see flags | as stated by the company
+G08 | guidance_uae_volume_fy27 | UAE volume FY27 | given | broker p.1; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter: UAE subsidiary | as stated by the company
+G09 | guidance_renewable_capacity | Renewable capacity | given | concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter not stated | as stated by the company
+G10 | guidance_premium_share | Premium share | given | broker p.1; concall: Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json; perimeter: trade premium share, base as stated | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: SHREECEM
+ticker: SHREECEM
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/SHREECEM/broker/Q2FY27/Main_SHREECEM_Q2FY27_1f344925db3d8676a8e3c984.json | broker | Q2FY27 | 2026-10-26; broker Systematix Shares and Stocks (India) Limited
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/OverallSummary_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.txt | concall_summary | Q2FY27 | 2026-10-29
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json | concall_summary | Q2FY27 | 2026-10-29
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json | concall_summary | Q2FY27 | 2026-10-29
+- cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json | concall_summary | Q2FY27 | 2026-10-29
+NOTE: no deck for Q2FY27; the latest broker report is used instead (Systematix Shares and Stocks (India) Limited, processed_at 2026-10-26T12:50:16.321780+00:00)
+
+===== FILE: cycles/2026Q4/stocks/SHREECEM/broker/Q2FY27/Main_SHREECEM_Q2FY27_1f344925db3d8676a8e3c984.json (broker) =====
+broker_name: Systematix Shares and Stocks (India) Limited
+report_date: 2026-10-26
+analysts: Sudeep Anand, Khushi Jain, Prathmesh Kamath
+rating: Buy; target_price: 28245 INR; previous_target_price: 29185; current_market_price: 22735
+investment_hypothesis (machine-written): Shree Cement is delivering strong volume growth driven by deeper market penetration and a higher contribution from premium products, supporting outperformance versus industry volumes. The company is expanding capacity (including a 3mtpa commissioning at Union Cement in the UAE and planned ramp-up of the Meghalaya integrated plant) and is targeting higher premium-product mix, which should lift realizations if execution continues. However, margins remain constrained by elevated landed fuel costs and a shift in fuel mix that has only partially mitigated cost inflation; near-term recovery depends on pricing improvement and the extent of fuel-cost pass-through. The valuation is anchored to a TP of Rs 28,245 based on 15x EV/EBITDA on FY28E, and the buy call assumes the mix, pricing and capacity ramp-up all progress as guided.
+risk_factors (machine-written):
+- Sustainability of price hikes and realizations — near-term recovery depends on continued pricing improvement as stated by management.
+- Elevated and rising landed fuel costs and incomplete fuel-cost pass-through to customers.
+- Benefit from reduced pet coke share has yet to offset overall fuel-cost inflation.
+- Weak monsoon could weigh on rural demand and depress domestic volumes.
+- Sustainability of freight optimisation savings remains unproven and may reverse.
+- Execution risk on capacity expansion (Meghalaya integrated plant commissioning and ramp-up of new capacity).
+- If premium-product demand does not grow to targeted levels, realization and margin assumptions will be at risk.
+- Working-capital and capex funding requirements could pressure cash flow if launches or ramp-ups are delayed.
+catalysts (machine-written):
+- Sustained pricing recovery and realizations improving in Q3 and H2 as management expects.
+- Continued volume growth and market share gains from deeper regional penetration and trade strategy.
+- Freight optimisation delivering sustainable cost savings from shorter runs and data-led measures.
+- Successful commissioning and ramp-up of new capacity (Union Cement 3mtpa and Meghalaya plant) increasing total capacity.
+- Higher premium-product mix reaching management’s targeted contribution, improving blended realizations.
+
+--- page 1 ---
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Investors are advised to refer through disclosures made at the end of the research report.  
+1 
+Shree Cement Ltd 
+Strong Volume Momentum Continues; Maintain BUY 
+Shree Cement (SRCM) delivered strong volume growth in Q2FY27, supported by 
+deeper market penetration, improved customer reach and a higher contribution 
+from premium products. However, profitability remained under pressure from 
+elevated fuel costs, with the benefits of volume growth insufficient to offset cost 
+inflation but beats our estimate. While management expects demand to remain 
+supportive and pricing to improve in H2FY27, the near-term earnings recovery will 
+depend on the sustainability of price hikes and the extent of fuel-cost pass-through. 
+Volume growth remains strong, and beats estimates as domestic sales volumes rose 
+17.8% YoY to 9.3mt, while consolidated volumes increased 14% to 10.5mt, supported 
+by broad-based regional growth and deeper market penetration. Management 
+expects Shree Cement to outperform industry volume growth in H2FY27, although a 
+weak monsoon could weigh on rural demand. 
+Realisation recovery remains gradual. Domestic realisations increased 1% YoY to Rs 
+5,486/t, while premium products rose to 28.7% of trade volumes from 21.1% a year 
+ago, supporting the longer-term realisation outlook. October pricing improved over 
+September, and management expects better realisations in Q3FY27; however, the 
+recovery will depend on demand-supply conditions and the sustainability of price 
+hikes. 
+Fuel costs continue to constrain margins. EBITDA was flattish YoY to Rs 8.5bn, lagging 
+volume growth, while EBITDA/t declined 15% YoY to Rs 912, still beating the estimate 
+by 11%. Landed fuel costs rose to Rs 2.09/kcal from Rs 1.66/kcal a year ago, with 
+management expecting a further increase to Rs 2.15–2.20/kcal in the coming quarter. 
+Shree has reduced pet coke’s share in its fuel mix to 11% from 66% a year ago, but this 
+shift has yet to offset cost inflation. However, the company has taken a price hike in 
+Sept and Oct, which would offset the cost. Also, premium product prices are higher by 
+Rs25-50/bag vs. base cement.  
+Capex is estimated to be nearly Rs 16-17 bn in FY27 as Rs9 bn has already been spent 
+in H1FY27. SRCM’s subsidiary Union Cement commissioned 3mtpa in the UAE, 
+reaching to a total capacity of 7mtpa. H1 volume is nearly 2.1 mtpa, while full year is 
+estimated to be nearly 4-5mtpa owing to new capacity. Overall, the company is quite 
+confident of reaching 80 mtpa capacity over the next 2-3 years. 
+Valuation & outlook: Overall, the company targets premium product contribution to 
+the total volume to reach 40% from the current 28.7%. The company’s key markets, 
+North, East and South, are seeing strong growth, and the company is regaining market 
+share, which is clearly visible over the last two quarters. At 17.3x/13.4x FY27E/FY28E 
+EV/EBITDA, valuations appear attractive. We cut our TP marginally to Rs 28,245 from 
+earlier Rs 29,185 based on 15x EV/EBITDA on FY28E vs earlier 16x to factor in adverse 
+fuel price movement. We maintain a BUY rating on the stock.   
+ 
+ 
+ 
+ 
+Systematix 
+Institutional Equities 
+26 October 2026 
+RESULT UPDATE 
+Sector: Cement 
+Rating: BUY 
+CMP: Rs 22,735 
+Target Price: Rs 28,245 
+Stock Info 
+ 
+Sensex/Nifty 
+73,123.83/ 22,600 
+Bloomberg 
+SRCEM IN 
+Equity shares (mn) 
+36 
+52-wk High/Low 
+Rs.29,709.3/ 21,365 
+Face value 
+Rs.10 
+M-Cap  
+Rs.822Bn/ USD 9Bn 
+3-m Avg traded value 
+USD 9.3Mn 
+ 
+ 
+ 
+Financial Snapshot (Rs bn) 
+Y/E  Mar 
+FY26 
+FY27E 
+FY28E 
+Sales 
+193 
+236 
+265 
+EBITDA 
+42 
+45 
+57 
+PAT 
+17 
+20 
+27 
+EPS (Rs) 
+472.9 
+559.9 
+751.1 
+PE (x) 
+52.8 
+44.6 
+33.2 
+EV/EBITDA (x) 
+20.0 
+17.3 
+13.4 
+RoE (%) 
+7.8 
+8.7 
+10.9 
+RoCE (%) 
+11.0 
+10.9 
+13.5 
+Dividend yield (%) 
+0.6 
+0.7 
+0.9 
+Shareholding pattern (%) 
+ 
+Sep-26 
+Jun-26 
+Mar-26 
+Promoter 
+62.6 
+62.6 
+62.6 
+–Pledged 
+- 
+- 
+- 
+FII 
+8.5 
+8.2 
+8.9 
+DII 
+16.5 
+16.4 
+15.8 
+Others 
+12.5 
+12.6 
+12.5 
+Stock Performance (1-year) 
+ 
+0
+10,000
+20,000
+30,000
+40,000
+Oct-25
+Nov-25
+Dec-25
+Jan-26
+Feb-26
+Mar-26
+Apr-26
+May-26
+Jun-26
+Jul-26
+Aug-26
+Sep-26
+Oct-26
+SRCM
+Sensex
+Sudeep Anand 
+sudeepanand@systematixgroup.in 
++91 22 6704 8085 
+Khushi Jain 
+khushijain@systematixgroup.in 
++91 22 6704 8017 
+Prathmesh Kamath 
+prathmeshkamath@systematixgroup.in 
++91 22 6704 8022
+
+--- page 2 ---
+26 October 2026 
+ 
+2 
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Shree Cement Ltd 
+ 
+Q2FY27 Concall Highlights 
+• 
+Volume growth and market share gains: Management expects Shree Cement to 
+continue growing ahead of the industry, supported by deeper market penetration 
+and healthy demand from infrastructure-led segments. While industry demand 
+growth is estimated at 7–10%, the company remains confident of outperforming 
+the industry, with growth broadly balanced across regions. 
+• 
+Fuel costs remain a key margin headwind: Landed fuel cost increased to Rs 
+2.09/kcal in Q2FY27 from Rs 1.66/kcal a year ago and Rs 1.95/kcal in Q1FY27 and 
+is expected to rise further to Rs 2.15–2.20/kcal in the coming quarter. In response 
+to elevated pet coke prices, the company has reduced pet coke’s share in its fuel 
+mix to 11% from 66% a year ago, although the benefit of this shift has yet to offset 
+the overall increase in fuel costs. 
+• 
+Pricing recovery remains critical for margin improvement: Cement prices 
+improved in October compared with September, and management expects Q3 
+realisations to be better than Q2, supported by pricing trends and a higher 
+premium-product mix. However, the extent of recovery will depend on demand-
+supply dynamics, making the sustainability of price hikes a key monitorable amid 
+continued fuel-cost inflation. 
+• 
+Freight optimisation could support cost savings: Lower freight costs in Q2 were 
+driven by shorter market run lengths, railway discounts and data-led freight 
+optimisation. While management clarified that the savings were not one-off in 
+nature, their sustainability over the coming quarters remains to be established. 
+• 
+Trade remains a strategic priority: Trade accounted for 61% of Q2 volumes, with 
+non-trade contributing the balance, reflecting increased participation in large 
+infrastructure, railway and institutional projects. Management reiterated that the 
+higher non-trade contribution does not signal a shift away from trade, which 
+remains central to the company’s sales strategy. 
+• 
+Capacity expansion and RMC business strengthen growth prospects: Shree 
+Cement commissioned a 3mtpa cement mill at Union Cement Company in the 
+UAE, taking its total capacity there to 7mtpa. The Meghalaya integrated plant 
+remains on track for commissioning in Q4FY28. Meanwhile, the RMC business 
+continues to scale up, with management highlighting the potential for improved 
+operating leverage as newer plants ramp up.
+
+--- page 3 ---
+26 October 2026 
+ 
+3 
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Shree Cement Ltd 
+ 
+Exhibit 1: Result snapshot 
+Particulars (Rs bn) 
+Q2FY27 
+Q1FY27 
+Q2FY26 
+YoY (%) 
+QoQ (%) 
+Our 
+Estimates 
+Deviation 
+(%) 
+Revenue (Incl.OOI) 
+51.1 
+56.2 
+43.0 
+18.7 
+(9.2) 
+46.2 
+10.6 
+EBITDA 
+8.5 
+10.7 
+8.5 
+(0.2) 
+(20.9) 
+7.1 
+20.2 
+EBITDA Margin (%) 
+16.6 
+19.1 
+19.8 
+(15.9) 
+(13.0) 
+ 
+ 
+PBT 
+3.0 
+6.3 
+4.0 
+(25.0) 
+(52.4) 
+ 
+ 
+Tax 
+1.4 
+2.0 
+1.3 
+11.0 
+(29.0) 
+ 
+ 
+Effective Tax Rate (%) 
+46.1 
+30.9 
+31.2 
+47.9 
+49.1 
+ 
+ 
+Recurring PAT 
+2.1 
+4.4 
+2.8 
+(25.9) 
+(53.1) 
+2.0 
+3.5 
+Reported PAT 
+2.1 
+4.4 
+2.8 
+(25.9) 
+(53.1) 
+ 
+ 
+Blended Realisation (Rs/tn) 
+5,486 
+5,360 
+5,447 
+0.7 
+2.3 
+ 
+ 
+Total volumes (mt) 
+9.3 
+10.5 
+7.9 
+17.8 
+(11.2) 
+8.6 
+8.1 
+Capacity Utilisation (%) 
+49 
+60 
+46 
+7.0 
+(18.6) 
+ 
+ 
+Blended EBITDA (Rs/tn) 
+912 
+1,024 
+1,078 
+(15.3) 
+(10.9) 
+821 
+11.2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Per ton cost (Rs) 
+Q2FY27 
+Q1FY27 
+Q2FY26 
+YoY (%) 
+QoQ (%) 
+ 
+ 
+Raw Material Cost 
+569 
+640 
+683 
+(16.7) 
+(11.1) 
+ 
+ 
+Staff Cost 
+307 
+275 
+325 
+(5.7) 
+11.7 
+ 
+ 
+Power and Fuel Cost 
+1,747 
+1,412 
+1,316 
+32.8 
+23.8 
+ 
+ 
+Freight Cost 
+1,097 
+1,246 
+1,193 
+(8.1) 
+(12.0) 
+ 
+ 
+Other Expenditure 
+853 
+763 
+852 
+0.2 
+11.8 
+ 
+ 
+Total Cost 
+4,574 
+4,336 
+4,369 
+4.7 
+5.5 
+4,539 
+0.8 
+Source: Company, Systematix Research 
+Exhibit 2: Quarterly sales volumes rose 18% YoY and declined 11% QoQ   
+ 
+Source: Company, Systematix Research 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8.92 
+8.20 
+8.89 
+9.53 
+9.64 
+7.60 
+8.77 
+9.84 
+8.95 
+7.90 
+8.98 
+10.77 
+10.49 
+9.31 
+0.0
+2.0
+4.0
+6.0
+8.0
+10.0
+12.0
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Sales Volumes (MT)
+
+--- page 4 ---
+26 October 2026 
+ 
+4 
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Shree Cement Ltd 
+ 
+ 
+Exhibit 3: Quarterly NSR was stable YoY and rose 2.3% QoQ  
+ 
+Source: Company, Systematix Research 
+Exhibit 4: EBITDA/tn declined 15% YoY and 11% QoQ  
+ 
+Source: Company, Systematix Research 
+ 
+Exhibit 5: P&F cost rose by 24% QoQ and 33% YoY 
+ 
+Source: Company, Systematix Research  
+Exhibit 6:  Freight Cost/tn down 8% YoY (down 12% QoQ) 
+ 
+Source: Company, Systematix Research 
+5,604 
+5,561 
+5,513 
+5,323 
+5,015 
+4,904 
+4,830 
+5,325 
+5,528 
+5,447 
+4,920 
+5,240 
+5,360 
+5,486 
+0
+1,500
+3,000
+4,500
+6,000
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Blended NSR (Rs/tn)
+1,061 
+1,388 
+1,393 
+950 
+780 
+1,079 
+1,404 
+1,373 
+1,078 
+1,021 
+1,179 
+1,024 
+912 
+0
+200
+400
+600
+800
+1,000
+1,200
+1,400
+1,600
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Blended EBITDA (Rs/tn)
+1,708 
+1,672 
+1,441 
+1,498 
+1,458 
+1,317 
+1,042 
+1,172 
+1,281 
+1,316 
+1,074 
+1,159 
+1,412 
+1,747 
+800
+1,000
+1,200
+1,400
+1,600
+1,800
+2,000
+2,200
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+P&F Cost (Rs/tn)
+1,192 
+1,160 
+1,095 
+1,097 
+1,157 
+1,173 
+1,131 
+1,175 
+1,211 
+1,193 
+1,141 
+1,272 
+1,246 
+1,097 
+700
+800
+900
+1,000
+1,100
+1,200
+1,300
+1,400
+1,500
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Freight costs (Rs/tn)
+
+--- page 5 ---
+26 October 2026 
+ 
+5 
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Shree Cement Ltd 
+ 
+Exhibit 7: RM Cost/tn declined by 17% YoY and 11% QoQ 
+ 
+Source: Company, Systematix Research 
+Exhibit 8: Employee Cost/tn rose by 8% YoY and 12% QoQ 
+ 
+Source: Company, Systematix Research 
+Exhibit 9: Other Expenses/tn were stable YoY and rose 12% QoQ 
+ 
+Source: Company, Systematix Research 
+Exhibit 10:  Margin stood at 17% in Q2FY27 vs. 20% in Q2FY26  
+ 
+Source: Company, Systematix Research 
+Exhibit 11: Change in Estimates 
+Key parameters 
+FY27E 
+FY28E 
+(Rs bn) 
+Old 
+New 
+% Chg 
+Old 
+New 
+% Chg 
+Volume (mtpa) 
+40.1 
+42.4 
+5.6 
+43.3 
+47.1 
+8.8 
+Revenue  
+219.0 
+235.9 
+7.7 
+222.4 
+265.1 
+19.2 
+EBITDA 
+48.7 
+44.9 
+-7.7 
+56.1 
+56.8 
+1.3 
+Net profit  
+21.4 
+20.2 
+-5.6 
+25.8 
+27.1 
+5.0 
+EPS (Rs) 
+593.1 
+559.9 
+-5.6 
+715.1 
+751.1 
+5.0 
+Source: Company, Systematix Research 
+ 
+Exhibit 12: Valuation method - EV/EBITDA (FY28E) 
+FY28E 
+EBITDA 
+Multiple 
+Enterprise Value 
+(Rs bn) 
+(x) 
+(Rs bn) 
+EBITDA 
+57 
+15 
+870 
+Less: net debt / (cash) 
+ 
+ 
+(139) 
+Add: CWIP 
+ 
+ 
+11 
+Equity value 
+ 
+ 
+1,019 
+Target price per share 
+ 
+ 
+28,245 
+Source: Company, Systematix Research 
+646 
+670 
+494 
+372 
+530 
+539 
+616 
+569 
+626 
+683 
+691 
+773 
+640 
+569 
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Raw material costs (Rs/tn)
+263 
+284 
+264 
+247 
+254 
+328 
+270 
+264 
+284 
+325 
+308 
+247 
+275 
+307 
+0
+50
+100
+150
+200
+250
+300
+350
+400
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Employee costs (Rs/tn)
+750 
+714 
+831 
+717 
+667 
+766 
+691 
+743 
+753 
+852 
+685 
+674 
+763 
+853 
+100
+300
+500
+700
+900
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+Other Expenses (Rs/tn)
+18.7
+19.1
+25.2
+26.2
+19.0
+15.9
+22.3
+26.4
+24.8
+19.8
+20.8
+22.2
+19.1
+16.6
+0
+5
+10
+15
+20
+25
+30
+Q1FY24
+Q2FY24
+Q3FY24
+Q4FY24
+Q1FY25
+Q2FY25
+Q3FY25
+Q4FY25
+Q1FY26
+Q2FY26
+Q3FY26
+Q4FY26
+Q1FY27
+Q2FY27
+OPM (%)
+
+--- page 6 ---
+26 October 2026 
+ 
+6 
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Shree Cement Ltd 
+ 
+Exhibit 13: Key assumptions 
+Particulars 
+FY22 
+FY23 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Cement Sales Volume (mt) 
+27.6 
+31.0 
+35.5 
+39.4 
+36.6 
+42.4 
+47.1 
+Blended Realisation (Rs/ton) 
+4,756 
+4,846 
+4,839 
+5,085 
+5,309 
+5,563 
+5619 
+EBITDA (Rs/ton) 
+1,090 
+550 
+737 
+1,480 
+1,178 
+1,495 
+1,576 
+Per-ton costs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Raw material 
+413 
+407 
+515 
+513 
+694 
+648 
+661 
+Employee cost 
+293 
+279 
+264 
+251 
+302 
+310 
+316 
+Power & Fuel 
+937 
+1,601 
+1,410 
+1,135 
+1,202 
+1,167 
+1,132 
+Freight 
+1,176 
+1,205 
+1,135 
+1,054 
+1,202 
+1,194 
+1,170 
+Other expense 
+847 
+804 
+778 
+650 
+731 
+750 
+765 
+Total Cost 
+3,666 
+4,296 
+4,102 
+3,604 
+4,131 
+4,068 
+4,043 
+Source: Company, Systematix Research
+
+--- page 7 ---
+26 October 2026 
+ 
+7 
+Systematix Research is also available on Bloomberg SSSL <Go>, Thomson & Reuters                   Systematix Shares and Stocks (India) Limited 
+Shree Cement Ltd 
+ 
+FINANCIALS (STANDALONE)  
+ Profit & Loss Statement 
+YE: Mar (Rs mn) 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Net Sales 
+1,95,855 1,80,373 
+1,93,105 
+2,35,910 
+2,65,099 
+Growth (%) 
+16.3  
+(7.9) 
+7.1  
+22.2  
+12.4  
+Total Expenditure 
+1,52,220 1,42,006 
+1,51,193 
+1,90,979 
+2,08,257 
+Raw Materials Cost 
+18,317 
+20,208 
+25,392 
+27,426 
+31,124 
+Employee costs 
+9,379 
+9,906 
+11,056 
+13,121 
+14,890 
+Power & Fuel cost 
+56,566 
+44,730 
+43,978 
+68,108 
+71,066 
+Freight 
+40,321 
+41,545 
+43,996 
+50,553 
+55,121 
+Others 
+27,637 
+25,617 
+26,772 
+31,772 
+36,056 
+EBITDA 
+43,635 
+38,368 
+41,912 
+44,931 
+56,842 
+Growth (%) 
+48.3  
+(12.1) 
+9.2  
+7.2  
+26.5  
+EBITDA % 
+22.3  
+21.3  
+21.7  
+19.0  
+21.4  
+Depreciation 
+16,147 
+28,080 
+23,319 
+24,565 
+27,715 
+EBIT 
+27,488.7  10,287.6  
+18,593.2  
+20,365.4  
+29,127.7  
+EBIT margin (%) 
+14.0 
+5.7 
+9.6 
+8.6 
+11.0 
+Other income 
+5,611 
+5,772 
+5,968 
+6,565 
+6,893 
+Interest  
+2,643 
+2,086 
+2,077 
+2,186 
+2,186 
+EBT 
+30,456 
+13,974 
+22,484 
+24,744 
+33,835 
+Tax 
+5,772 
+2,011 
+5,422 
+4,545 
+6,735 
+Effective tax rate (%) 
+19.0 
+14.4 
+24.1 
+18.4 
+19.9 
+Adj PAT  
+24,684 
+11,962 
+17,063 
+20,199 
+27,099 
+Growth (%) 
+85.9 
+-51.5 
+42.6 
+18.4 
+34.2 
+Net Margin (%) 
+12.6  
+6.6  
+8.8  
+8.6  
+10.2  
+(Profit)/loss from JV's/Ass/MI 
+ 
+ 
+ 
+ 
+ 
+Adj. PAT After JVs/Ass/MI  24,684  
+ 11,962  
+ 17,063  
+ 20,199  
+ 27,099  
+Extra-ordinary 
+ -    
+ -    
+ -    
+ -    
+ -   
+Reported PAT  
+ 24,684  
+ 11,962  
+ 17,063  
+ 20,199  
+ 27,099  
+Growth (%) 
+85.9 
+-51.5 
+42.6 
+18.4 
+34.2  
+Source: Company, Systematix Research 
+Balance Sheet 
+YE: Mar (Rs mn) 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Equity share capital 
+361 
+361 
+361 
+361 
+361 
+Reserves & surplus 
+2,03,484 2,11,753 
+2,24,755 
+2,38,311 
+2,57,391 
+Net worth 
+2,03,845 2,12,114 
+2,25,116 
+2,38,672 
+2,57,752 
+Minority Interest 
+ 
+ 
+ 
+ 
+ 
+Secured Loans 
+14,737 
+7,266 
+7,289 
+2,289 
+10,932 
+Unsecured Loans  
+0 
+898 
+8,643 
+8,643 
+0 
+Loan Funds 
+14,737 
+8,164 
+15,932 
+10,932 
+10,932 
+Net Deferred Taxes 
+5,992 
+7,176 
+6,636 
+-8,232 
+-8,232 
+Total Liabilities 
+2,12,589 2,13,102 
+2,34,412 
+2,57,836 
+2,76,916 
+ 
+ 
+ 
+ 
+ 
+Gross Block 
+1,72,923 1,99,986 
+2,37,971 
+2,72,971 
+3,07,971 
+Less: Acc Depreciation 
+1,10,154 1,38,234 
+1,61,553 
+1,86,118 
+2,13,833 
+Net block 
+62,769 
+61,752 
+76,418 
+86,853 
+94,138 
+Capital WIP 
+18,328 
+31,115 
+10,537 
+10,537 
+10,537 
+Investment 
+1,06,753 1,15,962 
+1,40,884 
+1,40,884 
+1,40,884 
+Current Assets 
+80,349 
+61,554 
+66,477 
+68,340 
+88,320 
+Inventories 
+31,462 
+20,754 
+23,328 
+21,745 
+25,394 
+Sundry Debtors 
+9,298 
+7,806 
+10,127 
+8,228 
+9,608 
+Cash and Bank 
+2,971 
+2,310 
+1,838 
+7,184 
+22,134 
+Loans and Advances 
+4,413 
+60 
+61 
+61 
+61 
+Other current assets 
+32204.8 
+30624 
+31123 
+31123 
+31123 
+Current Liab & Prov 
+55,610 
+57,281 
+59,905 
+48,778 
+56,964 
+Current liabilities 
+55,454 
+57,110 
+59,748 
+48,622 
+56,808 
+Provisions 
+156 
+171 
+156 
+156 
+156 
+Net current assets 
+24,740 
+4,273 
+6,572 
+19,562 
+31,356 
+Total Assets 
+2,12,589 2,13,102 
+2,34,411 
+2,57,836 
+2,76,916   
+Source: Company, Systematix Research 
+Cash Flow 
+YE: Mar (Rs mn) 
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+PBT (Ex-Other income) 
+ 30,456  
+ 13,974  
+ 22,484  
+ 18,179  
+ 26,941  
+Depreciation 
+ 16,147  
+ 28,080  
+ 23,319  
+ 24,565  
+ 27,715  
+Interest Provided 
+ 2,643  
+ 2,086  
+ 2,077  
+ 2,186  
+ 2,186  
+Other Non-Cash items 
+ (5,572) 
+ (5,618) 
+ (5,492) 
+ -    
+ -   
+Chg in working cap 
+ (6,238) 
+ 16,392  
+ (4,156) 
+ (7,644) 
+ 3,156  
+Tax paid 
+ (4,400) 
+ (4,282) 
+ (3,304) 
+ (4,545) 
+ (6,735) 
+Operating Cashflow 
+ 33,036  
+ 50,630  
+ 34,929  
+ 32,742  
+ 53,263  
+Capital expenditure 
+ (27,458)  (34,543) 
+ (14,094) 
+ (35,000) 
+ (35,000) 
+Free Cash Flow 
+ 5,578  
+ 16,088  
+ 20,835  
+ (2,258) 
+ 18,263  
+Other income 
+ 782  
+ 2,445  
+ 2,021  
+ 6,565  
+ 6,893  
+Investments 
+ 13,174  
+ (4,279) 
+ (22,591) 
+ -    
+ -   
+Investing Cashflow 
+ (13,503)  (36,376) 
+ (34,664) 
+ (28,435) 
+ (28,107) 
+Equity Capital Raised 
+ -    
+ -    
+ -    
+ -    
+ -   
+Loans Taken / (Repaid) 
+ (11,961) 
+ (5,978) 
+ 5,732  
+ (5,000) 
+ -   
+Interest Paid 
+ (2,186) 
+ (1,896) 
+ (1,913) 
+ (2,186) 
+ (2,186) 
+Dividend paid (incl tax) 
+ (3,790) 
+ (3,799) 
+ (5,049) 
+ (6,643) 
+ (8,020) 
+Income from investments 
+ -    
+ -    
+ -    
+ -    
+ -   
+Others 
+ -     (2,959) 
+ -    
+ -    
+ -   
+Financing Cashflow 
+ (17,937)  (14,632) 
+ (1,230) 
+ (13,830) 
+ (10,206) 
+Net chg in cash 
+ 1,597  
+ (378) 
+ (965) 
+ (9,523) 
+ 14,951  
+Opening cash position 
+ 1,193  
+ 4,407  
+ 9,318  
+ 16,706  
+ 7,184  
+Closing cash position 
+ 2,790  
+ 4,030  
+ 8,353  
+ 7,184  
+ 22,134   
+Source: Company, Systematix Research 
+Ratios 
+YE: Mar  
+FY24 
+FY25 
+FY26 
+FY27E 
+FY28E 
+Profitability (%) 
+ 
+ 
+ 
+ 
+ 
+EBITDA Margin 
+22.3  
+21.3  
+21.7  
+19.0  
+21.4  
+Net Margin 
+12.6  
+6.6  
+8.8  
+8.6  
+10.2  
+ROCE 
+16.0  
+7.5  
+11.0  
+10.9  
+13.5  
+ROE 
+ 12.8  
+ 5.8  
+ 7.8  
+ 8.7  
+ 10.9  
+RoIC 
+19.4  
+8.0  
+14.3  
+13.3  
+17.7  
+Per Share Data (Rs) 
+ 
+ 
+ 
+ 
+ 
+EPS 
+684.2  
+331.5  
+472.9  
+559.9  
+751.1  
+CEPS 
+1,131.7  
+1,109.8  
+1,119.2  
+1,240.7  
+1,519.2  
+BVPS 
+5,649.8  
+5,879.0  
+6,239.4  
+6,615.1  
+7,143.9  
+DPS 
+105.1  
+105.3  
+139.9  
+165.7  
+222.3  
+Valuations (x) 
+ 
+ 
+ 
+ 
+ 
+PER 
+40.0  
+82.5  
+52.8  
+44.6  
+33.2  
+P/CEPS 
+24.2  
+24.6  
+22.3  
+20.1  
+16.4  
+P/BV 
+4.8  
+4.7  
+4.0  
+3.8  
+3.5  
+EV / Sales 
+4.8  
+5.2  
+4.3  
+3.3  
+2.9  
+EV / EBITDA 
+21.7  
+24.2  
+20.0  
+17.3  
+13.4  
+Dividend Yield (%) 
+0.4  
+0.4  
+0.6  
+0.7  
+0.9  
+Gearing Ratio (x) 
+ 
+ 
+ 
+ 
+ 
+Net Debt/ Equity 
+-0.2 
+-0.3 
+-0.3 
+-0.5 
+-0.5 
+Net Debt/EBIDTA 
+0.3  
+0.2  
+0.3  
+0.1  
+(0.2) 
+Working Cap Cycle (days) 
+-21 
+-56 
+-52 
+-15 
+-15  
+Source: Company, Systematix Research
+
+--- page 8 ---
+
+
+--- page 9 ---
+
+===== FILE: cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/OverallSummary_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.txt (concall_summary) =====
+Management said the quarter was softer seasonally and was further affected by conflict-related disruption and weak monsoon conditions, but the business still delivered resilient volume growth and continued to push ahead with its expansion agenda. India sales volume rose 18% year on year, even as sequential performance weakened and EBITDA per ton declined mainly because fuel costs climbed to INR2.09 per kCal from INR1.66 a year ago. Against that backdrop, management emphasized volume growth, premiumization and capacity additions as its key priorities, while also noting that the premium mix improved to 29% from 21% last year and that the ready-mix business continued scaling with higher volumes, revenue and a 35-site network. The company also highlighted stronger overseas momentum, including the commissioning of a 3 million tonne cement mill in the UAE, and said its short-term installed capacity target remains 80 million tons. For the near term, management expects fuel costs to move to around INR2.15 to INR2.20 next quarter, with Q3 costs not materially different from Q2 despite some inputs remaining hard to forecast.
+
+===== FILE: cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Pos_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (concall_summary) =====
+- Strong volume growth and demand resilience: The company delivered strong operating momentum despite seasonal softness and external disruptions, with India sales volumes rising 18% year on year to 9.31 million tons and consolidated sales volumes up 14% to 10.52 million tonnes. Management remains constructive on demand, citing support from infrastructure, railways, housing, data centers and broader urbanization trends, and expects company growth to run slightly ahead of industry demand if current conditions persist. Full-year volume guidance was reiterated at 40 million to 41 million tons, with management indicating that the upper end of the range may be achievable.
+- Capacity expansion and project execution progress: The company is making clear progress on its growth pipeline, led by the commissioning of a new 3 million tonne cement mill in the UAE, which lifted Union Cement Company’s total annual cement capacity to 7 million tons. In India, the greenfield integrated plant in Meghalaya remains on track for commissioning by FY28, with state-level concerns resolved, workforce mobilized, contractors on site and construction expected to begin soon. Management also reiterated its longer-term ambition to reach 80 million tonnes of capacity, supporting continued structural growth in the years ahead.
+- Ready-mix concrete scaling into a meaningful growth business: The ready-mix concrete business continued to scale rapidly, with volume increasing 153% year on year to 2.73 lakh cubic meters and revenue rising 182% to INR129 crores. The business remained EBITDA positive as mature plants performed well and newer locations continued to ramp up, showing improving operating leverage. The commercial network has expanded to 35 plants in total, including 28 plants with captive units, indicating that the segment is becoming a more important contributor to the company’s growth platform.
+- Premiumization and pricing improvement: The company is successfully improving its product mix and pricing power, with premium mix rising to 29% this quarter from 21% a year ago and 23% in the prior quarter, and management stating that the longer-term goal remains above 40%. It also launched Bangur Total, a high-premium waterproofing cement, to better match market needs and support realizations. Management said pricing has improved sequentially, October is stronger than September, and earlier pricing initiatives are beginning to translate into better price positioning and a return of volume growth.
+- Cost efficiency gains from logistics, fuel mix and operational optimization: The company has made progress on cost optimization through lower freight costs, reduced run-to-market distances, seasonal railway discounts and more data-driven freight fixation. It has also reduced pet coke dependence sharply and increased alternate fuel usage, with thermal substitution rate rising from roughly 2% to about 5% and further improvement expected as more plants are commissioned to handle AFR. Management also highlighted ongoing investments in railway infrastructure and numerous smaller efficiency initiatives across the business, reinforcing a culture of continuous cost improvement.
+- Strong balance sheet and disciplined capital allocation: The company maintained a robust financial position, with consolidated net cash of INR8,168 crores at the group level. Capital expenditure remained measured, with INR895 crores spent in the first half and a further INR700 crores to INR800 crores expected in the second half, indicating that growth investments are being pursued without compromising balance sheet strength. This financial flexibility supports both ongoing expansion and the company’s ability to execute on its longer-term strategic plans.
+- Sustainability leadership and renewable energy expansion: Sustainability remains a strong operational advantage, with green electricity accounting for 65.2% of total electricity consumption and green power generation capacity at 667 megawatts, among the highest levels in the industry. The company is adding about 80 MW more renewable capacity, which should further improve its energy mix, cost efficiency and emissions profile over time. It also continues to operate all manufacturing locations on a zero liquid discharge basis, with 100% of wastewater treated, recycled and reused, supporting strong environmental performance.
+- Attractive UAE growth platform and export optionality: Management remains upbeat on the UAE business, citing strong local demand, promising recent volumes and structural support from projects such as the new Dubai airport despite regional uncertainty. The new 3 million tonne investment is seen as attractive because it allows the company to convert clinker into higher-value cement rather than selling clinker alone, while also creating opportunities for specialized products such as oil well cement. The coastal location also provides export optionality into the Middle East, the U.S. and parts of Europe, adding strategic value to the asset base.
+
+===== FILE: cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Neg_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (concall_summary) =====
+- Seasonal Demand Weakness and External Disruptions: Second-quarter performance was hurt by a softer seasonal environment for cement, with the business also facing adverse external conditions from the West Asia conflict and an unusually weak monsoon across most regions. These factors created a more difficult operating backdrop and contributed to weaker quarterly momentum, with India volumes, realizations, EBITDA, and EBITDA per ton all declining sequentially versus the prior quarter.
+- Rising Fuel and Production Cost Inflation: Input-cost pressure emerged as a clear negative, with landed fuel cost increasing sharply year over year and sequentially to INR2.09 per kCal in the quarter from INR1.66 a year earlier and INR1.95 in the prior quarter. Management also guided to further fuel inflation of roughly INR2.15 to INR2.20 per kCal in the next quarter. In parallel, blended cement production cost rose to INR4,636 per ton from INR4,329 in June and INR4,245 in September 2025, indicating a higher cost base that could continue to weigh on margins if pricing does not fully offset it.
+- Working Capital and Cash Flow Pressure: Working capital showed signs of strain as trade receivables increased by about INR300 crores, which pressured cash flow. While the company expects inventory to normalize later and sees demand support ahead, the higher receivables point to near-term liquidity and collection pressure that could persist if collections or operating efficiency do not improve.
+- Weaker Product Mix and Lower Value-Added Contribution: The product mix deteriorated year over year, with blended cement representing about 58% of quarterly volumes versus roughly 68% in the prior year. This lower blended mix is negative because it suggests a reduced contribution from higher-value or more favorable product sales, which can limit pricing power and margin quality even if overall volumes remain resilient.
+
+===== FILE: cycles/2026Q4/stocks/SHREECEM/concall/Q2FY27/Plan_SHREECEM_Q2FY27_6ae411a661c4c8ff4b328b11.json (concall_summary) =====
+planned_actions:
+  - Management expects commissioning of the greenfield integrated plant in Meghalaya in the quarter ending 31 March 2028, while continuing to evaluate additional strategic expansion opportunities across markets and stating that the project remains on track for completion by the end of the next financial year.
+  - The company plans to add about 80 MW of renewable power capacity on top of its existing 667 MW base, and is advancing additional green power projects to raise the share of renewable energy in the mix as both an emissions-reduction and cost-saving initiative.
+  - India cement demand is expected to remain constructive, supported by infrastructure spending, urbanization, roads, railways, housing and data centers, although a weak monsoon may temporarily soften rural demand; management expects to keep strengthening market positions, improving operational efficiency, and executing growth plans while navigating near-term industry pressures.
+  - Management expects landed fuel cost to rise further to around INR2.20 per kCal in the next quarter, while Q3 costs should be broadly in line with Q2 and pricing in October is running better than September, supported by internal actions on premium mix.
+  - Clinker production rose 33% versus September 2025, creating higher inventory, but management expects the stock build to be absorbed over the next two quarters, with inventory normalizing to about INR60 crores to INR70 crores by year-end.
+  - If current demand trends continue, the company expects to grow slightly ahead of industry demand, with industry cement volume growth recently estimated at roughly 7% to 10%, and management reiterated a full-year volume outlook of 40 million to 41 million tons, with potential to trend toward the upper end if conditions remain supportive.
+  - The effective tax rate is expected to remain around 31% to 32% for the year as the business continues under the old tax regime.
+  - Capital expenditure is expected to total another INR700 crores to INR800 crores in the second half after INR895 crores in the first half, implying continued investment through the year.
+  - EV adoption in mining equipment, clinker movement and cement transportation remains in an early testing phase, and management said it will need a few more quarters to assess operational performance, complexity and returns before defining longer-term plans.
+  - The company is continuing to test alternate fuels and expects thermal substitution rate to improve further from the current roughly 5%, with management indicating that clearer cost benefits should emerge only once TSR reaches about 6% to 8%.
+  - Management said additional plants are being commissioned to handle AFR consumption, and expects thermal substitution rate to improve further in coming quarters as more facilities come online.
+  - Shree Cement is pursuing multiple cost-saving levers, including higher alternate fuel usage, logistics optimization, railway facilities at plants and numerous smaller operational experiments, with the goal of sustaining its efficiency-led culture and lowering transportation costs.
+  - The company is exploring China-based sourcing as an initial experiment to learn how Chinese industry operates and to potentially source lower-cost cement spares and project equipment for future projects and operations in India and the UAE, with an office being opened in China to build local market knowledge.
+  - Management reiterated that short-term installed capacity is expected to reach 80 million tons, underscoring continued growth ambition.
+  - The company continues to push premiumization, with premium mix at 29% this quarter versus 21% a year ago and 23% in the prior quarter, and management’s long-term ambition is to exceed 40% premium share over the next few years and eventually aim for 100% premium products.
+  - In the UAE, management expects first-half volume of about 2.1 million tons to continue at a similar run-rate in the second half, implying full-year volumes of roughly 4 million to 5 million tons including about 30% contribution from the newly added 3 million tons of capacity, which management says can take 2 to 3 years to reach maximum sales with first-year utilization typically around 15% to 20%.
+  - Management expects the 3 million ton UAE investment to be supported by strong local cement demand, conversion of clinker into higher-value cement, new infrastructure such as Dubai’s airport, and export optionality for specialized products like oil well cement into the Middle East, the U.S. and parts of Europe.
+  - Management expects Q3 and Q4 performance to be reasonably better than, or at least similar to, Q2, supported by demand and cost actions.

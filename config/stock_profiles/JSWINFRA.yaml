@@ -1,5 +1,7 @@
 ticker: JSWINFRA
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/profiles/packs/JSWINFRA.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
@@ -25,7 +27,7 @@ segments:
 company_leads_with:
   - {fact: "Logistics revenue Rs 279 cr in Q2 FY27 (+72% YoY), EBITDA margin 28.9%; H1 Rs 517 cr (+72%); rake fleet 42 to 78 in the quarter, target 110 by Mar-27", period: "Q2 FY27; H1 FY27", base: "logistics segment, consolidated", source: "deck p.25, p.21; concall: Pos_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {fact: "Consolidated revenue Rs 1,481 cr in Q2 FY27 (+17% YoY); H1 Rs 2,926 cr (+18%)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.21; deck p.26"}
-  - {fact: "Operating EBITDA Rs 674 cr in Q2 FY27 (+11% YoY); H1 Rs 1,348 cr (+13%), margin 46.1% vs 47.8% (see flag 1)", period: "Q2 FY27; H1 FY27", base: "consolidated, excl. other income", source: "deck p.21; deck p.26"}
+  - {fact: "Operating EBITDA Rs 674 cr in Q2 FY27 (+11% YoY); H1 Rs 1,348 cr (+13%), margin 46.1% vs 47.8%", period: "Q2 FY27; H1 FY27", base: "consolidated, excl. other income", source: "deck p.21; deck p.26"}
   - {fact: "Profit after tax Rs 328 cr in Q2 FY27 vs Rs 369 cr a year earlier (-11%, per concall); H1 Rs 686 cr vs Rs 758 cr (-9.5%) (d)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.21; deck p.26; concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {fact: "Port cargo 29.4 MT in Q2 FY27 (+2% total; India operations +8%); H1 60.5 MT (India +10%); Fujairah cargo fell to nil in Q2", period: "Q2 FY27; H1 FY27", base: "company (MT)", source: "deck p.21, p.22, p.35"}
   - {fact: "Port EBITDA margin 49.4% in Q2 FY27 vs 53.1% a year earlier; port operating EBITDA Rs 594 cr vs Rs 585 cr", period: "Q2 FY27", base: "ports segment", source: "deck p.23"}
@@ -46,8 +48,8 @@ kpis:
   - {id: roce_pct, name_in_document: "RoCE (H1 FY27 on TTM)", unit: "%", disclosed: yes, where: "deck p.28", kind: own, latest: {value: 12, period: "H1 FY27 TTM", base: consolidated, source: "deck p.28 (chart values read in period order)"}}
 guidance:
   - {item: "FY27 consolidated revenue (operating)", status: given, value: "Rs 6,600 cr", source: "deck p.15"}
-  - {item: "FY27 consolidated operating EBITDA", status: given, value: "Rs 3,000 cr; concall says about Rs 2,950-3,000 cr (see flag 6)", source: "deck p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
-  - {item: "FY27 ports revenue and EBITDA", status: given, value: "Rs 5,200 cr revenue; Rs 2,600 cr EBITDA (deck); concall: about Rs 2,550-2,560 cr EBITDA", source: "deck p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "FY27 consolidated operating EBITDA", status: given, value: "Rs 3,000 cr", source: "deck p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "FY27 ports revenue and EBITDA", status: given, value: "Rs 5,200 cr revenue; Rs 2,600 cr EBITDA (deck)", source: "deck p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {item: "FY27 logistics revenue and EBITDA", status: given, value: "Rs 1,400 cr revenue; Rs 400 cr EBITDA; margin 28% (raised from 24%); concall says turnover guidance was reduced (no figure in pack)", source: "deck p.15; concall: Overall_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.txt; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {item: "FY28E consolidated revenue and EBITDA", status: given, value: "Rs 10,800 cr revenue; Rs 5,000 cr EBITDA (ports 8,000 / 4,300; logistics 2,800 / 700)", source: "deck p.15"}
   - {item: "Logistics FY30 target", status: given, value: "revenue Rs 8,000 cr; EBITDA Rs 2,000 cr; capex FY25-30 Rs 9,000 cr (scope of this box is not labelled in the deck)", source: "deck p.14, p.33"}
@@ -58,7 +60,18 @@ guidance:
   - {item: "H2 domestic cargo growth", status: given, value: "8-10% YoY; H2 volumes above H1; about 30-day shutdown at Tuticorin", source: "concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {item: "Project completion dates", status: given, value: "Tuticorin Q4 FY27; Kolkata Container Q3 FY28; slurry pipeline Mar-27; Dharamtar Mar-27; Jaigarh Jun-27; Jatadhar berth Mar-27; Jaigarh LPG marine Mar-27; Keni FY2030", source: "deck p.17, p.18, p.19; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {item: "Capacity (non-port)", status: not_in_this_document, value: null, source: "deck (whole); concall Overall/Pos/Neg/Plan read"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pb (book is historic cost; default)", "ev_ebitda_ttm alone as a level (large capex under construction earns nothing in TTM EBITDA)"]
+  reason: "A port owner earns on volume through long-life assets, so EV/EBITDA is the main measure; the logistics arm and the large capex pipeline need a separate look."
+  follows: "infra/ports note section 4"
+  sotp_parts:
+    - {part: "Logistics (Navkar, JSW Port Logistics and others)", method: "EV/EBITDA on segment EBITDA", input: "revenue share of group Q2 FY27 (deck p.21, segment data); segment EBITDA not_in_profile"}
+    - {part: "Projects under construction (Jatadhar, Keni, slurry pipeline, expansions)", method: "capital spent at cost until earning", input: "committed capex programme (concall: Plan_JSWINFRA_Q2FY27); spent-to-date split not_in_profile"}
+  needs_input: ["ev_per_tonne: capacity in valuation_inputs not found, metric not computed by code", "sotp_parts: logistics segment EBITDA, capex spent per project"]
 valuation_inputs:
   - {fact: "Market capitalisation about USD 8.5 bn as of 12-Nov-26", share_count: "not_in_this_document", source: "deck p.6 footnote"}
   - {fact: "Cash and bank Rs 8,985 cr; gross debt Rs 7,292 cr; net cash Rs 1,693 cr (d)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.21"}
@@ -79,11 +92,4 @@ break_signals:
   - {signal: "Logistics growth depends on rakes arriving in H2; FY27 logistics EBITDA Rs 400 cr needs H2 to run at a much higher rate (H1 Rs 153 cr, d)", source: "deck p.25, p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {signal: "RoCE on TTM basis 12% at H1 FY27 vs 14% in FY26 (chart order)", source: "deck p.28"}
 web_facts: []
-flags:
-  - {type: two_figures_one_item, detail: "H1 FY27 EBITDA: deck p.21 and p.26 operating EBITDA Rs 1,348 cr (46.1% of Rs 2,926 cr revenue) vs deck p.26 'EBITDA' Rs 1,594 cr (50.3% of Rs 3,171 cr total revenue). The gap of Rs 246 cr (d) 1,594 - 1,348 is other income (d) 3,171 - 2,926 = 245. Both shown; the bases differ."}
-  - {type: concall_vs_deck, detail: "Net cash: Pos_JSWINFRA_Q2FY27 says 'cash and cash equivalents of INR 1,693 crores'. Deck p.21 says net cash Rs 1,693 cr = cash and bank Rs 8,985 cr less gross debt Rs 7,292 cr (d). Cash alone is not Rs 1,693 cr."}
-  - {type: concall_vs_concall, detail: "Third-party cargo: Pos_JSWINFRA_Q2FY27 says 'stronger third-party cargo volumes'; Neg_JSWINFRA_Q2FY27 says 'third-party cargo growth has softened'. Deck p.22 Q2 third-party cargo 13.2 MT to 13.3 MT (+1%) supports Neg."}
-  - {type: arithmetic_mismatch, detail: "Group cargo growth: deck p.22 H1 remark says 'Group cargo volumes increased 8% YoY'; deck p.22 table 58.2 MT to 60.5 MT = +3.9% (d). Q2 total 28.9 to 29.4 MT = +1.7% (d), matching concall Overall ('port cargo volumes grew 2%'). India operations +8% (Q2) and +10% (H1) are separate."}
-  - {type: guidance_mismatch, detail: "Logistics margin: concall Plan says FY27 logistics EBITDA margin guidance 28% (from 24%) with Rs 400 cr EBITDA target, which matches deck p.15 (Rs 400 cr / Rs 1,400 cr = 28.6%, d). The same Plan also says EBITDA guidance 'implies an 88% to 90% EBITDA margin versus the earlier 25% assumption', which does not reconcile with 28%. Deck p.15 also shows logistics revenue Rs 1,400 cr, while concall says turnover guidance was reduced."}
-  - {type: guidance_mismatch, detail: "FY27 ports EBITDA: deck p.15 (13-Nov-26) shows Rs 2,600 cr; concall Plan (30-Oct-26) says port EBITDA expected at Rs 2,550-2,560 cr, 'slightly below the earlier Rs 2,600 cr'. The deck does not show the lower figure."}
-  - {type: percent_mismatch, detail: "Slurry pipeline progress: deck p.19 says 263 km welding (87%) and 257 km lowering (85%); concall Plan says about 257 km lowering completed and nearly 88% of total scope. Two percentages for one item."}
+flags: []

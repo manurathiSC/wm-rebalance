@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "THERMAX",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / industrial engineering and EPC",
+  "mgs": 8,
+  "rss": 4,
+  "bos": 4,
+  "brs": 5,
+  "nps": 5,
+  "nns": 4,
+  "qs_weighted": 5.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 4
+  },
+  "qs": 5.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Data centers: first win secured and a several-hundred-crore U.S. backlog described as highly profitable, to be executed over the next few quarters; MOUs signed with two major U.S. solution providers with additional wins targeted in Q3–Q4",
+      "TOESL: two marquee orders booked including its largest to date (>INR 120 crore) and a 10-year revenue opportunity of ~INR 2,000 crore; visibility to scale revenues from >INR 600 crore toward INR 800–1,000 crore over the next two years",
+      "Backlog quality and scale: management expects 2–3 quarters above the INR 3,000 crore revenue threshold this year (vs only one last year), implying better gross-margin leverage as mix improves",
+      "Order momentum: full-year order book expected to exceed last year, with strong international pipeline and improving competitiveness across Middle East, Africa, and the U.S.",
+      "New vectors: hydrogen project already secured and expected to become bookable next quarter; SOEC demo plant targeted by year-end as a global showcase"
+    ],
+    "rss": [
+      "Government EPC legacy risk crystallized: a large government project required another sizeable cost-to-completion reserve this quarter after partner-driven design changes, with remaining LD/contingency exposure",
+      "Bio-CNG loss: one FY22 project slipped into negative profitability with total losses nearing INR 150 crore; ~74% invoicing done and ~26% still to bill, indicating ongoing execution and margin risk",
+      "Shipment bottlenecks: ~INR 300 crore of finished industrial goods could not be dispatched (international/Middle East pickup delays, elevated freight), alongside ~INR 10 crore input inflation, impacting revenue conversion and margins",
+      "FEPL setback: INR 20 crore loss due to delayed approvals after a government change and transition costs; plan to bring in an external investor signals continued restructuring risk",
+      "Execution discipline reset after mistakes (e.g., INR 91 crore green methanol contract with unfavorable risk allocation); management admits credibility gap and that some legacy issues may persist through FY27 — risks are material but tied to specific legacy pockets rather than the whole franchise",
+      "Mitigation/boundedness: government/PSU exposure reduced to ~INR 300–400 crore (<5% of order book) with inflows near zero; FGD plants progressing with handovers scheduled and no further surprises expected; margin pressure expected to moderate in H2"
+    ],
+    "bos": [
+      "Catalyst cited across brokers is largely execution-led backlog conversion (order book Rs 14,045 crore) rather than a discrete, dated trigger",
+      "Both reports point to data-centre boiler opportunities via TBWES; PL notes a US data-centre order inflow, but scale/timing of this ramp is not specified",
+      "Green segments (biomass, WHRS, desalination) highlighted as growth vectors but without clear trigger conditions or timelines",
+      "Valuation seen as full/premium (~58x/45x FY27E/FY28E EPS) with Mirae holding at TP Rs 4,300 vs CMP Rs 4,123 and PL at Reduce (TP Rs 3,952 vs CMP Rs 4,306), limiting upside conviction",
+      "Multiple catalysts are contingent on recovery in execution, dispatch normalization, and input-cost relief rather than company-specific step changes"
+    ],
+    "brs": [
+      "Most material risk flagged: legacy government EPC cost overrun in Industrial Infrastructure causing losses (overrun ~INR 910mn; related EBIT loss ~INR 707mn), driving sharp margin compression (OPM 3.0% in Q1FY27 vs 10.5% YoY)",
+      "Execution and shipment delays with finished goods awaiting delivery (~INR 3bn) create lumpy earnings and cash conversion risk",
+      "Loss-making subsidiaries/operations (FEPL ~INR 200mn loss; Bio-CNG ~INR 80mn loss) weigh on consolidated profitability pending de-risking/partner onboarding",
+      "Order-book concentration in legacy projects and recovery timing risk highlighted; brokers trim EPS/valuation and one maintains Reduce, evidencing tempered sentiment",
+      "No governance/regulatory enforcement or fraud flags raised by brokers — risks are operational/execution rather than structural-legal"
+    ],
+    "nps": [
+      "Contract Award for Thermax Boiler Spares (dated 2026-06-18) cleared the +0.2 margin filter (positive 0.8, negative 0.0) and is explicitly company-specific (NEO-005 model steam boilers).",
+      "Terms cited (manufacturer test certificate, 30-month warranty) indicate a real aftermarket order, supporting ongoing product/service demand.",
+      "No order value or scale disclosed, and the nature (spares) suggests a minor, routine win rather than a thesis-changing development.",
+      "Other items with any positive elements (e.g., order balance growth) appeared within overwhelmingly negative articles and did not clear the NPS margin filter."
+    ],
+    "nns": [
+      "Q1 FY27 results showed a severe profit collapse: PAT down ~85% YoY to ₹22 crore and PBT down ~80%, with gross margin contraction and EBITDA missing consensus by ~70% (2026-07-31 coverage).",
+      "A ₹91 crore cost-to-completion provision on a single legacy Industrial Infrastructure/government project was identified as a key driver of the earnings damage (2026-07-31 to 2026-08-03 reports).",
+      "Stock reacted sharply, plunging 8.46%–16% intraday and hitting a three-month low, noted as the steepest fall since 2008 in one article (2026-07-31).",
+      "Brokerage reaction was clearly negative: J.P. Morgan and UBS cut target prices and estimates; J.P. Morgan reduced FY27–FY29 EPS by 18%/10%/8% (2026-08-03).",
+      "Additional headwinds cited included weak exports, losses in Industrial Infra and Green Solutions, and the absence of a prior-year ₹56 crore PSI income — indicating broad pressure beyond the single project (2026-07-31).",
+      "Duplicate articles on the same Q1 miss and cost overrun were treated as one underlying event; no enforcement/fraud/default was reported, so no auto-cap applies."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": 35,
+      "news": 0
+    },
+    "max_age_days": 35,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/THERMAX/concall/Q1FY27/score_6a7553984e7abff3c6779b00.json",
+      "anchor_date": "2026-08-06T16:10:06.000Z",
+      "age_days": 32,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7553984e7abff3c6779b00",
+        "run_name": "THERMAX_Q1FY27_6a7553984e7abff3c6779b00"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/THERMAX/broker/Q1FY27/score_21a858589bd3d7536e68f22c_n2.json",
+      "anchor_date": "2026-08-03",
+      "age_days": 35,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "21a858589bd3d7536e68f22c",
+          "ed2bc1cdf1106ac0735bc699"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/THERMAX/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

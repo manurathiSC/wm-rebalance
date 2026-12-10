@@ -1,0 +1,115 @@
+{
+  "part": "combined",
+  "ticker": "INDUSTOWER",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Telecom towers / digital infrastructure",
+  "mgs": 7,
+  "rss": 8,
+  "bos": 6,
+  "brs": 5,
+  "nps": 8,
+  "nns": 7,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 5
+  },
+  "qs": 6.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Delivered 7,900 tenancy additions and ~2,900 tower adds in Q2, lifting tenancy ratio to 1.63 from 1.62 — concrete volume growth on core assets",
+      "EBITDA margin improved 80 bps QoQ to 54.4% with EBITDA +2.5% QoQ; free cash flow of INR 14 billion and pre-tax ROCE at 25.3% signal operating momentum",
+      "Africa rollout commenced with towers live in Zambia and Uganda and revenue starting; Nigeria deployment slated to begin next, with early capex/tower within plan",
+      "Strong order visibility reiterated; CWIP up ~INR 250 crore cited as reflecting a healthy order book; new/renewed contracts continue to be signed for 10-year tenures",
+      "Operational efficiency programs are delivering (diesel -11% YoY, solar sites to 49,000, digital energy tools), supporting sustained margin trajectory",
+      "Management declined to provide quarterly deployment guidance and noted Q2 tower adds were the lowest second-quarter in four years, tempering the upside signal"
+    ],
+    "rss": [
+      "Severe floods in multiple regions restricted site access and caused prolonged power outages, but network uptime still improved to 99.97% with rapid restoration — a contained operational risk with demonstrated mitigation",
+      "Energy resilience improving: diesel consumption down 11% YoY, solar capacity expanded to 297 MW and 49,000 sites, and digital energy management in place — structural actions reducing exposure",
+      "No legal, regulatory enforcement, fraud, covenant breach, or promoter-pledge issues were acknowledged on the call",
+      "Capital allocation uncertainty (excess net cash, potential InvIT/leverage/buyback) was discussed, but it reflects policy clarity/return optimization rather than an operational or solvency risk at present; liquidity described as sufficient"
+    ],
+    "bos": [
+      "Specific, near-term catalyst: Africa expansion with deployments in Uganda and Zambia already underway and Nigeria rollout expected in 3QFY27",
+      "Operational upside driver identified: continued reductions in energy costs via solarization and lithium-ion battery transitions to support margin resilience",
+      "Tenancy momentum evidence: net macro tenancy additions of 7,903 in 2QFY27 and ~73% share of Vi’s rollout since 2QFY25 underpin growth",
+      "Medium-term visibility: management confidence in tenancy renewals and a stated strong order book support recurring EBITDA and FCF",
+      "Valuation context: DCF-based TP of INR410 (+11% vs CMP) anchored to Dec’28E pre-IND AS EV/EBITDA ~6.2x, though rating maintained at Neutral indicating moderated upside conviction"
+    ],
+    "brs": [
+      "Customer concentration risk: potential RJio tenancy exits explicitly flagged could reduce tenancies materially",
+      "Funding/rollout dependency: delay in Vodafone Idea fundraise may weigh on tenancy additions; the note calls sustained telco rollouts the single biggest dependency and states the FCF/EPS path would break if they do not materialize",
+      "Execution risk: Africa expansion agreements not fully signed with Nigeria only expected next quarter, adding delivery risk",
+      "Cost/margin risk: energy under-recovery or higher power & fuel costs could compress margins if efficiencies fall short",
+      "Cash/Capex risk: elevated capex (second-tenant works, battery replacement) could pressure net cash if FCF weakens or dividends persist; overall risk backdrop consistent with a Neutral rating"
+    ],
+    "nps": [
+      "Africa entry announced for H2 FY27 with approvals in Zambia, Uganda, and Nigeria and Airtel Africa secured as an anchor tenant — a concrete, company-specific expansion into new geographies (2026-10-01)",
+      "Two BESS-focused MoUs (with Cygni Energy and Replus Engitech) aiming to establish up to 1.5 GWh capacity each to enhance reliability, energy efficiency, and sustainability across sites — strategic partnerships aligned to lower energy costs (2026-10-05)",
+      "Placed a Rs 217.56 crore order (inclusive of GST) with Replus Engitech for Lithium-Ion Battery Banks, with supply scheduled by March 31, 2027 — a quantified, execution-backed upgrade to energy storage (2026-09-21)",
+      "Broker/industry commentary points to improving domestic tenancy growth (UBS: 6,000 additions in Q2 vs 4,200 in Q1 FY27; 1.2% seq. tenancy revenue growth; 2.4% QoQ operating profit growth), reinforcing near-term operating momentum (2026-10-01)"
+    ],
+    "nns": [
+      "Q2 profit declined to Rs 17.93 billion from Rs 18.39 billion YoY despite revenue rising to Rs 85.16 billion from Rs 81.88 billion — indicating margin pressure (2026-10-28)",
+      "Shares fell as much as 2.3% on the results day, with a reported year-to-date stock decline of 9.1% — a market reaction to softer profitability (2026-10-28)",
+      "The negative coverage is centered on this earnings print; duplicated articles describe the same development and were treated as one underlying issue",
+      "No reports of enforcement action, fraud, or default in the window — hence no automatic caps; other coverage skews strategic/constructive, keeping this a minor, contained negative"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 29,
+      "broker": 34,
+      "news": 0
+    },
+    "max_age_days": 34,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDUSTOWER/concall/Q2FY27/score_6aea2379bf0d3c9c423adcc4.json",
+      "anchor_date": "2026-11-02T00:00:00.000Z",
+      "age_days": 29,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aea2379bf0d3c9c423adcc4",
+        "run_name": "INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDUSTOWER/broker/Q2FY27/score_3b9cac38121733f23da65b90_n1.json",
+      "anchor_date": "2026-10-28",
+      "age_days": 34,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "3b9cac38121733f23da65b90"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/INDUSTOWER/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

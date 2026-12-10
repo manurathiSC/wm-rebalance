@@ -52,10 +52,10 @@ layers:
     agent_review: [BHARTIARTL]          # Nxtra (DC arm) vs telecom; currently placed in connectivity
     held: [ANANTRAJ]
     kpis:
-      - {name: DC capacity, def: "MW operational / under construction / planned; additions vs the stated plan", source: "PPT, concall"}
-      - {name: Contracted / pre-leased capacity, def: "MW contracted or leased; named hyperscaler or enterprise customers", source: "PPT, concall, news"}
-      - {name: DC revenue / EBITDA, def: "DC segment revenue and EBITDA where disclosed; rent per MW", source: "PPT"}
-      - {name: Capex and funding, def: "capex per MW; funding (equity, JV, debt)", source: "PPT, concall"}
+      - {id: dc_capacity_mw, shared: true, name: DC capacity, def: "MW operational / under construction / planned; additions vs the stated plan", source: "PPT, concall"}
+      - {id: dc_contracted_mw, shared: true, name: Contracted / pre-leased capacity, def: "MW contracted or leased; named hyperscaler or enterprise customers", source: "PPT, concall, news"}
+      - {id: dc_revenue_ebitda, shared: true, name: DC revenue / EBITDA, def: "DC segment revenue and EBITDA where disclosed; rent per MW", source: "PPT"}
+      - {id: dc_capex_funding, shared: true, name: Capex and funding, def: "capex per MW; funding (equity, JV, debt)", source: "PPT, concall"}
     nudge:
       - "Announced MW is not contracted MW. Mark on contracted and commissioned capacity."
       - "For developers (Anant Raj, Lodha), judge DC on its own numbers. The Realty Tracker judges the housing business."
@@ -66,9 +66,9 @@ layers:
     include: [CUMMINSIND, KIRLOSENG, TATAPOWER]
     held: [CUMMINSIND]
     kpis:
-      - {name: DC share of power-gen orders, def: "DC orders / share of the power-gen segment; HHP gensets", source: "concall, PPT"}
-      - {name: Power-gen segment growth, def: "segment revenue YoY", source: "PPT"}
-      - {name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
+      - {id: dc_share_powergen_orders, shared: true, name: DC share of power-gen orders, def: "DC orders / share of the power-gen segment; HHP gensets", source: "concall, PPT"}
+      - {id: powergen_segment_growth, shared: true, name: Power-gen segment growth, def: "segment revenue YoY", source: "PPT"}
+      - {id: ebitda_margin, shared: true, name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
     nudge:
       - "Genset demand from DCs vs CPCB-IV norm pre-buying: separate the two."
     macro: ["DC MW additions (power demand per MW)", "CPCB emission norm transitions"]
@@ -79,7 +79,7 @@ layers:
     held: []
     tier_default: low                   # most have no disclosed DC share; tier on named DC PPAs or orders only
     kpis:
-      - {name: DC / C&I green-power orders, def: "named DC or C&I captive orders (MW)", source: "PPT, news"}
+      - {id: dc_green_power_orders, shared: true, name: DC / C&I green-power orders, def: "named DC or C&I captive orders (MW)", source: "PPT, news"}
     nudge:
       - "These are renewable-energy companies first. Unless they name DC customers, they belong in Infra, not here."
     macro: ["C&I renewable PPAs signed by DC operators"]
@@ -89,10 +89,10 @@ layers:
     include: [SIEMENS, ABB, SCHNEIDER, POWERINDIA, GVT&D, CGPOWER, TDPOWERSYS, SHILCTECH, MARINE]
     held: [SIEMENS, SCHNEIDER, GVT&D, CGPOWER, TDPOWERSYS]
     kpis:
-      - {name: DC orders, def: "DC share of order inflow or named DC orders", source: "concall, PPT"}
-      - {name: Order inflow and book, def: "total; YoY", source: "PPT"}
-      - {name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
-      - {name: Capacity, def: "transformer / switchgear capacity additions on schedule", source: "PPT"}
+      - {id: dc_orders, shared: true, name: DC orders, def: "DC share of order inflow or named DC orders", source: "concall, PPT"}
+      - {id: order_inflow_book, shared: true, name: Order inflow and book, def: "total; YoY", source: "PPT"}
+      - {id: ebitda_margin, shared: true, name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
+      - {id: capacity_additions, shared: true, name: Capacity, def: "transformer / switchgear capacity additions on schedule", source: "PPT"}
     nudge:
       - "The same names are judged in Infra on the T&D cycle. Here the question is only DC exposure and its trend."
       - "CG Power is held here without being on the May-26 list. Its tier needs evidence (semiconductor OSAT is a separate story)."
@@ -103,8 +103,8 @@ layers:
     include: [KEI, POLYCAB, APARINDS]
     held: [KEI]
     kpis:
-      - {name: DC orders / EHV and specialty cable demand, def: "named DC orders; EHV share", source: "concall"}
-      - {name: C&W volume growth, def: "as in Infra", source: "PPT"}
+      - {id: dc_ehv_cable_demand, shared: true, name: DC orders / EHV and specialty cable demand, def: "named DC orders; EHV share", source: "concall"}
+      - {id: sales_volume, shared: true, name: C&W volume growth, def: "as in Infra", source: "PPT"}
     nudge:
       - "Cables go into DCs but are rarely disclosed as DC revenue. Default tier: medium only with named DC orders."
     macro: ["DC MW additions", "LME copper"]
@@ -114,9 +114,9 @@ layers:
     include: [BLUESTARCO, VOLTAS, KRN]
     held: [BLUESTARCO, KRN]
     kpis:
-      - {name: DC / commercial cooling orders, def: "named DC projects; commercial projects order book", source: "concall, PPT"}
-      - {name: Segment growth and margin, def: "projects / commercial refrigeration segment", source: "PPT"}
-      - {name: Capacity, def: "heat exchanger / chiller capacity additions (KRN)", source: "PPT"}
+      - {id: dc_cooling_orders, shared: true, name: DC / commercial cooling orders, def: "named DC projects; commercial projects order book", source: "concall, PPT"}
+      - {id: segment_growth_margin, shared: true, name: Segment growth and margin, def: "projects / commercial refrigeration segment", source: "PPT"}
+      - {id: capacity_additions, shared: true, name: Capacity, def: "heat exchanger / chiller capacity additions (KRN)", source: "PPT"}
     nudge:
       - "Room-AC seasonality dominates Blue Star and Voltas results. Isolate the projects and commercial cooling segment."
     macro: ["DC MW additions", "liquid-cooling adoption news (global read-across)"]
@@ -126,9 +126,9 @@ layers:
     include: [BHARTIARTL, TATACOMM, HFCL, STLTECH, TEJASNET, RAILTEL]
     held: [BHARTIARTL]
     kpis:
-      - {name: DC / enterprise revenue, def: "Nxtra MW and revenue (Bharti); data / enterprise segment (Tata Comm)", source: "PPT"}
-      - {name: Order book (equipment makers), def: "order book; DC/optical share", source: "PPT"}
-      - {name: Margin, def: "EBITDA margin trend", source: "quarterly_pnl"}
+      - {id: dc_enterprise_revenue, shared: true, name: DC / enterprise revenue, def: "Nxtra MW and revenue (Bharti); data / enterprise segment (Tata Comm)", source: "PPT"}
+      - {id: order_book, shared: true, name: Order book (equipment makers), def: "order book; DC/optical share", source: "PPT"}
+      - {id: ebitda_margin, shared: true, name: Margin, def: "EBITDA margin trend", source: "quarterly_pnl"}
     nudge:
       - "Bharti's price is driven by mobile ARPU. The DC case rests on Nxtra's MW; tier it on that."
     macro: ["fibre / optical demand (global hyperscaler capex)", "BharatNet tenders"]
@@ -138,10 +138,10 @@ layers:
     include: [NETWEB, E2E, BBOX, AURIONPRO, LTTS]
     held: [NETWEB, BBOX]
     kpis:
-      - {name: AI systems / GPU revenue, def: "AI/HPC systems revenue; GPU capacity (E2E)", source: "PPT, concall"}
-      - {name: Order book, def: "order book incl. government AI mission orders", source: "PPT"}
-      - {name: Gross / EBITDA margin, def: "hardware pass-through lowers margins; track the trend", source: "quarterly_pnl"}
-      - {name: Receivables and concentration, def: "debtor days; top-customer share", source: "balance sheet, concall"}
+      - {id: ai_gpu_revenue, shared: true, name: AI systems / GPU revenue, def: "AI/HPC systems revenue; GPU capacity (E2E)", source: "PPT, concall"}
+      - {id: order_book, shared: true, name: Order book, def: "order book incl. government AI mission orders", source: "PPT"}
+      - {id: gross_ebitda_margin, shared: true, name: Gross / EBITDA margin, def: "hardware pass-through lowers margins; track the trend", source: "quarterly_pnl"}
+      - {id: receivable_days_concentration, shared: true, name: Receivables and concentration, def: "debtor days; top-customer share", source: "balance sheet, concall"}
     nudge:
       - "Lumpy, few customers. One large order can make a quarter. Use H1/TTM, not one quarter."
       - "Netweb fails the model's liquidity hard check (88.1% of days traded vs a 90% cut-off, Dec-26 workbook). Show it on the card."
@@ -152,9 +152,9 @@ layers:
     include: [LT, TECHNOE, POWERMECH, INTERARCH]
     held: [TECHNOE]
     kpis:
-      - {name: DC order inflow and book, def: "DC-related orders (MEP, EPC, pre-engineered buildings)", source: "PPT, concall"}
-      - {name: Own DC assets (Techno), def: "MW built / operated in the DC platform", source: "PPT"}
-      - {name: Execution and margin, def: "as for Infra EPC", source: "quarterly_pnl, PPT"}
+      - {id: dc_order_inflow_book, shared: true, name: DC order inflow and book, def: "DC-related orders (MEP, EPC, pre-engineered buildings)", source: "PPT, concall"}
+      - {id: own_dc_assets_mw, shared: true, name: Own DC assets (Techno), def: "MW built / operated in the DC platform", source: "PPT"}
+      - {id: execution_margin, shared: true, name: Execution and margin, def: "as for Infra EPC", source: "quarterly_pnl, PPT"}
     nudge:
       - "Techno Electric is both an EPC contractor and a DC developer. Mark the two separately."
     macro: ["DC MW under construction"]

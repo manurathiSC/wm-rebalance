@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "STLTECH",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Telecom equipment / optical fiber & connectivity manufacturing",
+  "mgs": 9,
+  "rss": 8,
+  "bos": 8,
+  "brs": 8,
+  "nps": 9,
+  "nns": 6,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 8.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order intake of ₹13,100 cr in Q1 exceeded the entire prior fiscal year’s ₹7,687 cr — a step-change acceleration",
+      "Record open order book at ₹18,618 cr with scheduled execution of ₹2,228 cr in Q2 FY27 and ₹16,390 cr beyond, providing multi-year visibility",
+      "Landmark $1.1 billion multi-year hyperscaler contract through FY29, plus additional $100 million hyperscaler wins and a strategic long-haul order",
+      "Full-year EBITDA margin guidance raised to 23% (from 20%) backed by delivered record revenue ₹1,910 cr (+87% YoY) and EBITDA ₹397 cr (+184% YoY)",
+      "Data center revenue mix rose to 21% (from 1% in FY26) with management expecting DC+Enterprise to reach ~50% of FY revenue; connectivity attach rate targeted to 25% by Q4",
+      "Balance sheet turned net cash (₹483 cr) and ₹1,500 cr QIP (2.5x subscribed) supports execution and growth initiatives"
+    ],
+    "rss": [
+      "Management flagged gross margin pressure from sharply higher input costs (war-related raw materials, polyethylene), keeping gross margin broadly flat",
+      "Capacity constraints are limiting order acceptance, creating near-term execution risk until debottlenecking and capex expand supply",
+      "Structural competitive risk noted: large US–China cost/pricing gap in data center ecosystem that ‘cannot persist indefinitely’",
+      "Mitigations articulated but still developing: supplier diversification for germanium/helium, technologies to reduce germanium use, partial pass-through of polyethylene costs, and ~₹500 cr p.a. capex for 3 years to debottleneck and upgrade equipment",
+      "Despite these headwinds, guidance was raised to 23% EBITDA margin and near-term backlog execution is scheduled (₹2,228 cr in Q2), indicating risks are currently contained",
+      "No legal/regulatory or governance issues disclosed; balance sheet net cash and credit rating upgraded to AA Stable"
+    ],
+    "bos": [
+      "Broker highlights a specific, quantified catalyst: a USD 1.1bn hyperscaler order that expands the multi-year order book and underpins revenue visibility",
+      "Thesis is differentiated by a mix shift toward higher-value data centre and enterprise solutions, supporting sustained margin expansion",
+      "Technology edge cited via US Conec MMC certification for high-density optical connectivity and launch of CONCAT products, reinforcing attach-rate gains",
+      "Rating is Buy with +45% implied upside (TP 770 vs CMP 530) and a substantial TP increase (from 440 to 770), indicating strong conviction",
+      "Broker frames potential valuation re-rating anchored to multi-year contract visibility and scaling of higher-margin products"
+    ],
+    "brs": [
+      "Execution/ramp-up of large multi-year contracts explicitly cited as the key condition for the investment case, indicating operational execution risk",
+      "Dependence on maintaining improved product mix for margin expansion flagged within the hypothesis, implying mix-execution risk",
+      "Risk_factors list contains no governance, legal, or regulatory issues; no enforcement actions or accounting concerns are mentioned",
+      "Heavy reliance on a major hyperscaler contract suggests potential concentration/timing risk if execution slips (implied in the thesis framing)"
+    ],
+    "nps": [
+      "Standout positive: Approved ~50% capacity expansion with a ₹30 billion capex (2026-09-03) — a step-change investment that signals strong demand confidence and materially increases manufacturing capability",
+      "Secured a substantial new order worth ~USD 210 million (2026-08-05), adding concrete, company-specific revenue visibility",
+      "Record-high open order book of ₹18,618 crore cited in coverage (2026-08-27), reinforcing multi-quarter revenue visibility",
+      "Successfully raised ₹1,500 crore via QIP with reputed global and domestic investors (2026-07-02), earmarked for deleveraging and future growth funding",
+      "Launched CONCAT FTTH solution in the US with successful field trials at a major US telecom operator; claims up to 71% labor/cost reduction and faster rollouts (2026-07-17), expanding product portfolio and US presence",
+      "Favorable IP outcomes: EPO revoked competitor Fujikura’s EP 3796060 (final, non-appealable) and UK Celesta litigation concluded (2026-07-10 and 2026-07-03), lowering legal overhang and strengthening competitive position"
+    ],
+    "nns": [
+      "China extended anti-dumping duties on Indian single-mode optical fibre for five years; STL explicitly named with a 7.4% duty rate (2026-08-13) — a company-specific trade barrier affecting China-bound exports",
+      "No reports of enforcement actions, fraud, or defaults in the window, so no automatic caps apply; the negative flow is primarily this trade-duty extension",
+      "Other legal news (Kakinada Smart City writ partly allowed, 2026-08-21) was at least partially favorable, not adverse, and does not worsen the negative score"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 41,
+      "broker": 41,
+      "news": 0
+    },
+    "max_age_days": 41,
+    "concall_minus_broker_days": 0
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/STLTECH/concall/Q1FY27/score_6a69761901da9335ffc6b7e6.json",
+      "anchor_date": "2026-07-28T18:22:27.000Z",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a69761901da9335ffc6b7e6",
+        "run_name": "STLTECH_Q1FY27_6a69761901da9335ffc6b7e6"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/STLTECH/broker/Q1FY27/score_a94129ae2ed8ee9375f8de2b_n1.json",
+      "anchor_date": "2026-07-28",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "a94129ae2ed8ee9375f8de2b"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/STLTECH/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

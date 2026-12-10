@@ -1,0 +1,75 @@
+ticker: ADANIPOWER
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ADANIPOWER/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (USD basis)", doc_date: 2026-11-17}
+  - {path: "cycles/2026Q4/stocks/ADANIPOWER/concall/Q2FY27/OverallSummary_ADANIPOWER_Q2FY27_6ae5631bbf0d3c9c42a2c9f3.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/ADANIPOWER/concall/Q2FY27/Pos_ADANIPOWER_Q2FY27_6ae5631bbf0d3c9c42a2c9f3.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/ADANIPOWER/concall/Q2FY27/Neg_ADANIPOWER_Q2FY27_6ae5631bbf0d3c9c42a2c9f3.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/ADANIPOWER/concall/Q2FY27/Plan_ADANIPOWER_Q2FY27_6ae5631bbf0d3c9c42a2c9f3.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "About 95% of operating capacity sells under long-term or medium-term PPAs with a two-part availability tariff, which fits contracted_cash_flow. About 5% sells short-term. Commercial coal mining (four mines, 14 MTPA), nuclear and Bhutan hydro are not in the label."
+template_fit_source: "deck p.22 (95% PPA, 5% short-term); deck p.21; deck p.17 (mining)"
+segments:
+  - {name: "Thermal power generation, operating fleet", what_it_does: "Coal-fired IPP fleet, 18,330 MW operating incl. 40 MWp Bitta solar; India's largest private thermal IPP per deck", share: "not_in_document", base: "n/a (single business; no revenue split in pack)", source: "deck p.8, p.9, p.12 n.1"}
+  - {name: "Organic thermal (within thermal power generation)", what_it_does: "10,840 MW built by APL", share: "not_in_document", base: "n/a", source: "deck p.12"}
+  - {name: "Inorganic thermal (within thermal power generation)", what_it_does: "7,450 MW of acquired stressed assets, turned around (3,080 MW recent additions plus 4,370 MW earlier)", share: "not_in_document", base: "n/a", source: "deck p.13"}
+  - {name: "Locked-in pipeline, organic (under development)", what_it_does: "13 projects, 23,720 MW; 14,640 MW under PPAs; 22.4 GW BTG ordered; land 100%", share: "0% of revenue today", base: "n/a", source: "deck p.8, p.18, p.21"}
+  - {name: "Moxie Power Generation, 49% stake (SPV owning the 1,200 MW Mutiara plant, Tamil Nadu)", what_it_does: "APL holds 49%; the other 51% is held by the acquiring consortium", share: "not_in_document", base: "n/a", source: "deck p.13 n.1; deck p.34 n.2"}
+  - {name: "Mahan Energen Ltd, subsidiary (94.43%)", what_it_does: "Subsidiary shown in the deck structure chart as housing capacity; its own capacity and revenue are not stated", share: "not_in_document", base: "n/a", source: "deck p.8 legend"}
+  - {name: "Coal mining, four mines, 14 MTPA in development", what_it_does: "Entry into commercial mining for APL's captive fuel; handles about 74 MTPA coal and 22 MTPA fly ash across logistics", share: "not_in_document", base: "n/a", source: "deck p.17; deck p.21"}
+  - {name: "Adani Atomic Energy Ltd, wholly owned (nuclear)", what_it_does: "Nuclear power: target 10 GW by 2035; sites identified; draft rules out for comment, notification expected soon", share: "0% (no revenue yet in pack)", base: "n/a", source: "deck p.25; concall: Plan_ADANIPOWER_Q2FY27 (nuclear bullet)"}
+  - {name: "Bhutan hydro, Wangchhu and Chamkarchhu SPVs with Druk Green Power", what_it_does: "1,340 MW combined; APL 49% and DGPC 51%; MoU for 5,000 MW; one of the two is a new 770 MW JV", share: "0% (no revenue yet in pack)", base: "n/a", source: "deck p.25; concall: Pos_ADANIPOWER_Q2FY27 (hydro bullet)"}
+company_leads_with:
+  - {fact: "Q2 FY27 reported PAT INR 7,019 cr, +141.5% YoY; Q2 sales volume 26.4 BU (+11.5%); Q2 PLF 70.1% (62.8% a year earlier)", period: "Q2 FY27", base: "not stated in concall", source: "concall: Pos_ADANIPOWER_Q2FY27 bullet 1"}
+  - {fact: "Fuel cost Q2 FY27 INR 10,229 cr, +41.8% YoY; H1 INR 19,769 cr, +36%; landed imported coal cost up about 50% (management estimate); pass-through lag more than six months", period: "Q2 FY27 / H1 FY27", base: "not stated in concall", source: "concall: Neg_ADANIPOWER_Q2FY27 'Rising Fuel Cost Pressure'"}
+  - {fact: "Revenue reversal of Rs 19.7 bn (INR 1,970 cr) on the Haryana DISCOM alternate coal compensation claim; reversed amount is 50% of the total claim; will be booked again only once the dispute is resolved", period: "Q2 FY27", base: "not stated in concall", source: "concall: Neg_ADANIPOWER_Q2FY27 'Uncertainty Over Disputed Revenue Recognition'; Plan_ADANIPOWER_Q2FY27 (Haryana bullet)"}
+  - {fact: "Peak debt expected about INR 1 lakh crore by FY30 or FY31 against net debt of about INR 45,000 cr now; leverage could nearly double during the expansion", period: "FY30-FY31 (forecast)", base: "not stated in concall", source: "concall: Plan_ADANIPOWER_Q2FY27 (peak debt bullet)"}
+  - {fact: "62% of the 24 GW upcoming thermal pipeline now under long-term PPAs; new 25-year PPA for 1,320 MW from Uttarakhand (Korba-II); 14,640 MW of PPAs against 23,720 MW locked-in", period: "Sep-26", base: "APL pipeline", source: "concall: Pos_ADANIPOWER_Q2FY27 'Rising Contracted Revenue Visibility'; deck p.18 (d) 14,640 / 23,720 = 62%"}
+  - {fact: "Korba Phase-II first 660 MW unit grid-synchronised; Mahan Phase-II (1,600 MW) commercial operation targeted early FY28; organic projects on schedule", period: "Q2 FY27 (as of call)", base: "APL", source: "concall: Pos_ADANIPOWER_Q2FY27 'Expansion Pipeline Advancing on Schedule'"}
+  - {fact: "Net debt broadly flat at about INR 45,000 cr while gross debt rose to about INR 61,000 cr; AA to AA+ upgrade cited", period: "Q2 FY27", base: "not stated in concall", source: "concall: OverallSummary_ADANIPOWER_Q2FY27; Pos_ADANIPOWER_Q2FY27 'Balance Sheet Strength'"}
+kpis:
+  - {id: sales_volume, name_in_document: "Sales volume", unit: "BU", disclosed: yes, where: "concall Pos bullet 1; OverallSummary", kind: own, latest: {value: 26.4, period: "Q2 FY27", base: "not stated", source: "concall: Pos_ADANIPOWER_Q2FY27 bullet 1"}}
+  - {id: plf, name_in_document: "Plant load factor", unit: "%", disclosed: yes, where: "deck p.31 (H1); concall Pos (Q2 70.1%)", kind: own, latest: {value: 74, period: "H1 FY27", base: "APL", source: "deck p.31"}}
+  - {id: plant_availability, name_in_document: "Plant availability", unit: "%", disclosed: yes, where: "deck p.31 table; deck p.15", kind: own, latest: {value: 93, period: "H1 FY27", base: "APL", source: "deck p.31"}}
+  - {id: ppa_realisation, name_in_document: "PPA realisation", unit: "Rs/kWh", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 6.06, period: "H1 FY27", base: "APL", source: "deck p.31"}}
+  - {id: merchant_realisation, name_in_document: "Merchant realisation", unit: "Rs/kWh", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 7.12, period: "H1 FY27", base: "APL", source: "deck p.31"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.31; deck p.15 (FY26 continuing 40%)", kind: own, latest: {value: 44, period: "H1 FY27", base: "APL, USD basis", source: "deck p.31"}}
+  - {id: net_debt_usd, name_in_document: "Net debt", unit: "USD Mn", disclosed: yes, where: "deck p.8, p.24", kind: own, latest: {value: 4820, period: "Sep-26", base: "APL", source: "deck p.24"}}
+  - {id: net_debt_to_ebitda, name_in_document: "Net debt to continuing EBITDA", unit: "x", disclosed: yes, where: "deck p.24; deck p.8", kind: own, latest: {value: 1.91, period: "Sep-26 TTM", base: "APL, USD basis", source: "deck p.24"}}
+  - {id: operating_capacity, name_in_document: "Installed (operating) capacity", unit: "MW", disclosed: yes, where: "deck p.8, p.12; effective capacity deck p.31 (18,150 MW)", kind: own, latest: {value: 18330, period: "Sep-26", base: "APL", source: "deck p.12"}}
+  - {id: locked_in_ppa_cover, name_in_document: "PPA tie-ups on locked-in capacity", unit: "%", disclosed: yes, where: "deck p.18 (computed); concall Pos", kind: own, latest: {value: 62, period: "Sep-26", base: "APL pipeline", source: "deck p.18 (d) 14,640 / 23,720 = 61.7%"}}
+guidance:
+  - {item: "Capacity target", status: given, value: "42,050 MW target excluding 3 GW at proposal stage; 45 GW including it by FY2031-32 (deck) / by 2032 (concall)", perimeter: "APL portfolio; the 3 GW is excluded from 42,050 (deck p.19 n.2)", source: "deck p.12, p.19 n.2, p.25; concall: Plan_ADANIPOWER_Q2FY27 (45 GW bullet)"}
+  - {item: "Capex funding", status: given, value: "about INR 2 trillion for the 23.7 GW ongoing projects; mostly internal accruals, debt only to bridge gaps", perimeter: "APL organic expansion", source: "deck p.25; concall: Plan_ADANIPOWER_Q2FY27 (liquidity bullet)"}
+  - {item: "Korba Phase-II unit timing", status: given, value: "unit 1 COD shortly; unit 2 Q4 FY27 (Pos) or around December (Plan)", perimeter: "Korba Phase-II", source: "concall: Pos_ADANIPOWER_Q2FY27; Plan_ADANIPOWER_Q2FY27"}
+  - {item: "Mahan Phase-II commercial operation", status: given, value: "early FY28", perimeter: "perimeter not stated", source: "concall: Pos_ADANIPOWER_Q2FY27; Plan_ADANIPOWER_Q2FY27"}
+  - {item: "Raipur third phase", status: given, value: "1,600 MW ultra-supercritical added; site capacity to 4,570 MW; second long-term PPA with Maharashtra DISCOM", perimeter: "Raipur site", source: "concall: Plan_ADANIPOWER_Q2FY27 (Raipur bullet); deck p.14 (4,570 MW by 2031)"}
+  - {item: "Peak debt", status: given, value: "about INR 1 lakh crore by FY30 or FY31", perimeter: "perimeter not stated", source: "concall: Plan_ADANIPOWER_Q2FY27 (peak debt bullet)"}
+  - {item: "Finance cost", status: given, value: "largely flat despite higher market rates (qualitative)", perimeter: "perimeter not stated", source: "concall: Plan_ADANIPOWER_Q2FY27 (finance cost bullet)"}
+  - {item: "Full-year outlook", status: given, value: "full-year guidance already raised versus start of year; no number given; no quarter-by-quarter guidance", perimeter: "APL", source: "concall: Plan_ADANIPOWER_Q2FY27 (guidance bullet)"}
+  - {item: "Long-range EBITDA target", status: none_stated_by_company, value: null, perimeter: "APL", source: "concall: Plan_ADANIPOWER_Q2FY27 (last bullet): company declined a specific long-range EBITDA target"}
+  - {item: "Bids", status: given, value: "Uttar Pradesh bids submitted; West Bengal (1,600 MW) and Rajasthan submissions in the first week of next month (subject to holiday delays)", perimeter: "state PPA bids", source: "concall: Plan_ADANIPOWER_Q2FY27 (bid bullets)"}
+  - {item: "Hydro in Bhutan", status: given, value: "5,000 MW MoU; shareholders agreement signed for 1,340 MW", perimeter: "Bhutan SPVs (APL 49%)", source: "deck p.25; concall: Plan_ADANIPOWER_Q2FY27 (hydro bullet)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net debt about USD 4,820 Mn (about INR 45,000 cr per concall)", balance_sheet_date: "30-Sep-26", base: "consolidated (NCI line present on deck p.32)", source: "deck p.24; concall: OverallSummary_ADANIPOWER_Q2FY27"}
+  - {fact: "Gross borrowings USD 6,472 Mn (d: LT 5,143 + ST 1,329), about INR 61,000 cr per concall", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.32 (d); concall: OverallSummary_ADANIPOWER_Q2FY27"}
+  - {fact: "Cash, deposits and current investments USD 1,676 Mn (about INR 16,000 cr (d) at 95.58)", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.32; deck p.31 Q2 insights"}
+  - {fact: "Continuing EBITDA TTM USD 2,526 Mn; H1 FY27 EBITDA USD 1,799 Mn", period: "Sep-26 TTM; H1 FY27", base: "APL, USD basis", source: "deck p.24; deck p.31"}
+  - {fact: "Total equity USD 8,200 Mn; equity share capital USD 404 Mn; face value and share count not stated", balance_sheet_date: "30-Sep-26", base: "consolidated", source: "deck p.32"}
+  - {fact: "FFO FY26 USD 2,293 Mn (EBITDA 2,653, finance cost (372), tax line +12)", period: "FY26", base: "APL, USD basis", source: "deck p.23"}
+  - {fact: "Capex to fund: about USD 21 Bn over 7 years (slide title), about USD 19 Bn in the bullet beside it; ongoing 23.7 GW projects about INR 2 trillion", source: "deck p.23; deck p.25"}
+  - {fact: "Gross assets USD 15 Bn at Sep-26 (incl. CWIP)", balance_sheet_date: "30-Sep-26", base: "APL", source: "deck p.8 n.2"}
+  - {fact: "Stake: APL 49% of Moxie Power Generation (1,200 MW Mutiara plant)", base: "equity stake", source: "deck p.13 n.1; deck p.34 n.2"}
+  - {fact: "Stake: APL 49% of Bhutan hydro SPVs (Wangchhu, Chamkarchhu), 1,340 MW combined", base: "equity stake", source: "deck p.25"}
+break_signals:
+  - {signal: "Fuel cost Q2 +41.8% YoY to INR 10,229 cr; merchant tariff recovery may need to rise", source: "concall: Neg_ADANIPOWER_Q2FY27 'Rising Fuel Cost Pressure'"}
+  - {signal: "Revenue reversal of Rs 19.7 bn (INR 1,970 cr) pending the Haryana dispute", source: "concall: Neg_ADANIPOWER_Q2FY27 'Uncertainty Over Disputed Revenue Recognition'"}
+  - {signal: "Peak debt about INR 1 lakh crore by FY30-31; leverage could nearly double", source: "concall: Plan_ADANIPOWER_Q2FY27 (peak debt bullet)"}
+  - {signal: "Short-term (merchant/bilateral) share about 5% of capacity; Lanco Korba sells merchant until its PPA starts after four years", source: "deck p.22; concall: Plan_ADANIPOWER_Q2FY27 (Lanco Korba bullet)"}
+  - {signal: "Plant availability FY22 95% falling to FY26 89%; H1 FY27 93% (recovering)", source: "deck p.31"}
+  - {signal: "FY26 FFO USD 2,293 Mn against about USD 3.8 Bn of debt repayment over 7 years; debt maturities covered by FFO plus cash", source: "deck p.23"}
+web_facts: []
+flags: []

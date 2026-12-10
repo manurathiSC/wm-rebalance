@@ -1,0 +1,77 @@
+ticker: TARIL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TARIL/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-13}
+  - {path: "cycles/2026Q4/stocks/TARIL/concall/Q2FY27/OverallSummary_TARIL_Q2FY27_6ad985957338a8ce7d7d7ca0.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/TARIL/concall/Q2FY27/Pos_TARIL_Q2FY27_6ad985957338a8ce7d7d7ca0.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/TARIL/concall/Q2FY27/Neg_TARIL_Q2FY27_6ad985957338a8ce7d7d7ca0.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/TARIL/concall/Q2FY27/Plan_TARIL_Q2FY27_6ad985957338a8ce7d7d7ca0.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-21}
+business_type: equipment_upcycle
+template_fit: fits
+template_fit_reason: "Single manufacturing business: transformers and reactors sold against an order book of 18 to 24 months. Furnace, rectifier, specialty and distribution lines are 2 to 4% of the order book each."
+template_fit_source: "deck p.21; deck p.18"
+segments:
+  - {name: "Transformers and reactors (power, EHV, generator, furnace, rectifier, distribution, specialty)", what_it_does: "Power transformers up to 1,000 MVA and 1,200 kV class; shunt and series reactors up to 125 MVAr and 765 kV; distribution 500 kVA to 5 MVA at 33 kV; furnace, rectifier, specialty and inverter-duty units; generator transformers for NPCIL Kaiga 5 and 6 (first nuclear order)", share: "Order book 30.09.2026 by product, H1 FY27: power 83%, reactors 9%, distribution 2%, furnace 2%, rectifier 1%, specialty 4% (printed sum 101%). Revenue split by product not reliably readable", base: "un-executed order book INR 7,237 cr", source: "deck p.21; deck p.18; deck p.10"}
+  - {name: "Backward-integration components (in-house and subsidiaries)", what_it_does: "Radiators up to 765 kV (6,000 MTPA) and tank fabrication (6,000 MTPA) in-house today; OIP bushings and CTs; CRGO (20,000 MTPA Phase I); pressboard (5,000 MTPA Phase I, Q4 FY27); fabrication (25,000 MTPA Phase I, Q1 FY28); CTC conductor plant (8,000 MTPA Phase I, Q3 FY27). Today these make 10-15% of raw-material need; 80-85% after the new plants", share: "10-15% of raw-material requirement today; 80-85% after", base: "raw-material requirement", source: "deck p.26; deck p.18; concall: Plan_TARIL_Q2FY27 items 10, 17, 19"}
+  - {name: "Subsidiaries (six)", what_it_does: "Subsidiary companies make bushings, transformer tanks, radiators and CRGO (deck p.18); deck says consolidation includes six subsidiaries. Names, stakes and results of each are not in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.18; deck p.9"}
+  - {name: "UK subsidiary (new)", what_it_does: "Set up for customer support in the UK and Europe; may become a regional manufacturing base later", share: "not_in_this_document", base: "n/a", source: "concall: Pos_TARIL_Q2FY27 item 8"}
+  - {name: "Converter and HVDC transformers (in development)", what_it_does: "Approvals in progress; company expects full HVDC and converter execution capability within about 18 months", share: "not_in_this_document", base: "n/a", source: "concall: Pos_TARIL_Q2FY27 item 8; concall: Plan_TARIL_Q2FY27 item 21"}
+  - {name: "BESS transformers (inquiry stage)", what_it_does: "Battery storage transformers: at inquiry stage, no execution; company expects order inflow this quarter", share: "not_in_this_document", base: "n/a", source: "concall: Plan_TARIL_Q2FY27 item 20"}
+  - {name: "Data-centre transformers (emerging)", what_it_does: "Emerging opportunity with export-linked inquiries; registered-manufacturer status helps bids", share: "not_in_this_document", base: "n/a", source: "concall: Pos_TARIL_Q2FY27 item 7"}
+company_leads_with:
+  - {fact: "Order inflow in H1 FY27 INR 3,283 cr, up 161% YoY (deck p.6 and p.13). Deck p.10 labels INR 3,283 cr as Q2 and the concall gives Q2 as INR 1,169 cr (+97%)", period: "H1 FY27 (per deck p.6)", base: "company", source: "deck p.6; deck p.13; deck p.10; concall: Pos_TARIL_Q2FY27 item 1"}
+  - {fact: "Un-executed order book INR 7,237 cr at 30.09.2026, up 32% YoY from INR 5,472 cr (d) 7,237 - 5,472 = INR 1,765 cr added in the year", period: "30.09.2026", base: "company", source: "deck p.10; deck p.21"}
+  - {fact: "Standalone Q2 FY27 revenue INR 709 cr, up 66% YoY; EBITDA INR 114 cr, up 205%, margin 16.1%; PAT INR 75 cr, up 338%", period: "Q2 FY27", base: standalone, source: "deck p.27; deck p.8"}
+  - {fact: "First-ever nuclear order: generator transformers for NPCIL Kaiga Units 5 and 6; company says the NPCIL order is repeatable across several nuclear projects. Value not stated in the documents read", period: "Q2 FY27", base: "company", source: "deck p.10; concall: Plan_TARIL_Q2FY27 item 5"}
+  - {fact: "Changodar expansion adds about 35,000 MVA for about INR 150 cr capex, taking capacity to 75,000 MVA; commercial production expected around Diwali. Baseline conflicts", period: "FY27", base: "company", source: "deck p.13; concall: Plan_TARIL_Q2FY27 items 1, 9; concall: Pos_TARIL_Q2FY27 item 4"}
+  - {fact: "Backward integration (CTC, pressboard, CRGO, bushings, fabrication) lifts in-house share of raw material to 80-85% and is expected to add 200-300 bps of margin, flowing through FY28 and FY29", period: "FY28 to FY29", base: "company", source: "deck p.26; concall: Plan_TARIL_Q2FY27 item 10; concall: Pos_TARIL_Q2FY27 item 5"}
+memory_draft_check: []
+kpis:
+  - {id: order_book, name_in_document: "Un-executed order book", unit: "INR cr", disclosed: yes, where: "deck p.10, p.21, p.6", kind: own, latest: {value: 7237, period: "as on 30.09.2026", base: company, source: "deck p.10"}}
+  - {id: order_inflow_h1, name_in_document: "New order inflow", unit: "INR cr", disclosed: yes, where: "deck p.6, p.10, p.13", kind: own, latest: {value: 3283, period: "H1 FY27 per deck p.6 (deck p.10 labels it the quarter)", base: company, source: "deck p.6"}}
+  - {id: order_inflow_q2, name_in_document: "Quarterly order inflow", unit: "INR cr", disclosed: concall_only, where: "concall Pos item 1; Overall", kind: own, latest: {value: 1169, period: "Q2 FY27", base: company, source: "concall: Pos_TARIL_Q2FY27 item 1"}}
+  - {id: revenue_standalone, name_in_document: "Revenue from Operations", unit: "INR cr", disclosed: yes, where: "deck p.8, p.27, p.28", kind: own, latest: {value: 709.04, period: "Q2 FY27 (H1 FY27: 1,268.32, deck p.28)", base: standalone, source: "deck p.27"}}
+  - {id: ebitda_margin_standalone, name_in_document: "EBITDA Margin", unit: "%", disclosed: yes, where: "deck p.8, p.27", kind: own, latest: {value: 16.1, period: "Q2 FY27", base: standalone, source: "deck p.27"}}
+  - {id: pat_standalone, name_in_document: "PAT", unit: "INR cr", disclosed: yes, where: "deck p.8, p.27", kind: own, latest: {value: 75.06, period: "Q2 FY27", base: standalone, source: "deck p.27"}}
+  - {id: pat_consolidated, name_in_document: "PAT after Comprehensive Income", unit: "INR cr", disclosed: yes, where: "deck p.9, p.29", kind: own, latest: {value: 81.28, period: "Q2 FY27 (H1 FY27: 145.62, deck p.29)", base: consolidated, source: "deck p.29"}}
+  - {id: net_working_capital_days, name_in_document: "Net working capital days", unit: "days", disclosed: concall_only, where: "concall Neg item 1; concall Overall", kind: own, latest: {value: 154, period: "as at 30.09.2026 (company)", base: "not stated", source: "concall: Neg_TARIL_Q2FY27 item 1"}}
+  - {id: debt_to_equity, name_in_document: "Debt to equity", unit: "x", disclosed: concall_only, where: "concall Pos item 6; concall Overall", kind: own, latest: {value: 0.35, period: "as at 30.09.2026 (company); (d) standalone 544.68 / 1,561.67 = 0.35", base: standalone, source: "concall: Pos_TARIL_Q2FY27 item 6; deck p.30"}}
+guidance:
+  - {item: "Revenue growth FY27", status: given, value: "25% (deck); concall says revenue around INR 3,200 cr", perimeter: "perimeter not stated", source: "deck p.13; concall: OverallSummary; concall: Plan_TARIL_Q2FY27 item 11"}
+  - {item: "EBITDA margin FY27", status: given, value: "16%", perimeter: "perimeter not stated", source: "deck p.13"}
+  - {item: "PAT margin FY27", status: given, value: "9% to 10%", perimeter: "perimeter not stated", source: "deck p.13; concall: Plan_TARIL_Q2FY27 item 11"}
+  - {item: "Order inflow run-rate", status: given, value: "about INR 1,100 cr per quarter sustainable for the next two quarters", perimeter: "company", source: "concall: Plan_TARIL_Q2FY27 item 8; concall: OverallSummary"}
+  - {item: "Changodar commercial production", status: given, value: "around Diwali (deck, Oct 2026); 35,000 MVA added", perimeter: "Changodar plant", source: "deck p.13; concall: Plan_TARIL_Q2FY27 item 1"}
+  - {item: "Backward integration and commissioning", status: given, value: "commercial commissioning of all facilities by Q1 FY28, after a delay of up to one quarter; 80-85% integration; 200-300 bps margin", perimeter: "all plants", source: "deck p.13; deck p.26; concall: Plan_TARIL_Q2FY27 item 10"}
+  - {item: "Working capital", status: given, value: "days to start declining by end FY27; target 120-130 days, below 120 this year", perimeter: "company", source: "concall: Plan_TARIL_Q2FY27 item 6"}
+  - {item: "Capacity utilisation", status: given, value: "target about 90%", perimeter: "company", source: "concall: Plan_TARIL_Q2FY27 item 15"}
+  - {item: "Revenue scale", status: given, value: "USD 1 billion revenue in late FY29 or early FY30", perimeter: "perimeter not stated", source: "concall: Plan_TARIL_Q2FY27 item 16"}
+  - {item: "PGCIL order execution", status: given, value: "about INR 1,000 cr over 24 to 28 months; manufacturing to begin December next year", perimeter: "one order", source: "concall: Plan_TARIL_Q2FY27 item 14"}
+  - {item: "Capex and funding", status: given, value: "no additional capex or external funding required for the current plan (concall); deck says capex by QIP, leasing, accruals and debt if required", perimeter: "current expansion and backward integration", source: "concall: Plan_TARIL_Q2FY27 item 18; deck p.13"}
+  - {item: "Moraiya EHV project", status: given, value: "22,000 MVA EHV plant; work starts after Changodar is finished; production from FY28 onward; capex not stated", perimeter: "Moraiya plant", source: "concall: Plan_TARIL_Q2FY27 item 13"}
+  - {item: "Capacity added by Changodar (capex)", status: given, value: "about INR 150 cr capex for 35,000 MVA", perimeter: "Changodar expansion", source: "concall: Plan_TARIL_Q2FY27 item 9"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall summaries"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "FY26 standalone revenue INR 2,395 cr, EBITDA INR 370 cr, PAT INR 225 cr, EPS INR 7.51", period: "FY26", base: standalone, source: "deck p.11; deck p.6"}
+  - {fact: "H1 FY27 standalone revenue INR 1,268.32 cr, EBITDA INR 185.14 cr, PAT INR 124.98 cr", period: "H1 FY27", base: standalone, source: "deck p.28"}
+  - {fact: "H1 FY27 consolidated revenue INR 1,311.78 cr, EBITDA INR 220.28 cr, PAT after comprehensive income INR 145.62 cr", period: "H1 FY27", base: consolidated, source: "deck p.29"}
+  - {fact: "Share count: equity share capital INR 30.02 cr in both FY26 and H1 FY27 (deck p.30, p.31). Face value not printed; (d) FY26 PAT 225 / EPS 7.51 = 29.96 cr shares, which implies INR 1 face value. No fundraise shown in FY27 documents. Market capitalisation and price not in pack", base: "period end", source: "deck p.30; deck p.11"}
+  - {fact: "Standalone borrowings INR 544.68 cr at 30.09.2026 (LT 125.48 + ST 419.20, (d)); cash and bank INR 76.65 cr; (d) net debt INR 468 cr", balance_sheet_date: "30.09.2026", base: standalone, source: "deck p.30"}
+  - {fact: "Consolidated borrowings INR 580.54 cr at 30.09.2026 (LT 141.12 + ST 439.42, (d)); cash and bank INR 80.51 cr; (d) net debt INR 500 cr", balance_sheet_date: "30.09.2026", base: consolidated, source: "deck p.31"}
+  - {fact: "Standalone borrowings INR 424.12 cr at FY26 (LT 53.15 + ST 370.97, (d)); cash and bank INR 138.70 cr", balance_sheet_date: "31.03.2026", base: standalone, source: "deck p.30"}
+  - {fact: "Changodar expansion capex about INR 150 cr for about 35,000 MVA; Moraiya 22,000 MVA EHV plant capex not stated", base: "project", source: "concall: Plan_TARIL_Q2FY27 items 9, 13"}
+  - {fact: "PGCIL order about INR 1,000 cr, 24 to 28 months (d) about 13.8% of the INR 7,237 cr order book", base: "one order", source: "concall: Plan_TARIL_Q2FY27 item 14; deck p.10"}
+  - {fact: "About INR 7,000 cr of the order book expected to be billed over the next 18 to 24 months (company)", base: "order book", source: "concall: Plan_TARIL_Q2FY27 item 8"}
+  - {fact: "Working capital at 154 days: inventory about 93, receivables about 117, payables about 56 days; inventory about INR 651 cr and receivables about INR 825 cr (standalone, deck p.30)", base: "not stated", source: "concall: Neg_TARIL_Q2FY27 item 1 (days); deck p.30 (receivables, inventory)"}
+  - {fact: "Target price, broker estimates: not in pack", source: "none in documents read"}
+break_signals:
+  - {signal: "Working capital 154 days with receivables about 117 days; company expects a decline only from late FY27", source: "concall: Neg_TARIL_Q2FY27 item 1; concall: Plan_TARIL_Q2FY27 item 6"}
+  - {signal: "Standalone borrowings up from INR 424 cr (FY26) to INR 545 cr (H1 FY27), (d) +28%, with cash at INR 77 cr", source: "deck p.30"}
+  - {signal: "Standalone inventory up from INR 561 cr (FY26) to INR 651 cr (H1 FY27), (d) +16%, while revenue run-rate rises", source: "deck p.30"}
+  - {signal: "Backward integration and Changodar dates slip: Changodar was to be done 'next month' (Oct 2026 call); CTC plant commissioning before Diwali; full commissioning by Q1 FY28 after a possible one-quarter delay", source: "concall: Plan_TARIL_Q2FY27 items 9, 17, 19; deck p.13"}
+  - {signal: "Key monitorable named by company: timely raw materials and geo-political disruption. Company says earlier higher-cost copper inventory will not hit FY28-29 margins", source: "deck p.10; concall: Plan_TARIL_Q2FY27 item 7"}
+  - {signal: "Win ratio historically 10-15%; company bids 80% domestic and 20% export; INR 21,000 cr of inquiries under negotiation", source: "deck p.10; deck p.6"}
+web_facts: []
+flags: []

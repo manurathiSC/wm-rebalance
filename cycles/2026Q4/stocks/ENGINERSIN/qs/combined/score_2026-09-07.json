@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "ENGINERSIN",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Engineering consultancy and EPC (oil & gas / infrastructure)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 8,
+  "brs": 8,
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 7.7,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book at INR 14,424 crore as of 30 June 2026, with INR 10,498 crore in consultancy backlog — strong, consultancy-heavy visibility",
+      "Current business inflow already ~INR 2,750 crore early in FY27, including ~INR 1,100 crore overseas and ~INR 1,100 crore consultancy",
+      "Secured >INR 500 crore of new Middle East work in the quarter despite a weak regional backdrop",
+      "Consultancy and engineering turnover up 22% YoY to INR 499 crore; consultancy margin improved to ~24% with management guiding 24–25%",
+      "Management reiterated FY27 inflow target of INR 8,000 crore and at least 10% turnover growth, and reaffirmed FY28 revenue target of INR 5,000 crore",
+      "Mix shift toward higher-margin consultancy (expected >50% of turnover) supports sustained profitability and momentum"
+    ],
+    "rss": [
+      "Management described Middle East pipeline as weak/slow, with delayed Saudi opportunities and no major Aramco inquiry yet — timing uncertainty for large-ticket wins",
+      "Turnkey revenue fell to INR 302 crore from INR 449 crore due to tapering of major projects, creating near-term execution drag",
+      "Top line declined YoY to INR 801 crore from INR 857 crore; management expects recovery only in Q3–Q4 as new LSTK orders ramp",
+      "High competitive intensity across segments could pressure pricing and win rates given tender-driven awards",
+      "Hydrocarbon timing delays noted; current-year mega project in early stages with limited near-term execution contribution",
+      "No legal, regulatory, or governance issues acknowledged on the call; ongoing ME work continues and >INR 500 crore new regional orders secured, indicating risks are operational and contained rather than structural"
+    ],
+    "bos": [
+      "Both ICICI Securities and PL Capital reiterate Buy with specific upside (TPs INR 290/294 vs CMP INR 244; +19–20.5%)",
+      "Differentiated thesis centers on consultancy-led margin expansion supported by a large consultancy order book (INR 105bn, ~73% of INR 144bn total)",
+      "Named, time-bound drivers: FY27 order inflow guidance of INR 80bn (YTD INR 27bn), consultancy ~55% of FY27 revenue, and 16% EBITDA margin target",
+      "Execution catalysts cited: H2 recovery in LSTK execution, coal gasification bids, overseas wins via Abu Dhabi, and monetisation/dividends from RFCL/NRL",
+      "Cross-broker corroboration: both notes explicitly hinge SOTP/valuation on converting consultancy backlog and recurring associate income"
+    ],
+    "brs": [
+      "Single most material risk: dependence on sustaining a high consultancy mix; margins compress if turnkey/LSTK share rises or consultancy billing stalls",
+      "Regional/timing risk flagged by both brokers: subdued Middle East tendering and slowed overseas projects could delay inflows and imperil guidance",
+      "Order-inflow delivery risk is real: weak Q1 inflows (INR 5.1bn) vs FY27 OI guidance of INR 80bn heightens back-half execution pressure",
+      "Earnings sensitivity to uncertain JV/associate income timing/quantum (e.g., RFCL/NRL dividends) could undercut margin/valuation assumptions",
+      "No governance, legal, or accounting issues flagged; broker sentiment aligned on Buy, implying risks are operational/manageable rather than structural"
+    ],
+    "nps": [
+      "MoA with Hindustan Copper (reported Jun 24, 2026; signed Jun 22): EIL to provide consultancy, engineering, project management, safety/integrity, sustainability, and advanced technical solutions across HCL’s copper and critical minerals value chain — a concrete, company-specific partnership with a strong positive margin (~+0.8).",
+      "MoU with Directorate General of Maritime Administration (Jul 27, 2026): framework to deliver comprehensive technical consultancy for planning, development, and modernization of maritime projects — credible pipeline enhancer aligned to national maritime infrastructure; strong positive margin (~+0.8).",
+      "Geojit ‘Buy’ call (Jun 23, 2026): company-specific positive coverage citing bullish technicals (target ₹286; stop-loss ₹248), reinforcing sentiment though less fundamental than contracts; very high positive margin (~+0.98).",
+      "Independence Day/strategy coverage (Aug 17, 2026) is promotional/vision-setting without quantified orders or revenue impact; duplicate entries deduplicated and not used to inflate the score.",
+      "Quarterly results note (Aug 13, 2026; revenue ₹8.2b, PAT ₹1.58b) carried neutral tone and did not drive the positive score."
+    ],
+    "nns": [
+      "No news items in the window carry a ≤ −0.2 sentiment margin; the negative candidate pool is effectively empty.",
+      "No reports of enforcement actions (CBI/ED/IT/SEBI), fraud/accounting issues, defaults, or bankruptcies — no auto-caps triggered.",
+      "Leadership change (CMD appointment, Jun 29, 2026) is covered with neutral tone and no adverse framing.",
+      "Quarterly results coverage (Aug 13, 2026) is neutral — no mention of misses, guidance cuts, or operational setbacks.",
+      "Other items (annual return filing; Independence Day event; MoA/MoU announcements; broker technical ‘Buy’) are administrative or positive, with no company-specific negative developments reported."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": 23,
+      "news": 0
+    },
+    "max_age_days": 23,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENGINERSIN/concall/Q1FY27/score_6a8525988509acd766abc2ef.json",
+      "anchor_date": "2026-08-18T16:16:56.000Z",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8525988509acd766abc2ef",
+        "run_name": "ENGINERSIN_Q1FY27_6a8525988509acd766abc2ef"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENGINERSIN/broker/Q1FY27/score_24b96961a2452f3dc059abae_n2.json",
+      "anchor_date": "2026-08-15",
+      "age_days": 23,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "24b96961a2452f3dc059abae",
+          "b8d17dd3d4921a8864979dbe"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENGINERSIN/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -8,7 +8,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]          # wm-rebalance/
 CONFIG = ROOT / "config"
 CYCLES = ROOT / "cycles"
-ENV_FILE = Path(r"C:\Users\manur\Repos\wm-aiReports\.env")
+# DB creds (PG_PRICE_*): the repo's own .env (git-ignored) if present, else the original wm-aiReports location.
+ENV_FILE = next((p for p in (ROOT / ".env", Path(r"C:\Users\manur\Repos\wm-aiReports\.env")) if p.exists()), ROOT / ".env")
 S3_BUCKET = "wm-sagemaker-data"
 S3_PROFILE = "682914319924_WmReadOnlyPermissionSet"
 

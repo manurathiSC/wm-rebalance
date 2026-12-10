@@ -1,0 +1,122 @@
+{
+  "part": "combined",
+  "ticker": "SWSOLAR",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / EPC / renewables",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Landmark international EPC award won via 50:50 JV: Egypt West Minya 1,000 MW AC solar + 600 MWh BESS valued at ~USD 560 million (third GW-scale win in nine months) — executed_actions confirms award",
+      "Record unexecuted order value above INR 13,000 crores with six large turnkey projects worth ~INR 9,000 crores yet to start, providing multi-quarter execution visibility",
+      "Management guides a stronger H2 with quarterly execution potentially >INR 2,000 crores; Egypt NTP expected in September with revenue contribution beginning in Q4",
+      "O&M portfolio scaled to a record 18.3 GWp; FY27 O&M revenue guided to INR 400–450 crores with ~20% margins, expanding the annuity base",
+      "Execution capacity expanded to ~10.5 GW under execution and >INR 3,200 crores fresh credit lines secured, supporting delivery of backlog",
+      "Full-year revenue growth guidance reiterated at 10%–15% ex-Reliance (tempered versus prior expectations), indicating disciplined but not step-change growth"
+    ],
+    "rss": [
+      "Extended legal/arbitration overhang on large overseas projects: management expects major U.S. cases to take 2–3 years; LC/BG invocation-related amounts of ~INR 800 crores are cash out with only INR 120–130 crores expected to be realized in the current year (indemnity coverage cited but recoveries pending)",
+      "Execution delays and revenue slippage: Q1 revenue at INR 1,590 crores due to late NTP/LOA issuance and overseas projects nearing completion, pushing conversion to later periods",
+      "Domestic solar EPC award momentum weak: India order finalizations at INR 6,400 crores vs >INR 20,000 crores expected from spillover, with competitive intensity from new entrants",
+      "Working capital intensity expected to rise with large project ramp-up, increasing cash-conversion burden as advances and phasing scale up",
+      "Mitigations articulated but still developing: structurally negative working capital maintained, >INR 3,200 crores of fresh credit lines secured, back-to-back pricing to limit cost surprises, and no regulatory/governance actions acknowledged",
+      "Battery sourcing constraints in India and Nigeria delays acknowledged; no FY27 revenue assumed from Nigeria, containing geographic exposure but limiting near-term upside"
+    ],
+    "bos": [
+      "Buy rating with 12-month TP INR293 vs CMP 222, implying +31.9% upside",
+      "Named, dated catalyst: Egypt 1GW solar + 600MWh BESS JV (USD560mn, 50:50) with NTP expected in Sep-2026 and 13–15 months execution window",
+      "Large unexecuted order book reported at INR130bn, with management guiding H2FY27 execution ramp and quarterly revenue >INR25bn",
+      "O&M portfolio of 18.3GW with management expecting O&M revenue to rise to INR4–4.5bn, supporting steadier margin mix",
+      "Specific upside from potential Reliance New Energy EPC orders; SOTP attributes option value to RIL (INR48/sh) and core value (INR174/sh), supporting a 12x FY28E core multiple",
+      "Improving balance sheet (Net Debt reduced to INR6,350mn by Mar-26 from INR21,220mn Sep-23) supports execution and thesis durability"
+    ],
+    "brs": [
+      "Execution timing risk explicitly highlighted: order inflows are lumpy and concentrated in H2, creating revenue-timing uncertainty",
+      "Large project dependency: earnings recovery hinges on timely mobilization and conversion of mega awards (e.g., Egypt JV) per page_themes",
+      "Supplier/sub-contractor default risk could delay projects; module price volatility, especially internationally, can pressure EPC margins",
+      "BESS sourcing and partner selection risk could increase turnkey margin volatility",
+      "Legacy claims and ongoing arbitrations (including US and Australia) remain monitorable, adding legal overhang",
+      "Reliance-related order timing and closure of large country-level deals (e.g., Nigeria) are uncertain, affecting forward visibility",
+      "Management moderated FY27 revenue growth guidance to 10–15% (from 15%), indicating near-term execution headwinds being given real weight"
+    ],
+    "nps": [
+      "JV with Hassan Allam awarded a ~$560 million EPC/LOA for the 1,000 MW West Minya solar project with 600 MWh BESS in Egypt (articles dated 2026-06-23/29/30, 2026-07-16)",
+      "Company-specific order book impact: unexecuted order value reached ~₹13,000 crore, highest post-Covid, explicitly linked to the Egypt contract (2026-07-16 coverage)",
+      "Project credibility and scale: backed by Infinity Power/HAU Energy with EBRD considering up to $170 million debt; described as among Egypt’s largest utility-scale renewables",
+      "Positive market read-through noted: shares up ~4% in pre-open on LOA announcement (2026-06-30)",
+      "Duplicate articles about the same Egypt EPC/LOA were treated as one underlying development per the deduplication rule"
+    ],
+    "nns": [
+      "Legal dispute initiated: subsidiary commenced arbitration against Shell New Energies Australia Pty Ltd, implying legal costs and uncertainty (2026-07-15)",
+      "Q1 FY27 print skewed negative on operations: revenue down 10% YoY and 18% QoQ to ₹1,590 crore; EBITDA down 8% YoY to ₹79 crore with 4.9% margin (2026-07-16)",
+      "Market reaction underscores near-term negative tone: shares fell ~4.6%–9% post-results (2026-07-16)",
+      "Net profit up 69% YoY to ₹54.2 crore moderates severity, but the revenue/EBITDA decline and sell-off remain the key negatives (2026-07-16)",
+      "No enforcement action, fraud, or default reported in the window; duplicates of the results and arbitration items were treated as single underlying events"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 45,
+      "broker": 52,
+      "news": 0
+    },
+    "max_age_days": 52,
+    "concall_minus_broker_days": 7
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SWSOLAR/concall/Q1FY27/score_6a64301301da9335ffb2aeec.json",
+      "anchor_date": "2026-07-24T12:38:27.000Z",
+      "age_days": 45,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a64301301da9335ffb2aeec",
+        "run_name": "SWSOLAR_Q1FY27_6a64301301da9335ffb2aeec"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SWSOLAR/broker/Q1FY27/score_ad2ac719e417ed460aa5aae2_n1.json",
+      "anchor_date": "2026-07-17",
+      "age_days": 52,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "ad2ac719e417ed460aa5aae2"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SWSOLAR/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "ADANIGREEN",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/ADANIGREEN/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b843f42f-c3dc-446a-93fe-0b16582d311a.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23342557/",
+    "rec": "https://www.adanigreenenergy.com/-/media/project/greenenergy/investor-downloads/earnings-call/q2-fy27.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

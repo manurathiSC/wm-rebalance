@@ -1,0 +1,93 @@
+ticker: STLTECH
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/STLTECH/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-23}
+  - {path: "cycles/2026Q4/stocks/STLTECH/concall/Q2FY27/OverallSummary_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/STLTECH/concall/Q2FY27/Pos_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/STLTECH/concall/Q2FY27/Neg_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/STLTECH/concall/Q2FY27/Plan_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json", kind: concall_summary, period: "Q2 FY27 (plans for FY27-FY29)", doc_date: 2026-10-27}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Optical fibre, cable and connectivity are equipment sold into a demand upcycle (order book 4.6x FY26). Fibre preforms and plain cable are closer to commodity converters, and the software-linked DC services (Digital segment) do not fit any label. Revenue split between these parts is not given in the pack."
+template_fit_source: "deck p.36 (segment revenue), deck p.11 (Lakshya strategy)"
+segments:
+  - {name: "Optical networking business (fibre, cables, optical connectivity)", what_it_does: "design and manufacture of optical fibre, cables and optical interconnect products", share: "~97% of H1 FY27 revenue (d) 4,302 / 4,439, before -22 elimination", base: "H1 FY27 consolidated", source: "deck p.36"}
+  - {name: "Data-centre business (within optical networking)", what_it_does: "cable, connectivity and termination for hyperscale and AI data centres; DC and cloud customer group", share: "33% of H1 FY27 revenue (d) approx 1,465 cr if applied to 4,439", base: "H1 FY27 revenue; base not stated in concall", source: "concall: OverallSummary_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.txt"}
+  - {name: "Telecom, citizen networks and large enterprise (customer groups within optical)", what_it_does: "telecom operators, neutral fibre providers, citizen networks, large enterprises", share: "not_in_document (deck p.27 chart values not readable in the text layer)", base: "n/a", source: "deck p.27 (labels only)"}
+  - {name: "Optical connectivity (within optical networking)", what_it_does: "connectivity products, MMC/MPO cabling, factory-terminated assemblies; sold as bundles with cable", share: "24% attach rate = connectivity revenue / OFC revenue, H1 FY27 (not a share of total revenue)", base: "OFC revenue", source: "deck p.20"}
+  - {name: "Neuralis AI-DC portfolio (within optical; launched Sep 2026)", what_it_does: "pre-terminated trunk assemblies 48F to 6,912F, plenum-rated fibre trunk for AI data centres", share: "not_in_document", base: "n/a", source: "deck p.22"}
+  - {name: "Hollow-core fibre (within optical)", what_it_does: "first commercial pilot phase; scale-up expected in about 1.5-2 years", share: "not_in_document", base: "n/a", source: "deck p.21, p.23; concall: Plan_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json (bullet 22)"}
+  - {name: "Multi-core fibre (within optical)", what_it_does: "field trials and India's first QKD experiment with C-DOT (100 km); IIT Madras testbed", share: "not_in_document", base: "n/a", source: "deck p.21, p.23"}
+  - {name: "Digital and technology solutions (segment; STL Digital Ltd is the wholly owned entity)", what_it_does: "enabling digital transformation of telcos and enterprises", share: "~3.6% of H1 FY27 revenue (d) 159 / 4,439, before elimination", base: "H1 FY27 consolidated", source: "deck p.36; deck p.42 note 9"}
+  - {name: "Green hydrogen and oxygen plant (adjacent)", what_it_does: "commissioned; has started supply", share: "not_in_document", base: "n/a", source: "deck p.32"}
+  - {name: "Sterlite Global Ventures (Mauritius) Ltd (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Speedon Network Ltd (subsidiary)", what_it_does: "subsidiary; concall says it is fully written off with Rs 49 cr impairment", share: "not_in_document", base: "n/a", source: "deck p.50; concall: Neg_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json"}
+  - {name: "Elitecore Technologies SDN BHD, Malaysia (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Sterlite (Shanghai) Trading Company Ltd (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Sterlite Tech Holding Inc, USA (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Metallurgica Bresciana S.p.A (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Sterlite Tech Cables Solutions Ltd (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Sterlite Technologies Pty Ltd (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Sterlite Technologies DMCC (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "STL Tech Solutions Ltd, UK (subsidiary)", what_it_does: "subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Jiangsu Sterlite Fiber Technology Co Ltd (step-down subsidiary)", what_it_does: "step-down subsidiary; Rs 31 cr impairment reversed in FY26", share: "not_in_document", base: "n/a", source: "deck p.50; deck p.41 note 8(ii)"}
+  - {name: "Elitecore Technologies (Mauritius) Ltd (step-down subsidiary)", what_it_does: "step-down subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Sterlite Technologies Inc, South Carolina (step-down subsidiary; US litigation defendant)", what_it_does: "US operating subsidiary; defendant in Prysmian case (see break_signals)", share: "not_in_document", base: "n/a", source: "deck p.50; deck p.40 note 6"}
+  - {name: "Optotec S.p.A (step-down subsidiary)", what_it_does: "step-down subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "Optotec International S.A (step-down subsidiary)", what_it_does: "step-down subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "STL Digital Inc, USA (step-down subsidiary)", what_it_does: "step-down subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "STL Optical Connectivity NA LLC (step-down subsidiary)", what_it_does: "step-down subsidiary; received US customs tariff refund in Q2 FY27", share: "not_in_document", base: "n/a", source: "deck p.50; deck p.42 note 11"}
+  - {name: "STL Solutions Germany GmbH (step-down subsidiary)", what_it_does: "step-down subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+  - {name: "STL Digital UK Ltd (step-down subsidiary)", what_it_does: "step-down subsidiary; activity not described in pack", share: "not_in_document", base: "n/a", source: "deck p.50"}
+company_leads_with:
+  - {fact: "Open order book INR 35,274 cr at 30 Sep 2026, 4.6x the INR 7,687 cr at FY26. H1 FY27 order intake INR 32,026 cr, 4.2x the same FY26 figure", period: "H1 FY27 (30 Sep 2026)", base: consolidated, source: "deck p.28; deck p.19"}
+  - {fact: "Hyperscaler awards: US$1.2 bn (~INR 11,500 cr) multi-year agreement for CY26-30; US$1.11 bn (~INR 10,500 cr) product award letter for FY27-29; US$288 mn (~INR 2,700 cr) high-density fibre cable deal for CY27-29", period: "H1 FY27 wins", base: "not stated", source: "deck p.3; deck p.19"}
+  - {fact: "Data centre is 33% of H1 FY27 revenue; management wants it at 50% of revenue in the current fiscal year", period: "H1 FY27; FY27 aim", base: "not stated in concall", source: "concall: OverallSummary_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.txt; concall: Plan_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json (bullet 12)"}
+  - {fact: "Q2 FY27 revenue INR 2,529 cr, +145% YoY (d 2,529 / 1,034) and +32% QoQ (d 2,529 / 1,910), the highest in company history", period: "Q2 FY27", base: consolidated, source: "deck p.26; deck p.35"}
+  - {fact: "Q2 PAT INR 517 cr includes a one-time US tariff refund gain of INR 161 cr (net). Operational EBITDA INR 685 cr (27.1%) excludes the gain; reported EBITDA INR 846 cr (33.5%)", period: "Q2 FY27", base: consolidated, source: "deck p.26; deck p.42 note 11; deck p.29"}
+  - {fact: "FY29 EBITDA margin target raised to >30% from >27%; FY29 revenue target of INR 20,000 cr unchanged", period: "FY29", base: "perimeter not stated", source: "deck p.30; deck p.11"}
+  - {fact: "Net cash INR 703 cr at 30 Sep 2026 (company calls it net debt-free)", period: "30 Sep 2026", base: consolidated, source: "deck p.29"}
+  - {fact: "Capex of about INR 1,000 cr a year in FY27-29, to raise preform, fibre and cable capacity by 50% and build a greenfield pre-termination facility", period: "FY27-29", base: "perimeter not stated", source: "deck p.11; concall: Plan_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json (bullet 3)"}
+memory_draft_check: []
+kpis:
+  - {id: order_book, name_in_document: "Open order book / backlog", unit: "INR cr", disclosed: yes, where: "deck p.28, p.19", kind: own, latest: {value: 35274, period: "30 Sep 2026", base: consolidated, source: "deck p.28"}}
+  - {id: order_intake, name_in_document: "Order intake", unit: "INR cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 32026, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
+  - {id: revenue, name_in_document: "Revenue from operations", unit: "INR cr", disclosed: yes, where: "deck p.26, p.35", kind: own, latest: {value: 2529, period: "Q2 FY27", base: consolidated, source: "deck p.35"}}
+  - {id: operational_ebitda_margin, name_in_document: "EBITDA margin excluding one-time tariff refund", unit: "%", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 27.1, period: "Q2 FY27", base: consolidated, source: "deck p.26"}}
+  - {id: dc_share_of_revenue, name_in_document: "Data-centre share of revenue", unit: "%", disclosed: yes, where: "concall only (Overall and Pos files)", kind: own, latest: {value: 33, period: "H1 FY27", base: "not stated", source: "concall: OverallSummary_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.txt"}}
+  - {id: attach_rate, name_in_document: "Optical connectivity attach rate", unit: "%", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 24, period: "H1 FY27", base: "OFC revenue", source: "deck p.20"}}
+  - {id: ex_china_share, name_in_document: "Global (ex-China) OFC market share", unit: "%", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 9, period: "H1 FY27", base: "STL sales volume / total market demand", source: "deck p.20"}}
+  - {id: net_cash, name_in_document: "Net cash balance", unit: "INR cr", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 703, period: "30 Sep 2026", base: consolidated, source: "deck p.29"}}
+guidance:
+  - {item: "Revenue in FY29 (Lakshya)", status: given, value: "INR 20,000 cr", perimeter: "perimeter not stated", source: "deck p.11; deck p.30"}
+  - {item: "EBITDA margin in FY29", status: given, value: ">30% (raised from >27%)", perimeter: "perimeter not stated", source: "deck p.30; concall: Overall file"}
+  - {item: "Capex", status: given, value: "about INR 1,000 cr a year, FY27-29", perimeter: "perimeter not stated", source: "deck p.11; concall: Plan bullet 3"}
+  - {item: "Data-centre share of revenue", status: given, value: "50% in the current fiscal year (management aim)", perimeter: "not stated", source: "concall: Plan bullet 12"}
+  - {item: "Optical connectivity attach rate", status: given, value: "25% and beyond in the current fiscal year", perimeter: "not stated", source: "concall: Plan bullet 2"}
+  - {item: "EBITDA margin in coming quarters", status: given, value: "match or exceed Q2 FY27 (qualitative, no number)", perimeter: "not stated", source: "concall: Plan bullet 20"}
+  - {item: "Net finance costs", status: given, value: "decline from Q3 FY27 (qualitative)", perimeter: "not stated", source: "concall: Plan bullet 18"}
+  - {item: "Net working capital days", status: given, value: "stay at about 45-50 days; debtor and inventory improvement from next quarter", perimeter: "not stated", source: "concall: Plan bullet 23"}
+  - {item: "Full-year FY27 revenue", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck and concall summaries read; Plan bullet 15 says revenue updates will be reassessed on order book"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Equity shares outstanding after QIP and ESOP allotments: 514,057,433 (Rs 2 face value)", share_count: "post-QIP (QIP allotted 1 Jul 2026) and post-ESOP", source: "deck p.40 note 4"}
+  - {fact: "QIP: 25,728,500 shares at Rs 583.01 each, Rs 1,500 cr; promoter holding 44.44% (31 Mar 2026) to 42.29%", share_count: "post-QIP", source: "deck p.40 note 3; deck p.57 (Annexure III, allotment 1 Jul 2026)"}
+  - {fact: "Cash and cash equivalents Rs 528 cr; other bank balances Rs 110 cr; current investments Rs 534 cr", balance_sheet_date: "30 Sep 2026 (post-QIP)", base: consolidated, source: "deck p.37"}
+  - {fact: "Borrowings: non-current Rs 547 cr and current Rs 317 cr; lease liabilities Rs 125 cr (d 99 + 26; also 125 on p.63)", balance_sheet_date: "30 Sep 2026 (post-QIP)", base: consolidated, source: "deck p.37; deck p.63"}
+  - {fact: "Total equity Rs 4,543 cr (share capital 103 + other equity 4,440) (d)", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.37"}
+  - {fact: "Net worth Rs 4,174 cr per the ratio disclosure (differs from total equity)", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.41"}
+  - {fact: "H1 FY27 operating cash flow Rs 692 cr; purchase of PPE Rs 257 cr in the same half (d 692 - 257 = 435 before lease payments and tax paid in investing)", period: "H1 FY27", base: consolidated, source: "deck p.38; deck p.39"}
+  - {fact: "FY26 (year to 31 Mar 2026): revenue Rs 4,745 cr, EBITDA Rs 628 cr, PAT Rs 56 cr", period: "FY26", base: consolidated, source: "deck p.35 (March 26 column)"}
+  - {fact: "Q2 FY27 one-time US tariff refund gain Rs 161 cr (net), included in Q2 EBITDA and PBT", period: "Q2 FY27", base: consolidated, source: "deck p.26; deck p.42 note 11"}
+  - {fact: "Contingent liability, Prysmian case against Sterlite Technologies Inc: jury award confirmed at US$101.25 mn incl. US$4.75 mn fees; US$41.53 mn bond deposited; appeal filed; financial effect 'cannot be ascertained'", balance_sheet_date: "30 Sep 2026", base: "consolidated (subsidiary; STL not a party per note)", source: "deck p.40 note 6; deck p.50 para 6 (auditor's emphasis)"}
+break_signals:
+  - {signal: "Trade receivables Rs 1,606 cr at 30 Sep 2026, up from Rs 1,066 cr at 31 Mar 2026; receivables absorbed Rs 568 cr of H1 operating cash", source: "deck p.37; deck p.38"}
+  - {signal: "Speedon Networks: Rs 49 cr impairment and Rs 22 cr additional depreciation; subsidiary fully written off", source: "concall: Neg_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json"}
+  - {signal: "Rs 22 cr impairment on PPE in Q2 depreciation and amortisation", source: "deck p.42 note 10"}
+  - {signal: "Labour Codes one-off in FY26: gratuity Rs 12 cr and compensated absences Rs 3 cr (consolidated); company calls it non-recurring", source: "deck p.41 note 8(i)"}
+  - {signal: "Data-centre execution: land, power and water constraints and community opposition can delay delivery", source: "concall: Neg_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json"}
+  - {signal: "Finance costs up 15% YoY from loan prepayments and penalties; management expects a decline from Q3 FY27", source: "concall: Plan_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json (bullet 18)"}
+  - {signal: "Q2 PAT includes the Rs 161 cr one-off; EBITDA excluding it is Rs 685 cr (d 846 - 161). PAT excluding it is not stated in the documents", source: "deck p.26; deck p.42 note 11"}
+web_facts: []
+flags: []

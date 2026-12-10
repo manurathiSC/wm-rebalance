@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "ADANIENSOL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Utilities — power transmission/distribution, smart metering and C&I energy solutions",
+  "mgs": 8,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 3,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "NNS capped at 3: SEBI enforcement action/settlement reported in news (formal regulatory proceeding resolved with monetary payment/fines)",
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions",
+    "Composite ceiling: worst dimension NNS=3 capped QS at 5.9 (uncapped would be 6.8)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Capex visibility: >INR100,000 crore capex locked for the next 4–5 years versus an ~INR83,000 crore asset base, implying 1.3x–1.4x asset expansion",
+      "Transmission growth engine: order book ~INR87,000 crore with two new interstate wins (Vizag Pendurthi, Satara) added in the quarter",
+      "Execution delivery: H1 capex at an all‑time high ~INR7,850 crore; FY transmission capex guided at ~INR14,000 crore with INR8,000–9,000 crore in H2 as mobilized contracts move into construction",
+      "Near‑term commissioning catalysts: WRSR in final stages; elements of Khavda‑Bhuj Phase 4 commissioned; Halvad/Lakadia progressing",
+      "Energy Solutions scaling with contracted volumes: ~3.25 GW of PPAs tied (2.5 GW MSEDCL, 750 MW AEML) with phased starts (1,000 MW by end‑Feb, 1,000 MW by end‑Apr, 500 MW by end‑Jul next year); Q2 revenue >INR2,000 crore and EBITDA >INR800 crore"
+    ],
+    "rss": [
+      "Take‑or‑pay exposure: must pay for allocated power even during curtailment or grid downtime, directly pressuring margins and cash efficiency",
+      "Transmission execution risk: right‑of‑way/clearance bottlenecks causing delays (e.g., Halvad), though management expects H2 acceleration and cites partial commissioning (Khavda‑Bhuj Phase 4) and WRSR nearing completion",
+      "Smart metering rollout below plan in H1 due to customer resistance and DISCOM‑specific meter category limits; 40–45 lakh meters shifted to the following period despite education/rollout adjustments",
+      "Financial risk partially mitigated: ~75%–80% of debt on fixed coupons; all USD bonds/ECBs fixed rate; ~10% ECB exposure, reducing FX/interest‑rate volatility",
+      "No legal/regulatory enforcement or governance issues acknowledged; management highlighted strong S&P Global Electric Utility ESG/governance score (90/100)"
+    ],
+    "bos": [
+      "no broker score for ADANIENSOL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for ADANIENSOL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Standout positive: 25-year LoA from WBSEDCL to supply 1,750 MW RE-RTC power with a 750 MW greenshoe (total up to 2,500 MW), with supply slated from Jul 1, 2028 (greenshoe from Apr 1, 2029) via PTSL — a large, long-duration, company-specific contract won through competitive bidding (articles dated 2026-11-21 to 2026-11-23)",
+      "Execution credibility: PTSL has already tied up 4.6 GW of solar/wind and 3.5 GWh of battery storage to backstop RTC delivery, indicating bankable, firm supply arrangements (2026-11-23)",
+      "Reinforcing positive (secondary to the anchor): Bihar transmission project win for Pirpainti evacuation with ~INR 5 bn annual tariff at commissioning; adds 881 ckm lines and 3.16 GVA capacity, targeted by Q4 2028 via Vikramshila Power Transmission (2026-11-19)",
+      "Financing de-risking (supportive): US$750m 5-year syndicated loan closed for the 950 km, 6 GW Bhadla–Fatehpur HVDC corridor (MUFG/SMBC plus seven lenders), strengthening project execution and funding visibility (2026-09-02/09-04)"
+    ],
+    "nns": [
+      "SEBI settlement: regulator allowed settlement of alleged minimum public shareholding violations involving Adani Energy Solutions among Adani Group companies; Rs 14.82m paid for settlement and two individuals fined Rs 2m each — a formal enforcement outcome (2026-09-28)",
+      "Earnings-related negative market reaction: shares fell ~5.5% post-results as EBITDA margins narrowed ~393–400 bps to ~31%, with transmission margins lower — a real, company-specific operational pressure highlighted by press (2026-10-23)",
+      "Regulatory scrutiny (minor, not anchoring score): UPERC sought independent verification and queried financial capacity in a Noida data-centre distribution licence application; outcome pending (2026-11-08)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 32,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIENSOL/concall/Q2FY27/score_6ae5631bbf0d3c9c42a2c56f.json",
+      "anchor_date": "2026-10-30T12:05:37.000Z",
+      "age_days": 32,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae5631bbf0d3c9c42a2c56f",
+        "run_name": "ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for ADANIENSOL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIENSOL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

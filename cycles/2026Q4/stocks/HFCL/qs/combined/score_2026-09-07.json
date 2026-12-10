@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "HFCL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Telecom equipment / optical connectivity manufacturing",
+  "mgs": 9,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 8.8,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "FY27 kicked off with record quarterly revenue of Rs. 1,914.98 crore and EBITDA of Rs. 445.27 crore, with EBITDA margin expanding to 23.25%, evidencing a step-change in profitability",
+      "Order book at an all-time high of ~Rs. 26,665 crore (~5x FY26 revenue), providing multi-year execution visibility",
+      "Management raised FY27 revenue growth aspiration from ~20% to 40%+ backed by the strong Q1 print and healthy inflows",
+      "New data center connectivity business delivered ~INR100 crore in Q1 and is guided to ~INR800 crore in FY with >INR850 crore orders in hand and a 5x capacity expansion underway",
+      "Board-approved capex to drive growth and integration: Rs. 580 crore greenfield preform facility (300 MTPA) and Rs. 215 crore expansion in advanced data center connectivity products; total FY capex guided at ~INR640 crore and next year at ~INR615 crore",
+      "Defence revenue expected to begin contributing from Q2 with FY27 aspiration of ~INR500 crore and a broader long-term scale-up plan",
+      "Management asserts telecom margins near 30% are sustainable under long-term contracts, reinforcing durability of the margin profile"
+    ],
+    "rss": [
+      "Margin sustainability risk flagged: potential compression as preform costs reset and legacy contracts priced below current levels roll through",
+      "EPC segment remains a drag due to unpaid Army support; even with an expected Q2 warranty arrangement, management acknowledged the segment may still post losses",
+      "Execution exposure to external disruptions (e.g., Suez Canal closure, geopolitical/logistics shocks) that could delay deliveries despite healthy demand",
+      "Mitigations articulated: long-term sales and raw-material contracts with reset/variation clauses and an ability to pass through inflation to customers",
+      "Backward integration planned to reduce input cost risk: in-house preform manufacturing expected to lower fibre costs by ~18–20% and cable raw material costs by ~10–12%",
+      "Management guidance that overall EBITDA margin should remain broadly stable through the year and telecom margins around 30% are supported by long-term contracts",
+      "No legal, regulatory, or governance issues acknowledged on the call; risks framed as operational and manageable"
+    ],
+    "bos": [
+      "no broker score for HFCL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for HFCL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Record order book of ₹26,665 crore (~5x FY26 revenue) disclosed on 2026-09-07, anchored by a 3-year USD 244 million (₹2,329 crore) OFC supply agreement to a global MNC — a large, named, company-specific revenue driver (2026-09-07 and 2026-09-01 articles)",
+      "Major BharatNet Phase-III win from RVNL: ₹2,666.09 crore contract for UP (West) with 10 years O&M, following an earlier ₹2,167.65 crore RVNL award — substantial, executed public-sector orders expanding backlog and visibility (2026-06-17 to 2026-06-25 coverage)",
+      "Clear financial inflection: Q1 FY27 net profit ₹245.64 crore vs prior loss; revenue up 119.85% YoY to ₹1,914.98 crore — confirms execution capacity alongside order intake (2026-09-07)",
+      "Step-up in capacity and adjacencies: approved ₹40 billion capex to expand optical fiber/OFC manufacturing and ₹215 crore investment for an AI Data Centre Connectivity Solutions facility — signaling scale-up into high-growth demand pockets (2026-08-04, 2026-09-07)",
+      "Additional named wins reinforce demand breadth: USD 51.98 million export order for data centre connectivity (2026-07-10) and USD 46.13 million OFC order (2026-07-30)"
+    ],
+    "nns": [
+      "No articles in the window report enforcement actions (CBI/SEBI/ED/IT), fraud/accounting issues, defaults, or bankruptcy — no auto-cap triggers observed",
+      "All retrieved items have strongly positive sentiment (positive−negative margin ≥ +0.8), with no NNS-pool items (margin ≤ −0.2) — negative developments are absent in company-specific coverage",
+      "Coverage focuses on tangible positives: large RVNL BharatNet contracts (₹2,666.09 crore and prior ₹2,167.65 crore), record ₹26,665 crore order book, and a profitability turnaround, with no reports of disputes, missed milestones, or executive departures",
+      "Duplicate republications (e.g., USD 244m OFC agreement, ₹40b capacity expansion) do not introduce any adverse updates; they reiterate positive developments rather than new negatives"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 40,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/HFCL/concall/Q1FY27/score_6a6ac79701da9335ffeeb329.json",
+      "anchor_date": "2026-07-29T18:13:25.000Z",
+      "age_days": 40,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6ac79701da9335ffeeb329",
+        "run_name": "HFCL_Q1FY27_6a6ac79701da9335ffeeb329"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for HFCL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/HFCL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 ticker: BRIGADE
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/BRIGADE/ppt/Q2FY27/PPT_BRIGADE_Q2FY27_51c66a6c504404ddc6bcf64a.json", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter ended 30 Sep 2026)", doc_date: "2026-11 (month only, from pack metadata)"}
@@ -50,7 +52,7 @@ kpis:
   - {id: ongoing_project_area, name_in_document: "Ongoing projects, total area / Brigade share", unit: "mn sft", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 34, period: "Sep 30, 2026 (Brigade share 27)", base: "n/a", source: "deck p.9"}}
   - {id: promoter_holding, name_in_document: "Promoter Group", unit: "%", disclosed: yes, where: "deck p.35", kind: own, latest: {value: 41, period: "Sep 30, 2026", base: "n/a", source: "deck p.35"}}
 guidance:
-  - {item: "FY27 residential pre-sales", status: given, value: "Rs 9,000 cr reiterated; about Rs 7,000 cr said to come in H2 (see flags)", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 1); Overall summary"}
+  - {item: "FY27 residential pre-sales", status: given, value: "Rs 9,000 cr reiterated; H1 pre-sales Rs 2,888 cr (deck p.11), so about Rs 6,112 cr needed in H2 (d) (see flags)", source: "deck p.11; concall: Plan_BRIGADE_Q2FY27 (planned_actions 1); Overall summary"}
   - {item: "FY27 residential revenue recognition", status: given, value: "about Rs 5,000 cr; grows YoY, depends on occupancy certificates and registrations", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 8, 15)"}
   - {item: "Real estate margin", status: given, value: "22% to 24% (early 20s)", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 8)"}
   - {item: "FY28 residential revenue", status: none_stated_by_company, value: "deferred; visibility not sufficient", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 9)"}
@@ -62,7 +64,19 @@ guidance:
   - {item: "Launch pipeline", status: given, value: "about 7 mn sft and Rs 7,600 cr GDV for H2 (two Bengaluru township projects Rs 3,800 cr GDV); about 13 mn sft over next four quarters", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 2, 3); deck p.11"}
   - {item: "Barcelona (Hyderabad) sales", status: given, value: "Q2 Rs 450-475 cr; rest of FY Rs 300-325 cr; FY about Rs 800 cr", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 6); Pos bullet 'Robust Residential Launches' (Rs 475 cr in launch quarter)"}
   - {item: "Liquidity", status: given, value: "adequate; bank and FI lines available", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 13)"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [nav, presales_vs_guide]
+  cross_check: [pb, net_debt_cr]
+  not_used: ["pe_ltm (revenue booked on completion, so earnings lag pre-sales)", "ev_ebitda_ttm (inventory distorts EBITDA)"]
+  reason: "Developer with leasing and hotels beside residential; NAV and pre-sales lead, with net debt on the company share basis (after SPV partners)."
+  follows: "realty/residential_developers note section 4, with an added sum of the parts: leasing and hospitality are reported as separate segments with their own capital employed (rule 3). Manager to confirm whether the extra parts are wanted at S1."
+  sotp_parts:
+    - {part: "Real estate development", method: "nav from balance collections less balance cost and land payable, company share", input: "project cash flow and land payable (deck p.14, p.29)"}
+    - {part: "Leasing (office and retail)", method: "cap rate on rental income less leasing capex still to spend", input: "leasable and leased area, leasing revenue, capex balance (deck p.7, p.17)"}
+    - {part: "Hospitality", method: "ev_ebitda on hotel EBITDA or ev per key", input: "ARR and occupancy (deck); hotel EBITDA and keys not_in_profile"}
+  needs_input: ["nav: company NAV not computed by code; not in valuation_inputs", "presales_vs_guide: from deck/concall, not computed by code", "sotp: cap rates and hotel EBITDA not_in_profile; manager to set", "sotp: share count not in pack (market cap only as a company slide figure)"]
 valuation_inputs:
   - {fact: "Market cap about USD 2 bn as of Sep 30, 2026 (company slide)", share_count: "not in this pack", source: "deck p.4"}
   - {fact: "Consolidated net debt Rs 2,765 cr; BEL share Rs 2,088 cr (after Rs 677 cr SPV partner share); gross debt Rs 5,439 cr; cash Rs 2,674 cr", balance_sheet_date: "Sep 30, 2026", base: consolidated, source: "deck p.26"}
@@ -85,9 +99,4 @@ break_signals:
   - {signal: "Residential pricing: H1 realisation +27% YoY; management says H2 sales will be launch-driven at Rs 1-2 cr price band", source: "deck p.12; concall: Plan_BRIGADE_Q2FY27 (planned_actions 4, 5)"}
 web_facts: []
 flags:
-  - {type: presales_target_gap, detail: "Concall says Rs 9,000 cr full-year target with about Rs 7,000 cr still to come in H2 (Plan_BRIGADE_Q2FY27 planned_actions 1). Deck p.11 gives H1 pre-sales Rs 2,888 cr, so H2 needed = 9,000 - 2,888 = Rs 6,112 cr (d). The two figures differ by about Rs 900 cr."}
-  - {type: cash_change_mismatch, detail: "deck p.24 gives Q2 FY27 net cash flow +Rs 15 cr, but deck p.26 gives cash and cash equivalents Rs 3,087 cr (Jun-26) to Rs 2,674 cr (Sep-26), a fall of Rs 413 cr. The pack does not reconcile these (possibly FD/MF classification). Not resolved."}
-  - {type: total_mismatch, detail: "Product mix on deck p.30: 55 + 7 + 3 + 2 = 67 mn sft project area, but the Total row says 66 mn sft (the location table and pie use 66)."}
-  - {type: capex_remaining_mismatch, detail: "deck p.17 leasing balance cost Rs 3,352 cr (as of Sep 30, 2026). Plan_BRIGADE_Q2FY27 (planned_actions 15) gives remaining office capex of about Rs 400 cr H2 FY27 + Rs 1,500 cr FY28 + Rs 1,500 cr FY29 = Rs 3,400 cr (d). Scope may differ; not resolved."}
-  - {type: label_mismatch, detail: "deck p.36 lists 'M R Jaishankar' twice, as Executive Chairman and as Executive Director. deck p.36 and p.37 also show two managing directors (Pavitra Shankar; Dr Venkatesh Panchapagesan). Check the board list against filings."}
-  - {type: total_label_mismatch, detail: "deck p.25 'Total' row shows debt Rs 2,765 cr (net of cash), but the capital employed total Rs 14,292 cr equals equity 8,853 + gross debt 5,439 (d). The total row mixes gross and net debt."}
+  - {type: presales_target_gap, detail: "FY27 pre-sales: concall says about Rs 7,000 cr still to come in H2 on a Rs 9,000 cr target; deck p.11 H1 Rs 2,888 cr implies Rs 6,112 cr (d)."}

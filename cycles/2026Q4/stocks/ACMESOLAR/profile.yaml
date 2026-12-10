@@ -1,0 +1,73 @@
+ticker: ACMESOLAR
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ACMESOLAR/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half-year ended 30 Sep 2026); file name says Nov, cover letter dated 28 Oct 2026", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/ACMESOLAR/concall/Q2FY27/OverallSummary_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/ACMESOLAR/concall/Q2FY27/Pos_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/ACMESOLAR/concall/Q2FY27/Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/ACMESOLAR/concall/Q2FY27/Plan_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json", kind: concall_summary, period: "Q2 FY27 (file empty after the 'planned_actions:' key in the pack; nothing read)", doc_date: 2026-11-04}
+business_type: contracted_cash_flow
+template_fit: partly_fits
+template_fit_reason: "Long-term solar, wind and FDRE PPAs (25-year, fixed tariff) fit the template; short-term BESS peak-power contracts (Rs 1,600+ cr FY27 lock-in) and the in-house EPC business (standalone Q2 EPC revenue Rs 3,313 cr) do not."
+template_fit_source: "deck p.5, p.7, p.26, p.33"
+segments:
+  - {name: "Operational RE portfolio (solar, wind; PPA-based)", what_it_does: "Solar and wind assets selling power under 25-year PPAs; 2,990 MW operational incl. 150 MW wind", share: "35.7% of 8,370 MW total portfolio (d: 2,990 / 8,370); 37% solar, 2% wind on the p.26 chart", base: "MW, 30 Sep 2026", source: "deck p.26, p.28-29 (d: 590 + 2,400 = 2,990 MW), p.10 (wind 150 MW)"}
+  - {name: "Partially commissioned projects (within the RE portfolio)", what_it_does: "Projects online in part (solar plus BESS), some still under installation", share: "22.9% of total portfolio (d: 1,920 / 8,370)", base: "MW, 30 Sep 2026", source: "deck p.22, p.26"}
+  - {name: "Under-construction FDRE, hybrid and solar projects with PPAs (within the RE portfolio)", what_it_does: "FDRE and hybrid projects with signed PPAs, with BESS co-located; tariff INR 3.3-6.7/kWh", share: "4,310 MW PPA-signed (within 5,380 MW UC contracted); 3,460 MW under construction", base: "MW, 30 Sep 2026", source: "deck p.5, p.7, p.26, p.30 (d: 4,310 + 1,070 = 5,380; 5,380 - 1,920 = 3,460)"}
+  - {name: "Under-construction LOA-awarded projects (within the RE portfolio)", what_it_does: "Hybrid, solar and FDRE projects with LOA, PPA not yet signed", share: "1,070 MW (d)", base: "MW", source: "deck p.31"}
+  - {name: "BESS (battery storage), short-term peak-power and RTC contracts", what_it_does: "About 5.2 GWh commissioned (2nd largest in India); sells peak power under short-term contracts; ~17 GWh BESS with PPA-signed projects; ~19 GWh contracted with suppliers", share: "Q2 FY27 BESS sale of power Rs 324 cr = 32% of Q2 total income Rs 1,007 cr (d); H1 Rs 550 cr", base: "quarterly and half-year, consolidated; BESS line only", source: "deck p.5, p.7, p.21 (BESS table; cost of power Rs 70 cr Q2)"}
+  - {name: "In-house EPC business (standalone)", what_it_does: "EPC construction of the group's own projects; in-house O&M also listed as a capability", share: "standalone Q2 FY27 EPC revenue Rs 3,313 cr; not comparable with consolidated", base: "standalone, quarterly", source: "deck p.33 (table headed standalone EPC), p.25 (in-house EPC and O&M)"}
+  - {name: "Floating solar (adjacent opportunity)", what_it_does: "Named as a new opportunity under the PM Surya Sarovar Yojana (5,000 MW floating solar with 2-hour storage); no ACME project named", share: "not_in_this_document", base: "n/a", source: "deck p.9"}
+  - {name: "Green hydrogen and data-centre power (adjacent; target use)", what_it_does: "Named as target uses for 15 GW RE capacity by 2030; no project or revenue given", share: "not_in_this_document", base: "n/a", source: "deck p.5"}
+company_leads_with:
+  - {fact: "FY27 BESS commissioning target raised from 10 GWh to 12+ GWh (+20%); about 5.2 GWh already commissioned against an initial 5 GWh half-year target", period: "FY27 (target); to date (actual)", base: "portfolio, as per current configuration and subject to optimisation", source: "deck p.5, p.7, p.23"}
+  - {fact: "Short-term BESS revenue lock-in: Rs 1,600+ cr for partial FY27 BESS capacity and Rs 1,500+ cr for partial FY28 capacity; BESS sale of power Rs 324 cr in Q2 FY27 and Rs 550 cr in H1 FY27", period: "FY27, FY28 (lock-in); Q2 and H1 FY27 (actual)", base: "consolidated", source: "deck p.5, p.7, p.21"}
+  - {fact: "Q2 FY27 total income (incl. other income) Rs 1,007 cr, +67.5% YoY; PAT Rs 269 cr, +133.5% YoY; the Q2 FY26 base includes a Rs 55 cr non-recurring hedging gain in other income", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.5, p.13; deck p.34 (hedging gain note)"}
+  - {fact: "Revenue from operations Rs 887 cr in Q2 FY27 vs Rs 468 cr in Q2 FY26 (d: +89.5%); other income Rs 120 cr vs Rs 134 cr", period: "Q2 FY27 vs Q2 FY26", base: consolidated (table basis caveat), source: "deck p.33 (table 1; d: 887 / 468 = 1.895); deck p.34"}
+  - {fact: "Long-term targets raised: 2030 RE generation 10 GW to 15 GW and storage 25 GWh to 50 GWh; new 2032 target 20 GW and 70 GWh", period: "2030, 2032", base: "portfolio (operational, partially commissioned and under construction)", source: "deck p.23; deck p.5 (2030 RE target)"}
+  - {fact: "Full FY27 FDRE or hybrid commissioning now expected at about 1.5 GW, which could slip by a quarter, because of transmission and GNA delays", period: "FY27", base: "FDRE and hybrid projects; no prior figure in the pack", source: "concall: OverallSummary_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.txt (summary paragraph); concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (grid connectivity and GNA bullet)"}
+  - {fact: "PPA-signed capacity 7.3 GW, 87% of the 8,370 MW portfolio; 430 MW of new FDRE PPAs signed in Q2 FY27 (4,310 MW UC contracted PPA-signed)", period: "as at deck date (28 Oct 2026); Q2 FY27", base: "MW", source: "deck p.5, p.26 (d: 7,300 / 8,370 = 87%)"}
+kpis:
+  - {id: total_income_q, name_in_document: "Total Revenue (incl. other income)", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.13, p.33", kind: own, latest: {value: 1007, period: "Q2 FY27", base: consolidated, source: "deck p.13"}}
+  - {id: revenue_from_ops_q, name_in_document: "Revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.33 (table basis caveat)", kind: own, latest: {value: 887, period: "Q2 FY27", base: consolidated, source: "deck p.33"}}
+  - {id: ebitda_q, name_in_document: "EBITDA (incl. other income)", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.13, p.33", kind: own, latest: {value: 874, period: "Q2 FY27", base: consolidated, source: "deck p.13"}}
+  - {id: ebitda_margin_blended, name_in_document: "Blended EBITDA margin", unit: "%", disclosed: yes, where: "deck p.13, p.14", kind: own, latest: {value: 86.7, period: "Q2 FY27", base: consolidated, source: "deck p.13 (EBITDA includes other income: deck p.5 footnote)"}}
+  - {id: pat_q, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.13, p.14", kind: own, latest: {value: 269, period: "Q2 FY27", base: consolidated, source: "deck p.13"}}
+  - {id: cash_pat_q, name_in_document: "Cash PAT", unit: "Rs cr", disclosed: yes, where: "deck p.13, p.14", kind: own, latest: {value: 441, period: "Q2 FY27", base: consolidated, source: "deck p.13 (d: PAT 269 + D&A 172 = 441)"}}
+  - {id: generation_q, name_in_document: "Generation", unit: "mn units", disclosed: yes, where: "deck p.10, p.11", kind: own, latest: {value: 1840, period: "Q2 FY27", base: "portfolio", source: "deck p.10"}}
+  - {id: cuf_q, name_in_document: "Capacity Utilization Factor (CUF)", unit: "%", disclosed: yes, where: "deck p.10, p.11", kind: own, latest: {value: 27.8, period: "Q2 FY27", base: "portfolio", source: "deck p.10 (H1 FY27: 29.4%, deck p.11)"}}
+  - {id: bess_commissioned, name_in_document: "Commissioned BESS capacity", unit: "GWh", disclosed: yes, where: "deck p.5, p.7, p.21", kind: own, latest: {value: 5.2, period: "to date (after 30 Sep 2026)", base: portfolio, source: "deck p.5 (p.7: 5.24 GWh)"}}
+  - {id: net_debt, name_in_document: "Net Debt", unit: "Rs cr", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 15945, period: "Q2 FY27 (30 Sep 2026)", base: consolidated, source: "deck p.16 (operational 10,662 + CWIP 5,283)"}}
+  - {id: net_debt_to_ttm_ebitda_operational, name_in_document: "Net Debt to TTM EBITDA (operational)", unit: "x", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 3.6, period: "Q2 FY27", base: "operational projects", source: "deck p.16 (d: 10,662 / 2,904 = 3.7; deck shows 3.6x)"}}
+  - {id: dso_billed, name_in_document: "DSO (as billed, excl. BESS)", unit: "days", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 13, period: "Q2 FY27", base: "excl. BESS; 29 days incl. BESS", source: "deck p.17"}}
+  - {id: wacd_operational, name_in_document: "Weighted average cost of debt (fully operational projects)", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 8.4, period: "Q2 FY27", base: "fully operational projects", source: "deck p.8"}}
+guidance:
+  - {item: "FY27 BESS commissioning", status: given, value: "12+ GWh (from 10 GWh)", perimeter: "portfolio BESS, as per current configuration, subject to optimisation", source: "deck p.5, p.23"}
+  - {item: "2030 RE generation and storage target", status: given, value: "15 GW RE (from 10 GW) and 50 GWh storage (from 25 GWh)", perimeter: "portfolio (operational, partially commissioned and UC); subject to external factors", source: "deck p.23"}
+  - {item: "2032 RE and storage target", status: given, value: "20 GW RE and 70 GWh BESS", perimeter: "portfolio; subject to external factors", source: "deck p.23"}
+  - {item: "FY27 full FDRE or hybrid commissioning", status: given, value: "about 1.5 GW, could slip by a quarter (no prior figure in pack)", perimeter: "FDRE and hybrid projects only", source: "concall: OverallSummary_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.txt (summary paragraph)"}
+  - {item: "Net debt to EBITDA", status: given, value: "under about 5.5x on operational run-rate EBITDA", perimeter: "operational portfolio only", source: "deck p.16"}
+  - {item: "Central offtaker share", status: given, value: "84% from 67% (operational), expected to reduce DSO", perimeter: "operational offtaker split", source: "deck p.17"}
+  - {item: "FY27 full-year revenue or PAT", status: not_in_this_document, value: null, source: "deck (whole) and concall Overall, Pos, Neg read; no FY27 P&L guidance found"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net debt Rs 15,945 cr (operational Rs 10,662 cr; CWIP Rs 5,283 cr); net worth Rs 8,361 cr; asset base Rs 28,462 cr", balance_sheet_date: "30 Sep 2026 (deck p.25 'as on 30th September 2026')", base: consolidated, source: "deck p.15, p.16"}
+  - {fact: "Net debt rose 78.7% YoY (d: 15,945 / 8,923 = 1.787) from Rs 8,923 cr; net debt to net worth 1.9x (both years)", balance_sheet_date: "30 Sep 2026 and 30 Sep 2025", base: consolidated, source: "deck p.15, p.16"}
+  - {fact: "QIP of about Rs 2,800 cr used to repay debt (concall); share count and QIP date not in pack", share_count: "not_in_this_document (post-QIP count needed for any per-share or market-cap figure)", base: consolidated, source: "concall: Pos_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (lower funding costs bullet)"}
+  - {fact: "Cash PAT Rs 441 cr Q2 FY27 (H1 Rs 831 cr); PAT Rs 269 cr Q2 (H1 Rs 504 cr)", share_count: "not_in_this_document", base: consolidated, source: "deck p.13, p.14"}
+  - {fact: "Operational weighted average tariff INR 3.4/kWh (2,990 MW); under-construction INR 4.5/kWh; PPA tenor 25 years for most operational projects", share_count: "n/a", base: "portfolio", source: "deck p.26, p.28-29"}
+  - {fact: "NTPC PPA tariff reduction of about INR 0.33/kWh (tentative change-in-law plus voluntary cut)", share_count: "n/a", base: "one new contract", source: "concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (tariff compression bullet); not in deck"}
+  - {fact: "BESS EBITDA Rs 254 cr Q2 (78%) and Rs 441 cr H1 (80%) after cost of power Rs 70 cr and Rs 109 cr; RE EBITDA margin 93.2% Q2 and 89.6% H1", share_count: "n/a", base: "consolidated, commissioned BESS", source: "deck p.21, p.13, p.14"}
+  - {fact: "Ratings: CRISIL AA-/Positive (upgraded from AA-/Stable); ICRA AA-/Stable reaffirmed Oct 2026", share_count: "n/a", base: "company", source: "deck p.5, p.8, p.25"}
+  - {fact: "Shareholding: promoter group 71.40%, institutions 23.90%, non-institutional and other 4.70%", share_count: "basis as at 30 Sep 2026 (deck footnote 1)", base: "company", source: "deck p.25"}
+  - {fact: "Broker target price: none in pack; market price and market capitalisation: not in pack", share_count: "not_in_this_document", base: "n/a", source: "deck (whole), concall files read"}
+break_signals:
+  - {signal: "Transmission and GNA delays: full FY27 FDRE or hybrid commissioning now about 1.5 GW, could slip by a quarter; partial commissioning used to earn revenue before grid access", source: "concall: OverallSummary_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.txt; concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (GNA delays bullet)"}
+  - {signal: "Net debt Rs 15,945 cr, up 78.7% YoY, as CWIP net debt rose from Rs 775 cr to Rs 5,283 cr", source: "deck p.16"}
+  - {signal: "No PPA for BESS charging power; charging bought from IEX, exposing battery margins to power prices; lithium and copper cost moves and a 6% Chinese export tax from January", source: "concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (battery economics and power procurement bullets)"}
+  - {signal: "Near-term RTC business tied to the DEEP portal; a disruption in that channel affects conversion of bids", source: "concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (RTC and peak power channel bullet)"}
+  - {signal: "Tariff pressure on new contracts: about INR 0.33/kWh cut on the NTPC PPA", source: "concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (tariff compression bullet)"}
+  - {signal: "Partial commissioning: summary notes generation may be constrained by curtailment or incomplete integration on the 1.9 GW partially commissioned capacity", source: "concall: Neg_ACMESOLAR_Q2FY27_6aecc679bf0d3c9c4244f16c.json (partial commissioning bullet); deck p.22"}
+web_facts: []
+flags: []

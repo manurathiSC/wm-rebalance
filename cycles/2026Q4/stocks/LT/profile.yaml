@@ -1,0 +1,106 @@
+ticker: LT
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/LT/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (FY22-FY26 history inside)", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/OverallSummary_LT_Q2FY27_6aea2378bf0d3c9c423acfab.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json", kind: concall_summary, period: "Q2 FY27 / FY27 outlook", doc_date: 2026-11-02}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Projects, products and manufacturing (EPC-led) is 74% of Q2 FY27 segment revenue (d) 58,391 / 78,750. Inside it, Infrastructure & Utilities 32% and Energy Conventional 22% are EPC; Energy Green 15% is solar and wind EPC; Manufacturing & Products 6% is a product maker. The rest is Technology, Platforms & Services 19% (engineering services and semiconductor/data-centre platforms), Financial Services 7%, Realty 0.3%."
+template_fit_source: "deck p.31, p.12, p.20; deck p.5"
+segments:
+  - {name: "Infrastructure & Utilities", what_it_does: "transportation infra, heavy civil, buildings and factories, power T&D, metals and minerals, water and effluent treatment (WET)", share: "31.9% of Q2 FY27 net revenue (d) 25,133 / 78,750; EBITDA margin 5.7%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.16"}
+  - {name: "Energy - Conventional (Hydrocarbon; CarbonLite Solutions)", what_it_does: "hydrocarbon EPC (onshore and offshore), CarbonLite Solutions; includes Oman six-year PDO EPC framework (one of four contractors)", share: "22.0% of Q2 FY27 net revenue (d) 17,285 / 78,750; EBITDA margin 7.4%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.17; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Energy - Green (solar, onshore and offshore wind)", what_it_does: "solar EPC, onshore and offshore wind; offshore wind in first full year of execution", share: "14.6% of Q2 FY27 net revenue (d) 11,493 / 78,750; EBITDA margin 6.0%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.18; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Green Assets (green hydrogen / ammonia, electrolyser)", what_it_does: "shown under Energy on the segment composition chart (Hydrogen / Ammonia; Electrolyser Manufacturing); green-hydrogen projects proceed only with long-term take-or-pay", share: "not_in_this_document", base: "n/a", source: "deck p.12 (composition chart); concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json (green hydrogen and ammonia bullet)"}
+  - {name: "New business (bucket on the composition chart)", what_it_does: "named as a separate bucket on the segment composition chart; contents not described in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.12"}
+  - {name: "Manufacturing & Products (Heavy Engineering; Precision Engineering & Systems; Electronics and others)", what_it_does: "heavy wall vessels, precision engineering and systems, electronics, electrolyser manufacturing (listed under Others)", share: "5.7% of Q2 FY27 net revenue (d) 4,480 / 78,750; EBITDA margin 15.7%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.19, p.33; deck p.12"}
+  - {name: "Technology, Platforms & Services (LTM; LTTS; Others)", what_it_does: "LTM and LTTS engineering services; Others = semiconductor design, data centre, digital platforms (deck says Others mainly include these)", share: "18.8% of Q2 FY27 net revenue (d) 14,826 / 78,750; EBITDA margin 19.5%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.20"}
+  - {name: "Financial Services (L&T Finance; retail lending)", what_it_does: "retail lending; book Rs 1,366.4 bn; retail book 99%", share: "6.7% of Q2 FY27 net revenue (d) 5,307 / 78,750; EBITDA margin 26.2%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.21; deck p.28 (L&T Finance cash line)"}
+  - {name: "Realty (Lakshya L31 portfolio)", what_it_does: "residential and commercial development; 71 mn sq ft development portfolio under Lakshya L31", share: "0.3% of Q2 FY27 net revenue (d) 225 / 78,750; Q2 FY27 EBITDA margin 54.3%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.22; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Development Projects", what_it_does: "development projects (segment listed separately; no Q2 FY27 revenue shown)", share: "0% in Q2 FY27 (Rs 1,533 cr in Q2 FY26)", base: "Q2 FY27 segment net revenue", source: "deck p.31"}
+  - {name: "Data Center (AI data centre subsidiaries: Vyoma.AI Limited; LTN Compute Private Limited)", what_it_does: "colocation under Vyoma.AI Limited; AI compute under LTN Compute Private Limited, building an AI factory in Chennai (over 10,000 NVIDIA B300 GPUs, commissioning Jan 2027, deployment agreement with Together AI)", share: "not_in_this_document", base: "n/a", source: "concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json; deck p.20"}
+  - {name: "Semiconductor business", what_it_does: "40 products and platforms (power, compute, connectivity, analog), first 1,200-volt SiC MOSFET platform; moving to sell designs and chips", share: "not_in_this_document", base: "n/a", source: "concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Electronics Products and Systems (BESS; EV traction motors)", what_it_does: "battery energy storage (BESS) assembly at Kanchipuram; EV traction motors commercial production targeted Q3 FY27", share: "not_in_this_document", base: "n/a", source: "concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Hyderabad Metro (L&T Metro Rail Hyderabad) - stake", what_it_does: "metro stake; held for sale; not consolidated; divestment now expected to close by 31-Dec-2026", share: "not_in_this_document", base: "n/a", source: "deck p.12 (held for sale, # footnote); deck p.10 (non-consolidation sentence); concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Nabha Power - stake (divested)", what_it_does: "power business; divested with effect from 25-Jun-2026", share: "not_in_this_document", base: "n/a", source: "deck p.12 footnote *"}
+  - {name: "SWC business in LTTS - divested", what_it_does: "divested; one-time gain booked in Q2 FY27 other income", share: "not_in_this_document", base: "n/a", source: "deck p.10; deck p.20"}
+company_leads_with:
+  - {fact: "Q2 FY27 order inflow Rs 1,477 bn, +28% YoY, a record quarter; PPM inflow Rs 1.26 trn, a record; order book Rs 8,535 bn (+28% YoY); international 54% of order book", period: "Q2 FY27; Sep-26", base: "group (Rs bn)", source: "deck p.5, p.6, p.8; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Driver of the record: Energy - Conventional order inflow Rs 78,413 cr in Q2 FY27 vs Rs 38,349 cr (+104%), 73% international; Ultra Mega and Mega orders (hydrocarbon and CarbonLite); about 53% of the group's Rs 1,47,665 cr (d)", period: "Q2 FY27", base: "segment (Rs cr)", source: "deck p.34 (order inflow table); deck p.8 (record led by Ultra Mega and Mega orders in Energy-Conventional)"}
+  - {fact: "Q2 FY27 revenue Rs 787.5 bn, +16% YoY; H1 Rs 1,466.9 bn, +11% YoY; PP&M revenue +20% to Rs 584 bn", period: "Q2 FY27; H1 FY27", base: "group (Rs bn), consolidated", source: "deck p.6, p.9; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Group EBITDA (before other income) Rs 68.4 bn, flat YoY (+1%) on revenue +16%; margin 8.7% vs 10.0% (Q2 FY26); H1 margin 8.8% vs 10.0%. Bridge: segment EBITDA Rs 8,495 cr + Corporate Rs 656 cr = Rs 9,151 cr = Rs 68.4 bn EBITDA + Rs 23.1 bn other income (d)", period: "Q2 FY27; H1 FY27", base: "group (Rs bn), consolidated", source: "deck p.9; deck p.31 (EBITDA to PAT table); concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Reported PAT Rs 52.0 bn, +33% YoY (H1 Rs 93.2 bn, +24%); other income Rs 23.1 bn (+67%) incl. one-time gain on SWC divestment in LTTS", period: "Q2 FY27; H1 FY27", base: "group (Rs bn), consolidated", source: "deck p.10; deck p.5"}
+  - {fact: "Energy - Green revenue Rs 114.9 bn, +43% YoY; but Energy - Green order inflow down 45% to Rs 66 bn (Middle East solar deferrals)", period: "Q2 FY27", base: "segment (Rs bn)", source: "deck p.18, p.34; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Infrastructure & Utilities revenue +6% YoY but EBITDA margin 5.7% vs 6.2%, WET project overruns; segment is 32% of Q2 revenue", period: "Q2 FY27", base: "segment (Rs bn)", source: "deck p.16; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Net working capital 1.7% of revenue (record low) from 10.2% a year earlier; Q2 working-capital inflow Rs 82.9 bn excl. FS", period: "Sep-26; Q2 FY27", base: "group; excl. FS for the inflow", source: "deck p.5, p.6; deck p.30"}
+kpis:
+  - {id: order_inflow_rs_bn, name_in_document: "Order Inflow", unit: "Rs bn", disclosed: yes, where: "deck p.5, p.6, p.8", kind: own, latest: {value: 1477, period: "Q2 FY27", base: group, source: "deck p.6"}}
+  - {id: order_book_rs_bn, name_in_document: "Order Book", unit: "Rs bn", disclosed: yes, where: "deck p.5, p.6, p.14, p.34", kind: own, latest: {value: 8535, period: "30-Sep-26", base: group, source: "deck p.6"}}
+  - {id: revenue_rs_bn, name_in_document: "Revenue", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.9, p.15", kind: own, latest: {value: 787.5, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ebitda_margin_pct, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.6, p.9", kind: own, latest: {value: 8.7, period: "Q2 FY27", base: "consolidated, before other income", source: "deck p.9"}}
+  - {id: ppm_ebitda_margin_pct, name_in_document: "Total (Projects, Products & Manufacturing) EBITDA %", unit: "%", disclosed: yes, where: "deck p.31, p.32", kind: own, latest: {value: 7.0, period: "Q2 FY27", base: "PPM segment", source: "deck p.31"}}
+  - {id: reported_pat_rs_bn, name_in_document: "Reported PAT", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.10", kind: own, latest: {value: 52.0, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: nwc_pct, name_in_document: "NWC % to Revenue", unit: "%", disclosed: yes, where: "deck p.5, p.6", kind: own, latest: {value: 1.7, period: "30-Sep-26", base: group, source: "deck p.6"}}
+  - {id: ops_cf_excl_fs_rs_bn, name_in_document: "Net Cash from Operations (A) excl. Financial Services", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.30", kind: own, latest: {value: 179.9, period: "H1 FY27", base: "excl. FS (memorandum)", source: "deck p.30"}}
+  - {id: intl_order_book_share_pct, name_in_document: "International orders % of order book", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 54, period: "Sep-26", base: group, source: "deck p.8"}}
+  - {id: fs_book_rs_bn, name_in_document: "Financial Services Book", unit: "Rs bn", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 1366.4, period: "30-Sep-26", base: "Financial Services", source: "deck p.21"}}
+  - {id: dc_revenue, name_in_document: "Data centre revenue", unit: "Rs bn", disclosed: no, where: "not_in_this_document", kind: own, latest: {value: null, period: "n/a", base: n/a, source: "deck (whole); concall Pos/Neg/Plan read"}}
+guidance:
+  - {item: "FY27 revenue growth", status: given, value: "10-12% (reaffirmed)", source: "concall: Overall_LT_Q2FY27_6aea2378bf0d3c9c423acfab.txt; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "FY27 order inflow growth", status: given, value: "10-12%; prospects pipeline about Rs 10 trn for the next six months", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "PPM EBITDA margin target", status: given, value: "7.8% for the PPM portfolio (Q2 FY27 PPM 7.0%)", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json; deck p.31"}
+  - {item: "Group EBITDA margin", status: not_in_this_document, value: null, source: "deck (whole); concall Overall/Pos/Neg/Plan read"}
+  - {item: "Net working capital", status: given, value: "full-year NWC below the earlier 10% guidance", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Data-centre build-out", status: given, value: "about USD 750 mn for 10,000 GPUs at 30 MW Chennai plus 50 MW nearby; AI capacity over 100 MW in 1.5-2 years; commissioning Jan 2027", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Semiconductor revenue", status: given, value: "revenue traction within one to two quarters", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Hyderabad Metro divestment", status: given, value: "expected close by 31-Dec-2026 (was 30-Sep-2026)", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Defence order conversion", status: given, value: "conversion to begin Q3 and most likely by year-end; AMCA bid expected imminently", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Solar ordering", status: given, value: "recovery expected in H2, especially Q3 and Q4", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Oman PDO framework", status: given, value: "estimated prospects USD 6-7 bn over 4-5 years; bidding competitive", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Green hydrogen and ammonia", status: given, value: "proceed only with long-term take-or-pay; no dilution to ROE", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Capacity (group)", status: not_in_this_document, value: null, source: "deck (whole); concall read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [order_book_cover, pe_on_5y_avg_eps]
+  cross_check: [ev_ebitda_ttm, working_capital_days]
+  not_used: ["pb (asset-light contractor; default)", "one group multiple (listed finance and IT arms plus a new data-centre platform sit inside)"]
+  reason: "L&T is an order-book contractor with a listed finance arm, listed IT services arms and a data-centre build-out, so the core is valued on order cover and P/E and the rest as parts, with cash conversion beside the multiple."
+  follows: "differs from infra/epc note: group ev_ebitda_ttm includes L&T Finance, so it is a cross-check for the core only; also ai_dc/construction_mep note (DC platform valued separately)"
+  sotp_parts:
+    - {part: "Core projects and manufacturing (EPC)", method: "order_book_cover with P/E and EV/EBITDA excluding Financial Services", input: "segment revenue and margins Q2 FY27 (deck); order book not_in_profile"}
+    - {part: "L&T Finance", method: "market value of stake with a holdco discount", input: "financial services PAT attributable H1 FY27 (deck p.21); stake % and market price not_in_profile"}
+    - {part: "LTM and LTTS (listed IT services)", method: "market value of stake with a holdco discount", input: "technology segment 18.8% of Q2 FY27 revenue (deck); stake % and market price not_in_profile"}
+    - {part: "Data centre (Vyoma.AI, LTN Compute)", method: "EV per MW or DCF of contracted rent (dc_platforms method)", input: "plan of about USD 750 mn for 10,000 GPUs, planned not spent (concall: Plan_LT_Q2FY27); contracted MW not_in_profile"}
+    - {part: "Realty (Lakshya L31)", method: "NAV of the development portfolio", input: "71 mn sq ft portfolio (deck p.22); NAV not_in_profile"}
+    - {part: "Hyderabad Metro stake (held for sale)", method: "expected sale value", input: "not_in_profile (sale value not in pack)"}
+  needs_input: ["order_book_cover: order book not in valuation_inputs, metric not computed by code", "working_capital_days: not computed by code", "ev_ebitda_ttm for the core: needs EBITDA and net debt excluding Financial Services", "sotp_parts: stake percentages and market prices of L&T Finance, LTM and LTTS; DC contracted MW; Realty NAV; Metro sale value", "share count and market cap: not in pack"]
+valuation_inputs:
+  - {fact: "Equity and reserves Rs 1,130 bn; non-controlling interest Rs 202 bn; borrowings (Financial Services) Rs 1,233 bn; others Rs 130 bn; total sources Rs 2,695 bn", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.27"}
+  - {fact: "Cash and current investments Rs 974 bn: standalone 455, LTM and LTTS 187, L&T Finance 135, other subsidiaries 197 (d sum 974); Mar-26 Rs 804 bn", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.28"}
+  - {fact: "Company-reported net debt / equity 0.33 (Sep-26) vs 0.35 (Mar-26); gross debt / equity 1.02 vs 0.95 (definitions not in pack)", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.27"}
+  - {fact: "Share count and market capitalisation: not in this pack", share_count: "not_in_this_document", source: "none in pack"}
+  - {fact: "Financial Services H1 FY27: income Rs 103.5 bn (+27%); PAT net of NCI attributable to group Rs 12.4 bn (+30%); Q2 RoA 2.60%; CRAR 18.67%", period: "H1 FY27", base: "Financial Services", source: "deck p.21"}
+  - {fact: "Financial Services Q2 FY27 EBITDA Rs 1,391 cr (Rs 13.9 bn), margin 26.2% on Rs 5,307 cr revenue", period: "Q2 FY27", base: "Financial Services", source: "deck p.31"}
+  - {fact: "Data-centre capital plan: about USD 750 mn for 10,000 GPUs at 30 MW Chennai plus 50 MW nearby (total AI capacity possibly over 100 MW in 1.5-2 years)", base: "planned, not yet spent", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Hyderabad Metro stake: held for sale; divestment expected by 31-Dec-2026; consolidated revenue and profit not in this pack", base: "stake", source: "deck p.12; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Nabha Power: divested with effect from 25-Jun-2026; revenue, profit and stake value not in this pack", base: "stake", source: "deck p.12 footnote *"}
+  - {fact: "Realty: 71 mn sq ft development portfolio (Lakshya L31); H1 FY27 Realty revenue Rs 12.3 bn (+45%), H1 EBITDA margin 40.0%", period: "H1 FY27", base: "Realty segment", source: "deck p.22; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+break_signals:
+  - {signal: "Group EBITDA flat YoY in Q2 FY27 (Rs 68.1 bn to Rs 68.4 bn, +1%) while revenue rose 16%; margin 10.0% to 8.7%", source: "deck p.9"}
+  - {signal: "Energy - Green order inflow down 45% YoY to Rs 6,558 cr (Rs 66 bn), Middle East solar deferrals", source: "deck p.34; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {signal: "Infrastructure & Utilities margin 5.7% (Q2 FY27) vs 6.2%; WET projects with time and cost overruns; expected to persist until claims are realised", source: "deck p.16, p.31; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {signal: "Cash conversion: consolidated net cash from operations (A) H1 FY27 Rs 57.5 bn after loans towards financing Rs (158.6) bn; excl. FS Rs 179.9 bn", source: "deck p.29; deck p.30"}
+  - {signal: "Q2 FY27 working-capital inflow Rs 82.9 bn excl. FS (vs Rs -1.6 bn Q2 FY26); may not repeat", source: "deck p.30"}
+  - {signal: "Other income Rs 23.1 bn in Q2 (+67%) includes a one-time gain on SWC divestment; PAT growth partly from treasury", source: "deck p.10"}
+  - {signal: "Financial Services borrowings up Rs 134 bn to Rs 1,233 bn (Mar-26 to Sep-26); gross debt / equity 0.95 to 1.02", source: "deck p.27"}
+  - {signal: "Realty Q2 FY27 revenue Rs 2.2 bn (-43%) and margin 54.3% (from 67.6%) on lower handovers", source: "deck p.22"}
+web_facts: []
+flags: []

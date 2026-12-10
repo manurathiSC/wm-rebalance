@@ -1,0 +1,259 @@
+# KPI EXTRACTION FORM: TATACOMM
+ticker: TATACOMM
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/TATACOMM.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/TATACOMM/screener/Q2FY27/ppt_Oct_2026.txt (deck) pages 1-9 (9 page markers)
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/OverallSummary_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Pos_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Neg_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Plan_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | digital_margin | Digital margin | % | own | deck p.6 | Q2 FY27 | digital portfolio
+K02 | nps_esat | NPS and ESAT (targets named, no values) | n/a | own | deck p.5 | n/a | n/a
+K03 | ai_agents_live | AI agents live (one insurer) | count | own | deck p.8 | as at Oct 2026 | one customer
+K04 | voice_ai_minutes | Voice AI minutes per month (one insurer) | minutes | own | deck p.8 | as at Oct 2026 | one customer
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | dc_enterprise_revenue | DC / enterprise revenue | as printed | PPT | Q2 FY27 | ai_dc/connectivity: Nxtra MW and revenue (Bharti); data / enterprise segment (Tata Comm)
+S02 | order_book | Order book (equipment makers) | as printed | PPT | Q2 FY27 | ai_dc/connectivity: order book; DC/optical share
+S03 | ebitda_margin | Margin | as printed | quarterly_pnl | Q2 FY27 | ai_dc/connectivity: EBITDA margin trend
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_absolute_ebitda_growth | Absolute EBITDA growth | not_in_this_document | deck p.5 names it as a priority with no number; concall Overall and Plan files give no figure | as stated by the company
+G02 | guidance_digital_portfolio_breakeven | Digital portfolio breakeven | given | deck p.6; concall: Pos file | as stated by the company
+G03 | guidance_revenue_ebitda_or_margin_numbers_for_fy2 | Revenue, EBITDA or margin numbers for FY27 | not_in_this_document | deck and concall summaries read; no numeric guidance found | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: TATACOMM
+ticker: TATACOMM
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/TATACOMM/screener/Q2FY27/ppt_Oct_2026.txt | deck | Q2FY27 | 2026-10 (screener call month)
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/OverallSummary_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.txt | concall_summary | Q2FY27 | 2026-10-22
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Pos_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json | concall_summary | Q2FY27 | 2026-10-22
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Neg_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json | concall_summary | Q2FY27 | 2026-10-22
+- cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Plan_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json | concall_summary | Q2FY27 | 2026-10-22
+
+===== FILE: cycles/2026Q4/stocks/TATACOMM/screener/Q2FY27/ppt_Oct_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+ 
+Tata Communications Limited 
+Plot No. C21 & C 36 ‘G’ Block Bandra Kurla Complex Bandra (East) Mumbai 400098 India 
+Regd. Office: VSB Mahatma Gandhi Road Fort Mumbai – 400 001 
+Tel: 91 92289 18171  email: investor.relations@tatacommunications.com 
+CIN: L64200MH1986PLC039266 website: www.tatacommunications.com 
+ 
+HQ/CS/CL.24B/18532 
+October 15, 2026  
+ 
+National Stock Exchange of India Limited  
+Exchange Plaza, Bandra Kurla Complex,  
+Mumbai – 400 051  
+SYMBOL: TATACOMM 
+BSE Limited  
+P.J. Towers, Dalal Street,  
+Mumbai – 400 001 
+Scrip Code: 500483 
+ 
+Dear Sir / Madam, 
+ 
+Sub: Presentation for Earnings Call for the quarterly results pursuant to Regulation 30 of 
+the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), 
+Regulations 2015, and with reference to our letter no. HQ/CS/CL.24B/18530 dated                        
+October 14, 2026, the presentation to be made at the Earnings Call scheduled today                        
+at 4:00 pm IST, is enclosed as Attachment A. 
+The aforesaid presentation is also available on the website of the Company at 
+https://www.tatacommunications.com/investors.  
+This is for your information and records. 
+ 
+Thanking you, 
+ 
+Yours faithfully,  
+For Tata Communications Limited  
+  
+   
+ 
+ 
+Zubin Adil Patel  
+Company Secretary and Compliance Officer   
+ 
+Encl: As Above 
+ 
+ 
+Zubin 
+Adil Patel
+Digitally signed by 
+Zubin Adil Patel 
+Date: 2026.10.15 
+14:14:50 +05'30'
+
+--- page 2 ---
+Q2FY27
+
+--- page 3 ---
+SAFE HARBOUR
+Certain words and statements in this presentations concerning Tata Communications and its prospects, and 
+other statements, including those relating to Tata Communications expected financial position, business 
+strategy, the future development of Tata Communications’ operations, are forward-looking statements. 
+Such statements involve known and unknown risks, uncertainties and other factors, including financial, 
+regulatory and environmental, as well as those relating to industry growth and trend projections.
+These risks may cause actual results and performance of Tata Communications, or industry results, to differ 
+materially from those expressed or implied by the forward-looking statements
+These risk factors are disclosed in detail in the Annual reports available on Tata Communications Limited official 
+website www.tatacommunications.com
+Tata Communications is under no obligation to update or alter its forward-looking statements. 
+
+--- page 4 ---
+THE TEAM IS IN PLACE
+Customer Success Group
+Network Tower
+Infra Tower
+Interaction Tower
+Services Tower
+Human Resources
+Finance
+Legal
+Strategy
+Transformation
+Group
+MD AND CEO
+300 of Fortune 500 Customers
+380 of ET 500 Customers
+70% of India's live Financial 
+Services data traffic
+Sales
+Marketing
+CSM
+Aman Gupta
+Siddhartha Mundra
+Tri Pham
+Troy Reynolds
+Sumeet Walia
+Ganesh Lakshminarayanan
+Rupesh Chokshi
+Vivek Srivastava
+Vivek Manglik
+Agnel Navin
+Narottam Sharma
+
+--- page 5 ---
+Big Why
+Absolute 
+EBITDA Growth
+ESAT
+NPS
+PLAN ON PAGE
+Driving absolute EBITDA growth, NPS and ESAT
+Accelerated 
+Network 
+Growth 
+Drive 
+Profitability- 
+Digital 
+Portfolio
+Increase Mix 
+- Platforms
+Sales 
+Contribution
+Agility in 
+Operations
+WHAT?
+
+--- page 6 ---
+DIGITAL PORFOLIO ON THE PATH TO BREAKEVEN
+Digital Margin in FY25
+-9.7%
+Q1FY27
+-6.9%
+Digital Margins  
+Q2FY27 
+-3.6%
+-INR 886Cr
+Digital Margins 
+-INR 107 Cr
+
+--- page 7 ---
+THE UNIFIED AI STACK
+Hardware
+Sovereign by Design
+AI requires a strong foundation. 
+We've invested in GPU 
+infrastructure in India, so 
+enterprises get secure, sovereign 
+AI. 
+Enterprise data resides inside the 
+organization: protected, auditable 
+and compliant with local data 
+residency rules.
+Data & Intelligence
+The Enterprise Brain
+The real advantage comes from 
+enterprise intelligence. 
+Through Commotion, we build an 
+enterprise-wide context graph 
+that connects data, workflows and 
+business knowledge, so AI agents 
+deliver real business outcomes 
+rather than generic answers.
+Code & Action
+Intelligence into Outcomes
+Intelligence creates value only 
+when it drives action. 
+With Commotion, we rapidly build 
+applications for omni-channel 
+engagement.
+Our strength in communications 
+and interaction gives us a clear 
+edge in turning intelligence into 
+real-world outcomes.
+
+--- page 8 ---
+CUSTOMER OUTCOMES DELIVERED
+AI Workforce
+CX Transformation
+A large FMCG‘s field force covering 4M+ 
+outlets, start each day with a 
+personalized, AI-generated brief — 
+delivered as a voice call in local 
+language.
+A leading insurer serving 37 million 
+customers runs its contact centre on AI 
+workers across sales, claims, and service—
+with a single contract and a unified SLA.
+700+ agents live
+600K+ voice AI mins / month
+
+--- page 9 ---
+Thank you
+#togetherlimitless
+
+===== FILE: cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/OverallSummary_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.txt (concall_summary) =====
+Management’s message was that the business is pursuing absolute EBITDA growth while simultaneously improving customer experience and building a stronger enterprise AI franchise. They said the core operating agenda is to lift profitability, expand the network, increase the mix of platform revenues, and improve the sales contribution, even as the digital portfolio moves toward breakeven. Margins in that business have improved materially from FY25 levels into Q1FY27 and Q2FY27, signalling a steady reduction in losses and better operating leverage. On the AI side, management positioned the offering as a sovereign-by-design, full-stack enterprise platform spanning secure infrastructure, data intelligence, and application execution, with Commotion at the center of an enterprise context graph that can rapidly deploy use cases into omnichannel outcomes. They pointed to customer traction including a large FMCG deployment reaching more than 4 million outlets and an insurer using 700+ agents and more than 600,000 voice AI minutes per month. Management said the organization is fully in place and, near term, expects continued execution toward profitability and scaled AI monetization.
+
+===== FILE: cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Pos_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json (concall_summary) =====
+- Strong Enterprise Scale and Organizational Readiness: The company appears well positioned to execute with a fully established leadership and cross-functional operating structure spanning customer success, network, infrastructure, IT, human resources, finance, legal, strategy, transformation, sales, marketing and account management. This internal readiness is supported by a strong commercial footprint, including relationships with 300 Fortune 500 customers and 380 ET 500 customers, as well as handling 70% of India’s live financial services data traffic. Together, these factors indicate broad market reach, operational depth, and an ability to serve large enterprise accounts at scale.
+- Digital Portfolio Moving Toward Profitability: The digital business is showing clear financial improvement, with margins narrowing from -9.7% in FY25 to -6.9% in Q1FY27 and -3.6% in Q2FY27. The reduction in losses from INR 886 crore to INR 107 crore reinforces that the portfolio is moving steadily toward breakeven. This trend suggests improving operating leverage and a stronger path to profitability in the digital segment.
+- Differentiated Sovereign AI Platform Strength: The company is building a full-stack enterprise AI proposition that combines secure GPU infrastructure, enterprise data intelligence, and application-layer execution. Its India-based GPU infrastructure supports a sovereign-by-design approach, keeping enterprise data protected, auditable, and aligned with local residency and compliance requirements. The use of an enterprise-wide context graph through Commotion, along with rapid application development for omnichannel engagement, positions the platform to deliver practical business outcomes rather than generic AI outputs, creating a differentiated opportunity in enterprise AI.
+- Commercial Traction from AI Solutions: The company is already converting its AI capabilities into tangible customer adoption. A large FMCG customer is using personalized, local-language AI voice briefs for a field force covering more than 4 million outlets, while a major insurer has deployed AI workers across sales, claims and service under a single contract and unified SLA. The insurer deployment is live with more than 700 agents and over 600,000 voice AI minutes per month, demonstrating meaningful scale, active usage, and the potential for further expansion of AI-led solutions.
+
+===== FILE: cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Neg_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json (concall_summary) =====
+- Forward-Looking Risk and Uncertainty: The disclosure highlights that the company’s expected financial position, strategy, and future operations are subject to substantial uncertainty, and actual outcomes could differ materially from current expectations. The risks cited span financial, regulatory, environmental, industry growth, and broader trend-related factors, underscoring that future performance may be adversely affected by multiple external and operational uncertainties.
+
+===== FILE: cycles/2026Q4/stocks/TATACOMM/concall/Q2FY27/Plan_TATACOMM_Q2FY27_6adad7127338a8ce7d4399c9.json (concall_summary) =====
+planned_actions:
+  - Management plans to pursue absolute EBITDA growth while improving customer and employee satisfaction metrics, including NPS and ESAT, and will accelerate network expansion, strengthen profitability in the digital portfolio, increase the mix of platform revenues, improve sales contribution, and enhance operational agility across the business.
+  - The company intends to leverage its communications and interaction capabilities to rapidly build applications for omnichannel engagement, using its full-stack AI offering to translate intelligence into business outcomes.

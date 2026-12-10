@@ -1,0 +1,16 @@
+{
+  "ticker": "TARIL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/TARIL/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c6ea7143-b11b-476d-b641-f95e60046a6c.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23338894/",
+    "ppt": "https://nsearchives.nseindia.com/corporate/TRIL_13102026154828_InvestorPresentationQ2202627.pdf",
+    "rec": "https://webcms.transformerindia.com/uploads/10047513_6b91b65360.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

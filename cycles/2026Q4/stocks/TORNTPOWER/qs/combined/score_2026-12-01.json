@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "TORNTPOWER",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Utilities — power generation, distribution and transmission",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Commissioned 240 MWp of renewables in the quarter, taking installed capacity to 6.8 GW (including 2.3 GWp renewables) — delivered capacity addition, not just planned",
+      "Secured LOIs for three 25-year wind projects totaling 500 MW at tariffs of ₹3.85–₹4.16/kWh, adding contracted long-duration growth visibility",
+      "4.4 GW of renewable projects under implementation with phased commissioning through FY27–FY29; FY27 renewable additions reiterated at 1.4–1.6 GW (1.0–1.2 GW in the current year)",
+      "Financial closure achieved for both the pumped storage project and the coal-based plant via SPV-level long-tenor (20–25 year) loans, improving funding certainty for large projects",
+      "BTG and BoP contracts executed for the 1.6 GW Anuppur thermal project; cumulative capex reached ₹800 crores, evidencing execution progress",
+      "Quarterly capex stepped up to ₹1,850 crores, and Nabha Power contributed ~₹196 crores EBITDA in its first full quarter with ~₹1,000 crores recurring EBITDA guided for FY27, enhancing near-term earnings base"
+    ],
+    "rss": [
+      "Terminated the 300 MW SECI XII wind project at the PPA stage due to evacuation delays/unattractive tariffs, resulting in ~₹44 crores cash outflow including ~₹40 crores of liquidated damages — a crystallized execution loss",
+      "Higher depreciation and finance costs reduced PBT by ~₹270 crores; Nabha carries ~₹70 crores project interest plus ~₹70 crores acquisition interest, creating a recurring earnings drag near term",
+      "Merchant power contribution fell by ~₹55 crores sequentially; management expects the year to remain difficult for merchant sales given elevated LNG prices and weaker demand with variable (not fixed) gas arrangements",
+      "3 GW pumped storage project remains at a very preliminary stage with acknowledged forest-cutting concerns and fluid stakeholder engagement, indicating regulatory/environmental approval risk",
+      "Management flagged near-term dilution of consolidated ROCE/ROE from a higher mix of early-stage renewables and seasonal softness in Q3/Q4 with no major medium-term merchant contracts expected",
+      "Partial mitigants outlined (10 LNG cargoes p.a. booked from CY2027 to cover PPA obligations; selective approach to thermal bids; SPV long-tenor financing achieved), but these are developing rather than fully proven"
+    ],
+    "bos": [
+      "no broker score for TORNTPOWER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for TORNTPOWER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "2026-09-17: JERA signs its inaugural long-term LNG export deal with Torrent Power, securing fuel for Torrent’s power plants and retail sales — a company-specific, credible partnership that directly supports operations",
+      "2026-09-08: Commissioning of 322 MWp decentralized solar projects in Maharashtra by subsidiary Torrent Green Energy — tangible capacity addition in renewables",
+      "2026-11-05: Strong Q2 FY27 print — net profit ₹838 crore (+12.9% YoY) and revenue ₹9,802 crore (+24.5% YoY) — evidencing robust operating momentum",
+      "2026-11-26: Successful ₹20 billion multi-tenor AA+ rupee bond issuance (3-, 5-, 10-year tranches) indicating strong market access to fund capex/refinancing"
+    ],
+    "nns": [
+      "2026-10-07/08: Termination of a 300 MW wind PPA with liability for ₹397.8 million in liquidated damages — a confirmed loss and project setback bounded to the wind portfolio",
+      "2026-10-27: Karjat 3,000 MW pumped-storage/hydropower project faces significant opposition in eco-sensitive Western Ghats (NGO challenges, gram sabha objections, pending FRA claims), implying regulatory delay risk to a large project",
+      "2026-11-06: Ahmedabad South Tax Authority order seeking ₹45.4 million interest and ₹19.3 million penalty — a monetary hit, though relatively small in the context of the company"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 22,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 22,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TORNTPOWER/concall/Q2FY27/score_6af5351a513529a3b5fb775c.json",
+      "anchor_date": "2026-11-09T23:31:57.000Z",
+      "age_days": 22,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af5351a513529a3b5fb775c",
+        "run_name": "TORNTPOWER_Q2FY27_6af5351a513529a3b5fb775c"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for TORNTPOWER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TORNTPOWER/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

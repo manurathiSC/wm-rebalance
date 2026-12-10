@@ -1,0 +1,138 @@
+{
+ "ticker": "KPIL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 4,
+  "broker_Q1FY27": 6,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 20,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/KPIL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/KPIL/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/KPIL/combined/score_2026-09-07.json",
+   "bytes": 7811,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/KPIL/combined/score_2026-12-01.json",
+   "bytes": 5538,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/KPIL/broker/Q2FY27/score_1dbe963cb0677fb3cc98507b_n2.json",
+   "bytes": 2391,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/Clusters_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 6361,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/Exec_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 5595,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/Main_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 460664,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/Neg_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 2337,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/OverallSummary_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.txt",
+   "bytes": 1111,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/Plan_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 6849,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/Pos_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 2,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/KPIL/Q1FY27/TTMetaData_KPIL_Q1FY27_6a7fdf9d8509acd76686f4b0.json",
+   "bytes": 291,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q2FY27/Main_KPIL_Q2FY27_1dbe963cb0677fb3cc98507b.json",
+   "bytes": 25460,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q2FY27/Main_KPIL_Q2FY27_b2df2eb4a3d6ae1969b1ad89.json",
+   "bytes": 52683,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q2FY27/Metadata_KPIL_Q2FY27_1dbe963cb0677fb3cc98507b.json",
+   "bytes": 387,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q2FY27/Metadata_KPIL_Q2FY27_b2df2eb4a3d6ae1969b1ad89.json",
+   "bytes": 410,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q1FY27/Main_KPIL_Q1FY27_318baa2627e2dcf69b989b45.json",
+   "bytes": 43640,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q1FY27/Main_KPIL_Q1FY27_57823cfac9e71d387977f381.json",
+   "bytes": 67103,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q1FY27/Main_KPIL_Q1FY27_db5b1b54b750e4f06b25cdef.json",
+   "bytes": 54281,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q1FY27/Metadata_KPIL_Q1FY27_318baa2627e2dcf69b989b45.json",
+   "bytes": 381,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q1FY27/Metadata_KPIL_Q1FY27_57823cfac9e71d387977f381.json",
+   "bytes": 411,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/KPIL/Q1FY27/Metadata_KPIL_Q1FY27_db5b1b54b750e4f06b25cdef.json",
+   "bytes": 410,
+   "status": "downloaded"
+  }
+ ]
+}

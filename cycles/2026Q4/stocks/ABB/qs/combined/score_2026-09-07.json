@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "ABB",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 6,
+  "brs": 8,
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for ABB in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for ABB in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Cross-broker corroboration of robust demand: order inflows at ~INR43.6–44bn and order book at INR119bn (~0.9x TTM revenue) cited as revenue visibility",
+      "Specific growth drivers identified and reinforced: electrification and data centers; data-center orders contribute ~15–17% of quarterly inflows",
+      "Named operational catalyst: commissioning/ramp of the Nelamangala localization facility; capacity utilisation ~85–90% with 15–20% headroom to support faster deliveries",
+      "Margin-restoration levers outlined (implemented price hikes, expected pass-through) but with no concrete trigger date; both brokers retain Neutral/Hold with TP INR6,700–6,944 vs CMP INR7,285, signaling limited near-term upside conviction"
+    ],
+    "brs": [
+      "Key broker-flagged risk: margin compression from elevated commodity inputs (copper, aluminium, silver) and rupee depreciation, with delayed price pass-through potentially preventing the margin recovery embedded in estimates",
+      "Both brokers explicitly cut/trim margin assumptions and warn that if pass-through remains delayed, earnings/margin upgrades will not materialize and valuations are at risk",
+      "Execution risks noted on backlog conversion and the Nelamangala facility ramp that can affect earnings timing",
+      "Working-capital and cash-conversion sensitivity (inventory/receivables build) highlighted as a risk to FCF despite reported profit growth",
+      "No governance, fraud, or regulatory enforcement actions flagged; broker sentiment aligned on Neutral/Hold, indicating operational (manageable) rather than structural risks"
+    ],
+    "nps": [
+      "Special dividend of ₹90 per share declared on 2026-07-31 — a concrete, company-specific shareholder return",
+      "Capex plan of ~$75 million (~₹625 crore) for manufacturing and R&D expansion announced on 2026-07-16 — tangible capacity and localization investment",
+      "Strong operating updates: June-quarter revenue up ~21% YoY to ~₹35.2–35.6 billion and net profit ₹3.62 billion; orders up 49.6% to ₹43.63 billion; plus Q1CY26 order inflow +25% YoY and ~₹11,000 crore backlog indicating multi-quarter visibility",
+      "Market response: stock surged ~10% to a 52-week high on 2026-07-16 and rose ~1.7% post-results on 2026-08-03, validating positive read-through",
+      "Parent-related positives (record global orders; strategic investment in LevelTen Energy) add supportive, if indirect, tailwinds for ABB India's renewables and electrification positioning"
+    ],
+    "nns": [
+      "Only negative-margin item in the window is an 'Operational Watchpoints' note (2026-07-16) citing commodity price and forex volatility — a generic risk flag, not a realized incident",
+      "No reports of enforcement actions, fraud/accounting issues, major defaults, or regulatory penalties in the coverage period — no auto-cap triggers",
+      "A positive-leaning article noted operating margin moderation to 12.6% (from 13.6%) on higher input costs and supply-chain uncertainty, indicating manageable pressure rather than a discrete adverse event",
+      "Analyst consensus 'sell' and a below-price median target mentioned with results reflect valuation stance, not a company-specific operational or regulatory setback"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 36,
+      "news": 0
+    },
+    "max_age_days": 36,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for ABB in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ABB/broker/Q1FY27/score_b7089b3c7227cc937c371712_n2.json",
+      "anchor_date": "2026-08-02",
+      "age_days": 36,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "b7089b3c7227cc937c371712",
+          "ea92ec7197a10eceff7d62c7"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ABB/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

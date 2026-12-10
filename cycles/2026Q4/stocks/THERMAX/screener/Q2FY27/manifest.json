@@ -1,0 +1,16 @@
+{
+  "ticker": "THERMAX",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/THERMAX/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.thermaxglobal.com/sites/default/files/2026-11/Q2-FY2027-Thermax-Results-Conference-Call.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23394717/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=16f3e7da-2d3f-412e-9cea-c0f50f1e3ce8.pdf",
+    "rec": "https://tmx-drupal-global-prod-s3.s3.ap-south-1.amazonaws.com/s3fs-public/2026-11/Investors-Call-Q2FY27-Recording_0.mp3"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

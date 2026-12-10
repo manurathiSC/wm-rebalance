@@ -1,0 +1,86 @@
+ticker: DALBHARAT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/DALBHARAT/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-26}
+  - {path: "cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/OverallSummary_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/DALBHARAT/concall/Q2FY27/Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "Cement and clinker sales are the business; captive renewable power and the discontinued thermal captive plant are cost inputs, not sold products."
+template_fit_source: "deck p.10, p.12, p.24, p.28; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"
+segments:
+  - {name: "Cement (trade and non-trade, incl. premium Weather365)", what_it_does: "grey cement sold in South, East, North East, Central and West; 54.7 MnT installed cement capacity; blended cement 77%", share: "not_in_this_document (no revenue split)", base: "n/a", source: "deck p.10, p.12, p.21, p.31"}
+  - {name: "Clinker", what_it_does: "30.4 MnT installed clinker capacity across 19 plants (cement and clinker units)", share: "not_in_this_document (no revenue split)", base: "n/a", source: "deck p.12"}
+  - {name: "Central India assets (acquired; Rewa IU, Jaiprakash Associates cement assets)", what_it_does: "5.2 MnT cement and 3.3 MnT clinker capacity in Central India; Rewa clinker line and cement mill under trial run; restart drag on EBITDA", share: "not_in_this_document; EBITDA dilution about Rs 50/t in Q2 and Rs 100-125/t guided for Q3", base: "Central assets", source: "deck p.11, p.12, p.17; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {name: "Capacity projects under way (Belgaum, Pune, Kadapa, Chunar, Churk, Sadwa, Chennai bulk terminal)", what_it_does: "Belgaum clinker line in trial run ahead of schedule; Pune grinding Q2 FY28; Kadapa integrated unit Q3-Q4 FY28; Chennai 3 MnT bulk terminal equipment ordered; project capex about Rs 2.2k cr in FY27e", share: "not_in_this_document", base: "n/a", source: "deck p.17, p.19; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {name: "BJCL asset (pending, per concall)", what_it_does: "not described in this pack; management says capacity reaches about 70 MTPA if it comes through (d) 70 - 67 = about 3 MTPA", share: "not_in_this_document", base: "n/a", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {name: "Captive renewable power", what_it_does: "449 MW renewable power capacity (solar, wind and WHRS); RE share of power 52% in Q2 FY27", share: "52% RE share of power (Q2 FY27)", base: "power mix", source: "deck p.10, p.24, p.31, p.32"}
+  - {name: "Thermal captive power (97 MW, discontinued)", what_it_does: "operations discontinued; impaired as part of Rs 282 cr impairment with 3 CPPs and one brand", share: "not_in_this_document", base: "n/a", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; deck p.28 footnote"}
+  - {name: "Konark brand (being phased out)", what_it_does: "legacy brand moved into the Dalmia brand as part of premiumisation; brand transition is part of the Q2 exceptional charge", share: "not_in_this_document", base: "n/a", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+company_leads_with:
+  - {fact: "Net debt Rs 5,722 cr at 30 Sep 2026, up Rs 4,120 cr from Rs 1,602 cr a year earlier (d) 5,722 - 1,602; the rise is mainly the Central India acquisition; net debt/EBITDA 2.0x vs 0.6x", period: "Q2 FY27 vs Q2 FY26", base: consolidated, source: "deck p.29 (chart values read by column order; note on p.29 names the acquisition)"}
+  - {fact: "EBITDA Rs 493 cr, -29% YoY (d) 493 / 696 - 1 and -39% QoQ (d) 493 / 805 - 1; EBITDA per tonne Rs 698 vs Rs 1,013 a year earlier", period: "Q2 FY27", base: "consolidated; per-tonne on cement production", source: "deck p.28"}
+  - {fact: "Reported loss: PAT Rs (205) cr after exceptional items of Rs 339 cr (impairment Rs 282 cr on 3 CPPs and one brand; separation scheme Rs 57 cr)", period: "Q2 FY27", base: consolidated, source: "deck p.28 and footnote on p.28"}
+  - {fact: "Blended fuel Rs 1.66/MnKcal vs Rs 1.38 a year earlier (d) +20%; management guides a further Rs 75-80/t fuel cost hit in Q3 FY27", period: "Q2 FY27; Q3 FY27 guided", base: "company", source: "deck p.24; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {fact: "Central India dilution: about Rs 50/t in Q2, guided to Rs 100-125/t in Q3 as Rewa moves to commercial production", period: "Q2 FY27; Q3 FY27 guided", base: "Central India assets", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {fact: "Cement volume 7.1 mn t, +2.9% YoY (d) 7.1 / 6.9 and -6.6% QoQ (d) 7.1 / 7.6; East and North East soft", period: "Q2 FY27", base: consolidated, source: "deck p.21"}
+  - {fact: "Price increase of INR 15 from September, focused on South and East core markets; management guides a Rs 220-230/t Q3 benefit from it (unit issue)", period: "Sep-Oct 2026; Q3 FY27 guided", base: "South and East core markets", source: "concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+memory_draft_check: []
+kpis:
+  - {id: cement_volume, name_in_document: "Sales Volume", unit: "mn t", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 7.1, period: "Q2 FY27", base: consolidated, source: "deck p.21"}}
+  - {id: h1_volume, name_in_document: "Sales Volume (H1)", unit: "mn t", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 14.7, period: "H1 FY27", base: consolidated, source: "deck p.21"}}
+  - {id: revenue, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.22, p.28", kind: own, latest: {value: 3563, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: nsr_per_t, name_in_document: "NSR/T", unit: "Rs/t", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 5042, period: "Q2 FY27", base: "cement, per tonne", source: "deck p.22"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.27, p.28", kind: own, latest: {value: 493, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: ebitda_per_t, name_in_document: "EBITDA/T", unit: "Rs/t", disclosed: yes, where: "deck p.28", kind: own, latest: {value: 698, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: rm_cost_per_t, name_in_document: "Raw Material Cost (Rs/T, basis cement production)", unit: "Rs/t", disclosed: yes, where: "deck p.23", kind: own, latest: {value: 876, period: "Q2 FY27", base: consolidated, source: "deck p.23"}}
+  - {id: pf_cost_per_t, name_in_document: "Power & Fuel Cost (Rs/T, basis cement production)", unit: "Rs/t", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 1224, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+  - {id: blended_fuel, name_in_document: "Blended Fuel (Rs/MnKcal)", unit: "Rs/MnKcal", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 1.66, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+  - {id: logistics_per_t, name_in_document: "Logistics Cost", unit: "Rs/t", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 276, period: "Q2 FY27", base: consolidated, source: "deck p.25"}}
+  - {id: net_debt, name_in_document: "Net Debt", unit: "Rs cr", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 5722, period: "30 Sep 2026", base: consolidated, source: "deck p.29"}}
+  - {id: net_debt_ebitda, name_in_document: "Net Debt to EBITDA", unit: "x", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 2.0, period: "30 Sep 2026", base: consolidated, source: "deck p.29"}}
+  - {id: re_share, name_in_document: "RE Share (%)", unit: "%", disclosed: yes, where: "deck p.24, p.31", kind: own, latest: {value: 52, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+  - {id: premium_share, name_in_document: "Premium Share (% of trade volume)", unit: "%", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 25, period: "Q2 FY27", base: "trade volume", source: "deck p.21"}}
+  - {id: cc_ratio, name_in_document: "CC Ratio", unit: "x", disclosed: yes, where: "deck p.23, p.31", kind: own, latest: {value: 1.6, period: "Q2 FY27", base: consolidated, source: "deck p.23"}}
+guidance:
+  - {item: "Organic capex FY27", status: given, value: "Rs 3,200-3,400 cr for the full year, unchanged; Q2 Rs 909 cr and H1 Rs 1,420 cr spent; perimeter: organic capex (company)", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Project capex FY27e", status: given, value: "about Rs 2.2k cr; perimeter: expansion projects only (different basis from organic capex; not a conflict)", source: "deck p.17"}
+  - {item: "Capacity", status: given, value: "about 67 MnT with Belgaum, Pune and Kadapa, about 70 MnT if the BJCL asset comes through; FY28 target 75 MnT; perimeter: company (bridge not reconciled)", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Expansion timing", status: given, value: "Belgaum commercial production in the next few months, to benefit Q4 FY27; 3 MnT cement mill trial in the next couple of weeks; Pune Q2 FY28; Kadapa Q3-Q4 FY28; perimeter: named projects", source: "deck p.19; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Q3 FY27 cost", status: given, value: "fuel +Rs 75-80/t; Central dilution Rs 100-125/t; organic cash cost down Rs 70-80/t; perimeter: company (Central dilution: Central India assets)", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Q3 FY27 profitability", status: given, value: "sequential improvement from cost mix and volume (Rs 150-200/t) and the Rs 220-230/t price benefit (unit issue); perimeter: company", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Central India assets", status: given, value: "near-breakeven by end FY27 (Q4 per plan); Dalmia-standard EBITDA by end FY28; Rewa utilisation 35-40% by end FY27; perimeter: Central India assets", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Leverage", status: given, value: "stated as sustainably below 2x (Pos) and as a net debt/EBITDA range of 2.0-2.5x (Neg, Plan); conflict, see flags; perimeter: company", source: "concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Demand and volume", status: given, value: "H2 volume growth in line with industry (industry growth 7-8% assumed); company internally targets more; perimeter: company volume", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Profitability ceiling", status: given, value: "management said profitability could reach Rs 1,000-plus/t if pricing holds; perimeter: company", source: "concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "New capacity announcements", status: given, value: "none until Belgaum and Central projects are operating and cash generation improves; perimeter: company", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {item: "Q4 FY27 fuel cost", status: none_stated_by_company, value: null, source: "concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json (management declined a Q4 forecast)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap Rs 31,594 cr as at 16 Oct 2026 (company figure)", share_count: "not stated", source: "deck p.10 footnote 2"}
+  - {fact: "Net debt Rs 5,722 cr; gross debt Rs 9,582 cr; implied cash and equivalents Rs 3,860 cr (d) 9,582 - 5,722; cash includes IEX Rs 1,031 cr", balance_sheet_date: "30 Sep 2026 (Q2 FY27)", base: "consolidated (basis not labelled on p.29)", source: "deck p.29 and note on p.29"}
+  - {fact: "Net debt/EBITDA 2.0x at Q2 FY27", balance_sheet_date: "30 Sep 2026", base: consolidated, source: "deck p.29"}
+  - {fact: "Q2 FY27 EBITDA Rs 493 cr; H1 FY27 EBITDA Rs 1,298 cr (d) 805 + 493", base: consolidated, source: "deck p.28"}
+  - {fact: "Q2 FY27 exceptional items Rs 339 cr: impairment Rs 282 cr (3 CPPs and one brand) and separation Rs 57 cr", base: consolidated, source: "deck p.28 footnote"}
+  - {fact: "Central India acquisition: 5.2 MnT cement and 3.3 MnT clinker capacity; price paid not in this document", source: "deck p.11, p.12"}
+  - {fact: "Contingent liabilities Rs 931 cr, down about Rs 198 cr; nearly 5% of net worth", source: "concall: Pos_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {fact: "Credit rating AA+ (stable) on the four ratings shown", source: "deck p.29"}
+  - {fact: "Organic capex guidance Rs 3,200-3,400 cr for FY27; Rs 1,420 cr spent in H1", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+break_signals:
+  - {signal: "EBITDA Rs 493 cr vs Rs 696 cr a year earlier (-29%, d) and Rs 805 cr in Q1 FY27 (-39%, d)", source: "deck p.28"}
+  - {signal: "Reported PAT Rs (205) cr in Q2 FY27 vs Rs 239 cr a year earlier", source: "deck p.28"}
+  - {signal: "Net debt Rs 5,722 cr, up Rs 1,291 cr QoQ from Rs 4,431 cr (d) and Rs 4,120 cr YoY; net debt/EBITDA 2.0x vs 0.6x", source: "deck p.29"}
+  - {signal: "Blended fuel Rs 1.66/MnKcal vs Rs 1.38 a year earlier (+20%, d) and a further Rs 75-80/t guided for Q3", source: "deck p.24; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {signal: "NSR Rs 5,042/t, +1% YoY but -1% QoQ; East and North East pricing and demand under pressure", source: "deck p.22; concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+  - {signal: "Revenue Rs 3,563 cr, -8% QoQ from Rs 3,890 cr (d) and +4% YoY from Rs 3,417 cr", source: "deck p.22"}
+  - {signal: "Leadership change: CMO Navin Tewari moves to an advisory role from 1 Jan 2027; CFO Yatin Malhotra takes sales and marketing too; a dedicated CFO to be appointed later", source: "concall: Plan_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json; deck p.37"}
+  - {signal: "Tamil Nadu limestone cess still collected upfront; MMDR relief not yet received; timing uncertain", source: "concall: Neg_DALBHARAT_Q2FY27_6ae2c01861c4c8ff4b7b5d46.json"}
+web_facts: []
+flags:
+  - {type: guidance_conflict, detail: "Leverage target: below 2x (concall Pos) vs net debt/EBITDA of 2.0-2.5x (concall Neg, Plan); deck p.29 shows 2.0x at Q2 FY27."}
+gaps:
+  - "Revenue split by business (cement, clinker, captive power) is not in the pack; shares left as not_in_this_document."
+  - "Central India acquisition price and the BJCL asset are not described in the pack."

@@ -1,0 +1,76 @@
+ticker: DIACABS
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/DIACABS/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/OverallSummary_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-07}
+  - {path: "cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-07}
+  - {path: "cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-07}
+  - {path: "cycles/2026Q4/stocks/DIACABS/concall/Q2FY27/Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-07}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Cables (ex data-centre, 40%) and conductors (31%) are metal-spread products with metal pass-through. Data-centre cables (23% of Q2 revenue) are sold through EPC contractors with a 28% price-variation clause. The polymer complex is a new backward-integration build."
+template_fit_source: "deck p.5, p.10, p.17; concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"
+segments:
+  - {name: "Cables ex data-centre (MV, EHV, solar, LT)", what_it_does: "11/33 kV MV, 66 kV EHV, 3.3 kV solar and 1.1 kV LT cables. Split: 33 kV Rs 199 cr, 11 kV Rs 128 cr, 3.3 kV solar Rs 39 cr, 66 kV EHV Rs 34 cr, 1.1 kV LT Rs 11 cr, 22 kV under Rs 1 cr", share: "40% of Q2 FY27 revenue (Rs 412 cr)", base: "Q2 FY27 revenue Rs 1,032 cr", source: "deck p.10"}
+  - {name: "Conductors (AL-59, ECO, HTLS; ACSR exited)", what_it_does: "AL-59 conductors incl. Rs 974 cr of AL-59 Lapwing for the HVDC programme in the order book. ACSR production stopped. HTLS is a small niche, below 5% of topline at best", share: "31% of Q2 FY27 revenue (Rs 315 cr, deck chart)", base: "Q2 FY27 revenue Rs 1,032 cr", source: "deck p.10 (share); deck p.17 (HVDC); concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (HTLS, ACSR)"}
+  - {name: "Data-centre cables", what_it_does: "Copper cable line, nil in Q1 FY27, live from Q2. Sold on EPC orders from L&T, AurionPro, Sterling & Wilson and Blue Star. Data-centre orders Rs 485 cr basic, about Rs 620 cr with 28% PV clause; Rs 242 cr executed in Q2", share: "23% of Q2 FY27 revenue (Rs 242 cr)", base: "Q2 FY27 revenue Rs 1,032 cr", source: "deck p.5, p.10; deck p.18 (orders)"}
+  - {name: "Others (not described in the documents)", what_it_does: "Not described in the documents read", share: "6% of Q2 FY27 revenue (Rs 62 cr)", base: "Q2 FY27 revenue Rs 1,032 cr", source: "deck p.10"}
+  - {name: "Integrated polymer complex (planned, captive; under build)", what_it_does: "Polymer compounding on existing land, total 84,500 t. Phase 1 (Rs 78 cr): 66,500 t, six compounding lines, commissioning Jun-Dec 2027. Phase 2 (18,000 t): Swiss-engineered XLPE line for 66-400 kV, early 2028. Polymers are 35-40% of MV/EHV cable cost", share: "not_in_document (no revenue; captive input)", base: "n/a", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; deck p.29 (machinery frozen at 28 Sep 2026 review)"}
+  - {name: "Exports (UAE and Middle East distributor; US and Europe pre-qualification underway)", what_it_does: "Export team formed; distributors appointed in UAE and Middle East; management expects material exports in FY27-28", share: "not_in_document", base: "n/a", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: OverallSummary_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.txt"}
+  - {name: "Green hydrogen and offshore cables (named priority, not yet sized)", what_it_does: "Management says it prioritises these markets and expects to share positive developments shortly. No figures given", share: "not_in_document", base: "n/a", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {name: "Single-core 3.3 kV solar cable line (planned 1,000 km per month)", what_it_does: "Plan to build a 1,000 km-per-month single-core 3.3 kV plant in about 18 months for solar cable demand. The same file also says a single-core solar cable project is already on stream", share: "not_in_document", base: "n/a", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+company_leads_with:
+  - {fact: "Data-centre cables started in Q2 FY27 at Rs 242 cr, 23% of quarterly revenue, nil in Q1. Rs 240 cr of it was delivered in September alone", period: "Q2 FY27", base: "not stated", source: "deck p.5, p.10; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Net debt Rs 527 cr turned into net cash Rs 572 cr after the July QIP (Rs 1,614 cr raised). Swing of about Rs 1,099 cr (d) 572 + 527", period: "Sep-26 vs Mar-26", base: "not stated", source: "concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "H1 FY27 order inflow Rs 2,217 cr, against Rs 3,122 cr for all of FY26. Book-to-bill 1.29x. Firm order book Rs 3,735 cr at quoted value (check: (d) 3,735 - 3,240 + 1,722 = 2,217)", period: "H1 FY27", base: "not stated", source: "deck p.19, p.17; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Q2 FY27 revenue Rs 1,032 cr, +135% YoY and +50% QoQ (d: 1,032 / 690 - 1 = 50%). PAT Rs 108 cr against Rs 28 cr a year earlier, 3.9x", period: "Q2 FY27", base: "not stated", source: "deck p.2; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json (QoQ)"}
+  - {fact: "Polymer complex: total capacity 84,500 t, Rs 170 cr investment; Phase 1 66,500 t fully captive, commissioning Jun-Dec 2027. Management expects the EBITDA margin band to move from 11-13% to 14-16% after it starts", period: "plan to Dec 2027", base: "not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Legacy receivables overhang Rs 957 cr. Rs 300 cr expected to be recovered, Rs 116 cr acknowledged payable by customers. About 24 months to resolve", period: "Mar-26 to Q2 FY27", base: "not stated", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Sales to Adani Group now below 30% of topline, against a stated long-term cap of 20%", period: "Q2 FY27", base: "not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+memory_draft_check: []
+kpis:
+  - {id: dc_cable_revenue, name_in_document: "Data-centre cables revenue", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.10", kind: own, latest: {value: 242, period: "Q2 FY27", base: "not stated", source: "deck p.10"}}
+  - {id: revenue, name_in_document: "Revenue", unit: "Rs cr", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 1032, period: "Q2 FY27", base: "not stated", source: "deck p.2"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 12.9, period: "Q2 FY27", base: "not stated", source: "deck p.2"}}
+  - {id: pat, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 108, period: "Q2 FY27", base: "not stated", source: "deck p.2"}}
+  - {id: order_inflow, name_in_document: "Order inflow (implied)", unit: "Rs cr", disclosed: yes, where: "deck p.19 (chart); deck p.17 (book)", kind: own, latest: {value: 2217, period: "H1 FY27", base: "not stated", source: "deck p.19"}}
+  - {id: order_book, name_in_document: "Firm order book at quoted value", unit: "Rs cr", disclosed: yes, where: "deck p.17, p.19", kind: own, latest: {value: 3735, period: "Sep-26", base: "not stated", source: "deck p.17"}}
+  - {id: book_to_bill, name_in_document: "Book-to-bill", unit: "x", disclosed: yes, where: "concall: Pos_DIACABS file", kind: own, latest: {value: 1.29, period: "H1 FY27", base: "not stated", source: "concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}}
+  - {id: net_cash, name_in_document: "Net debt / net cash", unit: "Rs cr", disclosed: yes, where: "concall: Pos_DIACABS file (not in deck text)", kind: own, latest: {value: 572, period: "post-QIP (date not stated)", base: "not stated", source: "concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}}
+  - {id: legacy_receivables, name_in_document: "Legacy receivables overhang", unit: "Rs cr", disclosed: yes, where: "concall: Neg_DIACABS file", kind: own, latest: {value: 957, period: "Q2 FY27 call", base: "not stated", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}}
+  - {id: adani_share, name_in_document: "Adani Group share of sales", unit: "%", disclosed: yes, where: "concall: Plan_DIACABS file", kind: own, latest: {value: "below 30", period: "Q2 FY27 call", base: "not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}}
+guidance:
+  - {item: "FY27 revenue", status: given, value: "Rs 4,300 cr (deck p.34 chart). Implies about Rs 2,578 cr in H2 after Rs 1,722 cr in H1 (d: 4,300 - 1,722 = 2,578). Perimeter not stated", source: "deck p.34"}
+  - {item: "FY28 and FY29 revenue targets", status: given, value: "FY28 Rs 7,500 cr; FY29 Rs 10,000 cr (chart labels, labelled as targets). Perimeter not stated", source: "deck p.34"}
+  - {item: "Data-centre revenue, current year", status: given, value: "about Rs 750 cr. Perimeter: data-centre customers; perimeter not stated otherwise", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "Order inflow, Q3-Q4", status: given, value: "Rs 350-400 cr a month; about 50% of next-year target by end Q3; full next-year book by end Q4. Perimeter not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "EBITDA margin band", status: given, value: "11-13% until polymer plant runs (Dec 2027); 14-16% after. Perimeter not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "EHV share of topline", status: given, value: "double-digit % of topline in Q3 and Q4 FY27. Perimeter not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "Polymer EBITDA benefit", status: given, value: "about 3.5% EBITDA uplift (polymer initiative); Rs 120 cr EBITDA from EHV compounding plant at 30% post-tax IRR. Perimeter: polymer initiative and EHV plant; phase not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "Capacity", status: given, value: "polymer 84,500 t total (66,500 t Phase 1, 18,000 t Phase 2); 1,000 km-per-month single-core 3.3 kV plant in about 18 months; sixth CCV line in under one year. Perimeter: company cable and polymer plants", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "Exports", status: given, value: "material contribution expected in FY27-28; not quantified. Perimeter not stated", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "Legacy receivables", status: given, value: "Rs 300 cr recovery viewed as positive; Rs 116 cr confirmed payable; about 24 months. Perimeter: legacy pool of Rs 957 cr", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {item: "Tax", status: given, value: "carry-forward losses Rs 1,432 cr at 31 Mar; normal tax from Q1 2029. Perimeter: company", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Firm order book Rs 3,735 cr at quoted value; about Rs 4,300 cr at current market prices (about 15% more, all orders carry price-variation clauses)", source: "deck p.17"}
+  - {fact: "Net worth Rs 764 cr (from negative Rs 604 cr); net cash Rs 572 cr (from net debt Rs 527 cr)", balance_sheet_date: "post-QIP; exact date not stated", base: "not stated", source: "concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "July QIP raised Rs 1,614 cr; Rs 78 cr of it in the QIP GCP account for the polymer Phase 1", share_count: "not in pack", source: "concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Market cap and share count: not in the documents read", share_count: "not in pack", source: "not_in_this_document (deck text layer, Overall, Pos, Neg, Plan)"}
+  - {fact: "Carry-forward tax losses Rs 1,432 cr at 31 Mar; normal corporate tax from Q1 2029", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Legacy receivables Rs 957 cr; Rs 300 cr expected to be recovered; Rs 116 cr acknowledged payable", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Polymer complex investment Rs 170 cr (Phase 1 Rs 78 cr); funding Rs 78 cr from QIP GCP account and Rs 100 cr internal accruals, plus debt if needed", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Incremental capex Rs 366 cr across six to seven projects, of which about Rs 75 cr for balancing equipment; mainly margin (backward integration) rather than volume", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Polymer EBITDA uplift about 3.5%; EHV compounding plant Rs 120 cr EBITDA via captive use, 30% post-tax IRR", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {fact: "Company targets: revenue Rs 7,500 cr FY28 and Rs 10,000 cr FY29 (perimeter not stated)", source: "deck p.34"}
+break_signals:
+  - {signal: "Data-centre revenue concentrated in one month: Rs 240 cr of Rs 242 cr in September", source: "concall: Pos_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {signal: "Management says top-line growth is inflated by metal pass-through and should be judged on volume", source: "concall: OverallSummary_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.txt"}
+  - {signal: "Metal price lag about 30 days; can move margins by about 1% depending on aluminium direction", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {signal: "Legacy receivables Rs 957 cr; recovery expected to take about 24 months", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {signal: "Undercutting in MV and EHV cables; management cites quality issues in the market", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {signal: "Dependence on power, roads and government tenders; policy and geopolitical risk flagged by management", source: "concall: Neg_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
+  - {signal: "H2 must deliver about Rs 2,578 cr (d: 4,300 - 1,722) against Rs 1,722 cr in H1, a 50% step-up; order book must convert", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json; deck p.34"}
+web_facts: []
+flags: []

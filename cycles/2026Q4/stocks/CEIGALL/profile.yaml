@@ -1,0 +1,76 @@
+ticker: CEIGALL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/CEIGALL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/OverallSummary_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/Pos_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/Neg_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/Plan_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-11}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "EPC and HAM roads fit order_book_contractor. Tariff-based transmission, solar and BESS (37% of order book by revenue model) are contracted-cash-flow assets. HAM assets are held as equity until monetised."
+template_fit_source: "deck p.35 (order book by revenue model); deck p.25"
+segments:
+  - {name: "Roads and highways (EPC, HAM, tunnels)", what_it_does: "Builds highways, expressways, bridges, flyovers and tunnels under EPC and HAM; HAM equity held in several assets", share: "55% of order book by sector; by revenue model EPC 25%, HAM 37%, tariff-based 37%", base: "order book 30.09.2026", source: "deck p.35; deck p.21-22"}
+  - {name: "Metro rail", what_it_does: "Elevated viaducts and stations: Kanpur (UPMRC), Agra (UPMRC), Jaipur Phase II (JMRC)", share: "4% of order book", base: "order book 30.09.2026", source: "deck p.35; deck p.21 rows 8, 9, 12"}
+  - {name: "Renewables (solar and BESS)", what_it_does: "Solar PPAs: 147 MW MSKVY 2.0 (Maharashtra, 10 MW commissioned), 337 MW PPA with MSEDCL, 130 MW PPA under Surya Mitra; standalone BESS 150 MW in Punjab; Morena 600 MWac solar with 440 MW BESS (not started); Ralla project civil and 220 kV line (Andhra Pradesh)", share: "16% of order book", base: "order book 30.09.2026", source: "deck p.35; deck p.18; deck p.24 rows 3-10; deck p.34 (10 MW)"}
+  - {name: "Transmission and distribution (T&D)", what_it_does: "TBCB transmission: 400/220 kV Velgaon GIS substation (19.80% complete); Lakadia / Jam Khambhaliya-Jamnagar transmission (LOI from RECPDCL, not started)", share: "21% of order book", base: "order book 30.09.2026", source: "deck p.35; deck p.13; deck p.24 rows 2, 11"}
+  - {name: "Industrial infrastructure", what_it_does: "Internal roads at Aerotropolis S.A.S Nagar (GMADA); Bulk Drug Park at Una, Himachal Pradesh (HPSIDC, Rs 225 cr order)", share: "3% of order book", base: "order book 30.09.2026", source: "deck p.35; deck p.18; deck p.21 rows 10-11; deck p.34"}
+  - {name: "Airport runways (named target sector)", what_it_does: "Named as a sector to diversify into; runway resurfacing at Air Force Station Halwara (letter of appreciation)", share: "not_in_this_document", base: "n/a", source: "deck p.17; deck p.30"}
+  - {name: "Wind turbine (named sector)", what_it_does: "Named in the sector lists only; no detail in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.10; deck p.17"}
+  - {name: "RK Infra (50% stake)", what_it_does: "Stake acquired in 2024; business not described in the documents read", share: "50% stake", base: "stake", source: "deck p.11"}
+  - {name: "Overseas subsidiaries (Singapore; UAE / Dubai)", what_it_does: "Set up in 2026 to expand globally; activity not described in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.10; deck p.11"}
+company_leads_with:
+  - {fact: "Q2 FY27 order inflow INR 52,047 mn, of which INR 45,000 mn is the Jam Khambhaliya-Jamnagar transmission LOI (TBCB). Period label conflicts", period: "Q2 FY27", base: "company", source: "deck p.34; deck p.20 (chart label H1 FY27)"}
+  - {fact: "Order book INR 226,811 mn at 30.09.2026, up 22.2% from INR 185,543 mn at FY26 (d) 226,811 / 185,543 = 1.222", period: "30.09.2026 vs FY26", base: "company", source: "deck p.20; deck p.10"}
+  - {fact: "HAM asset monetisation: Malout-Abohar 100% sold to Neo Asset Management (completed); Bathinda-Dabwali binding offer signed; Jalbehra-Shahbad NBO signed, due diligence in process. Company expects about INR 250 cr inflow and about INR 540 cr debt reduction, with closures before 31 Mar 2027", period: "Q3 and Q4 FY27 targets", base: "asset level", source: "deck p.25; concall: Plan_CEIGALL_Q2FY27 item 5"}
+  - {fact: "Consolidated Q2 FY27 revenue INR 10,225 mn, up 26.8% YoY; EBITDA INR 1,740 mn, up 53.2%, margin 17.0%; PAT INR 922 mn, up 64.1%", period: "Q2 FY27", base: "consolidated", source: "deck p.32; deck p.6"}
+  - {fact: "Order inflow FY27 guidance INR 6,000 cr: about INR 5,400 cr achieved and more than INR 10,000 cr of tenders quoted (company statement)", period: "FY27 to date (call 11 Nov 2026)", base: "company", source: "concall: Plan_CEIGALL_Q2FY27 item 15"}
+  - {fact: "Turnover from renewables and transmission: about INR 143 cr this year against none last year (company statement)", period: "FY27 to date", base: "not stated", source: "concall: Plan_CEIGALL_Q2FY27 item 14"}
+memory_draft_check: []
+kpis:
+  - {id: order_book, name_in_document: "Order book", unit: "INR mn", disclosed: yes, where: "deck p.10, p.20, p.35", kind: own, latest: {value: 226811, period: "as on 30.09.2026", base: company, source: "deck p.20"}}
+  - {id: order_inflow, name_in_document: "Order Inflow", unit: "INR mn", disclosed: yes, where: "deck p.20, p.34", kind: own, latest: {value: 52047, period: "Q2 FY27 per deck p.34 (deck p.20 labels it H1 FY27)", base: company, source: "deck p.34"}}
+  - {id: revenue_consolidated, name_in_document: "Revenue From Operations", unit: "INR mn", disclosed: yes, where: "deck p.8, p.32, p.33", kind: own, latest: {value: 10225, period: "Q2 FY27 (H1 FY27: 19,921, deck p.33)", base: consolidated, source: "deck p.32"}}
+  - {id: ebitda_margin_consolidated, name_in_document: "EBITDA Margin (%)", unit: "%", disclosed: yes, where: "deck p.8, p.32, p.33", kind: own, latest: {value: 17.0, period: "Q2 FY27", base: consolidated, source: "deck p.32"}}
+  - {id: pat_consolidated, name_in_document: "Profit After Tax", unit: "INR mn", disclosed: yes, where: "deck p.8, p.32, p.33", kind: own, latest: {value: 922, period: "Q2 FY27 (H1 FY27: 1,560, deck p.33)", base: consolidated, source: "deck p.32"}}
+  - {id: net_debt_to_equity, name_in_document: "Consolidated Net Debt to Equity (x)", unit: "x", disclosed: yes, where: "deck p.36 (chart)", kind: own, latest: {value: 0.6, period: "H1 FY27 (last of the chart series 0.7, 0.4, 0.4, 0.6 for FY24 to H1 FY27)", base: consolidated, source: "deck p.36 chart"}}
+  - {id: bill_to_book, name_in_document: "Bill to Book Ratio (x)", unit: "x", disclosed: yes, where: "deck p.38", kind: own, latest: {value: 4.8, period: "FY26 (deck chart label; concall reads it as current)", base: company, source: "deck p.38"}}
+  - {id: renewables_tnd_turnover, name_in_document: "Turnover from renewables and transmission", unit: "INR cr", disclosed: concall_only, where: "concall Plan item 14", kind: own, latest: {value: 143, period: "FY27 to date", base: "not stated", source: "concall: Plan_CEIGALL_Q2FY27 item 14"}}
+guidance:
+  - {item: "Revenue growth FY27", status: given, value: "minimum 15%; company expects to exceed it", perimeter: "perimeter not stated", source: "concall: Plan_CEIGALL_Q2FY27 item 4"}
+  - {item: "EBITDA margin", status: given, value: null, perimeter: "perimeter not stated", note: "unchanged; company expects to beat it; no number in the summary", source: "concall: Plan_CEIGALL_Q2FY27 item 4"}
+  - {item: "Order inflow FY27", status: given, value: "INR 6,000 cr", perimeter: "perimeter not stated", source: "concall: Plan_CEIGALL_Q2FY27 item 15"}
+  - {item: "Asset monetisation", status: given, value: "about INR 250 cr inflow; about INR 540 cr debt reduction; Bathinda-Dabwali closure in the current quarter, Jalbehra-Shahbad in the next, both before 31 Mar 2027", perimeter: "Bathinda-Dabwali and Jalbehra-Shahbad only", source: "concall: Plan_CEIGALL_Q2FY27 item 5"}
+  - {item: "Equity infusion into HAM and asset portfolio", status: given, value: "INR 700 cr this year, about INR 730 cr next year, about INR 397 cr in the third year; total requirement INR 2,632 cr, INR 669 cr infused (see flags)", perimeter: "asset portfolio; parent or consolidated not stated", source: "concall: Plan_CEIGALL_Q2FY27 items 6, 7"}
+  - {item: "Lakadia transmission start", status: given, value: "work to start before 31 Mar (year unclear in summary)", perimeter: "Lakadia project", source: "concall: Plan_CEIGALL_Q2FY27 item 8"}
+  - {item: "Renewables and T&D turnover", status: given, value: "about INR 143 cr this year; more in coming quarters and H2 FY27", perimeter: "renewables and T&D segments", source: "concall: Plan_CEIGALL_Q2FY27 item 14"}
+  - {item: "Morena solar project start", status: given, value: "launch this year looks difficult; no date", perimeter: "Morena 600 MWac solar project", source: "concall: Neg_CEIGALL_Q2FY27 item 1"}
+  - {item: "Bidding return threshold (policy, not a forecast)", status: given, value: "bids only with at least 25% project IRR, or about 13-14% EBITDA at EPC level", perimeter: "company bidding policy", source: "concall: Plan_CEIGALL_Q2FY27 item 11"}
+  - {item: "Capacity", status: not_in_this_document, value: null, source: "deck (whole); concall summaries Pos, Neg, Plan; full transcript not in pack"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall summaries Pos, Neg, Plan"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Consolidated FY26 revenue INR 40,224 mn, EBITDA INR 5,854 mn (14.6%), PAT INR 3,089 mn (7.7%)", period: "FY26", base: consolidated, source: "deck p.38; deck p.39"}
+  - {fact: "Standalone FY26 revenue INR 38,693 mn, EBITDA INR 4,873 mn, PAT INR 3,052 mn", period: "FY26", base: standalone, source: "deck p.39"}
+  - {fact: "H1 FY27 consolidated revenue INR 19,921 mn, EBITDA INR 3,174 mn, PAT INR 1,560 mn", period: "H1 FY27", base: consolidated, source: "deck p.33"}
+  - {fact: "Share price, market capitalisation and share count: not_in_this_document. Equity share capital INR 871 mn; face value not stated; any fundraise since FY26 not stated", source: "deck p.40, p.41"}
+  - {fact: "Consolidated borrowings INR 17,303 mn at 30.09.2026 (Mar 26: INR 15,723 mn, incl. INR 2,623 mn Malout-Abohar loan held for sale)", balance_sheet_date: "30.09.2026", base: consolidated, source: "deck p.36; deck p.41"}
+  - {fact: "Net debt printed INR 13,518 mn at 30.09.2026 (Mar 26: INR 11,381 mn). Cash printed INR 3,518 mn; does not tie", balance_sheet_date: "30.09.2026", base: consolidated, source: "deck p.36"}
+  - {fact: "HAM equity invested: Malout-Abohar INR 992 mn (sold 100% to Neo Asset Management); Bathinda-Dabwali INR 841 mn (binding offer signed); Jalbehra-Shahbad INR 852 mn (NBO signed). Sale prices not stated", base: "asset level", source: "deck p.25"}
+  - {fact: "Equity still to fund into asset portfolio INR 1,801 cr after INR 161 cr current-year contribution; total requirement INR 2,632 cr", base: "asset portfolio", source: "concall: Plan_CEIGALL_Q2FY27 item 7"}
+  - {fact: "Lakadia / Jam Khambhaliya-Jamnagar transmission: project cost INR 57,000 mn incl. GST (LOI, three nodes, ~300 km, 765/400 kV); annual transmission charges INR 6,087 mn; 36 months build plus 35-year operation. Other pages show INR 45,000 mn (see flags)", base: "perimeter not stated", source: "deck p.13; deck p.11; deck p.18; deck p.24 row 11"}
+  - {fact: "Morena 600 MWac solar with 440 MW BESS: project cost INR 14,875 mn, 0.00% complete (order book line)", base: "project", source: "deck p.24 row 5"}
+  - {fact: "147 MW MSKVY 2.0 solar (MSEDCL): project cost INR 5,659 mn, 7.08% complete; 10 MW commissioned", base: "project", source: "deck p.24 row 3; deck p.34"}
+  - {fact: "150 MW standalone BESS in Punjab (PSPCL): aggregate project value INR 3,750 mn", base: "project", source: "deck p.18"}
+break_signals:
+  - {signal: "H1 FY27 operating cash flow weak: only 40% of HAM payments received from NHAI in the period; company says it should normalise over a full year", source: "concall: Neg_CEIGALL_Q2FY27 item 2; concall: Plan_CEIGALL_Q2FY27 item 13"}
+  - {signal: "Consolidated contract assets INR 8,733 mn (FY25) to INR 14,132 mn (FY26) to INR 16,015 mn (H1 FY27); FY26 up 61.8% (d) 14,132 / 8,733 = 1.618", source: "deck p.41"}
+  - {signal: "Consolidated borrowings INR 15,723 mn (Mar 26) to INR 17,303 mn (Sep 26), up INR 1,580 mn (d); printed net debt INR 11,381 mn to INR 13,518 mn", source: "deck p.36"}
+  - {signal: "Morena 600 MWac solar and 440 MW BESS 0.00% complete; launch this year described as difficult", source: "deck p.24 row 5; concall: Neg_CEIGALL_Q2FY27 item 1"}
+  - {signal: "Monetisation not yet closed: Bathinda-Dabwali binding offer and Jalbehra-Shahbad NBO still open; company relies on the proceeds to fund HAM equity", source: "deck p.25; concall: Plan_CEIGALL_Q2FY27 items 5, 7"}
+web_facts: []
+flags:
+  - {type: project_value_mismatch, detail: "Lakadia / Jam Khambhaliya-Jamnagar project cost INR 57,000 mn incl. GST (deck p.13, p.11) vs INR 45,000 mn (deck p.18, p.24)."}
+  - {type: plan_inconsistency, detail: "Equity infusion this year about INR 700 cr (concall Plan item 6) vs INR 161 cr (Plan item 7)."}

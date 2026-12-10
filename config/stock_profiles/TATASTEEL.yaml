@@ -1,5 +1,7 @@
 ticker: TATASTEEL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/TATASTEEL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (press release and results presentation)", doc_date: 2026-11-07}
@@ -30,7 +32,7 @@ company_leads_with:
   - {fact: "Netherlands EBITDA Rs 790 cr in Q2 FY27 vs Rs 39 cr in Q1 FY27, after Direct Sheet Plant restart", period: "Q2 FY27", base: "TSN, pre-elimination", source: "deck p.32; deck p.2"}
   - {fact: "UK EBITDA loss Rs 719 cr in Q2 FY27; deliveries 0.38 mt, down 22% QoQ on inventory overhang", period: "Q2 FY27", base: "TSUK, pre-elimination", source: "deck p.33"}
   - {fact: "Net debt Rs 91,423 cr, 2.4x EBITDA; group liquidity Rs 40,076 cr; capex Rs 3,280 cr in Q2 and Rs 6,860 cr in H1", period: "Sep 2026", base: consolidated, source: "deck p.2; deck p.22"}
-  - {fact: "Cost savings Rs 1,793 cr delivered in H1 FY27 against a full-year target of Rs 7,140 cr (deck); the concall plan file says about Rs 7,000 cr (see flags)", period: "H1 FY27; FY27 target", base: "India and Netherlands cost programme", source: "deck p.3; deck p.19; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {fact: "Cost savings Rs 1,793 cr delivered in H1 FY27 against a full-year target of Rs 7,140 cr (deck); the concall plan file says about Rs 7,000 cr", period: "H1 FY27; FY27 target", base: "India and Netherlands cost programme", source: "deck p.3; deck p.19; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
 kpis:
   - {id: consolidated_revenue, name_in_document: "Total revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.24", kind: own, latest: {value: 65436, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
   - {id: consolidated_ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.24, p.25", kind: own, latest: {value: 10665, period: "Q2 FY27", base: consolidated, source: "deck p.2"}}
@@ -55,12 +57,25 @@ guidance:
   - {item: "UK break-even", status: given, value: "close to break-even in Q4 FY27; needs 500,000-600,000 t quarterly volume", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {item: "Ore sales volume", status: given, value: "about 10 mt in FY27; 14-15 mt by FY28", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {item: "NINL 4.8 MTPA expansion commissioning", status: given, value: "targeted FY2030 (rebar mill earlier)", source: "concall: Pos_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
-  - {item: "Tinplate expansion", status: given, value: "ready in about two years; described as doubling capacity (see flags)", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; deck p.14"}
+  - {item: "Tinplate expansion", status: given, value: "ready in about two years; described as doubling capacity", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; deck p.14"}
   - {item: "Leverage and capex", status: given, value: "leverage in a 2.3x-3x range; sub-1.5x is not a target; capex about Rs 20,000 cr a year; debt below 3x; interest coverage above 5x", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {item: "Netherlands investment decision", status: given, value: "final view within six months; Letter of Intent with Dutch government extended to March 2027", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {item: "Annual contract benefit, Netherlands", status: given, value: "still being negotiated; benefit from 1Q next year", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {item: "Consolidated EBITDA outlook", status: not_in_this_document, value: null, source: "deck (whole); concall gives only qualitative growth from next year's volumes"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a spread peak; also carries a one-off gain)", "consolidated EV/EBITDA as the only view (hides the UK EBITDA loss and the Netherlands drag inside one multiple)"]
+  reason: "Integrated steelmaker earning a spread on ore and coal; India, Netherlands and UK earn very differently, so the group multiple is read beside a part-by-part view."
+  follows: "metal/integrated_steel note section 4 (SOTP adjustment for Tata Steel is proposed in the note, not yet approved; mid-cycle or forward EBITDA basis is the note's choice, code computes TTM only)"
+  sotp_parts:
+    - {part: "India (standalone plus NINL, proforma)", method: "ev_ebitda on mid-cycle or forward EBITDA, plus NINL expansion as a separate capex line", input: "India Q2 FY27 EBITDA and revenue (deck p.2); NINL expansion capex (deck p.13)"}
+    - {part: "Netherlands (TSN)", method: "ev_ebitda on mid-cycle EBITDA", input: "Netherlands Q2 FY27 EBITDA (deck p.2, p.32)"}
+    - {part: "UK (TSUK)", method: "not an EBITDA multiple while EBITDA is negative; read as transition (EAF project and UK Government funding) with net debt, not a multiple", input: "UK Q2 FY27 EBITDA loss (deck p.2, p.33); EAF project (deck p.17)"}
+    - {part: "TM International Logistics stake", method: "market or fair value of stake", input: "not_in_profile (stake percentage not in pack)"}
+  needs_input: ["ev_per_tonne: India capacity is in valuation_inputs (deck), metric not computed by code; Europe capacity not in profile", "mid-cycle or forward EBITDA: code computes TTM only, no forward estimate in profile", "SOTP parts: per-part net debt and per-part EBITDA for H1 or TTM not in profile (only Q2 FY27 EBITDA)", "TMILL stake percentage: not in pack", "net debt: deck figure (30-Sep-26) vs DB FY-end net debt in the code metric, dates differ; use deck number"]
 valuation_inputs:
   - {fact: "Net debt Rs 91,423 cr; gross debt Rs 1,02,368 cr; cash, bank and current investments Rs 10,301 cr; MTM gain on hedges Rs 644 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.2; deck p.22; deck p.26"}
   - {fact: "Net debt rose from Rs 80,144 cr (FY26) to Rs 91,423 cr (H1 FY27), +Rs 11,279 cr (d)", balance_sheet_date: "FY26 and 30-Sep-26", base: consolidated, source: "deck p.22"}
@@ -81,8 +96,4 @@ break_signals:
   - {signal: "Input cost inflation: crude and coking coal about USD 280/t in September 2026; coking coal to add about USD 15/t in Q3", source: "deck p.11; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {signal: "UK inventory overhang and import pressure; quota limits on exports into the EU", source: "concall: Neg_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
 web_facts: []
-flags:
-  - {type: target_mismatch, detail: "FY27 cost savings target: Rs 7,140 cr (deck p.3 and p.19) vs about Rs 7,000 cr (concall Plan file). Not reconciled."}
-  - {type: capacity_wording_mismatch, detail: "Tinplate: concall Pos and Plan files say capacity is doubling; deck p.14 says Phase 1 moves 0.4 to 0.7 MTPA (+0.3 MTPA, +75%); deck p.2 says 300 kt. Not reconciled."}
-  - {type: capacity_mismatch, detail: "UK EAF size: deck p.17 about 3 MTPA vs concall Pos file 3.2 MTPA. Not reconciled."}
-  - {type: total_mismatch, detail: "Consolidated Q2 FY27 cost table (deck p.24): revenue 65,436 less raw material 27,751, employee 6,666, other expenses 22,244 and change in inventories (1,757) gives EBITDA 10,532 (d); reported EBITDA 10,665 (deck p.24, p.2). Gap Rs 133 cr, not explained in the pack."}
+flags: []

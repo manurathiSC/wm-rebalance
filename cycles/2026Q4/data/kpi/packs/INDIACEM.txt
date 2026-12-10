@@ -1,0 +1,734 @@
+# KPI EXTRACTION FORM: INDIACEM
+ticker: INDIACEM
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/INDIACEM.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/INDIACEM/screener/Q2FY27/ppt_Oct_2026.txt (deck) pages 1-24 (24 page markers)
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/OverallSummary_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Neg_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | domestic_volume | Domestic cement volume (labelled MTPA; quarterly figure) | Mt | own | deck p.5 | Q2 FY27 (+16.2% YoY) | India Cements domestic
+K02 | net_realisation | Sales realisation net of logistics cost (domestic) | Rs/t | own | deck p.9 | Q2 FY27 (Q2 FY26: 3,761; QoQ comparator labelled Q1FY26 in deck) | India Cements domestic
+K03 | operating_ebitda_per_t | Operating EBITDA/t | Rs/t | own | deck p.5 | Q2 FY27 (+Rs 177/t YoY) | India Cements
+K04 | ebitda | EBITDA | Rs cr | own | deck p.10, p.17 | Q2 FY27 (Q2 FY26: 110; Q1 FY27: 159) | consolidated
+K05 | pat_before_exceptional | PAT (before exceptional items) | Rs cr | own | deck p.10, p.18 | Q2 FY27 (Q2 FY26: 15; Q1 FY27: 52) | consolidated
+K06 | raw_material_per_t | Raw material cost | Rs/t | own | deck p.14, p.11 | Q2 FY27 (-6% YoY, +0.3% QoQ) | India Cements
+K07 | fuel_per_t | Fuel cost | Rs/t | own | deck p.12, p.11 | Q2 FY27 (+14% YoY) | India Cements
+K08 | power_per_t | Power cost | Rs/t | own | deck p.13, p.11 | Q2 FY27 (Q2 FY26: 615) | India Cements
+K09 | renewable_power_share | Renewable energy share of power mix | % | own | deck p.13, p.21 | Q2 FY27 (Q2 FY26: 7.1) | India Cements
+K10 | clinker_conversion | Clinker conversion | x | own | deck p.21 | Q2 FY27 (Q2 FY26: 1.45) | India Cements
+K11 | net_debt | Net debt | Rs cr | own | deck p.19 | 30-Sep-26 (Mar-26: 1,271) | consolidated | SHARED (infra/cement): Net debt
+K12 | installed_capacity | Cement capacity | Mtpa | own | deck p.7 | FY25 (target 17.55 by FY28) | India Cements plants
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | sales_volume | Volume growth | as printed | PPT | Q2 FY27 | infra/cement: MT sold YoY; vs industry growth | same as profile kpi domestic_volume? (fill from it if it is the same item)
+S02 | capacity_utilisation | Capacity utilisation | as printed | PPT, concall | Q2 FY27 | infra/cement: %
+S03 | ebitda_per_tonne | EBITDA per tonne | as printed | PPT | Q2 FY27 | infra/cement: Rs/t vs the previous year and the company's target | same as profile kpi operating_ebitda_per_t? (fill from it if it is the same item)
+S04 | realisation_cost_per_tonne | Realisation and cost per tonne | as printed | PPT | Q2 FY27 | infra/cement: price per tonne; power and fuel cost per tonne
+S05 | capacity_additions | Capacity additions | as printed | PPT | Q2 FY27 | infra/cement: MTPA added vs plan; acquisitions integrated
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_ebitda_per_tonne_india_cements_exit_marc | EBITDA per tonne, India Cements: exit-March 2028 target | given | concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (EBITDA/t target bullet); concall: Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (March 2028 target) | as stated by the company
+G02 | guidance_kiln_shutdowns_and_upgrades_at_india_cem | Kiln shutdowns and upgrades at India Cements (WHRS coolers, higher preheater): Jan-Mar 2028 quarter strong | given | concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (kiln shutdown bullet) | as stated by the company
+G03 | guidance_capacity_by_fy28 | Capacity by FY28 | given | deck p.7 (deck p.6 says 2.8 Mtpa expansion) | as stated by the company
+G04 | guidance_green_power_re_whrs_share_of_power_fy29 | Green power (RE + WHRS) share of power, FY29 | given | deck p.22 (ESG roadmap) | as stated by the company
+G05 | guidance_cement_prices_and_ebitda_per_tonne_over_ | Cement prices and EBITDA per tonne over next two quarters | given | concall: Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (pricing bullet); concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (EBITDA/t bullet) | as stated by the company
+G06 | guidance_fuel_cost | Fuel cost | given | concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (fuel bullet); deck p.12 | as stated by the company
+G07 | guidance_net_debt_ebitda_below_1x_by_march | Net debt / EBITDA below 1x by March | given | concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (leverage bullet) | as stated by the company
+G08 | guidance_capex_fy27 | Capex FY27 | given | concall: Overall_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt | as stated by the company
+G09 | guidance_india_cements_capex_fy27_own | India Cements capex FY27 (own) | not_in_this_document | deck (whole); concall gives group figures only | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: INDIACEM
+ticker: INDIACEM
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/INDIACEM/screener/Q2FY27/ppt_Oct_2026.txt | deck | Q2FY27 | 2026-10 (screener call month)
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/OverallSummary_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt | concall_summary | Q2FY27 | 2026-10-27
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json | concall_summary | Q2FY27 | 2026-10-27
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Neg_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json | concall_summary | Q2FY27 | 2026-10-27
+- cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json | concall_summary | Q2FY27 | 2026-10-27
+
+===== FILE: cycles/2026Q4/stocks/INDIACEM/screener/Q2FY27/ppt_Oct_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+ 
+X:\RPT 30092026\investor Presentation\SEs ltr dt 17-10-2026-BM-Investor Presentation.docx 
+Email:investor.indiacements@adityabirla.com 
+ 
+ 
+SH/                                  
+ 
+17.10.2026 
+ 
+BSE Limited 
+Corporate Relationship Dept.  
+ 
+First Floor, New Trading Ring 
+Rotunda Building                                   
+Phiroze Jeejeebhoy Towers 
+Dalal Street, Fort 
+MUMBAI   400 001. 
+National Stock Exchange of India Limited 
+Exchange Plaza, 5th Floor 
+Plot No.C/1, G Block 
+Bandra-Kurla Complex 
+Bandra (E) 
+MUMBAI  400 051.  
+Scrip Code : 530005 
+Scrip Code : INDIACEM 
+ 
+ 
+Dear Sirs, 
+ 
+Sub.: Investor Presentation for the quarter ended 30th September 2026 
+ 
+In continuation to our letter dated 17.10.2026, forwarding a copy of the 
+Unaudited Financial Results for the Quarter and Half-year ended 30th September, 
+2026, we attach herewith an Investor’s Presentation on the performance of the 
+Company for the Quarter ended 30th September, 2026, for your records.  The same 
+will also be made available on the Company’s website www.indiacements.co.in. 
+Thanking you, 
+                                                        Yours faithfully, 
+                                    for THE INDIA CEMENTS LIMITED 
+ 
+ 
+ 
+COMPANY SECRETARY 
+ 
+Encl.: As above 
+ 
+✓CC: Luxembourg Stock Exchange   
+P O Box 165 
+L-2811 Luxembourg                     
+Grand Duchy of Luxembourg 
+EUROPE. 
+ 
+EKAMBARAM 
+JAYASHREE
+Digitally signed by 
+EKAMBARAM JAYASHREE 
+Date: 2026.10.17 17:04:48 
++05'30'
+
+--- page 2 ---
+A FORCE FOR GOOD
+The India Cements Limited
+(A Subsidiary of UltraTech Cement Limited)
+ 
+Q2FY27 Results
+
+--- page 3 ---
+2
+Agenda
+Business
+highlights
+Financial
+performance
+ESG
+updates
+
+--- page 4 ---
+Business 
+highlights
+Sankar Nagar Cement Works, Tamil Nadu
+
+--- page 5 ---
+4
+Q2FY27 Key highlights
+Consistent growth in Volume and Profitability
+2.83 MTPA
+Domestic Cement Volume
+16.2% YoY
+Rs. 148 Cr
+EBITDA
+34.3% YoY
+Rs. 510
+Operating EBITDA/t
+Rs. 177/t YoY
+Business highlights
+
+--- page 6 ---
+5
+Key Initiatives Planned | Progress update
+Business highlights
+Conversion of 4/5 stage 
+preheaters to  6 stage 
+preheaters; cooler 
+upgradation; process 
+optimization 
+24 MW of WHRS
+263 MW of RE Power
+Expansion of Cement 
+Capacities by 2.8 Mtpa
+Implementation of safety 
+standards & practices and 
+Employee Engagement 
+Programs.
+Rs. 2,000
+Cr
+Investment approved
+~Rs. 1,728Cr
+Committed till September 2026
+Upgradation Projects started across Plants and expected to be continued in Q3 and Q4 
+
+--- page 7 ---
+6
+Capacity expansion roadmap
+Cement Capacity 
+(MTPA)
+14.45
+17.55
+FY25
+FY28
+Cement Capacity (MTPA)
+Plants
+FY25
+New
+Capacity
+FY28
+Sankar Nagar
+2.05
+2.05
+Sankari
+0.86
+0.86
+Chilamkur
+1.46
+1.46
+Dalavoi
+1.85
+0.40
+2.25
+Yerraguntla
+0.73
+0.73
+Vishnupuram
+2.50
+2.50
+Malkapur
+2.40
+2.40
+Banswara
+1.50
+0.90
+2.40
+Chennai
+1.10
+1.80
+2.90
+Overall
+14.45
+3.10
+17.55
+Business highlights
+
+--- page 8 ---
+7
+Financial 
+performance
+
+--- page 9 ---
+8
+Sales Realisation (net of logistics cost)
+Cement (domestic) 
+(Rs./t)
+Net Realisation = Selling Price net of GST less Discounts and Logistics Cost
+Financial performance
+3,761
+3,847
+3,798
+Q2FY26
+Q1FY26
+Q2FY27
+1.3% decrease QoQ
+
+--- page 10 ---
+9
+Profitability
+Operational Efficiencies and Increase in Capacity Utilization resulting to Higher EBITDA and PAT
+EBITDA (Rs. Cr)
+110
+159
+148
+Q2FY26
+Q1FY27
+Q2FY27
+PAT* (Rs. Cr)
+15
+52
+39
+Q2FY26
+Q1FY27
+Q2FY27
+34% increase YoY
+Financial performance
+*Before exceptional items
+160% increase YoY
+
+--- page 11 ---
+10
+Q2FY27 Key cost indicators
+Raw Material
+Fuel
+Power
+Other Costs
+% of total costs
+26%
+34%
+16%
+24%
+Rs./t
+890
+1143
+527
+824
+QoQ
+9%
+13%
+12%
+YoY
+6%
+14%
+14%
+6%
+Financial performance
+0.3%
+Purchase for Work in progress is allocated to respective line items for appropriate comparison
+
+--- page 12 ---
+11
+Fuel cost
+Fuel cost (Rs./t )
+1,004
+1,044
+1,143
+Q2FY26
+Q1FY27
+Q2FY27
+Fuel rate (Rs./kcal)
+1.74
+1.74
+1.75
+1.96
+2.15
+Q2FY26
+Q1FY27
+Q2FY27
+Fuel mix (%)
+57%
+53%
+48%
+22%
+16%
+39%
+42%
+49%
+75%
+74%
+Q2FY26
+Q1FY27
+Q2FY27
+Pet coke
+US Coal
+Financial performance
+14% increase YoY
+9% Increase QoQ
+
+--- page 13 ---
+12
+Power cost
+Particulars
+Q2FY26
+Q2FY27
+Power mix
+Rate (Rs./kWh)
+Power mix
+Rate (Rs./kWh)
+Captive thermal power
+23.8%
+6.94
+5.6%
+9.75
+State grid and others
+63.2%
+6.33
+63.1%
+6.70
+Renewable energy
+7.1%
+1.54
+24.7%
+4.86
+Waste heat recovery system
+5.9%
+0.09
+6.6%
+0.03
+Power cost (Rs./kWh)
+5.78
+5.98
+Total power consumed 
+(kWh/t of cement)
+87.05
+75.76
+Power cost (Rs./t)
+615
+527
+Financial performance
+
+--- page 14 ---
+13
+Raw material cost
+Raw material cost 
+(Rs./t)
+945
+887
+890
+Q2FY26
+Q1FY27
+Q2FY27
+Raw material cost index
+100
+92
+95
+100
+99
+94
+100
+87
+82
+Q1FY26
+Q1FY27
+Q2FY27
+Fly ash
+Limestone raising
+Gypsum
+6% decrease YoY
+0.3% Increase QoQ
+Financial performance
+
+--- page 15 ---
+14
+Packing costs
+Packing costs 
+(Rs./t)
+176
+257
+241
+Q2FY26
+Q1FY27
+Q2FY27
+−YoY: 
+▪Increase in Raw Material Cost 
+37% increase YoY
+6% decrease QoQ
+Financial performance
+
+--- page 16 ---
+15
+Other costs
+Other costs (Rs./t)
+698
+476
+582
+Q2FY26
+Q1FY27
+Q2FY27
+−YoY: 
+▪Benefit of Brand Transition in Marketing Cost 
+▪Operating leverage benefit
+17% decrease YoY
+22% increase QoQ
+−QoQ: 
+▪Increase in Stores & RPM during shutdown 
+for upgradation 
+projects
+▪Impact of Clinker Purchase during shutdown for upgradation 
+projects
+Financial performance
+
+--- page 17 ---
+16
+Financial performance for the quarter (1/2)
+(Rs. Cr)
+Financial performance
+Particulars
+Q2FY26
+Q2FY27
+Income:
+Revenue from Operations
+1,117
+1,142
+Expenses:
+Raw materials consumed
+214 
+326 
+Changes in inventory
+44 
+(25)
+Employee costs
+58 
+45 
+Power and fuel
+367 
+448 
+Logistics cost
+198 
+40 
+Other expenses
+155 
+164 
+Total expenses
+1,036 
+998 
+Operating EBITDA
+81 
+144 
+Other income
+29 
+4 
+EBITDA
+110 
+148 
+Consolidated financials after elimination of inter company transactions
+
+--- page 18 ---
+17
+Financial performance for the quarter (2/2)
+Particulars
+Q2FY26
+Q2FY27
+EBITDA
+110
+148
+Finance costs
+25 
+24 
+Depreciation and amortisation
+74 
+72 
+Tax expenses
+(4)
+13 
+Share of profit / (loss) from JVs and associates
+0 
+0 
+Exceptional items (profit / (loss))
+* 
+6 
+0 
+PAT (before exceptional items)
+15 
+39 
+PAT
+9 
+39 
+(Rs. Cr)
+Financial performance
+Consolidated financials after elimination of inter company transactions. *Impairment of investment/asset, Provisions for Prio
+r Period Items
+
+--- page 19 ---
+18
+Consolidated Financial position
+Particulars
+March 2026
+September 2026
+Net fixed assets incl. assets held for Sale^
+11,717
+12,175
+Non -current investments
+81
+94
+Net working capital
+191
+128
+Application of funds
+11,989
+12,397
+Shareholder’s fund 
+(incl. minority interest)
+10,124
+10,189
+Net debt
+1,271
+1,591
+Deferred tax liability (Net)
+594
+617
+Sources of funds
+11,989
+12,397
+(Rs. Cr)
+Financial performance
+^ Including Revaluation reserves 
+₹ 5,294 Crores
+Consolidated financials after elimination of inter company transactions
+
+--- page 20 ---
+19
+ESG 
+updates
+
+--- page 21 ---
+20
+ESG metrics
+Clinker conversion
+1.45x
+1.55x
+Q2FY26
+Q2FY27
+Alternative fuel mix
+WHRS power mix
+Renewable power mix
+5.9%
+6.6%
+Q2FY26
+Q2FY27
+7.1%
+24.7%
+Q2FY26
+Q2FY27
+ESG updates
+4.1%
+2.4%
+Q2FY26
+Q2FY27
+*Feeding system under shutdown for 
+modifications
+*
+
+--- page 22 ---
+21
+ESG Roadmap India Cements
+WHRS power mix
+ESG updates
+Renewable Powe Mix 
+3.0%
+4.0%
+7.0%
+20.0%
+20.0%
+FY25
+FY26
+FY27
+FY28
+FY29
+3.0%
+5.0%
+28.0%
+53.0%
+60.0%
+FY25
+FY26
+FY27
+FY28
+FY29
+Plan to scale up Green Power (
+RE+WHRS ) from 6% to 80% by FY29
+9MW
+9MW
+33W
+20MW
+34MW
+283MW
+33W
+33W
+253MW
+283MW
+*
+*
+*Capacity available for part of the year
+
+--- page 23 ---
+22
+Strengthening rural communities
+Lake Pathway and 
+Renovation Work 
+In Dalavoi Tamilnadu
+Donation of sewing 
+machines for 
+economically weaker 
+section 
+Enabled agricultural 
+support for local 
+farmers, promoting 
+sustainable rural 
+livelihoods
+Free Medical Camp 
+conducted  in 
+Mithabhaspalli 
+covering over 300 
+beneficiaries
+ESG updates
+Dalavoi Cement Works
+Sankar Nagar Cement Works
+Sankari Cement Works
+Malkapur Cement Works
+
+--- page 24 ---
+23
+Statements in this ‘presentation’ describing the Company’s objectives, estimates, expectations or predictions may be “forward looking 
+statements” within the meaning of applicable securities laws and regulations . Actual results could differ materially from those 
+expressed or implied . Important factors that could make difference to the Company’s operations include global and Indian demand 
+supply conditions, finished goods prices, feedstock availability and prices, cyclical demand and pricing in the Company’s principal 
+markets, changes in governmental regulations, tax regimes, economic developments within India and the countries within which the 
+Company conducts business and other factors such as litigation and labour negotiations . The Company assumes no responsibility to 
+publicly amend, modify or revise any forward -looking statement, due to any subsequent development, information or events, or 
+otherwise . 
+Disclaimer
+The India Cements Limited 
+(A Subsidiary of UltraTech Cement Limited)
+Registered Office: 
+Dhun Building, 4
+th Floor, Mount Road, Anna Salari. Chennai 600 002.
+CIN: 
+ 
+L26942TN1946PLC000931
+Website: 
+ 
+www.indiacements.co.in
+Email: 
+ 
+investor.indiacements @adityabirla.com
+
+===== FILE: cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/OverallSummary_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt (concall_summary) =====
+Management’s message was that strong volume growth and improving pricing are beginning to translate into better operating performance, even as fuel inflation and ongoing expansion spending kept near-term costs elevated. Cement volumes rose 13.8% year on year, ahead of management’s estimate of roughly 10% industry demand growth, while capacity utilization improved to 71% from 66% last year. Pricing also firmed through the quarter, with trade prices exiting September above the Q1 average and spot realizations running about 5% above the Q2 average, supporting margin improvement. Management emphasized that operating leverage is improving as fixed costs per ton fell 6% despite new capacity additions, and that the South remained the standout region, with fully sold-out capacity and 15% to 20% volume growth. At the same time, higher pet coke costs lifted energy expense and the company noted fuel could stay around INR 2.2 per kcal over the next two quarters. Looking ahead, management expects further pricing improvement, clearer fixed-cost benefits next quarter, net debt below 1x EBITDA by March, and full-year capex of about INR 10,000 crores.
+
+===== FILE: cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Pos_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (concall_summary) =====
+- Pricing Strength and Margin Recovery: The company reported a clear improvement in cement pricing after a softer August, with trade prices rising meaningfully in the second half of September and remaining elevated into October. Exit prices were above the Q1 average, the Q3 run-rate was described as materially better, and management expects further price improvement in the coming months. This firmer pricing backdrop is already supporting earnings, with realizations improving, EBITDA per ton expected to stay higher year over year in the next two quarters, and pricing increasingly becoming the main driver of margin expansion as the market absorbs prior capacity additions.
+- Strong Volume Growth and Market Share Gains: UltraTech continued to outperform industry demand, with volumes growing 13.8% year on year versus estimated industry growth of about 10%, indicating ongoing market share gains and a larger market presence. Growth was broad-based across regions, especially in the North and South, and management noted that sales could have been even higher if more capacity had been available. The company’s trade mix remained stable, showing that housing and retail demand are intact, while continued volume momentum is expected to carry forward as demand improves seasonally and through new capacity additions.
+- Capacity Expansion and Execution of Growth Strategy: The company made substantial progress on its growth program by commissioning 4.6 million tons of cement capacity in September, lifting domestic cement capacity to 204.7 million tons. It remains on track to reach 240 million tons as planned, while a newly commissioned greenfield plant in the South and debottlenecking at other units support the next phase of expansion. Management also highlighted that demand conditions and pricing are improving in key markets, providing a favorable setup for the incremental capacity to translate into future growth.
+- Operating Leverage and Cost Efficiency Gains: UltraTech improved profitability through operating leverage, with fixed costs per ton falling 6% year on year even after adding new capacity, as absolute fixed costs rose only 4% against 13.8% volume growth. The company also reported better operating performance despite inflationary pressure, aided by higher utilization, efficiency gains, and stable to higher realizations. Looking ahead, management expects further benefits from scale, price increases, and fixed-cost absorption, which should continue to support margin improvement.
+- Regional Momentum in the South and Recovery in the East: The South emerged as the strongest regional market, with robust demand, improving prices, strong capacity utilization, and volumes growing 15% to 20% on a large installed base. Southern capacities were described as fully sold out, and management sees continued support from housing, the auto sector, data centers, and metro construction. In the East, prices weakened temporarily due to monsoon disruption but recovered with catch-up increases from early October, while future project activity and improving utilization should support a more constructive medium-term trend.
+- Favorable Demand Outlook Through 2029: Management remains highly constructive on cement demand over the medium term, expecting very strong consumption momentum through March 2029. The outlook is supported by urban housing, private sector capex, data centers, semiconductor investment, metro extensions, highways, and a large project pipeline worth roughly INR 13.4 lakh crores. Industry growth has already been solid in the first half of the year, and management expects demand to strengthen further from November onward as seasonal disruptions fade.
+- Distribution Expansion and UBS Network Scaling: UltraTech continues to strengthen its route-to-market capabilities through the UBS network, which now routes more than a quarter of trade sales and has expanded to about 6,500 stores. Management is targeting 10,000 stores over the next three years, indicating continued investment in reach and sales penetration. This widening distribution base should deepen customer access, support trade sales growth, and strengthen the company’s competitive position over time.
+- New Wires and Cables Business Gaining Traction: The Ultravolt wires and cables business is showing early but encouraging momentum, with production and sales already underway and customer response described as phenomenal. The company has built a broad channel base, established supply-chain and warehouse infrastructure, and expanded distribution reach significantly across the country. Management is now planning to scale the business faster than originally intended, while differentiating the offering through unique products and market-parity pricing rather than discounting.
+- Sustainability and Lower-Cost Power Progress: UltraTech made further progress on sustainability and energy efficiency by adding 116 MW of renewable power and 10 MW of waste heat recovery during the quarter. The share of power needs met from non-fossil sources rose to 47%, and thermal substitution advanced to about 7.2% through AFR systems at two plants. These initiatives not only strengthen the company’s environmental profile but also support long-term cost competitiveness and operational resilience.
+- Long-Term Margin and Expansion Ambition: Management reiterated confidence in long-term value creation, including the March 2028 EBITDA per ton target for India Cements and the broader plan to grow beyond 240 million tons of cement capacity through organic expansion. Cost programs, AI-driven efficiency work, and planned upgrades at India Cements are expected to support future margin improvement, while management believes the current pricing and demand environment is conducive to earnings growth. The overall strategy remains disciplined and growth-oriented, with a clear emphasis on execution and medium-term scale benefits.
+
+===== FILE: cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Neg_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (concall_summary) =====
+- Fuel and Energy Cost Inflation from West Asia and Coal/Diesel Tightness: The quarter was hurt by a sharp rise in fuel and logistics costs tied to the West Asia conflict, which pushed pet coke prices to about $180 per ton and lifted fuel costs from roughly INR 45 to INR 51.5 per bag, with some estimates implying a further INR 10 to INR 20 per bag increase if current spot levels persist. Coal availability is also tight because domestic supply is being prioritized for power plants, while industrial diesel prices are at all-time highs and continue to raise mining, transport, and raw material costs. Management expects these pressures to continue into the second half, with only partial near-term cushioning from inventory and a reduced pet coke mix, and also flagged indirect risks from sustained inflation, tighter monetary conditions, and reduced fiscal flexibility if elevated fuel prices continue.
+- Monsoon-Driven Regional Demand and Utilization Disruption: Weather-related disruption was a clear negative in the quarter, especially in the East where prolonged and torrential monsoons, flooding, and local heavy spells reduced construction activity, pushed down both volumes and prices, and kept capacity utilization around 60%. The broader operating backdrop was also affected by a weak monsoon that disrupted normal seasonal patterns and weighed on activity in some regions, even if other parts of the country were less affected. Management indicated that weak monsoons can also hurt rural incomes and housing demand with a lag, creating a potential follow-on risk beyond the immediate quarter.
+- Persistently Elevated Cost Pressure Despite Pricing Improvement: Although prices improved later in the quarter, the company still faced material cost pressure from higher fuel and raw material inputs, with fuel up about 13% quarter-on-quarter and raw material costs up about 3%. Management explicitly noted that the second half will not be free of cost inflation, and that current spot levels remain elevated even if pipeline inventory delays the full impact. The expected margin support from firmer realizations is therefore offset by ongoing input-cost inflation, meaning profitability remains exposed to further cost drift even as the company tries to manage through price discipline and cost control.
+- Weather and Infrastructure-Related Weakness in the East and South: Regional operating performance was uneven, with the East suffering from weather disruptions that cut utilization and pressured pricing, while the South experienced temporary weakness tied to local issues such as an aggregates crisis and movement restrictions. Even in the South, management described recent disruptions as temporary, which still implies a period of lost momentum and operational friction. These regional issues matter because they reduce capacity efficiency and can delay the benefit from broader demand improvement and new capacity additions.
+- Operational Frictions in New Capacity and Distribution Ramp-Up: Despite an expanding distribution network and added capacity, production is still not ramping fast enough in some areas, leading to periodic stock-outs. This indicates execution challenges in converting the enlarged footprint into fully available supply, even as the company builds inventory and broadens reach across a large number of pin codes. The issue is not a demand problem but an operational one, and it can limit near-term sales capture and service levels until the ramp-up normalizes.
+- Unresolved One-Time and Structural Cost Burdens: The company has already booked the Tamil Nadu levy related to India Cements and does not expect any reversal or relief, making this a confirmed cost burden rather than a temporary item. In addition, management acknowledged that even with reduced pet coke dependence, the business still remains exposed to elevated fuel-related costs and tightening supply conditions in key inputs. This leaves the cost base burdened by both one-off charges and persistent structural inflation.
+
+===== FILE: cycles/2026Q4/stocks/INDIACEM/concall/Q2FY27/Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (concall_summary) =====
+planned_actions:
+  - ["Management expects cement prices to improve further over the next couple of months, with the Q3 run rate described as materially better and October prices already substantially higher and remaining elevated.", "Management expects the full benefit of October price increases to show in Q3 earnings rather than immediately, as festive weeks may slow price absorption.", "The company expects additional sales could have been generated if more capacity were available, and it is positioning for an upcoming next phase of growth.", "Management expects new awards and the expanding project pipeline to support higher cement demand and utilization in coming quarters and years, including about 100 announcements worth roughly INR 13.4 lakh crores by early September across power, industrial parks, data centers, metro, and highway projects.", "Management expects demand in Bihar and West Bengal to improve as projects in the pipeline move forward and unlock the Eastern corridor.", "Industry demand is expected to strengthen further after mid-November as seasonal disruptions fade, with stronger growth supported by UltraTech’s recent capacity additions and broader market reach.", "Management expects rural demand to soften in some pockets due to drought conditions, but urban housing, infrastructure, and private sector capex are expected to continue growing strongly, supported by the expansion of non-agri rural activity and a buffer from the last four years of good monsoons.", "The company expects urban housing, infrastructure, and private sector capex to remain strong, while rural demand may soften in some areas but be supported by broader structural resilience.", "Management remains on track to reach 240 million tons of cement capacity as planned, and expects continued strong growth beyond that milestone.", "The Ultravolt wires and cables business is expected to scale faster than originally planned given phenomenal customer response, with production and sales already underway for house wire, panel wire, and multicore cable and the remaining power and control cable lines slated for commissioning in the second half.", "Management is shifting Ultravolt from network expansion to stabilization, focusing on fill rates, warehouse-to-dealer replenishment, credit discipline, and secondary sales tracking to build recurring turnover.", "Cement remains the core business, and management expects demand to stay resilient and growth to continue strongly beyond the current 240 million-ton capacity plan.", "Management expects cement demand to remain resilient through the strongest seasonal period ahead, supported by a better price run rate, higher capacity, and operating leverage from scale, even though cost pressures will persist in the second half.", "Management expects only a marginal impact from current fuel prices in the fourth quarter because pipeline inventory should absorb part of the increase, with the mix of imported fuel, domestic coal, and other inputs limiting near-term pass-through.", "Management expects recent price increases to lift EBITDA per ton on a year-on-year basis across the next two quarters, with spot realizations already about 5% above the Q2 average.", "Management expects leverage to fall below 1x net debt/EBITDA by March, after net debt rose mainly because of capex and dividend payment timing.", "Fuel cost is expected to stay near INR 2.2 per kcal in 3Q and 4Q, after moving up from INR 2.1 to INR 2.2 per kcal.", "Fixed-cost absorption is expected to improve next quarter as operating leverage begins to flow through.", "Management said there is no board-approved capex beyond INR 1,800 crores for the wires and cables business at present, with about INR 1,100 crores already spent or committed and the division still in build mode.", "The earlier INR 10,000 crore revenue target for the wires and cables business was described as highly sensitive to copper prices and could translate into roughly INR 16,000 crore to INR 18,000 crore depending on copper assumptions.", "Management expects mature performance in the cable and wire business only by fiscal 2028, implying limited visibility on utilization in the second half of this year and next year.", "Management confirmed north India as a focus area for incremental capacity expansion and said detailed plans will be shared before the end of the financial year.", "Management expects the INR 2.2/kcal energy cost assumption to hold through the second half if gas prices remain unchanged at $180.", "The board will continue to review dividend policy year by year rather than committing to a structural payout increase.", "Management expects very strong cement consumption momentum through March 2029, driven by data centers, private sector capex, semiconductor investment, urban housing, metro extensions, and other large infrastructure and real estate opportunities.", "The company expects roughly 40% of rural markets to be less dependent on agriculture and believes potential new MGNREGA programs could improve rural cash flows.", "First-half industry cement volume growth is estimated at around 8%, with Q1 at 6.5% and Q2 at about 9%, and management expects demand to improve further from November onward.", "The UBS retail network has expanded to about 6,500 stores, and management targets 10,000 stores within the next three years, or around FY28-29, to deepen market coverage and support sales growth.", "Improvement in price realization and profitability across the South and East is expected to be gradual rather than event-driven, with a larger uplift after India Cements plant refurbishment and retrofit work is completed.", "For Ultravolt, management has committed about INR 1,100 crores and expects total capital consumption to exceed INR 1,800 crores before considering further expansion.", "Management expects strong volume growth in India’s cement market over the next 2.5 to 3 years through March 2029, with cement reaffirmed as the core business and the next phase of growth expected to be organic beyond 240 million tons of capacity.", "The company plans to share detailed expansion plans before the end of the financial year, and April-June 2027 was identified as the first quarter worth discussing the new cable and wire business in a more meaningful way.", "Despite steep headline inflation in petcoke, Indonesian coal, and PP prices, management does not expect a material worsening of the cost curve in the second half of the fiscal year.", "Planned major kiln shutdowns and upgrades at India Cements, including WHRS coolers and a higher preheater, are expected to drive a significant cost improvement and make the January-March 2028 quarter especially strong.", "Management reaffirmed the INR 1,400 EBITDA per ton exit-March 2028 target for India Cements and said cost pressures should be covered by price increases under business-as-usual conditions.", "The company sees cement demand as strongly supported and expects very strong consumption momentum through March 2029, while remaining constructive on rural demand and hopeful that new MGNREGA programs could support cash flows.", "Management said India’s cement market is in a very sweet spot and expects very good volume growth over the next 2.5 to 3 years through March 2029, supported by a disciplined organic expansion plan."]

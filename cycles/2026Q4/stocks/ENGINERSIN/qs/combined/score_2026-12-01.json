@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "ENGINERSIN",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / EPC and engineering consultancy (oil & gas, infra)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record order book disclosed at INR 20,421 crores as of 30 Sep 2026, up sharply from INR 14,424 crores at end-June, providing multi-year revenue visibility",
+      "Order inflow at INR 7,428 crores in H1 FY27 and later strengthened to about INR 8,100 crores, with management guiding to exceed INR 8,000 crores for the year",
+      "FY27 revenue guidance of INR 4,200–4,300 crores reiterated with management stating the existing backlog supports this outlook",
+      "Execution underway on the INR 4,200 crore Dangote project (teams deployed, client ordering active), with fuller contribution expected in H2 and next year",
+      "Mix shift toward higher-margin consultancy (68% of H1 revenue; consultancy margin ~30% in the quarter; H1 EBITDA margin 23% vs 14% YoY) supports sustained profitability as the order book converts"
+    ],
+    "rss": [
+      "Middle East/Saudi market instability has delayed major order wins, with management not expecting near-term large conversions from the region",
+      "Execution/approval delays on key opportunities (e.g., IOCL Paradip Phase 2 pending land clearance; AP refinery still in license/study phase) may defer revenue recognition",
+      "Turnkey margins currently subdued at about 4%–5% on new projects (below the usual 6%–7%) until execution ramps up",
+      "Uncertain timing and magnitude of CPSE pay revision presents an open-ended labor cost risk per management",
+      "H1 FY27 turnover declined to INR 1,603 crores from INR 1,758 crores YoY, indicating softer volume even as margins improved; management cites India steady and some Africa recovery but no concrete mitigation timeline for MEA"
+    ],
+    "bos": [
+      "Broker maintains Buy and raises TP to INR 328 (from INR 297) vs CMP INR 252, signalling upside conviction tied to identified drivers",
+      "Specific named catalyst: execution ramp-up/progress on the large overseas Dangote refinery order, with LSTK ramp-up expected in the coming half (near-term trigger)",
+      "Order book INR 204.2bn (~5.7x TTM revenue) and Q2FY27 order inflow INR 69.1bn (YTD inflows ~INR 81bn) provide multi‑year revenue visibility and backlog conversion runway",
+      "Consultancy-led margin thesis is evidenced by Q2FY27 consultancy revenue up 42.6% YoY to INR 6,162mn and a 75%/25% consultancy/turnkey revenue mix, with management expecting ~60% consultancy contribution for FY27",
+      "Diversification catalysts: infrastructure contributing ~20–25% of inflows, plus new data-centre and non-hydrocarbon assignments broadening the addressable market",
+      "Guidance-backed triggers: FY27 revenue guidance of INR 42–43bn and maintained EBITDA margin band, with upside contingent on sustained order conversion in H2FY27"
+    ],
+    "brs": [
+      "Most material risk flagged is execution risk on large LSTK/turnkey projects (including a major overseas contract), where delayed ramp‑up could keep contribution and margins below guidance",
+      "Geopolitical uncertainty in the Middle East could subdue inflows and delay project conversions; legal/country‑specific developments on overseas projects may impact timelines",
+      "Margin profile relies on a high consultancy mix; a shift toward lower‑margin turnkey would compress margins and undermine the SoTP valuation anchored to consultancy performance",
+      "Concentration risk from a few large orders driving near‑term outcomes raises sensitivity to any single‑project slippage",
+      "Order conversion is contingent on external market stabilisation and client execution timelines, adding uncertainty to backlog monetisation",
+      "No governance or enforcement actions are flagged; broker retains a Buy rating, indicating risks are viewed as real but manageable rather than thesis‑breaking"
+    ],
+    "nps": [
+      "Landmark international order win: EIL awarded a $450M+ PMC/EPCM contract for Dangote’s 700,000 BPD greenfield refinery and petrochemical plant in Lamu, Kenya (2026-09-22/24/30), extending its marquee partnership after Lagos and positioning EIL as a key player in a multi-year, mega project",
+      "Order book at an all-time high of ₹20,421 crore as of 2026-09-30, with H1 FY27 fresh orders of ₹7,428 crore and full-year inflow guidance of ₹8,000 crore achieved within H1; management raised guidance per coverage",
+      "Favorable mix: Consultancy accounts for ~75% of the order book (₹15,312 crore), including ₹11,418 crore of overseas consultancy, supporting structurally higher margins",
+      "Strong Q2 FY27 operating print reported in press: net profit up ~135.6% YoY to ₹197–200 crore; EBITDA up 44% YoY with margin expansion to ~21% (27% including other income), reinforcing execution momentum behind the record order book",
+      "Strategic diversification: entry into the maritime domain via consultancy mandate to develop Indian Standards for Offshore Safety Training and Certification (2026-11-05), opening a new adjacently addressable area"
+    ],
+    "nns": [
+      "No articles in the window met the negative-margin filter (margin ≤ −0.2); coverage was overwhelmingly positive or neutral",
+      "No enforcement, fraud/accounting irregularity, default, or bankruptcy reported in any theme_name/theme_details; thus no auto-cap triggers",
+      "While one article notes a 10.5% YoY revenue decline in Q2, the same coverage emphasizes materially higher profitability and margins, and it does not constitute a company-specific negative event in press",
+      "Market reaction corroborates clean news flow: shares surged ~14.5–15% on results day with 3.5x volumes, and multiple broker mentions cite a ‘strong buy’ stance and positive outlook"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 27,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENGINERSIN/concall/Q2FY27/score_6aecc67bbf0d3c9c424512f0.json",
+      "anchor_date": "2026-11-04T17:10:54.000Z",
+      "age_days": 27,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aecc67bbf0d3c9c424512f0",
+        "run_name": "ENGINERSIN_Q2FY27_6aecc67bbf0d3c9c424512f0"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENGINERSIN/broker/Q2FY27/score_a30b3d51227fb7fd76ae8473_n1.json",
+      "anchor_date": "2026-10-31",
+      "age_days": 31,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "a30b3d51227fb7fd76ae8473"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENGINERSIN/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

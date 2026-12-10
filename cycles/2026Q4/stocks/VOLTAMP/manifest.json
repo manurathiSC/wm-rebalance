@@ -1,0 +1,88 @@
+{
+ "ticker": "VOLTAMP",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-10",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 4,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 1,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/VOLTAMP/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/VOLTAMP/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/VOLTAMP/combined/score_2026-09-07.json",
+   "bytes": 5308,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/VOLTAMP/combined/score_2026-12-01.json",
+   "bytes": 4734,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/VOLTAMP/broker/Q2FY27/score_d37ec367f6834e1462471c30_n2.json",
+   "bytes": 2110,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q2FY27/Main_VOLTAMP_Q2FY27_d37ec367f6834e1462471c30.json",
+   "bytes": 32077,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q2FY27/Main_VOLTAMP_Q2FY27_d8468436ae62c3aa676638a2.json",
+   "bytes": 49869,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q2FY27/Metadata_VOLTAMP_Q2FY27_d37ec367f6834e1462471c30.json",
+   "bytes": 367,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q2FY27/Metadata_VOLTAMP_Q2FY27_d8468436ae62c3aa676638a2.json",
+   "bytes": 396,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q1FY27/Main_VOLTAMP_Q1FY27_41f4fae4a4babb5874352cfd.json",
+   "bytes": 59565,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q1FY27/Main_VOLTAMP_Q1FY27_dce063df63326609ba293c79.json",
+   "bytes": 50106,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q1FY27/Metadata_VOLTAMP_Q1FY27_41f4fae4a4babb5874352cfd.json",
+   "bytes": 393,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/VOLTAMP/Q1FY27/Metadata_VOLTAMP_Q1FY27_dce063df63326609ba293c79.json",
+   "bytes": 403,
+   "status": "downloaded"
+  }
+ ]
+}

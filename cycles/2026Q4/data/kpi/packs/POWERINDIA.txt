@@ -1,0 +1,998 @@
+# KPI EXTRACTION FORM: POWERINDIA
+ticker: POWERINDIA
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract/POWERINDIA.csv
+output_columns: ticker,kpi_id,period,value,unit,basis,guidance_value,guidance_period,source_file,page,source_date,method,status,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/POWERINDIA/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-17 (17 page markers)
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/OverallSummary_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Neg_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json (concall_summary) NO page markers: leave page empty
+
+## KPI lines: write one output row per line. kpi_id, unit and period are given; fill the rest.
+line | kpi_id | name_in_document | unit | kind | where (try first) | expected_period | profile_basis [| SHARED]
+K01 | orders_q | Orders (with HVDC), Rs cr | Rs cr | own | deck p.7; deck p.13 | Q2 FY27 | basis not stated
+K02 | orders_h1 | Orders (with HVDC), H1, Rs cr | Rs cr | own | deck p.7; deck p.13 | H1 FY27 | basis not stated
+K03 | obl | OBL (order backlog), Rs cr | Rs cr | own | deck p.7 | 30-Sep-26 | basis not stated
+K04 | revenue_q | Revenue from operations, Rs cr | Rs cr | own | deck p.7; deck p.13; deck p.14 | Q2 FY27 | basis not stated
+K05 | op_ebitda_q | Op EBITDA, Rs cr | Rs cr | own | deck p.7; deck p.13 | Q2 FY27 | basis not stated
+K06 | op_ebitda_margin | Op EBITDA margin (%) | % | own | deck p.7; deck p.13 | Q2 FY27 | basis not stated
+K07 | pat_q | PAT, Rs cr | Rs cr | own | deck p.13; deck p.14 | Q2 FY27 | basis not stated; PAT margin 10.6% (d) 318.5 / 2,996.5
+K08 | material_cost_pct | Material costs, % of revenue | % | own | deck p.14 | Q2 FY27 | basis not stated
+K09 | notional_forex_loss | Notional forex loss (unrealised), Rs cr | Rs cr | own | deck p.13 footnote | 30-Sep-26 quarter | basis not stated
+K10 | exchange_commodity_loss | Exchange and commodity loss, Rs cr | Rs cr | own | deck p.14 | Q2 FY27 | basis not stated
+K11 | trifr_ytd | TRIFR, YTD (target 0.09) | rate | own | deck p.4 | FY27 YTD | company safety
+
+## SHARED lines (sector KPIs that every peer in the sub-sector reports; kpi_id as given so peers line up). Fill from the profile kpi named in the hint if it is the same item; otherwise from the files; not_disclosed if the company does not report it. KPI lines marked SHARED above are shared too.
+line | kpi_id | name | unit | where (try first) | expected_period | sub-sector definition / hint
+S01 | order_inflow | Order inflow | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: YoY growth; large orders; export share
+S02 | order_book | Order book and book-to-bill | as printed | PPT | Q2 FY27 | infra/heavy_electrical: order book / TTM revenue; growth
+S03 | revenue_growth | Revenue execution | as printed | quarterly_pnl, PPT | Q2 FY27 | infra/heavy_electrical: revenue growth vs the order book and guidance
+S04 | ebitda_margin | EBITDA margin | as printed | quarterly_pnl | Q2 FY27 | infra/heavy_electrical: vs guided band and the previous year; mix and commodity effects
+S05 | capacity_expansion | Capacity expansion | as printed | PPT, concall | Q2 FY27 | infra/heavy_electrical: new capacity on schedule (transformers, HVDC, etc.)
+S06 | working_capital_days | Working capital | as printed | annual/half-year balance sheet | Q2 FY27 | infra/heavy_electrical: net working capital days; advances
+S07 | dc_orders | DC orders | as printed | concall, PPT | Q2 FY27 | ai_dc/electrical_infra: DC share of order inflow or named DC orders
+S08 | order_inflow_book | Order inflow and book | as printed | PPT | Q2 FY27 | ai_dc/electrical_infra: total; YoY
+S09 | capacity_additions | Capacity | as printed | PPT | Q2 FY27 | ai_dc/electrical_infra: transformer / switchgear capacity additions on schedule
+
+## GUIDANCE lines: write one output row per line (value empty; guidance_value = the company's words/number as printed; guidance_period = the period it covers).
+line | kpi_id | item | profile_status | where (profile's source) | expected_period
+G01 | guidance_revenue_growth_fy27_perimeter_not_stated | Revenue growth FY27 (perimeter: not stated) | not_in_this_document | deck; concall summaries give qualitative direction only (volume leverage from revenue growth, concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json) | as stated by the company
+G02 | guidance_hvdc_projects_perimeter_company | HVDC projects (perimeter: company) | given | concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | as stated by the company
+G03 | guidance_capex_completion_perimeter_company_india | Capex completion (perimeter: company, India plants) | given | deck p.9; concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | as stated by the company
+G04 | guidance_2030_sustainability_targets_perimeter_co | 2030 sustainability targets (perimeter: company) | given | concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | as stated by the company
+G05 | guidance_trifr_perimeter_company_safety | TRIFR (perimeter: company, safety) | given | deck p.4 | as stated by the company
+G06 | guidance_order_intake_target_perimeter_company | Order intake target (perimeter: company) | not_in_this_document | deck (whole); concall summaries give no numeric order target | as stated by the company
+G07 | guidance_visibility_horizon_perimeter_company_gri | Visibility horizon (perimeter: company, grid investment) | given | concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | as stated by the company
+
+## END OF FORM. The source text starts below.
+# INPUT PACK: POWERINDIA
+ticker: POWERINDIA
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/POWERINDIA/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/OverallSummary_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.txt | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Neg_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | concall_summary | Q2FY27 | 2026-11-18
+- cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json | concall_summary | Q2FY27 | 2026-11-18
+
+===== FILE: cycles/2026Q4/stocks/POWERINDIA/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+ 
+ 
+ 
+ 
+Hitachi Energy India Limited 
+Registered and Corporate Office:
+8th Floor, Brigade Opus, 70/401, 
+Kodigehalli Main Road, Bengaluru - 560 092 
+Email ID: investors@hitachienergy.com  
+Phone: 080 68473700 
+ 
+ 
+CIN: L31904KA2019PLC121597
+hitachienergy.com/in 
+ 
+November 12, 2026 
+ 
+The Secretary,
+Listing Department, 
+BSE Limited, 
+ 
+ 
+1st Floor, Phiroze Jeejeebhoy Towers, 
+Dalal Street,  
+Mumbai - 400 001 
+Scrip Code: 543187 
+The Manager,
+Listing Department, 
+National Stock Exchange of India Limited, 
+‘Exchange Plaza’, 5th Floor, Plot No. C/1, G Block,  
+Bandra Kurla Complex, Bandra (East), 
+Mumbai - 400 051 
+Scrip Symbol: POWERINDIA 
+ 
+Subject: Analysts/Investors’ Presentation 
+ 
+Dear Sir / Madam, 
+ 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, 
+we are enclosing herewith a copy of Presentation to be made during the conference call with 
+Analysts/Investors as scheduled today i.e., November 12, 2026, for the information of the Stock Exchanges. 
+ 
+The above information is also hosted on the website of the Company at:   
+https://www.hitachienergy.com/in/en/investor-relations/analyst-section. 
+ 
+Kindly take the same on your records. 
+ 
+Thank you, 
+ 
+Yours faithfully, 
+ 
+For Hitachi Energy India Limited  
+ 
+ 
+ 
+ 
+Poovanna Ammatanda 
+General Counsel and Company Secretary 
+ 
+Encl.: as above 
+HITACHI 
+AMMATANDA 
+CHINNAPPA 
+POOVANNA
+Digitally signed by 
+AMMATANDA CHINNAPPA 
+POOVANNA 
+Date: 2026.11.12 16:16:54 
++05'30'
+
+--- page 2 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Q2 FY26-27 | Analyst 
+Conference Call
+Hitachi Energy India Ltd
+N Venu, Managing Director and CEO
+Symbol: POWERINDIA  |  Scrip code: 543187
+12th November 2026
+© 2026 Hitachi Energy. All rights reserved.
+Public
+
+--- page 3 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Cautionary statement
+2
+This presentation has been prepared by Hitachi Energy India Limited (“Company”) solely for information purposes. While reasonable care has 
+been taken in preparing this presentation, no representation or warranty, express or implied, is made regarding the accuracy, completeness or 
+correctness of the information contained herein, except as required under applicable law. The information contained in this presentation should 
+not be construed as investment, legal, tax or other professional advice, and no reliance should be placed on it as the basis for any investment 
+decision.
+This presentation may contain forward-looking statements based on current expectations, estimates, assumptions and projections, including 
+those relating to the business outlook, plans, strategy and future performance of the Company. Forward-looking statements may be identified 
+by terms such as “anticipate”, “expect”, “believe”, “estimate”, “target”, “forecast”, “intend”, “plan”, “may”, “will”, “could” or similar expressions. 
+These statements are not guarantees of future performance and are subject to risks, uncertainties and assumptions, including economic 
+conditions, regulatory changes, market developments, currency fluctuations, compliance-related costs and other factors disclosed in the 
+Company’s filings/disclosures with BSE Limited, National Stock Exchange of India Limited and/or SEBI, as applicable. Actual results may differ 
+materially from those expressed or implied.
+Certain market, industry and economic information, if any, may be based on publicly available sources and/or third-party reports which have not 
+been independently verified by the Company. The information in this presentation is provided as of the date of this presentation and the 
+Company assumes no obligation to update or revise any information or forward-looking statement, except as required under applicable law.
+This presentation does not constitute an offer, invitation, solicitation or recommendation to purchase, subscribe for or sell any securities of the 
+Company, nor shall it form the basis of any contract or commitment. This presentation is not a prospectus, offer document, placement document 
+or other issue document under applicable securities laws. Investment in securities involves risks, including possible loss of principal. Viewers 
+should consult their own independent professional advisers before making any investment decision
+© 2026 Hitachi Energy. All rights reserved.
+Public
+
+--- page 4 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+License to operate
+Safety, Integrity and Quality
+1100+
+Lifesaving rules inspections performed
+98.75%
+High risk hazards closed on time
+2000+
+Safety Observation Tours (SOTs) 
+performed
+0.10
+Total recordable injury frequency rate
+(TRIFR) – YTD
+Target: 0.09
+Zero
+Non-Conformance Reports (NCRs)
+open and overdue
+3
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Safety
+Integrity
+Quality
+
+--- page 5 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+© 2026 Hitachi Energy. All rights reserved.
+ESG progress against 2030 targets
+CRISIL ESG 69 in Sep’26
+vs 61 in 2025
+Improved ESG rating
+Planet
+Segments
+Progress / 2030 target
+CO₂ 
+emissions
+74% reduction (86% excl. SF₆)
+Target: 50% reduction
+Renewable 
+Electricity
+100% clean energy operations
+Freshwater
+10% reduction 
+Target: 25% reduction
+Waste 
+disposal¹
+99.59% waste produced has been 
+processed for recycling
+People
+Segments
+Progress / 2030 target
+Safety
+Zero-harm commitment
+Diversity
+10% gender diversity 
+achieved
+Target: 16–18% 
+Principle
+Segments
+Commitment / target
+Corruption
+Zero-incident commitment
+© 2026 Hitachi Energy. All rights reserved.
+46
+Key Awards in Q2
+Peenya: “Excellence in Waste 
+Management”
+FKCCI Awards 2026
+Reduction targets vs 2019. ¹ Waste sent to landfill or incineration.
+© 2026 Hitachi Energy. All rights reserved.
+Public
+
+--- page 6 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+India’s energy transition drives grid investment
+© 2026 Hitachi Energy. All rights reserved.
+Public
+From long term planning to project approval increases conviction for multi year structural opportunity 
+Growth drivers
+Grid investment catalysts
+Renewables 1 
+In H1FY27, RE capacity in India reached 299.25 GW (33% of non fossil target of 900 GW 
+by 2036)
+Transmission 2
+PM Dhara GEC Phase III approves investment Rs 1.86 lakh cr (out of 7.93 lakh cr) to 
+connect 135 GW renewables by the end of the quarter which includes 50 Gwh of BESS 
+Emerging 
+technologies
+India approves 1150 kV system with an estimated investment of Rs 68,816 crs
+Data centers 4
+Electricity demand from data center could reach 17 GW by 2031-32
+Nuclear 5
+Dept of Atomic Energy released draft SHANTI (Sustainable harnessing & advancing of 
+nuclear energy for transforming India) rules for advancing framework for pvt sector 
+participation in nuclear power​
+SemiCon Industry 6 
+Rs  1 lakh Crs investment commitments under Semicon 2.0
+1.. Renewable    2.  Transmission  3 Emerging technologies  4. Data center  5.. Nuclear 6. SemiCon
+1.. Renewable    2. Transmission  3 Emerging technologies 4. Data center 5.. Nuclear 6. SemiCon
+
+--- page 7 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+6
+Solid performance driving growth and building margins
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Particulars
+Q2FY27
+Growth 
+YoY(%)
+Growth 
+QoQ (%)
+H1FY27
+Growth 
+YoY(%)
+Orders(with 
+HVDC)
+4,120.8
+85.9%
+-19.1%
+9.217.3
+-32.0%
+Orders(witho
+ut HVDC)
+85.9%
+21.8%
+53.1%
+Revenue
+2,996.5
+63.5%
+20.2%
+5,490.2
+65.8%
+PBT
+430.4
+22.0%
+10.5%
+819.9
+54.8%
+PAT
+318.5
+20.5%
+8.3%
+612.6
+54.7%
+Op. EBITDA
+494.4
+69.5%
+23.6%
+894.3
+93.7%
+Op. EBITDA 
+(%)
+16.5%
+16.3%
+OBL ( As on)
+33,335.4
+13.3%
+3.5%
+33.335.4
+13.3%
+Rs Crs
+Orders in Q2FY27
+✓
+TBCB: secured four marquee transformers and substation 
+orders from two leading EPC players, including a STATCOM 
+project
+✓
+Grid automation: secured multiple orders, including digital 
+substation control for an HVDC project and a generation plant
+✓
+Data Centers: secured multiple projects from leading global 
+hyperscalers
+✓
+Service: won multiple orders, including a digitally enabled SLA 
+for a major semiconductor customer, providing 24x7 technical 
+support and enhanced operational reliability
+✓
+High voltage: A key win in this segment was from Khavda 
+South–Olpad HVDC project, comprising a cooling system and 
+22 × 420 kV GIS bays, further strengthening our presence in 
+large-scale transmission infrastructure projects.
+
+--- page 8 ---
+© 2026 Hitachi Energy. All rights reserved.
+33/220 KV AIS Main 
+receiving Substation at 
+Pallet Plant – 2.0 Sandur, 
+Karnataka
+Grid automation for leading 
+utility – substation SAS and 
+CRP
+• Largest pooling substation in 
+Southern Region (SR)
+• Designed to evacuate 10.5 GW 
+of power, with 4.5 GW already 
+connected to the grid
+• Project commissioned & handed 
+over
+• Dedicated to the nation by 
+H‘ble PM in August 2026
+• Scope includes design, 
+engineering, manufacturing, 
+supply, erection, testing, and 
+commissioning of a 220 kV 
+AIS substation.
+• Key components include two 
+220kV – 4 bays ,63MVA 
+power transformer and CRP & 
+Associated ACDC System 
+commissioned
+220 KV Switchyard 
+Kalinganagar,Jajpur ,Odisha
+Scope includes design, engineering, 
+manufacturing, supply, erection, 
+testing, and commissioning of a 220 
+kV switchyard extension
+Key components include 4 Nos 220 
+KV Bays and its auxiliary, 60/75 MVA 
+Power transformer, 33 KV 
+Switchboard Panel at MRSS and 
+Furnance-1  ,220 kV CRP panels and 
+auxiliaries 
+Fatehgarh III
+STATCOM
+7
+Powering growth through successful project execution
+• First Grid Forming STATCOM in 
+India. The scope includes design, 
+engineering, supply, installation, 
+testing, and commissioning of 
+400Kv, 2x 550MVAR STATCOM.​
+• Main component involves 
+2X300MVAR VSC, 4X125MVAR 
+MSC, 2X125MVAR MSR​
+Public
+© 2026 Hitachi Energy. All rights reserved.
+
+--- page 9 ---
+© 2026 Hitachi Energy. All rights reserved.
+Internal
+8
+Building capacity ahead of demand
+KARJAN
+Greenfield large power transformer
+SAVLI
+High Voltage factory expansion and GIS 
+feeder factory 
+MYSURU
+Insulation factory expansion
+HALOL
+Dry bushing factory 
+MANEJA
+Power transformer factory expansion 
+PEENYA
+Grid automation, expansion, refurbishment 
+and localization 
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Majority of capex will complete by 2028
+MYSURU
+Ultra low carbon pressboard expansion
+CHENNAI
+HVDC and power electronics expansion
+DODDABALLAPURA
+Capacitor factory expansion
+
+--- page 10 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+9
+Powering India’s energy future through collaboration and leadership
+© 2026 Hitachi Energy. All rights reserved.
+Public
+India–Japan Annual 
+Summit
+In the presence of Hon’ble 
+Prime Minister Shri 
+Narendra Modi and 
+Hon’ble Prime Minister of 
+Japan, Sanae Takaichiv
+Tamil Nadu CM 
+Engaging with the Hon’ble 
+Chief Minister of Tamil 
+Nadu on the key shifts 
+shaping India’s clean 
+energy future and growing 
+demand for talent pool
+GEC Surat students
+Hosted GEC Surat B. Tech 
+students at Vadodara’s 
+Energy Technology 
+Experience Center to 
+nurture future talent.
+CIGRE 2026
+Brought global energy 
+leaders, partners and 
+customers together to 
+accelerate the energy 
+transition.
+
+--- page 11 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+10
+Order growth in transmission, industries and data centers fueled Q2FY27 
+performance
+© 2026 Hitachi Energy. All rights reserved.
+Public
+# Key segments
+Growth 
+Transmission*
+Industries
+Data center
+Railway and 
+metro
+Renewables 
+(Wind and 
+solar)
+Order Mix
+Segment
+# Sector
+# Channel
+# Data reflective for domestic orders only 
+*  Excluding HVDC order and order components
+74%
+19%
+7%
+60%
+34%
+7%
+Product
+Project
+Service
+Q2FY26
+Q2FY27
+87%
+5%
+6%
+2%
+62%
+19%
+16%
+3%
+DEU
+EPC
+OEM
+Dis
+Q2FY26
+Q2FY27
+96%
+2%
+2%
+38%
+34%
+28%
+Utilities
+Industries
+Transport &
+Infra
+Q2FY26
+Q2FY27
+
+--- page 12 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Export and Service orders are key levers of growth
+11
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Rs Crs
+Service
+Exports
+Q2FY26
+Q2FY27
+H1FY26
+H1FY27
+Q2FY26
+Q2FY27
+H1FY26
+H1FY27
+✓
+Digitally enabled services and Service level 
+agreement (SLA) 
+✓
+Augmentation & extension service
+✓
+Orders across utilities, industry and EPCs including a 
+major semiconductor customer
+✓
+Received several export orders from Asia, Africa, 
+the Middle East, Europe, and the USA including 
+TenneT order
+
+--- page 13 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Financial performance
+12
+© 2026 Hitachi Energy. All rights reserved.
+Public
+(Rs Crs)
+Q2FY27
+Q2FY26
+YoY%
+Q1FY27
+QoQ%
+H1FY27
+H1FY26
+YoY%
+Orders (with HVDC)
+4,120.8
+2,217.1
+85.9%
+5,096.5
+-19.1%
+9,217.3
+13,556.3
+-32.0%
+Orders (without HVDC)
+85.9%
+21.8%
+53.1%
+Revenue from operations
+2,996.5
+1,832.6
+63.5%
+2,493.7
+20.2%
+5,490.2
+3,311.5
+65.8%
+PBT
+430.4
+352.9
+22.0%
+389.5
+10.5%
+819.9
+529.8
+54.8%
+PBT margin (%)
+14.4%
+19.3%
+15.6%
+14.9%
+16.0%
+PAT
+318.5
+264.4
+20.5%
+294.2
+8.3%
+612.6
+396.0
+54.7%
+PAT Margin (%)
+10.6%
+14.4%
+11.8%
+11.2%
+12.0%
+Op EBITDA
+494.4
+291.6
+69.5%
+399.9
+23.6%
+894.3
+461.8
+93.7%
+Op EBITDA Margin (%)
+16.5%
+15.9%
+16.0%
+16.3%
+13.9%
+*Margins are calculated as percent of revenue from operations. The Company evaluates profitability based on Operational EBITDA. 
+Operational EBITDA represents income from operations excluding  (i) amortization expense on intangibles, (ii) restructuring and restructuring-related expenses, (iii) non-operational 
+pension cost, (iv) gains and losses from the sale of businesses, acquisition-related expenses, and certain non-operational items, (v) Depreciation expenses on tangibles assets and
+(vi) foreign exchange/commodity timing differences in income from operations consisting of:
+(a) unrealized gains and losses on derivatives (foreign exchange, commodities, embedded derivatives), 
+(b) unrealized foreign exchange movements on receivables/payables (and related assets/liabilities) (for the quarter end Sept 30, 2026: notional loss of Rs 
+88.1 Crores)
+
+--- page 14 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Financial statement analysis
+13
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Rs Crs
+Particulars
+3 months ended
+ 30.09.2026
+3 months ended
+ 30.06.2026
+3 months ended
+ 30.09.2025
+6 months ended
+ 30.09.2026
+6 months ended
+ 30.09.2025
+Year ended
+31.03.2026
+Crs 
+%
+Crs 
+%
+Crs 
+%
+Crs 
+%
+Crs 
+%
+Crs 
+%
+INCOME
+Revenue from operations
+2,996.5 
+100.0%
+2,493.7 
+100.0% 1,832.6 
+100.0% 5,490.2 
+100.0%
+3,311.5 
+100.0%
+8,147.7 
+100.0%
+Other income
+56.8 
+1.9%
+57.7 
+2.3%
+69.8 
+3.8%
+114.6 
+2.1%
+120.8 
+3.6%
+239.9 
+2.9%
+Exchange & commodity gain
+-   
+0.0%
+-   
+0.0%
+12.8 
+0.7%
+-   
+0.0%
+3.4 
+0.1%
+-   
+0.0%
+Total income
+3,053.3 
+101.9%
+2,551.4 
+102.3% 1,915.2 
+104.5% 5,604.8 
+102.1%
+3,435.6 
+103.8%
+8,387.6 
+102.9%
+Expenses
+Material costs
+1,849.5 
+61.7%
+1,481.5 
+59.4% 1,054.0 
+57.5% 3,330.9 
+60.7%
+1,876.3 
+56.7%
+4,874.2 
+59.8%
+Personnel expenses
+186.7 
+6.2%
+162.0 
+6.5%
+155.7 
+8.5%
+348.8 
+6.4%
+301.0 
+9.1%
+642.8 
+7.9%
+Other expenses
+497.9 
+16.6%
+426.7 
+17.1%
+323.9 
+17.7%
+924.6 
+16.8%
+670.9 
+20.3%
+1,374.4 
+16.9%
+Exchange & commodity loss
+56.1 
+1.9%
+60.0 
+2.4%
+-   
+0.0%
+116.0 
+2.1%
+-   
+0.0%
+4.1 
+0.1%
+Depreciation
+30.2 
+1.0%
+28.5 
+1.1%
+25.8 
+1.4%
+58.6 
+1.1%
+50.8 
+1.5%
+104.3 
+1.3%
+Finance costs
+2.6 
+0.1%
+3.3 
+0.1%
+2.9 
+0.2%
+5.9 
+0.1%
+6.8 
+0.2%
+12.8 
+0.2%
+Total expenses
+2,622.9 
+87.5%
+2,161.9 
+86.7% 1,562.2 
+85.2% 4,784.9 
+87.2%
+2,905.8 
+87.8%
+7,012.5 
+86.1%
+Profit before exceptional items
+430.4 
+14.4%
+389.5 
+15.6%
+352.9 
+19.3%
+819.9 
+14.9%
+529.8 
+16.0%
+1,375.2 
+16.9%
+Excep. Item - Impact of labor codes
+-   
+0.0%
+-   
+0.0%
+-   
+0.0%
+-   
+0.0%
+-   
+0.0%
+54.2 
+0.7%
+Profit before tax
+430.4 
+14.4%
+389.5 
+15.6%
+352.9 
+19.3%
+819.9 
+14.9%
+529.8 
+16.0%
+1,320.9 
+16.2%
+Tax expense
+111.9 
+3.7%
+95.4 
+3.9%
+88.6 
+4.8%
+207.3 
+3.8%
+133.8 
+4.0%
+333.1 
+4.1%
+Profit for the quarter / year
+318.5 
+10.6%
+294.2 
+11.8%
+264.4 
+14.4%
+612.6 
+11.2%
+396.0 
+12.0%
+987.8 
+12.1%
+
+--- page 15 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+14
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Priorities
+Function
+Business
+Markets
+Strengthen the core – renewables, 
+utilities, HVDC, industries and 
+transport
+Harness new segments – data 
+centers, BESS and semiconductor 
+industries 
+Focus and drive exports, service and 
+digital
+Strengthen BU service offerings
+Operational excellence to 
+improve productivity, quality & AI 
+adoption
+Convert strong backlog into 
+revenue & margin growth
+Capacity Expansions
+Reinforce safety culture
+Drive productivity and cost 
+discipline
+Upskill & cross-skill workforce for 
+energy transition
+Build capacities to support long 
+growth
+
+--- page 16 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+Q&A
+© 2026 Hitachi Energy. All rights reserved.
+Public
+15
+
+--- page 17 ---
+© 2026 Hitachi Energy. All rights reserved.
+Public
+16
+For further information, 
+please contact: 
+Priyanka Bhagat
+Investor Relation 
+priyanka.bhagat@hitachienergy.com
+16
+© 2026 Hitachi Energy. All rights reserved.
+Public
+
+===== FILE: cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/OverallSummary_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.txt (concall_summary) =====
+Management struck an upbeat but disciplined tone, saying the quarter combined record order momentum with strong operating performance while also flagging some temporary cash and accounting pressure. Order intake reached Rs 4,120.8 crores and the backlog rose to Rs 33,335.4 crores, giving the company healthy visibility, while operating revenue increased to Rs 2,996.5 crores and operational EBITDA margin held at 16.5%. Management said growth was broad-based across the business, supported by backlog conversion, service wins and early execution on HVDC projects, but quarterly PBT and PAT were diluted by a Rs 88.1 crore notional forex loss that it described as non-operational. Cash flow was also softer in H1 because HVDC contract assets had not yet been invoiced, which management said should reverse as billing progresses. Looking ahead, it highlighted a strengthening grid-modernization cycle, ongoing capex across transformers and grid automation, and expects four to five HVDC projects over the next 12 to 24 months, with additional approvals likely over the next three to six months.
+
+===== FILE: cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Pos_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json (concall_summary) =====
+- Strong India Energy Transition and Grid Investment Tailwind: India’s ongoing electrification across industry, mobility, infrastructure, and households is creating a powerful multi-year demand backdrop for grid investment. Management framed the power system as shifting toward a more distributed, dynamic, and electricity-intensive model, with renewables, rooftop solar, data centers, AI, and storage all increasing the need for transmission, substations, automation, protection, and digital grid capabilities. The company sees this structural change as supporting sustained ahead-of-demand spending and a long runway for market growth in its core addressable areas.
+- Exceptional Order Momentum and Backlog Visibility: The company delivered very strong order performance in Q2 FY27 and H1 FY27, with Q2 order booking of Rs 4,120.8 crores and H1 order intake of Rs 9,217.3 crores. Excluding HVDC, comparable order intake rose 85.9% year over year in Q2 and 53.1% in H1, reflecting broad underlying demand strength rather than a one-off effect. The quarter ended with a backlog of Rs 33,335.4 crores, up double digits year on year, giving the business strong visibility for revenue conversion in the coming years.
+- Robust Revenue Growth with Resilient Profitability: Execution of the order book translated into strong financial growth, with Q2 FY27 revenue rising 63.5% year over year to Rs 2,996.5 crores and H1 revenue increasing 65.8% to Rs 5,490.2 crores. Profitability also improved meaningfully, as EBITDA rose 69.5% year over year in the quarter to Rs 494.4 crores and the operational EBITDA margin held at a healthy 16.5% despite supply-chain pressures and raw-material inflation. PBT and PAT also grew strongly on a year-over-year basis, showing solid operating leverage and resilient conversion of demand into earnings.
+- Broad-Based Customer and Geography Expansion: Order wins were diversified across multiple segments and markets, reducing reliance on any single end market. The company saw strong traction in grid automation, TBCB, utilities, data centers, semiconductor-related services, and export markets spanning Asia, Africa, the Middle East, Europe, and the USA. Service orders increased 77.1% year over year and export orders grew 41%, highlighting the increasing contribution of higher-value and more diversified revenue streams.
+- Execution Strength in Landmark Grid Projects: The company successfully delivered several notable grid infrastructure projects during the quarter, including India’s first grid-forming STATCOM projects and a major grid automation project for the country’s largest power utility. These completions demonstrate strong execution capability across complex, large-scale assignments and reinforce the company’s relevance in grid modernization. The project wins also support its positioning as a trusted provider of advanced transmission and automation solutions.
+- Proactive Capacity Expansion and Technology Readiness: Management is investing ahead of demand through capex in transformers, high-voltage products, and grid automation to strengthen manufacturing readiness for the next growth cycle. Most capex projects are targeted for completion by the end of next year, while a new large power transformer facility has already started and is targeted for 2028. This proactive buildout, combined with long-dated visibility to 2035, positions the company to capture future large-order opportunities as the market expands.
+- Leadership in Advanced High-Voltage and HVDC Opportunities: The company is well positioned for emerging high-voltage opportunities, with 800 kV VSC technology approved and ready for execution and four to five HVDC projects expected over the next 12 to 24 months, including one already approved. It has also completed the design, manufacture, and testing of India’s first 1150 kV transformer, with related switchgear and automation fully localized in India. This early technology investment strengthens its competitive position in large transmission opportunities and supports future market share gains.
+- Accelerating Data Center and Digital Services Opportunity: Data center demand in India and APAC remains constructive, and the company has already launched grid-to-rack solutions designed to materially shorten time to power. It is actively engaging with multiple data center customers and broadening its offering from grid connection to rack-level integration, supported by transformers, GIS, automation, substations, and network studies. In parallel, the company is enhancing digital services and preventive maintenance capabilities, extending its relevance in high-reliability industrial and digital infrastructure markets.
+- Service Business Growth and Recurring Opportunity Buildout: Service demand is gaining traction, with service orders rising nearly 70% in the quarter and a 77.1% year-over-year increase in service order intake. The company is investing in productized service offerings, digital service tools, and additional field resources to better monetize its large installed base, particularly in India. This supports a more recurring, potentially higher-margin revenue stream and creates further upside as the service footprint expands into additional geographies over time.
+- Sustainability, Safety, and ESG Progress: Operational discipline and sustainability initiatives continue to strengthen the company’s profile. More than 1,100 life-saving rule inspections and over 2,000 safety observation tours helped close all high-risk hazards identified in the first half, underscoring a strong safety culture. On sustainability, the company expects to complete most of its 2030 targets by the end of the current financial year, won an external waste-management award at its Peenya plant, and improved its CRISIL ESG score from 61 to 69, showing measurable progress on its decarbonization agenda.
+
+===== FILE: cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Neg_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json (concall_summary) =====
+- Foreign Exchange and Commodity Losses Pressuring Profitability: The company’s reported profit was negatively affected by significant non-operational and market-driven losses, including a Rs 88.1 crore notional forex exchange loss that reduced PBT and PAT and a further Rs 56.1 crore exchange and commodity loss during the quarter. Although EBITDA was presented as a cleaner measure of operating performance, these items still weighed on reported earnings and highlight ongoing vulnerability to currency and commodity volatility.
+- Limited Visibility in U.S. Data Center Order Pipeline: The company disclosed that it does not report backlog by segment and currently has no orders in its backlog for U.S. data centers, which creates limited transparency into near-term demand and signals a weak or undeveloped order position in that market. While the broader data center solution has been launched, the absence of backlog orders suggests execution risk and uncertainty around monetizing this opportunity in the U.S. in the near term.
+
+===== FILE: cycles/2026Q4/stocks/POWERINDIA/concall/Q2FY27/Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json (concall_summary) =====
+planned_actions:
+  - Management plans to continue investing ahead of demand in transmission, substations, grid expansion, digitalization, automation, protection, control, and energy storage as India’s power system becomes more distributed, dynamic, and electricity-intensive.
+  - The company will maintain disciplined execution while continuing to invest in capacity, technology, and talent for the grid of tomorrow, alongside ongoing health and safety programs and training, with a TRIFR target of 0.09.
+  - Management expects to achieve most of its 2030 sustainability targets by the end of this financial year, supporting its decarbonization and ESG roadmap.
+  - India’s energy transition is expected to keep driving grid investment, with the policy focus shifting from renewable generation build-out to the transmission and storage network needed to integrate new power sources with demand.
+  - The company plans to pursue a broad capex program across transformers, high voltage products, and grid automation, with most projects targeted for completion by the end of next year and a new large power transformer facility targeted for 2028.
+  - For FY27, management’s priorities are to strengthen Utilities and HVDC, build momentum in Mobility, enhance Services, and pursue opportunities in battery energy storage, data centers, exports, and digital businesses.
+  - Management intends to convert the strong backlog into profitable growth through capacity expansion, operational excellence, productivity, quality, and customer satisfaction, while continuing to upskill and cross-skill the workforce.
+  - Grid-to-rack data center solutions have already been launched, and the company expects to manufacture them in India once orders are secured, with an integrated offering spanning transformers, GIS, automation, substations, and network studies.
+  - Service strategy remains centered on India for now, but management is increasing field resources, broadening service productization, and preparing for expansion into other geographies over time.
+  - The company expects to begin booking orders for its new factory soon and to gain a decent market share in the base business over time.
+  - Management expects revenue growth to drive volume leverage, with rising export and service orders supporting margin mix over time and fixed costs being spread more effectively as scale builds.
+  - The company is prioritizing long-term capacity expansion across multiple facilities and product lines, supported by strong capex spending in India and visibility to 2035 based on CEA guidelines and stakeholder interactions.
+  - Management expects the broader portfolio to support robust base-order growth going forward and sees continued opportunity in data centers and energy storage.
+  - Data center demand in India and APAC is expected to remain intact, with management saying the opportunity is only just starting and that no slowdown is expected in the targeted geographies.
+  - Management expects the cost mix to normalize over time as exports, services, and other business lines become a larger part of revenue.
+  - The company sees four to five HVDC projects over the next 12 to 24 months, with one already approved and additional approvals anticipated in the next three to six months.
+  - Management aims to stay ahead of customer demand by bringing in and absorbing technology in advance so that products are ready when project approvals arrive.
+  - Currency volatility will continue to be managed through a hedging policy rather than speculation, with the foreign exchange impact expected to normalize as contracts are fully executed.
+  - The company is continuing to build out its data center capability and expand its offering across the full power chain, including a pre-engineered grid-to-rack solution designed to shorten power-up timelines.
+  - Management said the three large projects referenced in the discussion will be part of the prospective pipeline, and it expects the high-voltage transmission opportunities to feed into future bidding activity.
+  - The company is adding a digital service layer, including preventive and predictive maintenance, to support customers and reduce line-stoppage risk for highly connected industrial machines.
+  - Management reiterated its focus on delivering sustainable and profitable growth, executing on commitments, and creating long-term shareholder value while supporting India’s energy transition and energy security.

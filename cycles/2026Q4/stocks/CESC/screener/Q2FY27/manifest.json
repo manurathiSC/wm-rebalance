@@ -1,0 +1,13 @@
+{
+  "ticker": "CESC",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/CESC/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56500120-9b78-4594-bd94-cf7d81717aae.pdf"
+  },
+  "pulled_on": "2026-12-10",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}
