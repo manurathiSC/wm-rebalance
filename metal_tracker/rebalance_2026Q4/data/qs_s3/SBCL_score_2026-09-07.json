@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "SBCL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Auto ancillaries / electronic components (shunt resistors, bimetals, bus bars)",
+  "mgs": 7,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered Q1FY27 growth: revenue +33.4% YoY to ₹182.2 cr, EBITDA +35.2% to ₹43.2 cr, PAT +44.9% to ₹33 cr; sequential growth also strong (rev +13%, EBITDA +23%, PAT +26%)",
+      "Margin expansion despite higher employee costs, driven by sustained mix shift to higher-value parts and assemblies rather than commodity pricing",
+      "Consent to operate received for Phase 1 of Pune facility after quarter-end, enabling operationalization and near-term production start",
+      "Management quantified a Pune facility three-year revenue opportunity of ₹300–400 cr, with a staged ramp (10–15% in year one, ₹150–200 cr in year two, >₹300 cr thereafter)",
+      "Guided to ~20–30% overall revenue growth ex-commodity, contingent on customer demand and execution",
+      "Customer concentration in shunts improving materially, with largest customer expected <20% even under strong growth (c.17–18%), supporting more durable scaling",
+      "Welding capacity at ~65–70% utilization with ability to add capacity within 2–3 months, indicating readiness to support growth"
+    ],
+    "rss": [
+      "Asia was weak in the quarter, with management calling out the need to rebuild regional momentum",
+      "Pune Phase 1 currently supports only one EV model, limiting near-term monetization until broader qualifications complete",
+      "Two-wheeler EV demand uncertainty acknowledged; scale-up could materially undershoot plans (e.g., 10,000 units scenario could fall to 5,000)",
+      "OEM switching is slow due to entrenched import-based supply chains, delaying conversion of design wins to revenue",
+      "Bus bars/CCS revenue minimal so far; main facility becomes fully operational only in October, constraining near-term contribution",
+      "Mitigations are present but still developing/unproven at scale (2–3 additional designs under development, reduced customer concentration <20%, ability to add welding capacity quickly)"
+    ],
+    "bos": [
+      "no broker score for SBCL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for SBCL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "June-quarter outperformance is clearly company-specific: consolidated net profit up 44.9% YoY to ₹330.1 million and revenue up 32.9% YoY (article dated 2026-08-07)",
+      "Material market validation: shares rose 10.76% in pre-open and then jumped 20% to a record ₹920.90 with trading volume ~14x its 30-day average; stock already more than doubled YTD (2026-08-07)",
+      "Another article corroborates a substantial profit surge and record-high stock price, reinforcing the positive results-driven catalyst (2026-08-07)",
+      "Operational tailwind: received consent to operate its Pune facility from the Maharashtra pollution regulator, a company-specific regulatory clearance that supports capacity/operations (2026-07-16)",
+      "All positives above clear the +0.2 margin filter and name the company directly; duplicate result/approval notices were treated as one underlying event per the rubric"
+    ],
+    "nns": [
+      "No articles in the window have margin ≤ −0.2; coverage is positive or neutral with no company-specific negative development",
+      "Neutral items are straightforward results summaries (revenue ₹1.82 billion; net profit ₹330.1 million) without adverse commentary (2026-08-06)",
+      "No enforcement action keywords (CBI, IT, SEBI, ED), fraud/accounting irregularities, or default/bankruptcy are reported in any article",
+      "The regulatory item is an approval to operate a facility, not a punitive or restrictive action",
+      "Across the set, there are no reports of disputes, missed milestones/guidance, executive exits, or market-share losses"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 25,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SBCL/concall/Q1FY27/score_6a7e8e1c4f55f13979cc5be4.json",
+      "anchor_date": "2026-08-13T12:43:15.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e1c4f55f13979cc5be4",
+        "run_name": "SBCL_Q1FY27_6a7e8e1c4f55f13979cc5be4"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for SBCL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SBCL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

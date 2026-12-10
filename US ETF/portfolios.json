@@ -1,0 +1,46 @@
+{
+  "_about": "Registry of the Windmill US ETF smallcases managed here (Cleantech, Cyber & Quantum, Nuclear, Long-Short; the other 10 live US smallcases are managed elsewhere, removed 2026-12-04). Key = folder name under portfolios/ = the smallcase name in snake_case (lowercase, every run of non-alphanumerics incl. '&' and ' - ' becomes one '_'). Resolve any user input (name, slug, SCID, theme-review id, alias) with tools/resolve_portfolio.py. Built 2026-12-04 from data/universe/US_ETF_Universe_2026-11-27.xlsx (Windmill holdings tab). Add a new smallcase here and create its folder in the same change.",
+  "global_cleantech": {
+    "scid": "SCUSNM_0010",
+    "name": "Global Cleantech",
+    "folder": "portfolios/global_cleantech",
+    "theme_review_id": null,
+    "aliases": [
+      "Clean Tech"
+    ]
+  },
+  "global_cyber_security_quantum_computing": {
+    "scid": "SCUSNM_0008",
+    "name": "Global Cyber Security & Quantum Computing",
+    "folder": "portfolios/global_cyber_security_quantum_computing",
+    "theme_review_id": null,
+    "aliases": [
+      "Cyber & Quantum",
+      "Cyber Quantum",
+      "Cybersecurity & Quantum"
+    ]
+  },
+  "global_long_short_etf_model": {
+    "scid": "SCUSMX_0002",
+    "name": "Global Long-Short ETF Model",
+    "folder": "portfolios/global_long_short_etf_model",
+    "theme_review_id": "systematic_long_short_equity",
+    "aliases": [
+      "Long-Short ETF",
+      "Long Short ETF",
+      "Long/Short",
+      "Long-Short",
+      "Long-Short & Market-Neutral Equity",
+      "market neutral"
+    ]
+  },
+  "global_nuclear_renaissance": {
+    "scid": "SCUSNM_0011",
+    "name": "Global Nuclear Renaissance",
+    "folder": "portfolios/global_nuclear_renaissance",
+    "theme_review_id": null,
+    "aliases": [
+      "Nuclear"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "part": "combined",
+  "ticker": "JINDALSTEL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Metals & Mining — Steel",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 9,
+  "brs": 7,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record Q2 FY27 gross revenue of INR 19,448 crores and record sales volume of 2.38 million tons; steel sales up 27% YoY and EBITDA up 34% YoY",
+      "Commissioned 192-km slurry pipeline with immediate commercial supplies; expected freight savings of ~INR 700/ton and elimination of ~500+ truck movements",
+      "Successful fuel switch to coal gasification syngas across lines with no hit to productivity, production, or profitability (executed de-risking of fuel costs)",
+      "H2 production targeted at ~6 million tons (Q3 record, Q4 stronger), underpinning ~11 million-ton full-year production guidance",
+      "Angul BF ramp path specified to 12,000 tons/day by December, supporting near-term volume uplift",
+      "Management stated the business is on track toward an annual sales run-rate of ~INR 1 lakh crores, aided by improved realizations expected in Q3/Q4",
+      "Balance sheet support to growth: net debt reduced by INR 1,141 crores; net debt/EBITDA at ~1.5x with INR 7,237 crores cash and equivalents"
+    ],
+    "rss": [
+      "Uncontrollable input headwind: coking coal costs expected to rise by ~$20–$25/ton in Q3; higher diesel/ocean freight and power/fuel costs",
+      "Roida mining operation offline pending Forest Department right-of-way; management expects approvals by Dec–Jan (temporary utilization setback)",
+      "Sequential profitability pressure: consolidated PAT declined to INR 771 crores vs INR 844 crores QoQ as input cost inflation outpaced price gains",
+      "Mitigations in place and working: 192-km slurry pipeline commissioned delivering ~INR 700/ton logistics savings; syngas fuel switch executed with stable operations",
+      "Backward integration improving supply security: captive coal currently ~50–55% of needs, guided to 65–70% near term and toward full coverage next year; Kasia iron ore ramp underway",
+      "Product mix shift toward higher-value flats/plates (target ~65% flats) and improving realizations expected in Q3/Q4 as seasonality fades",
+      "No legal, regulatory enforcement, or governance issues acknowledged; leverage comfortable with net debt/EBITDA ~1.5x and robust liquidity"
+    ],
+    "bos": [
+      "Specific, dated capacity catalysts across brokers: Angul BF ramp with explicit daily hot-metal targets (10,500/11,000/12,000 tpd in Oct/Nov/Dec per Systematix) and FY27 production guidance of ~11mt with ~6mt in 2H (Motilal, ICICI)",
+      "Logistics-cost catalyst corroborated by all: 192km Barbil–Angul slurry pipeline at ~20ktpd throughput with ~INR700/t freight savings; commissioning/commercial start referenced by Systematix, Motilal, and ICICI",
+      "Execution milestones with real timelines: second 2mt DRI plant and three coal gasifiers targeted by Jun'27 (ICICI) and staged commissioning through H2/early next year (Motilal)",
+      "Mix-driven realization thesis is company-specific and reinforced: shift to 65:35 flats/longs and higher VAP share (VAP 57% in 2QFY27) as a margin lever noted by Motilal and ICICI and embedded in Systematix’s thesis",
+      "Capacity headroom supports structural earnings: crude steel capacity at 15.6mtpa (Motilal) with internal-accrual-funded capex keeping leverage near threshold, anchoring upside",
+      "All three brokers carry Buy with 21–27% implied upside and EV/EBITDA-based targets (Systematix 9.0x to Sep’28; Motilal 8.0x on FY28E; ICICI 7.0x on FY28E), underscoring conviction tied to the operational catalysts"
+    ],
+    "brs": [
+      "Most material broker-flagged risk: Roida mine suspension pending right-of-way clearance (Motilal), and broader statutory/ROW approvals needed for mine restarts (Systematix) — could constrain captive feed and raise input costs",
+      "Execution slippage on critical projects (DRI/gasifiers, pellet plant, slurry pipeline) due to equipment/shipping or clearances is repeatedly cited (all three brokers), directly risking the cost-savings and volume thesis",
+      "Input-cost volatility, especially coking coal and freight, is highlighted as a key margin headwind (Systematix, Motilal, ICICI), with recent coal cost uptick noted (ICICI: +USD20–25/t in Q3FY27)",
+      "Exposure to external policy/market risks: EU quotas/CBAM potentially limiting exports and realizations (Motilal), adding uncertainty to pricing/mix assumptions",
+      "Balance sheet and funding sensitivity acknowledged: elevated capex with net debt around INR147–187b and targets reliant on internal accruals (Motilal/Systematix), implying leverage/multiple risk if EBITDA underdelivers",
+      "Estimate/target trims by Systematix and ICICI indicate brokers are assigning real weight to these risks even while retaining Buy ratings, keeping risk assessment in the moderate band rather than low"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 32,
+      "broker": 37,
+      "news": 0
+    },
+    "max_age_days": 37,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSTEL/concall/Q2FY27/score_6ae5631bbf0d3c9c42a2c932.json",
+      "anchor_date": "2026-10-30T13:43:49.000Z",
+      "age_days": 32,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae5631bbf0d3c9c42a2c932",
+        "run_name": "JINDALSTEL_Q2FY27_6ae5631bbf0d3c9c42a2c932"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSTEL/broker/Q2FY27/score_72b72c074b6379c0fb564fdd_n3.json",
+      "anchor_date": "2026-10-25",
+      "age_days": 37,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "72b72c074b6379c0fb564fdd",
+          "1643ec4a938c4827933b6302",
+          "63bc35f588c12a9a4730330d"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSTEL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-12-02T11:48:25+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

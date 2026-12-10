@@ -1,0 +1,55 @@
+{
+ "ticker": "NXST",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 2,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "db_broker_docs": 0,
+  "news": 6,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/NXST/Q2FY27/ empty",
+  "broker: S3 folder aiBrokerReport_output/NXST/Q2FY27/ empty",
+  "concall: DB fallback rows 0",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/NXST/combined/score_2026-09-07.json",
+   "bytes": 3935,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/NXST/combined/score_2026-12-01.json",
+   "bytes": 3914,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiPPT_output/NXST/Q2FY27/Metadata_NXST_Q2FY27_957725ac265303931b30ceee.json",
+   "bytes": 438,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/NXST/Q2FY27/PPT_NXST_Q2FY27_957725ac265303931b30ceee.json",
+   "bytes": 26243,
+   "status": "kept"
+  }
+ ]
+}

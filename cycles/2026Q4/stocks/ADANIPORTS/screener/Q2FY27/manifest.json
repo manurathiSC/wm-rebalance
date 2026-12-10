@@ -1,0 +1,14 @@
+{
+  "ticker": "ADANIPORTS",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/ADANIPORTS/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ai_summary": "https://www.screener.in/concalls/summary/23367305/",
+    "rec": "https://www.adaniports.com/-/media/project/ports/investor/investor-downloads/earningscallaudio/apsez-conference-call-1.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

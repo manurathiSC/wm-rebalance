@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "CGPOWER",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / electrical equipment",
+  "mgs": 9,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 8,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 8.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Unexecuted order book up 45% YoY to INR17,333 crore (later INR18,965 crore), providing multi-quarter visibility",
+      "Transformer capacity expanded from 22,000 MVA to nearly 75,000 MVA over the last four quarters — a step-change already delivered",
+      "Commissioned new EHV switchgear facility (Nasik Unit-II), expanding circuit breaker capacity by 80% (+7,200 units annually) and extending range to 33–245 kV with new HV labs",
+      "Start of commercial production at the G1 OSAT semiconductor facility in Sanand — new business line now live",
+      "Export orders and intake more than doubled YoY, with order intake growth cited at ~84%",
+      "Q1FY27 delivery: standalone revenue +16% YoY to INR3,061 crore; PAT +27% to INR364 crore; Power Systems sales +31% YoY with margin at ~23%"
+    ],
+    "rss": [
+      "Semiconductor ramp-up losses explicitly flagged; ~INR43 crore impact this quarter and expected to persist during ramp, pressuring consolidated profitability",
+      "Industrial segment margin impacted by delayed railway (Kavach) operations and a one-off INR20 crore provision, with management acknowledging near-term volatility",
+      "Mitigation path articulated: railway solution approvals expected in ~4–6 weeks with rapid production readiness thereafter",
+      "No legal, regulatory, or governance issues acknowledged; pricing environment described as stable in Power Systems despite industry capacity additions",
+      "OSAT commercial production commencement reduces execution risk even as losses continue during scale-up"
+    ],
+    "bos": [
+      "Buy rating with TP INR1,000 vs CMP INR868 signals upside conviction tied to execution milestones",
+      "Named, dated catalysts: INR352mn EHV GIS brownfield expansion and a new transformer facility targeted to commission in 12–14 months",
+      "Quantified capacity ramps: +45,000 MVA transformer capacity on top of 75,000 MVA existing; EHV switchgear commissioned in June 2026; breaker capacity uplift of +7,200 units (~80% over 9,000)",
+      "Power segment order book/backlog strength and export momentum positioned to drive near‑term revenue and medium‑term margin recovery (order book cited at 1,89,650, skewed to Power)",
+      "Thesis is differentiated around rapid capacity commissioning/ramp and export-led Power mix, with OSAT optionality as an added kicker"
+    ],
+    "brs": [
+      "Most material broker-flagged risk is execution on compressed commissioning/ramp timelines (12–14 months) for major capacity adds; failure would force downward earnings/cash‑flow revisions per the broker",
+      "FCF and balance sheet sensitivity to working-capital collection and capex discipline (FY26A FCF −724; FY27E capex INR15,000) — liquidity/leverage contingent on collections and no overruns",
+      "Margin and earnings sensitivity to input costs and product mix; absence of favorable mix or persistent commodity inflation would weaken visibility",
+      "Concentration risk: valuation and visibility are anchored to the Power franchise while Semiconductors/RF remain loss‑making, heightening dependence on flawless Power execution",
+      "Railways/Industrial near‑term profitability affected by a one‑off INR200mn provision and low-margin profile; approvals/production slippage could prolong the drag"
+    ],
+    "nps": [
+      "CG Semi (JV of CG Power, Renesas, Stars Microelectronics) commenced commercial production at its G1 OSAT facility in Sanand, Gujarat (articles dated 2026-07-04 to 2026-07-08), with peak capacity up to 300 million units annually — a consummated commissioning milestone that opens a new revenue stream (margin ≥ +0.9).",
+      "The OSAT program entails ~₹7,600 crore (~₹76 billion) planned investment over five years, with a second facility (G2) under development and services positioned for global customers; the launch was attended by the Prime Minister, signaling strong government support.",
+      "This step strategically expands CG Power beyond legacy electrical equipment into semiconductors/OSAT — a thesis-changing, landmark development for the company.",
+      "Reinforcing positives: FY26 performance reported with revenue +25%, EBITDA +25%, PAT +27%; order inflows ~₹19,600 crore (+34% YoY) and order book ~₹17,100 crore (+61% YoY) (margin ~+0.85).",
+      "Company-specific execution wins continue, e.g., a contract award for power supply cards for three-phase locomotives (Ref No. 297200510028; CGPISL ref 110202191) (margin ~+0.8)."
+    ],
+    "nns": [
+      "Policy-led competitive pressure: Indian government allowed four Chinese firms into public procurement; CG Power’s shares fell 4.2% to ₹919.1 on the day (2026-07-03), indicating market concern though the development is sector-wide rather than company-specific (margin ~−0.9).",
+      "Valuation and cash-flow concerns flagged: stock at ~81x FY27E; FY26 operating cash flow dipped 23% YoY and FCF turned negative (~₹72.4 crore) due to higher capex (2026-06-23, margin ~−0.6) — company-specific but not a severe incident.",
+      "OSAT division remains loss-making in early ramp, with expectations of narrowing from FY28 (2026-06-23) — a manageable, non-severe drag during scale-up.",
+      "No enforcement actions, fraud, or defaults reported in the window; negatives are moderate and non-recurring in nature, supporting a relatively high NNS score without auto-caps."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 39,
+      "broker": 45,
+      "news": 0
+    },
+    "max_age_days": 45,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CGPOWER/concall/Q1FY27/score_6a6c191201da9335ffb5469d.json",
+      "anchor_date": "2026-07-30T19:30:08.000Z",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6c191201da9335ffb5469d",
+        "run_name": "CGPOWER_Q1FY27_6a6c191201da9335ffb5469d"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CGPOWER/broker/Q1FY27/score_79801a88351610dba4b6546b_n1.json",
+      "anchor_date": "2026-07-24",
+      "age_days": 45,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "79801a88351610dba4b6546b"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CGPOWER/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+ "ticker": "CUMMINSIND",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-17",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 8,
+  "broker_Q1FY27": 6,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 17,
+  "comments": 1
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/CUMMINSIND/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/CUMMINSIND/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/CUMMINSIND/combined/score_2026-09-07.json",
+   "bytes": 7652,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/CUMMINSIND/combined/score_2026-12-01.json",
+   "bytes": 6197,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/CUMMINSIND/broker/Q2FY27/score_2e88e181aea9dddb798b307a_n4.json",
+   "bytes": 2608,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/Clusters_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 5491,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/Exec_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 13639,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/Main_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 402692,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/Neg_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 3093,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/OverallSummary_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.txt",
+   "bytes": 1118,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/Plan_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 5761,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/Pos_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 3312,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/CUMMINSIND/Q1FY27/TTMetaData_CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5.json",
+   "bytes": 297,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Main_CUMMINSIND_Q2FY27_2e88e181aea9dddb798b307a.json",
+   "bytes": 27156,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Main_CUMMINSIND_Q2FY27_7b6962eb6183756e7fc88c60.json",
+   "bytes": 57208,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Main_CUMMINSIND_Q2FY27_b305de23ca4788a4911bcb2b.json",
+   "bytes": 85759,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Main_CUMMINSIND_Q2FY27_c35b394ab8af96365f4182a0.json",
+   "bytes": 64820,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Metadata_CUMMINSIND_Q2FY27_2e88e181aea9dddb798b307a.json",
+   "bytes": 374,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Metadata_CUMMINSIND_Q2FY27_7b6962eb6183756e7fc88c60.json",
+   "bytes": 390,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Metadata_CUMMINSIND_Q2FY27_b305de23ca4788a4911bcb2b.json",
+   "bytes": 381,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q2FY27/Metadata_CUMMINSIND_Q2FY27_c35b394ab8af96365f4182a0.json",
+   "bytes": 390,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q1FY27/Main_CUMMINSIND_Q1FY27_8000811ea80525ed42c7a525.json",
+   "bytes": 24840,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q1FY27/Main_CUMMINSIND_Q1FY27_d5cf4828ec5f3c5688735983.json",
+   "bytes": 81276,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q1FY27/Main_CUMMINSIND_Q1FY27_df7f953db5f3d8cc9235be1b.json",
+   "bytes": 67416,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q1FY27/Metadata_CUMMINSIND_Q1FY27_8000811ea80525ed42c7a525.json",
+   "bytes": 374,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q1FY27/Metadata_CUMMINSIND_Q1FY27_d5cf4828ec5f3c5688735983.json",
+   "bytes": 362,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/CUMMINSIND/Q1FY27/Metadata_CUMMINSIND_Q1FY27_df7f953db5f3d8cc9235be1b.json",
+   "bytes": 369,
+   "status": "kept"
+  }
+ ]
+}

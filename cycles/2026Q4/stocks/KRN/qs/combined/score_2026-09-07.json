@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "KRN",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for KRN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for KRN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for KRN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for KRN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Company approved a INR 2.35 billion capital infusion into wholly owned subsidiary KRN HVAC Products Pvt Ltd to fund working capital (2026-06-09/10) — a clear, company-specific expansion move",
+      "Subsidiary reported turnover jump from INR 151.5 million in FY25 to INR 2.18 billion in FY26, evidencing a step-change in scale that the funding supports",
+      "Market reaction: stock rose ~2% to a 4-week high on the announcement, with ~60% YTD gains cited alongside the news, indicating perceived positive impact",
+      "June-quarter results reported consolidated revenue of INR 2.52 billion and net profit of INR 329 million (2026-08-12), providing supportive operating context; article cleared the +0.2 margin filter"
+    ],
+    "nns": [
+      "No articles entered the NNS candidate pool: all items showed negative = 0.0 and margin ≥ +0.2",
+      "No enforcement, fraud, default, or bankruptcy terms (CBI/IT/SEBI/ED, fraud, default) appeared in theme_name or theme_details",
+      "Coverage focused on growth funding and profitable quarterly results; no company-specific setbacks (missed guidance, disputes, executive exits, regulatory orders) were reported within the window",
+      "The duplicated items relate to the same positive capital infusion; after deduplication, no independent negative development remains"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for KRN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for KRN in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KRN/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

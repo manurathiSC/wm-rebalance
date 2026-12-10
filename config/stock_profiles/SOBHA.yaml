@@ -1,0 +1,95 @@
+ticker: SOBHA
+status: draft_haiku
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/SOBHA/ppt/Q2FY27/PPT_SOBHA_Q2FY27_2d7eca2c698d3ba33986450b.json", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half year ended 30 Sep 2026)", doc_date: 2026-10-19}
+business_type: realty_developer
+template_fit: partly_fits
+template_fit_reason: "Residential and commercial sales (H1 RE revenue Rs 18.56 bn, 79% of total income (d) 18,558 / 23,474) fit the realty developer template, valued on NAV. Contractual and manufacturing (Rs 3.96 bn H1, 17% (d)) is a construction-contracting and building-products business. Commercial rental (SOBHA City Mall, 1 SOBHA, Arcadia; NOI Rs 138 mn in Q2) is a rent_owner part with its own yield-based value; its share of revenue is not split."
+template_fit_source: "deck p.24 (revenue lines); deck p.26 (contracts); deck p.27 (rental portfolio)"
+segments:
+  - {name: "Real estate: residential and commercial sales (own and joint-development projects)", what_it_does: "Sells apartments, villas, plots and office space in Bangalore, NCR (Gurgaon and Greater Noida), Kerala, Tamil Nadu, Pune, Mumbai, Hyderabad, GIFT City", share: "H1 FY27 RE revenue Rs 18,558 mn = 79.1% of total income (d) 18,558 / 23,474; sales value Rs 58.62 bn, SOBHA share Rs 48.74 bn (83.1%)", base: "H1 FY27; P&L header 'SOBHA' (base label not stated)", source: "deck p.24, p.6, p.10 (p.23 shows RE revenue Rs 18.59 bn: see flags)"}
+  - {name: "Joint-development and revenue-sharing projects", what_it_does: "Projects where a partner shares the economics; SOBHA share of saleable area 52.93 mn sft of 54.83 mn sft total", share: "SOBHA share of developable land 78.8% (deck); JD partner payments Rs 6,037 mn in H1 FY27", base: "H1 FY27 cash flow; land bank", source: "deck p.14, p.16, p.20"}
+  - {name: "Contractual and manufacturing (contracts, glazing and metal, interiors, mattresses and metercube, concrete products)", what_it_does: "Civil contracts (Karle SEZ 2.54 mn sft, Jana Seva Trust Param 0.52 mn sft, Bangalore) and manufacturing and retail", share: "Rs 3,962 mn H1 FY27 = 16.9% of total income (d) 3,962 / 23,474; contracts Rs 1.87 bn, manufacturing and retail Rs 2.09 bn", base: "H1 FY27", source: "deck p.24, p.26"}
+  - {name: "Commercial rental portfolio", what_it_does: "Operating: SOBHA City Mall Thrissur (322,977 sft; SOBHA share 280,820 sft), 1 SOBHA Bangalore (231,240 sft; share 157,317 sft), SOBHA Arcadia Bangalore (30,902 sft, 100%). Ongoing: Altus, Strada, Metropolis, Rivana, Inizio retail (303,003 sft leasable). Forthcoming: ICG office and retail Gurgaon (962,296 sft)", share: "NOI Rs 138 mn in Q2 FY27; share of revenue not stated", base: "Q2 FY27 NOI; leasable area per property", source: "deck p.27"}
+  - {name: "Manufacturing and retail (sub-line inside the contractual and manufacturing line above; not additional revenue)", what_it_does: "Factory products sold to projects and to customers; metercube and mattresses retail (glazing and metal works, interiors, mattresses, concrete products)", share: "Rs 2.09 bn of the Rs 3,962 mn H1 FY27 line (glazing 0.93, interiors and mattress 0.67, concrete 0.49)", base: "H1 FY27", source: "deck p.26"}
+  - {name: "Subsidiaries and JVs (names and stakes not in the deck)", what_it_does: "No subsidiary, JV or stake is named in this deck; JD partners are referred to but not named", share: "not_in_this_document", base: "n/a", source: "deck (whole)"}
+company_leads_with:
+  - {fact: "Sales mix moved to above Rs 5 cr homes: Rs 21.16 bn in H1 FY27 vs Rs 5.60 bn in H1 FY26 (+278%), 36.1% of H1 sales (from 14.1%)", period: "H1 FY27 vs H1 FY26", base: "total sales value", source: "deck p.11"}
+  - {fact: "Q2 FY27 real estate revenue Rs 7,490 mn, -37.5% YoY (Rs 11,990 mn) and -32.3% QoQ (Rs 11,068 mn) (d); this is a larger fall than the total income decline below", period: "Q2 FY27 vs Q2 FY26 and Q1 FY27", base: "SOBHA P&L (base label not stated)", source: "deck p.24"}
+  - {fact: "Q2 FY27 total income Rs 10,172 mn, -30.8% YoY (Rs 14,693 mn); EBITDA Rs 1,189 mn, -24.5% (Rs 1,574 mn); PAT Rs 331 mn vs Rs 725 mn (-54%)", period: "Q2 FY27 vs Q2 FY26", base: "P&L header 'SOBHA' (base label not stated)", source: "deck p.24"}
+  - {fact: "H1 FY27 RE sales value Rs 58.62 bn, a record half-year; SOBHA share Rs 48.74 bn (83.1%); 3.76 mn sft sold at Rs 15,604 per sft", period: "H1 FY27", base: "total sales value (JD share included)", source: "deck p.6, p.10"}
+  - {fact: "H1 FY27 net operating cash flow Rs 7,545 mn vs Rs 9,085 mn; net cash flow after land and financing (4,861) mn vs +1,203 mn; land payments Rs 9,870 mn (+56.2%)", period: "H1 FY27 vs H1 FY26", base: "consolidated (cash flow statement)", source: "deck p.18, p.20, p.21"}
+  - {fact: "Launches H1 FY27: 7.92 mn sft across 5 projects, including SOBHA ONEWORLD OMR (5.39 mn sft, Rs 7,500 cr sale value, Q1 FY27)", period: "H1 FY27", base: "SBA", source: "deck p.7"}
+  - {fact: "Completions H1 FY27: 1,391 homes, 2.56 mn sft; OC for 7 towers or wings (1.4 mn sft) still awaited", period: "H1 FY27", base: "SBA", source: "deck p.12"}
+  - {fact: "Net cash of Rs 3.22 bn at 30 Sep 2026 (gross debt Rs 15.05 bn, cash Rs 18.27 bn); credit rating AA- (Ind-RA Positive, ICRA Stable)", period: "30 Sep 2026", base: "not labelled on p.6; balance sheet on p.25 is consolidated", source: "deck p.6, p.22"}
+kpis:
+  - {id: total_income_h1, name_in_document: "Total Revenue (= total income, includes other income)", unit: "Rs mn", disclosed: yes, where: "deck p.6, p.23, p.24", kind: own, latest: {value: 23474, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: re_revenue_h1, name_in_document: "Real Estate Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.23 (Rs 18.59 bn), p.24", kind: own, latest: {value: 18558, period: "H1 FY27", base: "not labelled", source: "deck p.24"}, alt_value: {value: 18590, source: "deck p.23 (see flags)"}}
+  - {id: cm_revenue_h1, name_in_document: "Contractual & Manufacturing Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.24, p.26", kind: own, latest: {value: 3962, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: other_income_h1, name_in_document: "Other Income", unit: "Rs mn", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 953, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: ebitda_h1, name_in_document: "EBITDA", unit: "Rs mn", disclosed: yes, where: "deck p.23, p.24", kind: own, latest: {value: 2485, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: ebitda_margin_h1, name_in_document: "EBITDA Margin (%)", unit: "%", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 10.6, period: "H1 FY27", base: "on total income", source: "deck p.24"}}
+  - {id: ebitda_margin_q2, name_in_document: "EBITDA Margin (%)", unit: "%", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 11.7, period: "Q2 FY27", base: "on total income", source: "deck p.24"}}
+  - {id: pbt_h1, name_in_document: "Profit Before Tax", unit: "Rs mn", disclosed: yes, where: "deck p.23, p.24", kind: own, latest: {value: 1162, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: pat_h1, name_in_document: "Profit After Tax (before OCI)", unit: "Rs mn", disclosed: yes, where: "deck p.23, p.24", kind: own, latest: {value: 839, period: "H1 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: pat_q2, name_in_document: "Profit After Tax", unit: "Rs mn", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 331, period: "Q2 FY27", base: "not labelled", source: "deck p.24"}}
+  - {id: re_sales_value_h1, name_in_document: "RE Sales", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.10", kind: own, latest: {value: 58.62, period: "H1 FY27", base: "total incl. JD share", source: "deck p.10"}}
+  - {id: sobha_share_sales_h1, name_in_document: "SOBHA Share (sales)", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.10", kind: own, latest: {value: 48.74, period: "H1 FY27", base: "SOBHA share", source: "deck p.10"}}
+  - {id: sales_area_h1, name_in_document: "New sales area", unit: "mn sft", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 3.757, period: "H1 FY27", base: "saleable area", source: "deck p.10"}}
+  - {id: realisation_h1, name_in_document: "Realization (Rs/sft)", unit: "Rs per sft", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 15604, period: "H1 FY27", base: "not stated", source: "deck p.10"}}
+  - {id: completions_h1_homes, name_in_document: "Completions (homes)", unit: "homes", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 1391, period: "H1 FY27", base: "tower/wing or unit basis", source: "deck p.12"}}
+  - {id: completions_h1_sba, name_in_document: "Completed SBA (H1)", unit: "mn sft", disclosed: yes, where: "deck p.6, p.12", kind: own, latest: {value: 2.56, period: "H1 FY27", base: "SBA", source: "deck p.12"}}
+  - {id: net_debt, name_in_document: "Net Debt (negative = net cash)", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.22", kind: own, latest: {value: -3.22, period: "30 Sep 2026", base: "not labelled", source: "deck p.22"}}
+  - {id: gross_debt, name_in_document: "Gross Debt", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.22", kind: own, latest: {value: 15.05, period: "30 Sep 2026", base: "not labelled", source: "deck p.22"}}
+  - {id: cash_balance, name_in_document: "Cash equivalents", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.22", kind: own, latest: {value: 18.27, period: "30 Sep 2026", base: "not labelled", source: "deck p.22"}}
+  - {id: de_ratio, name_in_document: "D/E Ratio", unit: "x", disclosed: yes, where: "deck p.22", kind: own, latest: {value: -0.07, period: "H1 FY27", base: "consolidated (computed by company)", source: "deck p.22"}}
+  - {id: avg_interest_cost, name_in_document: "Avg. interest cost (SL borrowing)", unit: "%", disclosed: yes, where: "deck p.6, p.22", kind: own, latest: {value: 7.75, period: "H1 FY27", base: "not stated", source: "deck p.22"}}
+  - {id: net_op_cashflow_h1, name_in_document: "Net Operational Cashflow", unit: "Rs mn", disclosed: yes, where: "deck p.18, p.20", kind: own, latest: {value: 7545, period: "H1 FY27", base: "consolidated", source: "deck p.20"}}
+  - {id: net_op_cashflow_q2, name_in_document: "Net Operational Cashflow", unit: "Rs mn", disclosed: yes, where: "deck p.19, p.20", kind: own, latest: {value: 4422, period: "Q2 FY27", base: "consolidated", source: "deck p.20"}}
+  - {id: land_investment_h1, name_in_document: "Net Land Payments", unit: "Rs mn", disclosed: yes, where: "deck p.18, p.21", kind: own, latest: {value: 9870, period: "H1 FY27", base: "consolidated", source: "deck p.21"}}
+  - {id: rec_from_stock, name_in_document: "Receivable from sold and unsold stock", unit: "Rs bn", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 318.14, period: "30 Sep 2026", base: "SOBHA share (JD net)", source: "deck p.14"}}
+  - {id: unsold_area, name_in_document: "Unsold area (SOBHA share)", unit: "mn sft", disclosed: yes, where: "deck p.14, p.15", kind: own, latest: {value: 14.47, period: "30 Sep 2026", base: "SOBHA share", source: "deck p.14"}}
+  - {id: inventory_sales_value, name_in_document: "Total inventory sales value (completed and ongoing)", unit: "Rs bn", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 228.72, period: "30 Sep 2026", base: "includes JD share", source: "deck p.15"}}
+  - {id: forthcoming_sba, name_in_document: "Forthcoming projects SBA", unit: "mn sft", disclosed: yes, where: "deck p.13, p.15", kind: own, latest: {value: 20.42, period: "30 Sep 2026", base: "SBA", source: "deck p.15"}}
+  - {id: land_bank_acres, name_in_document: "Developable land bank (forthcoming + subsequent)", unit: "acres", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 347, period: "30 Sep 2026", base: "developable", source: "deck p.16"}}
+  - {id: commercial_noi_q2, name_in_document: "NOI from operating commercial portfolio", unit: "Rs mn", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 138, period: "Q2 FY27", base: "not stated", source: "deck p.27"}}
+  - {id: contracts_collections_h1, name_in_document: "Collections (Contracts)", unit: "Rs bn", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 0.85, period: "H1 FY27", base: "contracts", source: "deck p.26"}}
+guidance:
+  - {item: "Company-level revenue or profit guidance", status: not_in_this_document, value: null, source: "deck (whole); concall MISSING for Q2FY27, not read"}
+  - {item: "Project-level EBITDA margin", status: given, value: "30%+ projected, labelled project level (reported company EBITDA margin H1 FY27 10.6%)", source: "deck p.4, p.24"}
+  - {item: "Revenue to be recognised from sold units", status: given, value: "Rs 220.41 bn (balance on sold units, not a forecast of sales)", source: "deck p.4, p.23"}
+  - {item: "Marginal cash flow", status: given, value: "Rs 197.48 bn total projected (completed and ongoing Rs 125.17 bn; forthcoming Rs 72.31 bn)", source: "deck p.4, p.14"}
+  - {item: "Forthcoming launches", status: given, value: "20.42 mn sft to launch over 6-8 quarters; sale potential Rs 313.53 bn", source: "deck p.13, p.15"}
+  - {item: "Annual delivery rate", status: given, value: "7 mn sft (developable area, average of last decade; not a forecast)", source: "deck p.4"}
+  - {item: "Capex / land spend", status: not_in_this_document, value: null, source: "deck p.18 (H1 actuals only)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net cash Rs 3.22 bn (net debt (3.22)); gross debt Rs 15.05 bn; cash Rs 18.27 bn; average interest cost 7.75%", balance_sheet_date: "30 Sep 2026", base: "not labelled on p.6; balance sheet p.25 is consolidated", source: "deck p.6, p.22"}
+  - {fact: "Net debt history (Rs bn): FY23 16.40, FY24 12.62, FY25 (6.30), FY26 (8.08), H1 FY27 (3.22)", balance_sheet_date: "FY23 to 30 Sep 2026 (March year-end)", base: "not labelled", source: "deck p.22"}
+  - {fact: "Total equity Rs 47,357 mn; total assets Rs 211,335 mn; inventories Rs 140,704 mn; non-current liabilities Rs 7,511 mn", balance_sheet_date: "30 Sep 2026", base: "consolidated", source: "deck p.25"}
+  - {fact: "Receivables from sold and unsold stock Rs 318.14 bn (completed 5.57, ongoing released 267.72, ongoing unreleased 44.85); balance cost to complete Rs 192.97 bn; project marginal cash flow completed and ongoing Rs 125.17 bn", balance_sheet_date: "30 Sep 2026", base: "SOBHA share, net of JD partner payments", source: "deck p.14"}
+  - {fact: "Sales value of unsold SOBHA share Rs 185.19 bn (ongoing released 137.48); unsold area 14.47 mn sft", balance_sheet_date: "30 Sep 2026", base: "SOBHA share, latest sale price", source: "deck p.14"}
+  - {fact: "Balance revenue to be recognised from sold units Rs 220.41 bn", balance_sheet_date: "30 Sep 2026", base: "not stated", source: "deck p.4, p.23"}
+  - {fact: "Land bank: 347 acres developable (156 forthcoming, 191 subsequent), 35.97 mn sft, SOBHA share 78.8%; a further 1,745 acres owned, JD or leased under consolidation or monetisation", balance_sheet_date: "30 Sep 2026", base: "n/a", source: "deck p.16"}
+  - {fact: "Commercial rental: NOI Rs 138 mn in Q2 FY27 from operating properties (leasable 585,119 sft total, share 469,039 sft (d))", balance_sheet_date: "Q2 FY27", base: "n/a", source: "deck p.27"}
+  - {fact: "Share count, share price and market cap: not in this document (no broker report or market data in pack); rights issue Aug 2024 noted", base: "n/a", source: "not_in_this_document (deck p.3 for rights issue)"}
+  - {fact: "Credit rating AA- (Ind-RA AA- Positive; ICRA AA- Stable)", balance_sheet_date: "H1 FY27 deck", base: "n/a", source: "deck p.6"}
+break_signals:
+  - {signal: "Total income -30.8% YoY in Q2 FY27 (Rs 10,172 mn vs Rs 14,693 mn); deck gives no explicit reason", source: "deck p.24"}
+  - {signal: "Q2 PAT Rs 331 mn, margin 3.3%; PAT falls faster than EBITDA as depreciation (Rs 316 mn Q2, +21%) and finance cost (Rs 401 mn Q2) rise", source: "deck p.24"}
+  - {signal: "Land payments Rs 9,870 mn in H1 (+56.2%), project outflows Rs 16,509 mn (+13.4%), sales and marketing Rs 1,906 mn (+76%)", source: "deck p.18"}
+  - {signal: "Contracts collections Rs 0.85 bn in H1 vs Rs 1.35 bn, -37% (d) 0.85 / 1.35 - 1; total contractual and manufacturing collections -12.9%", source: "deck p.26"}
+  - {signal: "Gross debt up to Rs 15.05 bn at 30 Sep 2026 from Rs 10.02 bn at FY26; cash broadly flat (Rs 18.27 bn vs Rs 18.11 bn); net cash down to Rs 3.22 bn from Rs 8.08 bn", source: "deck p.22"}
+  - {signal: "Receivables mostly tied up in ongoing released projects: Rs 267.72 bn of Rs 318.14 bn (84%) (d) 267.72 / 318.14", source: "deck p.14"}
+  - {signal: "Unsold SOBHA share 14.47 mn sft vs H1 sales 3.76 mn sft: (d) 14.47 / 3.76 = 3.8 half-years of sales", source: "deck p.14, p.10"}
+  - {signal: "Dividend Rs 641 mn paid in Q2 FY27 (Rs 642 mn H1) during a negative Q2 net cash flow", source: "deck p.21"}
+  - {signal: "OC for 7 towers or wings (1.4 mn sft) awaited, delaying possession and recognition", source: "deck p.12"}
+  - {signal: "Commercial rental NOI Rs 138 mn in Q2 FY27, against a pipeline of 303,003 sft ongoing and 962,296 sft forthcoming (ICG, tentative)", source: "deck p.27"}
+web_facts: []
+flags:
+  - {type: total_mismatch, detail: "Completed area: 156.45 mn sft completed (deck p.4; p.3 says 156 mn sft completed development area) vs completed developed area 96.31 mn sft and completed SBA 69.58 mn sft (deck p.13). Completed projects saleable area 22.09 mn sft (deck p.14, scope not stated). The scope difference is not explained in the pack. tried (a)-(d)"}
+  - {type: total_mismatch, detail: "Net operational cash flow H1 change: stated (19.1)% YoY (deck p.18) vs (d) 7,545 / 9,085 - 1 = -16.9% (deck p.20 values Rs 7,545 mn and Rs 9,085 mn; deck p.18 chart 7.55 and 9.09)"}
+  - {type: total_mismatch, detail: "RE revenue H1 FY27: Rs 18.59 bn (deck p.23) vs Rs 18,558 mn (deck p.24); (d) 18,558 + 3,962 + 953 = 23,473, which ties to total income 23,474, so p.23 is off by Rs 0.03 bn. Deck p.6 and p.23 call Rs 23.47 bn 'Total Revenue' although it includes Rs 953 mn other income (deck p.24)"}
+  - {type: total_mismatch, detail: "Contracts growth: stated +4.5% YoY (deck p.26) vs (d) 1.87 / 1.77 - 1 = +5.6% from the table values in the same slide (deck p.26, Rs bn); outside rounding (range +5.1% to +6.2%). tried (a)-(d)"}

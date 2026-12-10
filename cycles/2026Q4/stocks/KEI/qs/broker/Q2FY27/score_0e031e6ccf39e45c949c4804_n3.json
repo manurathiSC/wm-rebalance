@@ -1,0 +1,36 @@
+{
+  "part": "broker",
+  "ticker": "KEI",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-22",
+  "bos": 8,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Central, company-specific catalyst: Sanand Phase II (EHV/HT) slated to commence commercial production by Mar'27, with MOFS estimating incremental peak revenue potential of INR 15–17b",
+      "Execution milestones with dates/conditions: management guides >25% FY27 revenue growth and ~11% EBITDA margin; brokers cite Sanand utilization ramp and Q3FY27 monthly run-rate as triggers for margin recovery to ~11–12%",
+      "Order-book backed visibility: pending order book of ~INR 51.8–51.9b, including INR 9.9b exports, with PL noting export orders expected to be executed over the next 3–4 months",
+      "Cross-broker corroboration on the same thesis: PL, MOFS and Nuvama all anchor upside to Sanand ramp-up, EHV contribution and C&W margin improvement alongside export traction",
+      "Buy ratings with material upside: PL Buy TP INR 5,961 (35x Sep'28E), MOFS Buy TP INR 5,180 (40x FY28E), Nuvama Buy TP INR 5,580 vs CMP ~INR 3,880–4,240, signaling conviction despite near-term execution caveats"
+    ],
+    "brs": [
+      "Most material broker-flagged risk: Sanand ramp-up execution — PL warns utilization may remain below target, impeding margin recovery; MOFS flags timely commissioning/stabilization as key",
+      "Working-capital/inventory strain tied to the new plant: PL highlights inventory build and potential cash-flow pressure; Nuvama reports working capital at 108 days (+16 days) on higher inventories",
+      "EPC drag persists: MOFS expects residual EPC losses (INR 50–70m/quarter) and Nuvama reports a -INR 89m EPC loss in the quarter, weighing on consolidated profitability",
+      "Export concentration: PL/MOFS note large US share in export orders, raising demand/execution sensitivity",
+      "Valuation/execution sensitivity acknowledged by brokers: MOFS cut TP to INR 5,180 and cautions that any slippage in C&W margins or Sanand ramp would pressure the implied multiple and returns"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 3,
+    "doc_ids": [
+      "0e031e6ccf39e45c949c4804",
+      "26b1a319c2f3bc0aea5a56d0",
+      "032788f039ccd95ec3c26ceb"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+# SCNM_0027 AI & DC: per layer definition, inclusion test and discovery keywords (REBALANCE_SYSTEM.md 5.1).
+# DRAFT 2026-12-08 by Claude; shown to the manager at gate G1 with the first universe. Membership itself lives in
+# ai_dc_theme/universe.csv after G1; seed lists stay in ai_dc.yaml. Same matching rules as infra_discovery.yaml.
+# Theme-fit rule (ai_dc.yaml evidence_grades): a lead may be proposed only with a quoted DC passage (grade A or B) from a
+# named source; a description match alone is grade C at most and goes to "unsure / needs evidence".
+
+portfolio: ai_dc
+lead_rules:
+  rank_cap: 1000
+  min_hits: 2
+  text_chars: 350
+  drop_gics_sectors: [Financials, Health Care, Consumer Staples]
+  new_listing_days: 365
+  ignore_phrases: ["off-highway", "off highway"]
+  full_text_phrases: ["data center", "data centre", "datacenter", "datacentre", "hyperscale", "colocation", "hyperscaler"]
+  # full_text_phrases: also searched in the FULL business description (not only the first 350 chars), because DC work
+  # is often a segment mentioned later in the text. Any hit here makes a lead.
+
+layers:
+  dc_platforms:
+    definition: "Owns, develops or operates data-centre capacity (colocation, hyperscale campuses, edge), or leases land/buildings built for DCs."
+    inclusion_test:
+      - "Does it own or develop DC capacity (MW operational / under construction)? Quote the MW and source."
+      - "What share of revenue, capex or the growth plan is DC?"
+    keywords: ["data center", "data centre", "datacenter", "datacentre", "colocation", "hyperscale", "cloud services", "managed services"]
+    distinctive: true
+  power_backup:
+    definition: "Supplies gensets, engines, UPS or captive power used by DCs."
+    inclusion_test:
+      - "Does it name DC customers or DC orders for gensets / UPS / power? Quote it."
+    keywords: ["genset", "gensets", "diesel generator", "backup power", "power backup", "ups systems", "uninterruptible power"]
+    distinctive: false
+  renewable_power_for_dc:
+    definition: "Sells renewable power or equipment to DC operators under named contracts."
+    inclusion_test:
+      - "Does it name DC operators as PPA or equipment customers? Without named DC customers it belongs in Infra, not here."
+    keywords: ["round-the-clock renewable", "c&i customers", "captive renewable", "green power"]
+    distinctive: false
+  electrical_infra:
+    definition: "Transformers, switchgear, busways, UPS, power distribution and T&D equipment sold into DCs."
+    inclusion_test:
+      - "Does it disclose DC orders or a DC share of orders, or name DC customers? Quote it."
+    keywords: ["transformer", "transformers", "switchgear", "busway", "busbar", "power distribution", "uninterruptible", "electrical equipment"]
+    distinctive: false
+  cables:
+    definition: "Power, specialty and optical cables used in DCs."
+    inclusion_test:
+      - "Does it name DC orders or customers for its cables? Quote it."
+    keywords: ["cables", "optical fibre", "optical fiber", "fibre optic"]
+    distinctive: false
+  cooling:
+    definition: "Cooling and thermal management for DCs: chillers, precision cooling, heat exchangers, liquid cooling."
+    inclusion_test:
+      - "Does it name DC cooling projects, products or customers? Quote it."
+    keywords: ["air conditioning", "hvac", "chiller", "chillers", "cooling", "heat exchanger", "heat exchangers", "refrigeration", "precision cooling"]
+    distinctive: false
+  connectivity:
+    definition: "Telecom, fibre, optical and network equipment that connects DCs, and telcos with DC arms."
+    inclusion_test:
+      - "Does it disclose DC / enterprise connectivity revenue, DC capacity (MW) or optical orders for DCs? Quote it."
+    keywords: ["telecom", "optical", "network equipment", "broadband", "fibre", "fiber", "networking"]
+    distinctive: false
+  compute_it:
+    definition: "AI/HPC servers and systems, GPU cloud, and DC systems integration."
+    inclusion_test:
+      - "Is AI / HPC systems, GPU cloud or DC integration a named revenue line or order book? Quote it."
+    keywords: ["server", "servers", "high performance computing", "hpc", "gpu", "cloud", "artificial intelligence", "supercomputing"]
+    distinctive: false
+  construction_mep:
+    definition: "Builds DCs: MEP, electrical contracting, EPC and pre-engineered structures for DC projects."
+    inclusion_test:
+      - "Does it name DC construction orders (value, client)? Quote it."
+    keywords: ["mep", "pre-engineered", "electrical contracting", "epc", "turnkey"]
+    distinctive: false

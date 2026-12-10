@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "TDPOWERSYS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for TDPOWERSYS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for TDPOWERSYS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for TDPOWERSYS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for TDPOWERSYS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "US order win and new segment entry: TDPS USA secured ~INR 1.92 billion (~$20m) two‑pole generator order for gas turbine applications in the US, which the company calls its entry into the global two‑pole generator market; deliveries slated Aug 2027–Jan 2028; shares rose ~2.4% on the news (2026-10-01).",
+      "Upgraded guidance on strong quarter: Q2 FY27 revenue ₹841.31 cr (+85.94% YoY), EBITDA ₹174 cr (+110.11% YoY) with 20.63% margin, and net profit ₹123.74 cr (+105.58% YoY); management upgraded FY27 revenue guidance to ₹2,900–3,000 cr and indicated order inflows > ₹750–800 cr per quarter; interim dividend ₹0.65/share; stock up >9% (2026-11-13).",
+      "Sustained demand commentary: Citi and management highlighted robust demand across data centers, grid stabilization, basic power generation and renewables with no slowdown in data‑centre‑linked orders, supporting earnings outlook (2026-12-01).",
+      "Capital raise to support growth: Company launched a ₹6 bn QIP (floor price ₹775.35; ~5.6% discount) with subsequent approval for allocation of ~7.74 million shares around ₹775, strengthening the balance sheet for expansion (2026-10-08 and 2026-10-12)."
+    ],
+    "nns": [
+      "No articles in the window met the negative-margin filter (margin ≤ −0.2); coverage was positive or neutral across items dated 2026-10-01 to 2026-12-01.",
+      "No enforcement actions, fraud/accounting allegations, or default/bankruptcy reports appeared in theme_details, so no auto-caps were triggered.",
+      "Operational/financial notes framed as context (e.g., higher expenses within a strong Q2 FY27 print; QIP priced at a market discount) were not presented as company‑specific adverse developments.",
+      "Neutral items (e.g., Sept‑quarter result summaries, duplicated reports) were informational and did not indicate negative events."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for TDPOWERSYS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for TDPOWERSYS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TDPOWERSYS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

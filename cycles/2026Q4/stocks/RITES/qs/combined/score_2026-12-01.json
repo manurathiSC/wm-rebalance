@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "RITES",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / EPC — rail engineering & consultancy",
+  "mgs": 7,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "FY27 outlook reaffirmed: management guided to double-digit consolidated revenue growth and to exceed last year’s profits despite a Q4 pay-commission provision",
+      "Concrete execution progress in exports: first Bangladesh rake delivered (after a 10–12 day slip), with 9 rakes (~182 coaches) remaining and subsequent rakes expected to move faster",
+      "Mozambique order (~INR 150 cr for 5 locomotives) being accelerated ahead of contractual schedule — first unit targeted for Q4 and full order by H1 next fiscal",
+      "Sri Lanka export order at L1 of ~$41m (~INR 400 cr), with management expecting LOA conversion soon and 12‑month delivery post LC opening",
+      "Margins remain within stated guardrails (Q2/H1 consolidated EBITDA 22%, PAT 17%), with management expecting H2 margin improvement as export deliveries pick up",
+      "Order intake momentum sustained (management cites roughly one order per day) and an order-book aspiration of INR 10,000 cr providing visibility"
+    ],
+    "rss": [
+      "Structural margin compression risk acknowledged: order book now >60% competitive and new inflows ~70%+ competitive; management says 25%+ EBITDA margins are no longer feasible",
+      "Quarterly mix pressure: turnkey revenue up ~INR 70 cr YoY while export revenue down ~INR 60 cr, weighing on profitability",
+      "Execution timing slippage: multiple revenue milestones slipped 10–15 days into Q3, deferring revenue/profit recognition",
+      "Material cost headwind ahead: Q4 start of provisioning for the 8th Pay Commission, recognized quarterly until final recommendations, expected to be substantial",
+      "Stalled/closed JV avenues (NICC JV not materializing; Africa JV being closed) signal uncertainty in parts of the overseas growth channel",
+      "Mitigation/containment articulated but not fully proven: management targets EBITDA 18–20% and PAT 15–16% floors and expects H2 export pickup to support margins; still expects to exceed last year’s profits"
+    ],
+    "bos": [
+      "no broker score for RITES in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for RITES in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Project cost revision for a South Central Railway job increased from Rs 979.6 million to Rs 1.55 billion (2026-09-22) — a clear, quantified scope uplift on an existing RITES project that directly raises revenue potential and anchors the score",
+      "MoU with National Mission for Clean Ganga (2026-11-17) for DPRs, tender documentation, and engineering services — company-specific partnership that expands pipeline, though MoU-stage (non-binding)",
+      "MoU with NHIDCL for highway/infrastructure projects (2026-09-23) — credible collaboration avenue that reinforces business prospects but remains pre-order",
+      "Submission of revised DPR for the Rs 12,000 crore Prayagraj Metro (2026-10-22) — company-specific milestone that could lead to downstream work, albeit awaiting approvals"
+    ],
+    "nns": [
+      "No articles met the negative-margin filter (margin ≤ −0.2) — the news window lacks company-specific negative developments of press-noted severity",
+      "No enforcement action, fraud/accounting allegations, or default/bankruptcy reported in any item — no auto-cap triggers",
+      "JV with NICC Infrastructure Construction will not materialize (2026-11-04), but it appeared within dividend announcements and reads as a minor, non-core setback rather than a severe issue",
+      "Closure initiation of subsidiary RITES (Afrika) Proprietary (2026-09-25) appears administrative and bounded; no sanctions or operational restrictions indicated",
+      "Share price uptrend clarification (2026-10-15) states movement was market-driven without a negative business event — not a company-specific risk"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 18,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 18,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RITES/concall/Q2FY27/score_6af75279513529a3b579d23f.json",
+      "anchor_date": "2026-11-13T12:30:53.000Z",
+      "age_days": 18,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af75279513529a3b579d23f",
+        "run_name": "RITES_Q2FY27_6af75279513529a3b579d23f"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for RITES in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RITES/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "part": "combined",
+  "ticker": "MAHSEAMLES",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 6,
+  "nns": 9,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for MAHSEAMLES in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for MAHSEAMLES in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score found for MAHSEAMLES"
+    ],
+    "brs": [
+      "no broker score found for MAHSEAMLES"
+    ],
+    "nps": [
+      "Aug 7 article ('June-Quarter Financial Results') reports company-specific Q1 figures: consolidated net profit ₹2.66 billion and total income from operations ₹10.91 billion; sentiment margin +0.5, placing it in the NPS pool",
+      "The coverage presents routine earnings disclosure with no mention of an estimate beat, record performance, or quantified YoY/ QoQ growth, indicating a modest positive rather than a thesis-changing catalyst",
+      "A second near-identical results item the same day has a mixed margin (+0.05) and does not add additional positive substance beyond the routine results update"
+    ],
+    "nns": [
+      "No news item in the window met the NNS candidate threshold (margin ≤ −0.2); there are no reports of enforcement actions, fraud/accounting issues, defaults, or bankruptcy",
+      "CFO resignation items dated Jul 3 mention Arup Mandal stepping down but carry only slight-to-neutral sentiment (margins −0.1 and 0.0), suggesting an administrative change without broader negative framing in press coverage",
+      "Given the absence of qualified, company-specific negative developments in the candidate pool and no auto-cap triggers, the negative news flow reads largely clean for the period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for MAHSEAMLES in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for MAHSEAMLES"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MAHSEAMLES/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

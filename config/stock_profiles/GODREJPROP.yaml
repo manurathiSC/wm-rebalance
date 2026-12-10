@@ -1,0 +1,91 @@
+ticker: GODREJPROP
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/GODREJPROP/ppt/Q2FY27/PPT_GODREJPROP_Q2FY27_70366727d56c6bf136002358.json", kind: deck, period: "Q2 FY27 / H1 FY27 (results presentation; FY26 and FY27 guidance)", doc_date: 2026-10-23}
+  - {path: "cycles/2026Q4/stocks/GODREJPROP/concall/Q2FY27/OverallSummary_GODREJPROP_Q2FY27_6ae16e9a61c4c8ff4ba39fd4.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/GODREJPROP/concall/Q2FY27/Pos_GODREJPROP_Q2FY27_6ae16e9a61c4c8ff4ba39fd4.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/GODREJPROP/concall/Q2FY27/Neg_GODREJPROP_Q2FY27_6ae16e9a61c4c8ff4ba39fd4.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/GODREJPROP/concall/Q2FY27/Plan_GODREJPROP_Q2FY27_6ae16e9a61c4c8ff4ba39fd4.json", kind: concall_summary, period: "Q2 FY27 (planned actions, one item)", doc_date: 2026-10-27}
+business_type: realty_developer
+template_fit: partly_fits
+template_fit_reason: "Mainly a residential developer sold on booking value and valued on NAV, which fits the template. Parts that sit outside it: build-to-lease commercial stakes (rent, p.38), one 100% owned hotel run by Taj (p.23, p.38), and development-management fee projects with no balance-sheet inventory (p.34-37). The pack gives no revenue split by these types."
+template_fit_source: "deck p.6, p.13, p.23, p.34-38"
+segments:
+  - {name: "Residential, Mumbai zone (34 projects)", what_it_does: "Residential projects in Mumbai, Thane, Kharghar, Palghar and Indore; PTD booking Rs 36,761 cr; PTD collections Rs 21,641 cr; GPL share area 57.39 mn sq ft", share: "26% of PTD residential booking value (d) 36,761 / 139,584", base: "PTD, as on 30 Sep 2026 (residential total p.37)", source: "deck p.34, p.37"}
+  - {name: "Residential, North zone (32 projects)", what_it_does: "Gurugram, NCR, Sonipat, Kurukshetra, Panipat, Noida, Greater Noida; PTD booking Rs 43,835 cr; collections Rs 24,509 cr; GPL share area 53.67 mn sq ft", share: "31% of PTD residential booking value (d) 43,835 / 139,584", base: "PTD, as on 30 Sep 2026", source: "deck p.35, p.37"}
+  - {name: "Residential, South zone (27 projects)", what_it_does: "Bengaluru, Chennai, Coimbatore, Hyderabad; PTD booking Rs 30,595 cr; collections Rs 13,494 cr; GPL share area 55.78 mn sq ft", share: "22% of PTD residential booking value (d) 30,595 / 139,584", base: "PTD, as on 30 Sep 2026", source: "deck p.36, p.37"}
+  - {name: "Residential, West-East zone (25 projects)", what_it_does: "Ahmedabad, Vadodara, Raipur, Kolkata, Nagpur, Pune; PTD booking Rs 28,393 cr; collections Rs 18,967 cr; GPL share area 79.32 mn sq ft", share: "20% of PTD residential booking value (d) 28,393 / 139,584", base: "PTD, as on 30 Sep 2026", source: "deck p.37"}
+  - {name: "Commercial build-to-sale", what_it_does: "Godrej Eternia (Chandigarh) PTD booking Rs 355 cr; Godrej Genesis (Pune) not launched; Garden City commercial part (2.40 mn sq ft GPL share) not launched", share: "under 1% of PTD booking value (d) 355 / 139,939", base: "PTD, as on 30 Sep 2026", source: "deck p.38"}
+  - {name: "Commercial build-to-lease (7 assets, mostly equity stakes 9.5% to 45%)", what_it_does: "Leasable area 7.32 mn sq ft (estimated), leased 4.56 mn sq ft; average rent Rs 150 per sq ft (period not stated); mostly investment or equity accounting", share: "not_in_document", base: "n/a", source: "deck p.38; H1 leasing 2.0 lakh sq ft net (p.12)"}
+  - {name: "Taj The Trees hotel (Mumbai), build-to-operate", what_it_does: "151-key hotel designed, built and owned by GPL, managed by Taj; H1 FY27 revenue Rs 60 cr, EBITDA Rs 25 cr, occupancy 86.1%", share: "100% owned", base: "H1 FY27, hotel only", source: "deck p.23, p.38"}
+  - {name: "Joint ventures and profit-share projects", what_it_does: "Equity-accounted and profit-share projects, e.g. MSR City Bengaluru (50% profit share), Golf Links Greater Noida (40%), Woods Noida (49%), Meridien Gurugram (20% equity), Ananda Bengaluru (49%); Q2 JV P&L Rs 3 cr, Rs 69 cr with structuring income", share: "not_in_document as a total", base: "Q2 FY27", source: "deck p.22, p.29, p.34-37"}
+  - {name: "Development-management (DM) fee projects", what_it_does: "GPL builds for landowners or JVs for a fee of 10% to 13% of revenue, e.g. Vihaa, Vistas, Tranquil, Nest, Palm Retreat, G&B Vikhroli; accrual accounting", share: "not_in_document", base: "n/a", source: "deck p.34-35"}
+  - {name: "Marine Lines, Mumbai (added Q2 FY27)", what_it_does: "Group housing; saleable area 1.10 mn sq ft; expected booking value Rs 6,000 cr; revenue share 86.4% for ~89% of saleable area (deck p.20; 95% equity in the project per p.34)", share: "n/a (new)", base: "Q2 FY27 addition", source: "deck p.20, p.34"}
+  - {name: "Godrej Industries Group (parent, not a GPL business line)", what_it_does: "Named as the group parent with GCPL and GIL; real estate is the group's largest business by sales (group-level, not GPL-only)", share: "not_in_document for GPL", base: "n/a", source: "deck p.5"}
+company_leads_with:
+  - {fact: "H1 FY27 bookings Rs 16,659 cr, +7% YoY, the highest ever H1; Q2 FY27 bookings Rs 8,008 cr, -6% YoY, which management ties to launches moving into Q3", period: "H1 FY27 and Q2 FY27", base: "includes Rs 203 cr sold for a JV partner", source: "deck p.12, p.13; concall: OverallSummary_GODREJPROP_Q2FY27 (uses 16,669, see flags)"}
+  - {fact: "Sustenance sales Rs 5,054 cr in Q2 = 63% of bookings, +83% YoY (+43% QoQ); H1 sustenance 52% of bookings, +55% YoY", period: "Q2 FY27 and H1 FY27", base: "as stated", source: "deck p.13, p.15"}
+  - {fact: "Collections Rs 5,318 cr in Q2 (+31% YoY) and Rs 9,666 cr in H1 (+25% YoY); operating cash flow Rs 1,584 cr in Q2 (+33% YoY) and Rs 1,983 cr in H1", period: "Q2 FY27 and H1 FY27", base: "as stated; collections net of taxes", source: "deck p.11, p.12, p.19, p.30"}
+  - {fact: "Consolidated H1 total income Rs 3,912 cr (+13% YoY), but Adjusted EBITDA Rs 825 cr (-47%), EBITDA Rs 717 cr (-53%), PBT Rs 578 cr (-59%), PAT Rs 504 cr (-50%)", period: "H1 FY27", base: "consolidated, Ind AS", source: "deck p.29; concall: Neg_GODREJPROP (back-ended deliveries)"}
+  - {fact: "H2 FY27 guidance: bookings Rs 22,500-25,000 cr on launch value of ~Rs 32,000 cr (H1 launch value Rs 16,000 cr); collections ~Rs 15,000 cr; operating cash flow ~Rs 7,000 cr; free-cash-flow positive in H2", period: "H2 FY27 (guidance)", base: "n/a", source: "deck p.14, p.19"}
+  - {fact: "H1 business development: 4 new projects, 9.1 mn sq ft saleable area, expected booking value Rs 15,500 cr = 78% of FY27 target of Rs 20,000 cr; Marine Lines Mumbai (Rs 6,000 cr) added in Q2", period: "H1 FY27", base: "expected booking value, not realised", source: "deck p.12, p.20, p.24"}
+  - {fact: "About Rs 40,000 cr of booking value to be recognised in P&L in FY27-FY28 vs about Rs 15,000 cr in FY25-FY26, at 85-90% economic interest vs about 74%; deliveries depend on approvals", period: "FY27-FY28 (expected)", base: "as stated; deck footnote says deliveries can slip", source: "deck p.22"}
+  - {fact: "Net debt Rs 7,908 cr at 30 Sep 2026 vs Rs 6,414 cr at 31 Mar 2026; net debt to equity 0.41; average borrowing cost 7.25% YTD", period: "30 Sep 2026", base: "company definition, not stated (see flags)", source: "deck p.32"}
+kpis:
+  - {id: booking_value_q2, name_in_document: "Booking value (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.11, p.13", kind: own, latest: {value: 8008, period: "Q2 FY27", base: "includes Rs 203 cr for JV partner", source: "deck p.13"}}
+  - {id: booking_value_h1, name_in_document: "Booking value (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.12, p.13, p.14", kind: own, latest: {value: 16659, period: "H1 FY27", base: "includes Rs 203 cr for JV partner", source: "deck p.12, p.13"}}
+  - {id: sustenance_share_q2, name_in_document: "Sustenance sales share of bookings", unit: "%", disclosed: yes, where: "deck p.13, p.15", kind: own, latest: {value: 63, period: "Q2 FY27", base: "booking value; Rs 5,054 cr", source: "deck p.15"}}
+  - {id: area_sold_h1, name_in_document: "Area sold (mn sq ft)", unit: "mn sq ft", disclosed: yes, where: "deck p.12, p.13", kind: own, latest: {value: 12.3, period: "H1 FY27", base: "as stated", source: "deck p.12"}}
+  - {id: units_sold_q2, name_in_document: "Units sold", unit: "units", disclosed: yes, where: "deck p.11, p.13", kind: own, latest: {value: 3658, period: "Q2 FY27", base: "as stated", source: "deck p.11"}}
+  - {id: collections_h1, name_in_document: "Customer collections (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.12, p.13, p.19", kind: own, latest: {value: 9666, period: "H1 FY27", base: "net of taxes, incl. DM project collections", source: "deck p.13"}}
+  - {id: ocf_h1, name_in_document: "Net operating cash flow (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.12, p.19, p.30", kind: own, latest: {value: 1983, period: "H1 FY27", base: "consolidated cash flow", source: "deck p.30"}}
+  - {id: construction_outflow_h1, name_in_document: "Construction and related outflow (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.30 (amount); p.12 (growth)", kind: own, latest: {value: 4365, period: "H1 FY27", base: "+42% YoY per p.12", source: "deck p.30"}}
+  - {id: deliveries_h1, name_in_document: "Deliveries (mn sq ft, OC received)", unit: "mn sq ft", disclosed: yes, where: "deck p.12, p.21", kind: own, latest: {value: 3.4, period: "H1 FY27", base: "occupancy or completion certificate basis", source: "deck p.21"}}
+  - {id: leasing_h1, name_in_document: "Leasing (lakh sq ft, net)", unit: "lakh sq ft", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 2.0, period: "H1 FY27", base: "net area", source: "deck p.12"}}
+  - {id: total_income_h1, name_in_document: "Total income (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 3912, period: "H1 FY27", base: "consolidated, Ind AS", source: "deck p.29"}}
+  - {id: adj_ebitda_margin_h1, name_in_document: "Adjusted EBITDA / total income (%)", unit: "%", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 21.1, period: "H1 FY27", base: "consolidated", source: "deck p.32 (d check 825 / 3,912 = 21.1)"}}
+  - {id: net_debt, name_in_document: "Net Debt (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.32", kind: own, latest: {value: 7908, period: "30 Sep 2026", base: "company definition, not stated", source: "deck p.32"}}
+  - {id: pt_residential_booking, name_in_document: "PTD booking value, residential (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.34-37", kind: own, latest: {value: 139584, period: "PTD to 30 Sep 2026", base: "GPL basis not stated", source: "deck p.37"}}
+  - {id: pt_residential_collections, name_in_document: "PTD collections, residential (INR Cr)", unit: "Rs cr", disclosed: yes, where: "deck p.34-37", kind: own, latest: {value: 78610, period: "PTD to 30 Sep 2026", base: "GPL basis not stated", source: "deck p.37"}}
+guidance:
+  - {item: "FY27 launch value", status: given, value: "Rs 48,000 cr (H1 actual 16,000; 33% achieved)", source: "deck p.24"}
+  - {item: "FY27 booking value", status: given, value: "Rs 39,000 cr (H1 actual 16,659; 43%). Concall Pos: annual bookings 'expected to exceed Rs 40,000 cr' (see flags)", source: "deck p.24; concall: Pos_GODREJPROP"}
+  - {item: "FY27 bookings growth", status: given, value: "15-20% YoY (deck p.14); the Rs 39,000 cr guide is +14.1% on FY26 Rs 34,171 cr (d)", source: "deck p.14, p.24"}
+  - {item: "FY27 collections", status: given, value: "Rs 24,000 cr (H1 actual 9,666; 40%); H2 ~Rs 15,000 cr expected to exceed it", source: "deck p.19, p.24"}
+  - {item: "FY27 deliveries", status: given, value: "13.5 mn sq ft (H1 3.4; 25%)", source: "deck p.24"}
+  - {item: "FY27 business development", status: given, value: "Rs 20,000 cr expected booking value (H1 15,500; 78%)", source: "deck p.24"}
+  - {item: "FY27 H2 bookings", status: given, value: "Rs 22,500-25,000 cr", source: "deck p.14; concall: OverallSummary_GODREJPROP"}
+  - {item: "ROE", status: given, value: "20% from FY28 (reported ROE per concall)", source: "deck p.8; concall: Pos_GODREJPROP (medium-term outlook)"}
+  - {item: "Free cash flow", status: given, value: "FCF positive in H2 FY27", source: "deck p.19; concall: Pos_GODREJPROP"}
+  - {item: "Operating cash flow FY27 H2 and FY28", status: given, value: "H2 FY27 ~Rs 7,000 cr; FY28 ~Rs 11,000-12,000 cr", source: "deck p.19"}
+  - {item: "Revenue or profit guidance (P&L)", status: not_in_this_document, value: null, source: "deck (whole) and all four concall files read; no P&L target stated"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck p.30 shows Rs 301 cr dividend paid in H1 only; no forward dividend policy in the pack"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Consolidated H1 FY27 P&L: total income Rs 3,912 cr; Adj EBITDA Rs 825 cr; EBITDA Rs 717 cr; PBT Rs 578 cr; PAT Rs 504 cr (after minority interest). Q2 alone: total income Rs 2,575 cr; EBITDA Rs 171 cr; PAT Rs 154 cr", period: "H1 FY27 and Q2 FY27", base: "consolidated, Ind AS", source: "deck p.29"}
+  - {fact: "Net debt Rs 7,908 cr at 30 Sep 2026 (Rs 6,414 cr at 31 Mar 2026); net worth Rs 19,359 cr; net debt to equity 0.41", balance_sheet_date: "30 Sep 2026", base: "consolidated, definition not stated", source: "deck p.32"}
+  - {fact: "Balance sheet at 30 Sep 2026: cash Rs 1,626.65 cr; bank balances Rs 4,648.70 cr; current investments Rs 5,359.44 cr; non-current other investments Rs 2,016.60 cr (not described in the pack); equity-accounted investees Rs 853.42 cr; inventories Rs 64,625.83 cr", balance_sheet_date: "30 Sep 2026", base: "consolidated, unaudited", source: "deck p.31"}
+  - {fact: "Borrowings Rs 19,745.56 cr (non-current Rs 2,250 cr; current Rs 17,495.56 cr) at 30 Sep 2026, up from Rs 15,614.87 cr at 31 Mar 2026 (d)", balance_sheet_date: "30 Sep 2026", base: "consolidated", source: "deck p.31"}
+  - {fact: "Non-controlling interest Rs 193.64 cr; total equity Rs 19,552.22 cr (incl. NCI)", balance_sheet_date: "30 Sep 2026", base: "consolidated", source: "deck p.31"}
+  - {fact: "PTD residential booking Rs 139,584 cr against collections Rs 78,610 cr (gap Rs 60,974 cr, (d)); OC received 64.68 mn sq ft of 167.13 mn sq ft launched", base: "PTD, GPL basis not stated", source: "deck p.37"}
+  - {fact: "Expected booking value to be recognised in P&L FY27-FY28 about Rs 40,000 cr (FY25-26 about Rs 15,000 cr); economic interest 85-90% vs about 74%", base: "as stated; approval-dependent", source: "deck p.22"}
+  - {fact: "Development-management fee projects and JV or profit-share projects are not split by revenue in the pack; the revenue split by business type is a gap", source: "deck p.34-37 (no revenue split)"}
+  - {fact: "Market cap, share count and broker target price: not in the pack (no broker report in this pack; deck gives no share price)", source: "pack header (deck + concall)"}
+break_signals:
+  - {signal: "Margin compression: Q2 EBITDA margin 6.6% of total income vs 32.9% in Q2 FY26; H1 Adj EBITDA margin 21.1% vs 44.9% (company says deliveries are back-ended)", source: "deck p.32; concall: Neg_GODREJPROP (back-ended deliveries)"}
+  - {signal: "Q2 bookings down 6% YoY and area sold down 13% YoY; launches of Rs 5,500 cr moved into Q3", source: "deck p.13"}
+  - {signal: "H2 FY27 needs launch value ~Rs 32,000 cr, about 2x H1 (Rs 16,000 cr), and collections ~Rs 15,000 cr (Rs 9,666 cr in H1)", source: "deck p.14, p.19"}
+  - {signal: "Inventories up Rs 6,819 cr in H1 (d) 64,625.83 - 57,806.91; current borrowings up Rs 4,131 cr (d) 17,495.56 - 13,364.87; net debt up Rs 1,494 cr in H1 (Ind AS movement)", source: "deck p.30, p.31, p.32"}
+  - {signal: "Construction and related outflow up 42% YoY in H1 (Rs 4,365 cr) while collections grew 25%", source: "deck p.12, p.30"}
+  - {signal: "FY27 deliveries 25% achieved at H1 (3.4 of 13.5 mn sq ft); concall says approvals and OC timing drive recognition", source: "deck p.21, p.24"}
+  - {signal: "Concall flags possible delayed handover after occupancy certificate (vertical expansion) as a reputation risk; management not confirmed to do it, and the summary calls it a risk, not a failure", source: "concall: Neg_GODREJPROP (Execution and Reputational Risk)"}
+  - {signal: "One-time losses from Mahalunge consolidation after JV exit and an Orris settlement (amounts not in the pack)", source: "concall: Neg_GODREJPROP (One-Time Accounting and Consolidation Distortions)"}
+web_facts: []
+flags:
+  - {type: bookings_h1_mismatch, detail: "H1 FY27 booking value Rs 16,659 cr (deck p.12, p.13, p.14) vs Rs 16,669 cr (concall OverallSummary; concall Pos). Deck used; concall figure not reconciled."}
+  - {type: guidance_growth_mismatch, detail: "Deck p.14 says FY27 bookings growth 15-20%; deck p.24 guide Rs 39,000 cr is +14.1% on FY26 Rs 34,171 cr (d); concall Pos says annual bookings 'expected to exceed Rs 40,000 cr'. Three different levels, none reconciled."}
+  - {type: net_debt_not_rebuilt, detail: "Net debt Rs 7,908 cr (deck p.32) vs borrowings less cash and bank balances from deck p.31 = Rs 13,470 cr (d); after also netting current investments Rs 5,359 cr = Rs 8,111 cr (d), still Rs 203 cr above p.32. Definition not stated."}
+  - {type: quarterly_value_repeat, detail: "Deck p.18 quarterly booking values show Q4FY25 = 10,163 and Q4FY26 = 10,163. FY26 quarters (7,082 + 8,505 + 8,421 + 10,163 = 34,171 (d)) match p.24, so Q4FY26 looks right; Q4FY25 cannot be checked from the pack."}
+  - {type: project_missing_from_table, detail: "Godrej Crown Residences, Noida (Q2 launch Rs 1,036 cr, deck p.12 and p.16) does not appear in the North zone project table (deck p.35), which lists Noida projects without it."}
+  - {type: hotel_margin_rounding, detail: "Taj The Trees EBITDA margin 42.2% (deck p.23) vs Rs 25 cr / Rs 60 cr = 41.7% (d). Probably rounding of the rupee figures; not resolved."}

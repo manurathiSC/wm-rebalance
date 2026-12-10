@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "NMDC",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 5,
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for NMDC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for NMDC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Three brokers reiterate/upgrade Buy with explicit upside: ICICI TP INR91 (+30%), Systematix TP INR96 (+37%), Motilal Oswal TP INR85 (+20%)",
+      "Company‑specific, near-term catalyst corroborated across brokers: normalization of railway evacuation/dispatches in 2HFY27 (Systematix flags stronger 4QFY27) converting production to sales",
+      "Commissioned 15mntpa slurry pipeline is a named, tangible lever; ramp‑up/utilisation expected to lift evacuation capacity and volumes (ICICI), with potential doubling discussed",
+      "Capacity roadmap with concrete targets anchors medium term: phase 1 to 60mt and phase 2 to 100mt by CY30; Motilal highlights EC limit increase toward ~100mtpa as a key trigger",
+      "Value‑addition projects (beneficiation and Nagarnar pellet plant commissioning) cited to improve realizations/EBITDA per tonne, reinforcing a volume‑led earnings recovery thesis tied to execution"
+    ],
+    "brs": [
+      "High‑magnitude legal overhang: ICICI cites contingent liabilities of INR161.9bn tied to MMDR/Karnataka mineral tax; Chhattisgarh demand revised to INR16.23bn with INR6bn deposit — outcome dependent on legal/legislative processes and flagged as a core dependency",
+      "Receivables concentration/recovery risk: NMDC Steel (NSL) outstanding ~INR15bn (after INR10.01bn repaid) with ECL of INR0.70bn; RINL trade receivables INR55.65bn — potential to materially weaken cash flows if recoveries lag",
+      "Operational execution risk: brokers warn recovery hinges on evacuation/logistics; if slurry pipeline/rail dispatches underperform, volumes and EBITDA remain depressed (Systematix calls logistics the single point of failure; ICICI echoes evacuation risk)",
+      "Commodity/realisation risk: sharp fall in iron ore prices or weaker offtake flagged by ICICI/Systematix; Motilal notes dependence on high prices to sustain realizations",
+      "Broker sentiment remains aligned on Buy with no fraud/enforcement actions flagged, indicating risks materially temper but do not overturn the thesis"
+    ],
+    "nps": [
+      "Commissioning of new Iron Ore Processing Plant, Slurry Pipeline and Pellet Plant in Bastar on 2026-09-28, a consummated project with ₹5,427 crore investment that expands processing capacity",
+      "Pellet capacity expansion plan to 24 MTPA announced on 2026-11-17, a company-specific strategic growth initiative (plans reported in multiple items on the same day)",
+      "Operational strength: November 2026 iron ore production at 6.01 MT vs 5.01 MT in November 2025 and sales at 4.52 MT (2026-12-01) indicating YoY volume growth",
+      "Further operating momentum: August 2026 production up 21% YoY to 4.07 MT with record outputs across Kirandul, Bacheli, Donimalai projects (2026-09-02)",
+      "Long-term demand visibility via MoU with Steel Exchange India for long-term iron ore procurement (2026-09-09)"
+    ],
+    "nns": [
+      "Landslide at NMDC mining waste dump in Dantewada, Chhattisgarh (2026-11-20) caused collapse and debris spread over forest land, disrupting the road to Lava village; alternative route exists and no fatalities reported",
+      "Potential environmental and financial impact: concerns over drinking water contamination, cleanup/repairs and remediation costs; causes under investigation by IIT Roorkee and IIT Bombay with a detailed assessment being prepared (2026-11-20)",
+      "Earnings soft patch: Q2 FY27 profit declined 1.1% with shares down 2.3% on results day (2026-11-13), indicating modest company-specific negative market reaction despite revenue up 4.1%",
+      "Strategic pause: NMDC halted planned nickel mining and overseas acquisition forays due to global oversupply (2026-10-19), tempering diversification efforts"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 17,
+      "news": 0
+    },
+    "max_age_days": 17,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for NMDC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NMDC/broker/Q2FY27/score_94d0b071841b8c67e405745a_n3.json",
+      "anchor_date": "2026-11-14",
+      "age_days": 17,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "94d0b071841b8c67e405745a",
+          "6758926e191ae67fd6c1a569",
+          "4539f54b8f53a85ab1870b33"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NMDC/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

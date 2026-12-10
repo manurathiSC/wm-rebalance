@@ -1,0 +1,85 @@
+{
+  "part": "combined",
+  "ticker": "BIRET",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 7,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for BIRET"
+    ],
+    "rss": [
+      "no concall score found for BIRET"
+    ],
+    "bos": [
+      "no broker score for BIRET in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for BIRET in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Sep 23 article: Brookfield India Real Estate Trust (via Kairos Properties) acquired office units 501-503 and 601-604 in the Delphi building, Powai, for Rs 75.2 crore, lifting ownership from 80% to 86% GLA with completion targeted in Q3 FY2027 — a specific, named asset-level expansion",
+      "The same coverage ties to a major Powai GCC development plan: Rs 9,000 crore to build ~2 million sq ft for a multinational bank with a 20-year lease, billed as Asia’s largest GCC and completing by 2029 — a credible, material long-term demand and visibility positive",
+      "Both positive items clear the +0.2 margin filter (positivity ~0.95) and are company-specific; duplicate reporting on Sep 23 is treated as one underlying event per the rubric",
+      "Oct 7 article on Brookfield’s logistics entry is group-level and not clearly an injection into the REIT; supportive context but not the primary driver of the score"
+    ],
+    "nns": [
+      "Oct 12 article: Morgan Stanley downgraded Brookfield India REIT from Equal-Weight to Underweight and cut the price target to Rs 330 from Rs 340 (margin −0.9), explicitly citing weak acquisition-led growth and leverage risks",
+      "The downgrade is company-specific and could influence investor perception and cost of capital even without an operational incident",
+      "Context in the same report notes YTD share decline of ~2.2% and contrasts with a broader ‘Buy’ median across brokers, framing this as a single-broker negative rather than a sector-wide or enforcement issue"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for BIRET"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for BIRET in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BIRET/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

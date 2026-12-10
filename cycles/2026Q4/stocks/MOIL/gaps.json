@@ -1,0 +1,23 @@
+[
+ {
+  "ticker": "MOIL",
+  "field": "concall_s3",
+  "why_needed": "management narrative",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in transcript (raw text, no S3 summary)"
+ },
+ {
+  "ticker": "MOIL",
+  "field": "qs",
+  "why_needed": "QS for the results quarter",
+  "tried": "S3 combined",
+  "status": "target_period Q1FY27 (not Q2FY27)"
+ },
+ {
+  "ticker": "MOIL",
+  "field": "qs_as_of",
+  "why_needed": "fresh QS",
+  "tried": "S3 combined",
+  "status": "as_of 2026-09-07 before results_cutoff"
+ }
+]

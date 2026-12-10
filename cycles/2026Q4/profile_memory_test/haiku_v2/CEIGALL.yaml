@@ -1,0 +1,102 @@
+ticker: CEIGALL
+status: draft_haiku
+built_on: 2026-12-10
+since_document_check: "web check skipped in pilot"
+sources_used:
+  - {path: "cycles/2026Q4/stocks/CEIGALL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 and H1 FY27 (quarter and half year ended 30-Sep-2026); standalone and consolidated; p.1 cover letter dated 5-Nov-2026", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/OverallSummary_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/Pos_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json", kind: concall_summary_positives, period: "Q2 FY27 (folder Q2FY27)", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/Neg_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json", kind: concall_summary_negatives, period: "Q2 FY27 (folder Q2FY27)", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/stocks/CEIGALL/concall/Q2FY27/Plan_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json", kind: concall_summary_plans, period: "Q2 FY27 (folder Q2FY27)", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/profile_memory_test/memory_drafts.yaml (CEIGALL entry only)", kind: memory_draft, period: "written 2026-12-09 from memory", doc_date: "n/a"}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Roads EPC and HAM fit the EPC template (roads 55% of order book). Tariff-based transmission and renewables (DBFOT and tariff-based 86,664 mn, about 38% of order book) and metro/industrial are different business types. Memory draft said 'fits'; not supported by the deck."
+template_fit_source: "deck p.35 (order book by sector and revenue model), deck p.24"
+segments:
+  - {name: "Roads, highways, expressways, flyovers, bridges (EPC and HAM)", what_it_does: "core road construction under EPC and HAM; NHAI is the main authority on the listed projects", share: "roads 55% of order book; no revenue split in deck", base: "order book at 30-Sep-2026", source: "deck p.35, p.21, p.23"}
+  - {name: "HAM (hybrid annuity) road projects", what_it_does: "build road assets paid by annuity; mature ones now being sold (see HAM monetisation)", share: "HAM 84,095 mn = 37.1% of order book (d)", base: "order book at 30-Sep-2026", source: "deck p.23, p.35"}
+  - {name: "Tariff-based transmission (T&D)", what_it_does: "power transmission lines and substations under TBCB; Jam Khambhaliya to Jamnagar (LoI from RECPDCL); Velgaon 400/220 kV GIS substation", share: "T&D 21% of order book (deck p.35); DBFOT and tariff-based 86,664 mn = 38.2% (d)", base: "order book at 30-Sep-2026", source: "deck p.13, p.18, p.24, p.35"}
+  - {name: "Renewables (solar PPAs, BESS)", what_it_does: "solar PV PPAs (337 MW MSEDCL; 130 MW SPP; 600 MWac Morena with BESS, not started); 150 MW standalone BESS for PSPCL; 10 MW commissioned in Maharashtra", share: "renewables 16% of order book (deck p.35)", base: "order book at 30-Sep-2026", source: "deck p.18, p.24, p.34, p.35"}
+  - {name: "Metro and rail", what_it_does: "elevated viaducts and stations: UPMRC Kanpur and Agra, JMRC Jaipur Phase II", share: "metro 4% of order book (deck p.35)", base: "order book at 30-Sep-2026", source: "deck p.12, p.21, p.35"}
+  - {name: "Industrial infrastructure", what_it_does: "internal roads for GMADA Aerotropolis; Bulk Drug Park at Una, Himachal Pradesh (Rs 225 cr order)", share: "industrial 3% of order book (deck p.35)", base: "order book at 30-Sep-2026", source: "deck p.18, p.21, p.34, p.35"}
+  - {name: "Airport runways", what_it_does: "runway resurfacing (Halwara Air Force station); named as a diversification target", share: "not_in_this_document", base: "n/a", source: "deck p.16, p.17, p.30"}
+  - {name: "Bus terminal (DBFOT)", what_it_does: "Kanpur Central bus terminal on DBFOT basis with UPSRTC", share: "1,430 mn balance order book = 0.6% (d)", base: "order book at 30-Sep-2026", source: "deck p.24"}
+  - {name: "Frontier Highway NH-913 (Arunachal Pradesh)", what_it_does: "EPC road packages on NH-913; deck lists six EPC items; the concall calls them a JV win", share: "six EPC items total 31,284 mn = 13.8% of order book (d); deck p.34 says five contracts Rs 2,423 cr (see flags)", base: "order book at 30-Sep-2026", source: "deck p.22, p.34; concall: Pos_CEIGALL item 'Healthy Order Inflows'"}
+  - {name: "Overseas subsidiaries (Singapore and UAE)", what_it_does: "global footprint expanded through subsidiaries in 2026; no revenue or activity described in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.10, p.11"}
+  - {name: "RK Infra", what_it_does: "50% stake acquired in 2024; business and revenue not described in the documents read", share: "50% stake", base: "n/a", source: "deck p.11"}
+  - {name: "HAM assets under monetisation (Malout-Abohar, Bathinda-Dabwali, Jalbehra-Shahbad)", what_it_does: "mature HAM assets; 100% equity to be sold to long-term investors (InvITs, funds); Malout-Abohar sale complete", share: "equity invested 992 / 841 / 852 mn (deck p.25)", base: "equity invested per asset", source: "deck p.25, p.36"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated revenue Rs 10,225 mn, +26.8% YoY; EBITDA Rs 1,740 mn (17.0% margin, +53.2%); PAT Rs 922 mn (9.0% margin, +64.1%)", period: "Q2 FY27", base: consolidated, source: "deck p.32, p.6"}
+  - {fact: "H1 FY27 consolidated revenue Rs 19,921 mn, +21.1%; EBITDA Rs 3,174 mn (15.9%); PAT Rs 1,560 mn, +45.1%", period: "H1 FY27", base: consolidated, source: "deck p.33"}
+  - {fact: "Standalone Q2 FY27 revenue Rs 9,745 mn, +23.8%; EBITDA Rs 1,305 mn (13.4%); PAT Rs 820 mn (8.4%)", period: "Q2 FY27", base: standalone, source: "deck p.32, p.7"}
+  - {fact: "Order book Rs 226,811 mn (Rs 22,681 cr) at 30-Sep-2026, up from Rs 185,543 mn at FY26 end; 'strong revenue visibility'", period: "30-Sep-2026", base: group, source: "deck p.6, p.20"}
+  - {fact: "Order inflow Rs 52,047 mn in the period; deck labels it H1 FY27 on p.20 and Q2 FY27 on p.34 (see flags)", period: "H1 FY27 or Q2 FY27", base: "not stated", source: "deck p.20, p.34"}
+  - {fact: "HAM monetisation: Malout-Abohar 100% stake sold to Neo Asset Management; Bathinda-Dabwali binding offer signed; Jalbehra-Shahbad NBO signed (due diligence)", period: "as at deck date (Nov-2026)", base: "HAM assets", source: "deck p.25"}
+  - {fact: "Concall: about Rs 250 cr inflows and about Rs 540 cr debt reduction from Bathinda-Dabwali and Jalbehra-Shahbad, closures in the current and next quarter, before 31-Mar", period: "FY27", base: "HAM assets", source: "concall: Pos_CEIGALL item 'Capital Recycling and Debt Reduction'; Plan_CEIGALL item 'Management expects around INR250 crores'"}
+  - {fact: "Transmission: LoI from RECPDCL for Jam Khambhaliya-Jamnagar common transmission system (~300 km of 765/400 kV lines), 36-month build plus 35-year O&M, annual transmission charges Rs 6,087 mn", period: "LoI received in Q2 FY27", base: "project", source: "deck p.13"}
+  - {fact: "Renewables and transmission: about Rs 143 cr turnover this year against none last year (concall); 10 MW solar commissioned ahead of schedule (147 MW MSKVY 2.0 project)", period: "FY27 to date", base: "segment", source: "concall: Plan_CEIGALL item 'Revenue growth is expected to continue being driven'; deck p.34"}
+  - {fact: "Early completion: 3 projects earned Rs 345.8 mn bonus in total (70.0 + 104.8 + 171.0 mn) (d)", period: "cumulative", base: "projects", source: "deck p.29"}
+  - {fact: "Concall: management reiterates at least 15% revenue growth in FY27 and expects to beat it; EBITDA margin guidance unchanged, expected to be exceeded", period: "FY27", base: "not stated", source: "concall: Pos_CEIGALL item 'Positive Growth Outlook'"}
+memory_draft_check:
+  - {claim: "Road and highway EPC + HAM; NHAI main client", verdict: confirmed, evidence_quote: "Authority: NHAI on the EPC and HAM order book lists", same_base: yes, source: "deck p.21, p.23"}
+  - {claim: "Base: Ludhiana, Punjab", verdict: not_in_document, note: "no head-office address in the deck; 'humble beginnings in Punjab' (p.10) and Punjab projects only", source: "deck p.10"}
+  - {claim: "Listing: IPO around Aug-Sep 2024", verdict: not_in_document, evidence_quote: "2024 ... Listed on BSE & NSE", note: "year 2024 matches; month not stated in the deck", source: "deck p.11"}
+  - {claim: "Other work: some airport runways / metro / special bridges", verdict: confirmed, evidence_quote: "Airport Runways; Kanpur Metro; AYODHYA BYPASS 4200 meter bridge over Saryu River", same_base: yes, source: "deck p.17, p.12"}
+  - {claim: "Order book around Rs 10,000-13,000 cr", verdict: changed, evidence_quote: "Our order book stood at INR 2,26,811 million as on September 30, 2026", same_base: yes, source: "deck p.6; deck p.20"}
+kpis:
+  - {id: order_book, name_in_document: "Order Book", unit: "Rs mn", disclosed: yes, where: "deck p.6, p.20, p.21-24", kind: own, latest: {value: 226811, period: "30-Sep-2026", base: group, source: "deck p.20"}}
+  - {id: order_inflow, name_in_document: "Order Inflow", unit: "Rs mn", disclosed: yes, where: "deck p.20, p.34", kind: own, latest: {value: 52047, period: "H1 FY27 (p.20) or Q2 FY27 (p.34): conflict, see flags", base: "not stated", source: "deck p.20; deck p.34"}}
+  - {id: book_to_bill, name_in_document: "Book to Bill Ratio (x)", unit: x, disclosed: yes, where: "deck p.20, p.38", kind: own, latest: {value: 4.8, period: "FY26", base: "standalone revenue (d): 185,543 / 38,693 = 4.80", source: "deck p.20, p.39"}}
+  - {id: order_mix_epc_ham_dbfot, name_in_document: "Order Book Details (EPC, HAM, DBFOT and tariff)", unit: "Rs mn", disclosed: yes, where: "deck p.22, p.23, p.24", kind: own, latest: {value: "EPC 56,051; HAM 84,095; DBFOT and tariff 86,664", period: "30-Sep-2026", base: "order book", source: "deck p.22, p.23, p.24"}}
+  - {id: revenue_growth, name_in_document: "Revenue From Operations YoY", unit: "% YoY", disclosed: yes, where: "deck p.32, p.33", kind: own, latest: {value: 26.8, period: "Q2 FY27 (H1 FY27: 21.1%)", base: consolidated, source: "deck p.32"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA Margin (%)", unit: "%", disclosed: yes, where: "deck p.32, p.33", kind: own, latest: {value: 17.0, period: "Q2 FY27 (H1 FY27: 15.9%)", base: consolidated, source: "deck p.32"}}
+  - {id: net_debt, name_in_document: "Net Debt (A-B-C)", unit: "Rs mn", disclosed: yes, where: "deck p.36", kind: own, latest: {value: 13518, period: "30-Sep-2026", base: consolidated, source: "deck p.36 (its own lines give 13,785: see flags)"}}
+  - {id: nwc_days, name_in_document: "Net Working Capital Days", unit: days, disclosed: yes, where: "deck p.43", kind: own, latest: {value: 49, period: "FY26", base: consolidated, source: "deck p.43 (d): inventory 11 + debtor 64 + WIP 98 - creditor 124 = 49"}}
+  - {id: ham_equity_requirement, name_in_document: "not in deck (concall figure)", unit: "Rs cr", disclosed: yes, where: "concall only", kind: own, latest: {value: 2632, period: "total portfolio equity requirement", base: "n/a", source: "concall: Plan_CEIGALL item 'total equity requirement'"}}
+guidance:
+  - {item: "Revenue growth FY27", status: given, value: "at least 15%, expected to be beaten", source: "concall: Pos_CEIGALL 'Positive Growth Outlook'; Plan_CEIGALL item on 15% growth"}
+  - {item: "EBITDA margin FY27", status: given, value: "unchanged, expected to be exceeded (level not stated in documents read)", source: "concall: Pos_CEIGALL 'Positive Growth Outlook'"}
+  - {item: "Order inflow FY27", status: given, value: "Rs 6,000 cr; about Rs 5,400 cr achieved; more than Rs 10,000 cr tendered", source: "concall: Pos_CEIGALL 'Healthy Order Inflows'; Plan_CEIGALL item on FY27 guidance"}
+  - {item: "HAM monetisation inflow and debt reduction", status: given, value: "about Rs 250 cr inflow and about Rs 540 cr debt reduction; closures before 31-Mar", source: "concall: Pos_CEIGALL 'Capital Recycling'; Plan_CEIGALL"}
+  - {item: "Renewables and transmission turnover FY27", status: given, value: "about Rs 143 cr this year (none prior year)", source: "concall: Plan_CEIGALL"}
+  - {item: "Lakadia / transmission project start", status: given, value: "start targeted before 31-Mar (management calls the schedule aggressive)", source: "concall: Plan_CEIGALL"}
+  - {item: "Capacity", status: not_in_this_document, value: null, source: "deck (whole); concall summaries do not state capacity"}
+  - {item: "Capex FY27-FY29", status: not_in_this_document, value: null, source: "deck (whole); concall summaries show only the HAM equity plan"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Order book Rs 226,811 mn (Rs 22,681 cr): EPC 56,051 + HAM 84,095 + DBFOT and tariff 86,664 = 226,810 mn (d; Rs 1 mn rounding)", balance_sheet_date: "30-Sep-2026", base: group, source: "deck p.20, p.22, p.23, p.24"}
+  - {fact: "Consolidated Q2 FY27 revenue 10,225 mn, EBITDA 1,740 mn, PAT 922 mn; H1 FY27 revenue 19,921 mn, EBITDA 3,174 mn, PAT 1,560 mn", period: "Q2 and H1 FY27", base: consolidated, source: "deck p.32, p.33"}
+  - {fact: "FY26 consolidated revenue 40,224 mn, EBITDA 5,854 mn, PAT 3,089 mn; FY26 standalone revenue 38,693 mn, PAT 3,052 mn", period: "FY26", base: "consolidated and standalone", source: "deck p.39"}
+  - {fact: "Net debt Rs 13,518 mn at 30-Sep-2026 as printed; total debt 17,303 mn, cash 3,518 mn", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "deck p.36 (flag: 13,785 from its own lines; cash 3,181 on p.41)"}
+  - {fact: "Standalone total debt 4,358 mn at 30-Sep-2026 (4,123 at Mar-26)", balance_sheet_date: "30-Sep-2026", base: standalone, source: "deck p.36"}
+  - {fact: "Total equity: consolidated 22,938 mn; standalone 22,469 mn at H1 FY27", balance_sheet_date: "30-Sep-2026", base: "both", source: "deck p.40, p.41"}
+  - {fact: "HAM monetisation: equity invested Rs 992 mn (Malout-Abohar), 841 mn (Bathinda-Dabwali), 852 mn (Jalbehra-Shahbad); last two total Rs 169.3 cr (d)", base: "HAM assets", source: "deck p.25"}
+  - {fact: "Concall: HAM equity requirement total Rs 2,632 cr; Rs 669 cr infused; Rs 161 cr current-year; Rs 1,801 cr still to fund", base: "HAM portfolio", source: "concall: Plan_CEIGALL item 'total equity requirement' (flag: period of the 700 cr figure)"}
+  - {fact: "Transmission project total cost Rs 57,000 mn incl. GST (deck p.13) or Rs 45,000 mn (deck p.18, p.24); annual transmission charges Rs 6,087 mn", base: "project", source: "deck p.13, p.18, p.24 (flag)"}
+  - {fact: "Renewables: 337 MW MSEDCL PPAs; 150 MW BESS (PSPCL) worth Rs 3,750 mn; cumulative renewables order value Rs 36,840 mn", base: "order book", source: "deck p.18"}
+  - {fact: "Gap: share count, share price and market cap are not in the documents read", base: "n/a", source: "gap"}
+break_signals:
+  - {signal: "Consolidated net cash from operations H1 FY27 Rs -4,302 mn, vs FY26 Rs -913 mn and FY25 Rs -5,196 mn; H1 change in working capital Rs -7,015 mn", source: "deck p.42"}
+  - {signal: "Standalone net cash from operations H1 FY27 Rs -217 mn, vs FY26 Rs +4,569 mn", source: "deck p.42"}
+  - {signal: "Consolidated total debt Rs 17,303 mn at 30-Sep-26 vs Rs 15,723 mn at 31-Mar-26: +1,580 mn, +10% in six months (d)", source: "deck p.36"}
+  - {signal: "Standalone contract assets Rs 15,664 mn (H1 FY27) vs Rs 14,126 mn (FY26) and Rs 8,717 mn (FY25); consolidated Rs 16,015 mn", source: "deck p.40, p.41"}
+  - {signal: "Consolidated finance cost Q2 FY27 Rs 428 mn vs Rs 373 mn in Q2 FY26, +14.7% (d)", source: "deck p.32"}
+  - {signal: "Morena solar (600 MWac with BESS, Rs 14,875 mn) at 0.00% completion; concall: launch this year looks difficult, transmission-line contractor not yet finalised", source: "deck p.24; concall: Neg_CEIGALL item 'Delays in Renewable Project Execution'"}
+  - {signal: "Concall: HAM projects pay only 40% of billing from NHAI in the first half; weak near-term cash conversion", source: "concall: Neg_CEIGALL item 'Weak Near-Term Cash Conversion from HAM Project Billing Structure'"}
+web_facts: []                             # web check skipped in pilot
+flags:
+  - {type: label_source, detail: "business_type label taken from the memory draft; config/business_types.yaml was not opened (pilot: listed files only)"}
+  - {type: total_mismatch, detail: "Net debt 30-Sep-26: deck p.36 prints 13,518 mn; its own lines give total debt 17,303 less cash 3,518 = 13,785 mn (d). Both pages p.36."}
+  - {type: total_mismatch, detail: "Cash 30-Sep-26: deck p.36 prints 3,518 mn (consolidated); deck p.41 consolidated cash 2,004 + bank balances 1,177 = 3,181 mn (d)"}
+  - {type: two_figures, detail: "Transmission project (Jam Khambhaliya-Jamnagar / Lakadia) total cost: Rs 57,000 mn incl. GST (deck p.13) vs Rs 45,000 mn (deck p.18, p.24, p.34) vs Rs 49,068 mn 'project value' (deck p.18). Concall Pos gives Rs 5,700 cr incl. GST; concall Plan gives EPC value Rs 5,300 cr incl. GST. Not reconciled."}
+  - {type: two_figures, detail: "Frontier Highway NH-913 EPC: deck p.34 says five contracts aggregating Rs 2,423 cr; deck p.22 lists six items totalling 31,284 mn (Rs 3,128 cr, d). Concall Pos also says five packages, Rs 3,128 cr."}
+  - {type: two_figures, detail: "Order inflow Rs 52,047 mn: deck p.20 labels it H1 FY27; deck p.34 labels it Q2 FY27. Roll-forward of order book (d): 226,811 - 185,543 + 19,921 = 61,189 if H1 revenue burned the book; not reconcilable from the documents."}
+  - {type: two_figures, detail: "HAM equity: concall Plan says Rs 161 cr contributed this year and also Rs 700 cr to be invested this year; Rs 669 + 161 + 1,801 = 2,631 (d) vs total 2,632. Future years 700 + 730 + 397 = 1,827 vs 1,801 still to fund (d). Periods unclear."}
+  - {type: rounding, detail: "Order book composition on deck p.35 sums to 99% (sector: 55+16+4+21+3; revenue model 37+25+37). Geographic split on p.35 labels sum to 94%. Revenue model from order book (d): HAM 37.1%, EPC 24.7%, tariff/DBFOT 38.2%, so the 37% tariff figure looks low."}
+  - {type: basis, detail: "Book-to-bill 4.8x (p.20, p.38) reproduces only on standalone revenue: 185,543 / 38,693 = 4.80 (d); on consolidated FY26 revenue 40,224 it is 4.61 (d)."}
+  - {type: rollforward, detail: "Order book FY26 roll-forward (d): 108,062 + 113,320 - 38,693 = 182,689 vs 185,543 reported (p.20, p.38). Gap 2,854 mn not explained."}
+  - {type: unreadable, detail: "Deck p.26 state revenue-mix labels cannot be matched to values in the text extraction (Punjab 49.3% on p.26 vs Punjab 24.41% FY24 on the same page). Not used. Deck p.38 ROE/ROCE and debt-to-equity charts not mapped to years; not used."}
+  - {type: memory_conflict, detail: "Memory draft said template 'fits'; deck does not support that for the whole business (see template_fit_reason)."}
+  - {type: gap, detail: "Share count, share price, market cap and capacity (MTPA) not in the documents read. Full concall transcript not read (summaries only)."}
+  - {type: concall_vs_deck, detail: "Concall 'about 5,400 cr achieved' order inflow toward Rs 6,000 cr FY27 guidance (concall Pos) vs deck H1 Rs 5,205 cr (52,047 mn): consistent only if about Rs 200 cr came after 30-Sep (not stated)."}

@@ -1,0 +1,87 @@
+ticker: BIRET
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BIRET/ppt/Q2FY27/PPT_BIRET_Q2FY27_a7e65833362596ff6954c8be.json", kind: deck, period: "Q2 FY27 / H1 FY27 (figures at 30-Sep-26 unless stated)", doc_date: 2026-11-02}
+business_type: rent_owner
+template_fit: fits
+template_fit_reason: "Office REIT: leased office and SEZ space, valued on NAV and paid out as distributions (DPU). Fits the rent_owner label."
+template_fit_source: "deck p.1, p.3, p.12, p.22"
+holding_company: false
+segments:
+  - {name: "Ecoworld, Bengaluru (ORR)", what_it_does: "office park, 87 per cent REIT economic interest; 7.1 MSF operating area, 95 per cent committed occupancy, WALE 6.4 yrs", share: "29 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13"}
+  - {name: "Downtown Powai, Mumbai", what_it_does: "IT/commercial (50 per cent, 2.9 MSF) and SEZ (100 per cent, 1.6 MSF); 4.5 MSF operating, 96 per cent committed occupancy", share: "17 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13"}
+  - {name: "Candor TechSpace N2, Noida", what_it_does: "office, 100 per cent; 4.0 MSF operating, 92 per cent committed occupancy at 30-Sep-26 (94 per cent at 31-Mar-26, 96 per cent at 30-Jun-26)", share: "11 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13, p.29"}
+  - {name: "Candor TechSpace G2, Gurugram", what_it_does: "office, 72 per cent; 4.1 MSF operating, 84 per cent committed occupancy", share: "10 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13, p.28"}
+  - {name: "Candor TechSpace G1, Gurugram", what_it_does: "office, 50 per cent; 3.8 MSF operating, 93 per cent committed occupancy", share: "7 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13"}
+  - {name: "Candor TechSpace N1, Noida", what_it_does: "office, 100 per cent; 2.0 MSF operating, 95 per cent committed occupancy", share: "7 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13"}
+  - {name: "Candor TechSpace K1, Kolkata", what_it_does: "office, 100 per cent (3); 3.2 MSF operating, 98 per cent committed occupancy; 2.7 MSF development potential (4)", share: "not_in_this_document (within Others 14 per cent)", base: "n/a", source: "deck p.12, p.13"}
+  - {name: "Worldmark, New Delhi", what_it_does: "office, 50 per cent; 1.5 MSF operating, 95 per cent committed occupancy, in-place rent Rs 236 psf", share: "5 per cent of at-share GAV", base: "at-share GAV, 30-Sep-26", source: "deck p.12, p.13"}
+  - {name: "Worldmark Gurugram, Airtel Center, Pavilion Mall, GBKC Floors", what_it_does: "office and retail assets at 50 to 100 per cent; Pavilion Mall 70 per cent occupancy; Airtel Center WALE 0.6 yrs; GBKC Floors in Mumbai, rent Rs 371 psf, acquired from execution of its SPA", share: "not_in_this_document (within Others 14 per cent)", base: "n/a", source: "deck p.12, p.13, p.28 (fn 2)"}
+  - {name: "North Commercial Portfolio (equity accounted)", what_it_does: "3.3 MSF portfolio acquired from Bharti Group; REIT 50 per cent economic interest; OLR Rs 2,972 mn H1 FY27, NOI Rs 2,755 mn H1 FY27; debt Rs 30.0 bn at 100 per cent", share: "not_in_this_document (no at-share GAV in pack)", base: "n/a", source: "deck p.3 (note), p.8 (fn 1), p.10, p.33, p.34"}
+  - {name: "Sponsor pipeline (not REIT-owned)", what_it_does: "Bluegrass, Pune (2.0 MSF, sponsor 37.5 per cent economic interest) and Waterstones, Mumbai (1.4 MSF); acquisition options only per deck", share: "n/a (not in REIT GAV)", base: "n/a", source: "deck p.3, p.10"}
+  - {name: "Development and value-add", what_it_does: "K1 development potential 2.7 MSF (incl. 0.6 MSF under development); Ecoworld Campus 3 value-add 0.7 MSF, area being rationalised to 70 per cent efficiency", share: "not_in_this_document", base: "n/a", source: "deck p.12 (fn 4, fn 6)"}
+  - {name: "Mixed-use development (K1 Kolkata)", what_it_does: "0.6 MSF mixed-use development in which REIT holds 72 per cent", share: "not_in_this_document", base: "n/a", source: "deck p.12 (fn 3)"}
+company_leads_with:
+  - {fact: "Q2 FY27 gross leasing 1.604 MSF (1.079 MSF new, 0.525 MSF renewals) at Rs 98 psf, re-leasing spread 16 per cent, average term 9.8 yrs; SEZ 0.97 MSF of the total", period: "Q2 FY27", base: "office areas excl. amenity, portfolio", source: "deck p.5, p.30"}
+  - {fact: "Q2 FY27 NOI Rs 7,672 mn, +50.6% YoY (Q2 FY26 Rs 5,094 mn). Of the Rs 2,578 mn increase, Rs 2,181 mn (d 85 per cent) comes from Ecoworld and GBKC Floors SPV; same-store NOI gain Rs 397 mn (+7.8 per cent)", period: "Q2 FY27 vs Q2 FY26", base: "REIT consolidated property income, excl. North Commercial", source: "deck p.18"}
+  - {fact: "Q2 FY27 DPU Rs 5.70, +9 per cent YoY; dividend component 30 per cent of DPU (Q2 FY26 16 per cent, Q2 FY24 0 per cent)", period: "Q2 FY27", base: "REIT", source: "deck p.4, p.8, p.9"}
+  - {fact: "Committed occupancy 93 per cent at 30-Sep-26 (30,058 KSF leased of 32,264 KSF operating); WALE 6.9 yrs; in-place rent Rs 107 psf", period: "30-Sep-26", base: "portfolio assets", source: "deck p.12, p.28"}
+  - {fact: "FY28E expiries 2,578 KSF, 11 per cent of gross rentals; 1.2 MSF already committed against future expiries (H2 FY27 / FY28); Airtel Center expiry 693 KSF = 100 per cent of its rentals in FY28E", period: "FY28E", base: "office areas excl. amenity", source: "deck p.15, p.27, p.28"}
+  - {fact: "H1 FY27 REIT cash receipts Rs 9,728 mn: shareholder interest Rs 3,424 mn and repayment of shareholder debt Rs 4,075 mn (together d 77 per cent); dividends Rs 2,228 mn (d 23 per cent)", period: "H1 FY27", base: "REIT", source: "deck p.21"}
+  - {fact: "Q2 FY27 NDCF distributable Rs 4,730 mn, Rs 5.70 per unit; H1 FY27 Rs 9,378 mn, Rs 11.30 per unit", period: "Q2 / H1 FY27", base: "REIT", source: "deck p.21"}
+kpis:
+  - {id: dpu, name_in_document: "DPU", unit: "Rs per unit", disclosed: yes, where: "deck p.4, p.8, p.21", kind: own, latest: {value: 5.70, period: "Q2 FY27", base: REIT, source: "deck p.8"}}
+  - {id: noi, name_in_document: "Net Operating Income (NOI)", unit: "Rs mn", disclosed: yes, where: "deck p.8, p.18, p.19, p.20", kind: own, latest: {value: 7672, period: "Q2 FY27", base: "portfolio, excl. North Commercial", source: "deck p.18"}}
+  - {id: committed_occupancy, name_in_document: "Committed Occupancy", unit: "%", disclosed: yes, where: "deck p.4, p.12, p.28, p.29", kind: own, latest: {value: 93, period: "30-Sep-26", base: "portfolio assets", source: "deck p.12"}}
+  - {id: wale, name_in_document: "WALE (Yrs.)", unit: "years", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 6.9, period: "30-Sep-26", base: "portfolio, area-weighted; assumes renewal options exercised (deck glossary p.38)", source: "deck p.12, p.38"}}
+  - {id: in_place_rent, name_in_document: "In-Place Rent (Rs PSF)", unit: "Rs psf per month", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 107, period: "30-Sep-26", base: "portfolio assets", source: "deck p.12"}}
+  - {id: re_leasing_spread, name_in_document: "Re-leasing spread", unit: "%", disclosed: yes, where: "deck p.5, p.6, p.26", kind: own, latest: {value: 16, period: "Q2 FY27", base: "office areas excl. amenity", source: "deck p.5"}}
+  - {id: gross_leasing, name_in_document: "Gross Leasing", unit: "MSF", disclosed: yes, where: "deck p.4, p.5, p.30, p.31", kind: own, latest: {value: 1.604, period: "Q2 FY27", base: portfolio, source: "deck p.5"}}
+  - {id: nav_per_unit, name_in_document: "NAV", unit: "Rs per unit", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 392, period: "30-Sep-26", base: "not stated (basis not given)", source: "deck p.8"}}
+  - {id: gav, name_in_document: "Gross Asset Value", unit: "Rs bn", disclosed: yes, where: "deck p.8, p.12, p.13", kind: own, latest: {value: 604, period: "30-Sep-26", base: "portfolio assets, valuer's mark", source: "deck p.12"}}
+  - {id: ltv, name_in_document: "LTV excluding shareholder instruments", unit: "%", disclosed: yes, where: "deck p.4 (dry powder at 32.5 per cent LTV), p.23", kind: own, latest: {value: 26.7, period: "30-Sep-26", base: "GAV basis; 50 per cent of North Commercial GAV", source: "deck p.23"}}
+  - {id: avg_cost_of_debt, name_in_document: "AVERAGE INTEREST RATE", unit: "%", disclosed: yes, where: "deck p.23, p.34", kind: own, latest: {value: 7.3, period: "30-Sep-26", base: "portfolio", source: "deck p.23"}}
+  - {id: dividend_share, name_in_document: "DIVIDEND AS % OF DPU", unit: "%", disclosed: yes, where: "deck p.4, p.8, p.9", kind: own, latest: {value: 30, period: "Q2 FY27", base: "REIT", source: "deck p.9"}}
+  - {id: top10_tenant_share, name_in_document: "TOP 10 TENANTS", unit: "% gross contracted rentals", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 29, period: "30-Sep-26", base: "gross contracted rentals (see flags on the row sum)", source: "deck p.14"}}
+guidance:
+  - {item: "Dividend component", status: given, value: "deck title p.9: initiatives slated to further improve dividends in the near term; Rs 4,800 mn reserves held for further upside (p.4)", source: "deck p.4, p.9"}
+  - {item: "Interest rate impact", status: given, value: "repo rate +25 bps impact expected after Q2 FY27 (not quantified in deck)", source: "deck p.23 (fn 2)"}
+  - {item: "Sustainability-linked targets (approved SPTs)", status: given, value: "renewable power 40 per cent H1 FY27 vs 80 per cent FY28 and 97 per cent FY30; water recycling 45 per cent vs 52 per cent FY28 and 57 per cent FY30", source: "deck p.16"}
+  - {item: "Acquisitions", status: given, value: "dry powder Rs 34 bn for future growth (at 32.5 per cent LTV); sponsor pipeline named (Bluegrass, Waterstones, North Commercial consolidation); no timing stated", source: "deck p.4, p.10"}
+  - {item: "Distribution policy and DPU guidance", status: not_in_this_document, value: null, source: "deck (whole); concall not in pack"}
+  - {item: "Capex and development spend", status: not_in_this_document, value: null, source: "deck (whole); K1 2.7 MSF potential shown with no capex"}
+  - {item: "Leasing and occupancy outlook", status: not_in_this_document, value: null, source: "deck (whole); 6M FY27/28 commitments shown (p.28) but no target"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "NAV Rs 392 per unit at 30-Sep-26 (basis not stated in deck)", source: "deck p.8"}
+  - {fact: "GAV Rs 604 bn (portfolio assets, 30-Sep-26); North Commercial Portfolio at 50 per cent not shown in this total", base: "portfolio assets", source: "deck p.8, p.12"}
+  - {fact: "Units outstanding not stated in deck. Implied about 830 mn: Q2 distributable Rs 4,730 mn / Rs 5.70 = 830 mn (d); H1 Rs 9,378 mn / Rs 11.30 = 830 mn (d)", share_count: "derived, not stated", source: "deck p.21"}
+  - {fact: "Total equity Rs 218,367 mn (equity Rs 183,997 mn + NCI Rs 34,370 mn); borrowings Rs 155,796 mn (incl. CCD/NCD held by external holders); cash and equivalents Rs 15,127 mn", balance_sheet_date: "30-Sep-26", base: "REIT consolidated, NCP equity accounted (Rs 8,280 mn)", source: "deck p.22"}
+  - {fact: "Gross debt: portfolio Rs 145.5 bn at 7.3 per cent; North Commercial Rs 30.0 bn (100 per cent); REIT shareholder debt/NCD Rs 50.1 bn (portfolio)", balance_sheet_date: "30-Sep-26", base: "portfolio assets; NCP at 100 per cent", source: "deck p.23, p.34"}
+  - {fact: "Debt maturity: FY27 Rs 2.7 bn, FY28 Rs 4.5 bn, FY29 Rs 9.5 bn, FY30 Rs 8.8 bn, FY31+ Rs 120.6 bn portfolio (+ Rs 27.8 bn NCP); floating 87 per cent, fixed 13 per cent", balance_sheet_date: "30-Sep-26", source: "deck p.23"}
+  - {fact: "LTV 26.7 per cent excl. shareholder instruments; 28.7 per cent consolidated incl. partners' NCD/CCD liability and shareholder debt from REIT to Rostrum", balance_sheet_date: "30-Sep-26", source: "deck p.23 (fn 1)"}
+  - {fact: "H1 FY27 OLR Rs 14,360 mn; revenue from operations Rs 19,702 mn; NOI Rs 15,238 mn; EBITDA Rs 15,086 mn; cash flow from operations Rs 14,833 mn (SPV level)", period: "H1 FY27", base: "portfolio, excl. North Commercial", source: "deck p.19, p.20"}
+  - {fact: "H1 FY27 NOI North Commercial Portfolio Rs 2,755 mn; distribution received from NCP Rs 884 mn", period: "H1 FY27", base: "NCP at 50 per cent REIT interest", source: "deck p.20, p.33"}
+  - {fact: "Sponsor pipeline: Bluegrass Pune 2.0 MSF (sponsor 37.5 per cent), Waterstones Mumbai 1.4 MSF, no price or yield stated", source: "deck p.10"}
+  - {fact: "Market price of the unit, units outstanding and any market-value figure: not in pack", source: "gap"}
+  - {fact: "Concall for Q2 FY27 not in pack; guidance and the basis of the NAV are not confirmed beyond the deck", source: "gap"}
+break_signals:
+  - {signal: "Distributions lean on shareholder debt: H1 FY27 repayment of shareholder debt Rs 4,075 mn and interest Rs 3,424 mn, of Rs 9,728 mn received by the REIT (d 77 per cent); dividends Rs 2,228 mn (d 23 per cent)", source: "deck p.21"}
+  - {signal: "N2 committed occupancy down from 96 per cent (30-Jun-26) to 92 per cent (30-Sep-26); in Q2 FY27 N2 had 472 KSF of expiries against 376 KSF of new leasing and 1 KSF of renewals", source: "deck p.28, p.30"}
+  - {signal: "Pavilion Mall committed occupancy 70 per cent; Airtel Center WALE 0.6 yrs with 693 KSF (100 per cent of its rentals) expiring in FY28E", source: "deck p.12, p.27"}
+  - {signal: "FY28E expiries 2,578 KSF (11 per cent of rentals) vs 1,100 KSF in next six months (4 per cent); rent at expiry rises from Rs 118 psf to Rs 125 psf", source: "deck p.15, p.27"}
+  - {signal: "Mark-to-market spread on expiries falls from 14 per cent in H1 FY27 to 8 per cent in H2 FY27E (expected), before 10 per cent FY28E", source: "deck p.15"}
+  - {signal: "Debt is 87 per cent floating and 83 per cent of portfolio debt matures in FY31 or later (Rs 120.6 bn of Rs 145.5 bn)", source: "deck p.23"}
+  - {signal: "Concentration: Ecoworld 29 per cent and Downtown Powai 17 per cent of at-share GAV; top 10 tenants 29 per cent of rentals; BFSI 24 per cent of rentals by sector", source: "deck p.13, p.14"}
+  - {signal: "Q2 FY27 OLR growth of 52 per cent YoY is mostly perimeter (Rs 2,207 mn of Rs 2,473 mn from Ecoworld and GBKC SPV); organic NOI +7.8 per cent", source: "deck p.18"}
+web_facts: []
+flags:
+  - {type: total_mismatch_text, detail: "H1 FY27 revenue from operations row (deck p.19) says 'Rs 1,396 million YoY (45.5%) increase'. That is the CAM/direct expense change (4,464 - 3,068). The revenue change is Rs 6,554 mn, 49.8 per cent (d): 19,702 - 13,148."}
+  - {type: row_sum_mismatch, detail: "Top 10 tenants (deck p.14): contracted rental shares sum to 31 per cent (6+5+3+3+3+3+2+2+2+2) against 'Total 29%'; leased area shares sum to 30 per cent (7+6+2+2+2+4+2+2+1+2) against 'Total 29%'."}
+  - {type: leasing_early_commitments, detail: "Deck p.4 headline gives '1.6 MSF + 0.6 MSF early leasing', and footnote (1) gives 0.3 MSF plus 0.4 MSF = 0.7 MSF. Deck p.5 footnote (2) says the 1.6 MSF gross leasing includes 0.6 MSF commitments against future expiries. Not reconciled: the early-leasing figure is 0.6 MSF on p.4 and 0.7 MSF by footnote on p.4."}
+  - {type: dpu_composition_vs_cash_flow, detail: "DPU composition (deck p.8): interest on shareholder loan Rs 2.24, repayment of shareholder loan Rs 1.54, dividends Rs 1.72, other income Rs 0.20, total Rs 5.70. Q2 lines (deck p.21) at about 830 mn units (d): interest Rs 1,654 mn = Rs 1.99; repayment Rs 1,859 mn = Rs 2.24; dividends Rs 1,444 mn = Rs 1.74; cash utilisation Rs 170 mn = Rs 0.20. The interest and repayment labels appear swapped and the 1.54 does not map to any line."}
+  - {type: nav_vs_book, detail: "NAV Rs 392 per unit (deck p.8) x about 830 mn units (d, deck p.21) = Rs 325,000 mn. Total equity on the balance sheet is Rs 218,367 mn (Rs 183,997 mn excl. NCI) (deck p.22). The NAV basis is not stated in the deck; the units figure is derived, not disclosed."}
+  - {type: per_unit_pat, detail: "Existing PAT Rs 1,400 mn shown as Rs 1.8 per unit (deck p.9). At about 830 mn units (d, from deck p.21) that is Rs 1.69 per unit. Post-scheme Rs 1,800 mn / Rs 2.2 is consistent with about 830 mn (d Rs 2.17)."}
+  - {type: ltv_two_bases, detail: "Dry powder is quoted at 32.5 per cent LTV (deck p.4) and portfolio LTV is 26.7 per cent excluding shareholder instruments, 28.7 per cent consolidated (deck p.23, fn 1). Bases differ; the pack does not give the 32.5 per cent calculation."}
+  - {type: contact_mismatch, detail: "Research coverage (deck p.36): Morgan Stanley analyst shown as 'Monica Dasoju' with email Monica.Sharma@morganstanley.com."}

@@ -1,0 +1,17 @@
+# Downloaded filings / decks (re-fetchable, ~820 MB)
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

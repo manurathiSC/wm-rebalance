@@ -1,0 +1,36 @@
+{
+  "part": "broker",
+  "ticker": "NMDC",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-14",
+  "bos": 8,
+  "brs": 5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Three brokers reiterate/upgrade Buy with explicit upside: ICICI TP INR91 (+30%), Systematix TP INR96 (+37%), Motilal Oswal TP INR85 (+20%)",
+      "Company‑specific, near-term catalyst corroborated across brokers: normalization of railway evacuation/dispatches in 2HFY27 (Systematix flags stronger 4QFY27) converting production to sales",
+      "Commissioned 15mntpa slurry pipeline is a named, tangible lever; ramp‑up/utilisation expected to lift evacuation capacity and volumes (ICICI), with potential doubling discussed",
+      "Capacity roadmap with concrete targets anchors medium term: phase 1 to 60mt and phase 2 to 100mt by CY30; Motilal highlights EC limit increase toward ~100mtpa as a key trigger",
+      "Value‑addition projects (beneficiation and Nagarnar pellet plant commissioning) cited to improve realizations/EBITDA per tonne, reinforcing a volume‑led earnings recovery thesis tied to execution"
+    ],
+    "brs": [
+      "High‑magnitude legal overhang: ICICI cites contingent liabilities of INR161.9bn tied to MMDR/Karnataka mineral tax; Chhattisgarh demand revised to INR16.23bn with INR6bn deposit — outcome dependent on legal/legislative processes and flagged as a core dependency",
+      "Receivables concentration/recovery risk: NMDC Steel (NSL) outstanding ~INR15bn (after INR10.01bn repaid) with ECL of INR0.70bn; RINL trade receivables INR55.65bn — potential to materially weaken cash flows if recoveries lag",
+      "Operational execution risk: brokers warn recovery hinges on evacuation/logistics; if slurry pipeline/rail dispatches underperform, volumes and EBITDA remain depressed (Systematix calls logistics the single point of failure; ICICI echoes evacuation risk)",
+      "Commodity/realisation risk: sharp fall in iron ore prices or weaker offtake flagged by ICICI/Systematix; Motilal notes dependence on high prices to sustain realizations",
+      "Broker sentiment remains aligned on Buy with no fraud/enforcement actions flagged, indicating risks materially temper but do not overturn the thesis"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 3,
+    "doc_ids": [
+      "94d0b071841b8c67e405745a",
+      "6758926e191ae67fd6c1a569",
+      "4539f54b8f53a85ab1870b33"
+    ]
+  }
+}

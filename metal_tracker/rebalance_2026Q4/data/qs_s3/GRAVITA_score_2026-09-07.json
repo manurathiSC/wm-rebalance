@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "GRAVITA",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Metals recycling (lead, aluminum, copper)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 9,
+  "brs": 7,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.7,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Delivered growth with evidence: revenue up 42% YoY to INR1,475 cr; adjusted EBITDA up 29% to INR145 cr; PAT up 14% to INR106.39 cr",
+      "Material mix upgrade: value-added products rose to 63% of consolidated revenue (from 45%), supporting margin resilience",
+      "Copper ramp already contributing: INR376 cr revenue at ~50% utilization, with plan to reach 60%+ by year-end and double capacity to ~60,000 MTPA in 3 years; long-term ROCE target ~25%",
+      "Capacity expansion executed: installed capacity at 4.97 lakh MTPA; Phagi +40,500 MTPA (to 75,819 MTPA) funded ~INR30 cr via internal accruals; multi-year capex plan INR1,680 cr to FY29",
+      "Quality/market access milestone delivered: LME brand listing for Mundra lead (GRAVITA M), enabling delivery to LME-approved warehouses and aiding OEM approvals",
+      "Balance-sheet signal: ICRA long-term rating upgraded from AA- to AA, indicating improved ability to fund growth"
+    ],
+    "rss": [
+      "Supply-chain disruption tied to Middle East/Gulf bottlenecks reduced lead volumes and constrained utilization; group utilization ~52% vs ~70% sustainable",
+      "Key plants underutilized due to scrap availability: Jaipur ~45% and Mundra lead expansion ~50% utilized",
+      "Management expects disruptions to persist into next quarter and stated quarter-to-quarter volume growth is hard to forecast",
+      "Working capital elevated at ~95 days with net debt ~INR150 cr, driven by higher copper inventory and inventory in transit",
+      "Copper division in early ramp with manufacturing bottlenecks; debottlenecking equipment to be added and utilization improvement only gradual",
+      "Mitigations articulated but unproven: expanding procurement/yard network into developed markets (e.g., U.S.) expected to de-risk sourcing by year-end; consolidation of Kathua into Jaipur to improve efficiency; copper utilization guided to 60%+ by year-end",
+      "No legal/regulatory or governance issues acknowledged; rating upgrade to AA supports financial stability, but operational risks remain near-term"
+    ],
+    "bos": [
+      "All three brokers reiterate Buy with 21–34% upside (Axis TP 2,200; ICICI TP 2,020; MOFSL TP 2,200), anchoring targets to FY28E EPS multiples (27–30x) tied to specific execution milestones",
+      "Named, dated catalysts corroborated across brokers: commissioning of a 29,400 MTPA copper facility (Axis: within 12 months; MOFSL: by 4QFY27) and copper capacity expected to double from ~30ktpa to ~60ktpa over 3 years (ICICI)",
+      "Strategic copper entry via RMIL integration is the core thesis across notes, with Q1FY27 copper revenue ~INR 3.7bn at ~50% utilisation (Axis/ICICI), reinforcing early traction for the new vertical",
+      "Operational specifics strengthen conviction: copper EBITDA/t guidance INR 55–60k near term rising to INR 70–75k over 2–3 years (ICICI), and LME brand listing 'GRAVITA M' enabling global deliverability (Axis)",
+      "Multi‑year capex roadmap is explicit and cross‑broker: INR 16.8bn through FY29 to lift total capacity to ~654kt and new verticals to ~146kt (ICICI), alongside proprietary US scrap yards to de‑risk sourcing and lift value‑added mix (Axis/ICICI)",
+      "Near‑term proof points support the thesis: Q1FY27 revenue +42% YoY to INR 1,475cr, Adj. EBITDA INR 145cr (9.8% margin), copper contributing INR 376cr at ~50% utilisation (Axis), with brokers upgrading/maintaining forward estimates"
+    ],
+    "brs": [
+      "Execution risk repeatedly flagged as primary: delays or bottlenecks in commissioning/ramping the new copper facility and RMIL integration could undermine utilisation and margins (Axis/ICICI/MOFSL)",
+      "Balance‑sheet and cash‑flow risk highlighted: aggressive capex and working‑capital needs could inflate debt to near‑term highs if cash conversion lags, making leverage control a key sensitivity (ICICI; Axis notes leverage may deteriorate if WC/commissioning slip)",
+      "Sourcing vulnerability cited as material: dependence on international scrap with geopolitical/logistics disruptions (Gulf transit bottlenecks), and potential foreign restrictions on scrap exports (Axis/ICICI)",
+      "Commodity and end‑market risks acknowledged: copper price volatility could reverse inventory‑driven EBITDA gains; structural risk from newer technologies reducing lead‑battery demand (Axis/MOFSL)",
+      "Despite these risks, broker sentiment is aligned (all Buy) with no governance or regulatory enforcement flags, suggesting risks are meaningful but viewed as manageable with execution"
+    ],
+    "nps": [
+      "2026-08-19: Company-specific copper recycling capacity expansion at Mundra — addition of 59,200 MTPA with an estimated capex of ~₹640 million",
+      "Item clears the +0.2 margin filter (positive 0.85 − negative 0.05 = +0.80) and is repeated across duplicate reports of the same underlying event",
+      "Credible, quantified expansion initiative that supports growth, though not clearly thesis-changing for the entire business"
+    ],
+    "nns": [
+      "2026-07-28: Announcement to close subsidiary Gravita Metal effective Aug 1, 2026 as part of consolidation to a more efficient Jaipur facility",
+      "Management indicated immaterial impact: subsidiary contributed 2.65% of turnover, 0.05% of net worth, and 0.55% of PAT in FY26",
+      "Shares fell over 8% following the announcements, reflecting market concern despite strong Q1 results (profit +14% YoY to ₹106 crore; revenue +42% to ₹1,475 crore)",
+      "Item qualifies for the NNS pool (margin = 0.25 − 0.45 = −0.20) and duplicates were treated as a single underlying event"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 39,
+      "broker": 40,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": 1
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GRAVITA/concall/Q1FY27/score_6a6c191701da9335ffb607ca.json",
+      "anchor_date": "2026-07-30T18:39:06.000Z",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6c191701da9335ffb607ca",
+        "run_name": "GRAVITA_Q1FY27_6a6c191701da9335ffb607ca"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GRAVITA/broker/Q1FY27/score_d85026a100a65b624156b34d_n3.json",
+      "anchor_date": "2026-07-29",
+      "age_days": 40,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "d85026a100a65b624156b34d",
+          "f891e43e06c24e9c3422e2c4",
+          "a64a76f4e2ac609c798bc106"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GRAVITA/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

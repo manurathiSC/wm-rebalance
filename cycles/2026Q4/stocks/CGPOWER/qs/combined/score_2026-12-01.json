@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "CGPOWER",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / electrical equipment",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 8,
+  "brs": 8,
+  "nps": 8,
+  "nns": 4,
+  "qs_weighted": 7.3,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 7.3,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record execution delivered: standalone sales up 32% YoY to INR 3,505 crores; PBT up 47% to INR 602 crores; margin expanded 180 bps to 17.2%",
+      "Order intake surged ~90% YoY to INR 8,016 crores with an unexecuted order book of INR 21,820 crores, providing multi-quarter visibility",
+      "Power Systems momentum: order intake up 137% YoY to INR 6,258 crores; backlog INR 18,964 crores; PBIT margin expanded to 25% and described as sustainable",
+      "Sehore transformer plant commissioned in 13 months and already rolled out first transformer; peak capacity 35 units/month with no ramp-up bottleneck from orders",
+      "Capacity scale-up underway (e.g., T3 +10,000 MVA to 75,000 MVA; switchgear capacity to 468 equivalent bays) with management stating additions can support roughly 2x revenue over 1–2 years"
+    ],
+    "rss": [
+      "Railway business expected to be flat to slightly down for ~1 year as management prioritizes bottom-line protection and capability upgrades — a contained segment risk",
+      "Kavach certification timing risk: some orders could lapse next quarter-end if approvals slip, though management expects retendering rather than permanent loss",
+      "No legal, regulatory, or governance issues acknowledged; semiconductor project funding and government support reported as on track with no delays",
+      "Broad, diversified order mix and large backlog cited as providing ongoing execution support, mitigating near-term softness in the railway segment"
+    ],
+    "bos": [
+      "Both brokers rate Buy with explicit upside: Motilal Oswal TP INR1,140 (+40% vs CMP 815) and YES Securities TP INR985 (+21.1% vs CMP 813)",
+      "Named, specific catalysts: conversion of a materially larger order book (INR236b; Power Systems INR190b, +81% YoY) and strong 2QFY27 inflows (INR84.9b) driving near-term revenue",
+      "Capacity-ramp triggers with dated/verified milestones: Sehore facility commenced Sep’26; Bhopal transformer capacity add (+10,000 MVA; INR680m) and a roadmap toward 120,000 MVA installed transformer capacity",
+      "Export traction as a concrete catalyst: single largest US order of INR9bn and ~200% sequential increase in export inflows; certifications/FTAs called out as enablers",
+      "Semiconductor/OSAT optionality with a real timeline: G2 qualification and targeted commercial production mid-to-end CY27",
+      "Estimates and framework upgrades signal conviction: MOFSL raises FY27–29 estimates by 5%/9%/10% with SoTP-based TP; YES Sec initiation at 60x Sep-28E EPS with PS-led mix-driven margin expansion"
+    ],
+    "brs": [
+      "Execution risk on large capacity additions and timely commissioning/order conversion flagged as central—brokers note the investment case weakens if milestones slip",
+      "Near-term cash-flow strain: high capex leads to negative FCF and working-capital stretch until ramps materialize (YES Sec)",
+      "Semiconductor/OSAT is nascent with lengthy customer qualification cycles; delays could weigh on consolidated profitability and push out the CY27 ramp",
+      "Competitive/pricing risks in Industrial: aggressive LT motors pricing and tender-based Rail margins; inability to pass through input inflation could compress margins",
+      "Macro exposure: slowdown in T&D capex would directly impact order inflows and the PS-led earnings path",
+      "Broker sentiment aligned on Buy with no governance/regulatory flags—risks are operational/manageable rather than structural or credibility-related"
+    ],
+    "nps": [
+      "Unit Secures Significant Kavach Order: CG Power’s unit won a quantified Rs 4.33 billion order from Chittaranjan Locomotive Works for ‘Kavach’ (anti-collision system), a clear, company-specific commercial win (2026-10-26).",
+      "Power Transformer Facility Capacity Enhancement: approval to add 10,000 MVA capacity with Rs 680 million capex, targeted completion in 12–15 months, signaling growth investment (2026-10-23).",
+      "Ambad S1 Unit Expansion Project: Rs 3 billion capex approved, indicating expansion of manufacturing footprint (2026-10-23).",
+      "GIS Brownfield Project Capex Enhancement: increased investment to Rs 446.2 million at Vilholi, reinforcing ongoing capacity upgrades (2026-10-23).",
+      "Strategic Investment by Axiro Semiconductor in Thinsic: company-specific move to strengthen semiconductor capabilities (2026-10-29).",
+      "September quarter PAT reported at Rs 4.12 billion, adding supportive context to positive coverage (2026-10-23)."
+    ],
+    "nns": [
+      "MPCB issued a formal directive to close all manufacturing operations at the Chhatrapati Sambhajinagar plant due to alleged air and water law violations, indicating a regulatory action affecting operations (2026-11-05).",
+      "Management indicated the financial impact cannot be determined at this point, elevating uncertainty around the operational disruption (2026-11-05).",
+      "The news flow records an immediate market reaction with shares down about 4–4.3%, underscoring materiality (2026-11-05).",
+      "A second report the same day reiterates the regulatory closure order and compliance issues; while duplicative in event terms, it confirms the severity and company-specific nature of the action (2026-11-05)."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 33,
+      "broker": 37,
+      "news": 0
+    },
+    "max_age_days": 37,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CGPOWER/concall/Q2FY27/score_6ae4119261c4c8ff4b304bbd.json",
+      "anchor_date": "2026-10-29T19:55:13.000Z",
+      "age_days": 33,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae4119261c4c8ff4b304bbd",
+        "run_name": "CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CGPOWER/broker/Q2FY27/score_1c5d7044912b708ee7546870_n2.json",
+      "anchor_date": "2026-10-25",
+      "age_days": 37,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "1c5d7044912b708ee7546870",
+          "3ca37bb0d923fd38e99b19ae"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CGPOWER/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

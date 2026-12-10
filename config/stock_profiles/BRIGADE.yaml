@@ -1,0 +1,93 @@
+ticker: BRIGADE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BRIGADE/ppt/Q2FY27/PPT_BRIGADE_Q2FY27_51c66a6c504404ddc6bcf64a.json", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter ended 30 Sep 2026)", doc_date: "2026-11 (month only, from pack metadata)"}
+  - {path: "cycles/2026Q4/stocks/BRIGADE/concall/Q2FY27/OverallSummary_BRIGADE_Q2FY27_6aea2379bf0d3c9c423adf8f.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/BRIGADE/concall/Q2FY27/Pos_BRIGADE_Q2FY27_6aea2379bf0d3c9c423adf8f.json", kind: concall_summary_positives, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/BRIGADE/concall/Q2FY27/Neg_BRIGADE_Q2FY27_6aea2379bf0d3c9c423adf8f.json", kind: concall_summary_negatives, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/BRIGADE/concall/Q2FY27/Plan_BRIGADE_Q2FY27_6aea2379bf0d3c9c423adf8f.json", kind: concall_summary_plans, period: "FY27 / FY28 / FY29 outlook", doc_date: 2026-11-02}
+business_type: realty_developer
+template_fit: partly_fits
+template_fit_reason: "Real estate development is 61% of Q2 FY27 revenue and fits realty_developer. Leasing (26% of revenue, 56% of capital employed, D/E 1.39) is a rent_owner business valued on yield, and hospitality (13%) is a separate business. Leasing and hospitality are not covered by the developer template."
+template_fit_source: "deck p.7 (Q2 revenue mix), deck p.25 (capital employed mix)"
+segments:
+  - {name: "Real Estate (development sales)", what_it_does: "residential and office development, sold on pre-sales; Q2 FY27 pre-sales Rs 1,827 cr on 1.32 mn sft", share: "61% of Q2 FY27 revenue (Rs 760 cr of Rs 1,250 cr); 60% of H1 FY27 total income (Rs 1,468 cr of Rs 2,429 cr) (d)", base: "Q2 FY27 consolidated total income", source: "deck p.7, p.23"}
+  - {name: "Leasing (commercial, office and retail rent)", what_it_does: "office and mall leasing; 9.62 mn sft leasable, 8.61 mn sft leased (89% leased, d); Orion malls and WTC assets", share: "26% of Q2 FY27 revenue (Rs 329 cr); EBITDA Rs 242 cr; 56% of capital employed", base: "Q2 FY27", source: "deck p.7, p.16, p.25"}
+  - {name: "Hospitality", what_it_does: "hotels (e.g. Grand Mercure Bengaluru, Courtyard Kochi); ARR Rs 7,876, occupancy 75% in Q2", share: "13% of Q2 FY27 revenue (Rs 161 cr); 10% of capital employed", base: "Q2 FY27", source: "deck p.7, p.19, p.20, p.25"}
+  - {name: "Facilities management", what_it_does: "manages about 16 mn sft; management says revenue Rs 71 cr and 30% EBITDA margin", share: "not_in_this_document in deck; concall figure", base: "period not stated in Pos file", source: "concall: Pos_BRIGADE_Q2FY27 (bullet 'Broader Portfolio Strength')"}
+  - {name: "SPV and JV projects (Brigade Orchards, Brigade Tech Gardens, Brigade Residences at WTC Chennai)", what_it_does: "projects held in SPVs with partners; SPV partners share of net debt Rs 677 cr", share: "BEL share of ongoing project area 27 of 34 mn sft; SPV/JV share 7 mn sft (deck p.9)", base: "Sep 2026", source: "deck p.9, p.14, p.26"}
+  - {name: "Industrial parks and logistics", what_it_does: "Brigade Industrial Park Block-1 in leasing capex; named as asset class", share: "not_in_this_document", base: "n/a", source: "deck p.4, p.17"}
+  - {name: "Senior living, education (schools), SEZ, proptech accelerator, skill academy, music museum", what_it_does: "named as asset classes or initiatives only; SEZ shown as footnote on leasing assets", share: "not_in_this_document", base: "n/a", source: "deck p.4, p.16"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated EBITDA Rs 478 cr, margin 38% (Q2 FY26: Rs 375 cr, 26%) while total income fell 13% YoY to Rs 1,250 cr", period: "Q2 FY27", base: consolidated, source: "deck p.22"}
+  - {fact: "Q2 FY27 pre-sales Rs 1,827 cr (+72% QoQ, -10% YoY); area 1.32 mn sft; realisation Rs 13,841/sft (+29% YoY)", period: "Q2 FY27", base: "not stated in document (net sales)", source: "deck p.12"}
+  - {fact: "H1 FY27 pre-sales Rs 2,888 cr (-8% YoY) on 2.06 mn sft (-28% YoY); H1 realisation Rs 14,019/sft (+27% YoY)", period: "H1 FY27", base: "not stated in document (net sales)", source: "deck p.12"}
+  - {fact: "Residential sales mix shifted to high-ticket: Q2 >Rs 3 cr homes 60% of residential sales; Karnataka 52%", period: "Q2 FY27", base: "residential net sales", source: "deck p.13"}
+  - {fact: "Management reiterates FY27 residential pre-sales target Rs 9,000 cr; H1 delivered Rs 2,888 cr (see flags)", period: "FY27", base: "not stated in document", source: "concall: Overall summary; Plan_BRIGADE_Q2FY27 (planned_actions 1)"}
+  - {fact: "Q2 FY27 collections Rs 1,633 cr (Q1 Rs 1,856 cr); Q2 operating cash flow Rs 246 cr; a September billing milestone of Rs 250-260 cr was not collected by quarter end", period: "Q2 FY27", base: consolidated, source: "deck p.24; concall: Neg_BRIGADE_Q2FY27 (bullet 'Delayed Collections')"}
+  - {fact: "Leasing revenue Rs 329 cr (Q2), EBITDA Rs 242 cr (+6% QoQ); office occupancy about 90%; new leases signed about 15% higher rents", period: "Q2 FY27", base: "not stated in document", source: "deck p.7, p.16; concall: Pos_BRIGADE_Q2FY27 (bullet 'Healthy Commercial Leasing')"}
+  - {fact: "Net debt rose to Rs 2,765 cr (Jun-26: Rs 2,218 cr); Net debt / equity 0.31 (Jun-26: 0.26); BEL share of net debt Rs 2,088 cr after SPV partner share", period: "Sep 30, 2026", base: consolidated, source: "deck p.26"}
+kpis:
+  - {id: total_income, name_in_document: "Total income", unit: "Rs cr", disclosed: yes, where: "deck p.22, p.23", kind: own, latest: {value: 1250, period: "Q2 FY27", base: consolidated, source: "deck p.22"}}
+  - {id: ebitda, name_in_document: "EBITDA (excludes JV results and exceptional items)", unit: "Rs cr", disclosed: yes, where: "deck p.22, p.23", kind: own, latest: {value: 478, period: "Q2 FY27 (H1 FY27: 903)", base: consolidated, source: "deck p.22"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA / Total income", unit: "%", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 38, period: "Q2 FY27 (H1: 37%)", base: consolidated, source: "deck p.22"}}
+  - {id: pat_after_mi, name_in_document: "PAT after MI (owners)", unit: "Rs cr", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 194, period: "Q2 FY27 (H1 FY27: 394)", base: consolidated, source: "deck p.22"}}
+  - {id: presales_value, name_in_document: "Net sales (pre-sales), Total", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.12", kind: own, latest: {value: 1827, period: "Q2 FY27 (H1: 2,888)", base: "not stated in document", source: "deck p.12"}}
+  - {id: presales_area, name_in_document: "Net area sales, Total", unit: "mn sft", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 1.32, period: "Q2 FY27 (H1: 2.06)", base: "not stated in document", source: "deck p.12"}}
+  - {id: realisation, name_in_document: "Realization (INR/sft)", unit: "Rs/sft", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 13841, period: "Q2 FY27 (H1: 14,019)", base: "not stated in document", source: "deck p.12"}}
+  - {id: collections, name_in_document: "Total collections", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.24", kind: own, latest: {value: 1633, period: "Q2 FY27 (H1: 3,489)", base: consolidated, source: "deck p.24"}}
+  - {id: operating_cash_flow, name_in_document: "Net cash flow from operating activities", unit: "Rs cr", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 246, period: "Q2 FY27 (H1: 600)", base: consolidated, source: "deck p.24"}}
+  - {id: net_debt, name_in_document: "Net debt (gross debt less cash)", unit: "Rs cr", disclosed: yes, where: "deck p.25, p.26", kind: own, latest: {value: 2765, period: "Sep 30, 2026", base: consolidated, source: "deck p.26"}}
+  - {id: bel_net_debt, name_in_document: "BEL's net debt (after SPV partner share)", unit: "Rs cr", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 2088, period: "Sep 30, 2026", base: consolidated, source: "deck p.26"}}
+  - {id: net_debt_equity, name_in_document: "Net debt equity ratio", unit: "x", disclosed: yes, where: "deck p.26; concall Plan", kind: own, latest: {value: 0.31, period: "Sep 30, 2026", base: consolidated, source: "deck p.26"}}
+  - {id: cost_of_debt, name_in_document: "Cost of debt (consolidated)", unit: "%", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 7.61, period: "Sep 30, 2026", base: consolidated, source: "deck p.26"}}
+  - {id: leasing_occupancy, name_in_document: "Leased / leasable area (d)", unit: "%", disclosed: yes, where: "deck p.16; concall Pos", kind: own, latest: {value: 89.5, period: "Sep 30, 2026", base: "leasing portfolio", source: "deck p.16 (d) 8.61 / 9.62"}}
+  - {id: leasing_revenue, name_in_document: "Leasing revenue", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 329, period: "Q2 FY27", base: "not stated in document", source: "deck p.7"}}
+  - {id: hospitality_arr, name_in_document: "Average Room Rate, Combined", unit: "Rs", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 7876, period: "Q2 FY27", base: "portfolio", source: "deck p.20"}}
+  - {id: hospitality_occupancy, name_in_document: "Occupancy, Combined", unit: "%", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 75, period: "Q2 FY27", base: "portfolio", source: "deck p.20"}}
+  - {id: land_bank_acres, name_in_document: "Total land area", unit: "acres", disclosed: yes, where: "deck p.29", kind: own, latest: {value: 602, period: "Sep 30, 2026", base: "n/a", source: "deck p.29"}}
+  - {id: ongoing_project_area, name_in_document: "Ongoing projects, total area / Brigade share", unit: "mn sft", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 34, period: "Sep 30, 2026 (Brigade share 27)", base: "n/a", source: "deck p.9"}}
+  - {id: promoter_holding, name_in_document: "Promoter Group", unit: "%", disclosed: yes, where: "deck p.35", kind: own, latest: {value: 41, period: "Sep 30, 2026", base: "n/a", source: "deck p.35"}}
+guidance:
+  - {item: "FY27 residential pre-sales", status: given, value: "Rs 9,000 cr reiterated; about Rs 7,000 cr said to come in H2 (see flags)", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 1); Overall summary"}
+  - {item: "FY27 residential revenue recognition", status: given, value: "about Rs 5,000 cr; grows YoY, depends on occupancy certificates and registrations", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 8, 15)"}
+  - {item: "Real estate margin", status: given, value: "22% to 24% (early 20s)", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 8)"}
+  - {item: "FY28 residential revenue", status: none_stated_by_company, value: "deferred; visibility not sufficient", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 9)"}
+  - {item: "Operating cash flow FY27", status: given, value: "H2 materially above H1 (about Rs 600 cr); full year above FY26", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 10); Pos bullet 'Strong Profitability'"}
+  - {item: "Net debt / equity", status: given, value: "rise from 0.31x to about 0.4x-0.5x by March; below 0.5x", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 12)"}
+  - {item: "Rental income", status: given, value: "about Rs 1,700 cr in FY29", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 16); Pos bullet 'Visible Pipeline'"}
+  - {item: "Office operational area", status: given, value: "8.2 mn sft to 12.4 mn sft by FY29 (about 12.5 mn sft incl. retail)", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 14)"}
+  - {item: "Office capex", status: given, value: "about Rs 400 cr H2 FY27; Rs 1,500 cr FY28; Rs 1,500 cr FY29", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 15)"}
+  - {item: "Launch pipeline", status: given, value: "about 7 mn sft and Rs 7,600 cr GDV for H2 (two Bengaluru township projects Rs 3,800 cr GDV); about 13 mn sft over next four quarters", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 2, 3); deck p.11"}
+  - {item: "Barcelona (Hyderabad) sales", status: given, value: "Q2 Rs 450-475 cr; rest of FY Rs 300-325 cr; FY about Rs 800 cr", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 6); Pos bullet 'Robust Residential Launches' (Rs 475 cr in launch quarter)"}
+  - {item: "Liquidity", status: given, value: "adequate; bank and FI lines available", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 13)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap about USD 2 bn as of Sep 30, 2026 (company slide)", share_count: "not in this pack", source: "deck p.4"}
+  - {fact: "Consolidated net debt Rs 2,765 cr; BEL share Rs 2,088 cr (after Rs 677 cr SPV partner share); gross debt Rs 5,439 cr; cash Rs 2,674 cr", balance_sheet_date: "Sep 30, 2026", base: consolidated, source: "deck p.26"}
+  - {fact: "Equity by segment Rs 8,853 cr (RE 4,232; Hospitality 1,256; Leasing 3,365); capital employed Rs 14,292 cr", balance_sheet_date: "Sep 30, 2026", base: "not stated", source: "deck p.25"}
+  - {fact: "Real estate projects: company share saleable 23.37 mn sft; sold 16.17; to be sold 7.20; estimated sale value Rs 28,413 cr; balance collections Rs 20,504 cr; balance cost Rs 9,939 cr; projected net operating cash flow Rs 9,976 cr", balance_sheet_date: "Sep 30, 2026", base: "projects (BEL and SPV)", source: "deck p.14"}
+  - {fact: "Land: total cost Rs 5,935 cr; paid Rs 3,587 cr; balance payable Rs 2,348 cr (602 acres)", balance_sheet_date: "Sep 30, 2026", base: "n/a", source: "deck p.29"}
+  - {fact: "Leasing capex: estimated Rs 4,656 cr, incurred Rs 1,304 cr, balance Rs 3,352 cr (Brigade share 5.29 mn sft)", balance_sheet_date: "Sep 30, 2026", base: "leasing projects", source: "deck p.17"}
+  - {fact: "H1 FY27 PAT after MI Rs 394 cr; H1 PBT includes Rs 43 cr exceptional item (Q1)", base: consolidated, source: "deck p.22"}
+  - {fact: "Rental income target about Rs 1,700 cr in FY29; leasing Q2 revenue Rs 329 cr", base: "not stated", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 16); deck p.7"}
+  - {fact: "Target price, broker view and share count: NOT in this pack", source: "pack has no broker report or share data"}
+break_signals:
+  - {signal: "Total income down 13% YoY in Q2 (Rs 1,250 cr vs Rs 1,430 cr) and net sales down 10% YoY; the profit gain comes from margin", source: "deck p.12, p.22"}
+  - {signal: "Residential volume down: Q2 area -31% YoY (1.32 mn sft); H1 area -28%; realisation carries the value", source: "deck p.12"}
+  - {signal: "Collections fell to Rs 1,633 cr from Rs 1,856 cr QoQ; Rs 250-260 cr billing not collected; trade receivables up about Rs 200 cr", source: "deck p.24; concall: Neg_BRIGADE_Q2FY27 (bullet 'Delayed Collections')"}
+  - {signal: "Slower absorption in current project than Brigade Gateway Hyderabad", source: "concall: Neg_BRIGADE_Q2FY27 (bullet 'Slower Project Absorption')"}
+  - {signal: "Launch delays: one Chennai project to January; another may slip to next FY pending approvals", source: "concall: Neg_BRIGADE_Q2FY27 (bullet 'Launch Timing Delays'); Plan_BRIGADE_Q2FY27 (planned_actions 3)"}
+  - {signal: "Net debt rising: net debt Rs 1,717 cr (Sep-25) to Rs 2,218 cr (Jun-26) to Rs 2,765 cr (Sep-26); cash down Rs 413 cr QoQ", source: "deck p.26"}
+  - {signal: "Q1 FY27 PBT includes Rs 43 cr exceptional item, which lifts H1 PBT and PAT", source: "deck p.22"}
+  - {signal: "Leasing is 56% of capital employed at D/E 1.39; leasing carries Rs 4,666 cr debt, of which Rs 4,489 cr securitised lease rentals", source: "deck p.25, p.26"}
+  - {signal: "Residential pricing: H1 realisation +27% YoY; management says H2 sales will be launch-driven at Rs 1-2 cr price band", source: "deck p.12; concall: Plan_BRIGADE_Q2FY27 (planned_actions 4, 5)"}
+web_facts: []
+flags:
+  - {type: presales_target_gap, detail: "Concall says Rs 9,000 cr full-year target with about Rs 7,000 cr still to come in H2 (Plan_BRIGADE_Q2FY27 planned_actions 1). Deck p.11 gives H1 pre-sales Rs 2,888 cr, so H2 needed = 9,000 - 2,888 = Rs 6,112 cr (d). The two figures differ by about Rs 900 cr."}
+  - {type: cash_change_mismatch, detail: "deck p.24 gives Q2 FY27 net cash flow +Rs 15 cr, but deck p.26 gives cash and cash equivalents Rs 3,087 cr (Jun-26) to Rs 2,674 cr (Sep-26), a fall of Rs 413 cr. The pack does not reconcile these (possibly FD/MF classification). Not resolved."}
+  - {type: total_mismatch, detail: "Product mix on deck p.30: 55 + 7 + 3 + 2 = 67 mn sft project area, but the Total row says 66 mn sft (the location table and pie use 66)."}
+  - {type: capex_remaining_mismatch, detail: "deck p.17 leasing balance cost Rs 3,352 cr (as of Sep 30, 2026). Plan_BRIGADE_Q2FY27 (planned_actions 15) gives remaining office capex of about Rs 400 cr H2 FY27 + Rs 1,500 cr FY28 + Rs 1,500 cr FY29 = Rs 3,400 cr (d). Scope may differ; not resolved."}
+  - {type: label_mismatch, detail: "deck p.36 lists 'M R Jaishankar' twice, as Executive Chairman and as Executive Director. deck p.36 and p.37 also show two managing directors (Pavitra Shankar; Dr Venkatesh Panchapagesan). Check the board list against filings."}
+  - {type: total_label_mismatch, detail: "deck p.25 'Total' row shows debt Rs 2,765 cr (net of cash), but the capital employed total Rs 14,292 cr equals equity 8,853 + gross debt 5,439 (d). The total row mixes gross and net debt."}

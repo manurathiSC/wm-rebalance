@@ -1,0 +1,98 @@
+{
+  "part": "combined",
+  "ticker": "WAAREERTL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "capital goods / EPC / renewables",
+  "mgs": 7,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 6.5,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Q2 FY27 revenue ₹1,057.84 cr (+36.53% YoY) with EBITDA ₹159.98 cr and Q2 EBITDA margin 15.12%; H1 FY27 revenue ₹1,982.09 cr (+43.84% YoY) with H1 EBITDA margin 16.82% — delivered growth, not just outlook",
+      "Order intake of ~1.7 GWp added during the quarter — concrete, quantified business wins",
+      "Unexecuted EPC+BESS order book of about ₹3,300 cr with management stating conversion over the next 3–4 quarters — clear revenue visibility",
+      "H1 FY27 solar EPC execution of ~1,345 MWp (~1.3 GW) indicates sustained delivery capability",
+      "T&D order book of ~₹2,200 cr and pipeline >₹20,000 cr expands addressable opportunity alongside core solar EPC",
+      "Capacity expansion underway via the new Azamnagar facility (1 lakh MT) to support larger T&D participation and growth adjacencies (BESS)"
+    ],
+    "rss": [
+      "Solar EPC execution slowed to ~456 MWp in Q2 vs 922 MWp YoY and 889 MWp QoQ due to developer-side land/connectivity delays, deferring revenue conversion",
+      "Debt-funded APSPL acquisition raised depreciation and finance costs, pressuring near-term profitability and elevating leverage",
+      "Business-mix headwind from lower-margin T&D (currently ~9–10% margin) weighing on consolidated margins despite EPC strength",
+      "Mitigations are articulated but not yet proven: orders ‘in hand’ expected to convert over 3–4 quarters; interest and depreciation to stabilize as acquisition financing is optimized; debt reduction targeted",
+      "No legal, regulatory, or governance issues acknowledged; management notes adequate bank guarantee/performance security limits, framing risks as operational/financial rather than structural"
+    ],
+    "bos": [
+      "no broker score found for WAAREERTL"
+    ],
+    "brs": [
+      "no broker score found for WAAREERTL"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 34,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 34,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREERTL/concall/Q2FY27/score_6ae2c01861c4c8ff4b7b618d.json",
+      "anchor_date": "2026-10-28T16:36:59.000Z",
+      "age_days": 34,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae2c01861c4c8ff4b7b618d",
+        "run_name": "WAAREERTL_Q2FY27_6ae2c01861c4c8ff4b7b618d"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for WAAREERTL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREERTL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-12-02T11:48:33+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

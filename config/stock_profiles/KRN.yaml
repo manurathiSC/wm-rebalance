@@ -1,0 +1,82 @@
+ticker: KRN
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/KRN/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (p.2 header reads Q1 FY27, see flags)", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/KRN/screener/Q2FY27/transcript_Oct_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-30}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Fin & tube, bar & plate, refrigerator components, complete HVAC systems, bus AC and tubing are equipment and components for HVAC, refrigeration, data-centre and railway use. Raw material is about 70 per cent of revenue (d) 224.87 / 319.14, passed through with a quarterly lag, so part of the margin behaves like a commodity converter."
+template_fit_source: "deck p.28 (Q2 FY27 raw material 224.87, revenue 319.14); concall: transcript_Oct_2026.txt p.4, p.12-13 (quarterly price pass-through)"
+segments:
+  - {name: "Fin & Tube", what_it_does: "condenser, chilled-water, fluid/steam and heating coils for HVAC, refrigeration and data-centre cooling; the only product exported so far (mgmt)", share: "not_in_this_document", base: "n/a", source: "deck p.16; concall: transcript_Oct_2026.txt p.10"}
+  - {name: "Bar & Plate", what_it_does: "charge air coolers, radiators, oil coolers and transformer oil coolers for railway, off-road, mining and agri uses; mgmt says margin slightly above fin & tube", share: "not_in_this_document", base: "n/a", source: "deck p.17; concall: transcript_Oct_2026.txt p.10-11"}
+  - {name: "Refrigerator components", what_it_does: "air cooling units, ammonia and frost-free evaporators, wire-on-tube condensers for cold storage and household fridges; mgmt says margin slightly below fin & tube", share: "not_in_this_document", base: "n/a", source: "deck p.19; concall: transcript_Oct_2026.txt p.11"}
+  - {name: "Complete HVAC systems", what_it_does: "adiabatic coolers, V-type dry coolers, evaporative condensers, LT-HT remote radiators, rooftop systems; mgmt says margin above fin & tube as parts are made in-house; cold-storage units named as next line", share: "not_in_this_document", base: "n/a", source: "deck p.18; concall: transcript_Oct_2026.txt p.8, p.11"}
+  - {name: "Sheet metal, tubings and technical tubes", what_it_does: "sheet metal parts, SS components, tubing, headers and inner-grooved tubes used in KRN's own heat exchangers and HVAC lines", share: "not_in_this_document", base: "n/a", source: "deck p.21; concall: transcript_Oct_2026.txt p.11"}
+  - {name: "Bus air conditioning", what_it_does: "electric and ice bus AC for city, school, staff and electric buses; Bus AC division acquired from Sphere Refrigeration Systems (2025-26); supplies started to one OEM and several body builders added; mgmt puts the India market at about Rs 1,000 cr, growing 25-30 per cent", share: "not_in_this_document", base: "n/a", source: "deck p.9, p.20; concall: transcript_Oct_2026.txt p.3, p.8, p.10"}
+  - {name: "Railway HVAC", what_it_does: "cab air conditioning prototype built; plant approval awaited before tenders; mgmt expects about Rs 20 cr of Indian Railway revenue by next year", share: "not_in_this_document", base: "n/a", source: "deck p.7, p.17 (list only); concall: transcript_Oct_2026.txt p.8"}
+  - {name: "Data-centre cooling (not a reported segment)", what_it_does: "heat exchangers, dry air coolers and open-top condensers for data-centre chillers and CDO, domestic and export; liquid-cooling brazed plate exchanger in development", share: "about 36 per cent of Q2 FY27 revenue (d) 116 / 319.14; about 31.5 per cent of H1 FY27 revenue (d) 180 / 571.45", base: "company revenue figures; concall does not state the base", source: "concall: transcript_Oct_2026.txt p.15 (Q2 116 cr), p.4 (H1 about 180 cr)"}
+  - {name: "KRN HVAC Products Pvt Ltd (wholly owned subsidiary)", what_it_does: "set up in the 2025-26 integration; second plant at Neemrana (land 840,127.97 sq ft); holds the new capacity mgmt expects to run at about 80 per cent in FY28", share: "not_in_this_document (no subsidiary P&L in pack)", base: "n/a", source: "deck p.9, p.13; concall: transcript_Oct_2026.txt p.7"}
+  - {name: "In-house test laboratory", what_it_does: "tests own products (pressure drop, capacity); NABL accreditation expected in 4-5 weeks, then AHRI; outside testing business planned after both (named Thermotech by analyst)", share: "n/a (no revenue in pack)", base: "n/a", source: "concall: transcript_Oct_2026.txt p.14"}
+  - {name: "Bangalore facility (planned)", what_it_does: "new South India facility; some capacity to move there after next year", share: "n/a (no revenue or capex in pack)", base: "n/a", source: "concall: transcript_Oct_2026.txt p.11"}
+company_leads_with:
+  - {fact: "Q2 FY27 revenue Rs 319.14 cr, +109.86% YoY (Q2 FY26 Rs 152.07 cr); H1 FY27 revenue Rs 571.45 cr, +113.75% YoY", period: "Q2 FY27 / H1 FY27", base: consolidated, source: "deck p.27, p.28"}
+  - {fact: "Data-centre revenue Rs 116 cr in Q2 FY27 vs Rs 18 cr in Q2 FY26; H1 FY27 about Rs 180 cr vs about Rs 38 cr in H1 FY26", period: "Q2 FY27 / H1 FY27", base: "not stated by company", source: "concall: transcript_Oct_2026.txt p.15 (Q2), p.4 and p.15 (H1)"}
+  - {fact: "Export revenue H1 FY27 Rs 125.8 cr, +192% YoY, 22.01 per cent of revenue (16 per cent in H1 FY26); US is 43.75 per cent of export revenue", period: "H1 FY27", base: consolidated, source: "deck p.29; concall: transcript_Oct_2026.txt p.3"}
+  - {fact: "Q2 FY27 EBITDA margin 15.27% vs 19.90% in Q2 FY26; mgmt attributes about 3-4 points to freight (about 1.8-2 points), material cost (about 1.8-2 points) and Daikin pass-through", period: "Q2 FY27", base: consolidated, source: "deck p.28; concall: transcript_Oct_2026.txt p.4"}
+  - {fact: "Capacity utilisation at Neemrana about 50 per cent expected in FY27, about 80 per cent in FY28; mgmt sees about 30 per cent capacity growth after that at current utilisation", period: "FY27 / FY28", base: "plant, not stated", source: "concall: transcript_Oct_2026.txt p.7, p.11"}
+  - {fact: "Export share target: 50 per cent for fin & tube only by FY28 (from about 22 per cent); mgmt expects export growth of 60-80 per cent next year", period: "FY28", base: "fin & tube exports (mgmt)", source: "concall: transcript_Oct_2026.txt p.4, p.7"}
+  - {fact: "Liquid-cooling brazed plate heat exchanger: no production in FY27; revenue expected from FY29 (mgmt)", period: "FY29", base: "n/a", source: "concall: transcript_Oct_2026.txt p.13"}
+kpis:
+  - {id: revenue, name_in_document: "Revenue From Operations", unit: "Rs cr", disclosed: yes, where: "deck p.26, p.27, p.28, p.31", kind: own, latest: {value: 319.14, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA (%)", unit: "%", disclosed: yes, where: "deck p.26, p.27, p.28", kind: own, latest: {value: 15.27, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: pat, name_in_document: "Net Profit", unit: "Rs cr", disclosed: yes, where: "deck p.26, p.27, p.28, p.31", kind: own, latest: {value: 36.11, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: export_share, name_in_document: "Export Sales share", unit: "%", disclosed: yes, where: "deck p.15, p.29; concall p.3", kind: own, latest: {value: 22.01, period: "H1 FY27", base: consolidated, source: "deck p.29"}}
+  - {id: data_centre_revenue, name_in_document: "data center revenue (verbal)", unit: "Rs cr", disclosed: "concall only", where: "concall p.4, p.15", kind: own, latest: {value: 116, period: "Q2 FY27", base: "not stated", source: "concall: transcript_Oct_2026.txt p.15"}}
+  - {id: capacity_utilisation, name_in_document: "capacity utilisation (verbal)", unit: "%", disclosed: "concall only", where: "concall p.7, p.11", kind: own, latest: {value: "about 50 expected for FY27 (not an actual)", period: "FY27", base: "plant", source: "concall: transcript_Oct_2026.txt p.7"}}
+  - {id: operating_cash_flow, name_in_document: "Cash Flow from Operating Activities", unit: "Rs cr", disclosed: yes, where: "deck p.31", kind: own, latest: {value: -113.80, period: "FY26", base: consolidated, source: "deck p.31"}}
+  - {id: top_customer_share, name_in_document: "Daikin share (verbal)", unit: "%", disclosed: "concall only", where: "concall p.7", kind: own, latest: {value: "about 20 (this year, per mgmt)", period: "FY27", base: "company revenue, not stated", source: "concall: transcript_Oct_2026.txt p.7"}}
+guidance:
+  - {item: "Revenue FY27", status: given, value: "about Rs 1,250 cr or more if no force majeure or US trade disruption; mgmt said 'we can achieve what you said' to the analyst's figure, earlier guide about Rs 1,200 cr", source: "concall: transcript_Oct_2026.txt p.5, p.8"}
+  - {item: "Export revenue FY27", status: given, value: "about Rs 250 cr, up from an earlier Rs 200 cr guide", source: "concall: transcript_Oct_2026.txt p.4, p.5"}
+  - {item: "EBITDA margin FY27", status: given, value: "analyst read 17-18 per cent; mgmt: Q3 about flat vs Q2 (15.27 per cent), Q4 slightly up, plus or minus 1-2 points; freight stays high in Q3", source: "concall: transcript_Oct_2026.txt p.4, p.6"}
+  - {item: "Export mix", status: given, value: "50 per cent export for fin & tube by FY28 (mgmt: 'for fin-and-tube heat exchanger only, not total revenue')", source: "concall: transcript_Oct_2026.txt p.7"}
+  - {item: "Capacity utilisation", status: given, value: "about 50 per cent FY27; about 80 per cent FY28", source: "concall: transcript_Oct_2026.txt p.7, p.11"}
+  - {item: "Revenue potential at 100% utilisation", status: none_stated_by_company, value: "mgmt declined to confirm the analyst's Rs 1,800 cr figure; said metal prices move it", source: "concall: transcript_Oct_2026.txt p.7"}
+  - {item: "Data-centre order book", status: none_stated_by_company, value: "no order-book value disclosed; rolling orders open 1-2 months, firm projects 3-4 months", source: "concall: transcript_Oct_2026.txt p.4, p.5"}
+  - {item: "Indian Railway HVAC revenue", status: given, value: "about Rs 20 cr by next year", source: "concall: transcript_Oct_2026.txt p.8"}
+  - {item: "Bus AC market share", status: given, value: "target about 15 per cent; mgmt says slightly below that now, Q3 may be better", source: "concall: transcript_Oct_2026.txt p.10"}
+  - {item: "Liquid-cooling product revenue", status: given, value: "no production in FY27; revenue after FY28, maybe FY29", source: "concall: transcript_Oct_2026.txt p.13"}
+  - {item: "Working capital and cash flow", status: given, value: "positive working-capital and cash-flow effect expected by end FY27, conditional on inventory control, factoring and buyer credit (mgmt)", source: "concall: transcript_Oct_2026.txt p.6, p.12"}
+  - {item: "Government incentives (PLI, RIPS)", status: given, value: "eligible; booked only after firm government certificate, not in other income yet (mgmt)", source: "concall: transcript_Oct_2026.txt p.6"}
+  - {item: "Capex plan", status: not_in_this_document, value: null, source: "deck (whole), concall read; no capex amount stated"}
+  - {item: "Bangalore facility size and cost", status: not_in_this_document, value: null, source: "concall: transcript_Oct_2026.txt p.11 names the plan only"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Share price Rs 1,207.50; market capitalisation Rs 7,904.11 cr; 52-week high-low Rs 1,687.00 / 589.80", share_count: "6,54,58,486 (deck p.33); date of count not stated on p.33, see flags", source: "deck p.33"}
+  - {fact: "Market cap check (d) 65,458,486 x 1,207.50 = Rs 7,904.11 cr", share_count: "6,54,58,486", source: "deck p.33"}
+  - {fact: "Borrowings: current 187.10 + non-current 0.21 = 187.31 cr (d); lease liabilities nil", balance_sheet_date: "31-Mar-26 (FY26, before the QIP referred to in concall)", base: consolidated, source: "deck p.32"}
+  - {fact: "Cash and bank balance Rs 46.44 cr", balance_sheet_date: "31-Mar-26 (FY26, before the QIP referred to in concall)", base: consolidated, source: "deck p.32"}
+  - {fact: "Net debt at 30-Sep-26 not in pack (H1 FY27 balance sheet not in deck)", source: "gap; deck p.32 has FY24-FY26 only"}
+  - {fact: "Equity book FY26: share capital Rs 62.16 cr + reserves Rs 511.84 cr = Rs 574.00 cr (d)", balance_sheet_date: "31-Mar-26", base: consolidated, source: "deck p.32"}
+  - {fact: "FY26 revenue Rs 600.06 cr, EBITDA Rs 112.48 cr, PAT Rs 76.47 cr", period: "FY26", base: consolidated, source: "deck p.31"}
+  - {fact: "H1 FY27 EBITDA Rs 97.81 cr, PAT Rs 69.01 cr (EPS Rs 10.72)", period: "H1 FY27", base: consolidated, source: "deck p.28"}
+  - {fact: "Data-centre revenue Q2 FY27 Rs 116 cr; H1 FY27 about Rs 180 cr (company figure; perimeter not stated)", period: "Q2 FY27 / H1 FY27", base: "not stated", source: "concall: transcript_Oct_2026.txt p.15, p.4"}
+  - {fact: "Daikin about 20 per cent of revenue this year (mgmt); Daikin price up about 30 per cent with KRN bottom line fixed", source: "concall: transcript_Oct_2026.txt p.4, p.7"}
+  - {fact: "Revenue split by product and new-customer revenue not disclosed in pack; mgmt will send by mail", source: "concall: transcript_Oct_2026.txt p.10, p.15 (gap)"}
+  - {fact: "Q2 FY27 borrowings and cash at 30-Sep-26 not in pack", source: "gap"}
+break_signals:
+  - {signal: "Operating cash flow FY26 Rs -113.80 cr vs Rs +21.44 cr FY25", source: "deck p.31"}
+  - {signal: "Inventory Rs 272.91 cr FY26 vs Rs 95.85 cr FY25 (d) +185 per cent; trade receivables Rs 174.71 cr vs Rs 92.96 cr (d) +88 per cent", source: "deck p.32"}
+  - {signal: "Current borrowings Rs 187.10 cr FY26 vs Rs 32.04 cr FY25 (d) about 5.8x", source: "deck p.32"}
+  - {signal: "Q2 FY27 EBITDA margin 15.27% vs 19.90% a year earlier; mgmt puts 3-4 points on freight, material and Daikin pricing, with Q3 expected flat", source: "deck p.28; concall: transcript_Oct_2026.txt p.4"}
+  - {signal: "Daikin about 20 per cent of revenue; its price rose about 30 per cent while KRN's bottom line stayed fixed (mgmt)", source: "concall: transcript_Oct_2026.txt p.4, p.7"}
+  - {signal: "Copper tube supply under BIS rules: imports of the IGT tube capped at 50 per cent of last year for domestic use (mgmt); export advance licence used", source: "concall: transcript_Oct_2026.txt p.9, p.13"}
+  - {signal: "Export share 22.01 per cent of H1 FY27 revenue vs about 16 per cent in H1 FY26 (shift toward export)", source: "deck p.29; concall: transcript_Oct_2026.txt p.3"}
+web_facts: []
+flags:
+  - {type: cash_bridge_mismatch, detail: "Net change in cash FY26 -0.28 cr (deck p.31); cash and bank balance fell from 151.16 cr (FY25) to 46.44 cr (FY26), a change of -104.72 cr (d) (deck p.32). FY25: net change -0.04 cr (deck p.31) vs 16.00 cr (FY24) to 151.16 cr (FY25), +135.16 cr (d) (deck p.32). The pack does not reconcile these."}
+  - {type: share_count_vs_equity_capital, detail: "Shares outstanding 6,54,58,486 (deck p.33) vs FY26 equity share capital Rs 62.16 cr at face value Rs 10 = 6,21,60,000 shares (d) (deck p.32, 31-Mar-26). Gap about 33 lakh shares; concall p.6 mentions QIP money but the pack has no QIP size or date. Per-share and market-cap figures need the same count as the balance-sheet date used for net debt."}
+  - {type: export_guide_mismatch, detail: "Analyst cites an export guide of Rs 400 cr (concall p.5); mgmt says the guide was Rs 200 cr and now about Rs 250 cr (concall p.4, p.5)."}
+  - {type: period_label, detail: "Deck p.2 header reads 'Investor Presentation | Q1 FY27'; pp.3-33 read 'Q2 & H1 FY27'. Figures here are taken from the Q2/H1 pages (p.26-p.28)."}

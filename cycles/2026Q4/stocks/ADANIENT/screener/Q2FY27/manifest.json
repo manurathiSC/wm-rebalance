@@ -1,0 +1,14 @@
+{
+  "ticker": "ADANIENT",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/ADANIENT/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "ai_summary": "https://www.screener.in/concalls/summary/23345122/",
+    "rec": "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Investor-Downloads/Results-Conference-Call-Transcripts/Q2-FY27-Audio.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

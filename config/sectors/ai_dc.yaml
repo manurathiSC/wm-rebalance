@@ -1,0 +1,170 @@
+﻿# SCNM_0027 AI & Data Center Value Chain Theme: layers, membership, theme-fit rule, KPIs, prompts, macro indicators.
+# DRAFT 2026-12-08, needs manager sign-off (D2, D3).
+# Built from: Redash 1235 holdings at 17-Sep-26; the 47-name list wm-finlensAI/support/DataCentre Theme/Data centre stocks FINAL.xlsx
+# (May-26); model workbook summary_data_2026-12-03_mf_2_5_non_model.xlsx. * = held at 17-Sep-26.
+# The workbook has no SCNM_0027 column, so the universe is ours to define and keep in <folder>/universe.csv.
+# `include` = seed members proposed for your sign-off. After sign-off, each layer also gets a `definition`,
+# an `inclusion_test` and `keywords` for per-cycle discovery (REBALANCE_SYSTEM.md 5.1).
+
+portfolio: SCNM_0027
+status: layers_approved_2026-12-08    # manager: "ai and dc looks good"; seed members still pass gate G1
+theme: "Indian listed companies that earn a material and growing share of revenue or orders from building, powering, cooling, connecting or computing for data centres and AI workloads."
+
+history: "ai_dc_theme/history/PRIOR_WORK_DataCentre.md (May-26 launch + Sep-26 rebalance: universe, scoring, evidence, watch items, known errors)"
+
+evidence_grades:                        # per source (concall, PPT, broker, news), every quarter; reused from May-26, fixed
+  A: "DC quantified: MW, DC revenue / share, DC order value, or DC share of backlog"
+  B: "DC named as a business or customer, no number"
+  C: "inferred from the product line only"
+  D: "not found in that source"
+  rule: "Every A/B grade must quote the DC passage with source file, quarter and page. The quote must be about data centres; 'DC' meaning direct current (solar 'GW DC'), or a number from another segment, does not count. The May-26 regex grading failed on exactly this (see history)."
+
+theme_fit:                              # applied to every name, every quarter (the theme's own KPI)
+  measure: "DC/AI share of revenue or order inflow (disclosed), or DC capacity owned (MW). If not disclosed, explicit DC orders or customers named in the PPT/concall."
+  tiers:
+    pure_play: "DC/AI is the core business (> 50% of revenue or the main growth asset)"
+    high: "20-50%, or DC is the largest named growth driver with dated orders"
+    medium: "5-20%, or recurring named DC orders each quarter"
+    low: "< 5% or narrative only (management mentions DC, no orders or numbers)"
+  rule: "Holdings must be medium or better. A low-tier name can be held only with a dated DC order in the last 2 quarters. Tier evidence is cited each quarter; a fall of two tiers triggers HOLD-REVIEW on theme fit even if the business is fine."
+  note: "Large diversified names (Bharti, Reliance, L&T, Siemens) usually sit in low or medium on share. Tier them on DC capacity (MW) or DC order value, not on group revenue."
+
+mark_rule_default:
+  G: "met or beat the company's own guidance, or improving YoY and QoQ"
+  A: "in line or mixed; helped by one-offs; guidance kept but back-ended"
+  R: "missed or cut guidance, or worse YoY two quarters running"
+  note: "Same as the other portfolios. DC-specific KPIs (orders, MW, share) are marked on trend because guidance is rarely given."
+
+# One sub-sector agent per review group (REBALANCE_SYSTEM.md 6). APPROVED by the manager 2026-12-08.
+# Counts = Dec-26 seed names / holdings at 17-Sep-26.
+review_groups:
+  build_dc:        {layers: [dc_platforms, construction_mep], seeds: 8, held: 2, why: "who builds and owns DC capacity: MW, pre-leasing, DC orders"}
+  power_for_dc:    {layers: [power_backup, renewable_power_for_dc], seeds: 10, held: 1, why: "power supply to DCs: gensets, green PPAs"}
+  electrical_dc:   {layers: [electrical_infra, cables], seeds: 12, held: 6, why: "DC share of electrical orders; same names as Infra electrical_equipment and cables_wires"}
+  inside_dc:       {layers: [cooling, compute_it, connectivity], seeds: 14, held: 5, why: "what goes inside and between DCs: cooling, compute, fibre"}
+
+layers:
+
+  dc_platforms:
+    name: Data-centre platforms (operators, developers, landlords)
+    include: [ANANTRAJ, ADANIENT, RELIANCE, LODHA]
+    leads_to_review: [ESDS, RAILTEL]    # ESDS: DC/cloud operator found by the Dec-26 lead scan, not in the May-26 list; RAILTEL: May T3, DC revenue Rs 202 cr
+    agent_review: [BHARTIARTL]          # Nxtra (DC arm) vs telecom; currently placed in connectivity
+    held: [ANANTRAJ]
+    kpis:
+      - {name: DC capacity, def: "MW operational / under construction / planned; additions vs the stated plan", source: "PPT, concall"}
+      - {name: Contracted / pre-leased capacity, def: "MW contracted or leased; named hyperscaler or enterprise customers", source: "PPT, concall, news"}
+      - {name: DC revenue / EBITDA, def: "DC segment revenue and EBITDA where disclosed; rent per MW", source: "PPT"}
+      - {name: Capex and funding, def: "capex per MW; funding (equity, JV, debt)", source: "PPT, concall"}
+    nudge:
+      - "Announced MW is not contracted MW. Mark on contracted and commissioned capacity."
+      - "For developers (Anant Raj, Lodha), judge DC on its own numbers. The Realty Tracker judges the housing business."
+    macro: ["India DC capacity and additions (MW; JLL/CBRE/Colliers reports)", "hyperscaler India region announcements", "state DC policies (land, power tariff)"]
+
+  power_backup:
+    name: Power supply and backup (gensets, engines, power for DCs)
+    include: [CUMMINSIND, KIRLOSENG, TATAPOWER]
+    held: [CUMMINSIND]
+    kpis:
+      - {name: DC share of power-gen orders, def: "DC orders / share of the power-gen segment; HHP gensets", source: "concall, PPT"}
+      - {name: Power-gen segment growth, def: "segment revenue YoY", source: "PPT"}
+      - {name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
+    nudge:
+      - "Genset demand from DCs vs CPCB-IV norm pre-buying: separate the two."
+    macro: ["DC MW additions (power demand per MW)", "CPCB emission norm transitions"]
+
+  renewable_power_for_dc:
+    name: Renewable power and equipment sold to DCs
+    include: [WAAREEENER, SUZLON, INOXWIND, INOXGREEN, WAAREERTL, SAATVIKGL, SWSOLAR]
+    held: []
+    tier_default: low                   # most have no disclosed DC share; tier on named DC PPAs or orders only
+    kpis:
+      - {name: DC / C&I green-power orders, def: "named DC or C&I captive orders (MW)", source: "PPT, news"}
+    nudge:
+      - "These are renewable-energy companies first. Unless they name DC customers, they belong in Infra, not here."
+    macro: ["C&I renewable PPAs signed by DC operators"]
+
+  electrical_infra:
+    name: Electrical infrastructure (transformers, switchgear, UPS, busways, T&D)
+    include: [SIEMENS, ABB, SCHNEIDER, POWERINDIA, GVT&D, CGPOWER, TDPOWERSYS, SHILCTECH, MARINE]
+    held: [SIEMENS, SCHNEIDER, GVT&D, CGPOWER, TDPOWERSYS]
+    kpis:
+      - {name: DC orders, def: "DC share of order inflow or named DC orders", source: "concall, PPT"}
+      - {name: Order inflow and book, def: "total; YoY", source: "PPT"}
+      - {name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
+      - {name: Capacity, def: "transformer / switchgear capacity additions on schedule", source: "PPT"}
+    nudge:
+      - "The same names are judged in Infra on the T&D cycle. Here the question is only DC exposure and its trend."
+      - "CG Power is held here without being on the May-26 list. Its tier needs evidence (semiconductor OSAT is a separate story)."
+    macro: ["DC MW additions", "transformer lead times", "global DC electrical capex (Schneider, Eaton, Vertiv results as read-across)"]
+
+  cables:
+    name: Cables and wires
+    include: [KEI, POLYCAB, APARINDS]
+    held: [KEI]
+    kpis:
+      - {name: DC orders / EHV and specialty cable demand, def: "named DC orders; EHV share", source: "concall"}
+      - {name: C&W volume growth, def: "as in Infra", source: "PPT"}
+    nudge:
+      - "Cables go into DCs but are rarely disclosed as DC revenue. Default tier: medium only with named DC orders."
+    macro: ["DC MW additions", "LME copper"]
+
+  cooling:
+    name: Cooling and thermal management
+    include: [BLUESTARCO, VOLTAS, KRN]
+    held: [BLUESTARCO, KRN]
+    kpis:
+      - {name: DC / commercial cooling orders, def: "named DC projects; commercial projects order book", source: "concall, PPT"}
+      - {name: Segment growth and margin, def: "projects / commercial refrigeration segment", source: "PPT"}
+      - {name: Capacity, def: "heat exchanger / chiller capacity additions (KRN)", source: "PPT"}
+    nudge:
+      - "Room-AC seasonality dominates Blue Star and Voltas results. Isolate the projects and commercial cooling segment."
+    macro: ["DC MW additions", "liquid-cooling adoption news (global read-across)"]
+
+  connectivity:
+    name: Connectivity (telecom, fibre, optical and network equipment)
+    include: [BHARTIARTL, TATACOMM, HFCL, STLTECH, TEJASNET, RAILTEL]
+    held: [BHARTIARTL]
+    kpis:
+      - {name: DC / enterprise revenue, def: "Nxtra MW and revenue (Bharti); data / enterprise segment (Tata Comm)", source: "PPT"}
+      - {name: Order book (equipment makers), def: "order book; DC/optical share", source: "PPT"}
+      - {name: Margin, def: "EBITDA margin trend", source: "quarterly_pnl"}
+    nudge:
+      - "Bharti's price is driven by mobile ARPU. The DC case rests on Nxtra's MW; tier it on that."
+    macro: ["fibre / optical demand (global hyperscaler capex)", "BharatNet tenders"]
+
+  compute_it:
+    name: Compute, AI infrastructure and systems integration
+    include: [NETWEB, E2E, BBOX, AURIONPRO, LTTS]
+    held: [NETWEB, BBOX]
+    kpis:
+      - {name: AI systems / GPU revenue, def: "AI/HPC systems revenue; GPU capacity (E2E)", source: "PPT, concall"}
+      - {name: Order book, def: "order book incl. government AI mission orders", source: "PPT"}
+      - {name: Gross / EBITDA margin, def: "hardware pass-through lowers margins; track the trend", source: "quarterly_pnl"}
+      - {name: Receivables and concentration, def: "debtor days; top-customer share", source: "balance sheet, concall"}
+    nudge:
+      - "Lumpy, few customers. One large order can make a quarter. Use H1/TTM, not one quarter."
+      - "Netweb fails the model's liquidity hard check (88.1% of days traded vs a 90% cut-off, Dec-26 workbook). Show it on the card."
+    macro: ["IndiaAI mission GPU tenders and allocations", "NVIDIA data-centre revenue (global read-across)", "hyperscaler capex (MSFT, GOOGL, AMZN, META quarterly)"]
+
+  construction_mep:
+    name: DC construction, MEP and structures
+    include: [LT, TECHNOE, POWERMECH, INTERARCH]
+    held: [TECHNOE]
+    kpis:
+      - {name: DC order inflow and book, def: "DC-related orders (MEP, EPC, pre-engineered buildings)", source: "PPT, concall"}
+      - {name: Own DC assets (Techno), def: "MW built / operated in the DC platform", source: "PPT"}
+      - {name: Execution and margin, def: "as for Infra EPC", source: "quarterly_pnl, PPT"}
+    nudge:
+      - "Techno Electric is both an EPC contractor and a DC developer. Mark the two separately."
+    macro: ["DC MW under construction"]
+
+low_fit_review:                         # on the May-26 list, but the DC link needs evidence before entering the universe
+  AEROFLEX: "flexible hoses; DC link unclear"
+  TIIL: "check the business and the DC link"
+  OSWALPUMPS: "pumps (solar/agri); DC link unclear; rank > 1000"
+  EIEL: "water/wastewater EPC; DC link unclear; rank > 1000"
+  SAATVIKGL: "solar modules; renewable_power_for_dc rule applies"
+
+overrides_to_resolve: "Launch kept TD Power (ASM I in May) and KRN (intraday liquidity minimum 2.1% vs 20%) despite hard-exclude rules; Black Box was added in Sep-26 with no recorded reason (ASM I in May, clean in Sep). Re-check all three against the Dec-26 hard checks and log the manager's decision."
+coverage_note_2026_12_08: "CG Power is held but was never scored in May-26 (added late to the checked list). Model hard-check fails among May-26 names inside the rank cap include Netweb (held), Lodha, HFCL, STL Tech, RailTel, Tejas, E2E and Waaree RTL. Four names are over the rank cap: OSWALPUMPS (1117), AURIONPRO (1023), EIEL (1048) and INTERARCH (1102)."

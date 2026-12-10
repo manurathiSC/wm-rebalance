@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "USHAMART",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 2,
+  "qs_weighted": 4.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 2
+  },
+  "qs": 3.9,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "NNS capped at 3: ED/CBI enforcement action with asset attachment reported in news theme_details (formal action with real consequence)",
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions",
+    "Composite ceiling: worst dimension NNS=2 capped QS at 3.9 (uncapped would be 4.5)"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for USHAMART in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for USHAMART in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for USHAMART in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for USHAMART in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q2 FY27 results article (margin +0.9) reports consolidated revenue INR 10,000.1 million and net profit INR 1,289.8 million; pretax profit up 6% YoY to Rs 1.79 billion — a concrete, company-specific positive print",
+      "Second Q2 FY27 coverage (margin +0.8) reinforces the beat with 15% YoY growth in consolidated total assets to Rs 44.31 billion and standalone NPAT of Rs 9,605 lakhs — same underlying event, deduped but supportive",
+      "Brokerage initiation reported in press (margin +0.20): Anand Rathi ‘buy’ with Rs 620 TP, citing shift to higher-margin premium products and projected EBITDA/tonne rise from ~Rs 34,100 (FY26) to ~Rs 41,100 (FY28) — positive but reinforcing rather than thesis-changing"
+    ],
+    "nns": [
+      "News reports ongoing ED and CBI proceedings over alleged contravention of mining lease terms tied to prior iron ore fines sales, with attachment of Ranchi land parcels valued at ~Rs 19,037 lakhs — a formal enforcement action with real consequence",
+      "This enforcement development is clearly company-specific and current in the window (2026-11-13), triggering the news auto-cap for NNS",
+      "Separate negative item (margin −0.3): exceptional impact from New Labour Codes on gratuity/leave liability and pending clarifications — a moderate, administrative negative, but secondary to the enforcement action",
+      "Management states belief in a strong case and no financial adjustments yet, but this does not offset the presence of an active ED/CBI matter with asset attachment"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for USHAMART in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for USHAMART in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/USHAMART/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

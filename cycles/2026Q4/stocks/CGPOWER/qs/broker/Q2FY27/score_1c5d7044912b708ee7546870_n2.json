@@ -1,0 +1,37 @@
+{
+  "part": "broker",
+  "ticker": "CGPOWER",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-25",
+  "bos": 8,
+  "brs": 8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Both brokers rate Buy with explicit upside: Motilal Oswal TP INR1,140 (+40% vs CMP 815) and YES Securities TP INR985 (+21.1% vs CMP 813)",
+      "Named, specific catalysts: conversion of a materially larger order book (INR236b; Power Systems INR190b, +81% YoY) and strong 2QFY27 inflows (INR84.9b) driving near-term revenue",
+      "Capacity-ramp triggers with dated/verified milestones: Sehore facility commenced Sep’26; Bhopal transformer capacity add (+10,000 MVA; INR680m) and a roadmap toward 120,000 MVA installed transformer capacity",
+      "Export traction as a concrete catalyst: single largest US order of INR9bn and ~200% sequential increase in export inflows; certifications/FTAs called out as enablers",
+      "Semiconductor/OSAT optionality with a real timeline: G2 qualification and targeted commercial production mid-to-end CY27",
+      "Estimates and framework upgrades signal conviction: MOFSL raises FY27–29 estimates by 5%/9%/10% with SoTP-based TP; YES Sec initiation at 60x Sep-28E EPS with PS-led mix-driven margin expansion"
+    ],
+    "brs": [
+      "Execution risk on large capacity additions and timely commissioning/order conversion flagged as central—brokers note the investment case weakens if milestones slip",
+      "Near-term cash-flow strain: high capex leads to negative FCF and working-capital stretch until ramps materialize (YES Sec)",
+      "Semiconductor/OSAT is nascent with lengthy customer qualification cycles; delays could weigh on consolidated profitability and push out the CY27 ramp",
+      "Competitive/pricing risks in Industrial: aggressive LT motors pricing and tender-based Rail margins; inability to pass through input inflation could compress margins",
+      "Macro exposure: slowdown in T&D capex would directly impact order inflows and the PS-led earnings path",
+      "Broker sentiment aligned on Buy with no governance/regulatory flags—risks are operational/manageable rather than structural or credibility-related"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "1c5d7044912b708ee7546870",
+      "3ca37bb0d923fd38e99b19ae"
+    ]
+  }
+}

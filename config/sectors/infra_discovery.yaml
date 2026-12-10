@@ -1,0 +1,119 @@
+# SCTR_0005 Infra: per sub-sector definition, inclusion test and discovery keywords (REBALANCE_SYSTEM.md 5.1).
+# DRAFT 2026-12-08 by Claude; shown to the manager at gate G1 with the first universe. Membership itself lives in
+# infra_tracker/universe.csv after G1; seed lists stay in infra.yaml.
+# keywords: matched on the principal-activity text (first ~350 chars of both business descriptions), case-insensitive,
+#   whole words; a trailing space in a phrase means "prefix match" is not allowed past it.
+# distinctive: true = one keyword hit is enough to make a lead (the phrase is specific to the sub-sector).
+# inclusion_test: the questions the triage agent answers for each lead, with the revenue share it relies on.
+
+portfolio: infra
+lead_rules:
+  rank_cap: 1000                        # mcap_rank_trading_universe
+  min_hits: 2                           # unless the best sub-sector is distinctive
+  text_chars: 350
+  drop_gics_sectors: [Financials, Health Care, Consumer Staples]   # coarse drop only, never used to include
+  new_listing_days: 365                 # ipo_date within this many days of the workbook date -> lead if any keyword hit
+  ignore_phrases: ["off-highway", "off highway", "off-the-road", "national highway network"]   # removed before matching (tyres, auto parts)
+
+scope_rules:                            # manager decisions, applied every cycle
+  - "InvITs are in the universe when their assets fit an Infra sub-sector (roads, transmission, renewable power); they are judged on the assets they own (2026-12-08)."
+  - "Winding-wire / CTC makers are not cables_wires (2026-12-08)."
+
+subsectors:
+  power_generation:
+    definition: "Owns and operates power plants (thermal, hydro, nuclear) or is an integrated utility whose main earnings are generation."
+    inclusion_test:
+      - "Does the company own generating capacity (MW/GW) that produces most of its revenue or EBITDA?"
+      - "If it is integrated (generation + distribution), is generation the largest earnings block?"
+    keywords: ["thermal power", "hydro power", "hydroelectric", "power generation", "power plant", "nuclear power", "independent power producer", "generation of electricity", "generation of power"]
+    distinctive: false
+  renewable_ipp:
+    definition: "Owns and operates solar, wind or hybrid capacity and sells the power under PPAs or merchant."
+    inclusion_test:
+      - "Is most revenue from selling power from its own renewable plants (not from building them for others)?"
+      - "What operational capacity (GW) does it own?"
+    keywords: ["renewable energy projects", "solar power project", "wind power project", "renewable power", "hybrid power project", "green energy", "solar parks", "wind farms", "renewable energy generation"]
+    distinctive: false
+  transmission:
+    definition: "Owns and operates power transmission lines and substations (utility or InvIT), earning regulated or contracted tariffs."
+    inclusion_test:
+      - "Does it own transmission assets that earn tariff (regulated ROE or TBCB annuity)?"
+      - "Is the company mainly an owner/operator (here), or a builder of lines for others (epc)?"
+    keywords: ["power transmission", "transmission line", "transmission project", "substation", "infrastructure investment trust", "inter-state transmission", "transmission assets"]
+    distinctive: false
+  heavy_electrical:
+    definition: "Makes power and T&D equipment: transformers, switchgear, HVDC, motors, generators, turbines, protection systems."
+    inclusion_test:
+      - "Is most revenue from making electrical equipment sold to utilities, industry or infrastructure (not consumer products)?"
+      - "Which products, and what share goes to power / T&D customers?"
+    keywords: ["transformer", "transformers", "switchgear", "hvdc", "circuit breaker", "turbine", "turbines", "electrical equipment", "power equipment", "motors and generators", "reactors"]
+    distinctive: false
+  renewable_equipment:
+    definition: "Makes wind turbines, solar cells or modules, or provides renewable O&M."
+    inclusion_test:
+      - "Is most revenue from making renewable equipment (modules, cells, turbines) or servicing it?"
+      - "Manufacturing capacity (GW) and order book?"
+    keywords: ["solar module", "solar modules", "solar cell", "solar cells", "wind turbine", "wind turbine generators", "solar pv", "photovoltaic"]
+    distinctive: true
+  cables_wires:
+    definition: "Makes power, control, EHV or specialty cables, wires and conductors."
+    inclusion_test:
+      - "Is cables, wires and conductors the largest segment (not consumer electricals, auto harnesses or EMS)?"
+      - "Winding wire / CTC makers (copper wire for transformers and motors) do NOT count (manager 2026-12-08)."
+    keywords: ["cables", "wires", "conductor", "conductors", "power cables", "ehv cables"]
+    distinctive: false
+  epc:
+    definition: "Engineering, procurement and construction contractor for infrastructure, power T&D, industrial or large building projects."
+    inclusion_test:
+      - "Is most revenue from executing construction / EPC contracts (order book driven)?"
+      - "What share of the order book is infra, power, water or industrial (vs residential real estate for itself)?"
+    keywords: ["epc", "engineering, procurement and construction", "civil construction", "infrastructure projects", "construction contracts", "turnkey projects", "construction company", "infrastructure development"]
+    distinctive: false
+  roads:
+    definition: "Builds roads/highways under EPC or HAM, or owns toll/annuity road assets (developer or InvIT)."
+    inclusion_test:
+      - "Is most of the order book or asset base roads and highways?"
+    keywords: ["highway", "highways", "toll road", "road projects", "hybrid annuity", "expressway", "road construction", "bot projects"]
+    distinctive: true
+  rail_govt:
+    definition: "Rail infrastructure and rolling stock makers, and government construction PSUs that execute rail/metro/public works."
+    inclusion_test:
+      - "Is most revenue from rail/metro projects, rolling stock or government construction orders?"
+    keywords: ["railway", "railways", "metro rail", "rolling stock", "wagon", "wagons", "coach", "coaches", "locomotive"]
+    distinctive: false
+  ports:
+    definition: "Owns or operates ports, terminals or dredging / marine infrastructure services."
+    inclusion_test:
+      - "Does it own or operate port/terminal capacity (or dredging) that produces most revenue? Shipbuilding and shipping lines do not count."
+    keywords: ["port operator", "ports", "port development", "dredging", "cargo handling", "marine services", "terminal operator", "container terminal"]
+    distinctive: true
+  airports:
+    definition: "Owns or operates airports (concession holder)."
+    inclusion_test:
+      - "Is it the airport operator / concession holder (not a retailer, caterer or airline)?"
+    keywords: ["airport", "airports"]
+    distinctive: true
+  cement:
+    definition: "Makes cement and clinker."
+    inclusion_test:
+      - "Is cement the largest revenue or EBITDA segment? Refractories, holding companies and building products do not count on their own."
+    keywords: ["cement", "clinker", "cement manufacturer", "manufacture of cement", "manufacturing of cement", "cement plants", "grinding units", "ready mix concrete", "ready-mix concrete"]
+    distinctive: false                  # 'cement' alone also appears as a customer industry (coal, paints, bearings)
+  capital_goods:
+    definition: "Industrial capital goods with power, infra or construction end-markets (gensets, boilers, gearboxes, compressors, construction equipment)."
+    inclusion_test:
+      - "Does the company disclose >= 40% of revenue from power, infra or construction end-markets (PPT)? If not disclosed, say unsure."
+    keywords: ["boiler", "boilers", "compressor", "gearbox", "gearboxes", "diesel engine", "genset", "gensets", "industrial machinery", "construction equipment", "earthmoving"]
+    distinctive: false
+  water:
+    definition: "Water and wastewater treatment EPC and O&M, desalination, water pipelines."
+    inclusion_test:
+      - "Is most revenue from water / wastewater projects or their O&M?"
+    keywords: ["water treatment", "wastewater", "desalination", "water supply projects", "sewage treatment"]
+    distinctive: true
+  telecom_towers:
+    definition: "Owns and leases passive telecom infrastructure (towers, fibre) to operators."
+    inclusion_test:
+      - "Is most revenue from leasing towers or passive infrastructure (not from telecom services)?"
+    keywords: ["telecom tower", "telecom towers", "passive infrastructure", "tower infrastructure"]
+    distinctive: true

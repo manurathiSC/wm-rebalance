@@ -1,0 +1,30 @@
+# Manager decisions at G1 for infra, cycle 2026Q4 (applied by `rebal.py universe-review` on top of triage verdicts).
+# rules: standing scope decisions (also recorded in config/sectors/infra_discovery.yaml)
+# overrides: ticker -> include yes/no + note. Anything not listed keeps the triage pre-fill.
+decided_on: 2026-12-08
+rules:
+  - "InvITs are in the Infra universe when their assets fit an Infra sub-sector (roads, transmission, renewable power)."
+  - "Winding-wire / CTC makers (copper wire for transformers and motors) do NOT count as cables_wires."
+  - "Of the 18 unsure leads, only GRASIM, ADANIENT, GMRP&UI, RITES and WAAREERTL are checked further; the rest are left out this cycle."
+candidate_overrides:   # blocked by a hard check, but the manager lets them be candidates this cycle (2026-12-09)
+  decided_on: 2026-12-09
+  tickers: [GMRAIRPORT, STARCEMENT, TRANSRAILL, SHILCTECH, TARIL, RITES, RVNL, INOXGREEN, SWSOLAR, CEIGALL]
+  note: "Manager override at G1; the failed check stays on the card. Not carried to the next cycle."
+overrides:
+  PRECWIRE:   {include: "no", note: "winding wire, not cables (manager 2026-12-08)"}
+  KSHINTL:    {include: "no", note: "winding wire, not cables (manager 2026-12-08)"}
+  RAMRAT:     {include: "no", note: "winding wire, not cables (manager 2026-12-08)"}
+  ORIENTCABL: {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  BONFIG:     {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  GREAVESCOT: {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  MANINFRA:   {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  LLOYDSENGG: {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  PRAJIND:    {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  SFCTECH:    {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  NLCINDIA:   {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  GVPIL:      {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  PACEDIGITK: {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  KARAMTARA:  {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  ANZEN:      {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  BORORENEW:  {include: "no", note: "unsure; not taken forward this cycle (manager 2026-12-08)"}
+  GMRP&UI:    {include: "no", note: "PROPOSED by Claude, manager to confirm: no segment data in any source; re-check next cycle"}

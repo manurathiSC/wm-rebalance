@@ -1,0 +1,92 @@
+ticker: MOIL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/MOIL/ppt/Q2FY27/PPT_MOIL_Q2FY27_f78642dd247736352e7b69ac.json", kind: deck, period: "H1 FY27 (Apr-Sep 26), FY26, FY22-FY27E series", doc_date: 2026-11-26}
+  - {path: "cycles/2026Q4/stocks/MOIL/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "H1 FY27 (investor and analyst meet, 26-Nov-26)", doc_date: 2026-11-26}
+business_type: commodity_miner
+template_fit: fits
+template_fit_reason: "Manganese ore mining is the core business (10 mines, 7 underground and 3 opencast). The ferro-manganese plant (Balaghat), EMD plant (Dongri Buzurg) and overseas plans are small or early; the pack gives no revenue split for them."
+template_fit_source: "deck p.4, p.6, p.28; transcript p.13, p.22-23"
+segments:
+  - {name: "Manganese ore mining (India)", what_it_does: "Mines ore at 10 mines in Maharashtra (6) and Madhya Pradesh (4); 7 underground, 3 opencast; sold as ore to steel and ferro-alloy users", share: "not_in_this_document (no revenue split)", base: "n/a", source: "deck p.6, p.13"}
+  - {name: "Ferro-manganese plant, Balaghat", what_it_does: "Ferro-manganese plant set up 1998; refurbished and restarted, per management", share: "not_in_this_document", base: "n/a", source: "deck p.4; transcript p.13"}
+  - {name: "EMD (electrolytic manganese dioxide) plant, Dongri Buzurg", what_it_does: "India's only EMD plant (commissioned 1991); cannot make battery grade at present; partner sought for battery-grade R&D", share: "not_in_this_document", base: "n/a", source: "deck p.4; transcript p.22-23"}
+  - {name: "Low-grade fines and beneficiation", what_it_does: "Low-grade fines below 20% Mn upgraded by jigging and briquetting to over 35% Mn; 9 lakh t resource committed; MoU to supply low-grade ore for 4-5 years to a plant being set up near the mines; in-house beneficiation planned", share: "about 6 lakh t a year of low-grade sold (management), grows about 30%", base: "volume, management", source: "deck p.27; transcript p.9-10"}
+  - {name: "Captive and renewable power", what_it_does: "Wind 20 MW at Dewas (MP) and solar 10.5 MW at mine sites; power for internal consumption", share: "49% of power from renewables in FY26", base: "FY26", source: "deck p.30; transcript p.13"}
+  - {name: "Overseas mining (Ghana, Zambia, Namibia, Gabon)", what_it_does: "Preliminary: pre-feasibility in Ghana, studies started in Zambia; greenfield, open-cast; manganese, nickel, gold, copper, graphite; clearance to go abroad received June 2026", share: "none (preliminary)", base: "n/a", source: "deck p.28; transcript p.13, p.18-19"}
+  - {name: "Domestic mining partnerships", what_it_does: "1 JV with Government of Madhya Pradesh and 2 MoUs (GMDC, Government of Chhattisgarh) to obtain mining blocks", share: "none stated", base: "n/a", source: "deck p.29; transcript p.6"}
+  - {name: "Shaft and mine-development projects", what_it_does: "Gumgaon (350 m) and Balaghat (660 m) high-speed shafts near completion; Dongri Buzurg (505 m shaft plus ventilation shafts), Kandri (425 m) in progress; Chikla shaft work progressing per management", share: "none (capex and capacity)", base: "n/a", source: "deck p.25; transcript p.10, p.21-22"}
+company_leads_with:
+  - {fact: "H1 FY27 sales 7.78 lakh t (+9.61% vs CPLY) and revenue Rs 740 cr (+9.00%), while production rose only 1.77% to 9.61 lakh t; total income Rs 776 cr (+6.00%)", period: "H1 FY27 (Apr-Sep 26)", base: "company (not stated)", source: "deck p.16"}
+  - {fact: "Production target path: 25.85 lakh t (2026-27) to 35 lakh t by 2029-30 (+9.15 lakh t, +35%); company goal 3.5 Mt, lifting its share of India ore consumption from about 17% to about 23%", period: "FY27 to FY30", base: "company plan", source: "deck p.18, p.6; transcript p.5, p.15"}
+  - {fact: "Environmental clearance capacity to rise to 49.79 lakh t from 33.29 lakh t: 13.65 lakh t of expansions in process and 2.85 lakh t of additional applications", period: "1-Oct-26 to 26-27", base: "company", source: "deck p.24"}
+  - {fact: "H1 FY27 EBITDA margin 36.27% (company figure; basis not stated) vs FY26 EBITDA margin 32.42% on total income (Rs 508 cr on Rs 1,566 cr)", period: "H1 FY27 / FY26", base: "not stated (H1) / total income (FY26)", source: "deck p.16, p.7, p.14"}
+  - {fact: "Capex expected Rs 400 cr in FY27, +22.8% on FY26 Rs 325.8 cr; management splits about Rs 150 cr sustenance and about Rs 250 cr growth a year", period: "FY27E", base: "company", source: "deck p.15; transcript p.16"}
+  - {fact: "Gumgaon shaft expected to start production from 1 January 2027 target; Balaghat shaft (adds 7.98 lakh t EC) expected April or May 2027", period: "Q4 FY27 / Q1 FY28", base: "project", source: "transcript p.7, p.10, p.21-22; deck p.24-25"}
+  - {fact: "Reserves and resources 127 Mt at 1-Apr-26 (reserves 53.25 Mt, resources 73.75 Mt), up 41% (d) from 90 Mt at 1-Apr-20; 16.07 Mt added in FY25", period: "1-Apr-26", base: "company", source: "deck p.23"}
+kpis:
+  - {id: production, name_in_document: "Production of Mn ore", unit: "lakh t", disclosed: yes, where: "deck p.13, p.16, p.18", kind: own, latest: {value: 9.61, period: "H1 FY27", base: "company", source: "deck p.16"}}
+  - {id: production_fy, name_in_document: "Production (FY)", unit: "million t", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 1.91, period: "FY26", base: "company", source: "deck p.13"}}
+  - {id: sales, name_in_document: "Sale of Mn ore", unit: "lakh t", disclosed: yes, where: "deck p.16, p.13", kind: own, latest: {value: 7.78, period: "H1 FY27", base: "company", source: "deck p.16"}}
+  - {id: sales_fy, name_in_document: "Sales (FY)", unit: "million t", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 1.59, period: "FY26", base: "company", source: "deck p.13"}}
+  - {id: revenue, name_in_document: "Revenue", unit: "Rs cr", disclosed: yes, where: "deck p.14, p.16", kind: own, latest: {value: 740, period: "H1 FY27", base: "company", source: "deck p.16"}}
+  - {id: revenue_fy, name_in_document: "Revenue", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 1473, period: "FY26", base: "company", source: "deck p.14"}}
+  - {id: total_income, name_in_document: "Total income", unit: "Rs cr", disclosed: yes, where: "deck p.14, p.16", kind: own, latest: {value: 776, period: "H1 FY27", base: "company", source: "deck p.16"}}
+  - {id: total_income_fy, name_in_document: "Total income", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 1566, period: "FY26", base: "company", source: "deck p.14"}}
+  - {id: ebitda_fy, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 508, period: "FY26", base: "company", source: "deck p.14"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.7 (on total income, FY26); deck p.16 (H1 FY27)", kind: own, latest: {value: 36.27, period: "H1 FY27", base: "not stated", source: "deck p.16"}}
+  - {id: net_worth, name_in_document: "Net worth", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.14", kind: own, latest: {value: 2709, period: "FY26 (31-Mar-26)", base: "not stated", source: "deck p.14"}}
+  - {id: total_assets, name_in_document: "Total assets", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 3206, period: "FY26 (date not stated)", base: "not stated", source: "deck p.7"}}
+  - {id: capex, name_in_document: "Capex", unit: "Rs cr", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 325.79, period: "FY26", base: "company", source: "deck p.15"}}
+  - {id: ec_capacity, name_in_document: "EC capacity", unit: "lakh t", disclosed: yes, where: "deck p.24", kind: own, latest: {value: 33.29, period: "1-Oct-26", base: "company", source: "deck p.24"}}
+  - {id: reserves_resources, name_in_document: "Reserves and resources", unit: "million t", disclosed: yes, where: "deck p.5, p.23", kind: own, latest: {value: 127, period: "1-Apr-26", base: "company", source: "deck p.23"}}
+  - {id: renewable_share, name_in_document: "Share of power from renewable sources", unit: "%", disclosed: yes, where: "deck p.30", kind: own, latest: {value: 49, period: "FY26", base: "not stated", source: "deck p.30"}}
+  - {id: gross_debt, name_in_document: "Borrowings", unit: "Rs cr", disclosed: yes, where: "deck p.5 (debt-free)", kind: own, latest: {value: 0, period: "31-Mar-26", base: "company", source: "deck p.5"}}
+guidance:
+  - {item: "Production 25.85 lakh t in FY27 (management: about 90-95% fulfilment, 'close to 25')", status: given, value: "25.85 lakh t target", source: "deck p.18; transcript p.8, p.20"}
+  - {item: "Production 35 lakh t by 2029-30; 3.5 Mt goal", status: given, value: "35 lakh t by FY30", source: "deck p.18; transcript p.5"}
+  - {item: "FY28 production 'more towards 3 Mt' (management, answering an analyst)", status: given, value: "about 3 Mt in FY28", source: "transcript p.8"}
+  - {item: "Growth of 15-20% a year to FY30 (management)", status: given, value: "15-20% a year", source: "transcript p.21"}
+  - {item: "EC capacity 49.8 lakh t by next year (FY28 basis)", status: given, value: "49.8 lakh t", source: "deck p.24; transcript p.5"}
+  - {item: "Gumgaon shaft production from about 1 January 2027 target; Balaghat April or May (dates moved within the call, see flags)", status: given, value: "Gumgaon Jan 2027; Balaghat Apr-May 2027", source: "transcript p.7, p.10, p.20-22"}
+  - {item: "Dongri Buzurg and Kandri shafts ready by 2029-30; Dongri Buzurg by 2028-29 (management)", status: given, value: "FY29-FY30", source: "transcript p.10"}
+  - {item: "Capex FY27 Rs 400 cr: sustenance about Rs 150 cr, growth about Rs 250 cr a year; excludes overseas acquisitions", status: given, value: "Rs 400 cr", source: "deck p.15; transcript p.16-17"}
+  - {item: "Cost per tonne: no increase expected, may come down a bit (management)", status: given, value: null, source: "transcript p.11, p.21"}
+  - {item: "Employee cost (pay commission) figure", status: none_stated_by_company, value: null, source: "transcript p.11"}
+  - {item: "Renewable share 72% by FY27 and 100% by FY30", status: given, value: "72% FY27; 100% FY30", source: "deck p.30; transcript p.6"}
+  - {item: "Overseas investment: no quantum yet; funded by internal accruals, no loan planned", status: given, value: null, source: "transcript p.13, p.12"}
+  - {item: "Beneficiation plant capacity, capex and date", status: not_in_this_document, value: null, source: "deck (whole), transcript read in full"}
+  - {item: "Dividend policy", status: not_in_this_document, value: null, source: "deck (whole), transcript read in full"}
+  - {item: "Battery-grade EMD: partner and timing", status: none_stated_by_company, value: null, source: "transcript p.22-23"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net worth Rs 2,709 cr at FY26; total assets Rs 3,206 cr", balance_sheet_date: "FY26 (31-Mar-26)", base: "not stated", source: "deck p.14, p.7"}
+  - {fact: "Borrowings nil at 31-Mar-26 (debt-free); no net debt", balance_sheet_date: "31-Mar-26", base: "company", source: "deck p.5; transcript p.4"}
+  - {fact: "FY26 revenue Rs 1,473 cr; total income Rs 1,566 cr; EBITDA Rs 508 cr", period: "FY26", base: "company", source: "deck p.14"}
+  - {fact: "H1 FY27 revenue Rs 740 cr; total income Rs 776 cr; EBITDA margin 36.27% (d) implies about Rs 281 cr EBITDA if the margin is on total income", period: "H1 FY27", base: "company; margin basis not stated", source: "deck p.16"}
+  - {fact: "Shareholding: Government of India 53.35%, public and institutions 35.31%, Maharashtra 5.96%, Madhya Pradesh 5.38%", period: "not stated", base: "n/a", source: "deck p.7"}
+  - {fact: "Capex FY26 Rs 325.8 cr; FY27E Rs 400 cr (sustenance about Rs 150 cr, growth about Rs 250 cr a year, up to about Rs 300 cr in some years); excludes overseas acquisitions", period: "FY26 / FY27E", base: "company", source: "deck p.15; transcript p.16-17"}
+  - {fact: "Environmental clearance 33.29 lakh t now; expansions 13.65 lakh t in process; additional 2.85 lakh t to be applied (total 49.79 lakh t)", period: "FY27", base: "company", source: "deck p.24"}
+  - {fact: "Reserves 53.25 Mt and resources 73.75 Mt at 1-Apr-26", period: "1-Apr-26", base: "company", source: "deck p.23"}
+  - {fact: "Ex-mine realisation: management says central-India realisation about 4-5% above landed import cost; no standard premium", period: "not stated", base: "landed cost", source: "transcript p.12"}
+  - {fact: "Royalty: 20% grade ore pays a 25% minimum royalty; ad valorem 5% (management)", period: "not stated", base: "n/a", source: "transcript p.11"}
+  - {fact: "Earlier cost guidance cited by an analyst: Rs 4,700-5,000 per t (management did not restate the figure)", period: "not stated", base: "n/a", source: "transcript p.11"}
+  - {fact: "Market price, market capitalisation and broker target price: not in the pack", period: "n/a", base: "n/a", source: "none"}
+break_signals:
+  - {signal: "Production up only 1.77% H1 FY27 while sales up 9.61%; management says low-grade output is booked as production and stocked, not sold", source: "deck p.16; transcript p.9"}
+  - {signal: "FY26 sales flat at 1.59 Mt vs FY25 while production rose about 6% (1.80 to 1.91 Mt)", source: "deck p.13"}
+  - {signal: "H1 FY27 production 9.61 lakh t is 37% (d) of the 25.85 lakh t FY27 target; management says H1 is normally 40-45%, and monsoon hits the three opencast mines", source: "deck p.16, p.18; transcript p.20"}
+  - {signal: "Low-grade (20-25% Mn) not readily sellable; sold in volume only through blending and an MoU; normal low-grade share of output 10-12% (management)", source: "transcript p.9, p.21"}
+  - {signal: "Capex up 22.8% in FY27E; plan is growth-led with new shafts, declines and mechanisation", source: "deck p.15; transcript p.16"}
+  - {signal: "Shaft timing has moved within the call: Balaghat 'March, if not March maybe April', then 'a quarter more', then 'April or May'", source: "transcript p.7, p.10, p.22"}
+  - {signal: "Overseas plan has no quantified capex or yield; at pre-feasibility stage", source: "transcript p.13"}
+  - {signal: "EMD (battery grade) plant cannot yet make battery grade; partner not yet named", source: "transcript p.22-23"}
+web_facts: []
+flags:
+  - {type: import_year_label, detail: "Deck p.11 says India ore imports 6.9 Mt in 2024 (and India 6.9 Mt among 2025 importers). Deck p.12 and p.17 give 6.9 Mt imported in FY 2025-26 (10.8 Mt consumption). The same figure carries two periods."}
+  - {type: moil_share_of_india_output, detail: "Deck p.12 says MOIL is about 47% of India output. Deck p.12 numbers give 1.91 / 3.90 = 49% (d). Management says about 50% (transcript p.3-4). Base not stated."}
+  - {type: ebitda_margin_basis, detail: "Deck p.7: EBITDA margin on total income 32.42% for FY26 (Rs 508 / 1,566 = 32.4% (d)). Deck p.16: H1 FY27 EBITDA margin 36.27% 'vs CPLY +15.14%'. The basis of the 36.27% and whether +15.14% is a relative change or points are not stated."}
+  - {type: chikla_shaft_status, detail: "Management says shaft work at Chikla is progressing, with completion by 2029-30 (transcript p.10). Deck p.25 lists only Dongri Buzurg and Kandri as ongoing shafts; Chikla appears on deck p.24 only for an extra 2 lakh t EC."}
+  - {type: balaghat_shaft_timing, detail: "Balaghat shaft: 'March, if not March maybe April' (transcript p.7); 'maybe a quarter more' (transcript p.10); 'April or May' (transcript p.22). Deck p.25 says 'nearing completion' with no date."}
+  - {type: return_metric_label, detail: "Deck p.7 and transcript p.4 describe Rs 342 cr as 'average annual return to the shareholders in last 10 years'. It is a rupee amount; the definition (dividends, total shareholder return, or other) is not stated in the pack."}

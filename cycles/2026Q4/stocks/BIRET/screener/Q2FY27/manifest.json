@@ -1,0 +1,15 @@
+{
+  "ticker": "BIRET",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/BIRET/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ai_summary": "https://www.screener.in/concalls/summary/23357146/",
+    "ppt": "https://files.brookfieldindiareit.in/Earnings_Presentation_6749851393.pdf",
+    "rec": "https://files.brookfieldindiareit.in/10048891_ff2e8b17fa.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall MISSING, S3 ppt ok",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

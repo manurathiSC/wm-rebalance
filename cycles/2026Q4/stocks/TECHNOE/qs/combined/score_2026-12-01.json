@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "TECHNOE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 5,
+  "nns": 10,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 5
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for TECHNOE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for TECHNOE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for TECHNOE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for TECHNOE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q2 consolidated results reported: net profit INR 1,584.1 million and revenue INR 11,078.7 million — company-specific but routine disclosure with no beat/miss context or new guidance",
+      "Investor presentation release (Q2 FY26-27) is an administrative availability notice; no substantive catalysts or figures highlighted in the snippet",
+      "Integrated Governance Report publication is a compliance/administrative update, not a growth driver",
+      "All items carry neutral sentiment (positive=0.0, negative=0.0), and none describe orders, partnerships, commissioning, acquisitions, or policy tailwinds naming the company"
+    ],
+    "nns": [
+      "No news items report enforcement actions (CBI/SEBI/ED/IT), fraud/accounting issues, defaults, or bankruptcies — no auto-cap triggers",
+      "The negative candidate pool is empty (all items margin = 0.0), indicating no company-specific adverse developments in the window",
+      "Duplicative entries concern routine investor presentation and governance report announcements, which do not imply operational or financial stress",
+      "Q2 results coverage lists figures without mention of misses, disputes, executive exits, or regulatory notices"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for TECHNOE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for TECHNOE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TECHNOE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

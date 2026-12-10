@@ -1,0 +1,72 @@
+[
+ {
+  "ticker": "LT",
+  "field": "ppt_s3",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in PDF (raw text)"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Order inflow",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Order book and book-to-bill",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Revenue growth vs guidance",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:EBITDA margin vs guidance",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Working capital",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Net debt",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent (pack has the FY-end DB figure at 31-Mar-26; the company's later figure is still needed)"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:DC order inflow and book",
+  "why_needed": "construction_mep mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Own DC assets (Techno)",
+  "why_needed": "construction_mep mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "LT",
+  "field": "kpi:Execution and margin",
+  "why_needed": "construction_mep mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ }
+]

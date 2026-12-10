@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "ADANIPORTS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Ports and logistics infrastructure",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 8,
+  "brs": 8,
+  "nps": 9,
+  "nns": 3,
+  "qs_weighted": 7.3,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [],
+  "caps_applied": [
+    "NNS capped at 3: SEBI enforcement/adjudication action settled with monetary payment by APSEZ MD and CFO reported in news theme_details",
+    "Composite ceiling: worst dimension NNS=3 capped QS at 5.9 (uncapped would be 7.3)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Signed agreement to acquire 100% of Evos BV for EUR 2.56 billion at 11.7x CY25 EV/EBITDA, with disclosed CY25 revenue of EUR 392 million and 56% EBITDA margin",
+      "Management states the deal is immediately accretive to top line and bottom line without diluting the group’s EBITDA profile",
+      "Liquids handling capacity increases from ~5.5m cbm to ~11.5m cbm (~37 MMT), a step-change expansion of the liquids platform",
+      "Contracted, CPI-linked take-or-pay agreements with Tier-1 customers support high visibility and hard-currency cash flows",
+      "ROCE currently ~7% with management guiding to double-digit ROCE over the next few years without incremental capex, driven by utilization, mix, and efficiency gains",
+      "Positioned to benefit from energy-transition products (SAF, biofuels, methanol/bio-methanol, bioethanol), adding higher-value services (blending, distribution) for incremental EBITDA"
+    ],
+    "rss": [
+      "Near-term leverage rises to ~2.76x net debt/EBITDA post-transaction versus the 2.5x target, with a guided path back toward 2.5x by end-FY27",
+      "Acquisition funded with euro-denominated debt at an approximate 4.5% cost of capital, aligning funding currency with hard-currency revenues to reduce currency mismatch risk",
+      "Cash flow stability supported by mostly take-or-pay, CPI-linked mid- to long-term contracts with Tier-1 blue-chip clients",
+      "Management does not flag regulatory, legal, or governance issues; leaseholds are long duration (some to 2070–2092) supporting operational continuity",
+      "Mitigation plan articulated: deleveraging via operating cash generation, efficiency-led ROCE improvement without incremental capex, and balance sheet reorganization over time"
+    ],
+    "bos": [
+      "Both brokers are positive: PL Capital Buy (TP INR2,248 vs CMP INR1,761) and Motilal Oswal Buy (TP INR2,130; +25% vs CMP INR1,703)",
+      "Upside thesis anchored to raised FY27 guidance (revenue INR440–460bn, EBITDA INR260–270bn, capex INR150–170bn) driven by higher-margin international ports and container terminal ramp-ups (CWIT/NQXT; international EBITDA margin 47.7%)",
+      "Named capacity catalysts with identifiable triggers: CT-5 at Mundra to commence operations shortly with volumes secured; Letter of Award for two dry-bulk berths at Paradip; commissioning of Haldia bulk terminal",
+      "Cross-broker corroboration on network expansion: Colombo transshipment capacity addition and rollout of integrated logistics and marine services to improve mix and margin visibility",
+      "Further upside/valuation levers cited by PL Capital include asset monetisation (Vizhinjam 49% stake sale in process) and sustained international-terminal scale-up"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: geopolitical disruptions at international ports (explicitly Haifa/Middle East) that could depress container/transshipment demand and impact volumes/margins",
+      "Execution risk on named projects (CT-5, Colombo Phase II, Vizhinjam ramp-ups) is a stated condition for the Buy case; delays would affect volume and earnings progression",
+      "Asset-specific operational constraint noted: temporary impact in Tanzania due to a 100m berth extension",
+      "Financial sensitivity highlighted to capex phasing, cash generation and leverage; valuation depends on delivering port EBITDA and assigned multiples",
+      "Despite these risks, broker sentiment is aligned (both Buy) and no governance/regulatory enforcement or fraud flags are raised"
+    ],
+    "nps": [
+      "APSEZ to acquire 100% of Evos B.V. at €2.56bn EV (equity €1.18bn), adding 6.3m cbm across 8 European terminals with 56% EBITDA margin and long-term take-or-pay/CPI-linked contracts — a thesis-changing, company-specific expansion into Europe (items dated 2026-11-05/06)",
+      "Acquisition financing of €2.775bn underwritten by MUFG (five-year term loan + two bridge facilities) at pricing 'well inside' prior group levels; investment-grade ratings (Baa3/BBB/BBB–) cited — evidences credible funding for the deal (2026-11-26/27)",
+      "Strong operating and market validation alongside the deal: record 50 MMT cargo in Aug-2026 (+19% YoY) and raised FY27 guidance to ₹440–460bn revenue and ₹260–270bn EBITDA after Q2 (₹11,340cr revenue, PAT +16.5–17% YoY); Fitch affirmed BBB– Stable (2026-10-28/29 and 2026-09-02/03)"
+    ],
+    "nns": [
+      "SEBI settlement of disclosure violations involving APSEZ MD Karan Adani and CFO B. Ravi; both paid ~₹1.37m each to dispose adjudication proceedings tied to PMC Projects transactions — a formal regulatory action with monetary consequence (2026-09-10)",
+      "Political/reputational risk: AAP’s Arvind Kejriwal alleged drugs are entering India via APSEZ’s Mundra Port, potentially inviting scrutiny of operations (2026-09-21/22)",
+      "Operational/geopolitical headwinds reported: Haifa port volumes down 24% due to West Asia war and rail container volume declines (–11% in Q2FY27, –19% in Q1) flagged as risks (2026-09-04)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 34,
+      "news": 0
+    },
+    "max_age_days": 34,
+    "concall_minus_broker_days": 9
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIPORTS/concall/Q2FY27/score_6aef69845fc8280d73ce5685.json",
+      "anchor_date": "2026-11-06T16:47:35.000Z",
+      "age_days": 25,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aef69845fc8280d73ce5685",
+        "run_name": "ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIPORTS/broker/Q2FY27/score_07b790d67f041c7f50fe690f_n2.json",
+      "anchor_date": "2026-10-28",
+      "age_days": 34,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "07b790d67f041c7f50fe690f",
+          "16fe5e72ae892936cd137f75"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIPORTS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

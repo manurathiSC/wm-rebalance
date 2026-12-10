@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "BBOX",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "IT services / systems integration (data center and enterprise infrastructure)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 7,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record Q2 FY27 revenue of INR 1,936 crores (up 22% YoY, 13% QoQ) and record H1 FY27 revenue of INR 3,655 crores, evidencing strong execution momentum",
+      "Q2 bookings of $298 million and H1 bookings of $637 million drove backlog to a record $1.04 billion, up 88% YoY, with a larger mix of multi‑year project-led engagements extending 24–36 months visibility",
+      "Data center bookings crossed $250 million in H1; data center revenue mix rose to 20% in Q2 (from ~17% in FY26) with management expecting ~30% in FY27",
+      "A recently won $131 million hyperscaler account has been mobilized into the revenue cycle, indicating tangible conversion of large deals",
+      "Management guided materially stronger H2 bookings with FY27 bookings of $1.31–$1.5 billion and exit backlog of $1.3–$1.4 billion, and is targeting the upper end of INR 7,800–8,000 crores revenue guidance",
+      "Operational scale-up underway with ~300 hires already added and plans for 700–800 more to support delivery on backlog and hyperscale programs"
+    ],
+    "rss": [
+      "Working capital drag from large project ramp-up: initial collections at 90–105 days versus 60-day terms due to setup/mobilization/reconciliation",
+      "Operating cash-to-EBITDA ratio suppressed at ~35%–36%, evidencing near-term cash conversion pressure despite profitability",
+      "Management expects improvement as heavy upfront investments taper and projects normalize, with stronger H2 execution and cost absorption targeted (10% EBITDA in Q4)",
+      "Guidance indicates cash conversion should improve materially by Q4 exit as mobilization phases roll off",
+      "No legal, regulatory, governance, or enforcement issues acknowledged on the call"
+    ],
+    "bos": [
+      "no broker score found for BBOX"
+    ],
+    "brs": [
+      "no broker score found for BBOX"
+    ],
+    "nps": [
+      "Black Box secured a major $131 million data-center infrastructure order from a US-based hyperscaler (2026-10-14), a large, named contract win in its core market",
+      "Record order backlog of US$1.044 billion, up 88% YoY, providing 24–36 months of revenue visibility (2026-11-13)",
+      "Strong Q2 FY27 results: record revenue ₹19,363 million, PAT ₹726.8 million (+31% YoY), EBITDA ₹175 crore (+23% YoY), driven by hyperscale data-center infrastructure and enterprise solutions, with momentum in Technology Products and the consolidation of 2S Inovações (2026-11-13)",
+      "Ambitious outlook: FY27 guidance for revenue growth 23–27%, EBITDA 27–32%, PAT 38–50%, and exit backlog target US$1.3–1.4 billion; bookings target US$1.3–1.5 billion; hiring plan toward US$2 billion revenue by FY30 (2026-11-13)"
+    ],
+    "nns": [
+      "RBI imposed a monetary penalty of ₹12.6 million on Black Box Ltd for regulatory non-compliance (reported 2026-11-23), a company-specific formal penalty",
+      "The penalty size is modest versus the quarterly revenue base (₹19,363 million in Q2 FY27) and there is no indication of operational restrictions, fraud, or default, suggesting a bounded, non-severe issue",
+      "Two separate articles on 2026-11-23 report the same RBI penalty event; treated as one underlying incident rather than multiple negatives",
+      "No news in the window reports CBI/IT/SEBI/ED actions, fraud/accounting irregularities, or bankruptcy/default, and the remainder of coverage is operationally positive"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 12,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 12,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BBOX/concall/Q2FY27/score_6affc112513529a3b5185bf0.json",
+      "anchor_date": "2026-11-19T13:01:24.000Z",
+      "age_days": 12,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6affc112513529a3b5185bf0",
+        "run_name": "BBOX_Q2FY27_6affc112513529a3b5185bf0"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for BBOX"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BBOX/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

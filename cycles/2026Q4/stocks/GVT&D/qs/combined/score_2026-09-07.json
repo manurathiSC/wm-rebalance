@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "GVT&D",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods — power transmission & distribution equipment",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 5,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Backlog at INR209.3 billion (~3.5x last fiscal revenue) with 77% from private customers, providing multiyear revenue visibility and counterparty de-risking",
+      "Revenue grew 38% YoY to INR18.4 billion and PBT before exceptionals rose to INR4.9 billion, evidencing strong conversion from the backlog",
+      "EBITDA margin at 25.1% with mid-20s guidance reaffirmed for FY26 and FY27, signaling sustained profitability as volumes scale",
+      "Zero debt and INR4.3 billion cash generation; INR10 billion capacity expansion progressing within existing plants alongside a proposed ~INR2.5 billion dividend",
+      "Executed deliveries/commissioning including Nepal’s first 400 kV substation and multiple Indian utility substations, demonstrating operational momentum",
+      "Export diversification: 46% of Q1 orders (INR5.2 billion) with wins in North America, Spain, and Morocco; management cites stronger-than-normal export run rate",
+      "Improving HVDC/STATCOM pipeline with bid decisions expected in coming months, supporting order inflow recovery after an early-quarter soft patch"
+    ],
+    "rss": [
+      "Order conversion delays on large-ticket items: INR3,000 crore project put on hold and unlikely by September; INR1,300 crore U.S. data center order slipped to Q2/Q3; additional opportunities paused/redesigned",
+      "Domestic TBCB ordering weakness weighed on Q1 intake and timing visibility remains uneven, elevating near-term order inflow risk",
+      "Gross margin fell to 41.3% from 48.4% YoY (and 47% QoQ) due to mix shift toward lower-margin HV and commodity inflation, pressuring earnings quality",
+      "Potential increased competition and pricing pressure in GIS from approved Chinese suppliers; ultimate impact uncertain",
+      "Elevated and volatile commodity costs reduced execution savings; pricing/pass-through dynamics still being worked through",
+      "Mitigants articulated: contractual commodity escalation in transformers/HVDC, disciplined tendering, operating leverage; EBITDA guidance in the mid-20s maintained and large backlog remains intact"
+    ],
+    "bos": [
+      "Both brokers identify concrete, near-term catalysts: revival of domestic TBCB ordering in 2Q/3QFY27 and HVDC developer selection expected around Aug–Sep’26 with revenue contribution from FY29",
+      "Specific conversion triggers named and sized: US data-centre order of INR13–14b expected Q2/Q3FY27 and a proposed INR30b RPT order pending shareholder approval as a booking trigger",
+      "Large order backlog of ~INR208–209b (~3.3x FY26 revenue) cited by both brokers underpins backlog monetisation and supports the growth view",
+      "Margin normalisation to mid/high-20s (models assume ~27% EBITDA margin) and export-mix improvement are flagged as valuation drivers with explicit linkage to target prices",
+      "Cross-broker corroboration on the same thesis elements (order recovery, export order conversions, HVDC awards) with MOFS retaining Buy (TP INR5,100, +19%) and Nuvama at Hold (TP INR4,635)"
+    ],
+    "brs": [
+      "Most material risk flagged is conversion uncertainty on large identified orders: a proposed INR30b related-party order placed on hold pending shareholder revalidation and INR13–14b US data-centre orders delayed by technical/location changes",
+      "Order inflows were weak in 1QFY27 (INR11.4b, down ~30% YoY), creating timing risk and heavier reliance on backlog-to-revenue conversion near term",
+      "Margin pressure drivers are company-specific (lower export mix, elevated commodity prices; gross margin 41.3% in 1QFY27 vs 45.3% in FY26), making valuation sensitive to mix normalisation",
+      "Competitive intensity highlighted, including potential participation of Chinese GIS suppliers and Tier-2 domestic players, posing risk to future wins and pricing",
+      "Broker sentiment shows some divergence (MOFS Buy vs Nuvama Hold with TP cuts/estimate trims), indicating these risks materially temper near-term conviction despite a healthy backlog",
+      "Concentration risk if HVDC awards do not materialise as expected; brokers note revenue trajectory would weaken without timely HVDC wins and export conversions"
+    ],
+    "nps": [
+      "2026-09-07: GE Vernova T&D India declared L1 by Power Grid for designing and constructing a 6000 MW LCC/HVDC terminal station — a large, company-specific contract opportunity in its core grid solutions business",
+      "Sentiment margin strongly positive (0.90 − 0.05 = +0.85), placing it clearly in the NPS candidate pool",
+      "L1 status signals high credibility of eventual award and meaningful potential order inflow, though not yet a consummated LOA; hence a strong but not thesis-changing positive"
+    ],
+    "nns": [
+      "2026-08-10: Q1 EBITDA missed estimates with margin pressure; order inflows fell 30% YoY despite 38% revenue and 24.6% net profit growth, indicating underlying softness in demand/mix",
+      "Reasons cited include weaker gross margins, lower export mix, higher commodity costs, and delays in large export orders — all company-specific operational headwinds",
+      "Multiple brokers (Jefferies, Citi, Nomura, Macquarie) cut EPS estimates; shares fell 2.58% on the day, reflecting market concern",
+      "Sentiment margin is clearly negative (0.25 − 0.65 = −0.40), qualifying for the NNS pool; issues are material but non-severe (no enforcement/fraud/default), warranting a mid-band NNS score"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": 7
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GVT&D/concall/Q1FY27/score_6a7fdfa08509acd766874969.json",
+      "anchor_date": "2026-08-14T15:34:57.000Z",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-15T09:53:21+00:00",
+      "source": {
+        "ann_id": "6a7fdfa08509acd766874969",
+        "run_name": "GVT&D_Q1FY27_6a7fdfa08509acd766874969"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GVT&D/broker/Q1FY27/score_a843200d2f63a70f896a44de_n2.json",
+      "anchor_date": "2026-08-07",
+      "age_days": 31,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-15T09:54:20+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "a843200d2f63a70f896a44de",
+          "ffc8ebe710db2f005d2072ba"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GVT&D/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

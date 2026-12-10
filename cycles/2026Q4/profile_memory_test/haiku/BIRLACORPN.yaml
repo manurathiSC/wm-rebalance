@@ -1,0 +1,71 @@
+ticker: "BIRLACORPN"
+source_document: "cycles/2026Q4/stocks/BIRLACORPN/broker/Q2FY27/Main_BIRLACORPN_Q2FY27_d205ef3c594b71e7f67b22bc.json (Axis Direct result update, 3 Nov 2026; no company presentation posted; page numbers are the JSON page numbers)"
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "Cement volumes drive the business (4.54 Mn t in Q2 FY27, p2). Jute is a small division (p3) and its revenue share is not in the document."
+segments:
+  - {name: "Cement", what_it_does: "Cement sold mainly through the trade channel (82% of sales); premium and blended products; Perfect Plus is the flagship brand (p2)", share: "not_in_document for revenue split. Q2 FY27 volume 4.54 Mn t; trade 82% of sales volume (p2)", page: "2"}
+  - {name: "Jute (Jute Division)", what_it_does: "Jute products; raw jute shortage cut operating days and production volume by 26% in Q2, but the division stayed profitable (p3)", share: "not_in_document", page: "3"}
+company_leads_with:
+  - {fact: "Q2 FY27 was weak: EBITDA Rs 228 Cr (-25% YoY), EBITDA margin 9.4% (-440 bps YoY), PAT Rs 37 Cr (-59% YoY). Net sales Rs 2,415 Cr (+9% YoY) (p1, p4)", page: "1, 4"}
+  - {fact: "Fuel cost shock: petcoke prices up 64% internationally. Power and fuel up 15% YoY. Management expects about Rs 100/t more in Q3 FY27 (p2)", page: "2"}
+  - {fact: "Clinker bought from outside at elevated prices during a maintenance shutdown. Clinker cost up 13% YoY (p3)", page: "3"}
+  - {fact: "Capacity: 21.4 Mn t installed across 10 plants in eight locations, including subsidiary RCCPL (p2). Plan to add 6.2 Mn t by FY29 (p2, p3). Total capacity to reach 27.5 Mtpa from 21.5 Mtpa by 2028-29 (p1)", page: "1, 2, 3"}
+  - {fact: "New grinding units: Prayagraj 1.4 Mtpa, Gaya 2.8 Mtpa, Aligarh 2.0 Mtpa; clinker grinding unit 3.7 Mtpa at Maihar, MP (p1)", page: "1"}
+  - {fact: "Volumes: Q2 FY27 4.54 Mn t (+7% YoY); H1 FY27 9.59 Mn t (+6.1%). Utilisation 85% (p2)", page: "2"}
+  - {fact: "Bikram captive coal mine has started production. Supply 180,000 t in H2 FY27, eventually about 50% of fuel needs (p2)", page: "2"}
+  - {fact: "Cement realisation Rs 4,925/t in Q2 (+1.7% YoY) per the concall (p2). Axis blended realisation Rs 5,320/t (p4). Trade prices in Central India depressed. Rs 5-10/bag trade hikes into October, sustainability fragile (p2)", page: "2, 4"}
+  - {fact: "Incentives: Rs 30 Cr accrued in Q2. Receivable from states Rs 545 Cr. West Bengal incentives withheld, matter pending in High Court (p3)", page: "3"}
+  - {fact: "Consolidated net debt Rs 2,432 Cr at 30 Sep 2026, up from Rs 2,400 Cr at Jun-26, from working capital for high-cost petcoke stock (p3)", page: "3"}
+  - {fact: "Green power 32% of consumption, internal target 45% within a year (p2)", page: "2"}
+memory_draft_check:
+  - {claim: "Cement is ~95%+ of revenue", verdict: not_in_document, correction: "No revenue split in the document. Jute share not given", page: "2, 3"}
+  - {claim: "MP Birla group", verdict: not_in_document, correction: "Group name not in the document. Promoter holding 62.9% (p1)", page: "1"}
+  - {claim: "Brand Perfect Plus", verdict: confirmed, correction: "Flagship brand; 21% YoY volume growth in Q2 (p2)", page: "2"}
+  - {claim: "Brands Unique and Samrat", verdict: not_in_document, correction: "Not named in the document", page: "2"}
+  - {claim: "Capacity ~20 MTPA", verdict: changed, correction: "21.4 Mn t installed across 10 plants (p2). Broker summary says 21.5 Mtpa (p1)", page: "1, 2"}
+  - {claim: "Plants in MP (Satna, Maihar), Rajasthan (Chanderia), UP (Raebareli), WB (Durgapur), Maharashtra (Mukutban via RCCPL)", verdict: not_in_document, correction: "Named in document: Chanderia (p3), Mukutban (p2, p3, via RCCPL p2), Kundanganj unit (p2, p3), Maihar MP clinker unit (p1). Satna, Raebareli and Durgapur not named", page: "1, 2, 3"}
+  - {claim: "Expansion to ~25 MTPA by ~FY27 (new units in UP and MP)", verdict: changed, correction: "27.5 Mtpa by 2028-29 (p1). 6.2 Mn t incremental by FY29 (p2)", page: "1, 2"}
+  - {claim: "Captive coal blocks (Sial Ghogri, Bikram) reduce fuel cost", verdict: confirmed, correction: "Bikram captive mine in production, 13% of fuel mix in Q2 (p2). Sial Ghogri not named", page: "2"}
+  - {claim: "Markets: Central India main, then East", verdict: not_in_document, correction: "Only regional price moves given: East -3%, Central flat (p2). No volume split", page: "2"}
+  - {claim: "Jute: Birla Jute Mills division, small", verdict: confirmed, correction: "Jute Division exists (p3). Name 'Birla Jute Mills' and 'small' not in document", page: "3"}
+kpis:
+  - {id: cement_volume, company_name_for_it: "Cement sales volume", unit: "Mn t", disclosed: yes, page: "2", kind: shared}
+  - {id: realisation_per_tonne, company_name_for_it: "Average cement realisation (concall) / Blended realisation (broker table)", unit: "Rs/t", disclosed: yes, page: "2, 4", kind: shared}
+  - {id: ebitda_per_tonne, company_name_for_it: "EBITDA/tonne (broker-derived)", unit: "Rs/t", disclosed: partly, page: "4", kind: shared}
+  - {id: cost_per_tonne, company_name_for_it: "Cost/tonne and its parts (raw material, power and fuel, freight, staff, other)", unit: "Rs/t", disclosed: partly, page: "4", kind: shared}
+  - {id: capacity_utilisation, company_name_for_it: "Capacity utilisation", unit: "%", disclosed: yes, page: "2", kind: shared}
+  - {id: installed_capacity, company_name_for_it: "Installed cement capacity", unit: "Mn t", disclosed: yes, page: "2", kind: shared}
+  - {id: premium_share, company_name_for_it: "Premium cement volume and share of trade sales", unit: "Mn t, %", disclosed: yes, page: "2", kind: shared}
+  - {id: blended_cement_share, company_name_for_it: "High-margin blended cement share of volume", unit: "%", disclosed: yes, page: "2", kind: own}
+  - {id: trade_channel_share, company_name_for_it: "Trade channel share of sales", unit: "%", disclosed: yes, page: "2", kind: shared}
+  - {id: fuel_mix, company_name_for_it: "Fuel mix (petcoke and imported coal, open-market coal, captive coal, AFR)", unit: "%", disclosed: yes, page: "2", kind: own}
+  - {id: green_power_share, company_name_for_it: "Green energy share of power", unit: "%", disclosed: yes, page: "2", kind: own}
+  - {id: lead_distance, company_name_for_it: "Average lead distance (Chanderia, Mukutban)", unit: "km", disclosed: yes, page: "3", kind: shared}
+  - {id: clinker_cost_change, company_name_for_it: "Clinker cost change YoY", unit: "%", disclosed: yes, page: "3", kind: shared}
+  - {id: incentives_accrued_and_receivable, company_name_for_it: "Fiscal incentives accrued; cumulative receivable from states", unit: "Rs Cr", disclosed: yes, page: "3", kind: own}
+  - {id: net_debt, company_name_for_it: "Consolidated net debt", unit: "Rs Cr", disclosed: yes, page: "3", kind: shared}
+  - {id: net_debt_to_ebitda, company_name_for_it: "Net debt/EBITDA (broker)", unit: "x", disclosed: partly, page: "7", kind: shared}
+  - {id: capex_by_year, company_name_for_it: "Capex by year", unit: "Rs Cr", disclosed: no, page: "3", kind: shared}
+  - {id: jute_production_volume, company_name_for_it: "Jute production volume", unit: "% YoY", disclosed: yes, page: "3", kind: own}
+guidance:
+  - {item: "FY27 cement volume", value: "about 20 Mn t, reaffirmed", page: "1, 2"}
+  - {item: "Capacity", value: "27.5 Mtpa by 2028-29 (from 21.5 Mtpa); 6.2 Mn t incremental by FY29", page: "1, 2"}
+  - {item: "Renewable energy share", value: "about 45% within one year (from 32%)", page: "1, 2"}
+  - {item: "Fuel cost", value: "about Rs 100/t more sequential pressure in Q3 FY27", page: "1, 2"}
+  - {item: "Bikram captive coal supply", value: "180,000 t in H2 FY27", page: "2"}
+  - {item: "Annual capex FY27 to FY29", value: "not_in_document", page: "3"}
+  - {item: "Debt guidance figure", value: "not_in_document (broker says debt guidance is maintained)", page: "1"}
+  - {item: "Revenue or EBITDA guidance", value: "not_in_document", page: "not_in_document"}
+valuation:
+  primary: ["EV/EBITDA (broker: 6.4x FY27E, 6.0x FY28E; 10-year average 9x)", "EV per tonne (broker: USD 43 FY27E, USD 44 FY28E)"]
+  cross_check: ["P/E 13.8x FY27E (p7)", "P/BV 0.77x FY27E (p7)", "Net debt/EBITDA 3.5x FY27E (p7)"]
+  not_used: ["P/E on 5-year average EPS (not in document)", "Broker's peer BUY ideas (p1), not relevant to this company's value"]
+  why: "FY27 earnings are depressed by fuel costs, so EV/tonne and EV/EBITDA on normalised volumes are steadier than P/E. Broker TP Rs 1,075 (from Rs 1,240), CMP Rs 801 (p1)."
+break_signals:
+  - "Fuel cost pass-through fails. Broker says profit depends on it (p2)"
+  - "Trade prices in Central India stay depressed after the Oct hikes (p2)"
+  - "West Bengal incentives (Rs 545 Cr receivable across states, p3) stay stuck in the High Court"
+  - "Net debt rises further from working capital on petcoke stock (Rs 2,432 Cr, p3). Broker net debt/EBITDA 3.5x FY27E (p7)"
+  - "The 6.2 Mn t expansion slips past FY29 (p2) or the 27.5 Mtpa target is cut (p1)"
+  - "EBITDA per tonne stays below Rs 502 (Q2 FY27, p4)"

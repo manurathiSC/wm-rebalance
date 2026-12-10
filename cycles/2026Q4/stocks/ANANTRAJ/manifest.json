@@ -1,0 +1,75 @@
+{
+ "ticker": "ANANTRAJ",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-17",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 2,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "db_broker_docs": 0,
+  "news": 6,
+  "comments": 2
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/ANANTRAJ/Q2FY27/ empty",
+  "broker: S3 folder aiBrokerReport_output/ANANTRAJ/Q2FY27/ empty",
+  "concall: DB fallback rows 0",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/ANANTRAJ/combined/score_2026-09-07.json",
+   "bytes": 5276,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ANANTRAJ/combined/score_2026-12-01.json",
+   "bytes": 3836,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ANANTRAJ/Q1FY27/Main_ANANTRAJ_Q1FY27_252ae5014db883ac236f3062.json",
+   "bytes": 49835,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/ANANTRAJ/Q1FY27/Main_ANANTRAJ_Q1FY27_bbd52167043f5067c1cb7433.json",
+   "bytes": 55582,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/ANANTRAJ/Q1FY27/Metadata_ANANTRAJ_Q1FY27_252ae5014db883ac236f3062.json",
+   "bytes": 382,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/ANANTRAJ/Q1FY27/Metadata_ANANTRAJ_Q1FY27_bbd52167043f5067c1cb7433.json",
+   "bytes": 374,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/ANANTRAJ/Q2FY27/Metadata_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json",
+   "bytes": 442,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/ANANTRAJ/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json",
+   "bytes": 87770,
+   "status": "kept"
+  }
+ ]
+}

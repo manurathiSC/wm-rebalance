@@ -1,0 +1,15 @@
+{
+  "ticker": "BIRLACORPN",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/BIRLACORPN/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d544f8d7-fbed-446a-b7ba-b3f566e3371d.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23370855/",
+    "rec": "https://birlacorporation.com/audio/Audio-Recordings-fy27.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

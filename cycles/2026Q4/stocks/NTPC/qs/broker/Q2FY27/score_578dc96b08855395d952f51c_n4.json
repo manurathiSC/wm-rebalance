@@ -1,0 +1,39 @@
+{
+  "part": "broker",
+  "ticker": "NTPC",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-03",
+  "bos": 8,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Cross-broker Buy stance with specific upside: TPs of INR 370 (Axis Direct), INR 400 (Mirae Asset Sharekhan, Nuvama) and INR 421 (PL Capital) vs CMP ~INR 316–323, implying mid‑teens to 30% upside",
+      "Execution-linked catalysts with real timelines: resolution of transmission/Khavda connectivity expected mid‑CY27 (Axis Direct) and full connectivity pushed to Nov’27 from Oct’26 (PL Capital), directly enabling RE CODs and revenue recognition",
+      "Large, visible execution pipeline corroborated across brokers: ~36.9–37 GW under construction and FY27E/FY28E/FY29E additions of ~8.0/9.6/10.9 GW (PL Capital, Nuvama, Axis Direct) supporting multi‑year earnings growth",
+      "Additional dated triggers: planned thermal tendering of ~4.8 GW in H1FY28 with estimated capex of ~INR 67,000 Cr (Axis Direct) and progress on the Mahi‑Banswara nuclear project (Mirae Asset Sharekhan)",
+      "Storage and NGEL growth as differentiated levers: BESS targets of ~47 GWh (PL Capital), NGEL pipeline ~40 GWh and 5 GWh thermal‑linked BESS plus PSP optionality ~16 GW (Axis Direct), cited as catalysts to mitigate curtailment and lift value",
+      "SOTP‑anchored thesis tied to regulated equity multiples (1.8x P/BV Axis; 2.3x on FY29E regulated equity Nuvama) and recognition of NGEL/JV value, providing a structured rerating pathway beyond generic sector growth"
+    ],
+    "brs": [
+      "Most material broker‑flagged risk: transmission/connectivity delays causing RE curtailment and deferred CODs (Axis Direct, Nuvama, PL Capital) — Khavda connectivity specifically cited with resolution expected mid‑CY27 (Axis) and full connectivity pushed to Nov’27 from Oct’26 (PL), leaving interest/depreciation costs uncovered during delays (PL)",
+      "Execution slippage risk on commissioning across thermal/RE explicitly called out by multiple brokers; Axis revised FY27E/FY28E estimates lower and cut TP to INR 370 from INR 420 due to slower RE commissioning and transmission delays",
+      "Receivables/SEB collection risk flagged (Axis Direct; Nuvama cites SEB delays and surcharge/collection risks), which can pressure cash flows in a capex‑heavy phase",
+      "Leverage/capex intensity elevates financial sensitivity: total debt projected to rise to ~INR 2,69,738 Cr in FY27E (Axis Direct) with higher CWIP, increasing exposure if timelines slip",
+      "Operational variability risks remain (lower PLF/PAF, fuel supply disruptions) that could reverse recent efficiency‑driven gains (Axis Direct, Nuvama, PL Capital)",
+      "Despite these risks, broker sentiment remains aligned on Buy with SOTP frameworks, indicating risks are material but viewed as manageable rather than structural/governance in nature"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 4,
+    "doc_ids": [
+      "578dc96b08855395d952f51c",
+      "936ccfecefa0506703763431",
+      "5eca818c46afd534f3f416bc",
+      "b57c4c50612d6da9e4363d9a"
+    ]
+  }
+}

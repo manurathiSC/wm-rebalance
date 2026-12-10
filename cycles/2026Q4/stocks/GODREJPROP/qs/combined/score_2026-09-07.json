@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "GODREJPROP",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 8,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for GODREJPROP in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for GODREJPROP in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "ICICI Securities rates the stock Buy with a target price of INR 2,469 vs CMP INR 2,034, implying +21% upside",
+      "Named, quantified catalysts: INR 375bn launch pipeline for the remainder of FY27; Q1FY27 launches of INR 105bn across Bengaluru, NCR and Hyderabad; Q1FY27 gross sales bookings of INR 87bn",
+      "Clear trigger conditions tied to timeline: ~13msf of scheduled deliveries in the remainder of FY27 expected to unlock collections/OCF; company expectation of ~INR 86bn OCF in the remainder of FY27; FY27 sales booking guidance of INR 390bn",
+      "Thesis is company-specific (cash conversion via deliveries/collections and launch execution; Devco sale monetisation underpinning SoTP) rather than generic sector growth language"
+    ],
+    "brs": [
+      "Explicit risk factors are macro/generic: residential demand slowdown and muted price growth",
+      "Execution risk flagged: slippage in delivery timelines or weaker presales would slow cash conversion and threaten deleveraging and valuation upside",
+      "Valuation dependency noted: SoTP and target price contingent on Devco sale monetisation and an assumed net-debt adjustment; failure would materially reduce valuation",
+      "Financial sensitivity acknowledged: sizeable borrowings and working-capital movements leave FCF/leverage dependent on collections pace and construction outflows",
+      "Despite these risks, the broker maintains a Buy with +21% implied upside, indicating risks are viewed as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "Haryana expansion: company-specific plan to invest ₹160 billion in Haryana by FY28 (group total ~₹270 billion), with Godrej Ventures adding ₹35 billion to Gurugram office infrastructure — a sizeable, credible growth commitment naming the company and state",
+      "Chennai acquisition: 47-acre OMR land bought for a plotted residential project with ~1.2 million sq ft developable potential and ~₹500 crore revenue potential, explicitly strengthening the Chennai footprint",
+      "Project traction: Record sales exceeding ₹2,000 crore at the Godrej Vanantara Bengaluru project (1,000+ homes sold; 36 acres; project revenue potential ~₹3,700 crore), indicating strong demand at a named development",
+      "Operational delivery: Strong Q4 FY26 print with profit up 73% to ₹650 crore, revenue up 63% to ₹3,458 crore, and EBITDA margin improving to 15.12% from 5.18%, reinforcing execution momentum"
+    ],
+    "nns": [
+      "Q1 print: consolidated net profit fell ~42% YoY to ₹3.50 billion, a material company-specific negative reported within the window",
+      "Market reaction: shares declined 2.5%–3.4% on the results release, underscoring the adverse near-term impact",
+      "Context: while revenue rose 16.5% YoY to ₹5.06 billion, the steep profit drop remains a real negative; no enforcement, fraud, or default items were reported in the period",
+      "Deduplication: multiple articles repeated the same Q1-results negative; severity judged on the underlying event, not the article count"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 33,
+      "news": 0
+    },
+    "max_age_days": 33,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for GODREJPROP in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GODREJPROP/broker/Q1FY27/score_6efad1b8742178728ed544e2_n1.json",
+      "anchor_date": "2026-08-05",
+      "age_days": 33,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "6efad1b8742178728ed544e2"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GODREJPROP/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

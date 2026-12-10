@@ -1,0 +1,101 @@
+{
+  "part": "combined",
+  "ticker": "RATNAMANI",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Industrial manufacturing — steel pipes & tubes",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 5,
+  "nns": 10,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 5
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book rose to above INR2,600 crores, about 30% higher sequentially, taking backlog above the historical INR2,000–2,200 crore range and improving near-term visibility",
+      "Ratnamani Finow Spooling Solutions secured a large export order of about INR2,700 crores, taking its order book above INR3,000 crores — a material, evidenced business win supporting future revenue",
+      "Commissioned Spiral Mill-3 (100,000 TPA) and an external 3LPE coating plant in Odisha (25 lakh sqm/year), expanding capacity to support higher execution",
+      "Secured specialty approvals and orders (e.g., stainless steel seamless U-tubes for carbamate condensers; nuclear and aerospace-related wins; global aerospace frame agreement), reinforcing entry into higher-value segments",
+      "FY27 guidance reaffirmed at INR4,000–4,200 crores standalone and INR5,000–5,200 crores consolidated, with management indicating H2 improvement and stronger setup for next year",
+      "Credit profile improved with CRISIL AA+/Stable (standalone), underscoring financial strength to execute on growth"
+    ],
+    "rss": [
+      "Management highlighted materially higher freight, forwarding, and logistics costs on DDP exports, with the 50% U.S. tariff flowing through both revenue and expense lines and likely to remain elevated for 6–12 months, pressuring margins",
+      "Limited pass-through: order prices are fixed at booking with no material protection for fuel/freight inflation; existing orders cannot absorb recent logistics cost increases, which the company must bear",
+      "Working capital strain: inventory and receivables typically 5–6 months with additional buildup from deferred export shipments; receivable conversion slowed by Middle East routing via Saudi ports",
+      "Water project demand remains weak with funding constraints and uncertain timing of recovery, limiting segment visibility",
+      "Competitive intensity has risen in thermal power pipe orders, potentially pressuring pricing even amid demand",
+      "Management tone guides only slight margin improvement in H2 and indicates margin normalization more likely next year as utilization improves — mitigation is articulated but not yet proven"
+    ],
+    "bos": [
+      "no broker score for RATNAMANI in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for RATNAMANI in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Nov 6, 2026 Q2 results coverage names Ratnamani with revenue INR 13,475.1 million and net profit INR 1,015.6 million; margins on the two items are +0.2 and +0.7, placing them in the NPS pool",
+      "Both articles reference the same underlying event (Q2 consolidated results) with no mention of a beat, growth rates, new orders, partnerships, or capacity adds — substance is routine disclosure rather than a clear catalyst",
+      "Company-specific numbers are provided but without comparative context or thesis-changing development, so the positive signal is modest"
+    ],
+    "nns": [
+      "No articles within the window have sentiment margin ≤ −0.2 — there is no NNS-pool item to indicate a company-specific negative",
+      "The only coverage is Q2 results with neutral-to-positive tone; no report of disputes, guidance misses, executive exits, customer losses, or operational incidents",
+      "No enforcement or fraud triggers (CBI/SEBI/ED/IT, fraud, default/bankruptcy) are mentioned in theme_name or theme_details, indicating a clean news flow"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 19,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RATNAMANI/concall/Q2FY27/score_6af686a2513529a3b5f85525.json",
+      "anchor_date": "2026-11-12T11:13:33.000Z",
+      "age_days": 19,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af686a2513529a3b5f85525",
+        "run_name": "RATNAMANI_Q2FY27_6af686a2513529a3b5f85525"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for RATNAMANI in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RATNAMANI/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

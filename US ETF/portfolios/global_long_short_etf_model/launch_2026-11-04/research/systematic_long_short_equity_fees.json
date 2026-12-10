@@ -1,0 +1,52 @@
+{
+  "CLSE": {
+    "expense_ratio": 0.0152,
+    "source": "https://www.sec.gov/Archives/edgar/data/1141819/000089418926008514/convergencelongshortequity.htm",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "note": "1.52% total per the March 2026 summary prospectus: includes 0.57% dividend and interest expense on short positions; no fee waiver."
+  },
+  "FTLS": {
+    "expense_ratio": 0.0138,
+    "source": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626001618/ftls_497k.htm",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "note": "1.38% total per the March 2026 summary prospectus: includes 0.43% margin interest and dividend expense on short positions."
+  },
+  "EHLS": {
+    "expense_ratio": 0.0335,
+    "source": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126016329/ehls-497k_072926.htm",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "note": "3.35% total per the July 2026 summary prospectus: other expenses of 2.17% are mostly short-sale dividends and interest; the fund page still shows an older 2.62%."
+  },
+  "LSEQ": {
+    "expense_ratio": 0.0228,
+    "source": "https://www.harborcapital.com/static/8e48ab95056040c4e34a96fc564f7c1f/LSEQ_ETF_Summary_Prospectus.pdf",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "note": "2.28% total per the March 2026 summary prospectus: includes 1.08% dividend and interest expense on short sales."
+  },
+  "LBAY": {
+    "expense_ratio": 0.012,
+    "source": "https://www.sec.gov/Archives/edgar/data/1742912/000199937125021199/lbay-497k_122925.htm",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "note": "1.20% total per the December 2025 summary prospectus: includes 0.22% dividend and interest expense on short positions."
+  },
+  "FLSP": {
+    "expense_ratio": 0.0065,
+    "source": "https://www.sec.gov/Archives/edgar/data/1655589/000165558926001100/c497k.htm",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "note": "0.65% total per the 1 August 2026 summary prospectus (no short-sale expense line, no waiver). The blueprint showed 0.46%, which is out of date."
+  },
+  "ORR": {
+    "expense_ratio": 0.1091,
+    "source": "https://etfarchitect.com/wp-content/uploads/compliance/etf/summary_prospectus/ORR_Summary_Prospectus.pdf",
+    "source_tier": "ISSUER",
+    "checked": "2026-10-05",
+    "high_fee_confirmed": true,
+    "note": "10.91% total per the 31 March 2026 summary prospectus: 1.30% management fee plus 9.61% dividend, borrowing and brokerage expense on short sales; no waiver. Above the 5% unit guard on purpose."
+  }
+}

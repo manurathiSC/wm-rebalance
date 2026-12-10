@@ -1,0 +1,84 @@
+{
+  "part": "combined",
+  "ticker": "GMRP&UI",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 6,
+  "nns": 6,
+  "qs_weighted": 6.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 6
+  },
+  "qs": 6.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for GMRP&UI"
+    ],
+    "rss": [
+      "no concall score found for GMRP&UI"
+    ],
+    "bos": [
+      "no broker score found for GMRP&UI"
+    ],
+    "brs": [
+      "no broker score found for GMRP&UI"
+    ],
+    "nps": [
+      "Board-approved fundraising of up to INR 30 billion via securities (Aug 14) — a company-specific capital action enabling growth/deleveraging; clears the +0.2 margin filter (positive 0.5, negative 0.0)",
+      "External investment by GeeCee Ventures of INR 9.9 million (Jun 19) — small but company-specific inflow; clears the +0.2 margin filter (positive up to 0.7, negative 0.0)",
+      "No evidence of thesis-changing positives like large order wins or commissioning in this window; positives are capital-market actions rather than operating milestones"
+    ],
+    "nns": [
+      "June-quarter consolidated net loss of INR 414.8 million reported (Aug 14) — a clear, company-specific negative outcome; two articles reflect the same event with strong negative margins (e.g., positive 0.0/negative 0.7)",
+      "Loss occurs despite INR 17.05 billion in consolidated operating income, indicating profitability pressure but not an acute crisis",
+      "No reports of enforcement actions, fraud, or defaults in this window — supports treating the negative as moderate rather than severe"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for GMRP&UI"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for GMRP&UI"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GMRP&UI/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+ticker: TATASTEEL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TATASTEEL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (press release and results presentation)", doc_date: 2026-11-07}
+  - {path: "cycles/2026Q4/stocks/TATASTEEL/concall/Q2FY27/OverallSummary_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/TATASTEEL/concall/Q2FY27/Pos_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/TATASTEEL/concall/Q2FY27/Neg_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/TATASTEEL/concall/Q2FY27/Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Integrated steelmaking and downstream steel are a spread on iron ore and coal inputs (commodity_converter). Iron ore mining (BRPL, ore sales 2 mt to about 10 mt) and retail or e-commerce (Tata Tiscon, Aashiyana, DigECA) sit outside the template. Q2 FY27 revenue split (d): India 65.2%, Netherlands 23.4%, UK 8.1%, other and eliminations 3.3%."
+template_fit_source: "deck p.2, p.13, p.32, p.33; concall: Pos_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"
+segments:
+  - {name: "India (Tata Steel standalone plus NINL, proforma)", what_it_does: "integrated steelmaking at Jamshedpur, Kalinganagar, Meramandali, Gamharia and Ludhiana EAF (0.75 MTPA); about 27.4 MTPA existing India capacity; about 90% of sales domestic", share: "65.2% of Q2 FY27 consolidated revenue (d) 42,653 / 65,436 cr", base: "revenue, India proforma", source: "deck p.2; deck p.13"}
+  - {name: "Netherlands (Tata Steel Netherlands, TSN)", what_it_does: "integrated steelmaking with Direct Sheet Plant (restarted early August 2026); revenue before inter-value-chain eliminations", share: "23.4% of Q2 FY27 consolidated revenue (d) 15,330 / 65,436 cr", base: "revenue, pre-elimination", source: "deck p.32; deck p.2"}
+  - {name: "UK (Tata Steel UK, TSUK)", what_it_does: "downstream and finishing; EBITDA loss; transition to scrap-based EAF of about 3 MTPA under construction; revenue before eliminations", share: "8.1% of Q2 FY27 consolidated revenue (d) 5,275 / 65,436 cr", base: "revenue, pre-elimination", source: "deck p.33; deck p.17"}
+  - {name: "South East Asia", what_it_does: "saleable steel production only; no revenue line in the pack", share: "not_in_this_document", base: "not stated", source: "deck p.24 note 1"}
+  - {name: "NINL (Neelachal Ispat Nigam)", what_it_does: "about 1.0 MTPA existing; 4.8 MTPA expansion at Rs 33,873 cr in execution; amalgamation into Tata Steel pending final NCLT approval", share: "not_in_document for revenue; Q2 EBITDA Rs 318 cr", base: "EBITDA, Q2 FY27", source: "deck p.3; deck p.13; concall: Pos_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {name: "Downstream and branded products (Tiscon, tinplate, Colorcoat, tubes, wires, ready-to-use)", what_it_does: "value-added and branded lines; automotive and special products best-ever 2Q volume of about 1.1 mt", share: "not_in_document as revenue; 2Q FY27 deliveries by end use (d not computed): Auto 24%, Retail 21%, Construction and Infra 20%, Engg and Packaging 17%, Trade and Commercial 8%, Exports 10%", base: "2Q FY27 end-use split as labelled", source: "deck p.3; deck p.28"}
+  - {name: "Tata Tiscon retail and e-commerce (Aashiyana, DigECA)", what_it_does: "retail franchise; Tiscon about 2.7 mt over last twelve months, about 500,000 customers, about USD 1.8 bn revenue; e-commerce GMV", share: "not_in_document as revenue; e-commerce GMV Rs 2,961 cr, +50% YoY", base: "GMV, not revenue", source: "deck p.3; deck p.30"}
+  - {name: "Iron ore monetisation and BRPL (subsidiary joint venture, mining)", what_it_does: "ore sales about 2 mt last year to about 10 mt this year, 14-15 mt by FY28; BRPL takes over mine developer and operator work", share: "not_in_this_document", base: "not stated", source: "concall: Pos_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {name: "TM International Logistics (TMILL) stake", what_it_does: "stake fair-valued; Q2 FY27 exceptional gain of Rs 349 cr", share: "not_in_this_document", base: "not stated", source: "deck p.24"}
+  - {name: "Maharashtra project (iron ore hub and 5 MTPA steel plant)", what_it_does: "planned greenfield in Maharashtra; not yet in capacity", share: "not_in_this_document", base: "n/a", source: "deck p.13"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated EBITDA Rs 10,665 cr, +14% QoQ, +17% YoY; margin about 16% (d) 10,665 / 65,436", period: "Q2 FY27", base: consolidated, source: "deck p.2; deck p.24"}
+  - {fact: "India deliveries 5.98 mt, +16% QoQ; India EBITDA Rs 10,634 cr at Rs 17,790 per ton, margin 25%; concall calls it a second-quarter record", period: "Q2 FY27", base: "India proforma", source: "deck p.2; deck p.28; concall: OverallSummary_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.txt"}
+  - {fact: "Consolidated revenue Rs 65,436 cr, +8% QoQ, +11.5% YoY (d) 65,436 / 58,689; consolidated EBITDA per ton Rs 13,462", period: "Q2 FY27", base: consolidated, source: "deck p.24; deck p.2"}
+  - {fact: "H1 FY27 consolidated EBITDA Rs 20,035 cr, +21% YoY; revenue Rs 1,26,231 cr", period: "H1 FY27", base: consolidated, source: "deck p.2"}
+  - {fact: "Netherlands EBITDA Rs 790 cr in Q2 FY27 vs Rs 39 cr in Q1 FY27, after Direct Sheet Plant restart", period: "Q2 FY27", base: "TSN, pre-elimination", source: "deck p.32; deck p.2"}
+  - {fact: "UK EBITDA loss Rs 719 cr in Q2 FY27; deliveries 0.38 mt, down 22% QoQ on inventory overhang", period: "Q2 FY27", base: "TSUK, pre-elimination", source: "deck p.33"}
+  - {fact: "Net debt Rs 91,423 cr, 2.4x EBITDA; group liquidity Rs 40,076 cr; capex Rs 3,280 cr in Q2 and Rs 6,860 cr in H1", period: "Sep 2026", base: consolidated, source: "deck p.2; deck p.22"}
+  - {fact: "Cost savings Rs 1,793 cr delivered in H1 FY27 against a full-year target of Rs 7,140 cr (deck); the concall plan file says about Rs 7,000 cr (see flags)", period: "H1 FY27; FY27 target", base: "India and Netherlands cost programme", source: "deck p.3; deck p.19; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+kpis:
+  - {id: consolidated_revenue, name_in_document: "Total revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.24", kind: own, latest: {value: 65436, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+  - {id: consolidated_ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.24, p.25", kind: own, latest: {value: 10665, period: "Q2 FY27", base: consolidated, source: "deck p.2"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin (d) EBITDA / revenue", unit: "%", disclosed: yes, where: "deck p.22 (half-year series)", kind: own, latest: {value: 15.9, period: "H1 FY27", base: consolidated, source: "deck p.22"}}
+  - {id: ebitda_per_ton, name_in_document: "EBITDA per ton (Rs)", unit: "Rs per t", disclosed: yes, where: "deck p.2, p.22, p.24", kind: own, latest: {value: 13462, period: "Q2 FY27", base: consolidated, source: "deck p.2"}}
+  - {id: india_ebitda_per_ton, name_in_document: "EBITDA per ton, India (Rs)", unit: "Rs per t", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 17790, period: "Q2 FY27", base: "India proforma", source: "deck p.2"}}
+  - {id: deliveries, name_in_document: "Deliveries (mn tons)", unit: "mt", disclosed: yes, where: "deck p.2, p.24, p.28", kind: own, latest: {value: 7.92, period: "Q2 FY27", base: consolidated, source: "deck p.2"}}
+  - {id: india_deliveries, name_in_document: "Deliveries (mn tons), India", unit: "mt", disclosed: yes, where: "deck p.2, p.28", kind: own, latest: {value: 5.98, period: "Q2 FY27", base: "India proforma", source: "deck p.2"}}
+  - {id: net_debt, name_in_document: "Net debt", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.22, p.26", kind: own, latest: {value: 91423, period: "Sep 2026", base: consolidated, source: "deck p.2"}}
+  - {id: net_debt_to_ebitda, name_in_document: "Net debt / EBITDA (LTM)", unit: "x", disclosed: yes, where: "deck p.2, p.22", kind: own, latest: {value: 2.4, period: "H1 FY27 (LTM)", base: consolidated, source: "deck p.2; deck p.22"}}
+  - {id: interest_coverage, name_in_document: "Interest coverage (EBITDA / interest)", unit: "x", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 5.2, period: "H1 FY27 (LTM basis)", base: consolidated, source: "deck p.22 footnote 1"}}
+  - {id: capex, name_in_document: "Capital expenditure", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.20", kind: own, latest: {value: 3280, period: "Q2 FY27", base: consolidated, source: "deck p.2"}}
+  - {id: reported_pat, name_in_document: "Reported profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.24", kind: own, latest: {value: 3700, period: "Q2 FY27", base: consolidated, source: "deck p.24"}}
+  - {id: cost_savings, name_in_document: "Savings delivered vs target", unit: "Rs cr", disclosed: yes, where: "deck p.3, p.19", kind: own, latest: {value: 1793, period: "H1 FY27", base: "India and Netherlands cost programme", source: "deck p.3"}}
+  - {id: india_crude_production, name_in_document: "Crude steel production, India (mn tons)", unit: "mt", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 6.18, period: "Q2 FY27", base: "India standalone plus NINL", source: "deck p.2"}}
+guidance:
+  - {item: "Full-year FY27 cost savings target", status: given, value: "Rs 7,140 cr (deck); about Rs 7,000 cr (concall plan file)", source: "deck p.3; deck p.19; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "India H2 versus H1", status: given, value: "H2 expected stronger than H1 on higher Tata Steel volumes, better realisations and seasonal demand", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Q3 FY27 realisation change, sequential", status: given, value: "India up about Rs 3,500-3,600 per ton; UK up about GBP 28-30 per ton; Netherlands up about EUR 30 per ton on product basis, about EUR 11 per ton lower overall on mix", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Coking coal cost Q3 vs Q2", status: given, value: "about USD 15 per ton higher in India and Netherlands on consumption basis", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Netherlands full-year volumes", status: given, value: "production about 6.5 MTPA; deliveries about 6.0 MTPA; Q3 and Q4 better than Q1 and Q2", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "UK break-even", status: given, value: "close to break-even in Q4 FY27; needs 500,000-600,000 t quarterly volume", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Ore sales volume", status: given, value: "about 10 mt in FY27; 14-15 mt by FY28", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "NINL 4.8 MTPA expansion commissioning", status: given, value: "targeted FY2030 (rebar mill earlier)", source: "concall: Pos_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Tinplate expansion", status: given, value: "ready in about two years; described as doubling capacity (see flags)", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; deck p.14"}
+  - {item: "Leverage and capex", status: given, value: "leverage in a 2.3x-3x range; sub-1.5x is not a target; capex about Rs 20,000 cr a year; debt below 3x; interest coverage above 5x", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Netherlands investment decision", status: given, value: "final view within six months; Letter of Intent with Dutch government extended to March 2027", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Annual contract benefit, Netherlands", status: given, value: "still being negotiated; benefit from 1Q next year", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {item: "Consolidated EBITDA outlook", status: not_in_this_document, value: null, source: "deck (whole); concall gives only qualitative growth from next year's volumes"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net debt Rs 91,423 cr; gross debt Rs 1,02,368 cr; cash, bank and current investments Rs 10,301 cr; MTM gain on hedges Rs 644 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.2; deck p.22; deck p.26"}
+  - {fact: "Net debt rose from Rs 80,144 cr (FY26) to Rs 91,423 cr (H1 FY27), +Rs 11,279 cr (d)", balance_sheet_date: "FY26 and 30-Sep-26", base: consolidated, source: "deck p.22"}
+  - {fact: "Share count and market capitalisation: not in pack", source: "not in pack"}
+  - {fact: "India: Q2 FY27 revenue Rs 42,653 cr; EBITDA Rs 10,634 cr; about 65% of consolidated revenue (d)", revenue: "Rs 42,653 cr", perimeter: "Tata Steel standalone plus NINL, proforma, intercompany adjusted", source: "deck p.2"}
+  - {fact: "Netherlands: Q2 FY27 revenue EUR 1,395 mn (Rs 15,330 cr); EBITDA EUR 72 mn (Rs 790 cr); about 23% of consolidated revenue (d)", revenue: "Rs 15,330 cr", perimeter: "TSN, before inter-value-chain eliminations", source: "deck p.2; deck p.32"}
+  - {fact: "UK: Q2 FY27 revenue GBP 411 mn (Rs 5,275 cr); EBITDA loss Rs 719 cr; about 8% of consolidated revenue (d)", revenue: "Rs 5,275 cr", perimeter: "TSUK, before eliminations", source: "deck p.2; deck p.33"}
+  - {fact: "UK EAF project: about 3 MTPA scrap-based EAF; project cost GBP 1.25 bn; GBP 500 mn UK Government funding", perimeter: "TSUK", source: "deck p.17"}
+  - {fact: "NINL 4.8 MTPA expansion: Rs 33,873 cr; NINL Q2 FY27 EBITDA Rs 318 cr; amalgamation pending NCLT", perimeter: "NINL (1.0 MTPA existing)", source: "deck p.13; deck p.3"}
+  - {fact: "TMILL stake: Q2 FY27 exceptional fair-valuation gain Rs 349 cr; stake percentage not in pack", perimeter: "TM International Logistics", source: "deck p.24"}
+  - {fact: "Capex: Q2 FY27 Rs 3,280 cr; H1 FY27 Rs 6,860 cr; annual capex about Rs 20,000 cr (concall)", source: "deck p.2; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {fact: "Dividend payout Rs 4,989 cr in the half year", source: "deck p.3"}
+break_signals:
+  - {signal: "UK EBITDA loss Rs 719 cr in Q2 FY27 vs loss of Rs 341 cr in Q1 FY27; deliveries down 22% QoQ", source: "deck p.33"}
+  - {signal: "Net debt up Rs 11,279 cr since FY26 (d); gross debt Rs 1,02,368 cr", source: "deck p.22; deck p.2"}
+  - {signal: "Cost transformation running below target run-rate, slowed by volume issues across geographies", source: "concall: Neg_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {signal: "Netherlands economics depend on unresolved regulatory, permitting and energy issues; coke and gas plant closure and slag storage still open", source: "concall: Neg_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {signal: "Input cost inflation: crude and coking coal about USD 280/t in September 2026; coking coal to add about USD 15/t in Q3", source: "deck p.11; concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+  - {signal: "UK inventory overhang and import pressure; quota limits on exports into the EU", source: "concall: Neg_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
+web_facts: []
+flags:
+  - {type: target_mismatch, detail: "FY27 cost savings target: Rs 7,140 cr (deck p.3 and p.19) vs about Rs 7,000 cr (concall Plan file). Not reconciled."}
+  - {type: capacity_wording_mismatch, detail: "Tinplate: concall Pos and Plan files say capacity is doubling; deck p.14 says Phase 1 moves 0.4 to 0.7 MTPA (+0.3 MTPA, +75%); deck p.2 says 300 kt. Not reconciled."}
+  - {type: capacity_mismatch, detail: "UK EAF size: deck p.17 about 3 MTPA vs concall Pos file 3.2 MTPA. Not reconciled."}
+  - {type: total_mismatch, detail: "Consolidated Q2 FY27 cost table (deck p.24): revenue 65,436 less raw material 27,751, employee 6,666, other expenses 22,244 and change in inventories (1,757) gives EBITDA 10,532 (d); reported EBITDA 10,665 (deck p.24, p.2). Gap Rs 133 cr, not explained in the pack."}

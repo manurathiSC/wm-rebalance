@@ -1,0 +1,75 @@
+ticker: SCHNEIDER
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/SCHNEIDER.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/OverallSummary_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json", kind: concall_summary_pos, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json", kind: concall_summary_neg, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json", kind: concall_summary_plan, period: "Q2 FY27 (outlook, multi-year targets)", doc_date: 2026-11-12}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Core is equipment (breakers, switchgear, transformers, automation panels), which fits. Part of the order book is tender-based, firm-priced project and ETO work (E-house, skid and AIS solutions), with weak price variation; the revenue share of that part is not in the documents."
+template_fit_source: "deck p.7, p.8, p.9; concall Neg (firm-price contracting)"
+segments:
+  - {name: "Medium-voltage switchgear, circuit breakers and vacuum interrupters", what_it_does: "MV panels, EvoPacT HVX 36kV breaker, vacuum-interrupter breakers; KMVC Kolkata plant", share: "not_in_document", base: "n/a", source: "deck p.12, p.13, p.16"}
+  - {name: "Transformers and integrated MV skid solutions", what_it_does: "Advanced transformers, integrated MV skid for data centres and semiconductors", share: "not_in_document", base: "n/a", source: "deck p.7, p.8"}
+  - {name: "Automation panels, E-house and compact substation solutions", what_it_does: "Automation panels for metro and thermal plants; largest E-house order; AIS panels for an aluminium refinery", share: "not_in_document", base: "n/a", source: "deck p.8, p.9"}
+  - {name: "Plant operations and lifecycle services", what_it_does: "Multi-year lifecycle service contracts (named as a wins category)", share: "not_in_document", base: "n/a", source: "deck p.8"}
+  - {name: "Exports (across products)", what_it_does: "Export business from the Kolkata MV components base and export-oriented capex", share: "12-13% of revenue", base: "revenue, period not stated in summary", source: "concall: Pos_SCHNEIDER_Q2FY27 (export share); Plan_SCHNEIDER_Q2FY27 (export mix 12%-13%)"}
+company_leads_with:
+  - {fact: "Q2 FY27 orders Rs 1,265 cr, +50.9% YoY; highest-ever quarterly order booking", period: "Q2 FY27", base: "not stated in deck", source: "deck p.16"}
+  - {fact: "Order backlog Rs 2,701 cr at quarter end, +49.6% YoY", period: "Sep-26 (end Q2 FY27)", base: "not stated in deck", source: "deck p.16"}
+  - {fact: "Q2 FY27 sales Rs 779 cr, +19.8% YoY; H1 sales Rs 1,430 cr, +12.5% YoY", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.16, p.17, p.18"}
+  - {fact: "Q2 FY27 PAT Rs 30 cr vs Rs 52 cr (-43.3% YoY); EBIT margin 7.2% vs 12.5% a year earlier; H1 EBIT margin 6.2% vs 11.6%", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.17, p.18"}
+  - {fact: "Commodity inflation (copper, transformer oil, steel, aluminium) with only about 20-25% of project business protectable by price-variation clauses", period: "Q2 FY27 (management commentary)", base: "n/a", source: "concall: Neg_SCHNEIDER_Q2FY27 (Commodity Inflation and Limited Cost Pass-Through; Exposure to Firm-Price Contracting)"}
+  - {fact: "Data centres: about 1.6 GW operating; about 2.5-3 GW at or past financial closure and under execution", period: "Q2 FY27 call (current)", base: "India market, not company revenue", source: "concall: Pos_SCHNEIDER_Q2FY27 (Large Data Center Opportunity); Plan_SCHNEIDER_Q2FY27 (data-center items)"}
+  - {fact: "KMVC capacity expansion: capex Rs 211 cr to raise vacuum-interrupter and breaker capacity", period: "Q2 FY27 (approved)", base: "not stated in deck", source: "deck p.16"}
+kpis:
+  - {id: orders_quarter, name_in_document: "Orders", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 1265, period: "Q2 FY27", base: "not stated in deck", source: "deck p.16"}}
+  - {id: orders_h1, name_in_document: "Orders", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 2180, period: "H1 FY27", base: "not stated in deck", source: "deck p.16"}}
+  - {id: order_backlog, name_in_document: "Order Backlog", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 2701, period: "Sep-26", base: "not stated in deck", source: "deck p.16"}}
+  - {id: sales_quarter, name_in_document: "Sales", unit: "Rs cr", disclosed: yes, where: "deck p.16, p.17", kind: own, latest: {value: 779, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: sales_h1, name_in_document: "Sales", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 1430, period: "H1 FY27", base: "not stated in deck", source: "deck p.18"}}
+  - {id: ebit_margin, name_in_document: "EBIT % to sales", unit: "%", disclosed: yes, where: "deck p.16, p.17, p.18", kind: own, latest: {value: 7.2, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: ebit_margin_h1, name_in_document: "EBIT % to sales", unit: "%", disclosed: yes, where: "deck p.16, p.18", kind: own, latest: {value: 6.2, period: "H1 FY27", base: "not stated in deck", source: "deck p.18"}}
+  - {id: material_cost_pct, name_in_document: "Material Costs % to sales", unit: "%", disclosed: yes, where: "deck p.17, p.18", kind: own, latest: {value: 65.3, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: pat_quarter, name_in_document: "Profit After Tax", unit: "Rs cr", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 30, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: pat_h1, name_in_document: "Profit After Tax", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 42, period: "H1 FY27", base: "not stated in deck", source: "deck p.18"}}
+  - {id: export_share, name_in_document: "Export share of revenue", unit: "%", disclosed: yes, where: "concall Pos, Plan", kind: own, latest: {value: "12-13", period: "not stated in summary", base: "revenue", source: "concall: Pos_SCHNEIDER_Q2FY27 (Export Capability)"}}
+  - {id: pass_through_protectable, name_in_document: "Share of project business protectable by price variation", unit: "%", disclosed: yes, where: "concall Neg", kind: own, latest: {value: "20-25", period: "Q2 FY27 call", base: "project business", source: "concall: Neg_SCHNEIDER_Q2FY27 (Exposure to Firm-Price Contracting)"}}
+  - {id: kmvc_capacity, name_in_document: "Kolkata MV components capacity", unit: "units per year", disclosed: yes, where: "concall Pos", kind: own, latest: {value: 375000, period: "planned (up to)", base: "n/a", source: "concall: Pos_SCHNEIDER_Q2FY27 (Export Capability and Capacity Expansion)"}}
+  - {id: data_centre_operating_gw, name_in_document: "Installed data-centre capacity (India market)", unit: "GW", disclosed: yes, where: "deck p.5; concall Pos, Plan", kind: market, latest: {value: "1.5-1.7", period: "current (three sources differ)", base: "India market", source: "deck p.5 (~1.6); concall: Pos_SCHNEIDER_Q2FY27; Plan_SCHNEIDER_Q2FY27"}}
+guidance:
+  - {item: "H2 FY27 operating leverage from higher revenue", status: given, value: null, source: "concall: Plan_SCHNEIDER_Q2FY27 (H2 improve through operational leverage); no number stated"}
+  - {item: "EBIT margin level", status: none_stated_by_company, value: null, source: "deck p.16 and concall Pos/Plan give direction only (sequential improvement from Q1); no margin number stated"}
+  - {item: "KMVC and Kolkata capacity", status: given, value: "Rs 211 cr capex (KMVC); up to 3.75 lakh units per year (Kolkata)", source: "deck p.16; concall: Pos_SCHNEIDER_Q2FY27"}
+  - {item: "Export business", status: given, value: "export mix broadly stable around 12-13%; no target number", source: "concall: Plan_SCHNEIDER_Q2FY27 (export mix); deck (whole) has no export target"}
+  - {item: "Order inflow or revenue for FY27 (full year)", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read; full transcript not in pack"}
+  - {item: "Total capex plan beyond KMVC", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read"}
+  - {item: "Commodity cost recovery timing", status: none_stated_by_company, value: null, source: "concall: Neg_SCHNEIDER_Q2FY27 and Plan (escalation clauses sought; no timing stated)"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Order backlog Rs 2,701 cr at Sep-26, +49.6% YoY", source: "deck p.16"}
+  - {fact: "H1 FY27 PAT Rs 42 cr; Q2 FY27 PAT Rs 30 cr; Q2 FY26 PAT Rs 52 cr", source: "deck p.17, p.18"}
+  - {fact: "Q2 FY27 finance cost Rs 15 cr (+36.7% YoY) and depreciation Rs 9 cr (+30.7% YoY), with KMVC partial capitalisation", base: "not stated in deck", source: "deck p.17; concall: Neg_SCHNEIDER_Q2FY27 (Profitability Decline)"}
+  - {fact: "KMVC capacity capex Rs 211 cr (vacuum interrupters and breakers)", source: "deck p.16"}
+  - {fact: "RDSS: about Rs 18,000 cr of the annual outlay expected to be consumed this year (sector figure, not company revenue)", source: "concall: Pos_SCHNEIDER_Q2FY27 (RDSS and Policy-Driven); Plan_SCHNEIDER_Q2FY27"}
+  - {fact: "Share count and market cap: NOT IN PACK", source: "gap: deck has no share count; coordinator to fetch"}
+  - {fact: "Net debt and balance sheet date: NOT IN PACK", source: "gap: deck p.17-18 show finance cost only; coordinator to fetch balance sheet"}
+break_signals:
+  - {signal: "Q2 FY27 PAT down 43.3% YoY (Rs 52 cr to Rs 30 cr) while sales rose 19.8%", source: "deck p.17"}
+  - {signal: "Q2 FY27 EBIT margin 7.2% vs 12.5% a year earlier; material costs 65.3% of sales vs 61.0%", source: "deck p.17"}
+  - {signal: "Management: only about 20-25% of project business can be protected from input costs; firm-price PSU contracts", source: "concall: Neg_SCHNEIDER_Q2FY27 (Exposure to Firm-Price Contracting)"}
+  - {signal: "Q2 FY27 orders Rs 1,265 cr against sales Rs 779 cr: (d) 1,265 / 779 = 1.62x book-to-bill for the quarter", source: "deck p.16, p.17"}
+  - {signal: "One recordable accident in Sep-26 (management called it minor)", source: "deck p.14; concall: Neg_SCHNEIDER_Q2FY27 (Residual Operational)"}
+  - {signal: "Finance cost up 36.7% YoY with no incremental borrowing (higher rate)", source: "deck p.17; concall: Neg_SCHNEIDER_Q2FY27"}
+web_facts: []
+flags:
+  - {type: data_centre_figures_differ, detail: "Current capacity: deck p.5 ~1.6 GW; Pos 1.6-1.7 GW today; Plan 1.5-1.6 GW. Target: deck p.5 ~8 GW (no year); Pos 6.5-8 GW by 2030; Plan 7-8 GW over 3-4 years"}
+  - {type: energy_storage_figures_differ, detail: "Deck p.5 BESS ~9 GWh -> 208 GWh; Plan 'push toward 90 GWh of energy storage'"}
+  - {type: vande_bharat_figures_differ, detail: "Deck p.5 Vande Bharat 164 -> 800 trainsets; Plan 82 -> 400"}
+  - {type: ebitda_sum_mismatch, detail: "H1 FY27 deck p.18: EBITDA 106 vs (d) 1,442 - 930 - 198 - 209 = 105 (rounding, probably)"}
+  - {type: q1_margin_mismatch, detail: "Concall OverallSummary: Q1 EBIT margin 'roughly 4%'; deck p.18 less p.17 gives Q1 EBIT (d) 88 - 56 = 32 on sales (d) 1,430 - 779 = 651, i.e. 4.9%"}
+  - {type: gdp_outlook_differs, detail: "Deck p.5 2030(F) GDP growth 6.8-7.2%; Pos 'expected growth of 6.5% to 7%' (no year)"}

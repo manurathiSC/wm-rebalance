@@ -1,0 +1,39 @@
+{
+  "part": "broker",
+  "ticker": "CUMMINSIND",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-17",
+  "bos": 7,
+  "brs": 8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "All brokers maintain Buy: Mirae TP Rs5,200 vs CMP Rs4,052; Motilal Oswal TP Rs5,600 (+32% upside) vs CMP Rs4,228; PL TPs Rs5,236/Rs5,334 vs CMP ~Rs4,233/4,059 — signaling upside conviction",
+      "Specific near-term catalyst with trigger: price hikes implemented in Q2FY27 with benefit expected by Q3 FY27 (PL 05-Nov-26) to drive margin recovery",
+      "Cross-broker thesis alignment on data-centre demand as a structural driver; PL cites data centres contributing 30–40% of Power Generation sales and AI-led infra supporting enquiry pipelines",
+      "Optionality from BESS: early customer traction and commercialization potential flagged by Mirae and Motilal Oswal as incremental growth driver if enquiry pipeline converts",
+      "Execution catalyst: PL highlights ramp-up of QSK60 production to ease supply constraints and enable higher sales",
+      "Model-backed growth underpinning targets: Mirae models FY26–29 revenue/PAT CAGRs of 16%/14%; Motilal Oswal forecasts segment CAGRs (Powergen 19%, Distribution 17%, Exports 16%) with margin improvement"
+    ],
+    "brs": [
+      "Worst broker-flagged risk is margin pressure from input-cost inflation and adverse product mix; Q2FY27 EBITDA margin at ~15.3% with commentary of sharp compression (PL notes ~658bps contraction)",
+      "Delayed pricing realization risk: brokers warn that benefits of price hikes lag due to execution of older contracted orders; failure to pass-through would necessitate estimate/TP cuts",
+      "Operational/supply risks: supply-chain constraints and capacity bottlenecks (including QSK60 ramp) and execution timing in Power Generation could depress revenue recognition and margins (PL, Motilal Oswal)",
+      "Estimate cuts reflect material near-term risk: Motilal Oswal trimmed FY27/FY28/FY29 estimates by 13%/9%/8% on lower gross margin assumptions",
+      "Export/geopolitical sensitivity flagged (Motilal Oswal, PL) adds volatility but is treated as manageable rather than structural",
+      "Broker sentiment remains aligned on Buy with no governance/regulatory flags — risks are operational/manageable rather than severe"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 4,
+    "doc_ids": [
+      "2e88e181aea9dddb798b307a",
+      "b305de23ca4788a4911bcb2b",
+      "c35b394ab8af96365f4182a0",
+      "7b6962eb6183756e7fc88c60"
+    ]
+  }
+}

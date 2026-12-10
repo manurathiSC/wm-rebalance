@@ -1,0 +1,1294 @@
+{
+ "theme_id": "systematic_long_short_equity",
+ "lookback_start": "2023-10-02",
+ "lookback_end": "2026-10-02",
+ "correlation": {
+  "headers": [
+   "Ticker",
+   "CLSE",
+   "FTLS",
+   "EHLS",
+   "LSEQ",
+   "CSM",
+   "ORR",
+   "CBLS",
+   "FFLS",
+   "LBAY",
+   "MKTN",
+   "FLSP",
+   "BTAL",
+   "QUS"
+  ],
+  "rows": [
+   [
+    "CLSE",
+    1.0,
+    0.70375948,
+    0.79194092,
+    0.50183884,
+    0.68922648,
+    0.40743754,
+    0.6449677,
+    0.45144729,
+    -0.10240207,
+    0.06973641,
+    0.09482809,
+    -0.51626546,
+    0.60803734
+   ],
+   [
+    "FTLS",
+    0.70375948,
+    1.0,
+    0.61170009,
+    0.34616882,
+    0.81157507,
+    0.48292415,
+    0.54686297,
+    0.52930423,
+    0.11812827,
+    0.1163268,
+    0.03476751,
+    -0.48712033,
+    0.79309024
+   ],
+   [
+    "EHLS",
+    0.79194092,
+    0.61170009,
+    1.0,
+    0.5558614,
+    0.59884888,
+    0.38517566,
+    0.72896932,
+    0.43712837,
+    -0.12069377,
+    -0.06457561,
+    0.08636675,
+    -0.59612243,
+    0.52326137
+   ],
+   [
+    "LSEQ",
+    0.50183884,
+    0.34616882,
+    0.5558614,
+    1.0,
+    0.20627112,
+    0.22953084,
+    0.44957238,
+    0.18490316,
+    0.10332197,
+    -0.05259895,
+    0.14746801,
+    -0.21871112,
+    0.24411701
+   ],
+   [
+    "CSM",
+    0.68922648,
+    0.81157507,
+    0.59884888,
+    0.20627112,
+    1.0,
+    0.56361524,
+    0.56752989,
+    0.62257367,
+    0.1752457,
+    0.04085072,
+    0.00323595,
+    -0.61870272,
+    0.92567088
+   ],
+   [
+    "ORR",
+    0.40743754,
+    0.48292415,
+    0.38517566,
+    0.22953084,
+    0.56361524,
+    1.0,
+    0.37244757,
+    0.4017866,
+    0.19506117,
+    -0.01428113,
+    -0.09658413,
+    -0.37970458,
+    0.53897797
+   ],
+   [
+    "CBLS",
+    0.6449677,
+    0.54686297,
+    0.72896932,
+    0.44957238,
+    0.56752989,
+    0.37244757,
+    1.0,
+    0.50689591,
+    -0.04954447,
+    -0.1898767,
+    0.0055954,
+    -0.59256525,
+    0.47245707
+   ],
+   [
+    "FFLS",
+    0.45144729,
+    0.52930423,
+    0.43712837,
+    0.18490316,
+    0.62257367,
+    0.4017866,
+    0.50689591,
+    1.0,
+    -0.03789194,
+    -0.09831172,
+    -0.00702468,
+    -0.512463,
+    0.54459569
+   ],
+   [
+    "LBAY",
+    -0.10240207,
+    0.11812827,
+    -0.12069377,
+    0.10332197,
+    0.1752457,
+    0.19506117,
+    -0.04954447,
+    -0.03789194,
+    1.0,
+    0.03086412,
+    0.05086468,
+    0.17918545,
+    0.37605915
+   ],
+   [
+    "MKTN",
+    0.06973641,
+    0.1163268,
+    -0.06457561,
+    -0.05259895,
+    0.04085072,
+    -0.01428113,
+    -0.1898767,
+    -0.09831172,
+    0.03086412,
+    1.0,
+    0.06236651,
+    0.15376578,
+    0.08430528
+   ],
+   [
+    "FLSP",
+    0.09482809,
+    0.03476751,
+    0.08636675,
+    0.14746801,
+    0.00323595,
+    -0.09658413,
+    0.0055954,
+    -0.00702468,
+    0.05086468,
+    0.06236651,
+    1.0,
+    0.02972189,
+    0.03708841
+   ],
+   [
+    "BTAL",
+    -0.51626546,
+    -0.48712033,
+    -0.59612243,
+    -0.21871112,
+    -0.61870272,
+    -0.37970458,
+    -0.59256525,
+    -0.512463,
+    0.17918545,
+    0.15376578,
+    0.02972189,
+    1.0,
+    -0.44875268
+   ],
+   [
+    "QUS",
+    0.60803734,
+    0.79309024,
+    0.52326137,
+    0.24411701,
+    0.92567088,
+    0.53897797,
+    0.47245707,
+    0.54459569,
+    0.37605915,
+    0.08430528,
+    0.03708841,
+    -0.44875268,
+    1.0
+   ]
+  ]
+ },
+ "common_observations": {
+  "headers": [
+   "Ticker",
+   "CLSE",
+   "FTLS",
+   "EHLS",
+   "LSEQ",
+   "CSM",
+   "ORR",
+   "CBLS",
+   "FFLS",
+   "LBAY",
+   "MKTN",
+   "FLSP",
+   "BTAL",
+   "QUS"
+  ],
+  "rows": [
+   [
+    "CLSE",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "FTLS",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "EHLS",
+    620,
+    620,
+    620,
+    620,
+    620,
+    422,
+    620,
+    620,
+    620,
+    248,
+    620,
+    620,
+    620
+   ],
+   [
+    "LSEQ",
+    701,
+    701,
+    620,
+    701,
+    701,
+    422,
+    701,
+    701,
+    701,
+    248,
+    701,
+    701,
+    701
+   ],
+   [
+    "CSM",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "ORR",
+    422,
+    422,
+    422,
+    422,
+    422,
+    422,
+    422,
+    422,
+    422,
+    248,
+    422,
+    422,
+    422
+   ],
+   [
+    "CBLS",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "FFLS",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "LBAY",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "MKTN",
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248,
+    248
+   ],
+   [
+    "FLSP",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "BTAL",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ],
+   [
+    "QUS",
+    746,
+    746,
+    620,
+    701,
+    746,
+    422,
+    746,
+    746,
+    746,
+    248,
+    746,
+    746,
+    746
+   ]
+  ]
+ },
+ "holding_overlap": {
+  "headers": [
+   "Ticker",
+   "CLSE",
+   "FTLS",
+   "EHLS",
+   "LSEQ",
+   "CSM",
+   "ORR",
+   "CBLS",
+   "FFLS",
+   "LBAY",
+   "MKTN",
+   "FLSP",
+   "BTAL",
+   "QUS"
+  ],
+  "rows": [
+   [
+    "CLSE",
+    1.0,
+    0.0937,
+    0.02178794,
+    0,
+    0.0576,
+    0,
+    0,
+    0.07466139,
+    0,
+    0,
+    0,
+    0,
+    0.04846265
+   ],
+   [
+    "FTLS",
+    0.0937,
+    1.0,
+    0.01364597,
+    0,
+    0.145,
+    0,
+    0,
+    0.05757625,
+    0,
+    0.0009083,
+    0,
+    0,
+    0.10720991
+   ],
+   [
+    "EHLS",
+    0.02178794,
+    0.01364597,
+    1.0,
+    0.08392381,
+    0,
+    0.02455312,
+    0.00866045,
+    0.04348306,
+    0,
+    0.02269494,
+    0,
+    0,
+    0.052163
+   ],
+   [
+    "LSEQ",
+    0,
+    0,
+    0.08392381,
+    1.0,
+    0,
+    0.00895138,
+    0.00555357,
+    0.28194626,
+    0.01981808,
+    0.07286051,
+    0,
+    0.00416548,
+    0.09350148
+   ],
+   [
+    "CSM",
+    0.0576,
+    0.145,
+    0,
+    0,
+    1.0,
+    0,
+    0,
+    0.02948713,
+    0,
+    0.0009083,
+    0,
+    0,
+    0.09434716
+   ],
+   [
+    "ORR",
+    0,
+    0,
+    0.02455312,
+    0.00895138,
+    0,
+    1.0,
+    0,
+    0.02521031,
+    0,
+    0.00623083,
+    0,
+    0,
+    0.03919507
+   ],
+   [
+    "CBLS",
+    0,
+    0,
+    0.00866045,
+    0.00555357,
+    0,
+    0,
+    1.0,
+    0,
+    0,
+    0.0121136,
+    0,
+    0,
+    0.00113386
+   ],
+   [
+    "FFLS",
+    0.07466139,
+    0.05757625,
+    0.04348306,
+    0.28194626,
+    0.02948713,
+    0.02521031,
+    0,
+    1.0,
+    0,
+    0.01394684,
+    0,
+    0,
+    0.08014892
+   ],
+   [
+    "LBAY",
+    0,
+    0,
+    0,
+    0.01981808,
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "MKTN",
+    0,
+    0.0009083,
+    0.02269494,
+    0.07286051,
+    0.0009083,
+    0.00623083,
+    0.0121136,
+    0.01394684,
+    0,
+    1.0,
+    0,
+    0,
+    0.11850189
+   ],
+   [
+    "FLSP",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    0,
+    0
+   ],
+   [
+    "BTAL",
+    0,
+    0,
+    0,
+    0.00416548,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1.0,
+    0.00337065
+   ],
+   [
+    "QUS",
+    0.04846265,
+    0.10720991,
+    0.052163,
+    0.09350148,
+    0.09434716,
+    0.03919507,
+    0.00113386,
+    0.08014892,
+    0,
+    0.11850189,
+    0,
+    0.00337065,
+    1.0
+   ]
+  ]
+ },
+ "top_holdings": {
+  "CLSE": [
+   {
+    "name": "Other Assets and Liabilities",
+    "ric": "OTHER_ASSETS_LIABILITIES",
+    "weight": 0.4061,
+    "snapshot": "2026-09-03",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "NVIDIA Corp",
+    "ric": "NVDA",
+    "weight": 0.0631,
+    "snapshot": "2026-09-03",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Broadcom Inc",
+    "ric": "AVGO",
+    "weight": 0.0342,
+    "snapshot": "2026-09-03",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Alphabet Inc Class A",
+    "ric": "GOOGL",
+    "weight": 0.0306,
+    "snapshot": "2026-09-03",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Micron Technology Inc",
+    "ric": "MU",
+    "weight": 0.0305,
+    "snapshot": "2026-09-03",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "FTLS": [
+   {
+    "name": "US Dollar",
+    "ric": "USD_CASH",
+    "weight": 0.2914,
+    "snapshot": "2026-09-25",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "NVIDIA Corp",
+    "ric": "NVDA",
+    "weight": 0.0644,
+    "snapshot": "2026-09-25",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Apple Inc",
+    "ric": "AAPL",
+    "weight": 0.0569,
+    "snapshot": "2026-09-25",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Alphabet Inc Class A",
+    "ric": "GOOGL",
+    "weight": 0.0417,
+    "snapshot": "2026-09-25",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Microsoft Corp",
+    "ric": "MSFT",
+    "weight": 0.0413,
+    "snapshot": "2026-09-25",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "EHLS": [
+   {
+    "name": "FIRST AMERICAN GOVERNMENT OBLIGATIONS FD;X",
+    "ric": "LP40215456",
+    "weight": 0.20959,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "OTHER ASSETS LESS LIABILITIES",
+    "ric": "",
+    "weight": 0.026015,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "GUARDANT HEALTH, INC. ORD",
+    "ric": "GH.OQ",
+    "weight": 0.019358,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "UNIVERSAL INSURANCE HOLDINGS INC ORD",
+    "ric": "UVE.N",
+    "weight": 0.019136,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "MILLICOM INTERNATIONAL CELLULAR S.A. ORD",
+    "ric": "TIGO.OQ",
+    "weight": 0.018382,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   }
+  ],
+  "LSEQ": [
+   {
+    "name": "USD CASH",
+    "ric": "",
+    "weight": 0.456729,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "HECLA MINING CO ORD",
+    "ric": "HL.N",
+    "weight": 0.03338,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "CCC INTELLIGENT SOLUTIONS HOLDINGS INC. ORD",
+    "ric": "CCC.OQ",
+    "weight": 0.0277649999999999,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "FREEPORT-MCMORAN INC ORD",
+    "ric": "FCX.N",
+    "weight": 0.0269669999999999,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "FIRST MAJESTIC SILVER CORP. ORD",
+    "ric": "AG.TO",
+    "weight": 0.02628,
+    "snapshot": "2026-09-27",
+    "source_layer": "POSTGRESQL"
+   }
+  ],
+  "CSM": [
+   {
+    "name": "UBS 130/30 Long Basket Swap (UBS AG)",
+    "ric": "\u2014",
+    "weight": 0.2542,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "UBS 130/30 Long Basket Swap (Societe Generale)",
+    "ric": "\u2014",
+    "weight": 0.133,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "NVIDIA Corporation",
+    "ric": "NVDA",
+    "weight": 0.0576,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Apple Inc.",
+    "ric": "AAPL",
+    "weight": 0.0493,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Microsoft Corporation",
+    "ric": "MSFT",
+    "weight": 0.0381,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "ORR": [
+   {
+    "name": "OTHER ASSETS LESS LIABILITIES",
+    "ric": "",
+    "weight": 0.267837,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "HIKARI TSUSHIN INC ORD",
+    "ric": "9435.T",
+    "weight": 0.118171,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "AXOS FINANCIAL, INC. ORD",
+    "ric": "AX.N",
+    "weight": 0.07768,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "AMAZON.COM INC ORD",
+    "ric": "AMZN.OQ",
+    "weight": 0.042434,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "ALPHABET INC CLASS C ORD",
+    "ric": "GOOG.OQ",
+    "weight": 0.040926,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   }
+  ],
+  "CBLS": [
+   {
+    "name": "Cash",
+    "ric": "\u2014",
+    "weight": 0.3918,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "BlackRock Liquidity T-Fund Instl",
+    "ric": "TSTXX",
+    "weight": 0.0639,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "CrowdStrike Holdings, Inc.",
+    "ric": "CRWD",
+    "weight": 0.0339,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Solaris Energy Infrastructure, Inc.",
+    "ric": "SEI",
+    "weight": 0.0311,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Coherent Corp.",
+    "ric": "COHR",
+    "weight": 0.0287,
+    "snapshot": "2026-10-02",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "FFLS": [
+   {
+    "name": "USD CASH",
+    "ric": "",
+    "weight": 0.561532,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "AMAZON.COM INC ORD",
+    "ric": "AMZN.OQ",
+    "weight": 0.049441,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "NVIDIA CORPORATION ORD",
+    "ric": "NVDA.OQ",
+    "weight": 0.039126,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "ALPHABET INC CLASS A ORD",
+    "ric": "GOOGL.OQ",
+    "weight": 0.037271,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "HALOZYME THERAPEUTICS, INC. ORD",
+    "ric": "HALO.OQ",
+    "weight": 0.035316,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   }
+  ],
+  "LBAY": [
+   {
+    "name": "First American Government Obligations Fund",
+    "ric": "FGXXX",
+    "weight": 0.1338,
+    "snapshot": "2026-09-10",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Hecla Mining Co",
+    "ric": "HL",
+    "weight": 0.0603,
+    "snapshot": "2026-09-10",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Barrick Mining Corp",
+    "ric": "ABX",
+    "weight": 0.0539,
+    "snapshot": "2026-09-10",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Alamos Gold Inc",
+    "ric": "AGI",
+    "weight": 0.0507,
+    "snapshot": "2026-09-10",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Essential Utilities Inc",
+    "ric": "WTRG",
+    "weight": 0.0495,
+    "snapshot": "2026-09-10",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "MKTN": [
+   {
+    "name": "FEDERATED GOVT OBLGTN CL PRMR MMF",
+    "ric": "GOFXX.O",
+    "weight": 0.793265,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "VIKING HOLDINGS LTD ORD",
+    "ric": "VIK.N",
+    "weight": 0.02952,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "GE VERNOVA INC. ORD",
+    "ric": "GEV.N",
+    "weight": 0.02887,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "THE TRAVELERS COMPANIES, INC. ORD",
+    "ric": "TRV.N",
+    "weight": 0.028567,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "ABBVIE INC. ORD",
+    "ric": "ABBV.N",
+    "weight": 0.024369000000000002,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   }
+  ],
+  "FLSP": [
+   {
+    "name": "US Dollar",
+    "ric": "USD_CASH",
+    "weight": 1.2346,
+    "snapshot": "2026-08-27",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "99S27rcc3 Receivable",
+    "ric": "99S27RCC3",
+    "weight": 0.6538,
+    "snapshot": "2026-08-27",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "10-Year Government of Canada Bond Future Dec 2026",
+    "ric": "CANADA_10Y_BOND_FUT_DEC26",
+    "weight": 0.4043,
+    "snapshot": "2026-08-27",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Canadian Dollar Exposure",
+    "ric": "CAD_CURRENCY",
+    "weight": 0.2854,
+    "snapshot": "2026-08-27",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Franklin Institutional US Government Money Market Fund",
+    "ric": "INFXX",
+    "weight": 0.2735,
+    "snapshot": "2026-08-27",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "BTAL": [
+   {
+    "name": "Cash",
+    "ric": "\u2014",
+    "weight": 0.9763,
+    "snapshot": "2026-10-01",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Cloudflare, Inc.",
+    "ric": "NET",
+    "weight": 0.0053,
+    "snapshot": "2026-10-01",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "F5, Inc.",
+    "ric": "FFIV",
+    "weight": 0.0052,
+    "snapshot": "2026-10-01",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Dynatrace, Inc.",
+    "ric": "DT",
+    "weight": 0.005,
+    "snapshot": "2026-10-01",
+    "source_layer": "WEB_FALLBACK"
+   },
+   {
+    "name": "Zscaler, Inc.",
+    "ric": "ZS",
+    "weight": 0.0046,
+    "snapshot": "2026-10-01",
+    "source_layer": "WEB_FALLBACK"
+   }
+  ],
+  "QUS": [
+   {
+    "name": "MICROSOFT CORPORATION ORD",
+    "ric": "MSFT.OQ",
+    "weight": 0.037041,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "APPLE INC. ORD",
+    "ric": "AAPL.OQ",
+    "weight": 0.030341999999999997,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "NVIDIA CORPORATION ORD",
+    "ric": "NVDA.OQ",
+    "weight": 0.027142,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "ELI LILLY AND COMPANY ORD",
+    "ric": "LLY.N",
+    "weight": 0.021873999999999998,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   },
+   {
+    "name": "META PLATFORMS, INC. ORD",
+    "ric": "META.OQ",
+    "weight": 0.020853999999999998,
+    "snapshot": "2026-10-04",
+    "source_layer": "POSTGRESQL"
+   }
+  ]
+ },
+ "constituent_meta": {
+  "CLSE": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIONS",
+   "constituent_source_url": "https://stockanalysis.com/etf/clse/holdings/",
+   "constituent_source_note": "Daily top-holdings view; generic other assets are displayed but excluded from overlap.",
+   "holdings_rows": 5
+  },
+  "FTLS": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIONS",
+   "constituent_source_url": "https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Ticker=FTLS",
+   "constituent_source_note": "Issuer daily holdings table; generic cash is displayed but excluded from overlap.",
+   "holdings_rows": 5
+  },
+  "EHLS": {
+   "constituent_status": "DATABASE_COMPLETE",
+   "constituent_source_layer": "POSTGRESQL",
+   "constituent_coverage_scope": "LATEST_DATABASE_SNAPSHOT",
+   "constituent_source_url": "",
+   "constituent_source_note": "Latest available us_etf_constituents snapshot.",
+   "holdings_rows": 228
+  },
+  "LSEQ": {
+   "constituent_status": "DATABASE_COMPLETE",
+   "constituent_source_layer": "POSTGRESQL",
+   "constituent_coverage_scope": "LATEST_DATABASE_SNAPSHOT",
+   "constituent_source_url": "",
+   "constituent_source_note": "Latest available us_etf_constituents snapshot.",
+   "holdings_rows": 158
+  },
+  "CSM": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIONS",
+   "constituent_source_url": "https://stockanalysis.com/etf/csm/holdings/",
+   "constituent_source_note": "Top-holdings view (307 positions in total); no us_etf_constituents rows for CSM.",
+   "holdings_rows": 5
+  },
+  "ORR": {
+   "constituent_status": "DATABASE_COMPLETE",
+   "constituent_source_layer": "POSTGRESQL",
+   "constituent_coverage_scope": "LATEST_DATABASE_SNAPSHOT",
+   "constituent_source_url": "",
+   "constituent_source_note": "Latest available us_etf_constituents snapshot.",
+   "holdings_rows": 203
+  },
+  "CBLS": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIONS",
+   "constituent_source_url": "https://stockanalysis.com/etf/cbls/holdings/",
+   "constituent_source_note": "Top-holdings view (79 positions in total); no us_etf_constituents rows for CBLS.",
+   "holdings_rows": 5
+  },
+  "FFLS": {
+   "constituent_status": "DATABASE_COMPLETE",
+   "constituent_source_layer": "POSTGRESQL",
+   "constituent_coverage_scope": "LATEST_DATABASE_SNAPSHOT",
+   "constituent_source_url": "",
+   "constituent_source_note": "Latest available us_etf_constituents snapshot.",
+   "holdings_rows": 55
+  },
+  "LBAY": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIONS",
+   "constituent_source_url": "https://leatherbackam.com/etfs/lbay/",
+   "constituent_source_note": "Issuer top-holdings table.",
+   "holdings_rows": 5
+  },
+  "MKTN": {
+   "constituent_status": "DATABASE_COMPLETE",
+   "constituent_source_layer": "POSTGRESQL",
+   "constituent_coverage_scope": "LATEST_DATABASE_SNAPSHOT",
+   "constituent_source_url": "",
+   "constituent_source_note": "Latest available us_etf_constituents snapshot.",
+   "holdings_rows": 396
+  },
+  "FLSP": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIVE_EXPOSURES",
+   "constituent_source_url": "https://stockanalysis.com/etf/flsp/holdings/",
+   "constituent_source_note": "Derivative-heavy top-holdings view; generic cash is displayed but excluded from overlap.",
+   "holdings_rows": 5
+  },
+  "BTAL": {
+   "constituent_status": "WEB_TOP_HOLDINGS_PARTIAL",
+   "constituent_source_layer": "WEB_FALLBACK",
+   "constituent_coverage_scope": "TOP_5_POSITIONS",
+   "constituent_source_url": "https://stockanalysis.com/etf/btal/holdings/",
+   "constituent_source_note": "Top-holdings view (408 positions in total); no us_etf_constituents rows for BTAL.",
+   "holdings_rows": 5
+  },
+  "QUS": {
+   "constituent_status": "DATABASE_COMPLETE",
+   "constituent_source_layer": "POSTGRESQL",
+   "constituent_coverage_scope": "LATEST_DATABASE_SNAPSHOT",
+   "constituent_source_url": "",
+   "constituent_source_note": "Latest available us_etf_constituents snapshot.",
+   "holdings_rows": 529
+  }
+ },
+ "ric": {
+  "CLSE": "CLSE.Z",
+  "FTLS": "FTLS.P",
+  "EHLS": "EHLS.OQ",
+  "LSEQ": "LSEQ.P",
+  "CSM": "CSM.Z",
+  "ORR": "ORR.OQ",
+  "CBLS": "CBLS.P",
+  "FFLS": "FFLS.P",
+  "LBAY": "LBAY.P",
+  "MKTN": "MKTN.P",
+  "FLSP": "FLSP.P",
+  "BTAL": "BTAL.P",
+  "QUS": "QUS.P"
+ },
+ "metal_matching": true
+}

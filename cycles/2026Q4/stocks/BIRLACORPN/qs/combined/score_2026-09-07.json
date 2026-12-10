@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "BIRLACORPN",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement (building materials)",
+  "mgs": 6,
+  "rss": 5,
+  "bos": 7,
+  "brs": 8,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 7.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Capacity expansion on track: management reiterated the ~25 MT capacity target (FY29 target of 27.6 MT cited) with environmental clearance and pre-project work progressing as planned",
+      "Annual capex guidance maintained at about INR 900 crore; exit net debt target reiterated at ~INR 2,000-odd crore vs reported net debt of INR 2,300 crore",
+      "Mukutban volumes of 7.5 lakh tons maintained despite logistics disruptions; sales strategy shifted to nearer markets with OPC 53 selectively sold into Bombay",
+      "Sequential normalized realization improvement of ~INR 80/ton after adjusting for lower incentives and year-end discount normalization",
+      "Earnings visibility support from incentives: company targets INR 130–135 crore from Mukutban and Kundanganj",
+      "WHRS pathway: current ~43–44 MW to ~50 MW in pipeline, with an additional 17–18 MW possible from Maihar Line 2, improving power-cost efficiency",
+      "Captive fuel security lever: Bikram coal output expected to rise from ~1.2 lakh tons this year to ~3.5 lakh tons next year, potentially covering ~one-third of CPP coal needs"
+    ],
+    "rss": [
+      "Trade and blended cement pricing remained weak with a late-quarter rollback; competitors reluctant to raise trade prices, keeping realizations under pressure",
+      "Overexposure to structurally weak Central India constrained benefit from stronger regions; Kundanganj Line 3 increased Central dominance",
+      "Input cost inflation: combined bag and fuel cost headwind of ~INR 150/ton in Q1; packaging cost rose to INR 269/ton vs INR 191/ton YoY",
+      "Further cost pressure expected: management guided to an additional INR 70–80/ton sequential increase in Q2 from fuel/diesel",
+      "Profitability uncertainty acknowledged: full impact on EBITDA/ton unclear until pricing recovers; management cautious on near-term margin recovery",
+      "Operational disruptions: diesel/truck availability issues caused some lost volumes at Mukutban",
+      "External/seasonal risks flagged: delayed monsoons and potential weak harvest could hurt Q3 volumes; competition in Central market expected to intensify as JP assets ramp under Dalmia"
+    ],
+    "bos": [
+      "Broker maintains BUY with TP INR 1,345 vs CMP INR 956 implying +40.7% upside, signaling clear upside conviction",
+      "Differentiated thesis centered on high blended-cement exposure (~85% of volumes) and trade mix (~80% of sales) plus premiumisation (premium mix 62%) to lift realisations",
+      "Named catalysts with timelines: capacity expansion of 6.2 Mnt to 27.5 Mnt by FY29E; ramp-up of Kundanganj and Mukutban plants to improve utilisation and regional presence",
+      "Operational levers identified: commissioning of 5‑MW solar plant at Mukutban to reduce energy cost pressure; model embeds EBITDA/t improvement (to INR 831 by FY29E) as the earnings driver",
+      "Conviction moderated by near-term headwinds (input/energy cost inflation and Central India pricing weakness) reflected in TP cut from INR 1,490 to INR 1,345"
+    ],
+    "brs": [
+      "Most material risk: persistent pricing weakness in Central India and heightened competitive intensity limiting cost pass-through (recent price hike rolled back), directly pressuring margins",
+      "Elevated petcoke/fuel and freight costs flagged; Q1 EBITDA/t at INR 678 with 120 bps YoY margin reduction illustrates squeeze if costs stay high",
+      "Execution risk on capacity expansion and premiumisation — delays or under-delivery would impair the earnings and margin expansion path",
+      "Valuation sensitivity acknowledged: EV/CE-based TP depends on per‑tonne cost takeouts and realisation; broker cut TP to INR 1,345 from INR 1,490 citing cost/pricing pressures and warns of further cuts if trends don’t normalise",
+      "No governance/regulatory/enforcement issues cited; risks are operational/industry in nature, supporting an upper‑mid BRS"
+    ],
+    "nps": [
+      "Bikram Coal Mine (Madhya Pradesh) commenced commercial production on 2026-06-22; the item clears the +0.2 margin filter (positive 0.8, negative 0.0)",
+      "Company-specific operational milestone likely to improve fuel/raw material security and lower energy/input costs for its cement operations",
+      "Articles about the coal mine are duplicates of the same underlying event and were deduplicated for assessment",
+      "CSR publication items dated 2026-08-18 are administrative, low-substance (margin +0.1) and not counted as a positive catalyst"
+    ],
+    "nns": [
+      "Tax authorities issued a demand-cum-show cause notice alleging excess input tax credit for FY2020-21 and FY2022-23 totaling INR 103 million, with potential penalties and interest (2026-08-12; margin −0.95)",
+      "This is a notice, not a concluded penalty or enforcement raid; no ED/SEBI/CBI/IT action or fraud allegation is reported, so no auto-cap applies and severity is moderate",
+      "The amount (INR 103 million) appears modest relative to a large cement business and is bounded to a tax matter, supporting a 7–8 band",
+      "Duplicate coverage of the same tax notice was identified and treated as a single situation; no other company-specific negatives surfaced in the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 41,
+      "broker": 43,
+      "news": 0
+    },
+    "max_age_days": 43,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BIRLACORPN/concall/Q1FY27/score_6a69761301da9335ffc5a4b5.json",
+      "anchor_date": "2026-07-28T18:12:46.000Z",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a69761301da9335ffc5a4b5",
+        "run_name": "BIRLACORPN_Q1FY27_6a69761301da9335ffc5a4b5"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BIRLACORPN/broker/Q1FY27/score_ea1d593116e3d47e186692c8_n1.json",
+      "anchor_date": "2026-07-26",
+      "age_days": 43,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "ea1d593116e3d47e186692c8"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BIRLACORPN/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+ticker: JSL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/JSL/ppt/Q2FY27/PPT_JSL_Q2FY27_0101457d323172d6671a2eb8.json", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated)", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Pos_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/JSL/concall/Q2FY27/Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json", kind: concall_summary, period: "Q2 FY27 (guidance labelled FY26, see flags)", doc_date: 2026-10-28}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Stainless melting, hot and cold rolling and long products are a metal spread on nickel and ferrochrome inputs (commodity_converter). The Indonesia nickel business named in the concall is a mining and smelting asset that the pack does not quantify."
+template_fit_source: "deck p.14-16; concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Margin and Cost Volatility)"
+segments:
+  - {name: "Stainless flat products, Jindal United Steel (JUSL), Jajpur, Odisha", what_it_does: "hot rolling 3.2 MTPA and cold rolling 0.2 MTPA; to merge into JSL", share: "not_in_this_document", base: "n/a", source: "deck p.14"}
+  - {name: "Chromeni Steels (CSL), Mundra, Gujarat", what_it_does: "0.6 MTPA cold rolling mill; held 46% by JSL and 54% by Evergreat Singapore", share: "not_in_this_document", base: "n/a", source: "deck p.14, p.15"}
+  - {name: "JSL Super Steel (JSL-SSL), Ghaziabad, UP", what_it_does: "stainless long products (wire rods, rebars), 0.18 MTPA; 100% JSL", share: "not_in_this_document", base: "n/a", source: "deck p.14, p.15"}
+  - {name: "Rabirun Vinimay (RVPL), Kharagpur, West Bengal", what_it_does: "polishing lines and cold rolling mill; 100% JSL; cold-rolling equipment expected to run next year per management", share: "not_in_this_document", base: "n/a", source: "deck p.14, p.15; concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (RVPL bullet)"}
+  - {name: "Evergreat Singapore", what_it_does: "overseas holding company, 100% JSL; holds 54% of CSL; to remain after the amalgamation", share: "not_in_this_document", base: "n/a", source: "deck p.15"}
+  - {name: "Indonesia nickel business", what_it_does: "nickel operations; profit sensitive to nickel price (management)", share: "not_in_this_document", base: "n/a", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Margin and Cost Volatility)"}
+  - {name: "Maharashtra downstream project", what_it_does: "expansion site; land acquisition behind schedule; no capex amount in pack", share: "not_in_this_document", base: "n/a", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Project Execution Delays); Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {name: "IMIP steel melt shop", what_it_does: "investment set to start commercial operations; to appear in reporting", share: "not_in_this_document", base: "n/a", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (IMIP bullet)"}
+  - {name: "HAPL line and cold rolling mills under commissioning", what_it_does: "downstream capacity; HAPL commissioning targeted end-2026 or early 2027", share: "not_in_this_document", base: "n/a", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (downstream bullet); Pos_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {name: "Spain operations", what_it_does: "international facility named; no detail in the pack", share: "not_in_this_document", base: "n/a", source: "deck p.18"}
+  - {name: "JFE Steel technical assistance agreement", what_it_does: "paid services partnership, fee not disclosed; focus on 400-series grades and efficiency", share: "not_in_this_document", base: "n/a", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (JFE bullets); deck p.5"}
+company_leads_with:
+  - {fact: "Q2 FY27 revenue Rs 12,874 cr, +18% YoY and +14% QoQ; EBITDA Rs 1,433 cr, +3% YoY; PAT Rs 898 cr, +11% YoY", period: "Q2 FY27", base: consolidated, source: "deck p.4, p.12"}
+  - {fact: "Full-year volume growth guidance cut to 4% to 6% from 7% to 9%; EBITDA/t guidance raised to Rs 20,000-22,000 from Rs 18,000-20,000", period: "FY27 (see flags on label)", base: consolidated, source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
+  - {fact: "Imports after the suspension of the QCO; anti-dumping decision delayed. Management expects a decision by 31 Dec 2026, with the DGTR review extended to 28 Mar 2027", period: "Q2 FY27 call", base: "n/a", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Import Dumping); Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (anti-dumping bullet)"}
+  - {fact: "Scheme of amalgamation merges JUSL, CSL, JSL-SSL and RVPL into JSL; tax benefit Rs 100-125 cr after NCLT approval, approval expected in about 12 months", period: "Q2 FY27 call", base: "n/a", source: "deck p.14, p.15; concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (merger bullet)"}
+  - {fact: "European duty-free quota cut: sellable volume to Europe from about 12,000 t to 5,500-6,000 t; exports 11% of Q2 FY27 volume", period: "Q2 FY27", base: "volume", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Export Contraction); deck p.6"}
+  - {fact: "Long-term debt rating upgraded to AA+ (Stable) from AA; short-term A1+ reaffirmed", period: "Q2 FY27", base: "n/a", source: "deck p.5, p.13"}
+  - {fact: "Net debt Rs 3,121 cr at Sep'26 vs Rs 3,040 cr at Mar'26; net debt/EBITDA 0.55x, net debt/equity 0.15x", period: "30-Sep-26 vs 31-Mar-26", base: consolidated, source: "deck p.8, p.13"}
+  - {fact: "Maharashtra project delayed: land acquisition slower than planned; clearer plans in another one to two quarters", period: "Q2 FY27 call", base: "n/a", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Project Execution Delays); Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+kpis:
+  - {id: sales_volume, name_in_document: "Sales volume (KT)", unit: "KT", disclosed: yes, where: "deck p.4, p.6", kind: own, latest: {value: 664, period: "Q2 FY27", base: consolidated, source: "deck p.4, p.6"}}
+  - {id: revenue, name_in_document: "Revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.4, p.7, p.12", kind: own, latest: {value: 12874, period: "Q2 FY27", base: consolidated, source: "deck p.12"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.4, p.7, p.12", kind: own, latest: {value: 1433, period: "Q2 FY27", base: consolidated, source: "deck p.12"}}
+  - {id: ebitda_per_t, name_in_document: "EBITDA/t", unit: "Rs k/t", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 21.6, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: realization_per_t, name_in_document: "Avg. Realizations/t", unit: "Rs k/t", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 193.8, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: pat, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.12", kind: own, latest: {value: 898, period: "Q2 FY27", base: consolidated, source: "deck p.12"}}
+  - {id: export_share, name_in_document: "Geography mix: Export", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 11, period: "Q2 FY27", base: "chart basis not stated", source: "deck p.6"}}
+  - {id: grade_400_share, name_in_document: "Series mix: 400 Series", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 17, period: "Q2 FY27", base: "chart basis not stated", source: "deck p.6"}}
+  - {id: net_debt, name_in_document: "Net Debt (bank and FI loans only)", unit: "Rs cr", disclosed: yes, where: "deck p.8, p.13", kind: own, latest: {value: 3121, period: "30-Sep-26", base: consolidated, source: "deck p.13"}}
+  - {id: net_debt_ebitda, name_in_document: "Net Debt/EBITDA", unit: "x", disclosed: yes, where: "deck p.8, p.13", kind: own, latest: {value: 0.55, period: "30-Sep-26", base: consolidated, source: "deck p.8"}}
+  - {id: net_debt_equity, name_in_document: "Net Debt/Equity", unit: "x", disclosed: yes, where: "deck p.8, p.13", kind: own, latest: {value: 0.15, period: "30-Sep-26", base: consolidated, source: "deck p.8"}}
+  - {id: roe, name_in_document: "ROE", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 17, period: "30-Sep-26", base: consolidated, source: "deck p.8"}}
+  - {id: ghg_intensity, name_in_document: "GHG emission intensity (Scope 1+2)", unit: "tCO2/tcs", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 1.55, period: "Q2 FY27", base: "n/a", source: "deck p.5"}}
+  - {id: nickel_price, name_in_document: "Nickel (USD/t), average quarterly, LME", unit: "USD/t", disclosed: yes, where: "deck p.16", kind: market, latest: {value: 16573, period: "Q2 FY27", base: "n/a", source: "deck p.16"}}
+  - {id: ferrochrome_price, name_in_document: "Ferrochrome (INR/t), average quarterly, Big Mint", unit: "INR/t", disclosed: yes, where: "deck p.16", kind: market, latest: {value: 120215, period: "Q2 FY27", base: "n/a", source: "deck p.16"}}
+  - {id: promoter_holding, name_in_document: "Promoter shareholding", unit: "%", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 62.6, period: "30-Sep-26", base: "n/a", source: "deck p.17"}}
+guidance:
+  - {item: "FY27 volume growth", status: given, value: "4% to 6% (cut from 7% to 9%)", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
+  - {item: "EBITDA per tonne", status: given, value: "Rs 20,000-22,000 (raised from Rs 18,000-20,000)", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Capex", status: given, value: "Rs 2,400-2,600 cr, unchanged", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Net debt", status: given, value: "Rs 2,500-2,800 cr, unchanged", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Leverage", status: given, value: "below 1x", source: "concall: OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
+  - {item: "Capacity target", status: given, value: "3.5 MTPA by FY29, reiterated", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Exports", status: given, value: "to be sustained at roughly current levels", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Merger tax benefit", status: given, value: "Rs 100-125 cr, after NCLT approval (about 12 months), from next or the year after", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Maharashtra project timing", status: given, value: "clearer plans in another one to two quarters", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {item: "Quarterly EBITDA or margin", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+  - {item: "Indonesia nickel volumes or profit", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net debt Rs 3,121 cr at 30-Sep-26 (bank and FI loans only); total debt Rs 6,975 cr, cash and bank Rs 3,854 cr", base: consolidated, balance_sheet_date: "30-Sep-26", source: "deck p.8, p.13"}
+  - {fact: "Net worth Rs 21,281 cr at Sep'26, including non-controlling interest", base: consolidated, balance_sheet_date: "30-Sep-26", source: "deck p.8"}
+  - {fact: "Share count and market cap: not in the documents read", source: "deck (whole); concall files (whole)"}
+  - {fact: "Brought-forward losses of about Rs 400-500 cr; tax benefit Rs 100-125 cr after NCLT approval", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (merger bullet)"}
+  - {fact: "JSL holds CSL 46% directly; Evergreat Singapore (100% JSL) holds 54%; all other amalgamating entities 100% JSL", source: "deck p.15"}
+  - {fact: "Capex guidance Rs 2,400-2,600 cr (FY27 per concall, see flags); the split by project is not in the pack", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {fact: "Maharashtra project: no capex or revenue figure in the pack", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {fact: "FY26 annual turnover Rs 42,955 cr (USD 4.86 bn); melt capacity 4.2 million tonnes", source: "deck p.18"}
+  - {fact: "Credit ratings: long-term AA+ (Stable), short-term A1+ (CARE)", source: "deck p.5, p.13"}
+  - {fact: "No broker target price or pledge data in the pack", source: "not in documents read"}
+break_signals:
+  - {signal: "Full-year volume growth guidance cut to 4-6% from 7-9%", source: "concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json"}
+  - {signal: "Q2 FY27 revenue +18% YoY but EBITDA +3% YoY; EBITDA/t 21.6k vs 22.9k in Q1 FY27", source: "deck p.4, p.7"}
+  - {signal: "Gross debt up: short-term debt Rs 2,135 cr vs Rs 1,466 cr at Mar'26; net debt Rs 3,121 cr vs Rs 3,040 cr", source: "deck p.13"}
+  - {signal: "Domestic imports after QCO suspension; anti-dumping process delayed; ministry import data lagged", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Import Dumping)"}
+  - {signal: "European sellable volume cut from about 12,000 t to 5,500-6,000 t", source: "concall: Neg_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json (Export Contraction)"}
+  - {signal: "Nickel average USD 16,573/t in Q2 FY27 vs USD 15,015 in Q2 FY26 (+10.4%) (d) 16,573 / 15,015 = 1.104", source: "deck p.16"}
+  - {signal: "Export share 11% of Q2 FY27 volume vs 9% in Q2 FY26; domestic 89%", source: "deck p.6"}
+web_facts: []
+flags:
+  - {type: period_label, detail: "Plan file says 'For FY26' for the volume, EBITDA/t, capex and net debt guidance. The results quarter is Q2 FY27 and OverallSummary says 'full-year'. Read as FY27; not confirmed in the pack. concall: Plan_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.json; OverallSummary_JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282.txt"}
+  - {type: guidance_vs_actual, detail: "Net debt guidance Rs 2,500-2,800 cr (concall Plan) vs net debt Rs 3,121 cr at 30-Sep-26 (deck p.13). The pack does not say whether the range is a year-end figure."}
+  - {type: date_conflict, detail: "Concall doc date 2026-10-28 (pack header) vs deck p.10 concall invite for Friday 23 Oct 2026, 15:00 IST. Period is the same; the date needs checking."}
+  - {type: rounding, detail: "Deck p.13 Sep'26 total debt 4,839 + 2,135 = 6,974 (d) vs 6,975 stated; Mar'26 net debt 6,242 - 3,203 = 3,039 (d) vs 3,040 stated."}
+  - {type: rounding, detail: "Deck p.12 H1 FY27 revenue 24,152 vs Q2 12,874 + Q1 11,279 = 24,153 (d); H1 PAT 1,666 vs 898 + 769 = 1,667 (d)."}

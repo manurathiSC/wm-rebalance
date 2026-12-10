@@ -1,0 +1,16 @@
+{
+  "ticker": "PRESTIGE",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/PRESTIGE/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://d1t2fddy6amcvs.cloudfront.net/investors/transcript-of-investor-calls/AxisCap-PrestigeEstates-Nov06-2026.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23411561/",
+    "ppt": "https://d1t2fddy6amcvs.cloudfront.net/investors/financial-performance/fy-2026-2027/Investor_presentation_-_Q2_FY27.pdf",
+    "rec": "https://d1t2fddy6amcvs.cloudfront.net/investors/transcript-of-investor-calls/audio-recordings/10048898.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall MISSING, S3 ppt ok",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

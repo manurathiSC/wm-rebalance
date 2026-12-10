@@ -1,0 +1,106 @@
+{
+  "part": "combined",
+  "ticker": "PTCIL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for PTCIL"
+    ],
+    "rss": [
+      "no concall score found for PTCIL"
+    ],
+    "bos": [
+      "ICICI Securities maintains Buy with TP INR 29,000 vs CMP INR 24,365 (+19%), anchored on FY29E earnings re-rating (65x FY29E EPS)",
+      "Named, dated catalyst: commissioning of the 5,000 tpa EBCHR facility and rolling mill targeted by Q4FY27, transitioning from approval to execution",
+      "Operational catalysts in place: Open Die Forging System commissioned with approved hot/cold trials completed, enabling an integrated melting–casting–forging supply chain",
+      "Early commercial validation via OEM order wins from Safran and Airbus, supporting order conversion and margin resilience",
+      "Backward integration MoU for titanium sponge with Odisha government strengthens materials-to-components positioning and reduces supply risk",
+      "Q2FY27 delivery supports thesis: EBITDA INR 563mn with ATL contributing INR 428mn, evidencing margin expansion and profitability drivers"
+    ],
+    "brs": [
+      "Primary risk flagged: delay in commissioning/ramp-up of EBCHR and related facilities; slippage would push out the revenue/valuation inflection tied to FY29E",
+      "Execution/approval risk: lengthy and expensive product development, qualifications, and converting trials/approvals into a sustainable order book",
+      "Profit concentration risk: near-term margins/EBITDA heavily reliant on ATL, increasing vulnerability if ATL underperforms",
+      "Financial strain risk: negative near-term FCF due to capex and working-capital swings; leverage metrics could deteriorate if ramp-up lags, prompting estimate/valuation revisions",
+      "No governance or regulatory enforcement actions flagged; broker stance remains Buy, indicating risks are seen as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "2026-10-07: Landmark agreement with Airbus to develop and supply titanium castings for A320neo, A330neo, and A350 programs — a named, company-specific tie-up with a top-tier OEM that is plausibly thesis-changing (clears +0.2 margin filter).",
+      "2026-10-14: Aerolloy Technologies (PTC unit) signed an MoU with Safran and received a development order for the LEAP engine programme, indicating credible entry into a major global aero-engine supply chain.",
+      "2026-11-23: Secured a quantified Indian Defence order for ~400 tonnes of titanium ingots/bars/rods to be executed over 12 months, reinforcing domestic strategic supplier status (stock rebounded, closing higher).",
+      "2026-11-23: Strong Q2 FY27 print — revenue ₹224.32 crore (+80% YoY), net profit ₹33.28 crore (+83.5% YoY), EPS ~₹22.20 — evidencing operational momentum.",
+      "2026-10-07 to 2026-10-13: Completed a ₹18 billion QIP (5.7% of pre-issue capital) managed by ICICI Securities and Goldman Sachs; shares rose ~5–5.8% post-announcement; proceeds earmarked for debt repayment and strategic investments.",
+      "2026-12-01: GE Aerospace to double India sourcing to $400m by 2030; PTC named as a key beneficiary — immediate market recognition with ~1.5% stock rise."
+    ],
+    "nns": [
+      "Across the window, no articles met the negative margin filter (margin ≤ -0.2); coverage skewed strongly positive with margins typically ≥ +0.6.",
+      "No company-specific enforcement actions (CBI/SEBI/ED/IT), fraud/accounting allegations, or default/bankruptcy reported in any theme_details — no auto-cap triggers.",
+      "Capital raise via QIP noted an 8.9% discount but was framed for deleveraging and growth; shares rallied ~5–5.8% post-event, not a negative development.",
+      "Duplicate positive items aside, there is no discrete negative incident (customer dispute, guidance miss, executive exit) reported within the period — indicating clean news flow."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 15,
+      "news": 0
+    },
+    "max_age_days": 15,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for PTCIL"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PTCIL/broker/Q2FY27/score_32906cd2ba9869f860e1c43e_n1.json",
+      "anchor_date": "2026-11-16",
+      "age_days": 15,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "32906cd2ba9869f860e1c43e"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PTCIL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "part": "combined",
+  "ticker": "NTPC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for NTPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for NTPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Cross-broker Buy conviction with meaningful upside: Geojit TP Rs 419 (+24%), Axis TP Rs 420 (+20%), PL Capital TP Rs 450; all reiterate Buy",
+      "Specific, near-term catalyst: commissioning from ~35.7–36 GW under construction with PL guiding for ~10 GW commissioning in FY27E",
+      "Long-duration, quantified growth roadmap: 10-year capex plan of Rs 16.8–17.0 Lc Cr through FY37 with phased allocations (Axis: FY27–32 Rs 6 Lc Cr; FY33–37 Rs 9.8 Lc Cr)",
+      "Renewables/NGEL ramp corroborated with metrics: RE operational ~12 GW; 16.4 GW under construction; NGEL generation 5,753 MUs in Q1FY27 and Operating EBITDA Rs 989 Cr (Axis)",
+      "Operational levers support earnings: coal PLF 76.71% and strong PAF; improved fuel security via captive coal and mine transfers to NTPC Mining Ltd (Axis/Geojit)",
+      "Storage-enabled execution theme: planned co-located BESS (initial 5 GWh) to address duck-curve/technical minimums—explicitly cited as an execution catalyst (Axis/PL)",
+      "Multi-year capacity targets provide structural upside: 150 GW by FY32 and 250 GW by FY37 with nuclear additions (e.g., Mahi Banswara 2.8 GW) reinforcing differentiated scale (PL)",
+      "Q1FY27 operating beat underpins near-term momentum: EBITDA Rs 16,231–16,631 Cr; margin ~32.8% with higher utilisation (Axis/Geojit)"
+    ],
+    "brs": [
+      "Most material risk flagged: execution risk on a very large capex program (Rs 16.9 Lc Cr through FY37) — Axis calls capex cadence the single point of failure; Geojit ties valuation to commissioning success",
+      "Funding/leverage pressure quantified: Axis projects total debt rising to Rs 3,05,483 Cr by FY28E with negative FCF FY27E (-Rs 12,803 Cr) and FY28E (-Rs 12,500 Cr), increasing sensitivity to timing/slippage",
+      "Grid/transmission constraints could delay RE monetisation: Axis highlights transmission bottlenecks; PL states NTPC Green targets hinge on timely transmission; curtailment risk unless storage scales",
+      "Receivables/collections dependency: Axis cites dependence on timely state Discom payments; PL stresses improved collections are needed to sustain the thesis",
+      "Thermal utilisation risk as RE penetration rises: Geojit notes rising renewables could pressure PLF/PAF and margins",
+      "Regulatory/tax sensitivity: Geojit flags higher tax and adverse movement in regulatory deferral accounts affecting reported profits and valuation multiples",
+      "Broker sentiment remains aligned on Buy with no governance/legal flags, indicating risks are real but seen as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "Anchor positive: NTPC’s nuclear JV (Anushakti Vidhyut Nigam Ltd with NPCIL) floated ~Rs 28,000 crore tender for the Mahi Banswara 4x700 MW nuclear island (date: 2026-07-16) — a concrete, company-specific milestone toward entering nuclear generation at scale",
+      "Commissioning milestone: Commercial operation of Patratu STPP Phase‑1 Unit 2 (800 MW) announced (date: 2026-06-23), adding immediate revenue-generating capacity",
+      "Large offtake secured: 750‑MW hybrid (solar/wind/storage) PPA signed with Brookfield‑backed Evren, ~2.5 billion kWh/yr with 1.8 Mt CO2e offset (date: 2026-08-04)",
+      "Execution pace: Record FY26 capacity addition of 9.6 GW (≈60% non‑fossil), installed capacity ≈89 GW and 35.7 GW under construction (date: 2026-08-28), reinforcing growth trajectory",
+      "Strong operating/financial print: Q1 FY27 standalone net profit +11.9% YoY to Rs 5,342.4 cr; EBITDA +22.8% YoY; margin up to 28.8% (date: 2026-09-01), validating momentum"
+    ],
+    "nns": [
+      "Anchor negative: Coal supply stress — NTPC experiencing inventory drawdowns and receiving only ~50% of required coal rakes at some plants amid monsoon/El Niño disruptions (date: 2026-08-27); a company‑specific operational headwind despite the sector‑wide backdrop",
+      "Safety incident: Accidental explosion at NTPC Kaniha (Odisha) with five injuries, one serious but stable; investigation underway (date: 2026-08-22) — a bounded but material operational event",
+      "Project delays: NTPC JV with UPRVUNL (Obra‑D and Anpara‑E, 2x1,600 MW) facing significant delays due to coal linkage viability and funding limits, prompting request for higher investment cap (date: 2026-06-18) — execution risk tied to specific projects",
+      "Sectoral negatives (not anchor): DISCOM financial strain under two‑part tariffs flagged as systemic risk (date: 2026-08-31), which could indirectly affect NTPC over time but is not a resolved, company‑specific event in this window",
+      "No enforcement/fraud/default reported in the window — hence no automatic NNS cap applied"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 26,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for NTPC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NTPC/broker/Q1FY27/score_6c89e7a45a03b1146aaf451e_n3.json",
+      "anchor_date": "2026-08-12",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "6c89e7a45a03b1146aaf451e",
+          "67fd3eab83140d59ee8b9c54",
+          "90cd2de5f12a40072989c464"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NTPC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

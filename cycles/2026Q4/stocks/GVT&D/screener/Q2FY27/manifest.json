@@ -1,0 +1,16 @@
+{
+  "ticker": "GVT&D",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/GVT%26D/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=170d7102-71dd-4371-b34e-bddf860f22e2.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23365077/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e51b1eaf-dca9-4855-ae16-f9c881d72723.pdf",
+    "rec": "https://www.gevernova.com/gev/sites/default/files/2026-10/recording.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

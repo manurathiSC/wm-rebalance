@@ -1,0 +1,45 @@
+# Portfolio registry for the India quarterly rebalance system. DRAFT 2026-12-08 (see REBALANCE_SYSTEM.md).
+# Holdings and weights always come from Redash 1235 at run time; they are not stored here.
+# Rules for all portfolios (decided 2026-12-08): max 15 stocks; universe cap = mcap_rank_trading_universe <= 1000
+# from the mf_2_5_non_model workbook; benchmark prices from DB index_price_data, cross-checked with niftyindices.com.
+portfolios:
+  metal:
+    scid: SCTR_0008
+    name: Metal Tracker
+    folder: metal_tracker
+    sector_config: config/sectors/metal.yaml        # to port from metal_tracker/CLAUDE.md
+    benchmark: {name: Nifty Metal, db_ticker: "NIFTY METAL"}
+    rank_cap: 1000
+    max_stocks: 15
+    status: running                                 # rules DRAFT
+  realty:
+    scid: SCTR_0010
+    name: Realty Tracker
+    folder: realty_tracker
+    sector_config: config/sectors/realty.yaml       # to port from realty_tracker/CLAUDE.md
+    benchmark: {name: Nifty Realty, db_ticker: "NIFTY REALTY"}
+    rank_cap: 1000
+    max_stocks: 15                                  # realty CLAUDE.md says "fewer than 15"; manager said 15 max always (2026-12-08); update realty CLAUDE.md/AGENTS.md when porting
+    trusts: [EMBASSY, MINDSPACE, BIRET, NXST, KRT, BAGMANE]   # REITs: numbers from IR / data bank, not the model workbook
+    status: running
+  infra:
+    scid: SCTR_0005
+    name: Infra Tracker
+    folder: infra_tracker
+    sector_config: config/sectors/infra.yaml
+    benchmark: {name: Nifty 500, db_ticker: "NIFTY 500", reference: "NIFTY INFRA"}   # decided 2026-12-08; reference shown, not the benchmark
+    rank_cap: 1000
+    max_stocks: 15
+    trusts: [INDIGRID]                              # InvITs: numbers from IR / data bank, not the model workbook
+    status: draft
+  ai_dc:
+    scid: SCNM_0027
+    name: AI & Data Center Value Chain Theme
+    folder: ai_dc_theme
+    sector_config: config/sectors/ai_dc.yaml
+    benchmark: {name: Nifty 500, db_ticker: "NIFTY 500"}   # decided 2026-12-08
+    rank_cap: 1000
+    max_stocks: 15
+    status: draft
+# Stocks held in more than one portfolio (16/17-Sep-26): evidence is built once per cycle and shared.
+overlap_note: "KEI, TECHNOE, CGPOWER, SIEMENS: infra + ai_dc. ANANTRAJ: realty + ai_dc."

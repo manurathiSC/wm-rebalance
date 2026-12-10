@@ -1,0 +1,292 @@
+﻿# SCTR_0005 Infra Tracker: sub-sectors, membership, KPIs, prompts, macro indicators.
+# Sub-sector list SIGNED OFF by the manager 2026-12-08 (power_markets removed). Seed members still pass gate G1 when universe.csv is built.
+# Built from: Redash 1235 holdings at 16-Sep-26; model workbook summary_data_2026-12-03_mf_2_5_non_model.xlsx (Prop Indicator, GICS, rank).
+# Membership (decided 2026-12-08): sector tags are NOT a filter. `include` = seed members proposed for your sign-off.
+# `prop_indicator` is only a discovery hint for the wide-net pass (REBALANCE_SYSTEM.md 5.1). After sign-off, each sub-sector
+# also gets a `definition`, an `inclusion_test` (questions the agent answers per lead) and `keywords`.
+# Example names are rank <= 1000 in the Dec-26 workbook. Not an approved universe yet (gate G1).
+
+portfolio: SCTR_0005
+status: subsectors_approved_2026-12-08
+theme: "Companies that build, own, operate or supply critical equipment for India's physical infrastructure: power, transport, construction and cement."
+rings:
+  core: "eligible for holdings"
+  adjacent: "in the universe and screened; a holding only with an explicit reason (majority of revenue from infra/power/construction end-markets)"
+  excluded: "never in the universe"
+
+mark_rule_default: &mark
+  G: "met or beat the company's own guidance, or improving YoY and QoQ"
+  A: "in line or mixed; helped by one-offs; guidance kept but back-ended into H2"
+  R: "missed or cut guidance, or worse YoY two quarters running"
+  note: "Marks are against the company's own guidance and trend, not peers. Profit is a low-weight mark. Valuation is context, never a mark."
+
+# One sub-sector agent per review group (REBALANCE_SYSTEM.md 6). APPROVED by the manager 2026-12-08.
+# Small sub-sectors are merged so each agent covers ~5-20 seed names; KPIs and nudges stay per sub-sector.
+# Counts = Dec-26 seed names / holdings at 16-Sep-26.
+review_groups:
+  generation:        {subsectors: [power_generation, renewable_ipp], seeds: 16, held: 1, why: "same drivers: power demand, PLF, tariffs, capacity addition"}
+  networks:          {subsectors: [transmission, telecom_towers], seeds: 4, held: 2, why: "regulated or annuity assets: tariff/ROE, availability, tenancy"}
+  electrical_equipment: {subsectors: [heavy_electrical, capital_goods], seeds: 19, held: 3, why: "order inflow, capacity, T&D and industrial capex cycle"}
+  renewable_equipment: {subsectors: [renewable_equipment], seeds: 10, held: 0, why: "module/turbine capacity, ALMM, pricing; own cycle"}
+  cables_wires:      {subsectors: [cables_wires], seeds: 6, held: 3, why: "copper and C&W volume; three holdings"}
+  epc:               {subsectors: [epc, water], seeds: 16, held: 3, why: "order book, execution, working capital"}
+  transport_build:   {subsectors: [roads, rail_govt], seeds: 13, held: 0, why: "government awarding (NHAI, Railways), HAM/EPC mix"}
+  ports_airports:    {subsectors: [ports, airports], seeds: 5, held: 2, why: "traffic/volumes and tariffs on owned assets"}
+  cement:            {subsectors: [cement], seeds: 15, held: 1, why: "volume, realisation, cost per tonne; own cycle"}
+
+subsectors:
+
+  power_generation:
+    name: Power generation (thermal, hydro, nuclear, integrated utilities)
+    ring: core
+    prop_indicator: ["Power Generation"]
+    include: [NTPC, ADANIPOWER, JSWENERGY, NHPC, SJVN, TATAPOWER, TORNTPOWER, CESC, JPPOWER, RPOWER, RTNPOWER]
+    exclude_from_here: {KPIL: epc, SKIPPER: epc, TRANSRAILL: epc, ENRIN: heavy_electrical, ADANIENSOL: transmission, POWERICA: capital_goods}
+    held: [NTPC]
+    kpis:
+      - {name: Capacity commissioned and pipeline, def: "GW operational; additions in the quarter vs the FY target; under construction", source: "PPT, concall"}
+      - {name: Plant availability / PLF, def: "PAF and PLF for thermal; above or below normative availability", source: "PPT"}
+      - {name: Regulated equity / RoE base, def: "growth in regulated equity (for regulated utilities)", source: "PPT, annual report"}
+      - {name: Fuel and cost pass-through, def: "under-recoveries, fuel cost trend, merchant realisation", source: "concall"}
+      - {name: Receivables, def: "discom dues and days; LPS scheme status", source: "PPT, concall"}
+      - {name: Profit (low weight), def: "adjusted PAT YoY", source: "quarterly_pnl"}
+    nudge:
+      - "Is growth from new capacity (durable) or from merchant prices and one-offs (not durable)?"
+      - "For renewable pivots inside a utility: how much of the capex is committed with PPAs signed?"
+    macro: ["Grid-India/CEA peak and energy demand YoY", "thermal PLF all-India", "coal stock days at plants", "IEX day-ahead prices"]
+
+  renewable_ipp:
+    name: Renewable power producers (IPPs)
+    ring: core
+    prop_indicator: ["Renewable Energy"]
+    include: [ADANIGREEN, NTPCGREEN, ACMESOLAR, CLEANMAX, KPIGREEN]
+    exclude_from_here: {NHPC: power_generation, SJVN: power_generation, JPPOWER: power_generation, PREMIERENE: renewable_equipment}
+    agent_review: [WAAREERTL]           # solar EPC vs IPP
+    held: []
+    kpis:
+      - {name: Operational capacity and additions, def: "GW operational; additions vs the FY guide", source: "PPT"}
+      - {name: Contracted pipeline, def: "GW with PPA/PSA signed vs awarded but unsigned", source: "PPT, concall"}
+      - {name: CUF, def: "solar and wind CUF vs the previous year (weather-adjusted where disclosed)", source: "PPT"}
+      - {name: Leverage, def: "net debt / EBITDA; refinancing", source: "PPT (half-year balance sheet); DB net debt at FY-end (same date)"}
+      - {name: Profit (low weight), def: "EBITDA growth", source: "quarterly_pnl"}
+    nudge:
+      - "Unsigned PSAs and curtailment are the main risks; check both every quarter."
+    macro: ["MNRE monthly RE capacity additions", "SECI/NTPC tenders awarded vs PPAs signed", "solar module prices"]
+
+  transmission:
+    name: Power transmission utilities and InvITs
+    ring: core
+    prop_indicator: ["Power Transmission & Distribution"]
+    include: [POWERGRID, ADANIENSOL, INDIGRID]
+    exclude_from_here: {TATAPOWER: power_generation, TORNTPOWER: power_generation, QPOWER: heavy_electrical}
+    agent_review: [PACEDIGITK, RTNINDIA]
+    trusts: [INDIGRID]                  # InvIT: numbers from IR / data bank, not the model workbook
+    held: [POWERGRID, INDIGRID]
+    kpis:
+      - {name: Capex and capitalisation, def: "capex spent and assets capitalised vs the FY guide", source: "PPT"}
+      - {name: Project wins (TBCB), def: "projects won in the quarter (cost, count); bid pipeline", source: "PPT, concall, news"}
+      - {name: System availability, def: "availability % vs the incentive threshold", source: "PPT"}
+      - {name: DPU (InvIT), def: "distribution per unit vs guidance", source: "trust IR"}
+      - {name: Leverage, def: "net debt / EBITDA (LTV for InvIT)", source: "PPT, trust IR"}
+    nudge:
+      - "Is the 'transmission super-cycle' showing up in their own wins and capitalisation, or only in sector talk?"
+      - "InvIT: DPU sustainability and acquisition pipeline; 10-year G-sec moves drive the price."
+    macro: ["CEA transmission line (ckm) and substation (MVA) added", "TBCB projects awarded (MoP/NCT)", "10y G-sec yield"]
+
+  heavy_electrical:
+    name: Heavy electrical and T&D equipment (transformers, switchgear, HVDC, motors, turbines)
+    ring: core
+    prop_indicator: ["Heavy Electrical Equipments", "Conglomerates"]
+    include: [ABB, BHEL, POWERINDIA, CGPOWER, GVT&D, SCHNEIDER, ENRIN, SIEMENS, TDPOWERSYS, VOLTAMP, TARIL, TRITURBINE, QPOWER, SHILCTECH]
+    exclude_from_here: {INOXWIND: renewable_equipment, INOXGREEN: renewable_equipment}
+    held: [CGPOWER, ENRIN, SIEMENS]
+    kpis:
+      - {name: Order inflow, def: "YoY growth; large orders; export share", source: "PPT, concall"}
+      - {name: Order book and book-to-bill, def: "order book / TTM revenue; growth", source: "PPT"}
+      - {name: Revenue execution, def: "revenue growth vs the order book and guidance", source: "quarterly_pnl, PPT"}
+      - {name: EBITDA margin, def: "vs guided band and the previous year; mix and commodity effects", source: "quarterly_pnl"}
+      - {name: Capacity expansion, def: "new capacity on schedule (transformers, HVDC, etc.)", source: "PPT, concall"}
+      - {name: Working capital, def: "net working capital days; advances", source: "annual/half-year balance sheet"}
+    nudge:
+      - "Separate the domestic T&D cycle from exports and from the data-centre demand (the same names sit in AI & DC)."
+      - "Siemens / Siemens Energy: check demerger effects before comparing YoY."
+      - "Are margins peaking? Look for pricing commentary and the lead time of new orders."
+    macro: ["aggregate order inflow of the sub-sector (bottom-up)", "CEA transmission capex plan", "transformer lead times (broker/industry)", "copper and CRGO steel prices"]
+
+  renewable_equipment:
+    name: Renewable equipment (wind turbines, solar modules/cells, O&M)
+    ring: core
+    prop_indicator: ["Renewable Energy Equipment & Services"]
+    include: [SUZLON, INOXWIND, INOXGREEN, WAAREEENER, PREMIERENE, EMMVEE, SAATVIKGL, VIKRAMSOLR, SWSOLAR, UTLSOLAR]
+    exclude_from_here: {AZAD: capital_goods}
+    held: []
+    kpis:
+      - {name: Order book, def: "GW / MW order book; growth; customer mix", source: "PPT"}
+      - {name: Execution, def: "MW delivered/commissioned vs guidance", source: "PPT, concall"}
+      - {name: Manufacturing capacity, def: "module/cell/wafer capacity and backward integration on schedule", source: "PPT"}
+      - {name: EBITDA margin, def: "vs guidance; module price pass-through", source: "quarterly_pnl"}
+      - {name: Receivables and working capital, def: "debtor days; advances", source: "balance sheet"}
+    nudge:
+      - "Policy dependence: ALMM lists, duties, US tariffs on exports. Is demand policy-driven or market-driven?"
+    macro: ["MNRE capacity additions", "ALMM list changes", "module/cell price trend", "US/EU trade actions on solar"]
+
+  cables_wires:
+    name: Cables, wires and conductors
+    ring: core
+    prop_indicator: ["Cables", "Electrical Components & Equipments"]
+    include: [POLYCAB, KEI, APARINDS, RRKABEL, FINCABLES, DIACABS]
+    exclude: [HAVELLS, VGUARD, MSUMI, KAYNES, GRAPHITE, HEGAM]   # consumer electricals, auto harness, EMS, electrodes
+    agent_review: [ATLANTAELE, KARAMTARA]
+    held: [POLYCAB, KEI, APARINDS]
+    kpis:
+      - {name: C&W volume growth, def: "volume growth (not just value; copper inflates value)", source: "PPT, concall"}
+      - {name: Mix, def: "institutional vs B2C; export share", source: "PPT"}
+      - {name: EBITDA margin, def: "vs guided band", source: "quarterly_pnl"}
+      - {name: Capacity and capex, def: "capacity added on schedule; utilisation", source: "PPT"}
+      - {name: Working capital, def: "debtor and inventory days", source: "balance sheet"}
+    nudge:
+      - "Strip the copper price effect out of revenue growth before marking."
+      - "New entrants (e.g. large conglomerates entering C&W): check pricing commentary."
+    macro: ["LME copper and aluminium", "power and real-estate capex (end demand)", "competitive entry news"]
+
+  epc:
+    name: EPC and construction (diversified, power T&D EPC, buildings)
+    ring: core
+    prop_indicator: ["Construction & Engineering"]
+    include: [LT, NCC, TECHNOE, KPIL, KEC, POWERMECH, AFCONS, CEMPRO, ENGINERSIN, TRANSRAILL, SKIPPER, PSPPROJECT, AHLUCONT, JKIL, WELENT]
+    exclude_from_here: {GMRAIRPORT: airports, IRB: roads, NBCC: rail_govt, IRCON: rail_govt}
+    exclude: [AXISCADES]                # engineering services
+    held: [LT, NCC, TECHNOE]
+    kpis:
+      - {name: Order inflow, def: "YoY; vs the FY inflow guide", source: "PPT, concall"}
+      - {name: Order book and book-to-bill, def: "order book / TTM revenue; share from government and from slow-moving projects", source: "PPT"}
+      - {name: Revenue growth vs guidance, def: "execution vs the FY guide", source: "quarterly_pnl, PPT"}
+      - {name: EBITDA margin vs guidance, def: "core EPC margin", source: "quarterly_pnl"}
+      - {name: Working capital, def: "NWC % of revenue; government receivables; arbitration claims", source: "PPT, balance sheet"}
+      - {name: Net debt, def: "standalone net debt trend", source: "PPT (half-year balance sheet); DB net debt at FY-end (same date)"}
+    nudge:
+      - "Order book quality over size: what share is slow-moving or stuck, and how much is from one client or one state?"
+      - "Election years and state budgets shift ordering: compare inflow with the sub-sector, not only with the company's past."
+      - "L&T: separate infra, energy, hi-tech manufacturing and IT subsidiaries."
+    macro: ["Union capex YTD vs budget (CGA monthly)", "state capex", "order inflow of the sub-sector (bottom-up)"]
+
+  roads:
+    name: Roads and highways (developers, EPC/HAM, toll)
+    ring: core
+    include: [IRB, PNCINFRA, KNRCON, HGINFRA, GRINFRA, ASHOKA]
+    held: []
+    cap_note: "Dec-26 workbook: PNCINFRA 1019, ASHOKA 1006, KNRCON 1053 and HGINFRA 1101 are over the 1000 cap. Inside it, this sub-sector has only IRB and GRINFRA."
+    kpis:
+      - {name: Order inflow and book, def: "as for EPC; HAM vs EPC mix", source: "PPT"}
+      - {name: Toll revenue / traffic, def: "toll collection growth (developers)", source: "PPT"}
+      - {name: Execution, def: "revenue vs guide; appointed dates received", source: "PPT, concall"}
+      - {name: Equity commitment and debt, def: "equity still to invest in HAM/BOT; net debt", source: "PPT"}
+    nudge:
+      - "NHAI awarding has been lumpy; a weak inflow quarter may be the sector, not the company. Check the macro first."
+    macro: ["NHAI/MoRTH awarding (km) and construction (km/day)", "FASTag toll collection"]
+
+  rail_govt:
+    name: Railways and government construction PSUs
+    ring: core
+    include: [RVNL, IRCON, NBCC, TITAGARH, JWL, TEXRAIL, BEML]
+    exclude: [RKFORGE]                  # forgings, auto/industrial
+    held: []
+    kpis:
+      - {name: Order book, def: "order book / TTM revenue; nomination vs competitive", source: "PPT"}
+      - {name: Execution, def: "revenue vs guide; wagon/coach deliveries", source: "PPT, concall"}
+      - {name: Margin, def: "EBITDA margin vs history", source: "quarterly_pnl"}
+    nudge:
+      - "PSU names trade on budget headlines; check whether order wins are competitive bids (margin pressure) or nominations."
+    macro: ["Railway capex (Union budget; monthly actuals)", "wagon tenders"]
+
+  ports:
+    name: Ports and marine infrastructure
+    ring: core
+    prop_indicator: ["Ports"]
+    include: [ADANIPORTS, JSWINFRA, GPPL, DREDGECORP]
+    exclude: [MAZDOCK, COCHINSHIP, GRSE, SWANDEF, KMEW]   # shipbuilding / defence
+    held: [ADANIPORTS, JSWINFRA]
+    kpis:
+      - {name: Cargo volume, def: "MMT; YoY vs the FY guide; market share", source: "PPT, monthly updates"}
+      - {name: Capacity additions, def: "MTPA added; acquisitions", source: "PPT"}
+      - {name: EBITDA margin / per tonne, def: "port EBITDA margin; logistics and marine mix", source: "PPT"}
+      - {name: Leverage, def: "net debt / EBITDA", source: "PPT"}
+    nudge:
+      - "Volumes are monthly. Use the latest monthly print, not just the quarter."
+      - "Group-level governance or legal news (Adani) is a separate risk from operations; keep them apart on the card."
+    macro: ["IPA major-port cargo monthly", "India EXIM trade growth", "container rates"]
+
+  airports:
+    name: Airports
+    ring: core
+    include: [GMRAIRPORT]
+    exclude: [TRAVELFOOD]               # airport F&B retail, not an operator
+    held: []
+    kpis:
+      - {name: Passenger traffic, def: "pax growth", source: "PPT, DGCA"}
+      - {name: Non-aero revenue, def: "growth; share", source: "PPT"}
+      - {name: Tariff orders, def: "AERA orders received or pending", source: "news, concall"}
+    macro: ["DGCA monthly domestic and international passengers"]
+
+  cement:
+    name: Cement
+    ring: core
+    prop_indicator: ["Cement"]
+    include: [ULTRACEMCO, AMBUJACEM, SHREECEM, JKCEMENT, DALBHARAT, ACC, RAMCOCEM, JSWCEMENT, NUVOCO, INDIACEM, STARCEMENT, JKLAKSHMI, BIRLACORPN, HEIDELBERG, MANGLMCEM]
+    exclude: [RHIM]                     # refractories
+    agent_review: [GRASIM]              # holding company: cement via UltraTech plus chemicals, paints, VSF
+    held: [ULTRACEMCO]
+    kpis:
+      - {name: Volume growth, def: "MT sold YoY; vs industry growth", source: "PPT"}
+      - {name: Capacity utilisation, def: "%", source: "PPT, concall"}
+      - {name: EBITDA per tonne, def: "Rs/t vs the previous year and the company's target", source: "PPT"}
+      - {name: Realisation and cost per tonne, def: "price per tonne; power and fuel cost per tonne", source: "PPT"}
+      - {name: Capacity additions, def: "MTPA added vs plan; acquisitions integrated", source: "PPT"}
+      - {name: Net debt, def: "net debt trend through the capex cycle", source: "PPT (half-year balance sheet); DB net debt at FY-end (same date)"}
+    nudge:
+      - "Is volume share gained by price cuts (EBITDA/t falls) or by new capacity (EBITDA/t holds)?"
+      - "Consolidation: acquisitions inflate volume growth; use like-for-like where disclosed."
+    macro: ["core-sector cement production index (monthly)", "cement price channel checks (broker)", "pet coke and coal prices"]
+    valuation: {metrics: [pe_on_5y_avg_eps, ltm_vs_5y_avg_eps]}   # PROPOSED 2026-12-09 (handoff 2.5): manager to confirm the opt-in list
+
+  # ---- adjacent ring (screened; holding needs an explicit reason) ----
+  capital_goods:
+    name: Industrial capital goods with infra/power end-markets
+    ring: adjacent
+    prop_indicator: ["Industrial Machinery", "Heavy Machinery"]
+    rule: "include only if the company discloses >= 40% of revenue from power, infra or construction end-markets (agent checks the PPT)"
+    include: [CUMMINSIND, THERMAX, KIRLOSENG, ELECON, POWERICA]
+    kpis:
+      - {name: Order inflow and book, def: "as for heavy_electrical", source: "PPT"}
+      - {name: Power-gen / infra share of revenue, def: "end-market share", source: "PPT"}
+      - {name: EBITDA margin, def: "vs guidance", source: "quarterly_pnl"}
+    macro: ["data-centre and infra genset demand (bottom-up)", "CPCB emission norm changes for gensets"]
+
+  water:
+    name: Water and wastewater
+    ring: adjacent
+    include: [WABAG]
+    kpis:
+      - {name: Order inflow and book, def: "as for EPC", source: "PPT"}
+      - {name: Margin, def: "EBITDA margin", source: "quarterly_pnl"}
+    macro: ["Jal Jeevan / AMRUT spending"]
+
+  telecom_towers:
+    name: Telecom towers
+    ring: adjacent
+    include: [INDUSTOWER]
+    kpis:
+      - {name: Tenancies and towers, def: "additions; tenancy ratio", source: "PPT"}
+      - {name: Receivables, def: "collections from weaker telcos", source: "PPT"}
+    macro: ["telecom capex (5G rollout)"]
+
+excluded_subsectors:
+  - "Power exchanges and trading (IEX, PTC): excluded by the manager 2026-12-08."
+  - "Gas transmission, LNG terminals and city gas (GAIL, GSPL, Petronet, IGL, MGL, ATGL, Gujarat Gas, Aegis): excluded by the manager 2026-12-08."
+  - "Logistics and warehousing (Delhivery, Blue Dart, TCI, CONCOR): transport services, not infra assets. Revisit CONCOR if you want rail-asset owners."
+  - "Building products / pipes (APL Apollo, Astral, Supreme): Metal Tracker covers steel pipes; plastic pipes are building materials."
+  - "Defence shipyards (Mazagon Dock, Cochin Shipyard, GRSE): defence, not infra."
+  - "Consumer electricals (Havells, V-Guard), telecom services, oil refining, hospitals, airlines: in Nifty Infrastructure, but not infra by our definition."
+
+coverage_note_2026_12_08: "Holdings cover 7 of 12 core sub-sectors. None held in renewable_ipp, renewable_equipment, roads, rail_govt or airports."
+model_flag_note: "The workbook's SCTR_0005 theme flag (101 names) leaves out NTPC, POWERGRID and INDIGRID and includes INDIAMART, 3MINDIA and ESCORTS. Do not use it as the universe."

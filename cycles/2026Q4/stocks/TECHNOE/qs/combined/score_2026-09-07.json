@@ -1,0 +1,85 @@
+{
+  "part": "combined",
+  "ticker": "TECHNOE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 3,
+  "nns": 10,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions",
+    "Composite ceiling: worst dimension NPS=3 capped QS at 5.9 (uncapped would be 6.5)"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for TECHNOE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for TECHNOE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for TECHNOE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for TECHNOE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q1 FY27 investor presentation and newspaper result releases are administrative disclosures with no company-specific growth catalyst detailed",
+      "Unaudited Q1 FY27 financials and auditor review report are noted but underlying text is explicitly 'not available', offering no orders, partnerships, or commissioning updates",
+      "June quarter results only state revenue of ₹6.3 billion and net profit of ₹933.3 million without any beat/growth context or strategic developments; all items carry neutral sentiment (margin = 0), leaving no NPS candidate items"
+    ],
+    "nns": [
+      "No articles report investigations, disputes, executive exits, guidance misses, or operational setbacks specific to the company",
+      "No enforcement or fraud indicators (CBI/SEBI/ED/IT raids, penalties), and no defaults or bankruptcies are mentioned",
+      "Coverage is limited to routine document/result releases with neutral sentiment (margin = 0), yielding an empty NNS candidate pool and no company-specific negative substance"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for TECHNOE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for TECHNOE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TECHNOE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

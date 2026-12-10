@@ -1,0 +1,48 @@
+ticker,status,failed_checks,check_detail,override_by,override_date,banner
+ABB,eligible,,,,,
+ADANIENT,eligible,,,,,
+ANANTRAJ,held,,,,,
+APARINDS,eligible,,,,,
+BBOX,held,,,,,
+BHARTIARTL,held,,,,,
+BLUESTARCO,held,,,,,
+CGPOWER,held,,,,,
+CUMMINSIND,held,,,,,
+E2E,blocked,promoter_pledge_flag,promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442,,,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442)
+GVT&D,held,,,,,
+HFCL,override,asm_flag,IN ASM,manager,2026-12-09,⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09.
+INOXGREEN,override,mf_sdp_check_all_cap,mf_shareholding_gt100 1.69 vs cut-off 2.5,manager,2026-12-09,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.69 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.
+INOXWIND,eligible,,,,,
+KEI,held,,,,,
+KIRLOSENG,eligible,,,,,
+KRN,held,,,,,
+LODHA,override,mf_sdp_check_all_cap,mf_shareholding_top100 0.73 vs cut-off 2.5,manager,2026-12-09,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.
+LT,eligible,,,,,
+LTTS,eligible,,,,,
+MARINE,override,mf_sdp_check_all_cap,mf_shareholding_gt100 0.17 vs cut-off 2.5,manager,2026-12-09,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.17 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.
+NETWEB,held,liquidity_check_pass,liq_perc_days 88.14 vs cut-off 90,,,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90)
+POLYCAB,eligible,,,,,
+POWERINDIA,eligible,,,,,
+POWERMECH,eligible,,,,,
+RAILTEL,override,mf_sdp_check_all_cap,mf_shareholding_gt100 0.31 vs cut-off 2.5,manager,2026-12-09,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.31 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.
+RELIANCE,eligible,,,,,
+SAATVIKGL,eligible,,,,,
+SCHNEIDER,held,,,,,
+SHILCTECH,override,mf_sdp_check_all_cap,mf_shareholding_gt100 0.10 vs cut-off 2.5,manager,2026-12-09,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.10 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.
+SIEMENS,held,,,,,
+STLTECH,override,asm_flag,IN ASM,manager,2026-12-09,⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09.
+SUZLON,eligible,,,,,
+SWSOLAR,override,mf_sdp_check_all_cap,mf_shareholding_gt100 0.84 vs cut-off 2.5,manager,2026-12-09,⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.84 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.
+TATACOMM,eligible,,,,,
+TATAPOWER,eligible,,,,,
+TDPOWERSYS,held,,,,,
+TECHNOE,held,,,,,
+TEJASNET,blocked,mf_sdp_check_all_cap,sdp_gt100 0.40 vs cut-off 0.2,,,BLOCKED: fails mf_sdp_check_all_cap (sdp_gt100 0.40 vs cut-off 0.2)
+VOLTAS,eligible,,,,,
+WAAREEENER,eligible,,,,,
+WAAREERTL,blocked,mf_sdp_check_all_cap,mf_shareholding_gt100 0.07 vs cut-off 2.5; sdp_gt100 nan vs cut-off 0.2,,,BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.07 vs cut-off 2.5; sdp_gt100 nan vs cut-off 0.2)
+CLEANMAX,blocked,"liquidity_check_pass, mf_sdp_check_all_cap",sdp_gt100 0.25 vs cut-off 0.2; liq_perc_days 86.44 vs cut-off 90,,,"BLOCKED: fails liquidity_check_pass, mf_sdp_check_all_cap (sdp_gt100 0.25 vs cut-off 0.2; liq_perc_days 86.44 vs cut-off 90)"
+ESDS,eligible,,,,,
+KEC,eligible,,,,,
+DIACABS,eligible,,,,,
+POWERICA,eligible,,,,,

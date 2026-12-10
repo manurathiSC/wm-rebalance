@@ -1,0 +1,99 @@
+{
+  "part": "combined",
+  "ticker": "ENRIN",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 7,
+  "brs": 8,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for ENRIN"
+    ],
+    "rss": [
+      "no concall score found for ENRIN"
+    ],
+    "bos": [
+      "Named, dated catalysts: Kalwa facility expansion slated to be operational by Q2CY27 and an INR20.6bn program to add ~30,000 MVA transformer capacity",
+      "Record order book of ~INR193.3bn (+16% YoY) cited as multi-year revenue visibility underpin",
+      "Export mix improvement explicitly linked to margin expansion; analysts raised SY27E/SY28E EPS by +5.7%/+4.2%",
+      "Clear growth vectors: localization across transmission products, grid modernization/renewables, and opportunities in data centres and nuclear",
+      "Rating is Accumulate with TP INR3,434 vs CMP INR3,252 (limited upside near term) and a rich 55x Mar'28E PE, tempering conviction despite strong execution signals"
+    ],
+    "brs": [
+      "Worst broker-flagged risk is execution/backlog conversion dependence — any slowdown would compress margins and undermine upgraded forecasts",
+      "Earnings and cash flows are sensitive to working-capital management and timely capex; elevated capex/receivables could pressure cash flow and capital ratios",
+      "Valuation risk acknowledged (55x Mar'28E PE); a miss on orders or timelines could drive rapid multiple compression",
+      "No governance/regulatory issues or enforcement actions flagged; risk_factors list is empty, indicating absence of severe or structural red flags",
+      "Broker sentiment consistent (Accumulate); risks framed as real but manageable operational sensitivities rather than structural threats"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for ENRIN"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENRIN/broker/Q1FY27/score_778111b0f18520ba87b287f2_n1.json",
+      "anchor_date": "2026-08-07",
+      "age_days": 31,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "778111b0f18520ba87b287f2"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ENRIN/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:11+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

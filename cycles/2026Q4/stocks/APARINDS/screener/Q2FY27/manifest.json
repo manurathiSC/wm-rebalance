@@ -1,0 +1,16 @@
+{
+  "ticker": "APARINDS",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/APARINDS/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=304a4271-cf94-4804-87eb-8ee1171281f3.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23362132/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4d9589f7-9751-448f-a4e3-7af637b1bfe1.pdf",
+    "rec": "https://apar.com/wp-content/uploads/2026/10/q2fy27-recording-review-b3b5aa2cb09b/Apar-Industries-Q2FY27-Earnings-Call-Audio.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

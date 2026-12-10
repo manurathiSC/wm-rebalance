@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "BIRET",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for BIRET"
+    ],
+    "rss": [
+      "no concall score found for BIRET"
+    ],
+    "bos": [
+      "no broker score for BIRET in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for BIRET in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Signed binding agreements to acquire 264,000 sq ft of Grade A office space in Mumbai’s BKC for an enterprise value of Rs 1,700 crore, in equal partnership with Prime Offices Fund — a company-specific, credibly consummated expansion into a prime micro-market (2026-08-11).",
+      "Reported a 51.74% YoY rise in NOI to Rs 756.6 crore for the April–June quarter, indicating strong operating performance driven by higher lease rentals (2026-08-11).",
+      "Declared a Rs 5.6 per unit distribution for the quarter, signaling healthy cash flow to unitholders (2026-08-10/11).",
+      "Achieved gross leasing of 1.1 million sq ft during the period, evidencing demand and portfolio momentum (2026-08-11).",
+      "Context of scaled platform reinforced in coverage: prior Ecoworld acquisition of Rs 13,125 crore and a successful Rs 2,600 crore QIP, taking total leasable area to 37.2 million sq ft across 11 Grade A assets (2026-08-11)."
+    ],
+    "nns": [
+      "No article in the window has margin ≤ −0.2; all retrieved items are positively skewed (e.g., +0.85 and +0.95 margins on 2026-08-11).",
+      "Theme details focus on accretive acquisition (BKC), strong NOI growth (to Rs 756.6 crore), declared distribution (Rs 5.6/unit), and leasing (1.1 msf) — none report disputes, missed milestones, or adverse events.",
+      "No enforcement or fraud triggers present in news text: no mentions of SEBI/CBI/ED/IT actions, accounting irregularities, defaults, or bankruptcy within the period.",
+      "Duplicate June-quarter results items (2026-08-10) are routine republications and do not introduce any company-specific negative development."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for BIRET"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for BIRET in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BIRET/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

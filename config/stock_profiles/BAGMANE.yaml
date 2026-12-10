@@ -1,0 +1,81 @@
+ticker: BAGMANE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BAGMANE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (figures as of 30 Sep 2026)", doc_date: unknown}
+  - {path: "cycles/2026Q4/stocks/BAGMANE/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27", doc_date: 2026-11-03}
+business_type: rent_owner
+template_fit: partly_fits
+template_fit_reason: "Office campuses are about 96% of market value (completed plus under development). Hotels (607 keys, under development) are about 1.6% and solar (91.9 MW DC operational, 72.5 MW under development) about 2.5%. Shares are (d) from the deck market-value table."
+template_fit_source: "deck p.39 (market value table), p.41 (structure), p.10 (commercial 96%, solar 3%, hotel 2%)"
+segments:
+  - {name: "Bagmane World Technology Centre (BWTC)", what_it_does: "Office campus on ORR, Bengaluru; 4.6 msf leasable, 96.4% committed", share: "19.8% of total market value (d) 82,846 / 417,481", base: "market value, 30 Sep 2026", source: "deck p.14, p.39"}
+  - {name: "Bagmane Constellation Business Park (BCBP)", what_it_does: "Office campus on ORR; 5.0 msf, 100% committed", share: "22.4% of total market value (d) 93,320 / 417,481", base: "market value, 30 Sep 2026", source: "deck p.14, p.39"}
+  - {name: "Bagmane Rio Business Park (RIO) via Bagmane Rio Pvt Ltd (SPV, 93%)", what_it_does: "Office campus on ORR; 1.1 msf, 100% committed; REIT holds 93%", share: "5.3% of total market value at 100% (d) 22,010 / 417,481", base: "market value at 100%, 30 Sep 2026", source: "deck p.14, p.39 (fn 2), p.41"}
+  - {name: "Luxor @ Bagmane Capital Tech Park", what_it_does: "Office campus on ORR; 1.0 msf, 100% committed; acquired (part-funded by IPO proceeds)", share: "5.0% of total market value (d) 20,941 / 417,481", base: "market value, 30 Sep 2026", source: "deck p.14, p.39, p.40"}
+  - {name: "Bagmane Tech Park (BTP)", what_it_does: "Office campus in SBD City; 4.4 msf (3.9 completed, 0.5 future); 100% committed; semiconductor and Volvo tenants", share: "26.9% of total market value (d) 112,354 / 417,481 (includes 5,303 under development)", base: "market value, 30 Sep 2026", source: "deck p.15, p.24, p.39"}
+  - {name: "Bagmane Cosmos Business Park", what_it_does: "Office campus in SBD City; 3.6 msf (1.0 completed, 1.0 under construction, 1.5 future); 1.0 msf under construction, 60% pre-leased", share: "16.5% of total market value (d) 68,916 / 417,481", base: "market value, 30 Sep 2026", source: "deck p.15, p.23, p.39; concall: transcript_Nov_2026.txt p.6"}
+  - {name: "Hotels at BWTC (Luxury 207 keys, Upscale 400 keys)", what_it_does: "Two hotels under development; 607 keys; balance cost Rs 8.2 bn; completion est. FY29", share: "1.6% of total market value (d) 6,641 / 417,481", base: "market value, 30 Sep 2026", source: "deck p.24, p.39, p.41"}
+  - {name: "Solar parks via Bagmane Green Power Pvt Ltd (SPV, 100%)", what_it_does: "Four solar parks: Chikodi 28.0 MW DC, Yadgir 17.5 MW DC, Sedam 46.4 MW DC operational; Chitradurga 72.5 MW DC under development (commissioning). Converted from LLP to Pvt Ltd on 1 Jul 2026", share: "2.5% of total market value (d) 10,453 / 417,481", base: "market value, 30 Sep 2026", source: "deck p.13, p.24, p.39, p.41 (fn 1)"}
+  - {name: "ROFO pipeline (not owned)", what_it_does: "Sponsor-group assets in Bengaluru, Chennai and Delhi on right of first offer; 47.2 msf (Bengaluru, Chennai, Delhi)", share: "not_in_document (not owned; no value given)", base: "n/a", source: "deck p.13, p.26-28; concall: transcript_Nov_2026.txt p.6"}
+  - {name: "Bagmane Developers Pvt Ltd (HoldCo, 100%)", what_it_does: "Holding company that holds the office assets, hotels and development; sponsor group entity", share: "not_in_document", base: "n/a", source: "deck p.41"}
+  - {name: "Bagmane Constructions Pvt Ltd (BCPL)", what_it_does: "Named only in the deck glossary; role not described", share: "not_in_document", base: "n/a", source: "deck p.43"}
+company_leads_with:
+  - {fact: "Revenue from operations Rs 7,650 mn and NOI Rs 6,844 mn (89% margin); first full quarter as a listed REIT. Includes one-time BWTC construction services and commission income of Rs 235 mn revenue and Rs 168 mn NOI", period: "Q2 FY27", base: "REIT, as reported (base label not on the page)", source: "deck p.5, p.7"}
+  - {fact: "Gross leasing 1.2 msf, of which 0.6 msf pre-leasing; 96% of gross leasing to GCC tenants", period: "Q2 FY27", base: "portfolio", source: "deck p.5, p.6; concall: transcript_Nov_2026.txt p.3"}
+  - {fact: "Re-leasing: 9% mark-to-market on 0.5 msf; average rent achieved Rs 166 psf per month, 2% above market", period: "Q2 FY27", base: "portfolio", source: "deck p.6"}
+  - {fact: "Distribution Rs 5,270 mn = Rs 1.55 per unit, 79% dividend; H1 FY27 Rs 10.4 bn = Rs 3.05 per unit", period: "Q2 FY27 / H1 FY27", base: "REIT", source: "deck p.5, p.9; concall: transcript_Nov_2026.txt p.6"}
+  - {fact: "Under development: Cosmos office 1.0 msf (Ceres 54% pre-leased, completion Q3 FY27; Aurora 63% pre-leased, Q4 FY27); 607 hotel keys (balance cost Rs 8.2 bn, est. FY29); Chitradurga solar 72.5 MW DC (balance Rs 0.7 bn, commissioning)", period: "as of 30 Sep 2026", base: "REIT", source: "deck p.23, p.24; concall: transcript_Nov_2026.txt p.6-7"}
+  - {fact: "Committed occupancy 99.0% on 16.7 msf completed (98.7% at Jun-26); in-place rent Rs 112 psf; MTM potential 18%; WALE 6.1 years", period: "30 Sep 2026", base: "completed portfolio", source: "deck p.5, p.13"}
+  - {fact: "NAV Rs 113.6 per unit; GAV Rs 416 bn at 30 Sep 2026; net debt Rs 17 bn, LTV 4%, average cost of debt 7.4%, rated AAA", period: "30 Sep 2026", base: "REIT", source: "deck p.4, p.10, p.11"}
+kpis:
+  - {id: gross_leasing, name_in_document: "Gross Leasing", unit: "msf", disclosed: yes, where: "deck p.4-6, p.13; concall p.3", kind: own, latest: {value: 1.2, period: "Q2 FY27", base: "portfolio, incl. 0.6 msf pre-leasing (H1 FY27: 1.4 msf, concall p.3)", source: "deck p.5"}}
+  - {id: committed_occupancy, name_in_document: "Committed Occupancy", unit: "%", disclosed: yes, where: "deck p.5, p.13, p.20", kind: own, latest: {value: 99.0, period: "30 Sep 2026", base: "16.7 msf completed", source: "deck p.5"}}
+  - {id: reletting_mtm, name_in_document: "MTM Achieved", unit: "%", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 9, period: "Q2 FY27", base: "0.5 msf re-leased", source: "deck p.6"}}
+  - {id: avg_rent_achieved, name_in_document: "Average Rent Achieved", unit: "Rs psf per month", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 166, period: "Q2 FY27", base: "leases signed in quarter", source: "deck p.6"}}
+  - {id: revenue_from_operations, name_in_document: "Revenue from Operations", unit: "Rs mn", disclosed: yes, where: "deck p.5, p.7, p.8", kind: own, latest: {value: 7650, period: "Q2 FY27", base: "REIT, as reported", source: "deck p.5"}}
+  - {id: noi, name_in_document: "Net Operating Income", unit: "Rs mn", disclosed: yes, where: "deck p.5, p.7, p.8", kind: own, latest: {value: 6844, period: "Q2 FY27", base: "REIT, as reported; 89% margin", source: "deck p.5"}}
+  - {id: distribution_per_unit, name_in_document: "Distribution Per Unit", unit: "Rs", disclosed: yes, where: "deck p.5, p.9", kind: own, latest: {value: 1.55, period: "Q2 FY27", base: "3,400 mn units", source: "deck p.9"}}
+  - {id: nav_per_unit, name_in_document: "NAV per unit", unit: "Rs", disclosed: yes, where: "deck p.4, p.10", kind: own, latest: {value: 113.6, period: "30 Sep 2026", base: "independent valuation", source: "deck p.10"}}
+  - {id: ltv, name_in_document: "LTV", unit: "%", disclosed: yes, where: "deck p.4, p.11", kind: own, latest: {value: 4, period: "30 Sep 2026", base: "net debt / GAV (deck p.11 fn 1)", source: "deck p.11"}}
+  - {id: cost_of_debt, name_in_document: "Avg. Cost of debt", unit: "% p.a.p.m.", disclosed: yes, where: "deck p.11; concall p.6", kind: own, latest: {value: 7.4, period: "30 Sep 2026", base: "p.a.p.m. basis; 100% floating", source: "deck p.11"}}
+  - {id: wale, name_in_document: "WALE", unit: "years", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 6.1, period: "30 Sep 2026", base: "completed portfolio", source: "deck p.13"}}
+  - {id: mtm_potential, name_in_document: "MTM Potential", unit: "%", disclosed: yes, where: "deck p.13, p.21", kind: own, latest: {value: 18, period: "30 Sep 2026", base: "in-place rent", source: "deck p.13"}}
+  - {id: ndcf_reit, name_in_document: "NDCF (REIT Level)", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 5313, period: "Q2 FY27", base: "REIT", source: "deck p.8"}}
+  - {id: cash_taxes, name_in_document: "Cash Taxes (Net of Refunds)", unit: "Rs mn (outflow)", disclosed: yes, where: "deck p.8", kind: own, latest: {value: -1510, period: "Q2 FY27", base: "SPV-level NDCF walk", source: "deck p.8"}}
+  - {id: rentals_expiring_fy30, name_in_document: "Gross contracted rentals coming up for renewal by FY30", unit: "%", disclosed: yes, where: "concall p.5", kind: own, latest: {value: 26, period: "to FY30", base: "gross contracted rentals", source: "concall: transcript_Nov_2026.txt p.5"}}
+guidance:
+  - {item: "NOI margin", status: given, value: "88% to 90% going forward", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Cash tax FY27", status: given, value: "16% to 17% of NOI for FY27 after shift to new tax regime; similar in later years", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Future development start", status: given, value: "one of three buildings (2 msf future development) to start in the March 2027 quarter; a new building every 6 to 9 months; 24 to 27 months to complete", source: "concall: transcript_Nov_2026.txt p.10"}
+  - {item: "Ceres and Aurora completion", status: given, value: "Ceres Q3 FY27; Aurora Q4 FY27", source: "deck p.23; concall: transcript_Nov_2026.txt p.7"}
+  - {item: "Chitradurga solar", status: given, value: "72.5 MW DC; estimated completion Q3 FY27", source: "deck p.24, p.30 (fn 1)"}
+  - {item: "Hotels", status: given, value: "607 keys; estimated completion FY29", source: "deck p.24"}
+  - {item: "MTM on H2 FY27 expiries", status: given, value: "about 10% expected on 0.7 msf expiring in H2 FY27", source: "concall: transcript_Nov_2026.txt p.8"}
+  - {item: "Cost of debt sensitivity", status: given, value: "+50 bps in cost of debt would cut distribution by about 3 to 4 bps, with a lag", source: "concall: transcript_Nov_2026.txt p.17"}
+  - {item: "DPU or distribution for FY27 or later", status: not_in_this_document, value: null, source: "deck (whole), concall (whole) read; no DPU guidance found"}
+  - {item: "Acquisitions (ROFO and third-party)", status: none_stated_by_company, value: "no timeline; management cannot commit to any acquisition", source: "concall: transcript_Nov_2026.txt p.13"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Units outstanding 3,400 mn at 30 Sep 2026", source: "deck p.9, p.10"}
+  - {fact: "NAV: net assets attributable to unitholders Rs 386,257 mn / 3,400 mn units = Rs 113.6 (d: 386,257 / 3,400 = 113.6); net assets Rs 387,474 mn, less NCI Rs 1,217 mn", share_count: "3,400 mn units (after the IPO; no later issue in pack)", source: "deck p.10"}
+  - {fact: "GAV Rs 416 bn; total market value Rs 417,481 mn including 100% of Bagmane Rio (REIT holds 93%); completed 86%, under development 14%", source: "deck p.4, p.10, p.39 (fn 2)"}
+  - {fact: "Gross debt Rs 25 bn (REIT Rs 11 bn 43%, SPV Rs 14 bn 57%); net debt Rs 17 bn; undrawn committed facilities Rs 8 bn; debt headroom Rs 180+ bn; 100% floating-rate; rated AAA", balance_sheet_date: "30 Sep 2026 (deck p.43: all figures as of 30 Sep 2026)", base: "not labelled on the page", source: "deck p.11"}
+  - {fact: "Valuer discount rate (WACC): 11.5% for completed assets; higher rate for under-development assets (not quantified in the pack)", source: "concall: transcript_Nov_2026.txt p.16"}
+  - {fact: "Balance cost to complete developments: about Rs 11 bn per management; deck items Rs 1.4 bn (1.0 msf under construction), Rs 0.7 bn (solar), Rs 8.2 bn (hotels); (d) 1.4 + 0.7 + 8.2 = 10.3, plus Rs 0.8 bn pending on recently completed = 11.1", source: "concall: transcript_Nov_2026.txt p.6; deck p.23, p.24"}
+  - {fact: "Cosmos market rent per valuer Rs 157 psf for FY27; two Cosmos pre-leases (about 600k sf) at Rs 158 to 172 psf", source: "concall: transcript_Nov_2026.txt p.13"}
+  - {fact: "Q2 FY27 distribution Rs 5,270 mn (H1 Rs 10.4 bn); NDCF at REIT level Rs 5,313 mn in Q2", source: "deck p.8, p.9; concall: transcript_Nov_2026.txt p.6"}
+break_signals:
+  - {signal: "Q2 NOI includes one-time Rs 168 mn from BWTC construction services and commission; excluding it, Q2 NOI is about Rs 6,676 mn (d: 6,844 - 168)", source: "deck p.7"}
+  - {signal: "Lease expiry: 0.7 msf in H2 FY27; 45% expected to be terminated, per management; WALE 6.1 years (management cites new 5-year leases and terminations received)", source: "concall: transcript_Nov_2026.txt p.8, p.17; deck p.13"}
+  - {signal: "Cash taxes Rs 1,510 mn in Q2 = 22% of NOI (d: 1,510 / 6,844); management says tax falls to 16% to 17% of NOI after the new-regime shift", source: "deck p.8; concall: transcript_Nov_2026.txt p.9"}
+  - {signal: "Solar revenue fell to Rs 270 mn in Q2 from Rs 320 mn in Q1 (seasonality, per management)", source: "deck p.7"}
+  - {signal: "Analyst raised tech-sector headcount cuts (Qualcomm, Microsoft, Barclays) as a tenant risk; management says demand has not dipped and some tenants are adding space per employee", source: "concall: transcript_Nov_2026.txt p.10-12"}
+  - {signal: "Committed occupancy 99% leaves little room for occupancy-led growth; growth relies on MTM, escalations and development (analyst question; management answer)", source: "concall: transcript_Nov_2026.txt p.14-15"}
+  - {signal: "100% floating-rate borrowings; management says a rate move has a small effect at 4% LTV", source: "deck p.11; concall: transcript_Nov_2026.txt p.17"}
+web_facts: []
+flags:
+  - {type: total_mismatch, detail: "Offer expenses (fresh issue): FOD Rs 783 mn (deck p.40, column 'As per FOD') vs achieved Rs 172 mn plus 'yet to be spent' Rs 661 mn = Rs 833 mn (d); gap Rs 50 mn. Net proceeds row (Rs 23,117 mn) does not reconcile to the achieved column (23,900 - 172 - 661 = 23,067)."}
+  - {type: total_mismatch, detail: "GAV Rs 416 bn (deck p.4, p.10, concall p.6) vs total market value Rs 417,481 mn (deck p.39, with Rio at 100%). Footnote deck p.4 fn 3 says GAV excludes 7% of BRPL NCI, but the bridge is not shown in the pack."}
+  - {type: total_mismatch, detail: "Balance cost to complete: about Rs 11 bn per management (concall p.6) vs deck line items 1.4 + 0.7 + 8.2 = Rs 10.3 bn (d) (deck p.23, p.24). Adding Rs 0.8 bn pending cost on recently completed projects (deck p.23) gives Rs 11.1 bn (d). The split is not stated."}
+  - {type: basis, detail: "Q1 FY27 revenue and NOI are unaudited management estimates (deck p.4 fn 2, p.7 fn 1); Q1 comparisons in the deck are not audited."}

@@ -1,0 +1,61 @@
+ticker: "CEIGALL"
+source_document: "cycles/2026Q4/stocks/CEIGALL/screener/Q2FY27/ppt_Nov_2026.txt"
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Road EPC/HAM is the core, but roads are only 55% of order book; 37% is tariff-based (T&D, renewables) and 37% HAM (p35)."
+segments:
+  - {name: "Roads, highways, flyovers, bridges, tunnels (EPC and HAM)", what_it_does: "Road and bridge construction; most lines are NHAI awards (p21, p23)", share: "55% of order book, sector split at 30.09.2026 (p35)", page: "27, 35"}
+  - {name: "Transmission and distribution", what_it_does: "Tariff-based substations and lines: Velgaon 400/220 kV GIS; Jam Khambhaliya-Jamnagar LOI (p13, p18, p24)", share: "21% of order book (p35)", page: "27, 35"}
+  - {name: "Renewables", what_it_does: "Solar PV, standalone BESS and wind turbine work under PPAs or tariff bids (p18, p24)", share: "16% of order book (p35)", page: "27, 35"}
+  - {name: "Metro and railways", what_it_does: "Elevated viaducts and stations for UPMRC and JMRC (p21)", share: "4% of order book (p35)", page: "27, 35"}
+  - {name: "Industrial infrastructure", what_it_does: "Internal roads at Aerotropolis S.A.S Nagar and bulk drug park at Una (p18)", share: "3% of order book (p35)", page: "18, 35"}
+company_leads_with:
+  - {fact: "Order book Rs 2,26,811 Mn at 30 Sep 2026, up from Rs 1,85,543 Mn at FY26. Order inflow Rs 52,047 Mn, labelled H1 FY27 on p20 and Q2 FY27 on p34 (conflict in document)", page: "20, 34"}
+  - {fact: "LOI from RECPDCL for Jam Khambhaliya-Jamnagar transmission in Gujarat and Maharashtra. Project cost shown as Rs 57,000 Mn incl GST (p13) but Rs 45,000 Mn (p18, p24). 36-month build plus 35-year O&M. Annual transmission charges Rs 6,087 Mn (p13)", page: "13, 18, 24"}
+  - {fact: "HAM monetisation: 100% of Malout-Abohar sold to Neo Asset Management (COD Dec 2025). Bathinda-Dabwali binding offer signed. Jalbehra-Shahbad NBO signed, due diligence in process (p25)", page: "25"}
+  - {fact: "Monetisation proceeds to fund HAM equity and cut standalone debt. Remaining HAM assets to be sold as they reach COD (p25)", page: "25"}
+  - {fact: "Three HAM projects got appointed dates, about Rs 40,500 Mn (p6); HAM order book Rs 84,095 Mn (p23)", page: "6, 23"}
+  - {fact: "Frontier Highway, Arunachal: six EPC packages with Rs 31,284 Mn balance order, all at 0.0% complete (p22). The p34 text says five contracts worth about Rs 2,423 Cr (conflict)", page: "22, 34"}
+  - {fact: "Renewables and BESS: 10 MW solar commissioned in Maharashtra (p11, p34). 150 MW standalone BESS for PSPCL, Rs 3,750 Mn (p18). 337 MW MSEDCL solar PPA (p18)", page: "11, 18, 34"}
+  - {fact: "Q2 FY27 consolidated: revenue Rs 10,225 Mn (+26.8% YoY), EBITDA Rs 1,740 Mn (17.0% margin), PAT Rs 922 Mn (+64.1% YoY) (p8, p32)", page: "8, 32"}
+  - {fact: "Consolidated net debt Rs 13,518 Mn at 30 Sep 2026, up from Rs 11,381 Mn at Mar-26 (p36)", page: "36"}
+  - {fact: "Subsidiaries in Singapore and UAE. Entered Arunachal Pradesh and Andhra Pradesh in 2026 (p11)", page: "11"}
+memory_draft_check:
+  - {claim: "Road and highway EPC + HAM: elevated roads, flyovers, bridges, expressways; NHAI main client", verdict: confirmed, correction: "Roads are 55% of order book (p35). Tariff-based work is 37% and HAM 37% (p35). NHAI on most EPC and HAM lines (p21, p23)", page: "10, 21, 23, 35"}
+  - {claim: "Base: Ludhiana, Punjab", verdict: not_in_document, correction: "Punjab origin confirmed ('humble beginnings in Punjab'). Ludhiana not stated", page: "26"}
+  - {claim: "Listing: IPO around Aug-Sep 2024", verdict: confirmed, correction: "Listed on BSE and NSE in 2024. Month not stated", page: "11"}
+  - {claim: "Other work: airport runways, metro, special bridges", verdict: confirmed, correction: "Halwara air-force runway resurfacing (p30). Kanpur, Agra, Jaipur metro (p12, p21). Ayodhya 4,200 m Saryu bridge (p12)", page: "12, 21, 30"}
+  - {claim: "Order book around Rs 10,000-13,000 cr", verdict: wrong, correction: "Rs 2,26,811 Mn = Rs 22,681 Cr at 30 Sep 2026", page: "10, 20"}
+kpis:
+  - {id: order_inflow, company_name_for_it: "Order inflow", unit: "Rs Mn", disclosed: yes, page: "20, 34", kind: shared}
+  - {id: order_book, company_name_for_it: "Order book", unit: "Rs Mn", disclosed: yes, page: "10, 20", kind: shared}
+  - {id: bill_to_book, company_name_for_it: "Bill to Book Ratio", unit: "x", disclosed: yes, page: "20, 38", kind: shared}
+  - {id: order_book_mix_by_revenue_model, company_name_for_it: "Order book composition by revenue model (EPC, HAM, tariff based)", unit: "%", disclosed: yes, page: "35", kind: own}
+  - {id: revenue_ebitda_pat, company_name_for_it: "Revenue from operations, EBITDA, PAT (standalone and consolidated)", unit: "Rs Mn", disclosed: yes, page: "32, 33", kind: shared}
+  - {id: net_debt_consolidated, company_name_for_it: "Net Debt (A-B)", unit: "Rs Mn", disclosed: yes, page: "36", kind: shared}
+  - {id: net_debt_to_equity, company_name_for_it: "Consolidated Net Debt to Equity", unit: "x", disclosed: yes, page: "36", kind: shared}
+  - {id: contract_assets, company_name_for_it: "Contract Assets", unit: "Rs Mn", disclosed: yes, page: "40", kind: shared}
+  - {id: net_working_capital_days, company_name_for_it: "Net Working Capital Days", unit: "days", disclosed: yes, page: "43", kind: shared}
+  - {id: invested_equity_by_ham_project, company_name_for_it: "Invested equity and debt by HAM project", unit: "Rs Mn", disclosed: yes, page: "23", kind: own}
+  - {id: ham_monetisation_proceeds, company_name_for_it: "HAM asset divestment (proceeds or price)", unit: "Rs Mn", disclosed: partly, page: "25", kind: own}
+  - {id: lane_kms_constructed_and_om, company_name_for_it: "Lane kms constructed; lane kms under O&M", unit: "km", disclosed: yes, page: "10", kind: own}
+  - {id: revenue_by_state, company_name_for_it: "Revenue mix by state", unit: "%", disclosed: yes, page: "26", kind: own}
+  - {id: rental_equipment_share, company_name_for_it: "Rental equipment as share of equipment cost", unit: "%", disclosed: yes, page: "28", kind: own}
+  - {id: bid_pipeline, company_name_for_it: "Bid pipeline", unit: "Rs Mn", disclosed: no, page: "not_in_document", kind: shared}
+  - {id: revenue_and_margin_guidance_vs_actual, company_name_for_it: "Guidance vs actual", unit: "% / Rs Mn", disclosed: no, page: "not_in_document", kind: shared}
+guidance:
+  - {item: "Revenue growth or EBITDA margin guidance", value: "not_in_document", page: "not_in_document"}
+  - {item: "HAM monetisation", value: "Sell remaining HAM assets as they reach COD; proceeds to fund HAM equity and reduce standalone debt (qualitative)", page: "25"}
+  - {item: "Jam Khambhaliya-Jamnagar transmission", value: "36 months construction, then 35-year operations period", page: "13"}
+  - {item: "Transmission annual charges (LOI)", value: "Rs 6,087 Mn", page: "13"}
+valuation:
+  primary: ["P/E on consolidated EPS (price and share count are not in the document)", "HAM and tariff-based assets at invested equity (p23, p25)"]
+  cross_check: ["Net debt to equity 0.6x at H1 FY27 (p36)", "Order book 5.6x FY26 consolidated revenue of Rs 40,224 Mn (p20, p38)"]
+  not_used: ["Revenue guidance (none in document)", "Order book at face value as revenue"]
+  why: "Order book is 74% HAM and tariff-based, so asset sale prices and cash timing matter more than one year's P/E."
+break_signals:
+  - "HAM sales below invested equity, or Bathinda-Dabwali and Jalbehra-Shahbad deals not closing (p25)"
+  - "Consolidated net debt rising faster than the order book converts: Rs 11,381 Mn to Rs 13,518 Mn in six months (p36)"
+  - "Contract assets growing faster than revenue: Rs 14,126 Mn at FY26 to Rs 15,664 Mn at H1 FY27 (p40)"
+  - "Arunachal Frontier packages (0% complete) slip or are re-scoped (p22)"
+  - "Transmission project cost or financing differs from the LOI figures (Rs 57,000 Mn p13 vs Rs 45,000 Mn p18, p24)"

@@ -1,0 +1,33 @@
+{
+  "part": "broker",
+  "ticker": "DLF",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-18",
+  "bos": 8,
+  "brs": 9,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "ICICI Securities rates Buy with target price 943 vs CMP 675, indicating +40% upside",
+      "Named, time-bound catalysts: H2FY27 launches picking up, with specific projects Aureva (senior living) and Dahlias (super-luxury)",
+      "Geography-specific pipeline: planned higher-margin launches in Mumbai and Gurugram through remainder of FY27",
+      "Annuity engine catalyst: capex-led expansion of rental business with expected DCCDL rental EBITDA growth to lift recurring income and margins",
+      "Execution footing: near-term sales bookings have strengthened and cashflows support a strong net cash position, underpinning thesis credibility"
+    ],
+    "brs": [
+      "Primary broker-flagged risk is generic end-market softness: weakness in office leasing and residential demand",
+      "No governance, regulatory, or legal issues flagged; no fraud/accounting concerns mentioned",
+      "Balance sheet comfort implied by ‘strong net cash position’, limiting financial risk severity",
+      "Broker sentiment is aligned (Buy) with substantial upside; no cross-broker disagreement evident in this period"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 1,
+    "doc_ids": [
+      "edf22cab0d2b2497d71251f6"
+    ]
+  }
+}

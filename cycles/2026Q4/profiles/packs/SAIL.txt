@@ -1,0 +1,456 @@
+# INPUT PACK: SAIL
+ticker: SAIL
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-10
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/SAIL/ppt/Q2FY27/PPT_SAIL_Q2FY27_9058cefd9e5a719fc48f82a0.json | deck | Q2FY27 | Oct 2026 (Metadata screener_period)
+- cycles/2026Q4/stocks/SAIL/concall/Q2FY27/OverallSummary_SAIL_Q2FY27_6aea237abf0d3c9c423af279.txt | concall_summary | Q2FY27 | 2026-10-31
+- cycles/2026Q4/stocks/SAIL/concall/Q2FY27/Pos_SAIL_Q2FY27_6aea237abf0d3c9c423af279.json | concall_summary | Q2FY27 | 2026-10-31
+- cycles/2026Q4/stocks/SAIL/concall/Q2FY27/Neg_SAIL_Q2FY27_6aea237abf0d3c9c423af279.json | concall_summary | Q2FY27 | 2026-10-31
+- cycles/2026Q4/stocks/SAIL/concall/Q2FY27/Plan_SAIL_Q2FY27_6aea237abf0d3c9c423af279.json | concall_summary | Q2FY27 | 2026-10-31
+
+===== FILE: cycles/2026Q4/stocks/SAIL/ppt/Q2FY27/PPT_SAIL_Q2FY27_9058cefd9e5a719fc48f82a0.json (deck) =====
+--- page 1 ---
+[slide_type] cover_admin
+[slide summary, machine-written] Steel Authority of India Limited — results presentation cover for Q2 and H1 FY'27.
+
+--- page 2 ---
+[slide_type] operating_metrics
+h1: SNAPSHOT H1 FY'27
+h2: Mining
+h2: Production
+h2: Sales & Marketing
+h2: Financials
+h2: Profitability
+h2: Ratios
+h2: Funds
+[table] Mining (unit: MT)
+Iron Ore | Limestone | Dolomite
+19.547 MT | 0.534 MT | 0.241 MT
+[table] Production (unit: MT)
+Hot Metal | Crude Steel | Saleable Steel
+10.203 MT | 9.605 MT | 8.390 MT
+[table] Sales & Marketing (unit: MT)
+Domestic Sales | Exports | Total Sales
+9.180 MT | 0.146 MT | 9.326 MT
+[table] Financials (unit: Rs. crore)
+Turnover | Revenue From Operations | Net Worth
+Rs. 57776 crore | Rs. 58243 crore | Rs. 60329 crore
+[table] Profitability (unit: Rs. crore)
+EBITDA | PBT | PAT
+Rs. 8917 crore | Rs. 4515 crore | Rs. 3410 crore
+[table] Ratios
+EPS | EBITDA Margin | Debt Equity (IndAS)
+8.25 | 15.43% | 0.52
+[table] Funds
+Debt (IndAS) | DSCR | Interest Coverage Ratio
+Rs. 31464 crore | 2.64 | 4.89
+[slide summary, machine-written] SAIL's H1 FY27 snapshot shows the upstream throughput — 19.547 MT iron ore — flowed into 10.203 MT hot metal and 9.605 MT crude steel, but saleable steel of 8.390 MT and total sales of 9.326 MT indicate a gap between crude output and finished sales that points to internal consumption, finishing loss or stock build. Financially, turnover of Rs. 57,776 crore and revenue from operations of Rs. 58,243 crore generated EBITDA of Rs. 8,917 crore (15.43% margin) and PAT of Rs. 3,410 crore, demonstrating solid operating profitability relative to scale. The balance sheet and coverage metrics—net worth of Rs. 60,329 crore, debt (IndAS) Rs. 31,464 crore, Debt/Equity 0.52, DSCR 2.64 and interest cover 4.89—signal moderate leverage with comfortable near-term serviceability given current earnings. Together the production-to-sales gap and healthy margins imply the company can convert operational throughput into cash generation, while monitoring downstream conversion to avoid inventory accumulation.
+
+--- page 3 ---
+[slide_type] cover_admin
+[slide summary, machine-written] Steel Authority of India Limited — section title slide introducing the presentation section titled "Economic Scenario".
+
+--- page 4 ---
+[slide_type] operating_metrics
+h1: WORLD ECONOMIC SCENARIO
+h2: Growth Rates ( in %)
+[chart] World Economic Scenario - Growth Rates (in %) (type: bar; y: Growth Rates (in %))
+2020 (E)=-3.1%; 2020 (E)=-4.5%; 2020 (E)=-2.0%; 2021 (E)=6.0%; 2021 (E)=5.2%; 2021 (E)=6.6%; 2022 (E)=3.5%; 2022 (E)=2.6%; 2022 (E)=4.1%; 2023 (E)=3.3%; 2023 (E)=1.7%; 2023 (E)=4.4%; 2024 (E)=3.3%; 2024 (E)=1.8%; 2024 (E)=4.3%; 2025 (E)=3.5%; 2025 (E)=2.0%; 2025 (E)=4.5%; 2026 (P)=3.1%; 2026 (P)=2.1%; 2026 (P)=3.7%; 2027 (P)=3.4%; 2027 (P)=1.8%; 2027 (P)=4.4%
+legend: ["World", "Advanced Economies", "Emerging & Developing Economies"]
+Recovery Post 1st Phase of COVID19
+Fighting Inflation, Slowdown in Advanced Economies and Russia-Ukraine War, recovery has been gradual thereafter.
+Projections remain lower than 2025 performance though there Is improvement in projections over earlier projections.
+IMF, in the World Economic Outlook released during Oct'26, has increased the growth projections for 2026 over the projections released during Jul'26. The overall estimates for global economy in 2027 are significantly better than projections of 2026 due to significant improvement in the projections for the Emerging & Developing Economies and despite projections being lower for the Advanced Economies. The major factor impacting the projections for current year 2026 has been the prevailing scenario in the middle east causing the disruption in the energy sector and the on the other hand, investment boon in the AI induced impetus to global activity.
+E= Estimates P= Projections
+SOURCE: IMF
+[slide summary, machine-written] World Economic Scenario: Emerging & Developing Economies consistently outpace both the World and Advanced Economies (e.g., 2021: EMDE 6.6% vs World 6.0% and Advanced 5.2%), indicating the global rebound is being driven by EMDE strength rather than advanced economies. Advanced economies show the weakest recovery and projections — the deepest 2020 contraction at -4.5% and subdued growth around 1.7–2.1% across 2023–2027 — which caps global upside despite higher EMDE rates. The World growth rate stabilizes in the mid-3% range (3.3–3.5% in 2022–2025), dips to 3.1% in 2026 and edges up to 3.4% in 2027, reflecting a moderate expansion tempered by advanced-economy softness. IMF notes visible on the slide that Oct'26 WEO revisions raised 2026 projections versus Jul'26, aligning with the chart's pattern of upward revisions for EMDEs and constrained momentum in advanced economies.
+
+--- page 5 ---
+[slide_type] other
+h1: INDIAN ECONOMIC SCENARIO
+h2: GDP Growth % (2022-23 series)
+h2: Quarterly GDP
+h2: SOURCE: MOSPI, GOI
+[table] Source Growth Projections and Remarks (unit: %)
+Source | Growth Projection | Remarks
+IMF (Oct'26) | 7.0% (CY26) & 7.0% (CY27) | The projections for CY26 and CY27 have been significantly improved from the 6.4% and 6.7% projected respectively in the WEO published in July'26.
+World Bank (Oct'26) | 7.1% (FY27) | The projection for FY27 has been improved to 7.1% from the earlier level of 6.6% (April'26). The Global Economic Prospects published in June'26 projected growth in FY'28 and FY'29 at 7.2% and 7.0% respectively.
+RBI (Oct'26) | 7.1% (FY27) | The projection has been improved from the earlier level of 6.7% (Aug'26). The quarterly projections for Q2, Q3 and Q4 FY27 and Q1FY28 stand at 7.2%, 6.9%, 6.8% and 7.1% respectively.
+[chart] GDP Growth % (2022-23 series) (type: bar; y: GDP Growth %)
+2023-24=7.3; 2023-24=11.0; 2024-25 (FRE*)=7.2; 2024-25 (FRE*)=9.7; 2025-26 (SAE^)=7.8; 2025-26 (SAE^)=8.9
+legend: ["Constant Prices", "Current Prices"]
+[chart] Quarterly GDP (FY24 - Q1 FY27) (type: line; y: GDP Growth %)
+Q1 FY24=6.6; Q2 FY24=7.5; Q3 FY24=7.7; Q4 FY24=7.4; Q1 FY25=7.5; Q2 FY25=7.3; Q3 FY25=7.4; Q4 FY25=6.6; Q1 FY26=6.9; Q2 FY26=8.1; Q3 FY26=7.7; Q4 FY26=8.6; Q1 FY27=7.8; Q1 FY24=10.5; Q2 FY24=11.3; Q3 FY24=11.1; Q4 FY24=11.3; Q1 FY25=10.4; Q2 FY25=9.0; Q3 FY25=9.7; Q4 FY25=8.5; Q1 FY26=8.1; Q2 FY26=8.4; Q3 FY26=8.7; Q4 FY26=9.2; Q1 FY27=10.3
+legend: ["Constant Prices", "Current Prices"]
+*FRE: First Revised Estimates ^SAE: Second Advance Estimates
+Ministry of Statistics & Programme Implementation has updated the reporting of GDP from 2011-12 series to 2022-23 series. The Annual Estimates at constant prices for FY 2025-26 stand at 7.8% as against 7.2% for FY 2024-25 whereas on current prices, the estimates for FY 2025-26 stand at 8.9% down from 9.7% for FY 2024-25. The quarterly estimates for Q1 FY 2026-27 have been higher than the expectation leading to improvement in the forecast for annual data by almost major agencies detailed as follows:
+[slide summary, machine-written] India's GDP shows a persistent divergence between nominal and real series: current-price growth substantially outpaced constant-price growth across 2023-26 (11.0% vs 7.3% in 2023-24 and 8.9% vs 7.8% in 2025-26 SAE), implying strong nominal inflation or valuation effects rather than equivalent real demand acceleration. Quarterly dynamics reinforce this: the current-price series fell from peaks near 11.3% in FY24 to ~8.1% in FY26 before rebounding to 10.3% in Q1 FY27, while the constant-price series remained much steadier in the ~6.6–8.6% band, signaling that recent volatility is largely nominal. Major multilateral and domestic forecasters (IMF, World Bank, RBI) cluster around roughly 7.0–7.1% underlying growth for FY27/CY26, supporting the view that the underlying real expansion is around 7% despite larger swings in nominal figures.
+
+--- page 6 ---
+[slide_type] operating_metrics
+h1: INDIAN ECONOMIC SCENARIO
+h2: IIP Growth % at Constant (2022-23) Prices
+[chart] IIP Growth % at Constant (2022-23) Prices (type: line; y: IIP Growth % (at Constant (2022-23) Prices) [chart scale shown 80.0 to 180.0])
+legend: ["Primary Goods", "Intermediate Goods", "Consumer Durables", "Capital Goods", "Infrastructure Goods", "Consumer Non-Durables"]
+The IIP has shown improvement in in all six categories during first five months of FY2026-27 as against FY2025-26. The growth has been driven majorly by Intermediate Good, Capital Goods and Consumer Non-durables.
+SOURCE: MOSPI, GOI
+[slide summary, machine-written] India's IIP shows broad-based improvement across all six categories, with Intermediate Goods, Capital Goods and Consumer Non-durables identified by management as the primary drivers in the first five months of FY2026-27 versus FY2025-26, indicating a demand-led pickup. The Capital Goods series displays pronounced spikes and higher peaks relative to other categories, implying intermittent but strong investment activity that increases volatility in industrial output. Most series remain elevated above the 100 baseline through the plotted period, which together suggests a sustained manufacturing recovery that should support demand for heavy industry inputs and related commodities.
+
+--- page 7 ---
+[slide_type] cover_admin
+[slide summary, machine-written] Steel Authority of India Limited — cover/title slide displaying the company name and logo with the heading 'Steel Scenario'.
+
+--- page 8 ---
+[slide_type] operating_metrics
+h1: WORLD STEEL SCENARIO
+h2: Crude Steel Production (MT)
+[chart] Crude Steel Production (MT) (type: bar; y: Crude Steel Production (MT))
+2020=1883; 2020=1065; 2020=819; 2021=1963; 2021=1035; 2021=927; 2022=1889; 2022=1018; 2022=871; 2023=1904; 2023=1029; 2023=875; 2024=1887; 2024=1005; 2024=882; 2025=1850; 2025=961; 2025=889; Jan-Aug 2025=1234; Jan-Aug 2025=673; Jan-Aug 2025=561; Jan-Aug 2026=1225; Jan-Aug 2026=652; Jan-Aug 2026=573
+legend: ["World", "China", "RoW"]
+Steel Production as been coming down every year barring 2023 where marginal increase was witnessed. The first 8 months of the current year have also seen the production falling by 0.7% over CPLY with China registering degrowth of 3.1% as against increase of 2.2% in production in Rest of the World (RoW).
+SOURCE: World Steel Association (WSA)
+[slide summary, machine-written] World crude steel production has trended lower since peaking at 1963 MT in 2021, with total production declining to 1850 MT in 2025 and the Jan–Aug run-rate slipping from 1234 MT in Jan–Aug 2025 to 1225 MT in Jan–Aug 2026, signaling weaker volumes year-to-date. The composition shift is notable: China's output (1065 MT in 2020 → 961 MT in 2025 → 652 MT Jan–Aug 2026) has fallen materially while Rest of World volumes remained more resilient (819 MT in 2020 → 889 MT in 2025 → 573 MT Jan–Aug 2026), implying the global slowdown is disproportionately driven by China. That divergence — shrinking Chinese production alongside steadier RoW output — points to a structural regional rebalancing of supply, which will influence trade flows and pricing dynamics even though absolute world production remains near prior-year levels in some periods.
+
+--- page 9 ---
+[slide_type] operating_metrics
+h1: WORLD STEEL SCENARIO
+h2: Apparent Steel Consumption (MT)
+h3: Short Range Outlook, Oct'26:
+[chart] Apparent Steel Consumption (MT) (type: bar; y: Apparent Steel Consumption (MT))
+2020=1788; 2021=1839; 2022=1783; 2023=1767; 2024=1751; 2025=1724; 2026(F)=1722; 2027(F)=1752
+As per the Short Range Outlook by WSA in Oct’26, the decline in the consumption continues with projection as the demand is expected to further contract through marginally in CY 2026 by 0.1%. However, the demand growth is expected at 1.7% during CY 2027.
+Short Range Outlook, Oct'26:
+• Global steel demand is expected to decrease by 0.1% in CY 2026 and increase by 1.7% in CY 2027.
+• Demand growth in China is expected to decline by 2% in CY 2026 and by 1% in CY 2027.
+• Global demand excluding China is expected to grow 1.5% in CY 2026 and 4.0% in CY 2027.
+• Amongst the major steel consuming nations, demand growth in CY 2026 is projected to be highest in Vietnam (12%) followed by India (7.9%) and Germany (3.8%). During CY 2027, demand growth will be led by India (8.0%), Germany (6.0%) and Vietnam (4.0%).
+SOURCE: World Steel Association (WSA)
+[slide summary, machine-written] World apparent steel consumption peaked at 1,839 MT in 2021 and then trended down to 1,722 MT in 2026(F) before a modest rebound to 1,752 MT in 2027(F), signaling a multi-year demand softening with only a limited recovery expected. This pattern aligns with the WSA Short Range Outlook (Oct'26), which forecasts a marginal 0.1% contraction in 2026 followed by 1.7% growth in 2027, implying the chart reflects a shallow cyclical trough rather than a structural recovery. The pronounced fall from 2021 to 2026 and the small 2027 uptick together suggest near-term global demand headwinds with only partial normalization next year rather than a return to 2021 levels.
+
+--- page 10 ---
+[slide_type] operating_metrics
+h1: INTERNATIONAL PRICE TRENDS
+h2: Coal FOB Australia (USD/t)
+h2: Iron Ore CFR China (USD/t)
+h2: Hot Rolled (USD/t)
+h2: Cold Rolled (USD/t)
+[chart] Coal FOB Australia (USD/t) (type: line; y: Price (USD/t))
+legend: ["HCC", "PCI"]
+[chart] Iron Ore CFR China (USD/t) (type: line; y: Price (USD/t))
+legend: ["Lumps", "Fines Australia Origin", "Fines Brazil Origin"]
+[chart] Hot Rolled (USD/t) (type: line; y: Price (USD/t))
+legend: ["FOB Black Sea", "FOB China", "CFR Europe"]
+[chart] Cold Rolled (USD/t) (type: line; y: Price (USD/t))
+legend: ["FOB Black Sea", "FOB China"]
+SOURCE: Big Mint
+[slide summary, machine-written] SAIL's International Price Trends show a pronounced divergence in Q3–Q4 2026 input markets: Australian coal prices spike sharply in late summer while iron ore and many flat steel products trend lower into Oct'26, indicating a raw-material cost shock that is not being matched by ore or finished-steel price strength. The simultaneous rise in coal (thermal/coking) versus weakening iron ore and some hot/cold-rolled benchmarks implies margin pressure for steel producers that rely on seaborne coal cost pass-through, particularly where ore and finished-product prices are softening. The drop in Brazilian fines into Oct'26 versus steadier Australian fines and lumps is an anomaly that could shift sourcing economics and freight/cargo mix decisions. These moves increase short-term input-price volatility risk for SAIL's procurement and margin outlook, underscoring the importance of hedging or contractual pass-through to protect operating margins.
+
+--- page 11 ---
+[slide_type] operating_metrics
+h1: INDIAN STEEL SCENARIO
+h2: Crude Steel Production (mtpa)
+h2: Finished Steel Consumption (mtpa)
+[chart] Crude Steel Production (mtpa) (type: bar; y: mtpa)
+FY'20=109.1; FY'21=103.5; FY'22=120.0; FY'23=127.2; FY'24=144.3; FY'25=152.2; FY'26=169.2; FY'26 (H1)=82.7; FY'27 (H1)=85.1; Q2 FY'26=40.8; Q1 FY'27=42.1; Q2 FY'27=43.0
+legend: ["Annual/FY", "H1", "Quarter"]
+[chart] Finished Steel Consumption (mtpa) (type: bar; y: mtpa)
+FY'20=100.2; FY'21=94.9; FY'22=105.8; FY'23=119.9; FY'24=136.3; FY'25=152.1; FY'26=164.2; FY'26 (H1)=79.0; FY'27 (H1)=84.9; Q2 FY'26=40.6; Q1 FY'27=41.6; Q2 FY'27=43.4
+legend: ["Annual/FY", "H1", "Quarter"]
+The production of crude steel in India during H1 FY’27 has grown by 3% over CPLY and during Q2 FY’27, the same has grown by 5% over CPLY and 2% over previous quarter. At the same time, consumption has grown by ~8% during H1 over CPLY. During Q2 FY’27, the same has grown by 7% over CPLY and 4% over previous quarter.
+Source: JPC
+[slide summary, machine-written] India's steel sector shows production scaling faster than consumption on a full-year basis (crude steel at 169.2 mtpa in FY'26 vs. consumption 164.2 mtpa), but H1 FY'27 data indicate consumption is outpacing production growth (H1 consumption 84.9 mtpa vs H1 production 85.1 mtpa with consumption growing ~8% YoY vs production ~3% YoY), implying stronger domestic demand which may absorb incremental output and compress exportable surplus. Quarterly comparisons reinforce the tightening picture: Q2 FY'27 consumption (43.4 mtpa) rose more sharply than Q2 production (43.0 mtpa), signaling demand momentum into the quarter that could support domestic pricing or reduce export dependence. The narrowing gap between production and consumption suggests structural domestic demand resilience, which may shift industry focus from volume growth to margin preservation and allocations across domestic vs export channels.
+
+--- page 12 ---
+[slide_type] operating_metrics
+h1: DOMESTIC PRICE TREND
+h2: Fines/Lumps/Pellets
+h2: Semis/Ingot
+h2: Flats
+h2: Longs
+[chart] Fines/Lumps/Pellets (type: line; y: Price (Rs. thousand/tonne) — axis shown 0 to 14)
+legend: ["Lumps 63% Fe, Odisha Index", "Fines 63% Fe, Odisha Index", "Pellets 63% Fe, Exw-Raipur"]
+[chart] Semis/Ingot (type: line; y: Price (Rs. thousand/tonne) — axis shown 30 to 50)
+legend: ["Billets Ex-Raipur", "Ingot DAP-Mandi"]
+[chart] Flats (type: line; y: Price (Rs. thousand/tonne) — axis shown 40 to 80)
+legend: ["HRC Ex-Delhi", "CRC Ex-Delhi"]
+[chart] Longs (type: line; y: Price (Rs. thousand/tonne) — axis shown 40 to 70)
+legend: ["Wire Rod Ex-Jharkhand", "Rebar Ex-Delhi"]
+All figures in Rs. thousand/tonne
+SOURCE: Big Mint
+[slide summary, machine-written] SAIL's domestic price trends show a persistent value-add spread: semis/ingots trade on a materially higher price scale than iron fines/lumps/pellets, indicating a large downstream premium. Across product groups (pellets, flats and longs) prices notably accelerate in the Aug–Oct'26 window, suggesting a synchronized late-period uptick in market pricing rather than isolated moves. That concurrent rise in both upstream iron products (pellets) and downstream steel (flats/longs/semis) implies potential margin upside for integrated producers if input and finished-good price trajectories remain aligned.
+
+--- page 13 ---
+[slide_type] cover_admin
+[slide summary, machine-written] Steel Authority of India Limited — Operational Performance cover slide.
+
+--- page 14 ---
+[slide_type] operating_metrics
+h1: PRODUCTION PERFORMANCE
+h3: All figures In Million Tonne
+h2: CRUDE STEEL PRODUCTION
+h3: Annual
+h3: Quarterly
+h2: SALEABLE STEEL PRODUCTION
+h3: Annual
+h3: Quarterly
+[chart] Crude Steel Production - Annual (type: bar; y: Million Tonne)
+FY 23=18.3; FY 24=19.2; FY 25=19.2; FY 26=19.4; FY 26 (H1)=9.5; FY 27 (H1)=9.6
+[chart] Crude Steel Production - Quarterly (type: bar; y: Million Tonne)
+Q2 FY'26=4.7; Q1 FY'27=4.8; Q2 FY'27=4.8
+[chart] Saleable Steel Production - Annual (type: bar; y: Million Tonne)
+FY 23=17.2; FY 24=18.4; FY 25=17.9; FY 26=19.2; FY 26 (H1)=9.6; FY 27 (H1)=9.4
+[chart] Saleable Steel Production - Quarterly (type: bar; y: Million Tonne)
+Q2 FY'26=4.9; Q1 FY'27=4.5; Q2 FY'27=4.9
+All figures In Million Tonne
+[slide summary, machine-written] SAIL's crude steel volumes show a near-flat annual trend with FY26 at 19.4 Million Tonne while the H1 run-rate ticked up slightly (H1 FY27 9.6 vs H1 FY26 9.5), indicating modest operational improvement. By contrast, saleable steel H1 volumes fell (H1 FY27 9.4 vs H1 FY26 9.6) despite FY26 saleable rising to 19.2, which creates a divergence between crude output and finished-saleable dispatches that could signal inventory build or downstream conversion constraints. Quarterly patterns reinforce sequencing rather than structural weakness: crude remained steady at 4.8 Mt in both Q1 and Q2 FY27 (vs 4.7 Q2 FY26) while saleable recovered to 4.9 Mt in Q2 FY27 after a Q1 dip to 4.5 Mt, suggesting short-term operational timing effects.
+
+--- page 15 ---
+[slide_type] operating_metrics
+h1: PRODUCTION PERFORMANCE : H1 FY'27
+h2: PRODUCT MIX :
+h3: 5 ISPs
+h3: SAIL
+[chart] SAIL - Product mix (H1 FY'27) (type: pie; y: Share (%))
+Flats=52.4%; Longs=34.8%; Semis=12.8%
+legend: ["Flats", "Longs", "Semis"]
+[chart] Product mix by ISP (H1 FY'27) (type: stacked_bar; y: Share (%))
+BSP=25.2%; BSP=64.2%; BSP=10.7%; DSP=55.9%; DSP=44.1%; RSP=100.0%; BSL=91.6%; BSL=8.4%; ISP=77.0%; ISP=23.0%
+legend: ["Flats", "Longs", "Semis"]
+[slide summary, machine-written] SAIL's H1 FY'27 product mix is Flats-dominated at the consolidated level (52.4% Flats vs 34.8% Longs and 12.8% Semis), but plant-level specialization is pronounced and divergent. Several plants are highly concentrated in Flats (RSP 100.0%, BSL 91.6%), while BSP and ISP are Longs-heavy (BSP Longs 64.2%, ISP Longs 77.0%) and DSP has no visible Flats exposure (Longs 55.9% / Semis 44.1%), implying capacity specialization rather than uniform product diversification across ISPs. That structural concentration increases sensitivity to demand swings in specific product categories—Flat-product demand will disproportionately affect RSP/BSL results, whereas Longs/Semis cycles will drive performance at BSP, ISP and DSP.
+
+--- page 16 ---
+[slide_type] operating_metrics
+h1: PRODUCTION PERFORMANCE : H1 FY'27
+h2: CRUDE STEEL PRODUCTION BY PROCESS
+h2: SALEABLE STEEL PRODUCTION BY PROCESS
+[chart] Crude Steel Production by Process (BOF vs EAF) (type: pie; y: Percentage (%))
+BOF=98.7%; EAF=1.3%
+legend: ["BOF", "EAF"]
+[chart] Crude Steel Production by Process (Ingot Route vs CC Route) (type: pie; y: Percentage (%))
+Ingot Route=0.7%; CC Route=99.3%
+legend: ["Ingot Route", "CC Route"]
+[chart] Saleable Steel Production by Process (type: pie; y: Percentage (%))
+Value Added=55.8%; Commodity=44.2%
+legend: ["Value Added", "Commodity"]
+[slide summary, machine-written] SAIL's H1 FY'27 production profile is highly concentrated in conventional integrated processes: BOF accounts for 98.7% of crude-steel output while EAF is only 1.3%, and casting is almost entirely continuous casting (CC Route 99.3% vs Ingot 0.7%), implying very limited short-term flexibility to shift to scrap/EAF-based production. That process concentration is counterbalanced by a favorable product mix — saleable steel is majority value-added (55.8% value-added vs 44.2% commodity) — which should support mix-driven margin resilience despite capital/process exposure to integrated routes. The negligible EAF and Ingot shares (1.3% and 0.7%) are notable outliers versus broader industry moves toward scrap and electric-arc adoption, flagging strategic risk or a potential near-term capex opportunity if market dynamics shift.
+
+--- page 17 ---
+[slide_type] operating_metrics
+h1: TECHNO-ECONOMIC PARAMETERS: H1 FY 27
+h2: Coke Rate: kg/thm
+h2: CDI Rate: kg/thm
+h2: Specific Energy Consumption: GCal/tcs
+h2: BF Productivity: T/m3/Day
+[chart] Coke Rate: kg/thm (type: bar; y: kg/thm)
+FY 23=444; FY 24=440; FY 25=421; FY 26=419; FY 27 H1=424
+[chart] CDI Rate: kg/thm (type: bar; y: kg/thm)
+FY 23=97; FY 24=106; FY 25=113; FY 26=113; FY 27 H1=110
+[chart] Specific Energy Consumption: GCal/tcs (type: bar; y: GCal/tcs)
+FY 23=6.35; FY 24=6.30; FY 25=6.26; FY 26=6.18; FY 27 H1=6.22
+[chart] BF Productivity: T/m3/Day (type: bar; y: T/m3/Day)
+FY 23=1.84; FY 24=1.88; FY 25=2.02; FY 26=2.09; FY 27 H1=2.05
+[slide summary, machine-written] SAIL's H1 FY27 techno‑economic snapshot shows higher carbon input per ton of hot metal, with coke rate rising to 424 kg/thm (from 419 in FY26) while CDI remained elevated at 110 kg/thm. That combination coincided with a slight tick up in specific energy consumption to 6.22 GCal/tcs (from 6.18) and a marginal dip in BF productivity to 2.05 T/m3/day (from 2.09), implying the increased coke/CDI usage has not translated into improved fuel efficiency or higher blast‑furnace throughput in H1. Given CDI peaked at 113 in FY25/FY26 and eased to 110 in H1, the current profile suggests operational/mix effects rather than a sustained efficiency gain—monitor H2 for reversal or confirmation.
+
+--- page 18 ---
+[slide_type] operating_metrics
+h1: SALES PERFORMANCE
+h2: Annual
+h2: Quarterly
+h2: 5 ISPs Sales - Product Mix
+h3: All figures In Million Tonne
+[chart] Annual sales (Million Tonne) (type: bar; y: Volume (Million Tonne))
+FY 23=16.2; FY 24=17.0; FY 25=17.9; FY 26=19.9; FY 26 H1=9.5; FY 27 H1=9.3
+[chart] Quarterly sales (Million Tonne) (type: bar; y: Volume (Million Tonne))
+Q2 FY'26=4.9; Q1 FY'27=4.2; Q2 FY'27=5.2
+[chart] 5 ISPs Sales - Product Mix (type: pie; y: Share (%))
+HR Plates/Coils/Sheets=29%; Bars & Rods=22.2%; PM Plates=16.3%; Rly Products=8.3%; Structurals=8.3%; Semis=7.0%; CR Coils/Sheets=6.2%; Galvanized Products=1.2%; PE Products=0.9%; Others=0.2%
+All figures In Million Tonne
+[slide summary, machine-written] SAIL's reported volumes reached 19.9 Mt in FY26 while H1 volumes are 9.5 Mt in FY26 and 9.3 Mt in FY27, showing a near‑flat H1 run‑rate year‑on‑year rather than continued acceleration. Quarterly detail shows a rebound into Q2 FY'27 (5.2 Mt) from Q1 FY'27 (4.2 Mt), indicating intra‑year seasonality or a pick‑up in the second quarter that offsets a modest H1 decline. The product mix is highly concentrated — HR Plates/Coils/Sheets (29%) and Bars & Rods (22.2%) together account for over half of ISP sales — highlighting revenue exposure to a few product categories and potential sensitivity to demand swings in those segments.
+
+--- page 19 ---
+[slide_type] cover_admin
+[slide summary, machine-written] Steel Authority of India Limited — title slide for the Financial Performance section of the presentation.
+
+--- page 20 ---
+[slide_type] financial_data
+h1: FINANCIAL PERFORMANCE
+[table] Rs. Crore (INDAS Compliant figures) (unit: Rs. Crore (INDAS Compliant figures))
+Particulars | H1 FY'26 | H1 FY'27 | Q2 FY'26 | Q1 FY'27 | Q2 FY'27
+Sales Turnover | 52254 | 57776 | 26524 | 26010 | 31766
+Total Income | 53089 | 58788 | 27007 | 26449 | 32339
+EBITDA | 5754 | 8917 | 2829 | 4356 | 4561
+Depreciation | 2894 | 3168 | 1453 | 1560 | 1609
+Finance Cost | 1079 | 1016 | 484 | 493 | 523
+PBT Before Exceptional Items | 1781 | 4732 | 891 | 2303 | 2429
+Exceptional Items | -338 | -217 | -338 | -144 | -73
+PBT After Exceptional Items | 1443 | 4515 | 553 | 2159 | 2356
+Tax | 330 | 1105 | 126 | 523 | 583
+Profit After Tax | 1112 | 3410 | 427 | 1636 | 1774
+[slide summary, machine-written] The company’s H1 FY'27 performance shows revenue growth accompanied by disproportionate margin expansion: H1 sales rose to Rs.57,776 Cr from Rs.52,254 Cr while EBITDA jumped to Rs.8,917 Cr from Rs.5,754 Cr, implying strong operating leverage. That EBITDA and lower one‑off charges (exceptional items improved from -338 to -217) translated into a large PBT uplift (to Rs.4,732 Cr) and more than tripled PAT (to Rs.3,410 Cr) despite a higher tax charge (Rs.1,105 Cr). Quarterly sequencing also points to strengthening demand in Q2 FY'27 (sales Rs.31,766 Cr vs Q1 Rs.26,010 Cr) with EBITDA roughly stable-to-improving, so the H1 margin gain is broad-based rather than a one‑quarter fluke.
+
+--- page 21 ---
+[slide_type] financial_data
+h1: FINANCIAL PERFORMANCE
+h2: Profitability Trend
+h2: EBITDA Margin (%)
+h2: EBITDA/ton (Rs.)
+[table] Profitability Trend (Rs. crore) (unit: Rs. crore)
+Period | EBITDA | PBT | PAT
+FY 23 | 9379 | 2637 | 1903
+FY 24 | 12280 | 3688 | 2733
+FY 25 | 11764 | 3009 | 2148
+FY 26 | 13146 | 4334 | 3233
+H1 FY 26 | 5754 | 1443 | 1112
+H1 FY 27 | 8917 | 4515 | 3410
+[chart] Profitability Trend (type: bar; y: Rs. crore)
+FY 23=9379; FY 23=2637; FY 23=1903; FY 24=12280; FY 24=3688; FY 24=2733; FY 25=11764; FY 25=3009; FY 25=2148; FY 26=13146; FY 26=4334; FY 26=3233; H1 FY 26=5754; H1 FY 26=1443; H1 FY 26=1112; H1 FY 27=8917; H1 FY 27=4515; H1 FY 27=3410
+legend: ["EBITDA", "PBT", "PAT"]
+[chart] EBITDA Margin (%) (type: line; y: EBITDA Margin (%))
+FY 23=9.0; FY 24=11.7; FY 25=11.6; FY 26=12.0; Q1 FY 27=15.4
+[chart] EBITDA/ton (Rs.) (type: line; y: EBITDA/ton (Rs.))
+FY 23=5791; FY 24=7213; FY 25=6574; FY 26=6595; H1 FY 27=9561
+[slide summary, machine-written] SAIL's EBITDA expanded materially from Rs. 9,379 Cr in FY23 to Rs. 13,146 Cr in FY26 while PBT and PAT grew more modestly (PBT: Rs.2,637 Cr to Rs.4,334 Cr; PAT: Rs.1,903 Cr to Rs.3,233 Cr), indicating operating scale gains only partially converted to the bottom line. Margin and per‑ton profitability accelerated sharply into FY27 — EBITDA margin rose to 15.4% in Q1 FY27 (from 12.0% in FY26) and EBITDA/ton jumped to Rs.9,561 in H1 FY27 — suggesting improved pricing or cost leverage is driving recent EBITDA gains. The FY25 dip (EBITDA down to Rs.11,764 Cr from Rs.12,280 Cr in FY24, and PAT falling to Rs.2,148 Cr) highlights volatility and a one-off pressure that management appears to have recovered from by FY26. Overall, stronger per‑ton economics underpin the recent upswing but conversion into PAT remains less pronounced, leaving scope for further operating-to-net improvement.
+
+--- page 22 ---
+[slide_type] financial_data
+h1: FINANCIAL PERFORMANCE: H1 FY 27
+h2: EBITDA Movement
+[chart] H1 Comparison: FY 26 (H1) vs FY 27 (H1) (type: bar; y: Rs. crore)
+FY 26 (H1) - EBITDA=5754; FY 26 (H1) - PBT=1443; FY 26 (H1) - PAT=1112; FY 27 (H1) - EBITDA=8917; FY 27 (H1) - PBT=4515; FY 27 (H1) - PAT=3410
+legend: ["EBITDA", "PBT", "PAT"]
+[chart] EBITDA Movement (type: waterfall; y: Rs. crore)
+EBITDA H1 FY 26=5754; Volume=902; Raw Material Usage=117; Input Price/Cost=4365; Sales Price/NSR=6343; Rail Price Adjustment=482; Sale of Iron Ore=265; Others=382; EBITDA H1 FY 27=8917
+All figures in Rs. crore
+[slide summary, machine-written] SAIL's H1 FY27 results show a pronounced operating upswing: EBITDA rose to Rs. 8,917 crore from Rs. 5,754 crore in H1 FY26, a change driven primarily by a Rs. 6,343 crore improvement in Sales Price/NSR that materially outpaced input-cost headwinds of Rs. 4,365 crore. The operating leverage translated into higher profitability down the P&L — PBT increased to Rs. 4,515 crore and PAT to Rs. 3,410 crore — indicating price recovery was the dominant driver of margin expansion while rail price adjustments (Rs. 482 crore) and other items partially offset gains. Incremental positive contributions from volume (Rs. 902 crore), sale of iron ore (Rs. 265 crore) and other items (Rs. 382 crore) supplemented the net improvement, underlining that both price and selective volume/asset strategies supported the EBITDA uplift.
+
+--- page 23 ---
+[slide_type] financial_data
+h1: FINANCIAL PERFORMANCE: Q2 FY 27
+h2: EBITDA Movement
+[chart] Quarterly EBITDA / PBT / PAT (type: bar; y: All figures in Rs. crore)
+Q2 FY 26=2829; Q2 FY 26=553; Q2 FY 26=427; Q1 FY 27=4356; Q1 FY 27=2159; Q1 FY 27=1636; Q2 FY 27=4561; Q2 FY 27=2356; Q2 FY 27=1774
+legend: ["EBITDA", "PBT", "PAT"]
+[chart] EBITDA Movement (Waterfall contributors shown) (type: waterfall; y: All figures in Rs. crore)
+EBITDA Q2 FY 26=2829; Volume=213; Raw Material Usage=335; Input Price/Cost=2486; Sales Price/NSR=4121; Sale of Iron Ore=118; Others=101; EBITDA Q1 FY 27=4356; Volume=1344; Raw Material Usage=131; Input Price/Cost=658; Sales Price/NSR=694; Rail Price Adjustment=295; Others=51; EBITDA Q2 FY 27=4561
+All figures in Rs. crore
+[slide summary, machine-written] SAIL's EBITDA expanded materially to Rs.4,561 crore in Q2 FY27 (from Rs.2,829 crore in Q2 FY26), with PBT and PAT also rising to Rs.2,356 crore and Rs.1,774 crore respectively, indicating that operating profit growth translated into substantial bottom‑line improvement. The EBITDA waterfall shows the step up was driven largely by a Rs.4,121 crore benefit from Sales Price/NSR that more than offset a Rs.2,486 crore headwind from Input Price/Cost between the prior quarter and Q1, supporting margin expansion into Q2. Smaller line items — including a Rs.295 crore rail‑price adjustment and Rs.51 crore from 'Others' in the Q1→Q2 leg — contributed incrementally, flagging non‑core/one‑off effects that should be monitored alongside the core price vs. cost dynamics.
+
+--- page 24 ---
+[slide_type] financial_data
+h1: FINANCIAL PERFORMANCE
+h2: Borrowings (Non IndAS)
+h2: Net Worth
+h2: Quarterly Interest
+h2: Debt-equity (times) (Non IndAS)
+h3: Borrowings, Interest and Net Worth in Rs. crore
+[chart] Borrowings (Non IndAS) (type: bar; y: Amount (Rs. crore))
+Mar'25=29811; Jun'25=28741; Sept'25=26427; Dec'25=24852; Mar'26=21663; Jun'26=21729; Sept'26=20583
+legend: ["Borrowings (Non IndAS)"]
+[chart] Net Worth (type: bar; y: Amount (Rs. crore))
+Mar'25=55656; Jun'25=56224; Sept'25=55973; Dec'25=56236; Mar'26=58195; Jun'26=59720; Sept'26=60329
+legend: ["Net Worth"]
+[chart] Quarterly Interest (type: other; y: Amount (Rs. crore))
+Mar'25=664; Jun'25=595; Sept'25=484; Dec'25=547; Mar'26=532; Jun'26=493; Sept'26=523
+[chart] Debt-equity (times) (Non IndAS) (type: line; y: Debt-equity (times) (Non IndAS))
+Mar'25=0.54; Jun'25=0.51; Sept'25=0.47; Dec'25=0.44; Mar'26=0.37; Jun'26=0.36; Sept'26=0.34
+Borrowings, Interest and Net Worth in Rs. crore
+Non IndAS
+[slide summary, machine-written] SAIL's borrowings materially contracted while shareholder equity rose, producing a marked decline in leverage: borrowings fell from Rs. 29,811 crore in Mar'25 to Rs. 20,583 crore in Sept'26 as net worth increased from Rs. 55,656 crore to Rs. 60,329 crore and debt-equity dropped from 0.54x to 0.34x. The combination of steady net worth gains and lower interest-bearing debt is reflected in falling quarterly interest outlays after Mar'25 (from Rs. 664 crore to mid-500s), implying improving financial flexibility and reduced financing cost pressure. The persistence of net worth growth alongside continued deleveraging through the period supports stronger balance-sheet resilience ahead of potential capital-intensive needs.
+
+--- page 25 ---
+[slide_type] other
+h1: Abbreviations used
+[table] Abbreviations used
+Abbreviation | Meaning
+BF | Blast Furnace
+SMS | Steel Melting Shop
+BOF | Basic Oxygen Furnace
+THF | Twin Hearth Furnace
+EAF | Electric Arc Furnace
+BSP | Bhilai Steel Plant
+DSP | Durgapur Steel Plant
+RSP | Rourkela Steel Plant
+BSL | Bokaro Steel Limited
+SSP | Salem Steel Plant
+VISL | Visvesvaraya Iron & Steel Plant
+ASP | Alloy Steels Plant
+CPLY | Corresponding Period Last Year
+G.Cal/tcs | Giga Calories per tonne of Crude Steel
+ISP | Integrated Steel Plant
+HDGL | Hot Dip Galvanizing Line
+CR | Cold Rolled
+HR | Hot Rolled
+FOB | Freight On Board
+JPC | Joint Plant Committee
+Kg/thm | Kilo Gram Per Tonne of Hot Metal
+Tpd | Tonnes Per Day
+MT | Million Tonne
+Mtpa | Million Tonne Per Annum
+EBITDA | Earnings Before Interest, Taxes, Depreciation & Amortization.
+PAT | Profit After Tax
+PBT | Profit Before Tax
+RINL | Rashtriya Ispat Nigam Limited
+CS | Crude Steel
+CDI | Coal Dust Injection
+CC | Continuous Casting
+BOO | Build-Own-Operate
+GoI | Government of India
+MOEF | Ministry of Environment & Forests
+[slide summary, machine-written] SAIL's abbreviation list emphasizes operational breadth: the majority of entries are plant- and process-level (e.g., BSP, DSP, RSP, BF, BOF, EAF, CC), while a smaller but important subset covers financial and governance terms (EBITDA, PAT, PBT, GoI, MOEF). This mix signals management's communication focus on production technology and multi-plant operations as the primary drivers, with financial metrics and regulatory bodies referenced as supporting context for performance and compliance. The presence of both capacity/throughput measures (Tpd, MT, Mtpa, Kg/thm) and cost/efficiency units (G.Cal/tcs, CDI) suggests slide readers should interpret reported financial results alongside operational efficiency and throughput trends.
+
+--- page 26 ---
+[slide_type] cover_admin
+[slide summary, machine-written] Disclaimer — Statements/data not relating to SAIL are from sources considered reliable but the Company cannot vouch for their authenticity; statements about projections, estimates and expectations are forward‑looking and subject to risks, so actual results may differ.
+
+===== FILE: cycles/2026Q4/stocks/SAIL/concall/Q2FY27/OverallSummary_SAIL_Q2FY27_6aea237abf0d3c9c423af279.txt (concall_summary) =====
+Management struck a constructive but cost-aware tone, saying steel demand remained supported by a more resilient macro backdrop and that India continued to outperform the global market. Quarterly performance improved meaningfully as Q2 FY27 sales turnover rose 20% year on year to INR31,766 crores and EBITDA increased to INR4,561 crores, helped by higher volumes even as softer realizations and imported coking coal inflation weighed on margins. That same pattern carried through the first half, with sales turnover up 11% to INR57,776 crores and EBITDA reaching INR8,917 crores, reflecting stronger operating leverage and better realizations. Management also highlighted tighter working capital and a stronger balance sheet, with inventory down to 1.59 million tons and borrowings reduced to INR20,583 crores. Near term, the company said October realizations improved by about INR4,000 per ton versus Q2 for both long and flat products, but coal costs remain elevated, with Q3 import costs guided at around INR23,800–INR23,900 per ton. For FY27, saleable volume guidance was trimmed to around 21 million tons, while management still expects seasonally better second-half sales and firmer pricing.
+
+===== FILE: cycles/2026Q4/stocks/SAIL/concall/Q2FY27/Pos_SAIL_Q2FY27_6aea237abf0d3c9c423af279.json (concall_summary) =====
+- Strong India Macro and Steel Demand Outlook: India’s economic backdrop has improved meaningfully, with Q1 FY27 GDP coming in well above expectations and major agencies revising growth forecasts to above 7%. This stronger macro environment supports domestic steel demand, which management noted is closely correlated with GDP. The industry outlook is also constructive, with World Steel Association projections indicating stable steel demand in 2026 followed by growth in 2027, while India continues to outperform global peers in production and consumption.
+- Robust Operating and Earnings Performance: The company delivered strong quarterly and first-half performance, driven by higher volumes and better realizations. Q2 crude steel production rose to 4.85 million tons and sales volume increased to 5.2 million tons, supporting a 20% year-on-year increase in sales turnover to INR31,766 crores despite weaker realizations. For H1 FY26-27, sales turnover rose 11% to INR57,776 crores, while EBITDA, PBT and PAT increased sharply to INR8,917 crores, INR4,515 crores and INR3,410 crores, reflecting significant operating leverage and earnings momentum.
+- Improving Efficiency, Mix and Inventory Management: Operational discipline improved through lower inventory, stronger sales execution, and a better product mix. Total steel inventory declined to 1.59 million tons at September 30 from 2.15 million tons at June 30, with inventory days improving to about 15 days, close to management’s two-week target. The company also cited higher high-end production and dispatches, which helped improve turnover and profitability and supported an estimated INR700 crore to INR800 crore benefit from internal actions and monitoring.
+- Balance Sheet Strengthening and Lower Financing Costs: The company continued to improve its financial position through treasury and working capital management. Borrowings fell to INR20,583 crores, down from the start of the year, and the debt-equity ratio improved to 0.34x. Finance costs also eased, including about INR98 crore of interest expense reduction, reflecting lower borrowings, better inventory control, and stronger operating performance.
+- Positive Second-Half Recovery and Pricing Outlook: Management expects a stronger second half, with Q3 and Q4 described as the best quarters for the steel sector due to seasonal normalization, improving realizations, and ongoing cost and efficiency actions. October realizations were higher than Q2 averages for both long and flat products, and management expects prices to hold or potentially move higher as demand improves. This suggests a favorable near-term earnings setup despite continued elevated input costs.
+- Progress on Strategic Expansion and Capacity Growth: The company is advancing a major expansion program to increase steel capacity from 20 million tons to 35 million tons over the next four years. Projects across multiple plants are moving through tendering and approval stages, and management noted that land issues have largely been resolved, reducing execution risk. This expansion should create a longer-term growth runway and position the company for higher volumes as demand improves.
+- Mining and Raw Material Upside from New Projects: Several mining and raw material initiatives are progressing well and are expected to support future profitability and supply security. Tasra coking coal mine is on track to begin production in January 2027, with expected profit benefits in Q4 FY27 and meaningful ore cost savings thereafter. The 2 MTPA pellet plant at RSP is advanced and on schedule, Rowghat is progressing through interim mining with a phased ramp-up ahead, and iron ore monetization is already improving, with H1 sales of about 2.5 million tons generating INR388 crores of profit versus INR124 crores a year earlier.
+- Value Creation from Low-Grade Ore Monetization and Beneficiation: The company is improving the utilization of lower-grade ore through beneficiation and planned capacity additions. Chhattisgarh mines are already processing low-grade material through silica reduction and beneficiation plants, and future facilities at Gua are intended to convert more subgrade ore into pellets for internal consumption. This should improve resource utilization, increase value realization, and strengthen long-term raw material economics.
+
+===== FILE: cycles/2026Q4/stocks/SAIL/concall/Q2FY27/Neg_SAIL_Q2FY27_6aea237abf0d3c9c423af279.json (concall_summary) =====
+- China Steel Market Weakness and Demand Contraction: China remains the clearest drag on the global steel backdrop, with production and consumption continuing to decline and year-to-date output down about 3% versus the comparable period. Despite still representing more than 53% of global steel production, the market is weakening enough that demand is now expected to shrink by 2% in 2026 and another 1% in 2027. This creates a structurally negative signal for global steel balance, even if demand elsewhere improves.
+- Elevated Imported Coking Coal Costs and Persistent Input Pressure: Imported coking coal prices rose sharply from about INR21,300 per ton in Q1 to INR22,930 per ton in Q2, driven by geopolitical disruptions and demand-supply tightness, and are expected to remain high into Q3 at roughly INR23,800 to INR23,900 per ton. Management expects only gradual easing, with peak consumption in October and November likely to keep prices elevated near INR24,000 per ton in parts of the quarter. This means input cost pressure remains a material headwind for margins despite some recent stabilization.
+- Operational Disruption from Weather and Seasonal Weakness: Second-quarter performance was hurt by unprecedented rainfall in Jharkhand and Odisha, which disrupted furnace operations, raw material movement, technical parameters, and overall production efficiency. The company also noted that Q2 is typically a weaker season for coastal plants, amplifying the impact on EBITDA per ton and profitability. Although management expects recovery in later quarters, the quarter already demonstrated how weather volatility can materially depress operating performance.
+- Iron Ore Sales and Mine Execution Constraints: Iron ore sales growth is being held back by pricing, permit, and approval issues, especially in the Jharkhand mine group, while low-grade ore monetization in Odisha and Jharkhand remains constrained by government and pricing hurdles. Full-year sales expectations have already been moderated from an internal 10 million ton ambition to around 7 to 8 million tons, showing that execution is falling short of earlier goals. New mine ramp-ups, including future sources such as Rowghat and other expansion assets, also face startup and clearance-related challenges, limiting near-term upside.
+- Target Misses and Execution Risk in Volume Expansion Plans: The company’s operating ambitions remain large, but current performance is running below earlier targets across multiple fronts. Production last year was around 38 to 39 million tons and first-half output this year was close to 20 million tons, implying a full-year result below the original 56 million ton target, while FY27 steel output guidance has also been lowered to about 48 to 50 million tons versus a 56 million ton goal. Longer-term aspirations for 100 million tons by FY30 to FY32 depend heavily on multiple mine ramp-ups and plant expansions, but one major asset has been explicitly excluded due to clearance and other issues, underscoring the execution risk embedded in the plan.
+- Margin Pressure from Higher Costs and Softer Realizations: Profitability was pressured in the second quarter by a combination of lower net sales realizations and higher cost burdens, which reduced EBITDA per ton. The weaker quarter reflected both seasonal effects and higher input costs, with heavy rains worsening furnace performance and raw material handling. Although management expects improvement in the second half, the recent decline shows that earnings remain vulnerable to cost inflation and volatility in selling prices.
+- Rising Debt Burden from Expansion Capex: Net debt has improved recently, but management expects borrowing to rise again next year as capex ramps up for major expansion projects. This creates a clear future financing risk because the company is entering a capital-intensive phase while still working to improve profitability and rebuild investor confidence. Even if internal accruals fund part of the program, the planned buildout increases the likelihood of a heavier balance sheet over time.
+
+===== FILE: cycles/2026Q4/stocks/SAIL/concall/Q2FY27/Plan_SAIL_Q2FY27_6aea237abf0d3c9c423af279.json (concall_summary) =====
+planned_actions:
+  - Management expects Q3 and Q4 to be the strongest quarters for the steel sector, with realizations improving and efficiency and cost-reduction measures supporting a more robust H2 FY26-27 performance.
+  - WSA’s short-range outlook projects stable steel demand in 2026, followed by approximately 1.7% growth in calendar year 2027; SRO expects Chinese steel demand to contract by 2% in calendar 2026 and 1% in calendar 2027, while demand outside China is projected to grow by 1.5% and 4% over the same periods.
+  - The company is targeting 7 to 8 million tons of iron ore fines sales for the full year, and is planning for FY27 sales volume of around 21 million tons versus the earlier 22 million ton indication, including some RINL volume but excluding NMDC sales.
+  - Management expects imported coal costs to remain high in the near term, with Q3 likely around INR23,500 per ton and Q4 potentially easing to around INR22,000 per ton, while coal consumption rates are expected to stay elevated through October and November.
+  - Technical parameters improved in October versus Q2, and management expects further gains in Q3 and Q4 as rainy-season issues ease and operating metrics strengthen for the full year.
+  - The company expects production to increase in Q3 and Q4, making higher sales and continued inventory reduction important priorities, with year-end inventory targeted at about 1.2 million to 1.3 million tons.
+  - Capex is set to accelerate from INR15,000 crores this year to over INR20,000 crores next year and about INR25,000 crores in the following year, with annual spending potentially moving above INR30,000 crores in the later years of the program and a four-year capex commitment of INR1,20,000 crores spanning FY26-27 to FY30-31.
+  - IISCO Steel Plant will be the main source of incremental cash outflows next year, with Bokaro and then Bhilai expected to contribute in the following years, while Q3 and Q4 capex is expected to rise to roughly INR9,000 crores to INR10,000 crores combined versus INR5,500 crores in H1.
+  - The company plans to expand capacity from 20 million tons to 35 million tons over the next four years across IISCO, Bokaro Steel Plant, Bhilai and potentially Rourkela, with the projects in tendering or approval stages and the rollout described as staggered.
+  - Funding for the INR1,00,000 crore to INR1,20,000 crore investment plan is expected to come from about INR50,000 crore of internal accruals over four years, with the balance to be met by debt raised in line with execution progress; management also said FPO proceeds may contribute later.
+  - Management plans to time the FPO based on market conditions and investor sentiment rather than immediately, as it seeks to improve profitability during a growth phase.
+  - The company expects internal accruals of about INR10,000–INR12,000 crores annually, or roughly INR40,000–INR50,000 crores over four years, to fund a substantial portion of the expansion program, with borrowings minimized early and debt likely concentrated toward the end of the cycle.
+  - Management expects debt to decline further in the current year, but to rise again from next year onward as capex ramps up for expansion projects.
+  - Management expects net debt of INR20,583 crore as of September 30 to decline further in Q3 and Q4, while finance costs may edge higher in the second half after the repo rate increase.
+  - The company expects FY27 crude steel production to be around 22 million tons, while saleable steel sales are projected at about 21 million tons, reflecting the distinction between crude output and saleable volume.
+  - Rail product volumes are expected to remain stable at roughly 1.2 million to 1.3 million tons, with rails making up about 8% of production volume and bar and rod about 22%.
+  - Management expects Tasra coking coal mine production to begin in January 2027, with profit benefits expected in Q4 FY27 and meaningful ore cost savings thereafter; the coal basket is currently about 19 million tons, of which roughly 85% is imported coking coal and 15% is indigenous coal.
+  - The company expects imported coking coal prices to rise in Q3 to about INR23,800–23,900 per ton versus INR22,930 in Q2, with October at INR24,000 per ton, November expected at INR24,000 and December at INR23,500.
+  - The company plans to increase output from Chhattisgarh mines, including Dalli-Rajhara and potentially Rowghat, while Rowghat is expected to ramp in phases from 2 million tons to 3, 4, 6, 9 and eventually 14 million tons over 3–4 years after main mining begins in about a year or more.
+  - The Gua mine expansion is planned to lift production from 4 million tons to 10 million tons through appointment of an MDO, and management expects future beneficiation plants at Gua to process more sub-grade ore into pellets for internal consumption.
+  - Management set a long-term iron ore production ambition of 100 MTPA by FY30-FY31 or FY31-FY32, but said even if that goal is missed production could still reach 80 million to 85 million tons over time, with the target dependent on Rowghat, Gua, Bolani, Kalta and Taldih and excluding Chiria.
+  - The company reiterated an ambitious 100 million ton capacity target for FY30-31 or FY31-32, while planning to expand steel capacity from 20 million tons to 35 million tons across four plants over the next four years.
+  - Employee count is expected to decline from about 48,000 at Q2-end to 46,000 by year-end and further to 26,000 by 2031, mainly through normal separations of 3,000 to 4,000 employees annually plus around 1,000 additional exits from VRS.
+  - Management expects the workforce decline to continue gradually as the employee base ages, with normal annual separations of 3,000 to 4,000 and about 1,000 exits through VRS.
+  - Management expects profitability improvement to be driven by higher topline growth and cost reductions, while continuing to emphasize sustainable performance priorities including decarbonization, higher capacity utilization, value addition, cost competitiveness, safety and digitalization.

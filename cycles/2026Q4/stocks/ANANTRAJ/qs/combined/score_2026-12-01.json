@@ -1,0 +1,89 @@
+{
+  "part": "combined",
+  "ticker": "ANANTRAJ",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for ANANTRAJ in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for ANANTRAJ in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for ANANTRAJ in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for ANANTRAJ in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Commissioning: Anant Raj operationalized two data center campuses totaling 28 MW — a concrete, revenue-generating capacity addition (Oct 28, 2026).",
+      "Strategic partnership and market access: MoU signed by Anant Raj Cloud Singapore with Orange Business Services and the Government of Haryana to market Haryana-based cloud/data center services globally, tied to a 307 MW IT-load target across Manesar, Panchkula, and Rai (Oct 7, 2026).",
+      "Data center traction quantified: DC revenue ramp from Rs 35.47 crore (Q2FY26) to Rs 90 crore (Q1FY27), ~14% of quarterly operating revenue; FY DC revenue target Rs 650 crore with potential Rs 1,200 crore at 63 MW (Sep 25, 2026).",
+      "Corporate action intent: Company plans to carve out the data center business into a standalone entity; broker commentary cited ~16% upside on the announcement (Sep 25, 2026).",
+      "Financial performance: September quarter consolidated net profit Rs 1.57 billion and revenue Rs 6.62 billion reported (Oct 28, 2026).",
+      "Regulatory milestone: RERA registration received for residential project 'The Estate One', enabling project launch/sales (Oct 28, 2026).",
+      "Deduplication note: Multiple articles repeat the same DC commissioning and RERA approval themes; these are treated as single underlying events."
+    ],
+    "nns": [
+      "No items met the negative-margin filter (margin ≤ -0.2); all retrieved articles skew positive.",
+      "Scan across all articles shows no enforcement/raid or fraud keywords (CBI, SEBI, ED, IT), no defaults/bankruptcy, and no regulatory penalties.",
+      "No company-specific reports of disputes, missed milestones/guidance, market share loss, or executive departures within the window.",
+      "Coverage is centered on capacity commissioning, strategic MoUs, revenue growth, and regulatory approvals — no genuine negative development identified."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for ANANTRAJ in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for ANANTRAJ in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ANANTRAJ/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

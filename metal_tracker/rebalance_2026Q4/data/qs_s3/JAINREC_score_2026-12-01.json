@@ -1,0 +1,98 @@
+{
+  "part": "combined",
+  "ticker": "JAINREC",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Materials — non-ferrous metal recycling",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Q2 FY27 consolidated revenue at ~INR3,337 cr, up 58% YoY (22% QoQ); H1 FY27 revenue ~INR6,061.4 cr, up 55% YoY — strong delivered growth",
+      "Both phases of the copper anode plant commissioned (2 x 800 tpm; total 1,600 tpm) with sales already contributing; H1 value-added copper volumes ~3,575 MT",
+      "Downstream copper projects moving to commissioning (wire rod 600 tpm and busbar & profiles 1,500 tpm targeted for Q3; cathode nearing production) — visible pipeline of capacity additions",
+      "Sequential profitability improvement: Q2 EBITDA ~INR138 cr (4.2% margin) and PAT ~INR90 cr, both up QoQ despite ramp-up costs",
+      "Balance sheet/cash flow momentum supporting scale-up: ~INR129–130 cr operating cash inflow in H1; working capital days improved to 49 (from 66); net debt/equity reduced to ~0.5x",
+      "Management reiterated confidence in >30% FY27 revenue growth, with EBITDA/ton in copper improving (INR30 → INR39; ~INR37.5 this quarter) and further support expected as downstream stabilizes"
+    ],
+    "rss": [
+      "Profitability pressure acknowledged: H1 EBITDA margin fell to 4.1% vs 6.8% a year earlier; management cautioned margins could moderate as copper mix evolves",
+      "Limited near-term margin visibility: management declined quarterly margin guidance, citing exposure to geopolitical conditions; assessment guided on an annual basis",
+      "Kuwait project delays due to geopolitical/logistical disruptions in West Asia, with earlier lack of firm commissioning timeline — risk to supply diversification and project monetization",
+      "Persistent freight/shipping route disruptions elevating logistics and input costs, particularly impacting lead sourcing; management expects time to stabilize",
+      "Mitigations articulated but still developing: domestic sourcing increased to ~38–39% of purchases, inventory sufficient for ~4 months, exploring new sourcing regions; working capital days improved to 49"
+    ],
+    "bos": [
+      "no broker score for JAINREC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for JAINREC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 19,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JAINREC/concall/Q2FY27/score_6af68693513529a3b5f78f02.json",
+      "anchor_date": "2026-11-12T15:53:59.000Z",
+      "age_days": 19,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af68693513529a3b5f78f02",
+        "run_name": "JAINREC_Q2FY27_6af68693513529a3b5f78f02"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for JAINREC in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JAINREC/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-12-02T11:48:32+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

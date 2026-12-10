@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "NETWEB",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Technology hardware — high-performance computing and AI systems",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Record Q2 FY27 delivery: revenue ₹1,323 cr (+335.7% YoY), operating EBITDA ₹197 cr (14.9% margin), PAT ₹137 cr (10.2% margin) — growth with maintained profitability",
+      "Order book ₹2,629 cr plus L1 ₹653 cr, implying ~₹3,100–3,200 cr visibility; active pipeline ~₹11,152 cr with order book rising QoQ despite strong billing",
+      "AI systems contributed ₹773 cr (58.4% of revenue), with HPC ₹248 cr and private cloud ₹245 cr — demand breadth beyond a single line",
+      "H1 FY27 PAT ₹222 cr already above full-year FY26 PAT ₹206 cr; H1 revenue ₹2,143 cr (+254% YoY) evidencing momentum",
+      "FY27 revenue target of ₹4,000 cr reiterated; pipeline conversion ratio around 60% and long-term 30%–40% CAGR ambition restated",
+      "New customer wins and diversification: 449 new customers added in H1; SBI and IDFC First Bank disclosed as first-time customers",
+      "Near-term product and capability expansion: Vera Rubin commercial sales targeted from January; 100% owned Taiwan R&D subsidiary approved to deepen hardware design"
+    ],
+    "rss": [
+      "Working capital cycle stretched to 94 days vs 84 days YoY and expected to remain 90–110 days; inventory days at 117, driven by intentional build for execution",
+      "Management frames the inventory build as deliberate to service a large order book and manage lead times — operational, not distress-driven",
+      "Liquidity cushion: zero net debt, net cash ₹14 cr; QIP proceeds of ₹1,200 cr raised with ~₹403 cr unutilized as of September 2026",
+      "Receivable days improved to 62 with healthy debtors and no bad-debt stress; management states no meaningful cash-flow blockage despite growth",
+      "Execution cadence of 10–16 weeks and strong backlog (₹2,629 cr + L1 ₹653 cr) support visibility, containing the risk to working-capital timing rather than demand or governance"
+    ],
+    "bos": [
+      "no broker score for NETWEB in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NETWEB in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Record Q2 FY27 results: revenue Rs.1,323.3 crore (+61.5% QoQ), PAT Rs.136.7 crore (+60.6% QoQ), EBITDA Rs.197 crore with 14.9% margin — multiple articles (positive−negative margin ≥ +0.85) explicitly cite these company figures",
+      "AI systems were the key driver, contributing 58.4% of Q2 revenue with 1,068% YoY growth, indicating strong company-specific demand in its core segment",
+      "Order book of Rs.2,629 crore as of Sep 30, 2026, plus L1 of Rs.652.5 crore, provides revenue visibility — a concrete company datapoint",
+      "Q1 FY27 was also strong: revenue Rs.819.6 crore and PAT Rs.85.32 crore; AI Systems made up 62.29% with 484.2% YoY growth, reinforcing momentum",
+      "Complementary broker coverage (e.g., BofA Buy, TP Rs.5,000) and other positive items clear the +0.2 margin filter but the anchor positive is the quantified record quarterly performance"
+    ],
+    "nns": [
+      "Brokerage Equirus highlighted a need to tighten working capital and free cash flow generation on a consistent basis (margin filter ≤ −0.2), a company-specific operational weakness",
+      "A negative-toned article (margin ≈ −0.8) cited valuation concerns (P/E 58–70x) and a slight NPM contraction to 10.3% (−9 bps YoY, −8 bps QoQ), alongside a 7% one-day/15% seven-day decline and ~38% drawdown from 52-week high",
+      "Portions of the correction were attributed to a broader global AI/tech sell-off, making the negative partly sector-driven rather than entirely company-specific",
+      "No reports of enforcement action, fraud, default, or other severe company-specific events in the window — negatives are moderate and bounded"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 33,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 33,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NETWEB/concall/Q2FY27/score_6ae411a061c4c8ff4b31c1d8.json",
+      "anchor_date": "2026-10-29T16:01:08.000Z",
+      "age_days": 33,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae411a061c4c8ff4b31c1d8",
+        "run_name": "NETWEB_Q2FY27_6ae411a061c4c8ff4b31c1d8"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NETWEB in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NETWEB/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

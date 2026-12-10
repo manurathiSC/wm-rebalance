@@ -1,0 +1,84 @@
+{
+  "part": "combined",
+  "ticker": "SCHNEIDER",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 7
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for SCHNEIDER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for SCHNEIDER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for SCHNEIDER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for SCHNEIDER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "KMVC facility expansion CAPEX revised to Rs 1.84 billion (article dated 2026-07-03; margin ≈ +0.65) — a company-specific, quantified capacity expansion indicating ongoing investment; most material positive in the window",
+      "Contract award for AOH Replacement Kit for Single Bottle VCB Type-22 CB (2026-06-16; margin ≈ +0.7), with 30‑month warranty and PO value variation up to 8 lakhs — a genuine but small order win that reinforces operational momentum",
+      "June quarter results reported revenue of Rs 6.51 billion and net profit of Rs 124.4 million (2026-08-14), but coverage was neutral/mild and not a primary positive driver; duplicate KMVC capex articles treated as one underlying event"
+    ],
+    "nns": [
+      "No articles met the negative-margin filter (margin ≤ −0.2) — the negative candidate pool is empty for this window",
+      "No mentions of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or defaults across any items — no auto-cap triggers present",
+      "Neutral financial-results coverage (Rs 6.51b revenue, Rs 124.4m net profit) and operational procurement/contract items do not indicate company-specific negative developments"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for SCHNEIDER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for SCHNEIDER in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SCHNEIDER/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

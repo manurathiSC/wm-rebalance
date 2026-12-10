@@ -1,0 +1,26 @@
+# Copy to cycles/<cycle>/inputs.yaml at the start of each rebalance and fill in. The only manual step before stage 0.
+cycle: 2027Q1                         # <YYYY>Q<n> of the rebalance month
+rebalance_date:                       # leave blank; asked at the end (decision log). Not used in any calculation.
+cutoff_date:                          # end date of every return. Blank = the workbook's price date (recommended).
+                                      # Not a trading day -> last day with stock and benchmark closes.
+results_quarter: Q3FY27              # also the S3 folder name used to pick concall / broker / PPT / QS parts
+results_cutoff: 2027-01-15            # QS / concall / broker / news / PPT older than this = STALE
+last_rebalance:                       # filled from Redash 1235 if left blank
+  SCTR_0008:
+  SCTR_0010:
+  SCTR_0005:
+  SCNM_0027:
+drive_folder: "G:/.shortcut-targets-by-id/0B7f_UMMZHM_JNXljMVVXY2VPcHM/Investment Research_N/Smallcases/Rebalance support/<Mon YYYY>/"
+model_workbook: summary_data_<ts>_mf_2_5_non_model.xlsx      # the only model file: numbers + eligibility (decided 2026-12-08)
+other_files:                                                 # optional
+  negative_list: Negative list.xlsm
+  data_bank: Rebalance data bank.xlsm                        # REIT / InvIT numbers
+  asm: ASM stocks.xlsm
+  gsm: GSM stocks.xlsm
+watchlist:                                                   # names to review regardless of screens
+  metal: []
+  realty: []
+  infra: []
+  ai_dc: []
+portfolios: [metal, realty, infra, ai_dc]                    # which to run this cycle
+notes: ""                                                    # anything the agents should know this quarter

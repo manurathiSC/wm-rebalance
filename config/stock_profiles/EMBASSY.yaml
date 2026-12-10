@@ -1,0 +1,94 @@
+ticker: EMBASSY
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/EMBASSY/ppt/Q2FY27/PPT_EMBASSY_Q2FY27_bb6d9d244def741cbaf77723.json", kind: deck, period: "Q2 FY27 / H1 FY27 (Sep-26 balance sheet and valuation)", doc_date: 2026-10-28}
+  - {path: "cycles/2026Q4/stocks/EMBASSY/screener/Q2FY27/transcript_Oct_2026.txt", kind: concall_transcript, period: "Q2 FY27", doc_date: 2026-10-29}
+business_type: rent_owner
+template_fit: partly_fits
+template_fit_reason: "Commercial offices (93% of GAV, deck p.35) fit rent_owner. Hospitality (hotels, about 7% of GAV and about 11% of H1 FY27 revenue) and a 100 MW solar asset are different businesses. Embassy GolfLinks is a 50% JV."
+template_fit_source: "deck p.35, p.22, p.48; concall p.5"
+segments:
+  - {name: "Commercial offices (Bangalore, Mumbai, Pune, Noida, Chennai)", what_it_does: "Leases campus-style and city-centre office space, 90% occupied by area, mainly to GCCs (85% of Q2 leasing)", share: "93% of GAV (Sep-26)", base: "GAV, Sep-26", source: "deck p.35, p.48"}
+  - {name: "Hospitality (hotels)", what_it_does: "Hotels at Embassy One (Four Seasons, 230 keys), GolfLinks (Hilton, 247 keys), Manyata (Hilton and Hilton Garden Inn, 619 keys), TechVillage (Hilton Garden Inn 211 keys launched 30-Jun-26; 318-key Hilton planned), TechZone (Spark, 116 keys under development)", share: "7% of GAV (Sep-26); hotel revenue Rs 273 cr in H1 FY27 = 10.7% of H1 revenue Rs 2,543 cr (d)", base: "GAV Sep-26; H1 FY27 revenue", source: "deck p.35, p.22, p.48, p.36"}
+  - {name: "Embassy Energy (solar park, 100 MW)", what_it_does: "100 MW solar park; REIT holds 80%", share: "GAV Rs 445 cr, about 1% of GAV", base: "GAV, Sep-26", source: "deck p.48, p.49"}
+  - {name: "Embassy GolfLinks (GolfLinks Software Park JV)", what_it_does: "Campus JV with 50% economic interest; Pinehurst block 100% held; hotel and offices reported at 100% in operating metrics", share: "GAV Rs 5,166 cr (REIT 50% economic interest), about 7% of GAV; dividends Rs 37 cr in Q2 FY27", base: "GAV Sep-26; Q2 FY27 dividends", source: "deck p.48 note 1, p.49, p.36"}
+  - {name: "Embassy Splendid TechZone, Chennai (ESNP)", what_it_does: "Chennai campus; ESNP holds the rent-generating towers and rights in ESTZ; ESNP entitled to 61% of ESTZ lease revenue and 100% of CAM", share: "GAV Rs 2,498 cr, 3% of GAV; 61% of ESTZ lease revenue goes to ESNP", base: "GAV Sep-26", source: "deck p.48 (ESTZ row, note 4), p.49 note 3"}
+  - {name: "FIFC retail area, Mumbai BKC (acquired Oct-26)", what_it_does: "8,048 sf retail, 100% leased to F&B brands; bought after quarter end, so not in Q2 metrics", share: "not_in_this_document (GAV effect not stated)", base: "n/a", source: "deck p.9"}
+  - {name: "Development pipeline (office)", what_it_does: "Office towers under construction in Bangalore and Chennai, plus future development area", share: "5.6 msf under construction and 2.8 msf future development, 8.4 msf total development (not a share of revenue)", base: "Sep-26 leasable area", source: "deck p.48, p.46 note 1, p.24"}
+company_leads_with:
+  - {fact: "Q2 FY27 revenue Rs 1,303 cr, +16% YoY; NOI Rs 1,069 cr, +15% YoY", period: "Q2 FY27", base: "REIT (base not labelled on the slide)", source: "deck p.36, p.7"}
+  - {fact: "Q2 FY27 distribution Rs 670 cr, Rs 7.07 per unit, +9% YoY; highest ever quarterly distribution", period: "Q2 FY27", base: "REIT", source: "deck p.32, p.31"}
+  - {fact: "Q2 leasing 1.5 msf across 17 deals: 0.9 msf new, 0.1 msf renewals, 0.5 msf pre-lease; GCCs 85% of leasing", period: "Q2 FY27", base: "REIT portfolio", source: "deck p.17, p.18; concall: transcript_Oct_2026.txt p.3"}
+  - {fact: "Pre-leased an entire 0.5 msf block at Embassy TechVillage (Block 6) to a global engineering company at a 15% premium to market rents; delivery Jun-27", period: "Q2 FY27", base: "REIT", source: "deck p.8, p.27; concall: transcript_Oct_2026.txt p.3"}
+  - {fact: "New leases signed at an average 9% premium to market rents; portfolio market rents up 8% YoY to Rs 106 psf", period: "Q2 FY27", base: "REIT, C&W market rent basis", source: "deck p.6, p.20; concall: transcript_Oct_2026.txt p.3"}
+  - {fact: "Raised Rs 2,050 cr of debt at 7.14% blended, incl. Rs 1,000 cr trust-level bank NCD at 6.97% floating (first such bank financing to an Indian REIT at trust level)", period: "Q2 FY27", base: "REIT", source: "deck p.3, p.7; concall: transcript_Oct_2026.txt p.5"}
+  - {fact: "NAV per unit Rs 524.74, +18% YoY (Mar-26: Rs 491.62); GAV about Rs 74.0k cr, +16% YoY", period: "Sep-26 valuation", base: "REIT", source: "deck p.35, p.48"}
+kpis:
+  - {id: occupancy_by_area, name_in_document: "Portfolio occupancy (by area)", unit: "%", disclosed: yes, where: "deck p.19, p.48, p.46", kind: own, latest: {value: 90, period: "Sep-26", base: "REIT, completed area", source: "deck p.19"}}
+  - {id: occupancy_by_value, name_in_document: "Occupancy by value", unit: "%", disclosed: yes, where: "deck p.19 note 1", kind: own, latest: {value: 93, period: "Sep-26", base: "REIT, commercial offices weighted by GAV", source: "deck p.19"}}
+  - {id: leasing_msf, name_in_document: "Total Q2 lease-up", unit: "msf", disclosed: yes, where: "deck p.17, p.18", kind: own, latest: {value: 1.5, period: "Q2 FY27", base: "REIT", source: "deck p.17"}}
+  - {id: premium_new_leases, name_in_document: "Premium to market on new leasing", unit: "%", disclosed: yes, where: "deck p.6, p.20", kind: own, latest: {value: 9, period: "Q2 FY27", base: "new leases, weighted agreed vs C&W market rent", source: "deck p.20"}}
+  - {id: inplace_rent_psf, name_in_document: "Rent (in-place) vs market, portfolio", unit: "Rs psf per month", disclosed: yes, where: "deck p.48, p.21", kind: own, latest: {value: 96, period: "Sep-26", base: "REIT, office portfolio; market rent 106 (deck p.48)", source: "deck p.48"}}
+  - {id: mtm_potential, name_in_document: "MTM potential", unit: "%", disclosed: yes, where: "deck p.46, p.48, p.21", kind: own, latest: {value: 10, period: "Sep-26", base: "REIT portfolio", source: "deck p.48"}}
+  - {id: wale, name_in_document: "WALE", unit: "years", disclosed: yes, where: "deck p.46, p.48", kind: own, latest: {value: 8.4, period: "Sep-26", base: "REIT, office portfolio", source: "deck p.48"}}
+  - {id: noi, name_in_document: "Net Operating Income", unit: "Rs cr", disclosed: yes, where: "deck p.36, p.31", kind: own, latest: {value: 2090, period: "H1 FY27 (Q2: 1,069)", base: "REIT", source: "deck p.31"}}
+  - {id: distribution_per_unit, name_in_document: "Distribution per unit (DPU)", unit: "Rs per unit", disclosed: yes, where: "deck p.32, p.31", kind: own, latest: {value: 13.38, period: "H1 FY27 (Q2: 7.07)", base: "REIT", source: "deck p.32"}}
+  - {id: nav_per_unit, name_in_document: "NAV per unit", unit: "Rs per unit", disclosed: yes, where: "deck p.35", kind: own, latest: {value: 524.74, period: "Sep-26", base: "REIT, independent valuation", source: "deck p.35"}}
+  - {id: gav, name_in_document: "Gross Asset Value", unit: "Rs cr", disclosed: yes, where: "deck p.48, p.35", kind: own, latest: {value: 73990, period: "Sep-26", base: "REIT (Golflinks at 50%)", source: "deck p.48"}}
+  - {id: net_debt_to_gav, name_in_document: "Net debt to GAV (leverage)", unit: "%", disclosed: yes, where: "deck p.33, p.46, p.34", kind: own, latest: {value: 30, period: "Sep-26", base: "REIT, net debt at 30-Sep-26", source: "deck p.33 note 1"}}
+  - {id: avg_debt_cost, name_in_document: "Average debt cost", unit: "%", disclosed: yes, where: "deck p.33, p.34", kind: own, latest: {value: 7.33, period: "H1 FY27", base: "REIT", source: "deck p.33"}}
+  - {id: fixed_rate_debt_share, name_in_document: "Fixed rate debt", unit: "%", disclosed: yes, where: "deck p.33, p.34", kind: own, latest: {value: 57, period: "H1 FY27", base: "REIT", source: "deck p.33"}}
+  - {id: hotel_occupancy, name_in_document: "Hotel occupancy", unit: "%", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 60, period: "H1 FY27", base: "hotel portfolio incl. new HGI", source: "deck p.22"}}
+  - {id: completed_area, name_in_document: "Completed area", unit: "msf", disclosed: yes, where: "deck p.19, p.46, p.10", kind: own, latest: {value: 44.2, period: "Sep-26", base: "REIT", source: "deck p.19"}}
+  - {id: development_pipeline, name_in_document: "Development pipeline under construction", unit: "msf", disclosed: yes, where: "deck p.24, p.46", kind: own, latest: {value: 5.6, period: "Sep-26", base: "REIT (Bangalore and Chennai)", source: "deck p.24"}}
+  - {id: prelease_next_24m_deliveries, name_in_document: "Pre-leased share of deliveries over next 24 months", unit: "%", disclosed: yes, where: "deck p.24, p.11; concall p.3", kind: own, latest: {value: 67, period: "Oct-26 (2.3 msf deliveries)", base: "REIT, incl. expansion options", source: "deck p.24"}}
+guidance:
+  - {item: "FY27 NOI", status: given, value: "Rs 4,150-4,350 cr (midpoint 4,250, +13% YoY on FY26 3,760)", source: "deck p.10; concall: transcript_Oct_2026.txt p.5"}
+  - {item: "FY27 distribution per unit (DPU)", status: given, value: "Rs 27.00-28.60 (midpoint 27.80, +10% YoY on FY26 25.28); H1 achieved Rs 13.38 (48%)", source: "deck p.10, p.31; concall: transcript_Oct_2026.txt p.5"}
+  - {item: "Occupancy by area at FY27 year end", status: given, value: "92-93% (incl. Pune)", source: "deck p.10; concall: transcript_Oct_2026.txt p.3, p.6"}
+  - {item: "Completed area FY27", status: given, value: "44.2 msf (FY26 43.5 msf)", source: "deck p.10"}
+  - {item: "FY27 interest cost", status: given, value: "11-13% higher than FY26; holds even with one or two 25 bps repo hikes", source: "concall: transcript_Oct_2026.txt p.6"}
+  - {item: "Leverage path", status: given, value: "About 30% for the next couple of quarters (capex on 5.6 msf); 28-29% around FY2029; keep below 30%", source: "concall: transcript_Oct_2026.txt p.9"}
+  - {item: "Cash tax", status: given, value: "About 5% of revenue for the next 1-2 years (earlier guided 6%)", source: "concall: transcript_Oct_2026.txt p.9, p.11"}
+  - {item: "Cash tax savings from amended tax law", status: given, value: "Rs 120-130 cr per year; MAT credit re-recognised Rs 601.5 cr", source: "concall: transcript_Oct_2026.txt p.5"}
+  - {item: "Hilton 318-key 5-star hotel at TechVillage", status: given, value: "Launch during this year (FY27)", source: "concall: transcript_Oct_2026.txt p.3; deck p.26 says later in the year"}
+  - {item: "Rent start on 0.6 msf ESTZ Block 1", status: given, value: "Starts sometime next year (FY28)", source: "concall: transcript_Oct_2026.txt p.6"}
+  - {item: "FY27 refinancing", status: given, value: "About Rs 4,000 cr due in FY27; Rs 1,100 cr refinanced; about Rs 1,450 cr tied up, expected within a week of call", source: "concall: transcript_Oct_2026.txt p.6"}
+  - {item: "Capacity to be leased (Pune, EBH, pipeline)", status: not_in_this_document, value: null, source: "deck (whole), concall read; no leasing target beyond occupancy"}
+  - {item: "Revenue or margin split by segment", status: not_in_this_document, value: null, source: "deck (whole), concall read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "NAV per unit Rs 524.74 at 30-Sep-26 (Mar-26 Rs 491.62); GAV Rs 73,990 cr at Sep-26 (independent valuer L. Anuradha, C&W review)", share_count: "Units outstanding 94.8 cr (deck p.32, Q2 distribution); about 95 cr (deck p.37, Sep-26)", source: "deck p.35 note 1, p.48, p.32, p.37"}
+  - {fact: "Net debt Rs 22,389 cr at 30-Sep-26; gross debt about Rs 24k cr (deck p.33); gross debt about Rs 23.3k cr after post-quarter refinance (deck p.34)", balance_sheet_date: "30-Sep-26", base: "REIT", source: "concall: transcript_Oct_2026.txt p.5; deck p.33, p.34"}
+  - {fact: "Net debt to GAV 30% (Sep-26)", balance_sheet_date: "30-Sep-26", base: "REIT", source: "deck p.33 note 1, p.46 note 3"}
+  - {fact: "Embassy GolfLinks: 50% economic interest; GAV Rs 5,166 cr for the REIT's share; Q2 dividends Rs 37 cr", source: "deck p.48 note 1, p.36"}
+  - {fact: "Embassy Energy (80%): GAV Rs 445 cr", source: "deck p.48, p.49"}
+  - {fact: "ESTZ (Chennai): ESNP gets 61% of lease revenue and 100% of CAM; ESTZ GAV Rs 2,498 cr", source: "deck p.48 note 4, p.49 note 3"}
+  - {fact: "Hotels GAV (sum of rows): Four Seasons 910, Hilton GolfLinks 882, Manyata 1,918, TechVillage 734, Spark 25 = Rs 4,469 cr (d)", source: "deck p.48"}
+  - {fact: "MAT credit re-recognised Rs 601.5 cr; expected cash tax saving Rs 120-130 cr per year", source: "concall: transcript_Oct_2026.txt p.5"}
+  - {fact: "FIFC retail purchase consideration Rs 48.3 cr, 8.1% below independent valuations (Sep-26); closed Oct-26", source: "deck p.9"}
+  - {fact: "Development capex for ongoing office developments Rs 3.3k cr; company-stated NOI upside Rs 600 cr", source: "deck p.24, p.11 (see flags)"}
+  - {fact: "Interest sensitivity: 25 bps on floating debt about Rs 20 cr per year; 25 bps on about Rs 4,200 cr fixed debt maturing FY28 about Rs 8 cr per year", source: "concall: transcript_Oct_2026.txt p.10"}
+  - {fact: "Market price, market capitalisation and unit count at a market price: not in the pack", source: "not_in_this_document"}
+break_signals:
+  - {signal: "Q2 distribution mix: 86% labelled repayment of debt, 12% dividend, 2% interest", source: "deck p.32"}
+  - {signal: "Q2 interest on external debt Rs 257 cr vs Rs 212 cr, +21% YoY (SPV and REIT walkdown)", source: "deck p.36"}
+  - {signal: "Q2 other income Rs 8 cr vs Rs 23 cr, -65% YoY", source: "deck p.36"}
+  - {signal: "Indirect operating expenses Q2 Rs 51 cr vs Rs 23 cr, +120% YoY; includes a one-time fee at Four Seasons (amount not in the pack)", source: "deck p.36, p.22 note 1; concall: transcript_Oct_2026.txt p.11-12"}
+  - {signal: "Hotel H1 FY27 EBITDA Rs 93 cr vs Rs 106 cr (-12%, d); hotel occupancy 60% vs 62%", source: "deck p.22"}
+  - {signal: "Occupancy down YoY in Bangalore (95% to 94%) and Chennai (96% to 94%); Pune 62% vs 63%; Embassy Quadron 30%, TechZone 75%", source: "deck p.19, p.48"}
+  - {signal: "Management says exits were front-loaded with rent-free periods, so rent lags area growth (area +10% YoY, revenue +15% YoY); expects H2 better", source: "concall: transcript_Oct_2026.txt p.12-13"}
+  - {signal: "Embassy Manyata moved to a rate strategy at high occupancy; some expiries front-loaded; one GCC acquired by an Indian IT firm", source: "concall: transcript_Oct_2026.txt p.9-11"}
+  - {signal: "Embassy Business Hub Phase 2 pre-leased 23% of 1.0 msf (flex operator); rents traded Rs 75-90 psf per management; leasing depends on metro", source: "deck p.28; concall: transcript_Oct_2026.txt p.12"}
+  - {signal: "Rising rates: valuers wait 1-2 quarters before reflecting rate moves; management says cap rates not yet widening", source: "concall: transcript_Oct_2026.txt p.7"}
+  - {signal: "Debt maturing FY28 about Rs 4,248 cr (17% of total debt book) at about 7.5% average fixed rate", source: "deck p.33; concall: transcript_Oct_2026.txt p.6"}
+web_facts: []
+flags:
+  - {type: ebitda_mismatch, detail: "Q2 FY27 EBITDA Rs 996 cr (Q2 FY26 Rs 899 cr) on deck p.7 vs Rs 1,036 cr (Q2 FY26 Rs 936 cr) on deck p.36; H1 FY27 Rs 1,974 cr (H1 FY26 Rs 1,741 cr) on deck p.31 vs Rs 2,050 cr (H1 FY26 Rs 1,810 cr) on deck p.36"}
+  - {type: total_mismatch, detail: "GAV total Rs 73,990 cr (deck p.48) vs sum of rows: offices 68,586 (Bangalore 49,985 + Mumbai 7,213 + Pune 4,665 + Noida 4,225 + Chennai 2,498) + infrastructure 4,914 = Rs 73,500 cr (d), gap about Rs 490 cr"}
+  - {type: arithmetic_mismatch, detail: "Development pipeline: implied yield on cost 15% (deck p.24) vs NOI upside Rs 600 cr on capex Rs 3.3k cr = 18.2% (d); NOI upside Rs 600 cr also shown deck p.11 for 5.6 msf"}
+  - {type: prelease_mismatch, detail: "Business Hub Phase 2 (1.0 msf): 23% pre-leased to a flex operator (deck p.28, about 0.23 msf) vs concall: Philips about 0.5 msf anchor, about 0.2 msf pre-leased, about 1 msf balance (concall p.12), which sums to 1.7 msf vs total Business Hub area 1.4 msf (deck p.48)"}
+  - {type: market_figure_mismatch, detail: "India top-7 city 9M CY26 gross absorption 64 msf (deck p.39; concall p.4) vs 66 msf (concall p.7 and p.10)"}
+  - {type: percent_sum_mismatch, detail: "Share of rents expiring FY27-FY30: 2% + 5% + 7% + 4% = 18% (d) on deck p.21, but 19% of leases expiring till FY2030 stated on deck p.21 and p.11"}
+  - {type: refinance_arithmetic, detail: "FY27 maturities about Rs 4,000 cr less Rs 1,100 cr refinanced = Rs 2,900 cr (d), but concall p.6 says balance Rs 2,800 cr"}

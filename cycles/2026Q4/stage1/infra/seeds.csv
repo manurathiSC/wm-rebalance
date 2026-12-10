@@ -1,0 +1,105 @@
+ticker,name,subsector,review_group,role,weight,rank_trading,in_other_portfolio,summary_check_fail,flags
+ABB,ABB India Limited.,heavy_electrical,electrical_equipment,seed,,64,ai_dc,    ,
+ACC,ACC Ltd,cement,cement,seed,,350,,    ,
+ACMESOLAR,ACME Solar Holdings Ltd,renewable_ipp,generation,seed,,299,,    ,
+ADANIENSOL,Adani Energy Solutions Ltd,transmission,networks,seed,,58,,    ,
+ADANIGREEN,Adani Green Energy Ltd,renewable_ipp,generation,seed,,47,,    ,
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd,ports,ports_airports,held,0.0661,16,,    ,
+ADANIPOWER,Adani Power Ltd,power_generation,generation,seed,,20,,    ,
+AFCONS,Afcons Infrastructure Limited,epc,epc,seed,,641,," promoter_pledged [cutoff: 39.4469, got: 99.997], pledged_shareholding [cutoff: 17.1442, got: 50.1655],    ",hard check: promoter_pledge_flag
+AHLUCONT,Ahluwalia Contracts (India) Ltd,epc,epc,seed,,997,,    ,near the cap (997)
+AMBUJACEM,Ambuja Cements Ltd,cement,cement,seed,,125,,    ,
+APARINDS,APAR Industries Limited,cables_wires,cables_wires,held,0.095,172,ai_dc,    ,
+ASHOKA,Ashoka Buildcon Ltd,roads,transport_build,seed,,1043,,    ,over rank cap (1043.0)
+BEML,BEML Ltd,rail_govt,transport_build,seed,,378,,    ,
+BHEL,Bharat Heavy Electricals Ltd,heavy_electrical,electrical_equipment,seed,,66,,    ,
+BIRLACORPN,Birla Corporation Ltd,cement,cement,seed,,772,,    ,
+CEMPRO,Cemindia Projects Ltd,epc,epc,seed,,335,,    ,
+CESC,CESC Ltd,power_generation,generation,seed,,424,,    ,
+CGPOWER,CG Power and Industrial Solutions Limited,heavy_electrical,electrical_equipment,held,0.0565,81,ai_dc,    ,
+CLEANMAX,Clean Max Enviro Energy Solutions Ltd,renewable_ipp,generation,seed,,458,,"sdp_gt100 [cutoff: 0.2, got: 0.2479],    liq_perc_days [cutoff: 90, got: 86.4407, r: liq_perc_days],  ",hard check: liquidity_check_pass; mf_sdp_check_all_cap
+CUMMINSIND,Cummins India Ltd,capital_goods,electrical_equipment,seed,,93,ai_dc,    ,
+DALBHARAT,Dalmia Bharat Ltd,cement,cement,seed,,306,,    ,
+DIACABS,Diamond Power Infrastructure Ltd,cables_wires,cables_wires,seed,,366,,    ,
+DREDGECORP,Dredging Corporation of India Ltd,ports,ports_airports,seed,,1170,,    ,over rank cap (1170.0)
+ELECON,Elecon Engineering Company Ltd,capital_goods,electrical_equipment,seed,,593,,    ,
+EMMVEE,Emmvee Photovoltaic Power Ltd,renewable_equipment,renewable_equipment,seed,,395,,    ,
+ENGINERSIN,Engineers India Ltd,epc,epc,seed,,417,,    ,
+ENRIN,Siemens Energy India Ltd,heavy_electrical,electrical_equipment,held,0.03,95,,    ,
+FINCABLES,Finolex Cables Limited,cables_wires,cables_wires,seed,,391,,    ,
+GMRAIRPORT,GMR Airports Ltd (India),airports,ports_airports,seed,,111,,"mf_shareholding_gt100 [cutoff: 2.5, got: 2.3176],     ",hard check: mf_sdp_check_all_cap
+GPPL,Gujarat Pipavav Port Ltd,ports,ports_airports,seed,,647,,    ,
+GRINFRA,G R Infraprojects Limited,roads,transport_build,seed,,707,,    ,
+GVT&D,GE Vernova T&D India Ltd,heavy_electrical,electrical_equipment,seed,,106,ai_dc,    ,
+HEIDELBERG,Heidelbergcement India Ltd,cement,cement,seed,,1102,,    ,over rank cap (1102.0)
+HGINFRA,HG Infra Engineering Ltd,roads,transport_build,seed,,1125,,    ,over rank cap (1125.0)
+INDIACEM,The India Cements Limited,cement,cement,seed,,598,,    ,
+INDIGRID,IndiGrid Infrastructure Trust,transmission,networks,held,0.0532,448,,"sdp_gt100 [cutoff: 0.2, got: nan],     ",
+INDUSTOWER,Indus Towers Ltd,telecom_towers,networks,seed,,121,,    ,
+INOXGREEN,Inox Green Energy Services Ltd,renewable_equipment,renewable_equipment,seed,,872,ai_dc,"mf_shareholding_gt100 [cutoff: 2.5, got: 1.6939],     ",hard check: mf_sdp_check_all_cap
+INOXWIND,Inox Wind Limited,renewable_equipment,renewable_equipment,seed,,623,ai_dc,    ,
+IRB,IRB Infrastructure Developers Ltd,roads,transport_build,seed,,369,,    ,
+IRCON,Ircon International Ltd,rail_govt,transport_build,seed,,587,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.3089],    liq_perc_days [cutoff: 90, got: 89.8305, r: liq_perc_days],  ",hard check: liquidity_check_pass; mf_sdp_check_all_cap
+JKCEMENT,J K Cement Ltd,cement,cement,seed,,230,,    ,
+JKIL,J Kumar Infraprojects Ltd,epc,epc,seed,,1021,,    ,over rank cap (1021.0)
+JKLAKSHMI,JK Lakshmi Cement Limited,cement,cement,seed,,737,,    ,
+JPPOWER,Jaiprakash Power Ventures Ltd,power_generation,generation,seed,,634,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.4995],  promoter_pledged [cutoff: 39.4469, got: 79.1995], pledged_shareholding [cutoff: 17.1442, got: 19.0079],    ",hard check: promoter_pledge_flag; mf_sdp_check_all_cap
+JSWCEMENT,JSW Cement Ltd,cement,cement,seed,,406,,    ,
+JSWENERGY,JSW Energy Ltd,power_generation,generation,seed,,129,,"sdp_gt100 [cutoff: 0.2, got: 0.2662],     ",hard check: mf_sdp_check_all_cap
+JSWINFRA,JSW Infrastructure Limited,ports,ports_airports,held,0.0693,142,,    ,
+JWL,Jupiter Wagons Ltd,rail_govt,transport_build,seed,,638,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.7744], sdp_gt100 [cutoff: 0.2, got: 0.2396],     ",hard check: mf_sdp_check_all_cap
+KEC,KEC International Ltd,epc,epc,seed,,679,,    ,
+KEI,KEI Industries Ltd,cables_wires,cables_wires,held,0.0599,253,ai_dc,    ,
+KIRLOSENG,Kirloskar Oil Engines Ltd,capital_goods,electrical_equipment,seed,,320,ai_dc,    ,
+KNRCON,KNR Constructions Ltd,roads,transport_build,seed,,1085,,    ,over rank cap (1085.0)
+KPIGREEN,KPI Green Energy Ltd,renewable_ipp,generation,seed,,774,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.1401], sdp_gt100 [cutoff: 0.2, got: 0.5607],  promoter_pledged [cutoff: 39.4469, got: 44.743], pledged_shareholding [cutoff: 17.1442, got: 22.105],    ",hard check: promoter_pledge_flag; mf_sdp_check_all_cap
+KPIL,Kalpataru Projects International Limited,epc,epc,seed,,353,,    ,
+LT,Larsen and Toubro Ltd,epc,epc,held,0.076,9,ai_dc,    ,
+MANGLMCEM,Mangalam Cement Ltd,cement,cement,seed,,1146,,    ,over rank cap (1146.0)
+NBCC,NBCC (India) Ltd,rail_govt,transport_build,seed,,373,,    ,
+NCC,NCC Ltd,epc,epc,held,0.0654,664,,    ,
+NHPC,NHPC Ltd,power_generation,generation,seed,,145,,    ,
+NTPC,NTPC Ltd,power_generation,generation,held,0.07,29,,    ,
+NTPCGREEN,Ntpc Green Energy Ltd,renewable_ipp,generation,seed,,165,,"sdp_gt100 [cutoff: 0.2, got: 0.2203],     ",hard check: mf_sdp_check_all_cap
+NUVOCO,Nuvoco Vistas Corporation Ltd,cement,cement,seed,,521,,    ,
+PNCINFRA,PNC Infratech Ltd,roads,transport_build,seed,,1055,,    ,over rank cap (1055.0)
+POLYCAB,Polycab India Limited,cables_wires,cables_wires,held,0.0646,101,ai_dc,    ,
+POWERGRID,Power Grid Corporation of India Limited,transmission,networks,held,0.1155,35,,    ,
+POWERICA,Powerica Ltd,capital_goods,electrical_equipment,seed,,781,,    ,
+POWERINDIA,Hitachi Energy India Ltd,heavy_electrical,electrical_equipment,seed,,72,ai_dc,    ,
+POWERMECH,Power Mech Projects Ltd,epc,epc,seed,,675,ai_dc,    ,
+PREMIERENE,Premier Energies Ltd,renewable_equipment,renewable_equipment,seed,,249,,    ,
+PSPPROJECT,PSP Projects Ltd,epc,epc,seed,,1056,,    ,over rank cap (1056.0)
+QPOWER,Quality Power Electrical Equipments Ltd,heavy_electrical,electrical_equipment,seed,,508,,    ,
+RAMCOCEM,The Ramco Cements Limited,cement,cement,seed,,386,,    ,
+RPOWER,Reliance Power Ltd,power_generation,generation,seed,,704,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.5437], sdp_gt100 [cutoff: 0.2, got: 0.26],     ",hard check: mf_sdp_check_all_cap
+RRKABEL,R R Kabel Ltd,cables_wires,cables_wires,seed,,384,,    ,
+RTNPOWER,RattanIndia Power Limited,power_generation,generation,seed,,1007,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.136],  promoter_pledged [cutoff: 39.4469, got: 43.1224], pledged_shareholding [cutoff: 17.1442, got: 19],    ",over rank cap (1007.0); hard check: promoter_pledge_flag; mf_sdp_check_all_cap
+RVNL,Rail Vikas Nigam Ltd,rail_govt,transport_build,seed,,245,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.3512],     ",hard check: mf_sdp_check_all_cap
+SAATVIKGL,Saatvik Green Energy Ltd,renewable_equipment,renewable_equipment,seed,,822,ai_dc,    ,
+SCHNEIDER,Schneider Electric Infrastructure Ltd,heavy_electrical,electrical_equipment,seed,,315,ai_dc,    ,
+SHILCTECH,Shilchar Technologies Ltd,heavy_electrical,electrical_equipment,seed,,991,ai_dc,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.1019],     ",near the cap (991); hard check: mf_sdp_check_all_cap
+SHREECEM,Shree Cement Ltd,cement,cement,seed,,130,,    ,
+SIEMENS,Siemens Ltd,heavy_electrical,electrical_equipment,held,0.03,78,ai_dc,    ,
+SJVN,SJVN Ltd,power_generation,generation,seed,,363,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.9234], sdp_gt100 [cutoff: 0.2, got: 0.2914],     ",hard check: mf_sdp_check_all_cap
+SKIPPER,Skipper Ltd,epc,epc,seed,,767,,"mf_shareholding_gt100 [cutoff: 2.5, got: 2.0575],    liq_perc_days [cutoff: 90, got: 88.1356, r: liq_perc_days],  ",hard check: liquidity_check_pass; mf_sdp_check_all_cap
+STARCEMENT,Star Cement Ltd,cement,cement,seed,,723,,"mf_shareholding_gt100 [cutoff: 2.5, got: 2.4917],     ",hard check: mf_sdp_check_all_cap
+SUZLON,Suzlon Energy Limited,renewable_equipment,renewable_equipment,seed,,211,ai_dc,    ,
+SWSOLAR,Sterling and Wilson Renewable Energy Ltd,renewable_equipment,renewable_equipment,seed,,947,ai_dc,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.8391],     ",hard check: mf_sdp_check_all_cap
+TARIL,Transformers and Rectifiers (India) Ltd,heavy_electrical,electrical_equipment,seed,,631,,"mf_shareholding_gt100 [cutoff: 2.5, got: 1.1191],     ",hard check: mf_sdp_check_all_cap
+TATAPOWER,Tata Power Company Ltd,power_generation,generation,seed,,114,ai_dc,    ,
+TDPOWERSYS,TD Power Systems Ltd,heavy_electrical,electrical_equipment,seed,,364,ai_dc,    ,
+TECHNOE,Techno Electric & Engineering Company Ltd,epc,epc,held,0.0593,557,ai_dc,    ,
+TEXRAIL,Texmaco Rail & Engineering Limited,rail_govt,transport_build,seed,,839,,    ,
+THERMAX,Thermax Limited,capital_goods,electrical_equipment,seed,,292,,    ,
+TITAGARH,Titagarh Rail Systems Ltd,rail_govt,transport_build,seed,,584,,    ,
+TORNTPOWER,Torrent Power Ltd,power_generation,generation,seed,,181,,    ,
+TRANSRAILL,Transrail Lighting Ltd,epc,epc,seed,,798,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.0782],     ",hard check: mf_sdp_check_all_cap
+TRITURBINE,Triveni Turbine Ltd,heavy_electrical,electrical_equipment,seed,,473,,    ,
+ULTRACEMCO,UltraTech Cement Ltd,cement,cement,held,0.0892,24,,    ,
+UTLSOLAR,Fujiyama Power Systems Ltd,renewable_equipment,renewable_equipment,seed,,627,,"   liq_perc_days [cutoff: 90, got: 89.8305, r: liq_perc_days],  ",hard check: liquidity_check_pass
+VIKRAMSOLR,Vikram Solar Ltd,renewable_equipment,renewable_equipment,seed,,845,,    ,
+VOLTAMP,Voltamp Transformers Ltd,heavy_electrical,electrical_equipment,seed,,603,,    ,
+WAAREEENER,Waaree Energies Ltd,renewable_equipment,renewable_equipment,seed,,167,ai_dc,    ,
+WABAG,VA TECH WABAG LIMITED,water,epc,seed,,561,,    ,
+WELENT,Welspun Enterprises Limited,epc,epc,seed,,601,,    ,

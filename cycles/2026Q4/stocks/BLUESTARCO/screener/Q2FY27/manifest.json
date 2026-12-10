@@ -1,0 +1,16 @@
+{
+  "ticker": "BLUESTARCO",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/BLUESTARCO/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5739eb40-9265-45c2-a015-d74bd830312f.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23366096/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e3295d0-9d1e-40c1-89e6-eb5d1538ec46.pdf",
+    "rec": "https://resources.bluestarindia.com/Earnings_call_recording_Q2_FY_27_7c452c189b.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

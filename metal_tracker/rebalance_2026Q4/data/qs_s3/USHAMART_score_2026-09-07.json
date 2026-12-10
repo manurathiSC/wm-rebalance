@@ -1,0 +1,123 @@
+{
+  "part": "combined",
+  "ticker": "USHAMART",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Industrial manufacturing — steel wire ropes and specialty wires",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 7,
+  "nns": 3,
+  "qs_weighted": 6.7,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [],
+  "caps_applied": [
+    "NNS capped at 3: ED/CBI enforcement action and asset attachment reported in news theme_details (formal proceedings under PMLA/PCA/IPC)",
+    "Composite ceiling: worst dimension NNS=3 capped QS at 5.9 (uncapped would be 6.7)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered step-up in profitability: revenue ₹1,033 cr (+16% YoY), operating EBITDA ₹208 cr (+44% YoY), margin expanded to 20.1% (+380 bps)",
+      "Capacity-led growth visibility: FY27 capex ₹250–300 cr including ~6,000 MTPA elevator rope expansion with commissioning starting Oct and full completion by Q1 FY28",
+      "Guidance reiterated with delivery behind it: 10–12% volume growth and ~15% value growth; management calls 20% EBITDA margin a minimum base",
+      "New product traction evidenced: plasticated LRPC posted highest-ever quarter and secured first international order for stay-cable application; targeting full utilization of 6,000 tons next year",
+      "Wires scaling with exports opportunity: volumes +~19% YoY and revenue +~32% YoY, supporting a broader growth platform beyond core ropes",
+      "Financial strength supports investment: positive FCF (₹135 cr), net cash ~₹465 cr, and long-term rating upgraded to IND AA- (Stable)",
+      "Ongoing customer approvals driving entry barriers and conversion: adding ~10–12 new customers every few months with global design/qualification enabling specialty mix shift"
+    ],
+    "rss": [
+      "Regional disruption crystallized: Middle East rope volumes down ~28% due to geopolitical conflict, stalled projects and cautious stocking",
+      "Project-linked softness: LRPC realizations under pressure (blended ~₹79,000/ton) amid monsoon and project execution slowdown in certain states",
+      "Structural exposure to project cycles and conversion risk noted by management, including Asia-Pacific project delays",
+      "Non-core cables business lacks a long-term role; potential repurposing under evaluation, indicating strategic uncertainty for that segment",
+      "Mitigations articulated and partly evidenced: India, US and Europe growth offset Middle East weakness; EBITDA margin maintained at 20.1% with input-cost pass-through and mix improvements",
+      "Guidance maintained (10–12% volume, ~15% value; 20%+ margin base) despite regional headwinds, indicating management views risks as contained",
+      "Proactive responses underway: Thailand profitability repositioning plan over next 2–3 quarters; CBAM exposure assessment ahead of FY28 to limit potential cost impact"
+    ],
+    "bos": [
+      "BUY rating reiterated with an increased TP to INR 594 (from INR 585) based on 25x Sep'28 EPS, signalling stronger earnings conviction",
+      "Specific catalysts named: commercial approvals and scale-up of Plasticated LRPC, including the company’s first international order",
+      "Phased commissioning of elevator rope capacity and other specialised rope additions cited as concrete execution milestones",
+      "OceanFibre ramp and targeted international growth flagged as incremental high-value product drivers",
+      "Thesis is differentiated around NSR-led premiumisation and sustained high-teens to 20%+ EBITDA margins (Q1FY27 EBITDA margin at 20.1%) rather than generic volume growth",
+      "Broker upgrades near-term EBITDA forecasts and ties upside to mix/pricing power and execution of approvals/capacity ramps"
+    ],
+    "brs": [
+      "Regulatory risk highlighted: CBAM/HS code changes could disrupt exports or product flows, a structural external headwind to the export thesis",
+      "Execution/approval risk: pending formal approvals/documentation for Plasticated LRPC could delay commercialisation, with the broker noting delays would materially impair revenue/margin trajectories",
+      "Capacity/execution constraints: elevator rope capacity limits and risk around on-schedule commissioning could cap ability to capture OEM demand",
+      "Sensitivity of estimates to NSR and product mix acknowledged — reversal in pricing/premiumisation would necessitate forecast and valuation revisions",
+      "Geopolitical risk in the Middle East already impacting regional volumes, adding external demand uncertainty",
+      "Working-capital and cash-conversion pressure flagged if collections/inventory turns slip, which could stress FCF/leverage assumptions"
+    ],
+    "nps": [
+      "Q1 FY27 consolidated print: revenue from continuing operations up 16.43% YoY to Rs 10.33 billion; PBT up 42.05% YoY to Rs 1.84 billion (2026-07-27; margin ≈ +0.4)",
+      "Core Wire & Wire Ropes segment strength: revenue up 17.26% YoY to Rs 10.21 billion; segment profit before tax and finance costs up 41.44% to Rs 1.92 billion (2026-07-27; margin ≈ +0.6)",
+      "Share price reaction: stock up ~3.6% in pre-open trade attributed to a rise in quarterly profit, signaling positive investor read-through (2026-07-28; margin ≈ +0.85)"
+    ],
+    "nns": [
+      "Ongoing ED and CBI proceedings with attachment of Ranchi land parcels valued at Rs 19.04 billion (19,037 lakhs) reported within the window (2026-07-27)",
+      "Actions cited under the Prevention of Money Laundering Act, 2002, Prevention of Corruption Act, 1988, and the IPC—indicating formal enforcement with real consequences",
+      "Management disclosure that no financial adjustments are made yet underscores the matter is unresolved and potentially material pending outcome",
+      "This enforcement action is the most significant negative item in the period; other coverage focuses on operating performance rather than comparable negatives"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 35,
+      "broker": 39,
+      "news": 0
+    },
+    "max_age_days": 39,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/USHAMART/concall/Q1FY27/score_6a715f174e7abff3c6eab98d.json",
+      "anchor_date": "2026-08-03T19:33:18.000Z",
+      "age_days": 35,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a715f174e7abff3c6eab98d",
+        "run_name": "USHAMART_Q1FY27_6a715f174e7abff3c6eab98d"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/USHAMART/broker/Q1FY27/score_8501767ad3838a3c2d14fabc_n1.json",
+      "anchor_date": "2026-07-30",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "8501767ad3838a3c2d14fabc"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/USHAMART/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

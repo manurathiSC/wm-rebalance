@@ -1,0 +1,16 @@
+{
+  "ticker": "NCC",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/NCC/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e8278340-f216-43ef-83cf-585f59c8d9a4.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23386931/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fb820edf-f0db-47ba-bf21-07aee1e35a8b.pdf",
+    "rec": "https://www.ncclimited.com/analysts-column/audio/Audio_06112026.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

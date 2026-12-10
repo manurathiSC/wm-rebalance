@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "MINDSPACE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for MINDSPACE"
+    ],
+    "rss": [
+      "no concall score found for MINDSPACE"
+    ],
+    "bos": [
+      "no broker score for MINDSPACE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for MINDSPACE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q1 FY27 acquisitions of Commerzone Pallikaranai and One Radial in Chennai added 5.2 million sq ft, making Mindspace one of the city's top two office asset owners (article dated 2026-10-12)",
+      "Post-acquisition scale in Chennai: 6.3 million sq ft leasable area (5.1 million completed, 1.2 million under construction), a material expansion that is company-specific and already consummated",
+      "Secured a 10-year lease with BNP Paribas for ~500,000 sq ft across four floors at One Radial, providing long-term income visibility and evidencing GCC/MNC demand (2026-10-12)",
+      "Exploring up to Rs 8.5 billion in 2–3 year bonds (quarterly coupons) for debt repayment, acquisitions, SPV funding and general purposes; follows Rs 5 billion raised on Aug 27 at 7.6335%, indicating active, supportive capital management (2026-09-29)"
+    ],
+    "nns": [
+      "No articles within the window report company-specific disputes, missed milestones, defaults, investigations, or executive exits",
+      "No enforcement or fraud cues (CBI/SEBI/ED/IT, accounting irregularities) present in any theme_name or theme_details; no bankruptcy/default mentions",
+      "Debt issuance coverage (2026-09-29) frames funding as strategic and routine (tenor 2–3 years, prior raise at 7.6335%), not distress-related",
+      "All retrieved items are positively skewed (margins ≥ +0.5) and describe specific positives (major acquisitions, a 10-year BNP Paribas lease), with no offsetting negative developments in the same period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for MINDSPACE"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for MINDSPACE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MINDSPACE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

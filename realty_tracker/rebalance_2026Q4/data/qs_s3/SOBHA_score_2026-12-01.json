@@ -1,0 +1,107 @@
+{
+  "part": "combined",
+  "ticker": "SOBHA",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 5,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for SOBHA in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for SOBHA in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Both Emkay (TP Rs1,900) and Nuvama (TP Rs1,680) reiterate Buy with substantial implied upside versus CMP ~Rs1,178 (+61% Emkay; +38% in earlier Nuvama note), signalling strong conviction",
+      "Named, dated catalyst corroborated across brokers: execution of a large H2FY27 launch pipeline of ~11–12 msf with GDV ~Rs180bn expected to lift pre-sales and revenue recognition (Emkay and Nuvama)",
+      "Delivery-linked margin inflection explicitly flagged: Emkay cites EBITDA margin >15% in 2H FY27 and >20% from FY28 as deliveries commence (~6 msf FY27E deliveries)",
+      "Multi-year revenue visibility from sizeable backlog conversion: Nuvama cites revenue yet-to-be-recognised of ~Rs220.4bn to be converted via completions/handovers",
+      "Collections and balance sheet support the scale-up: Nuvama highlights net-debt-to-equity of -0.07x (net cash ~Rs3.2bn) with H1FY27 collections ~Rs40bn underpinning funding for launches",
+      "Specific SOTP/NAV-led valuation frameworks (EV/embedded EBITDA at Emkay; NAV-based TP at Nuvama) tie upside to identifiable drivers — backlog monetisation, deliveries, and rental/contracting add-ons"
+    ],
+    "brs": [
+      "Structural concentration and land-bank risk flagged: Nuvama highlights a large, concentrated land bank with depressed return ratios and uncertain near-term monetisation (e.g., Hoskote), elevating execution/returns risk",
+      "Geographic concentration material: ~60% of sales from Bengaluru (Nuvama), increasing sensitivity to a single market’s demand and approvals",
+      "Cash flow strain potential from land capex: Nuvama notes elevated land payments (~Rs6.2bn in Q2) creating episodic net cash outflows despite net-cash status; sustainability depends on robust collections",
+      "Revenue recognition timing risk: Emkay and Nuvama note recognition tied to customer handovers, causing quarterly volatility (Q2FY27 revenue fell QoQ even as margins improved)",
+      "Inventory monetisation sensitivity: Emkay flags high unsold inventory (unsold inventory ~Rs185bn; unsold area ~14.5 msf per Nuvama) which could weigh on monetisation if sales slow",
+      "Despite these risks, broker sentiment is aligned on Buy with maintained targets and no governance/legal issues raised, indicating risks are real but seen as manageable (no enforcement/fraud flags)"
+    ],
+    "nps": [
+      "Record H1FY27 pre-sales of Rs 5,862 crore (+47% YoY) and Q2FY27 pre-sales of Rs 2,206 crore (+16% YoY), with 3.76 msf sold — company-specific sales outperformance; items clear the +0.2 margin filter (positive 0.9–1.0, negative ~0.0)",
+      "Articles explicitly cite Sobha’s “highest-ever sale value” of Rs 5,862 crore, reinforcing record momentum with strong positive margins (+0.85 to +1.0)",
+      "Guidance/pipeline within the window: met 59% of FY27 guidance in H1 and HDFC Securities expects Sobha to beat its Rs 10,000 crore FY27 target; planned launches of 21 msf with GDV of Rs 29,600 crore — concrete company-named catalysts",
+      "Small strategic move: acquisition of the Fire & Safety division for Rs 127 million (margin +0.2) adds capability, albeit modest in scale"
+    ],
+    "nns": [
+      "Quarterly print reported net profit down 54.6% YoY and revenue down 31.3% YoY, with the stock falling 4.3% to its lowest since Apr-2025 and shares -23.7% YTD — clear company-specific negative; items carry margin ≈ −0.3",
+      "Persistent margin pressure highlighted: reported margins in single digits (9.3% in FY26) and stock underperformance vs Nifty Realty — article margin at the −0.2 threshold qualifies for NNS pool",
+      "Demand risk flagged in core market: monitoring potential AI-led second-order effects on Bengaluru real estate demand and affordability concerns — margin ≈ −0.6",
+      "No mentions of enforcement action, fraud, or default in any article; thus no automatic caps apply; negatives are operational/financial rather than regulatory"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 42,
+      "news": 0
+    },
+    "max_age_days": 42,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for SOBHA in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SOBHA/broker/Q2FY27/score_c2babee7aa8178fa3958bad3_n3.json",
+      "anchor_date": "2026-10-20",
+      "age_days": 42,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "c2babee7aa8178fa3958bad3",
+          "113b5097a4927b88c4ef7e06",
+          "063ce0e25cf99a653dcdd8e1"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SOBHA/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

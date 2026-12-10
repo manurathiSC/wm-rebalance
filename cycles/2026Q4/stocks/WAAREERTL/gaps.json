@@ -1,0 +1,65 @@
+[
+ {
+  "ticker": "WAAREERTL",
+  "field": "broker",
+  "why_needed": "street view",
+  "tried": "S3 Q2FY27 + UNKNOWN",
+  "status": "none this quarter"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "ppt_s3",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in PDF (raw text)"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:Order inflow",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:Order book and book-to-bill",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:Revenue growth vs guidance",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:EBITDA margin vs guidance",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:Working capital",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:Net debt",
+  "why_needed": "epc mark",
+  "tried": "",
+  "status": "to extract by the stock agent (pack has the FY-end DB figure at 31-Mar-26; the company's later figure is still needed)"
+ },
+ {
+  "ticker": "WAAREERTL",
+  "field": "kpi:DC / C&I green-power orders",
+  "why_needed": "renewable_power_for_dc mark",
+  "tried": "",
+  "status": "to extract by the stock agent"
+ }
+]

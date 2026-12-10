@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Data Center Portfolio — Deep Research</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Mono:wght@300;400;500&family=Lato:wght@300;400;700&display=swap');
+
+  :root {
+    --bg: #0a0c0f;
+    --surface: #111418;
+    --surface2: #181d24;
+    --border: #1e2530;
+    --accent: #00d4aa;
+    --accent2: #4a9eff;
+    --accent3: #f7c948;
+    --danger: #ff4d6a;
+    --text: #e8edf5;
+    --text-muted: #7a8a9a;
+    --text-dim: #4a5a6a;
+    --pure-play: #00d4aa;
+    --medium: #4a9eff;
+    --high: #f7c948;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 80px 60px 60px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0,212,170,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    max-width: 700px;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero-sub {
+    color: var(--text-muted);
+    font-size: 16px;
+    max-width: 580px;
+    margin-bottom: 40px;
+  }
+  .meta-strip {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .meta-item { display: flex; flex-direction: column; gap: 4px; }
+  .meta-key {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+  }
+  .meta-val {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--text);
+  }
+
+  /* DC FIT BADGES */
+  .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+  .badge-pure { background: rgba(0,212,170,0.15); color: var(--pure-play); border: 1px solid rgba(0,212,170,0.3); }
+  .badge-medium { background: rgba(74,158,255,0.12); color: var(--medium); border: 1px solid rgba(74,158,255,0.25); }
+  .badge-high { background: rgba(247,201,72,0.12); color: var(--high); border: 1px solid rgba(247,201,72,0.25); }
+
+  /* NAVIGATION */
+  .toc {
+    padding: 32px 60px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .toc-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+  .toc a {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 4px 10px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    transition: all 0.2s;
+  }
+  .toc a:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* COMPANY CARD */
+  .company {
+    padding: 56px 60px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .company:nth-child(even) { background: rgba(255,255,255,0.01); }
+
+  .company-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 36px;
+  }
+  .company-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--text-dim);
+    letter-spacing: 0.15em;
+    margin-bottom: 8px;
+  }
+  .company-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .company-ticker {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+  }
+  .company-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+  .company-role {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--text-muted);
+    text-align: right;
+    max-width: 200px;
+    line-height: 1.4;
+  }
+
+  /* FINANCIALS TABLE */
+  .fin-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 32px;
+  }
+  .fin-cell {
+    background: var(--surface);
+    padding: 18px 20px;
+  }
+  .fin-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .fin-val {
+    font-family: 'DM Mono', monospace;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .fin-change {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    margin-top: 4px;
+  }
+  .up { color: var(--accent); }
+  .down { color: var(--danger); }
+
+  /* SECTIONS */
+  .sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .section-full { grid-column: 1 / -1; }
+
+  .section-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 24px;
+  }
+  .section-head {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-head::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .bull .section-head { color: var(--accent); }
+  .bear .section-head { color: var(--danger); }
+  .dc .section-head { color: var(--accent2); }
+  .biz .section-head { color: var(--high); }
+  .verdict .section-head { color: var(--text-muted); }
+
+  .section-box p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  .section-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .section-box li {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    padding-left: 16px;
+    position: relative;
+  }
+  .section-box li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    font-size: 11px;
+  }
+  .bull li::before { color: var(--accent); }
+  .bear li::before { color: var(--danger); }
+  .dc li::before { color: var(--accent2); }
+  .biz li::before { color: var(--high); }
+
+  strong { color: var(--text); font-weight: 700; }
+
+  /* VERDICT STRIP */
+  .verdict-strip {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .verdict-icon {
+    font-size: 20px;
+    margin-top: 2px;
+  }
+  .verdict-text {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+  .verdict-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* DIVIDER */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+    margin: 0;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 40px 60px;
+    color: var(--text-dim);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    line-height: 1.8;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 768px) {
+    .hero, .company, .toc { padding: 40px 24px; }
+    .hero h1 { font-size: 32px; }
+    .fin-grid { grid-template-columns: 1fr 1fr; }
+    .sections { grid-template-columns: 1fr; }
+    .company-header { grid-template-columns: 1fr; }
+    .company-meta { align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-label">Equity Research · Data Center Thematic Portfolio</div>
+  <h1>India Data Center<br><em>Infrastructure Basket</em></h1>
+  <p class="hero-sub">Deep-dive analysis of 13 companies across the data center value chain — compute, power, cooling, cables, real estate, and connectivity — with financials, DC-specific exposure, investment thesis, and key risks.</p>
+  <div class="meta-strip">
+    <div class="meta-item">
+      <span class="meta-key">Companies</span>
+      <span class="meta-val">13</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-key">Data as of</span>
+      <span class="meta-val">June 2026</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-key">Coverage Period</span>
+      <span class="meta-val">FY25 – FY26</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-key">DC Fit Ratings</span>
+      <span class="meta-val">Pure Play · High · Medium</span>
+    </div>
+  </div>
+</section>
+
+<!-- TOC -->
+<nav class="toc">
+  <span class="toc-label">Jump to</span>
+  <a href="#netweb">Netweb Tech</a>
+  <a href="#apar">Apar Industries</a>
+  <a href="#kei">KEI Industries</a>
+  <a href="#lt">L&T</a>
+  <a href="#tatacomm">Tata Comm.</a>
+  <a href="#bluestar">Blue Star</a>
+  <a href="#technoelec">Techno Electric</a>
+  <a href="#anantraj">Anant Raj</a>
+  <a href="#hitachienergy">Hitachi Energy</a>
+  <a href="#schneider">Schneider Infra</a>
+  <a href="#cummins">Cummins India</a>
+  <a href="#abb">ABB India</a>
+  <a href="#siemens">Siemens India</a>
+</nav>
+
+<!-- ========== 1. NETWEB TECHNOLOGIES ========== -->
+<section class="company" id="netweb">
+  <div class="company-header">
+    <div>
+      <div class="company-num">01 / 13</div>
+      <div class="company-title">Netweb Technologies</div>
+      <div class="company-ticker">NSE: NETWEB · NETE.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-pure">Pure Play DC</span>
+      <div class="company-role">AI Servers · HPC Systems · Storage · Networking</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Revenue</div>
+      <div class="fin-val">₹2,184 Cr</div>
+      <div class="fin-change up">+90% YoY (Q3 annualised)</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Net Profit</div>
+      <div class="fin-val">₹206 Cr</div>
+      <div class="fin-change up">Full yr PAT ₹205.8 Cr</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Q3 FY26 Revenue</div>
+      <div class="fin-val">₹812 Cr</div>
+      <div class="fin-change up">+142% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Net Margin (Q3)</div>
+      <div class="fin-val">9.0%</div>
+      <div class="fin-change up">ROCE: 37.5%</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>India's only listed <strong>indigenous high-end server and HPC manufacturer</strong> — directly competes in the AI training cluster market</li>
+        <li>AI Systems revenue grew <strong>112% YoY in FY25</strong>, rising to 14.8% of operating revenue; accelerating further in FY26</li>
+        <li>Pure-play bet on India's AI infra build-out — supplies GPU servers, storage clusters, and networking systems to data centers</li>
+        <li>New appointments of CSO and VP-Technology signal an aggressive push into <strong>AI, cloud computing, and indigenous tech</strong></li>
+        <li>Appointed M/s. Sankalp as internal auditor as the company formalises governance ahead of scale-up</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li>Business is essentially <strong>mono-segment</strong> — compute (servers, storage, networking). No other meaningful revenue line</li>
+        <li>Serves HPC-intensive sectors: defence R&D, national supercomputing missions, academic research, BFSI</li>
+        <li>Strong domestic brand built through government compute contracts — not a white-box reseller</li>
+        <li>Transitioning to weighted-average inventory method: normalises reporting vs peers, not a quality concern</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li><strong>Only listed pure-play AI server maker in India</strong> — unique exposure impossible to replicate via global names</li>
+        <li>Revenue trajectory explosive: from ₹724 Cr (FY24) → ₹1,149 Cr (FY25) → ₹2,184 Cr (FY26) — tripling in two years</li>
+        <li>India's 'Make in India' push in semiconductors/AI infra gives Netweb a policy tailwind competitors can't match</li>
+        <li>ROCE at 37.5% is best-in-class for a hardware manufacturer of this scale</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>Concentration risk is extreme</strong>: single-product, single-sector — any AI capex freeze would devastate top line</li>
+        <li>Revenue is lumpy and order-driven — Q3 FY26 at ₹812 Cr vs prior quarters significantly lower shows volatility</li>
+        <li><strong>Net margins compressed to ~9%</strong> as the company scales — hardware economics may not improve dramatically</li>
+        <li>Promoter holding declined 4%+ last quarter — worth monitoring for further dilution signals</li>
+        <li>Market cap at ₹27,247 Cr on ~₹206 Cr PAT implies a <strong>~132x PE</strong> — priced for flawless execution</li>
+        <li>Competitive moat unclear against global OEMs if import duties ease</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — Core DC Position</div>
+        <div class="verdict-text">Netweb is the most direct single-stock bet on India's AI infrastructure build-out. The revenue compounding is real and the DC Fit is unambiguous. Size it carefully given the valuation and lumpiness — it belongs in the portfolio as a high-conviction, higher-volatility core holding. The primary monitorable is quarterly order book and AI Systems revenue share.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 2. APAR INDUSTRIES ========== -->
+<section class="company" id="apar">
+  <div class="company-header">
+    <div>
+      <div class="company-num">02 / 13</div>
+      <div class="company-title">Apar Industries</div>
+      <div class="company-ticker">NSE: APARINDS · APAR.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Conductors · Specialty Cables · Transformer Oils</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Revenue</div>
+      <div class="fin-val">₹22,902 Cr</div>
+      <div class="fin-change up">+23.3% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 PAT</div>
+      <div class="fin-val">₹977 Cr</div>
+      <div class="fin-change up">+19% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Conductor Revenue FY26</div>
+      <div class="fin-val">₹12,712 Cr</div>
+      <div class="fin-change up">+32.7% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">EBITDA Margin</div>
+      <div class="fin-val">8–9%</div>
+      <div class="fin-change">Export mix: 27.6%</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Data centers require <strong>high-capacity power transmission cables</strong> and specialty conductors — both core Apar products</li>
+        <li>Apar is the <strong>world's largest manufacturer of aluminium and alloy conductors</strong> — critical for grid expansion serving data center clusters</li>
+        <li>Cable segment (₹6,220 Cr FY26, +25.8%) supplies DC-grade power and data cables; renewable energy cables for DC power purchase agreements</li>
+        <li>Global data center capex supercycle is a direct demand driver — Antique estimates 18-25% revenue CAGR for Apar through FY28</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Conductors (55% of revenue)</strong>: T&D infrastructure, renewable energy evacuation, exports to US/Europe — structural multi-year tailwind</li>
+        <li><strong>Specialty Oils (20%)</strong>: Transformer oils for utilities globally; India's largest and world's 3rd-largest producer. Margins can compress on crude volatility</li>
+        <li><strong>Cables (27%)</strong>: Power cables, telecom, renewable, and export-oriented. US business surged 49.7% YoY in FY26 — tariff tailwind but also risk</li>
+        <li>Export mix at 27-32% adds FX exposure; US tariff regime creates uncertainty for export sustainability</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Diversified infrastructure materials play — benefits from <strong>T&D, renewables, AND data centers</strong> simultaneously</li>
+        <li>World's largest conductor manufacturer: supply chain moat in a market with structural multi-decade demand</li>
+        <li>Highest-ever revenue and profits in FY26; conductor EBITDA/tonne at premium levels</li>
+        <li>Antique forecasts 18% revenue / 25% PAT CAGR through FY28 — earnings growth likely to re-rate multiples</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC exposure is indirect</strong> — Apar doesn't sell to DCs directly; it supplies to T&D/EPC contractors who then serve DCs</li>
+        <li>EBITDA margins are thin at 8-9% — commodity pass-through model means profitability is vulnerable to aluminium/copper price swings</li>
+        <li>US export surge partly attributable to tariff pre-buying — may not sustain; 13% YoY decline in exports in Q3 FY26 is a warning sign</li>
+        <li>Specialty oils segment is commoditised and volatile; not a growth driver</li>
+        <li>High debt not an issue currently but capex intensity rising (₹1,300 Cr planned)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — T&D Infrastructure Proxy</div>
+        <div class="verdict-text">Apar is a well-run industrial compounder with genuine structural tailwinds across conductors and cables. The DC linkage is real but indirect — treat it as a power infrastructure play that benefits as data centers expand grid demand, not a pure DC name. Strong financials, global scale, and diversification make it a lower-volatility way to own the "power for AI" theme.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3. KEI INDUSTRIES ========== -->
+<section class="company" id="kei">
+  <div class="company-header">
+    <div>
+      <div class="company-num">03 / 13</div>
+      <div class="company-title">KEI Industries</div>
+      <div class="company-ticker">NSE: KEINDUSTRIES · KEIN.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">EHV/MV/LV Cables · Wires · EPC</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Revenue</div>
+      <div class="fin-val">₹11,746 Cr</div>
+      <div class="fin-change up">+20.7% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 PAT</div>
+      <div class="fin-val">₹918 Cr</div>
+      <div class="fin-change up">+25% YoY est.</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 EBITDA</div>
+      <div class="fin-val">₹1,387 Cr</div>
+      <div class="fin-change up">+30.6% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Order Book</div>
+      <div class="fin-val">₹3,585 Cr</div>
+      <div class="fin-change">EHV up 64% YoY Q4</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>India's data center build-out (targeting 8-10 GW by 2030) implies a <strong>₹25,000 Cr cable demand opportunity</strong> for the wires & cables industry</li>
+        <li>KEI holds <strong>11-13% market share</strong> in institutional cables — directly in line for large DC cabling contracts</li>
+        <li>Extra High Voltage (EHV) cables — KC's strongest and highest-margin product — are <strong>essential for DC power delivery systems</strong></li>
+        <li>Domestic institutional EHV cable sales grew <strong>64% YoY in Q4 FY26</strong> — data center demand a key driver</li>
+        <li>New Sanand (Gujarat) plant expansion targets capacity for large institutional and export orders including DC projects</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Cables & Wires (95%+ of revenue)</strong>: Institutional (power, infra, EHV) + Retail (dealers, housing, commercial). Balanced between high-margin institutional and volume retail</li>
+        <li><strong>EPC segment</strong>: Small but growing (+71.9% YoY in Q4), provides integrated turnkey cable laying services</li>
+        <li><strong>Stainless Steel Wires</strong>: Niche, high-margin segment; +21% YoY Q4</li>
+        <li>Exports at all-time high (₹472 Cr Q2); driven by Middle East, Southeast Asia, and expanding US market</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Best-in-class EBITDA margin expansion (+30.6% EBITDA growth vs +20.7% revenue) — operating leverage is real</li>
+        <li>EHV cable expertise gives KEI access to the <strong>highest-value segment</strong> of the DC cabling market</li>
+        <li>Debt-free balance sheet with strong operating cash flow — financial discipline rarely seen at this scale</li>
+        <li>Management guidance of 18-20% revenue growth through FY27 — credible given order book and capacity expansion</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC exposure is indirect and competitive</strong>: Polycab, Havells, and RR Kabel are all competing for the same contracts</li>
+        <li>Morgan Stanley downgraded post Q4 FY26 to Equal-weight: <strong>stock up ~35% in recent months, risk-reward balanced</strong></li>
+        <li>Volume growth partially masked by commodity tailwinds (copper prices); real volume data weaker than headline numbers suggest</li>
+        <li>Retail segment (housing/construction) sees slower growth and is subject to real-estate cycle risk</li>
+        <li>EPC business, while growing, has lower margins and execution risk</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — Quality Cable Compounder</div>
+        <div class="verdict-text">KEI is India's best-managed cable company and will benefit meaningfully from the DC buildout through EHV cable demand. The valuation has moved up but earnings are genuinely growing at a strong clip. EHV cables are the cleanest and most direct DC exposure within the wires & cables segment. A recent Morgan Stanley downgrade to equal-weight suggests position sizing should be moderate; treat as an infrastructure compounder, not a high-octane DC play.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 4. LARSEN & TOUBRO ========== -->
+<section class="company" id="lt">
+  <div class="company-header">
+    <div>
+      <div class="company-num">04 / 13</div>
+      <div class="company-title">Larsen & Toubro</div>
+      <div class="company-ticker">NSE: LT · LART.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">DC EPC Constructor · Cloudfiniti (DC Owner/Operator)</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Group Revenue</div>
+      <div class="fin-val">₹2,85,874 Cr</div>
+      <div class="fin-change up">+12% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Recurring PAT</div>
+      <div class="fin-val">₹17,238 Cr</div>
+      <div class="fin-change up">+18% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Order Inflows FY26</div>
+      <div class="fin-val">₹4,35,590 Cr</div>
+      <div class="fin-change up">+22% YoY (all-time high)</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Dividend FY26</div>
+      <div class="fin-val">₹38/sh</div>
+      <div class="fin-change">Record order book</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>L&T Construction has built <strong>50% of India's data center capacity</strong> over the last 12 years as an EPC contractor — market leader</li>
+        <li><strong>L&T Cloudfiniti</strong>: Newly operational AI-ready data center in Kanchipuram (30 MW); another 30 MW under construction in Mahape, Mumbai. Targets 200 MW total</li>
+        <li>MoU with <strong>Nvidia</strong> for GPU-based AI infrastructure at Cloudfiniti — validates the build-to-suit model for hyperscalers</li>
+        <li>L&T seeking MEP professionals specifically for "Data Center project lifecycle" — indicating a dedicated and growing practice</li>
+        <li>Targeting 13-14% return on DC assets at optimal utilisation — financially disciplined entry into a high-growth segment</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Infrastructure Projects (45-48% revenue)</strong>: Roads, bridges, metros, airports — highly correlated to government capex cycles</li>
+        <li><strong>Energy Projects (15%)</strong>: Hydrocarbon EPC, green hydrogen, solar — growing Middle East presence (Saudi Vision 2030)</li>
+        <li><strong>Technology Services (25%)</strong>: LTIMindtree + LTTS — IT and engineering services with 16-19% EBITDA margins, the group's highest</li>
+        <li><strong>L&T Finance</strong>: Retail and rural lending — provides stable, recurring income</li>
+        <li>Exiting non-core businesses (Nabha Power) to sharpen focus — structurally positive</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Unparalleled DC EPC track record: <strong>no other Indian company has built more data centers</strong></li>
+        <li>Cloudfiniti adds an asset-ownership dimension — moves L&T from low-margin EPC to annuity-style recurring DC revenue</li>
+        <li>Balance sheet strength (₹17,238 Cr PAT) means L&T can fund DC capex without strain</li>
+        <li>Diversification across infrastructure, energy, tech, and finance means L&T won't blow up if DC softens</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC is a very small fraction</strong> of the ₹2.86 lakh Cr group — Cloudfiniti at 200 MW total will contribute marginally to group PAT even at maturity</li>
+        <li>Core EPC business has 5-6% margins — L&T itself acknowledges this is low; infrastructure projects remain high-risk, capital-intensive</li>
+        <li>Conglomerate discount: stock typically trades at a discount to the sum of its parts; DC optionality may be priced in via IT subsidiaries</li>
+        <li>Middle East geopolitical risk: significant revenue from Saudi Arabia/UAE; any energy-cycle downturn would hit the Energy segment</li>
+        <li>New DC business targets 13-14% IRR — adequate but not exceptional for capital allocated</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">⚠️</div>
+      <div>
+        <div class="verdict-label">Include with Low Weighting — Indirect DC Play</div>
+        <div class="verdict-text">L&T is a world-class institution and a legitimate DC player via both EPC and Cloudfiniti. However, the DC story is a small optionality within a giant conglomerate — you're buying a lot of India infrastructure exposure to get a sliver of DC. Include for portfolio diversification and the EPC moat, but weight lightly if DC is the primary lens. The Nvidia MoU is genuinely exciting and worth monitoring.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 5. TATA COMMUNICATIONS ========== -->
+<section class="company" id="tatacomm">
+  <div class="company-header">
+    <div>
+      <div class="company-num">05 / 13</div>
+      <div class="company-title">Tata Communications</div>
+      <div class="company-ticker">NSE: TATACOMM · TATA.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Global Connectivity · Digital Services · Managed Networks</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Gross Revenue</div>
+      <div class="fin-val">₹24,803 Cr</div>
+      <div class="fin-change up">+7.3% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Data Revenue</div>
+      <div class="fin-val">₹21,000 Cr+</div>
+      <div class="fin-change up">+9.4% YoY (full yr)</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Q4 FY26 PAT</div>
+      <div class="fin-val">₹263 Cr</div>
+      <div class="fin-change down">-65.4% YoY (one-off)</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Digital Portfolio</div>
+      <div class="fin-val">₹2,909 Cr</div>
+      <div class="fin-change up">+19.2% YoY Q4</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Tata Communications is the <strong>connectivity backbone of data centers</strong> — its global network carries inter-DC traffic, cloud connectivity, and enterprise data links</li>
+        <li>Digital portfolio (₹2,909 Cr, +19.2%) includes cloud networking, SD-WAN, cybersecurity, and UC platforms — all DC-adjacent</li>
+        <li>Target: Data business revenue of ₹28,000 Cr by FY27 — implies 25%+ growth from current ₹21,000 Cr</li>
+        <li>IDC MarketScape Leader in Asia-Pacific Managed SD-WAN/SASE — the enterprise connectivity layer for DC users</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Data Services (85%+ of revenue)</strong>: Core business — connectivity, data links, managed networks. Steady but slower-growing</li>
+        <li><strong>Voice/Legacy (15%)</strong>: Declining segment as enterprises shift to internet-based voice; drag on overall margins</li>
+        <li><strong>Digital Portfolio</strong>: The growth engine — Media, Cloud, AI-powered CX platforms. Growing at 15-19% but still a minority of revenue</li>
+        <li>Global reach: 190+ countries, 6 owned submarine cable systems — infrastructure moat is genuine and hard to replicate</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Every data center needs <strong>high-bandwidth, low-latency connectivity</strong> — Tata Comm is the default provider in India for global enterprises</li>
+        <li>Digital Portfolio growing at 15-19% CAGR; once it reaches 30%+ of revenue, the multiple should re-rate significantly</li>
+        <li>Submarine cable assets and PoPs globally create a <strong>durable competitive moat</strong> at near-zero incremental cost</li>
+        <li>Net debt-to-EBITDA improving to below 2x — balance sheet strengthening as Digital generates cash</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>PAT problem</strong>: Q4 FY26 PAT crashed 65.4% YoY to ₹263 Cr — profitability is volatile and EBITDA-to-PAT conversion is poor</li>
+        <li>Revenue growth at 7.3% is tepid for a "tech" company trading at elevated multiples; growth-funded-by-acquisitions model adds integration risk</li>
+        <li>Legacy voice business decline drags overall revenue growth; it's a managed decline but absorbs management bandwidth</li>
+        <li>Connectivity is increasingly commoditised — hyperscalers are laying their own cables, potentially disintermediating Tata Comm over a 5-10 year horizon</li>
+        <li>Heavy capex for submarine cables and PoP expansion means free cash flow remains under pressure</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">⚠️</div>
+      <div>
+        <div class="verdict-label">Include Cautiously — Connectivity Layer Play</div>
+        <div class="verdict-text">Tata Communications is a genuine enabler of data center growth — you can't run a data center without its connectivity. However, the profitability story is messy, and the revenue growth rate (7.3%) doesn't justify premium valuation unless Digital Portfolio growth accelerates. The Q4 PAT collapse needs monitoring. Worth owning if you want DC connectivity exposure, but not as a top weighting. Monitor the FY27 ₹28,000 Cr data revenue target.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 6. BLUE STAR ========== -->
+<section class="company" id="bluestar">
+  <div class="company-header">
+    <div>
+      <div class="company-num">06 / 13</div>
+      <div class="company-title">Blue Star</div>
+      <div class="company-ticker">NSE: BLUESTARCO · BLUS.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Commercial Cooling · MEP · HVAC Systems</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Revenue</div>
+      <div class="fin-val">₹12,464 Cr</div>
+      <div class="fin-change up">+3.5% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 PAT</div>
+      <div class="fin-val">₹527 Cr</div>
+      <div class="fin-change down">-10.8% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 EBITDA</div>
+      <div class="fin-val">₹930 Cr</div>
+      <div class="fin-change up">+6.2% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">EBITDA Margin</div>
+      <div class="fin-val">7.5%</div>
+      <div class="fin-change">Improving ex-AC</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Blue Star's <strong>MEP (Mechanical, Electrical, Plumbing)</strong> division is seeing "substantial inquiry inflow" from data center projects</li>
+        <li>As a <strong>cost-competitive regional cooling brand</strong> vs global OEMs (Vertiv, Schneider), Blue Star serves mid-market colocation and enterprise DC segment</li>
+        <li>Management explicitly called out <strong>data centers and manufacturing</strong> as key growth engines in Q4 FY26 commentary</li>
+        <li>New Bengaluru cooling factory (₹100 Cr investment by parent group) signals active positioning for DC cooling contracts</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Unitary Products / Room ACs (50%+ of revenue)</strong>: Consumer brand — weak FY26 (flat growth in Q3). Highly seasonal and competitive vs Daikin, LG, Voltas</li>
+        <li><strong>Electromechanical Projects (commercial cooling, MEP)</strong>: Q4 FY26 revenue ₹1,990 Cr — stronger segment and where DC opportunity sits</li>
+        <li>Q3 FY26 PAT fell 39% YoY — primarily because Room AC business was flat; this underscores consumer segment vulnerability</li>
+        <li>Annual PAT decline of 10.8% in FY26 despite revenue growth highlights margin pressure from consumer segment competition</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Unique positioning: one of very few Indian companies offering <strong>full-spectrum cooling (from room AC to chiller systems to MEP)</strong></li>
+        <li>MEP and commercial cooling division has structural growth from DCs, manufacturing, and metro projects</li>
+        <li>Management re-appointed, signalling stability; MD Thiagarajan's vision for DC-led commercial cooling well understood</li>
+        <li>Cooling is a non-negotiable DC requirement; India's heat and data center growth makes this a compounding market</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC cooling is a small fraction</strong> of Blue Star's business — Room ACs dominate revenue; DC cooling is early-stage within their portfolio</li>
+        <li>PAT declined 10.8% in FY26 — a company that can't grow profits at the overall level in a year of hot summers is a concern</li>
+        <li>Global OEMs (Vertiv, Schneider, Johnson Controls) dominate hyperscale DC cooling contracts; Blue Star is in the mid-market</li>
+        <li>Liquid cooling — the future of high-density AI DC cooling — requires JV or external technology, which Blue Star doesn't yet have indigenously</li>
+        <li>Revenue growth at 3.5% FY26 is far below peers in the electrical infrastructure space</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">⚠️</div>
+      <div>
+        <div class="verdict-label">Marginal Include — Monitor DC Order Traction</div>
+        <div class="verdict-text">Blue Star's DC cooling exposure is real but emerging and unquantified in financials. The consumer AC business is a drag on overall performance. If you want DC cooling exposure, Schneider Electric Infrastructure is a cleaner play. Include Blue Star only if you believe its MEP division will get meaningful DC order wins in H1 FY27 — watch for order announcement flow as the primary trigger.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 7. TECHNO ELECTRIC ========== -->
+<section class="company" id="technoelec">
+  <div class="company-header">
+    <div>
+      <div class="company-num">07 / 13</div>
+      <div class="company-title">Techno Electric & Engineering</div>
+      <div class="company-ticker">NSE: TECHNOE · TEEC.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Power EPC · AMI Smart Meters · DC Developer</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY25 Revenue</div>
+      <div class="fin-val">₹2,269 Cr</div>
+      <div class="fin-change up">+51% YoY (FY25)</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">EBITDA Margin</div>
+      <div class="fin-val">14–15%</div>
+      <div class="fin-change">Best-in-class for EPC</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Order Book (Mar 25)</div>
+      <div class="fin-val">₹10,951 Cr</div>
+      <div class="fin-change up">Strong visibility</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Net Debt</div>
+      <div class="fin-val">Zero</div>
+      <div class="fin-change up">Debt-free EPC play</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Actively building data centers as an <strong>operator</strong>: Chennai 24 MW Phase 1 (6 MW operational), Noida 18 MW under construction, Kolkata 15 MW, Mumbai edge DC</li>
+        <li>Plans to invest <strong>₹8,000 Cr by 2030</strong> to build 250 MW of hyperscale and edge DC capacity — transformational capital commitment</li>
+        <li>Edge DC network (10 centres planned short-term) with Railtel — unique partnership for distributed computing infrastructure</li>
+        <li>Target DC EBITDA margins of <strong>~80%</strong> (once operational and leased) — would fundamentally re-rate earnings quality</li>
+        <li>IRR target of 15.5% from DC business — disciplined capital allocation</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>EPC Power Transmission (70% order book)</strong>: Grid connectivity, substations, TBCB model — superior margins vs peers due to low sub-contracting and service-led mix</li>
+        <li><strong>AMI Smart Metering (23% order book)</strong>: ₹2,612 Cr order book, 50% executed. New revenue stream with annuity characteristics</li>
+        <li><strong>FGD/Thermal EPC</strong>: Declining focus (<5% of book); will exit over time</li>
+        <li>EPC EPS growth at 51% in FY25 — momentum in core business is strong; DC is additive, not a replacement</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li><strong>Rare dual-exposure</strong>: EPC for DC build-outs + its own DC assets → benefits from the DC wave on two fronts</li>
+        <li>Debt-free with 14-15% EBITDA margins in EPC — one of the most capital-efficient EPC companies in India</li>
+        <li>DC at 80% EBITDA margins will structurally re-rate the company's earnings mix once capacity is operational and leased</li>
+        <li>EPC order book at ₹10,200 Cr (Dec 25) with ₹3,000 Cr annual target inflow — near-term revenue visibility is strong</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC business is early-stage</strong>: Only 6 MW Phase 1 operational in Chennai; full 250 MW vision is a 2030 target — execution risk over 4+ years</li>
+        <li>₹8,000 Cr capex commitment is massive relative to current scale (₹2,269 Cr revenue) — will require significant debt or dilution</li>
+        <li>EPC business is cyclical and dependent on PGCIL/state utility ordering activity</li>
+        <li>ICRA warned about "higher-than-expected debt-funded capex" risk as a rating concern — leverage will rise</li>
+        <li>Smart metering delays and regulatory dependency can slow AMI revenue</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — Compelling Long-Term DC Transition Story</div>
+        <div class="verdict-text">Techno Electric is one of the most interesting names in this basket — a disciplined EPC company that is genuinely building its own data centers, not just servicing others. The transition from EPC operator to DC owner/operator is value-accretive if executed. Size the position knowing the DC assets are multi-year-away from meaningful revenue; the EPC business justifies the core position, and DC is the upside optionality.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 8. ANANT RAJ ========== -->
+<section class="company" id="anantraj">
+  <div class="company-header">
+    <div>
+      <div class="company-num">08 / 13</div>
+      <div class="company-title">Anant Raj</div>
+      <div class="company-ticker">NSE: ANANTRAJ · ANRA.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-high">High DC Fit</span>
+      <div class="company-role">DC Owner/Operator · Colocation · Cloud Services · Real Estate</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Consolidated Revenue</div>
+      <div class="fin-val">₹2,512 Cr</div>
+      <div class="fin-change up">+21.9% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Net Profit</div>
+      <div class="fin-val">₹557 Cr</div>
+      <div class="fin-change up">+30.8% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">DC Revenue H1 FY26</div>
+      <div class="fin-val">₹58 Cr</div>
+      <div class="fin-change up">75% of EBITDA</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">DC EBITDA Margin</div>
+      <div class="fin-val">27%+</div>
+      <div class="fin-change up">28 MW operational</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li><strong>Operational DC owner/operator</strong>: 28 MW across Manesar, Panchkula, and Rai (Haryana) — all fully leased</li>
+        <li>Targets <strong>63 MW by December 2026</strong>, 117 MW by FY28, and 357 MW long-term — ambitious but funded via QIP proceeds</li>
+        <li>DC business contributed <strong>75% of H1 FY26 EBITDA</strong> and 43% of PAT despite being <15% of gross revenue — shows the disproportionate earnings power</li>
+        <li>Signed MoU with Haryana government on June 1, 2026 for <strong>₹25,000 Cr DC and cloud services investment</strong> — transformational commitment</li>
+        <li>Board evaluating potential <strong>demerger of real estate and DC businesses</strong> — could unlock significant value via standalone DC listing</li>
+        <li>Cost advantage: land and buildings already in place from legacy tech park assets — 50% lower pricing vs market while maintaining high margins</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>North India Real Estate (~85% of revenue)</strong>: Residential (Estate apartments, luxury high-rises), commercial (The Estate One), and IT parks in Delhi-NCR</li>
+        <li>Real estate cash flows are actively funding DC capex — a smart capital recycling model</li>
+        <li>Project Navya (50:50 JV with Birla Estates) and Ashok Estate deliveries provide near-term cash</li>
+        <li>CRISIL notes rental income from legacy DC operations was delayed due to rent-free periods — but full-year rentals now flowing from FY26</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>One of the <strong>very few listed Indian companies that owns and operates data centers</strong> and is actively building more</li>
+        <li>DC EBITDA contribution is already outsized vs revenue share — as DC revenue scales, PAT accretion will be non-linear</li>
+        <li>Legacy land assets in NCR (Manesar, Rai, Panchkula) provide a unique cost advantage unavailable to greenfield DC developers</li>
+        <li>Potential demerger would allow pure-play DC valuation — could unlock 50%+ re-rating</li>
+        <li>Union Budget FY26 tax holiday for global cloud/DC services from India is a direct tailwind</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>Real estate overhang</strong>: 85% of revenue from real estate means stock is primarily valued as a real estate company — DC upside may not be fully priced until demerger</li>
+        <li>Company ROE is only 10.2% over last 3 years — real estate business is not a high-ROCE model</li>
+        <li>DC revenue at ₹58 Cr for H1 FY26 is tiny relative to ambition — the story is largely future optionality at this stage</li>
+        <li>Execution risk on 357 MW target — land parcels exist but power approvals, cooling equipment, and fibre connectivity take time</li>
+        <li>Promoter holding at 57.4% — not low, but less concentrated than ideal for a company making a transformational business pivot</li>
+        <li>Demand from e-commerce, sovereign cloud, and enterprise claimed to be strong — but leasing velocity for 63 MW target needs validation</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — High Upside DC Asset Play, Needs Patience</div>
+        <div class="verdict-text">Anant Raj is one of the most compelling pure DC owner-operator stories in listed India. The combination of legacy land, cost advantage, and growing leasing velocity is genuinely differentiated. The demerger catalyst could be a major near-term event. However, the real estate segment creates valuation noise. Size this as a high-conviction DC bet with a 2-3 year horizon; the key monitorable is quarterly DC capacity growth and leasing announcements.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 9. HITACHI ENERGY INDIA ========== -->
+<section class="company" id="hitachienergy">
+  <div class="company-header">
+    <div>
+      <div class="company-num">09 / 13</div>
+      <div class="company-title">Hitachi Energy India</div>
+      <div class="company-ticker">NSE: POWERINDIA · HITN.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Power Grid Tech · Transformers · HVDC · Grid Automation</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Revenue (annualised)</div>
+      <div class="fin-val">₹8,148 Cr</div>
+      <div class="fin-change up">+30% YoY run-rate</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY26 PAT (annualised)</div>
+      <div class="fin-val">₹988 Cr</div>
+      <div class="fin-change up">Record profitability</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Order Backlog (Dec 25)</div>
+      <div class="fin-val">₹29,600 Cr</div>
+      <div class="fin-change up">Record; 3.6x revenue</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Q3 EBITDA Margin</div>
+      <div class="fin-val">15.6%</div>
+      <div class="fin-change up">PAT +90% YoY Q3</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Hitachi Energy has explicitly targeted <strong>30% share of India's total data center spend</strong> (up from 10-15% previously) — stated ambition is dramatic</li>
+        <li>Offers a <strong>"grid-to-rack" power solution</strong> for DCs: transformers, switchgear, UPS, power quality, grid connection, and automation — a complete stack</li>
+        <li>India's DC market ($5.55 Bn in 2025, projected $13.11 Bn by 2034) is Hitachi Energy's most targeted domestic growth vertical</li>
+        <li>Looking at acquisitions in <strong>digital layers, data center power consulting</strong> to fill capability gaps — M&A as accelerant</li>
+        <li>CEO Venu Nuguri specifically highlighted DC and AI as structural demand drivers for grid infrastructure in every earnings call</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Transmission (~70%)</strong>: High-voltage transformers (765 kV), HVDC systems, grid automation — serves PGCIL, state utilities, and private RE developers</li>
+        <li><strong>HVDC Leadership</strong>: Won Bhadla-Fatehpur ($700M) and Khavda-Nagpur HVDC projects with BHEL — India's most critical grid modernisation contracts</li>
+        <li><strong>Products (~30%)</strong>: Switchgear, protection relays, transformers — sold to utilities, metros, industrials</li>
+        <li>Record ₹29,600 Cr order backlog as of Dec 2025 gives 3.6+ years of revenue visibility — execution, not demand, is the variable</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li><strong>Every data center needs a connection to the grid</strong> — Hitachi Energy is the premium provider of that connection in India</li>
+        <li>Record order backlog at 3.6x revenue — unprecedented revenue visibility for an Indian industrial company</li>
+        <li>Q1 FY26 orders surged 365% YoY (HVDC mega-deals); even normalised for lumpy large orders, backlog growth is extraordinary</li>
+        <li>Parent Hitachi (global leader) provides technology, balance sheet support, and access to global supply chains</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>Valuation is stretched</strong>: Mkt Cap at ₹1,62,200 Cr on ₹988 Cr PAT implies ~164x PE — the most expensive name in this basket</li>
+        <li>DC ambition (30% market share) is aspirational, not yet reflected in reported segment revenues</li>
+        <li>Promoter holding declining (down 3.69% over 3 years) — though still high at 71.3%</li>
+        <li>Order book concentration risk: a handful of mega-contracts (HVDC) make up a large portion; delay in one project materially impacts revenue</li>
+        <li>Grid modernisation capex in India is policy-dependent; any slowdown in PGCIL ordering could hit revenue quickly</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — Premium Grid-to-DC Infrastructure Play</div>
+        <div class="verdict-text">Hitachi Energy India is arguably the highest-quality company in this basket — exceptional order book, global technology pedigree, and clear DC ambition. The valuation at 164x PE demands near-flawless execution. Include with awareness of the price you're paying; this is a 5-year compounder story where any earnings disappointment will be punished severely. The DC-30% market share ambition is the long-term upside trigger to watch.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 10. SCHNEIDER ELECTRIC INFRASTRUCTURE ========== -->
+<section class="company" id="schneider">
+  <div class="company-header">
+    <div>
+      <div class="company-num">10 / 13</div>
+      <div class="company-title">Schneider Electric Infrastructure</div>
+      <div class="company-ticker">NSE: SCHNEIDER · SEIN.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-high">High DC Fit</span>
+      <div class="company-role">Electrical Distribution · Switchgear · Transformers · DC Power Systems</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY26 Orders Growth</div>
+      <div class="fin-val">+27.4%</div>
+      <div class="fin-change up">Strong order momentum</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">ROCE</div>
+      <div class="fin-val">40.9%</div>
+      <div class="fin-change up">Best capital efficiency</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">ROE</div>
+      <div class="fin-val">74.0%</div>
+      <div class="fin-change up">Exceptional returns</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Parent Investment</div>
+      <div class="fin-val">₹3,200 Cr</div>
+      <div class="fin-change up">India as global hub</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Schneider Electric Infrastructure is supplying <strong>SITC of 11kV AIS panels for National Data Centers</strong> in Delhi, Pune, Hyderabad, and Bhubaneswar</li>
+        <li>Parent Schneider Electric SE (France) is the <strong>global market leader in DC power infrastructure</strong> — India subsidiary benefits from parent's technology and contracts</li>
+        <li>New Bengaluru <strong>cooling solutions factory</strong> (₹100 Cr) for data centers opened — 85% of production to be exported; DC-focused product line</li>
+        <li>Parent acquired remaining 35% stake in Indian JV (July 2025) for $6.4 Bn — signals India is a tier-1 strategic market for Schneider globally</li>
+        <li>Global OEM position: secures the majority of hyperscale DC contracts in India (Vertiv + Schneider dominate hyperscale)</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Switchgear and Transformers</strong>: Core products for electricity distribution — serves utilities, metals, cement, mining, and industrial segments</li>
+        <li><strong>Smart Grid / Automation</strong>: Digital energy management solutions for smart cities and industrial automation</li>
+        <li>Parent plans to <strong>expand India operations 2.5-3x</strong> and targets double-digit organic growth annually — India is 3rd-largest market globally</li>
+        <li>As a subsidiary of a listed French parent, SEIL benefits from technology flows but also carries parent pricing and dividend upstreaming</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>ROCE at 40.9% and ROE at 74.0% are exceptional — among the highest capital efficiency metrics in Indian capital goods</li>
+        <li><strong>Orders up 27.4% in FY26</strong> — strong revenue visibility; hyperscale DC expansion is the primary driver</li>
+        <li>Parent Schneider SE backing means SEIL gets access to EcoStruxure, APC, and Clipsal product lines — technology moat via parent</li>
+        <li>DC electrical infrastructure (switchgear, transformers, PDUs) is non-negotiable — every data center needs SEIL's core products</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>Valuation: P/E ~87x</strong> — expensive even relative to its own strong fundamentals</li>
+        <li>As a subsidiary, SEIL is subject to parent's strategic priorities and pricing decisions — limited operational independence</li>
+        <li>Revenues concentrated in India; global Schneider wins don't automatically translate to SEIL revenue recognition</li>
+        <li>Government DC contracts can face <strong>bureaucratic delays</strong> in project award and execution</li>
+        <li>Rising competition from CG Power, ABB, Siemens for the same switchgear/transformer market</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — Cleanest DC Power Infrastructure Play</div>
+        <div class="verdict-text">Schneider Electric Infrastructure is the most direct and credible play on data center electrical infrastructure in the Indian listed market. ROCE at 40.9% and orders growing 27%+ are the key reasons to own it. The valuation at 87x PE is high but arguably justified by the ROCE profile and parent backing. This is a core position in any DC basket — the electrical power system for a data center runs primarily through SEIL's product suite.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 11. CUMMINS INDIA ========== -->
+<section class="company" id="cummins">
+  <div class="company-header">
+    <div>
+      <div class="company-num">11 / 13</div>
+      <div class="company-title">Cummins India</div>
+      <div class="company-ticker">NSE: CUMMINSIND · CUMM.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Diesel Generator Sets · Power Systems · Distribution</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">FY25 Revenue</div>
+      <div class="fin-val">₹10,340 Cr</div>
+      <div class="fin-change up">+15% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">FY25 PAT</div>
+      <div class="fin-val">₹1,910 Cr</div>
+      <div class="fin-change up">EBITDA margin: 20%</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">DC % of PG Revenue H1 FY26</div>
+      <div class="fin-val">25-40%</div>
+      <div class="fin-change up">Hyperscale lumpy</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Net Debt</div>
+      <div class="fin-val">Zero</div>
+      <div class="fin-change up">Debt-free; FCF ₹1,460 Cr</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Data centers require <strong>emergency diesel gensets for backup power</strong> — Cummins is India's dominant supplier in this category</li>
+        <li>Power Generation (PG) segment revenue grew <strong>50% YoY in Q2 FY26</strong>, with DC projects contributing 40% of PG revenue</li>
+        <li>Cummins serves both hyperscaler and colocation DC segments — broadest customer reach in the genset market</li>
+        <li>CPCB IV+ compliance transition creates a replacement-driven upgrade cycle across all DC backup power installations</li>
+        <li>Management guidance: 16.5% CAGR in powergen revenues FY25-27, DC as primary driver</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Power Systems (Engine/Gensets) ~50%</strong>: Backup power for DCs, real estate, commercial infrastructure — the DC demand is within this segment</li>
+        <li><strong>Distribution (~35%)</strong>: Service, spare parts, and aftermarket — steady, recurring revenue stream; grew 21% YoY Q2 FY26</li>
+        <li><strong>Industrial Engines (~15%)</strong>: Mining, construction, railways — government capex-linked; -5% YoY in Q2 FY26</li>
+        <li>Parent Cummins Inc. (USA) holds 51% — technology flows, CPCB IV+ compliant engine platforms, and global R&D access</li>
+        <li>Exports (Europe, Latin America, West Asia): growing; provides geographic diversification</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Backup power is a <strong>non-negotiable DC requirement</strong> (regulatory mandated N+1 or 2N genset redundancy)</li>
+        <li>20% EBITDA margins with zero debt and ₹1,460 Cr FCF — exceptional financial quality for an industrial company</li>
+        <li>CPCB IV+ transition creates a wave of replacement demand across existing DC installations and new builds</li>
+        <li>Distribution segment (aftermarket services) provides earnings stability regardless of new project activity</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>Hyperscale DC orders are lumpy</strong>: Management explicitly warned H2 FY26 DC revenues would be lower than H1 — revenue visibility is poor quarter-to-quarter</li>
+        <li>DC genset market is seeing <strong>Chinese competition</strong> — pricing pressure on standard-capacity sets</li>
+        <li>Backup power is only needed when primary power fails — as grid reliability improves and DCs shift to renewable + battery, genset demand could structurally decline over a 5-10 year horizon</li>
+        <li>90% of India DC market is colocation; hyperscalers (higher genset size) are only 8-10% — growth ceiling from hyperscale segment</li>
+        <li>Industrial engines segment declining; no visible near-term catalyst</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">✅</div>
+      <div>
+        <div class="verdict-label">Include — Quality Industrial with Meaningful DC Exposure</div>
+        <div class="verdict-text">Cummins India is a superb industrial compounder — zero debt, 20% EBITDA margins, and strong FCF make it one of the highest-quality businesses in the NSE 500. The DC backup power exposure is real and currently 25-40% of PG revenues. The key risks are lumpiness and long-term genset demand decline as grids and storage improve. Own it for the business quality first, DC exposure second — it's a defensive position in a DC basket.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 12. ABB INDIA ========== -->
+<section class="company" id="abb">
+  <div class="company-header">
+    <div>
+      <div class="company-num">12 / 13</div>
+      <div class="company-title">ABB India</div>
+      <div class="company-ticker">NSE: ABB · ABB.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Electrification · Automation · Motion · Process Automation</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">CY25 Revenue (India)</div>
+      <div class="fin-val">₹12,500 Cr+</div>
+      <div class="fin-change up">Record revenues FY25</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Order Backlog</div>
+      <div class="fin-val">₹11,000 Cr</div>
+      <div class="fin-change up">25% YoY order growth</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Q1 CY26 PAT</div>
+      <div class="fin-val">₹352 Cr</div>
+      <div class="fin-change down">-20% YoY (forex hit)</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Capex Plan</div>
+      <div class="fin-val">$75 Mn</div>
+      <div class="fin-change">Manufacturing + R&D</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>ABB India explicitly listed <strong>data centers as a key order momentum segment</strong> — alongside electronics, railways, energy, and metals</li>
+        <li>Global ABB parent: Q1 FY2026 Electrification revenues up 21% YoY with data centers as a primary driver; global DC segment grew 35% revenue</li>
+        <li>ABB India launched <strong>HiPerGuard MV Static UPS for AI data centers</strong> (June 2025) with Applied Digital — industry-first high-density power protection</li>
+        <li>Electrification division (switchgear, LV systems, protection) — core products for DC power distribution at every voltage level</li>
+        <li>23 market segments served: DC is one of several but is receiving increasing strategic priority</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Electrification (~40%)</strong>: LV/MV switchgear, protection relays, EV charging — serves DC, buildings, renewables, and industry</li>
+        <li><strong>Motion (~25%)</strong>: Electric motors, drives, servo systems — industrial automation; not DC-linked</li>
+        <li><strong>Automation / Process (~35%)</strong>: DCS, SCADA, robots — oil & gas, pharma, food — no DC linkage</li>
+        <li>CY25 (ABB follows January-December year): Revenue up 6% Q1 CY26 (below estimate); margins hit by West Asia crisis and forex</li>
+        <li>Diversified across 23 market segments — both a strength (resilience) and weakness (no single-segment dominance)</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>One of India's best-run MNC subsidiaries — record order book, highest-ever revenues in CY25, disciplined management</li>
+        <li>Global parent ABB AG's data center dominance translates into technology pipeline for India subsidiary</li>
+        <li>HiPerGuard MV UPS product fills a genuine gap in high-density AI DC power protection — first-mover advantage</li>
+        <li>$75 Mn local manufacturing and R&D investment signals long-term commitment to India as a production hub</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC is one of 23 segments</strong> — it's impossible to disaggregate DC-specific revenue or margin from ABB India's reporting</li>
+        <li>Q1 CY26: PAT fell 20% YoY and EPS missed forecast by 28% — forex volatility, commodity costs, and execution issues hit profitability hard</li>
+        <li>ABB India follows a January-December year — makes comparison with Indian FY companies difficult in mixed portfolios</li>
+        <li>West Asia crisis impact shows geographic revenue concentration risk (Middle East)</li>
+        <li>Motion and Automation segments have no DC linkage — significant revenue not benefiting from DC tailwind</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">⚠️</div>
+      <div>
+        <div class="verdict-label">Include Cautiously — Broad Industrial with DC Exposure, Not a Pure DC Play</div>
+        <div class="verdict-text">ABB India is a high-quality industrial conglomerate with genuine but unquantified DC exposure. The recent earnings miss (Q1 CY26) is a concern and needs to be resolved before adding aggressively. If you want ABB-level technology in the DC power market, Schneider Electric Infrastructure is a cleaner play. ABB belongs in the basket for portfolio balance and its multi-segment resilience, but weight it modestly relative to higher-conviction names.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 13. SIEMENS INDIA ========== -->
+<section class="company" id="siemens">
+  <div class="company-header">
+    <div>
+      <div class="company-num">13 / 13</div>
+      <div class="company-title">Siemens India</div>
+      <div class="company-ticker">NSE: SIEMENS · SIEM.NS</div>
+    </div>
+    <div class="company-meta">
+      <span class="badge badge-medium">Medium DC Fit</span>
+      <div class="company-role">Smart Infrastructure · Automation · Mobility · Energy</div>
+    </div>
+  </div>
+
+  <div class="fin-grid">
+    <div class="fin-cell">
+      <div class="fin-label">Q4 FY25 Revenue</div>
+      <div class="fin-val">₹5,171 Cr</div>
+      <div class="fin-change up">+16% YoY</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Q4 FY25 PAT</div>
+      <div class="fin-val">₹485 Cr</div>
+      <div class="fin-change">Orders up 13% Q4</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">Q2 FY25 Orders</div>
+      <div class="fin-val">+44% YoY</div>
+      <div class="fin-change up">Strong inflow momentum</div>
+    </div>
+    <div class="fin-cell">
+      <div class="fin-label">LV Motors Sale</div>
+      <div class="fin-val">₹2,200 Cr</div>
+      <div class="fin-change">Portfolio sharpening</div>
+    </div>
+  </div>
+
+  <div class="sections">
+    <div class="section-box dc">
+      <div class="section-head">DC Relevance & Exposure</div>
+      <ul>
+        <li>Global Siemens AG: Q1 FY2026 data center segment grew <strong>35% revenue YoY</strong>; US orders surged 54% on DC and building software demand</li>
+        <li>Siemens India's <strong>Smart Infrastructure division</strong> directly addresses DC power distribution, building automation, and digital grid management</li>
+        <li>India's first High-Speed Rail project (signalling & telecom) demonstrates Siemens' ability to win large complex infrastructure contracts — same skillset applied to DC EPC</li>
+        <li>Smart Infrastructure is the DC-adjacent segment — switchgear, transformers, LV distribution, and fire safety systems for large facilities</li>
+        <li>Siemens sold LV Motors and Geared Motors business (₹2,200 Cr) to Innomotics — focusing the portfolio on higher-margin digital infrastructure</li>
+      </ul>
+    </div>
+    <div class="section-box biz">
+      <div class="section-head">Other Business Overview</div>
+      <ul>
+        <li><strong>Smart Infrastructure (~30-35%)</strong>: Power distribution, building tech, fire safety, MV switchgear — where DC exposure sits</li>
+        <li><strong>Digital Industries / Automation (~30%)</strong>: SCADA, DCS, PLCs, MindSphere — industrial IoT platform; limited DC linkage</li>
+        <li><strong>Mobility (~20%)</strong>: Loco, rail signalling, metro systems — significant India rail order book; government-driven</li>
+        <li><strong>Energy (~15%)</strong>: Grid products, transformers, switchgear — competes directly with Hitachi Energy and ABB</li>
+        <li>Follows September financial year — Q4 FY25 = October-September 2025; creates reporting misalignment vs calendar-year peers</li>
+      </ul>
+    </div>
+    <div class="section-box bull">
+      <div class="section-head">Why Include</div>
+      <ul>
+        <li>Global parent Siemens AG's DC momentum (35% segment growth globally) will flow through to India in contracts and technology</li>
+        <li>Portfolio rationalisation (sale of LV Motors) makes Siemens India sharper and more DC/infra-focused going forward</li>
+        <li>Order momentum (+44% in Q2 FY25, +13% in Q4 FY25) — strong near-term revenue visibility</li>
+        <li>Mobility segment (metro, HSR) provides steady revenue and margins, diversifying from DC-cycle risk</li>
+      </ul>
+    </div>
+    <div class="section-box bear">
+      <div class="section-head">Why Be Cautious</div>
+      <ul>
+        <li><strong>DC exposure is indirect and unquantified</strong> — unlike Schneider or Hitachi Energy, Siemens does not break out DC-specific revenue in India disclosures</li>
+        <li>September year-end creates confusion for calendar-year and March-year portfolio comparisons</li>
+        <li>Automation and Digital Industries segments face global competitive pressure from Rockwell, Emerson, and Honeywell</li>
+        <li>Government contracts (railways, smart city) are subject to payment delays — working capital cycles can stretch</li>
+        <li>Multiple business segments mean India DC exposure is diluted — Smart Infrastructure at 30-35% of revenue, DC within that is even smaller</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-box verdict section-full">
+    <div class="section-head">Portfolio Verdict</div>
+    <div class="verdict-strip">
+      <div class="verdict-icon">⚠️</div>
+      <div>
+        <div class="verdict-label">Include with Low Weight — Portfolio Completion, Not DC Core</div>
+        <div class="verdict-text">Siemens India is an excellent industrial company with globally backed DC ambitions, but the India-level DC revenue impact is harder to isolate than peers. The portfolio rationalisation is positive for long-term quality. If you have both Schneider and Hitachi Energy in the basket, Siemens becomes somewhat redundant from a DC power angle. Include it for balance and Smart Infrastructure exposure, but treat it as a portfolio diversifier rather than a high-conviction DC bet. The global parent's data center segment momentum is the strongest argument for inclusion.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div>Research compiled: June 3, 2026 · Data sources: Company quarterly results, BSE/NSE filings, press releases, and verified analyst commentary.</div>
+  <div style="margin-top:8px">DC Fit Rating — Pure Play: primary business is DC hardware/services. High: substantial and growing direct DC revenue. Medium: DC is a meaningful but indirect or emerging vertical within a larger business.</div>
+  <div style="margin-top:8px; color: var(--text-dim)">This is a research synthesis for informational purposes only. Not investment advice. All financial figures sourced from company disclosures; FY26 data is latest available (audited/unaudited). Verify before transacting.</div>
+</footer>
+
+</body>
+</html>

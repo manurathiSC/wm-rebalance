@@ -1,0 +1,98 @@
+{
+ "ticker": "SIEMENS",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-17",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 6,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 10,
+  "comments": 2
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/SIEMENS/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/SIEMENS/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/SIEMENS/combined/score_2026-09-07.json",
+   "bytes": 5243,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/SIEMENS/combined/score_2026-12-01.json",
+   "bytes": 5691,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/SIEMENS/broker/Q2FY27/score_a97085ea97902f70b7d97138_n3.json",
+   "bytes": 2415,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q2FY27/Main_SIEMENS_Q2FY27_77e23aba84254dd90b4b1e9d.json",
+   "bytes": 75187,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q2FY27/Main_SIEMENS_Q2FY27_a97085ea97902f70b7d97138.json",
+   "bytes": 64181,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q2FY27/Main_SIEMENS_Q2FY27_ab9db710f39ff9d11223342e.json",
+   "bytes": 80344,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q2FY27/Metadata_SIEMENS_Q2FY27_77e23aba84254dd90b4b1e9d.json",
+   "bytes": 376,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q2FY27/Metadata_SIEMENS_Q2FY27_a97085ea97902f70b7d97138.json",
+   "bytes": 389,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q2FY27/Metadata_SIEMENS_Q2FY27_ab9db710f39ff9d11223342e.json",
+   "bytes": 375,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q1FY27/Main_SIEMENS_Q1FY27_83777d722e2c43be19b3a87b.json",
+   "bytes": 61073,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q1FY27/Main_SIEMENS_Q1FY27_ae81579127e31c707ef6a7c8.json",
+   "bytes": 58078,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q1FY27/Metadata_SIEMENS_Q1FY27_83777d722e2c43be19b3a87b.json",
+   "bytes": 376,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/SIEMENS/Q1FY27/Metadata_SIEMENS_Q1FY27_ae81579127e31c707ef6a7c8.json",
+   "bytes": 383,
+   "status": "kept"
+  }
+ ]
+}

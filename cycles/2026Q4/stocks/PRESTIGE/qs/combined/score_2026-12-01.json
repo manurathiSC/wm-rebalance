@@ -1,0 +1,108 @@
+{
+  "part": "combined",
+  "ticker": "PRESTIGE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 9,
+  "brs": 7,
+  "nps": 9,
+  "nns": 8,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 8.2,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for PRESTIGE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for PRESTIGE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Cross-broker Buy stance with specific upside: Axis Securities TP Rs 1,950 (+16%), Axis Direct TP Rs 1,950 (+21%), ICICI TP Rs 1,864 (+17%), Motilal Oswal TP Rs 1,830 (+24%), Nuvama TP Rs 2,058 (+39%)",
+      "Named, quantified FY27 catalyst corroborated across brokers: presales guidance of Rs 36,000–40,000 Cr and a FY27 launch pipeline GDV of ~Rs 46,584 Cr, tied to execution/approval milestones",
+      "Funding/monetisation trigger: CPP Investments Rs 3,000 Cr stake in Prestige Hospitality Ventures with first tranche Rs 1,500 Cr received in Oct-2026, repeatedly cited as an enabler for growth/deleveraging (Axis Direct, Nuvama, Motilal)",
+      "Operational catalysts beyond generic growth: pre-leasing momentum in key office assets (incl. Mahalaxmi), retail monetisation via NCLT-acquired mall (Rs 519 Cr; ‘Forum South 2’), and named project launches (Prestige Parklane, Palm Court, Golden Grove) feeding bookings",
+      "Differentiated thesis framing: DCF/SoTP-driven valuation anchored to cash-flow velocity, multi-city expansion (Bengaluru/MMR/NCR), and targeted allocation to high-absorption micro-markets"
+    ],
+    "brs": [
+      "Single most material risk flagged: execution/approval delays on the large FY27 launch pipeline; Axis calls it the 'single point of failure' that would force a reassessment of the DCF/TP if launches or collections slip",
+      "Leverage/debt management risk explicitly cited (ICICI, Axis): incremental debt to annuity/expansion could impair growth if monetisation/collections lag; FY26 net debt noted at Rs 11,614 Cr",
+      "End-demand/annuity risks: potential residential demand slowdown, weak office leasing or failure to achieve significant pre-leasing, and dependence on collections highlighted by ICICI/Axis",
+      "Concentration/timing sensitivity: large GDV launches mean any slippage disproportionately affects guidance; Motilal notes 1QFY27 pre-sales fell 46% YoY, evidencing volatility tied to launch timing",
+      "Broker sentiment remains aligned on Buy and no governance/regulatory enforcement flags are raised, indicating a real but manageable operational/financial risk rather than a severe structural issue"
+    ],
+    "nps": [
+      "CPP Investments committed INR 30 billion (~Rs 3,000 crore) for a 27% stake in Prestige Hospitality Ventures (PHVL), a consummated, strategic capital partnership that funds expansion (articles dated Sep 29–30, 2026; margin ≥ +0.9).",
+      "CCI subsequently approved the PHVL shareholding change on Oct 6, 2026, reinforcing deal credibility and execution certainty (margin ≥ +0.8).",
+      "Prestige acquired a large land parcel in Gurgaon for Rs 56 billion (5,600 crore) on Sep 3, 2026, materially expanding its NCR pipeline (margin ≈ +0.8).",
+      "Management outlined a two-year launch pipeline exceeding Rs 45,000 crore across six markets (specific projects named; several approvals pending RERA), signaling sustained growth visibility (mid-Nov 2026; margins ≥ +0.8).",
+      "Operational momentum evidenced by record pre-sales/bookings: ~Rs 7,225 crore in Q2 FY27 and Rs 13,804 crore H1 FY27; Q2 revenue Rs 2,222 crore and net profit Rs 256 crore; strong collections ~Rs 5,294 crore (Oct–Nov 2026; margins ≥ +0.9)."
+    ],
+    "nns": [
+      "Sep 25, 2026: A Prestige subsidiary withdrew its DRHP for an IPO, a company-specific setback that delays a potential capital raise (negative margin −0.6; qualifies for NNS pool).",
+      "The DRHP withdrawal is bounded to the hospitality platform and was quickly mitigated by the Rs 3,000 crore CPP Investments deal announced Sep 29–30, 2026 and CCI approval on Oct 6, reducing lasting impact.",
+      "No enforcement actions (CBI/SEBI/ED/IT), fraud allegations, defaults, or bankruptcy were reported anywhere in the window — hence no auto-cap triggers for NNS.",
+      "Beyond the DRHP item, coverage is dominated by positive developments (capital infusion, land acquisition, strong pre-sales, acquisitions), with no material operational mishaps reported."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 5,
+      "news": 0
+    },
+    "max_age_days": 5,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for PRESTIGE in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PRESTIGE/broker/Q2FY27/score_b3d1ece273f707220b4f4709_n5.json",
+      "anchor_date": "2026-11-26",
+      "age_days": 5,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 5,
+        "doc_ids": [
+          "b3d1ece273f707220b4f4709",
+          "98af89a4ea4e905470516ad2",
+          "9164c8628e082f8edfa3c110",
+          "9833bc4f04e029d551dc72ef",
+          "8cbe04e69b5e2ba4b8d61864"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PRESTIGE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

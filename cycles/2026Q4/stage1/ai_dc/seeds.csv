@@ -1,0 +1,45 @@
+ticker,name,subsector,review_group,role,weight,rank_trading,in_other_portfolio,summary_check_fail,flags
+ABB,ABB India Limited.,electrical_infra,electrical_dc,seed,,64,infra,    ,
+ADANIENT,Adani Enterprises Limited,dc_platforms,build_dc,seed,,25,,    ,
+ANANTRAJ,Anant Raj Ltd,dc_platforms,build_dc,held,0.0641,434,,    ,
+APARINDS,APAR Industries Limited,cables,electrical_dc,seed,,172,infra,    ,
+AURIONPRO,Aurionpro Solutions Ltd,compute_it,inside_dc,seed,,1047,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.1603],     ",over rank cap (1047.0); hard check: mf_sdp_check_all_cap
+BBOX,Black Box Ltd,compute_it,inside_dc,held,0.0749,431,,    ,
+BHARTIARTL,Bharti Airtel Ltd,connectivity,inside_dc,held,0.1,4,,    ,
+BLUESTARCO,Blue Star Ltd,cooling,inside_dc,held,0.06,256,,    ,
+CGPOWER,CG Power and Industrial Solutions Limited,electrical_infra,electrical_dc,held,0.0744,81,infra,    ,
+CUMMINSIND,Cummins India Ltd,power_backup,power_for_dc,held,0.073,93,infra,    ,
+E2E,E2E Networks Ltd,compute_it,inside_dc,seed,,573,," promoter_pledged [cutoff: 39.4469, got: 60.4602], pledged_shareholding [cutoff: 17.1442, got: 23.8357],    ",hard check: promoter_pledge_flag
+GVT&D,GE Vernova T&D India Ltd,electrical_infra,electrical_dc,held,0.06,106,infra,    ,
+HFCL,HFCL Ltd,connectivity,inside_dc,seed,,310,,"  in_asm,   ",hard check: asm_flag
+INOXGREEN,Inox Green Energy Services Ltd,renewable_power_for_dc,power_for_dc,seed,,872,infra,"mf_shareholding_gt100 [cutoff: 2.5, got: 1.6939],     ",hard check: mf_sdp_check_all_cap
+INOXWIND,Inox Wind Limited,renewable_power_for_dc,power_for_dc,seed,,623,infra,    ,
+INTERARCH,Interarch Building Solutions Ltd,construction_mep,build_dc,seed,,1116,,"mf_shareholding_gt100 [cutoff: 2.5, got: 1.1689],     ",over rank cap (1116.0); hard check: mf_sdp_check_all_cap
+KEI,KEI Industries Ltd,cables,electrical_dc,held,0.0812,253,infra,    ,
+KIRLOSENG,Kirloskar Oil Engines Ltd,power_backup,power_for_dc,seed,,320,infra,    ,
+KRN,KRN Heat Exchanger and Refrigeration Ltd,cooling,inside_dc,held,0.0609,740,,    ,
+LODHA,Lodha Developers Ltd,dc_platforms,build_dc,seed,,86,,"mf_shareholding_top100 [cutoff: 2.5, got: 0.7319],     ",hard check: mf_sdp_check_all_cap
+LT,Larsen and Toubro Ltd,construction_mep,build_dc,seed,,9,infra,    ,
+LTTS,L&T Technology Services Ltd,compute_it,inside_dc,seed,,218,,    ,
+MARINE,Marine Electricals (India) Ltd,electrical_infra,electrical_dc,seed,,764,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.1693],     ",hard check: mf_sdp_check_all_cap
+NETWEB,Netweb Technologies India Ltd,compute_it,inside_dc,held,0.0689,327,,"   liq_perc_days [cutoff: 90, got: 88.1356, r: liq_perc_days],  ",hard check: liquidity_check_pass
+POLYCAB,Polycab India Limited,cables,electrical_dc,seed,,101,infra,    ,
+POWERINDIA,Hitachi Energy India Ltd,electrical_infra,electrical_dc,seed,,72,infra,    ,
+POWERMECH,Power Mech Projects Ltd,construction_mep,build_dc,seed,,675,infra,    ,
+RAILTEL,RailTel Corporation of India Limited,connectivity,inside_dc,seed,,678,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.3058],     ",hard check: mf_sdp_check_all_cap
+RELIANCE,Reliance Industries Ltd,dc_platforms,build_dc,seed,,1,,    ,
+SAATVIKGL,Saatvik Green Energy Ltd,renewable_power_for_dc,power_for_dc,seed,,822,infra,    ,
+SCHNEIDER,Schneider Electric Infrastructure Ltd,electrical_infra,electrical_dc,held,0.0718,315,infra,    ,
+SHILCTECH,Shilchar Technologies Ltd,electrical_infra,electrical_dc,seed,,991,infra,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.1019],     ",near the cap (991); hard check: mf_sdp_check_all_cap
+SIEMENS,Siemens Ltd,electrical_infra,electrical_dc,held,0.07,78,infra,    ,
+STLTECH,Sterlite Technologies Ltd,connectivity,inside_dc,seed,,260,,"  in_asm,   ",hard check: asm_flag
+SUZLON,Suzlon Energy Limited,renewable_power_for_dc,power_for_dc,seed,,211,infra,    ,
+SWSOLAR,Sterling and Wilson Renewable Energy Ltd,renewable_power_for_dc,power_for_dc,seed,,947,infra,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.8391],     ",hard check: mf_sdp_check_all_cap
+TATACOMM,Tata Communications Ltd,connectivity,inside_dc,seed,,210,,    ,
+TATAPOWER,Tata Power Company Ltd,power_backup,power_for_dc,seed,,114,infra,    ,
+TDPOWERSYS,TD Power Systems Ltd,electrical_infra,electrical_dc,held,0.0601,364,infra,    ,
+TECHNOE,Techno Electric & Engineering Company Ltd,construction_mep,build_dc,held,0.0807,557,infra,    ,
+TEJASNET,Tejas Networks Ltd,connectivity,inside_dc,seed,,673,,"sdp_gt100 [cutoff: 0.2, got: 0.4016],     ",hard check: mf_sdp_check_all_cap
+VOLTAS,Voltas Ltd,cooling,inside_dc,seed,,243,,    ,
+WAAREEENER,Waaree Energies Ltd,renewable_power_for_dc,power_for_dc,seed,,167,infra,    ,
+WAAREERTL,Waaree Renewable Technologies Ltd,renewable_power_for_dc,power_for_dc,seed,,669,,"mf_shareholding_gt100 [cutoff: 2.5, got: 0.0705], sdp_gt100 [cutoff: 0.2, got: nan],     ",hard check: mf_sdp_check_all_cap

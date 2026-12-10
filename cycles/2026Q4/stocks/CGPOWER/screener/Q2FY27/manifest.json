@@ -1,0 +1,15 @@
+{
+  "ticker": "CGPOWER",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/CGPOWER/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.cgglobal.com/CGGLOBAL_BACKEND/admin/uploads/Transcript%20Investor%20Call%20-%20Board%20Meeting%20-%20Q2%20-%202026-27.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23407651/",
+    "rec": "https://www.cgglobal.com/CGGLOBAL_BACKEND/admin/uploads/10047976.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

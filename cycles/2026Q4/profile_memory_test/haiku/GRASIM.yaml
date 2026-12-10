@@ -1,0 +1,90 @@
+ticker: GRASIM
+source_document: cycles/2026Q4/stocks/GRASIM/screener/Q2FY27/ppt_Nov_2026.txt
+business_type: holdco_sotp
+template_fit: does_not_fit
+template_fit_reason: "Holdco over listed and unlisted subsidiaries (UltraTech 56.11%, ABCap 52.99%, p42); no single operating-company template fits."
+segments:
+  - {name: "Cellulosic Fibres", what_it_does: "CSF staple fibre and CFY fashion yarn; Lyocell capacity in build (p15)", share: "10.7% of Q2 consolidated revenue (5,344 of 50,105 Cr; computed, p18, p37)", page: 18}
+  - {name: "Chemicals", what_it_does: "Caustic soda / chlor-alkali, chlorine derivatives, specialty chemicals (epoxy)", share: "5.5% of Q2 consolidated revenue (2,759 Cr; computed, p23, p37); within chemicals: chlor-alkali 47%, specialty 28%, chlorine derivatives 25% (p21)", page: "21, 23"}
+  - {name: "Cement (via UltraTech, subsidiary)", what_it_does: "Grey and white cement, ready-mix concrete; 210.1 MTPA incl. overseas (p26)", share: "46.5% of Q2 consolidated revenue (23,295 Cr; computed, p31, p37)", page: "26, 31"}
+  - {name: "Paints (Birla Opus)", what_it_does: "Decorative paints; 1,760+ branded stores, 60,000+ dealers (p28)", share: "2.7% of Q2 consolidated revenue (1,337 Cr; computed, p28, p37)", page: 28}
+  - {name: "B2B e-commerce (Birla Pivot)", what_it_does: "B2B platform for building materials, metals, chemicals; revenue mix 90% project / 10% retail (p30)", share: "5.6% of Q2 consolidated revenue (2,785 Cr; computed, p30, p37)", page: 30}
+  - {name: "Financial services (Aditya Birla Capital)", what_it_does: "NBFC, housing finance, life and health insurance, AMC, broking (p33)", share: "27.9% of Q2 consolidated revenue (13,990 Cr Ind AS; computed, p33, p37)", page: 33}
+  - {name: "Other businesses", what_it_does: "Textiles (linen, 729 Cr), renewables (2.2 GWp, 49% with group companies), insulators (158 Cr) (p35)", share: "2.3% of Q2 consolidated revenue (1,158 Cr; computed, p35, p37)", page: 35}
+  - {name: "Holding investments (standalone)", what_it_does: "Book value of stakes: AB Capital 21,727 Cr; UltraTech 2,636 Cr; renewables subsidiaries 1,536 Cr (p41)", share: "not_in_document as % (standalone book values only)", page: 41}
+company_leads_with:
+  - {fact: "Q2 consolidated revenue +26% YoY to Rs 50,105 Cr; consolidated EBITDA +25% to Rs 6,513 Cr", page: "9, 37"}
+  - {fact: "Rs 767 Cr consolidated (Rs 825 Cr standalone) impairment and estimated exposure in pulp JV AV Group NB Inc., Canada, booked as exceptional; reported owner PAT -234 Cr vs adjusted 536 Cr", page: "10, 37, 38"}
+  - {fact: "Consolidated net debt Rs 45,756 Cr at 30-Sep-26 (36,915 Cr at 31-Mar-26; 38,596 Cr at 30-Sep-25); 1.59x TTM EBITDA", page: 12}
+  - {fact: "Standalone EBITDA Rs 4,615 Cr includes Rs 4,017 Cr dividend income; standalone revenue +33% YoY to Rs 12,747 Cr", page: "10, 37"}
+  - {fact: "B2B e-commerce revenue +66% YoY to Rs 2,785 Cr; ARR above Rs 11,000 Cr; aim to cross Rs 120 bn revenue in FY27; break-even targeted H2FY27", page: 30}
+  - {fact: "Grey cement capacity +4.6 MTPA to 210.1 MTPA; aim 242.9 MTPA by exit Mar-28", page: "9, 26"}
+  - {fact: "Chemicals: CPVC 50K TPA commissioned Aug-26 and ECH 50K TPA commissioned Oct-26 at Vilayat", page: 20}
+  - {fact: "Lyocell: Phase 1 (55K TPA) procurement nearing completion, Rs 420 Cr cumulative capex; Phase 2 (110K TPA) environmental clearance application at advanced stage", page: 15}
+  - {fact: "Birla Opus paints revenue +35% YoY to Rs 1,337 Cr; Q2 seasonally weak; confident of double-digit revenue market share in H2FY27", page: "9, 28"}
+  - {fact: "FY27 standalone capex plan Rs 3,157 Cr; Rs 1,022 Cr spent in H1FY27", page: 39}
+memory_draft_check:
+  - {claim: "UltraTech Cement: Grasim owns ~55-60%", verdict: confirmed, correction: "56.11% (p42)", page: 42}
+  - {claim: "Aditya Birla Capital: Grasim owns ~50-55%", verdict: confirmed, correction: "52.99% (p42)", page: 42}
+  - {claim: "VSF (Birla Cellulose) + VFY: one of the world's largest VSF makers", verdict: not_in_document, correction: "'World's largest' not stated; company calls CSF 'fastest growing in the fibre basket' (p15)", page: 15}
+  - {claim: "VSF: largest standalone segment", verdict: changed, correction: "Cement is the largest revenue segment (23,295 Cr vs CSF 5,344 Cr, Q2); no standalone segment split in document", page: "18, 31"}
+  - {claim: "Chemicals: caustic soda (among India's largest), chlorine derivatives, epoxy", verdict: confirmed, correction: "Company says 'market leadership' in chlor-alkali, 1,531 KTPA caustic; largest epoxy (specialty) producer in India (p20)", page: 20}
+  - {claim: "Paints (Birla Opus): launched 2024", verdict: not_in_document, correction: "Launch year not stated", page: 28}
+  - {claim: "Paints: ~Rs 10,000 cr capex", verdict: not_in_document, correction: "FY27 Opus capex plan Rs 411 Cr (Rs 172 Cr spent H1); Rs 10,000 cr total not stated", page: 39}
+  - {claim: "Paints: aim to be No. 2", verdict: changed, correction: "Company says Birla Opus is #3 largest player (p28) and #2 by installed capacity in the industry (p27)", page: "27, 28"}
+  - {claim: "Paints: loss-making in build-out", verdict: not_in_document, correction: "No paints EBITDA or PAT in document; Q2 described as seasonally weak (p28)", page: 28}
+  - {claim: "Birla Pivot: B2B e-commerce for building materials", verdict: confirmed, correction: "Platform also covers steel and allied, metals, chemicals and polymers (p29)", page: 29}
+  - {claim: "Birla Pivot: launched ~2023", verdict: not_in_document, correction: "Launch year not stated", page: 29}
+  - {claim: "Textiles: linen", verdict: confirmed, correction: "Textiles revenue 729 Cr, +24%, led by linen (p35)", page: 35}
+  - {claim: "Textiles: wool (Jaya Shree)", verdict: not_in_document, correction: "Wool and Jaya Shree not named in document", page: 35}
+  - {claim: "Other stakes: Vodafone Idea and Hindalco minority stakes", verdict: not_in_document, correction: "Neither named in document; investments list shows AB Capital, UltraTech, renewables, other equity-accounted and other investments only", page: 41}
+  - {claim: "Other stakes: renewables", verdict: confirmed, correction: "Aditya Birla Renewables 73.76% (p42); renewables revenue 250 Cr, 2.2 GWp (p35)", page: "35, 42"}
+kpis:
+  - {id: consolidated_revenue, company_name_for_it: "Revenue from operations (consolidated)", unit: "Rs cr", disclosed: yes, page: "9, 37", kind: shared}
+  - {id: consolidated_ebitda, company_name_for_it: "EBITDA (consolidated)", unit: "Rs cr", disclosed: yes, page: 37, kind: shared}
+  - {id: adjusted_pat_owner, company_name_for_it: "Adjusted PAT (owner share, before exceptional)", unit: "Rs cr", disclosed: yes, page: 37, kind: shared}
+  - {id: net_debt_consolidated, company_name_for_it: "Net debt (excl. financial services borrowings)", unit: "Rs cr", disclosed: yes, page: 12, kind: shared}
+  - {id: net_debt_to_ttm_ebitda, company_name_for_it: "Net debt / TTM EBITDA", unit: "x", disclosed: yes, page: 12, kind: shared}
+  - {id: standalone_dividend_income, company_name_for_it: "Dividend income (standalone)", unit: "Rs cr", disclosed: yes, page: 37, kind: own}
+  - {id: csf_sales_volume, company_name_for_it: "CSF sales volume", unit: "kt", disclosed: yes, page: 17, kind: own}
+  - {id: cfy_sales_volume, company_name_for_it: "CFY sales volume", unit: "kt", disclosed: yes, page: 17, kind: own}
+  - {id: caustic_ecu, company_name_for_it: "Grasim ECU (caustic realisation)", unit: "Rs/t", disclosed: yes, page: 21, kind: own}
+  - {id: chlorine_integration, company_name_for_it: "Chlorine integration level", unit: "%", disclosed: yes, page: 21, kind: own}
+  - {id: cement_sales_volume, company_name_for_it: "Cement total sales volume", unit: "Mn t", disclosed: yes, page: 26, kind: own}
+  - {id: cement_ebitda_per_tonne, company_name_for_it: "Cement EBITDA per tonne", unit: "Rs/t", disclosed: yes, page: 9, kind: own}
+  - {id: grey_cement_capacity, company_name_for_it: "Grey cement capacity (India + overseas)", unit: "MTPA", disclosed: yes, page: 26, kind: own}
+  - {id: paints_revenue, company_name_for_it: "Birla Opus revenue", unit: "Rs cr", disclosed: yes, page: 28, kind: own}
+  - {id: paints_revenue_market_share, company_name_for_it: "Paints revenue market share (Opus + putty)", unit: "%", disclosed: partly, page: 28, kind: own}
+  - {id: b2b_revenue, company_name_for_it: "Birla Pivot revenue (ARR)", unit: "Rs cr", disclosed: yes, page: 30, kind: own}
+  - {id: b2b_ebitda, company_name_for_it: "Birla Pivot EBITDA", unit: "Rs cr", disclosed: no, page: 30, kind: own}
+  - {id: fs_lending_book, company_name_for_it: "Total lending book (NBFC + HFC)", unit: "Rs cr", disclosed: yes, page: 33, kind: own}
+  - {id: fs_aum, company_name_for_it: "AUM (AMC, life and health insurance)", unit: "Rs cr", disclosed: yes, page: 9, kind: own}
+  - {id: renewable_capacity, company_name_for_it: "Renewable capacity (installed)", unit: "GWp", disclosed: yes, page: 35, kind: own}
+guidance:
+  - {item: "B2B e-commerce FY27 revenue", value: "aim to cross Rs 120 bn", page: 30}
+  - {item: "B2B e-commerce break-even", value: "on track for H2FY27", page: 30}
+  - {item: "Paints double-digit revenue market share", value: "expected in H2FY27", page: 28}
+  - {item: "Grey cement capacity at exit Mar-28", value: "242.9 MTPA (aim)", page: 9}
+  - {item: "Caustic soda capacity (projected)", value: "1,556 KTPA after 25 KTPA expansion", page: 20}
+  - {item: "Chlorine integration at FY27 exit", value: "~67%", page: "20, 21"}
+  - {item: "Renewable share of chlor-alkali power at FY27 exit", value: "45%", page: 20}
+  - {item: "FY27 standalone capex plan", value: "Rs 3,157 Cr (Rs 1,022 Cr spent H1FY27)", page: 39}
+  - {item: "Lyocell Phase 2 (110K TPA)", value: "environmental clearance application at advanced stage; no date", page: 15}
+valuation:
+  primary:
+    - "SOTP: UltraTech (56.11%, p42) and ABCap (52.99%, p42) at market, less holdco net debt (Rs 45,756 Cr, p12)"
+    - "Chemicals on EV/EBITDA from Q2 segment EBITDA (Rs 326 Cr, p23); CSF on EV/EBITDA (Rs 522 Cr, p18)"
+    - "Paints and B2B at invested capital (FY27 Opus capex plan Rs 411 Cr, p39)"
+  cross_check:
+    - "Net debt / TTM EBITDA 1.59x (p12)"
+    - "Standalone book value of stakes: AB Capital Rs 21,727 Cr; UltraTech Rs 2,636 Cr (p41)"
+  not_used:
+    - "Consolidated P/E: Q2 owner PAT distorted by Rs 767 Cr exceptional (p37)"
+  why: "Document gives segment revenue, EBITDA and stake % but no market prices; SOTP needs external prices."
+break_signals:
+  - "More pulp JV impairment or exposure beyond the Rs 767 Cr booked in Q2 (p10)"
+  - "Net debt keeps rising: Rs 45,756 Cr vs Rs 38,596 Cr a year earlier (p12)"
+  - "Chemicals EBITDA falls further: -11% YoY on caustic power costs and specialty weakness (p23)"
+  - "CFY stays subdued on Chinese imports and sulphur cost (p18)"
+  - "B2B break-even slips beyond H2FY27 (p30)"
+  - "Paints stays below double-digit revenue market share in H2FY27 (p28)"

@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "ANANTRAJ",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 7,
+  "nps": 6,
+  "nns": 6,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 6
+  },
+  "qs": 6.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for ANANTRAJ in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for ANANTRAJ in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Both reports reiterate Buy with a SoTP-based TP of INR710 vs CMP 606–616, implying +15–17% upside and clear valuation anchor",
+      "Named corporate catalyst: Board-approved composite scheme to demerge DC & cloud assets into ACPL with separate listing to crystallise value",
+      "Time-bound operating catalyst: RERA-cleared Group Housing 2 launch slated for Q2FY27 (~0.90 msf; GDV INR20–22b) and an FY27 launch pipeline of INR50–55b to drive presales/collections",
+      "DC capacity ramp specifics: FY27–28 DC capex of INR30b (INR10b already available) with target 63MW by FY27 and a phased roadmap across Manesar/Panchkula/Rai & AP",
+      "Differentiated thesis: DC expansion to be funded primarily by real-estate monetisation/internal accruals, with demerger creating a pure-play DC vehicle",
+      "SoTP/NAV detail: DC & Cloud valued at INR123b (INR341/share; largest contributor) within a per-share NAV of INR710, framing upside drivers"
+    ],
+    "brs": [
+      "Most material risk: funding shortfall if FY27–28 internal accruals and real-estate collections (guided at INR17.5b/INR25.1b) under-deliver, forcing external financing/dilution and weakening returns",
+      "Demerger execution/approval and ACPL listing risks could delay or impair value unlock and complicate separation mechanics",
+      "DC execution/utilisation risk: timely commissioning to 63MW by FY27 and ramp in occupancy/pricing are critical; misses would compress EBITDA/margins",
+      "Promoter stake-dilution risk post-demerger could reduce effective control and weigh on share price/governance stability (no misconduct alleged)",
+      "Cash-flow volatility noted: heavy capex drives lumpy/negative FCF in forecasts (e.g., FY28E FCF -INR2.8b), increasing sensitivity to execution and collections",
+      "Broker sentiment aligned (MOFSL Buy in both notes; no conflicting ratings), indicating risks are seen as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "2026-08-20: Company received RERA registration for 'The Estate One Project' — a company-specific regulatory clearance that advances a named development",
+      "2026-06-24 (brokerage coverage in news): GH2 luxury housing slated for launch in 2QFY27 (pending approvals) and GH3 approvals progressing in Gurugram; Nomura highlights c. ₹25 billion free-cash-flow potential from ongoing residential projects",
+      "2026-06-12: Listed among top gainers — signals positive market sentiment on the day (not fundamental, but supportive of constructive news flow)",
+      "Duplicate handling: The RERA registration article appears twice on 2026-08-20 and is treated as a single underlying positive event"
+    ],
+    "nns": [
+      "2026-06-24: Nomura maintained Buy but cut target price to ₹650 from ₹700 due to delays in cloud capacity ramp-up and slower-than-expected residential launches — a company-specific negative update",
+      "Same 2026-06-24 item: FY27–FY28 earnings estimates trimmed and expected FY26–FY29 Ebitda growth CAGR reduced to 30–35% from 50%, indicating a material downgrade though not thesis-breaking",
+      "No reports of enforcement actions, fraud, or default in the window — hence no auto-cap triggers; the negative is confined to execution delays and estimate/target cuts"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 27,
+      "news": 0
+    },
+    "max_age_days": 27,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for ANANTRAJ in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ANANTRAJ/broker/Q1FY27/score_bbd52167043f5067c1cb7433_n2.json",
+      "anchor_date": "2026-08-11",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "bbd52167043f5067c1cb7433",
+          "252ae5014db883ac236f3062"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ANANTRAJ/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+# Memory test: six stock profiles written FROM MEMORY ONLY on 2026-12-09, before any company document was opened.
+# Purpose: measure how far a memory draft can be trusted before documents check it (manager 2026-12-09).
+# conf = my own confidence when writing: high / medium / low. Scoring happens in results.md, against the Sep-26 PPTs.
+# Contamination note: KRN and LT are holdings; pre-summary in this session I edited learning files mentioning KRN net debt
+# and LT net debt. No business-mix facts were read for any of the six.
+
+GRASIM:
+  business_type: holdco_sotp
+  template_fit: does_not_fit   # sits in the cement sub-sector; the cement template is wrong for it
+  segments:
+    - {name: "UltraTech Cement (subsidiary)", claim: "Grasim owns ~55-60%; consolidated revenue dominated by it", conf: high}
+    - {name: "Aditya Birla Capital (subsidiary)", claim: "Grasim owns ~50-55%; lending, insurance, AMC", conf: high}
+    - {name: "Viscose staple fibre (Birla Cellulose) + VFY", claim: "one of the world's largest VSF makers; largest standalone segment", conf: high}
+    - {name: "Chemicals", claim: "caustic soda (chlor-alkali, among India's largest), chlorine derivatives, epoxy", conf: high}
+    - {name: "Paints (Birla Opus)", claim: "launched 2024, ~Rs 10,000 cr capex, aim No. 2, loss-making in build-out", conf: medium}
+    - {name: "Birla Pivot", claim: "B2B e-commerce for building materials, launched ~2023", conf: medium}
+    - {name: "Textiles", claim: "linen and wool (Jaya Shree), small", conf: medium}
+    - {name: "Other stakes", claim: "Vodafone Idea, Hindalco minority stakes; renewables", conf: medium}
+  valuation:
+    primary: ["sum of the parts: listed stakes at market less holdco discount", "VSF + chemicals on EV/EBITDA", "paints at capital invested"]
+    not_used: ["consolidated P/E", "P/E on 5y avg EPS (cement template)"]
+  kpis:
+    - {id: vsf_volume, unit: kt, where_guess: "PPT segment page"}
+    - {id: vsf_realisation_or_spread, unit: "Rs/kg or vs pulp", where_guess: "PPT"}
+    - {id: caustic_volume, unit: kt, where_guess: "PPT"}
+    - {id: caustic_ecu_realisation, unit: "Rs/t", where_guess: "PPT"}
+    - {id: chemicals_ebitda, unit: "Rs cr", where_guess: "PPT segment results"}
+    - {id: paints_revenue_and_loss, unit: "Rs cr", where_guess: "PPT / concall"}
+    - {id: paints_network, unit: "towns / dealers", where_guess: "PPT"}
+    - {id: pivot_revenue, unit: "Rs cr run-rate", where_guess: "PPT"}
+    - {id: standalone_net_debt_and_capex, unit: "Rs cr", where_guess: "PPT"}
+    - {id: listed_stake_value, unit: "Rs cr", where_guess: "code: market cap x stake"}
+
+LT:
+  business_type: order_book_contractor
+  template_fit: partly_fits   # EPC template covers core E&C; IT services and financial services subsidiaries do not fit it
+  segments:
+    - {name: "Infrastructure projects", claim: "largest segment, ~40-50% of group revenue: civil, power T&D, water, buildings & factories, transportation, minerals & metals", conf: high}
+    - {name: "Energy projects", claim: "hydrocarbon onshore/offshore (Middle East heavy) + power + green energy", conf: high}
+    - {name: "Hi-tech manufacturing", claim: "defence, heavy engineering, precision engineering", conf: high}
+    - {name: "IT & technology services", claim: "LTIMindtree (~68%) and L&T Technology Services (~74%), listed", conf: medium}
+    - {name: "Financial services", claim: "L&T Finance (~66%), listed", conf: medium}
+    - {name: "Development projects", claim: "Hyderabad metro; power plant(s)", conf: medium}
+    - {name: "Others/new", claim: "realty, semiconductor design, green hydrogen, data centres", conf: medium}
+    - {name: "International share", claim: "~40-50% of the order book is international, mostly Middle East", conf: medium}
+  valuation:
+    primary: ["sum of the parts: core E&C on P/E or EV/EBITDA, listed subs at market less discount"]
+    not_used: ["group consolidated P/E alone"]
+  kpis:
+    - {id: order_inflow, unit: "Rs cr", where_guess: "PPT"}
+    - {id: order_book, unit: "Rs cr", where_guess: "PPT"}
+    - {id: international_share_of_orders, unit: "%", where_guess: "PPT"}
+    - {id: revenue_growth_vs_guide, unit: "% YoY", where_guess: "PPT / concall; guide ~10-15%"}
+    - {id: order_inflow_vs_guide, unit: "% YoY", where_guess: "concall; guide ~10%"}
+    - {id: core_ec_margin_vs_guide, unit: "%", where_guess: "concall; guide ~8.5%"}
+    - {id: nwc_pct_revenue, unit: "%", where_guess: "PPT"}
+    - {id: prospects_pipeline, unit: "Rs cr", where_guess: "PPT"}
+
+KRN:
+  business_type: component_manufacturer
+  template_fit: partly_fits   # held in AI & DC 'cooling'; most revenue probably from general HVAC&R, not data centres
+  segments:
+    - {name: "Fin-and-tube heat exchangers", claim: "condenser/evaporator coils for HVAC&R; main business", conf: high}
+    - {name: "Location", claim: "plant at Neemrana, Rajasthan", conf: medium}
+    - {name: "Listing", claim: "IPO around Oct 2024, strong listing", conf: medium}
+    - {name: "Customers", claim: "large AC/chiller makers (e.g. Daikin, Blue Star, Kirloskar Chillers)", conf: low}
+    - {name: "Expansion", claim: "subsidiary building a new plant for new products (copper/aluminium tubes, possibly microchannel)", conf: low}
+    - {name: "Exports", claim: "some exports, maybe 10-20% of revenue", conf: low}
+  valuation:
+    primary: ["P/E and EV/EBITDA against growth", "capacity-led growth: revenue per unit of capacity"]
+  kpis:
+    - {id: revenue_growth_vs_guide, unit: "% YoY", where_guess: "concall"}
+    - {id: capacity_and_utilisation, unit: "units / %", where_guess: "PPT"}
+    - {id: new_plant_commissioning, unit: "date / status", where_guess: "PPT / concall"}
+    - {id: ebitda_margin, unit: "%", where_guess: "PPT"}
+    - {id: export_share, unit: "%", where_guess: "PPT"}
+    - {id: customer_concentration, unit: "% top 5", where_guess: "annual report / PPT"}
+    - {id: dc_related_revenue, unit: "% or text", where_guess: "concall (probably not disclosed)"}
+
+CEIGALL:
+  business_type: order_book_contractor
+  template_fit: fits   # roads
+  segments:
+    - {name: "Road and highway EPC + HAM", claim: "elevated roads, flyovers, bridges, expressways; NHAI main client", conf: high}
+    - {name: "Base", claim: "Ludhiana, Punjab", conf: medium}
+    - {name: "Listing", claim: "IPO around Aug-Sep 2024", conf: medium}
+    - {name: "Other work", claim: "some airport runways / metro / special bridges", conf: low}
+    - {name: "Order book", claim: "around Rs 10,000-13,000 cr", conf: low}
+  valuation:
+    primary: ["P/E on the EPC business", "HAM assets at invested equity"]
+  kpis:
+    - {id: order_inflow, unit: "Rs cr", where_guess: "PPT"}
+    - {id: order_book, unit: "Rs cr", where_guess: "PPT"}
+    - {id: book_to_bill, unit: x, where_guess: "code"}
+    - {id: ham_vs_epc_mix, unit: "%", where_guess: "PPT"}
+    - {id: revenue_guide, unit: "Rs cr / %", where_guess: "concall"}
+    - {id: ebitda_margin_vs_guide, unit: "%", where_guess: "concall; guide low-to-mid teens"}
+    - {id: ham_equity_commitment, unit: "Rs cr", where_guess: "PPT / concall"}
+    - {id: working_capital_days, unit: days, where_guess: "PPT"}
+    - {id: bid_pipeline, unit: "Rs cr", where_guess: "concall"}
+
+ESDS:
+  business_type: platform_operator
+  template_fit: partly_fits   # data-centre owner plus managed cloud / software; not a pure DC platform
+  segments:
+    - {name: "Data centres + managed cloud", claim: "Nashik-based; own DCs (Nashik, Mumbai, Bengaluru); eNlight cloud; govt and BFSI clients", conf: medium}
+    - {name: "Listing", claim: "I recall a DRHP around 2021 that did not go ahead; I do not know when it listed", conf: low}
+    - {name: "Software", claim: "some software / ERP products for govt", conf: low}
+  valuation:
+    primary: ["EV/EBITDA", "EV per MW of DC capacity"]
+  kpis:
+    - {id: dc_capacity, unit: "MW or racks", where_guess: "PPT"}
+    - {id: utilisation, unit: "%", where_guess: "PPT"}
+    - {id: cloud_revenue_growth, unit: "% YoY", where_guess: "PPT"}
+    - {id: order_book_or_contracted_revenue, unit: "Rs cr", where_guess: "PPT / concall"}
+    - {id: customer_count, unit: count, where_guess: "PPT"}
+    - {id: ebitda_margin, unit: "%", where_guess: "PPT"}
+    - {id: capex_plan, unit: "Rs cr", where_guess: "concall"}
+    - {id: govt_receivables, unit: days, where_guess: "annual report"}
+
+BIRLACORPN:
+  business_type: commodity_converter
+  template_fit: fits   # cement; jute is small
+  segments:
+    - {name: "Cement", claim: "~95%+ of revenue; MP Birla group; brands Perfect Plus, Unique, Samrat", conf: high}
+    - {name: "Capacity", claim: "~20 MTPA; plants in MP (Satna, Maihar), Rajasthan (Chanderia), UP (Raebareli), WB (Durgapur), Maharashtra (Mukutban via RCCPL subsidiary)", conf: medium}
+    - {name: "Jute", claim: "Birla Jute Mills division, small", conf: high}
+    - {name: "Expansion", claim: "plan to ~25 MTPA by ~FY27 (new units in UP/MP)", conf: low}
+    - {name: "Captive coal", claim: "own coal blocks (Sial Ghogri, Bikram) reduce fuel cost", conf: medium}
+    - {name: "Markets", claim: "Central India main, then East", conf: high}
+  valuation:
+    primary: ["EV/EBITDA", "EV per tonne", "P/E on 5y avg EPS"]
+  kpis:
+    - {id: volume_growth, unit: "% YoY", where_guess: "PPT"}
+    - {id: realisation_per_tonne, unit: "Rs/t", where_guess: "PPT"}
+    - {id: ebitda_per_tonne, unit: "Rs/t", where_guess: "PPT"}
+    - {id: cost_per_tonne, unit: "Rs/t (power & fuel, freight)", where_guess: "PPT"}
+    - {id: utilisation, unit: "%", where_guess: "PPT"}
+    - {id: premium_share, unit: "% of trade volume", where_guess: "PPT"}
+    - {id: green_power_share, unit: "%", where_guess: "PPT"}
+    - {id: capacity_plan, unit: "MTPA by FY", where_guess: "PPT / concall"}
+    - {id: net_debt, unit: "Rs cr", where_guess: "PPT; DB FY-end"}

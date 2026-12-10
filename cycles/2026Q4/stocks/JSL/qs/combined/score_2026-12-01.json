@@ -1,0 +1,123 @@
+{
+  "part": "combined",
+  "ticker": "JSL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Materials — stainless steel producer",
+  "mgs": 7,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 6.7,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "EBITDA per ton guidance raised to INR 20,000–22,000 from INR 18,000–20,000 on better mix — a concrete, quantified profitability upgrade",
+      "Q2 delivery: sales volume up 14% QoQ; revenue, EBITDA, and PAT up ~14%, ~8%, and ~17% QoQ as gas/logistics normalized — execution-backed rebound",
+      "Exports grew 20% QoQ and 36% YoY with diversification to the US, North America, South Korea, Japan, Middle East, Brazil, and South Africa — broader market access",
+      "Downstream capacity ramp evidenced: cold rolling mills under commissioning; HAPL line to begin commissioning by end of year/early next — tangible capacity/mix additions",
+      "Technical assistance agreement signed with JFE Steel to enhance ferritic/400-series capabilities — strategic capability uplift supporting mix and export quality",
+      "Strengthened financial platform: CARE upgraded long-term rating to AA+ Stable; net debt/EBITDA at 0.55x with leverage <1x — balance sheet supports growth capex",
+      "Medium-term capacity ambition reiterated at 3.5 MTPA by FY29, with capex execution described as on track"
+    ],
+    "rss": [
+      "Domestic import pressure after QCO suspension and delayed anti-dumping process — management flagged cheaper (often lower-quality) imports hurting realizations and visibility",
+      "Full-year volume growth guidance cut to 4–6% from 7–9% following Q1 disruption — realized near-term underperformance",
+      "Reduced European duty-free quotas cut sellable volumes to ~5.5–6 kt from ~12 kt — a policy-driven, sustained export headwind",
+      "Maharashtra project delay due to slow land acquisition; timeline clarity pushed by 1–2 quarters — execution risk on expansion",
+      "Input/commodity volatility: gas and nickel price swings (including Indonesia nickel exposure) can pressure margins near term despite eventual pass-through",
+      "Mitigants are partial: export diversification offset some Europe impact; sequential profitability rebound and higher EBITDA/t guidance; no legal/governance issues disclosed and leverage below 1x — risks appear manageable but not fully resolved"
+    ],
+    "bos": [
+      "All three brokers maintain Buy with explicit upside: TP INR 835 (ICICI), INR 849 (Systematix), INR 910 (Motilal) vs CMP ~INR 684–687, implying +22% to +33%",
+      "Named, dated execution catalysts: downstream HRAP/HAPL9 commissioning by FY27-end/early FY28 and end-CY2026/early CY2027; ramp-up of 1.2mtpa Indonesia SMS",
+      "Management upgraded EBITDA/t guidance to INR 20,000–22,000 (from INR 18,000–20,000), with brokers anchoring the thesis on product-mix-led margin uplift",
+      "Regulatory trigger identified with timing: anti-dumping/QCO clarity expected by Dec 2026; DGTR ADD investigation timeline referenced to Mar 31, 2027",
+      "Balance-sheet support cited across brokers (net debt ~INR 31–36.6bn; net debt/EBITDA ~0.55x), enabling capex and execution of expansion",
+      "Cross-broker corroboration of long-term 3.5mt FY29 sales volume target as a medium-term driver tied to capacity ramps"
+    ],
+    "brs": [
+      "Regulatory risk flagged as material by all brokers: QCO suspension and extended ADD investigation (possible decision by Dec 2026; DGTR extended to Mar 31, 2027) raising import pressure and pricing uncertainty",
+      "Import surge quantified: first four months of FY27 imports ≈ two-thirds of FY26 total, intensifying competitive pressure, especially in 200-series grades",
+      "Export headwinds: European duty-free quota curtailed from ~12kt to 5.5–6kt, reducing Europe-bound volumes and affecting mix",
+      "Execution risks: downstream commissioning timelines and land acquisition delays for the Maharashtra project could impair volume/margin recovery and cash conversion",
+      "Commodity sensitivity repeatedly noted: nickel/ferrochrome price volatility and energy-cost risk can compress margins",
+      "Despite these risks, broker sentiment is aligned on Buy with modest TP trims, and no governance/legal enforcement actions are flagged"
+    ],
+    "nps": [
+      "Technical Assistance Agreement with JFE Steel (2026-09-07) to enhance ferritic-grade product quality and manufacturing practices — a concrete, company-specific capability upgrade (margin +0.9)",
+      "Strong Q2 FY27 print (2026-10-22): revenue +18.2% YoY to ₹128.74 bn, PAT +11.1% YoY to ₹8.98 bn, EBITDA to ₹14.33 bn, volumes +2.5% YoY with exports +36% — results beat/meet expectations and signal operational recovery",
+      "Acquired an additional 7% stake in a 40 MW captive solar SPV (2026-11-03) for $0.53m; project expected to deliver ~61.73 million units annually for captive consumption — supports cost/energy security and decarbonization",
+      "Commissioned a new powder coating facility at Jindal Lifestyle’s Pathredi plant (2026-11-03) adding 5,000 tpa specialized finishing capacity — tangible commissioning milestone",
+      "Duplicate reports (e.g., two items on the powder coating facility) were treated as one underlying event and not double-counted"
+    ],
+    "nns": [
+      "Guidance cut (2026-10-22/23): FY27 sales volume growth lowered to 4–6% from 7–9%, cited geopolitical and logistics headwinds — a company-specific downgrade to the outlook",
+      "Share price fell ~3.0%–3.51% immediately after Q2 results and guidance update (2026-10-22/23), indicating a negative market reaction to the revised outlook",
+      "Heightened domestic import pressure from China (2026-10-22): imports in the first four months of FY27 equaled ~63% of the prior full-year China import total — a material competitive headwind for the core business",
+      "No enforcement action, fraud, or default reported in the window; hence no automatic NNS cap applied; duplicates of import-pressure and market-reaction items were considered a single underlying situation"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 34,
+      "broker": 38,
+      "news": 0
+    },
+    "max_age_days": 38,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSL/concall/Q2FY27/score_6ae2c01861c4c8ff4b7b6282.json",
+      "anchor_date": "2026-10-28T21:14:09.000Z",
+      "age_days": 34,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae2c01861c4c8ff4b7b6282",
+        "run_name": "JSL_Q2FY27_6ae2c01861c4c8ff4b7b6282"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSL/broker/Q2FY27/score_b5cd54234cf6fb8297620a2b_n3.json",
+      "anchor_date": "2026-10-24",
+      "age_days": 38,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "b5cd54234cf6fb8297620a2b",
+          "c084c58404df0d5d0cab9106",
+          "c1404078b8d2fdf8c58c201d"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

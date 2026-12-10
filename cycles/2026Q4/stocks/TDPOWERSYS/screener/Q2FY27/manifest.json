@@ -1,0 +1,16 @@
+{
+  "ticker": "TDPOWERSYS",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/TDPOWERSYS/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dab07915-b382-4b02-bbe8-f8b5724cb3c4.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23417623/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a12caf6-cf27-425c-8a63-9300311df871.pdf",
+    "rec": "https://music.wixstatic.com/mp3/6c2f9d_83357c626115495885b8c08eef416c28.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall MISSING, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

@@ -1,0 +1,99 @@
+ticker: PRESTIGE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/PRESTIGE/ppt/Q2FY27/PPT_PRESTIGE_Q2FY27_0ba84d338119704461731960.json", kind: deck, period: "Q2 FY27 / H1 FY27 (Q2 and H1 tables on p.7-8; segment tables on p.9-10)", doc_date: "unknown (Nov 2026 per screener_period)"}
+  - {path: "cycles/2026Q4/stocks/PRESTIGE/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-06}
+business_type: realty_developer
+template_fit: partly_fits
+template_fit_reason: "Mainly a residential and commercial developer (sells homes and offices, valued on NAV). Part of the business is an annuity portfolio (office, retail, hospitality, valued on yield) and hotel operations; services and property management are a further line. Neither the annuity nor the hotel part fits the realty template alone."
+template_fit_source: "deck p.4, p.9, p.25, p.32, p.38, p.40, p.45; concall p.3"
+segments:
+  - {name: "Residential (development and sales)", what_it_does: "Apartments, villas, integrated townships, plotted developments; sales booked and collections; project-level figures on p.15-25", share: "60.0% of H1 FY27 segment revenue (d) 28,389 / 47,353", base: "H1 FY27 segment table total 47,353 (not the 50,578 group revenue on p.8)", source: "deck p.9"}
+  - {name: "Office (commercial)", what_it_does: "Office spaces, built-to-suit campuses, IT parks, warehouses, industrial parks; leased and sold; exit rentals on p.32 and p.53", share: "6.8% of H1 FY27 segment revenue (d) 3,228 / 47,353; EBITDA margin 84%", base: "H1 FY27 segment table total 47,353", source: "deck p.9, p.10"}
+  - {name: "Retail (malls)", what_it_does: "Malls, multiplexes, F&B, luxury retail; occupancy 99%, GTO on p.35", share: "3.3% of H1 FY27 segment revenue (d) 1,586 / 47,353", base: "H1 FY27 segment table total 47,353", source: "deck p.9, p.35"}
+  - {name: "Hospitality", what_it_does: "Hotels, convention centres, service apartments, resorts; 9 operating hotels with 1,477 keys (p.40); operations held in Prestige Hospitality Ventures Ltd (PHVL), see CPP line", share: "12.8% of H1 FY27 segment revenue (d) 6,076 / 47,353", base: "H1 FY27 segment table total 47,353", source: "deck p.9, p.40"}
+  - {name: "Services (property management, interiors, construction contracting, facades, furniture)", what_it_does: "Property management of 113 properties, 67.21 mn sft (p.45); interiors, contracting, facades, doors, customised furniture (p.4)", share: "9.9% of H1 FY27 segment revenue (d) 4,690 / 47,353", base: "H1 FY27 segment table total 47,353", source: "deck p.9, p.4, p.45"}
+  - {name: "Others (segment table note 1: includes Ind AS 116 impact)", what_it_does: "Labelled Others; note 1 is cut off in the pack after the words Impact of IND AS 116, so its full content is not in the document", share: "7.1% of H1 FY27 segment revenue (d) 3,384 / 47,353", base: "H1 FY27 segment table total 47,353", source: "deck p.9"}
+  - {name: "Joint ventures (equity-accounted share of profit or loss)", what_it_does: "Share of JV profit or loss, shown as 86 mn; sign as printed; JV entities named in land bank p.46 and retail or office assets p.53", share: "not_in_document", base: "n/a", source: "deck p.9"}
+  - {name: "PHVL (Prestige Hospitality Ventures Ltd)", what_it_does: "Hospitality platform; CPP Investments committed Rs 30,000 mn for about 27 percent (deck), with Rs 15,000 mn received Oct 2026", share: "not_in_document (stake of about 16 percent now, rising to about 27 percent after the tranches, per concall)", base: "n/a", source: "deck p.6, p.41; concall: transcript_Nov_2026.txt p.5"}
+  - {name: "Land bank", what_it_does: "24 land parcels, 991 acres total, 806 acres Prestige share (p.46); not a revenue line", share: "not_in_document", base: "n/a", source: "deck p.46"}
+company_leads_with:
+  - {fact: "Q2 FY27 sales Rs 72,250 mn, +20% YoY; PG share Rs 66,686 mn, +31% YoY; collections Rs 52,941 mn, +26% YoY", period: "Q2 FY27", base: "not stated (sales labelled as total; PG share shown separately)", source: "deck p.15"}
+  - {fact: "H1 FY27 sales Rs 1,38,043 mn, -24% YoY (PG share -19%); H1 collections Rs 1,00,963 mn, +16% YoY", period: "H1 FY27", base: "not stated", source: "deck p.16"}
+  - {fact: "CPP Investments commits Rs 30,000 mn for about 27 percent of PHVL: Rs 9,500 mn secondary purchase from Prestige Estates and Rs 20,500 mn fresh capital; Rs 15,000 mn received Oct 2026", period: "Oct 2026 (post Q2)", base: "n/a", source: "deck p.6, p.41"}
+  - {fact: "Balance of the CPP deal: Rs 1,500 cr in two tranches, Rs 750 cr in about one year and Rs 750 cr after about two years; tranche one was Rs 950 cr secondary and Rs 550 cr into PHVL", period: "FY28 to FY29 (expected)", base: "n/a", source: "concall: transcript_Nov_2026.txt p.4-5"}
+  - {fact: "Commercial exit rentals FY27 Rs 8,848 mn rising to Rs 48,916 mn in FY31, CAGR 53% (Prestige share, company projection)", period: "FY27 to FY31", base: "Prestige share", source: "deck p.32, p.54"}
+  - {fact: "Q2 FY27 revenue Rs 22,222 mn, -17.6% YoY; PAT Rs 2,562 mn, -44.0% YoY; EBITDA Rs 10,881 mn, -7.5% YoY (margin 49.0%)", period: "Q2 FY27", base: "not stated", source: "deck p.7"}
+  - {fact: "Q2 FY27 completions 5.07 mn sft (H1 9.44 mn sft); launches and construction starts H1 30.25 mn sft, of which residential launches 23.14 mn sft and GDV Rs 1,63,706 mn", period: "Q2 FY27 / H1 FY27", base: "developable area, not PG share", source: "deck p.6, p.20"}
+  - {fact: "Retail asset acquired after quarter-end: about 9.36 lakh sq ft in South Bengaluru, rental potential over Rs 1,350 mn a year, operational in FY28 (deck); management says about 9 to 12 months to market", period: "post Q2 FY27", base: "n/a", source: "deck p.6; concall: transcript_Nov_2026.txt p.5"}
+kpis:
+  - {id: sales_value, name_in_document: "Sales", unit: "Rs mn", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 72250, period: "Q2 FY27", base: "not stated", source: "deck p.15"}}
+  - {id: sales_pg_share, name_in_document: "PG Share (sales)", unit: "Rs mn", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 66686, period: "Q2 FY27", base: "PG share", source: "deck p.15"}}
+  - {id: collections, name_in_document: "Collections", unit: "Rs mn", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 52941, period: "Q2 FY27", base: "not stated", source: "deck p.15"}}
+  - {id: area_sold, name_in_document: "Area Sold", unit: "mn sft", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 5.84, period: "Q2 FY27", base: "not stated", source: "deck p.15"}}
+  - {id: units_sold, name_in_document: "Units Sold", unit: "units", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 3910, period: "Q2 FY27", base: "not stated", source: "deck p.15"}}
+  - {id: avg_realisation_apt_villa, name_in_document: "Avg Realisation, Apartments and Villas", unit: "Rs/sft", disclosed: yes, where: "deck p.15, p.16", kind: own, latest: {value: 12529, period: "Q2 FY27", base: "apartments and villas only", source: "deck p.15"}}
+  - {id: avg_realisation_overall, name_in_document: "Average realisation (overall)", unit: "Rs/sft", disclosed: yes, where: "concall: transcript_Nov_2026.txt p.2", kind: own, latest: {value: 12375, period: "Q2 FY27", base: "overall (not apartments only)", source: "concall: transcript_Nov_2026.txt p.2"}}
+  - {id: revenue, name_in_document: "REVENUE", unit: "Rs mn", disclosed: yes, where: "deck p.7, p.8", kind: own, latest: {value: 22222, period: "Q2 FY27", base: "not stated", source: "deck p.7"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs mn", disclosed: yes, where: "deck p.7, p.8", kind: own, latest: {value: 10881, period: "Q2 FY27", base: "not stated", source: "deck p.7"}}
+  - {id: pat, name_in_document: "PAT", unit: "Rs mn", disclosed: yes, where: "deck p.7, p.8", kind: own, latest: {value: 2562, period: "Q2 FY27", base: "not stated", source: "deck p.7"}}
+  - {id: revenue_h1, name_in_document: "REVENUE (H1)", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 50578, period: "H1 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: ebitda_h1, name_in_document: "EBITDA (H1)", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 21082, period: "H1 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: pat_h1, name_in_document: "PAT (H1)", unit: "Rs mn", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 5276, period: "H1 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: operating_cash_flow, name_in_document: "Net Cashflow from Operating Activities", unit: "Rs mn", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 26798, period: "Q2 FY27", base: "not stated (H1 41,686)", source: "deck p.12"}}
+  - {id: net_debt, name_in_document: "NET DEBT", unit: "Rs mn", disclosed: yes, where: "deck p.11 (figure appears in the machine-written slide summary, not in a table on the page)", kind: own, latest: {value: 121223, period: "30-Sep-2026", base: "not stated", source: "deck p.11"}}
+  - {id: avg_cost_of_debt, name_in_document: "AVG COST OF DEBT", unit: "%", disclosed: yes, where: "deck p.11 (figure appears in the machine-written slide summary only)", kind: own, latest: {value: 9.09, period: "30-Sep-2026", base: "not stated", source: "deck p.11"}}
+  - {id: roce_h1, name_in_document: "ROCE (ANNUALISED)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 19.01, period: "H1 FY27 annualised", base: "segment total, EBITDA / capital employed", source: "deck p.10"}}
+  - {id: mall_occupancy, name_in_document: "Occupancy", unit: "%", disclosed: yes, where: "deck p.35", kind: own, latest: {value: 99, period: "Sep 2026", base: "UB City / malls", source: "deck p.35"}}
+  - {id: mall_gto_q2, name_in_document: "GTO", unit: "Rs mn", disclosed: yes, where: "deck p.35; concall p.3", kind: own, latest: {value: 7210, period: "Q2 FY27", base: "malls", source: "deck p.35"}}
+  - {id: hotel_arr_occ_revpar, name_in_document: "ARR / OCCUPANCY / REVPAR", unit: "Rs; %; Rs", disclosed: yes, where: "deck p.42; concall p.3 (H1 only)", kind: own, latest: {value: "15801 / 71 / 11251", period: "Q2 FY27", base: "Moxy Bengaluru Airport", source: "deck p.42"}}
+  - {id: inventory_value, name_in_document: "VALUE OF STOCK", unit: "Rs mn", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 213432, period: "as on Sep 2026", base: "unsold stock, area 14.97 mn sft", source: "deck p.19"}}
+  - {id: annuity_exit_fy27, name_in_document: "EXIT RENTALS FY27", unit: "Rs mn", disclosed: yes, where: "deck p.32, p.54", kind: own, latest: {value: 8848, period: "FY27 (projected)", base: "Prestige share", source: "deck p.32"}}
+guidance:
+  - {item: "FY27 bookings (sales) Rs 36,000 cr", status: given, value: "Rs 36,000 cr", source: "concall: transcript_Nov_2026.txt p.7 (Irfan Razack: we will stick to the INR36,000 crores)"}
+  - {item: "FY27 gross collections Rs 24,000 to 25,000 cr", status: given, value: "Rs 24,000 to 25,000 cr", source: "concall: transcript_Nov_2026.txt p.6 (Amit Mor)"}
+  - {item: "FY27 operating cash flow about Rs 9,000 cr and free cash flow about Rs 9,000 cr", status: given, value: "about Rs 9,000 cr each", source: "concall: transcript_Nov_2026.txt p.6 (Amit Mor)"}
+  - {item: "FY27 construction spend Rs 10,000 to 11,000 cr, slightly higher in H2 for large launches", status: given, value: "Rs 10,000 to 11,000 cr", source: "concall: transcript_Nov_2026.txt p.6 (Amit Mor)"}
+  - {item: "FY27 business development spend Rs 4,000 to 5,000 cr", status: given, value: "Rs 4,000 to 5,000 cr", source: "concall: transcript_Nov_2026.txt p.6 (Amit Mor)"}
+  - {item: "Launch pipeline over Rs 45,000 cr over the next two years; at least Rs 20,000 cr to launch in Q3 FY27", status: given, value: "over Rs 45,000 cr (two years); at least Rs 20,000 cr (Q3)", source: "concall: transcript_Nov_2026.txt p.4 and p.13 (Irfan Razack, Zayd Noaman)"}
+  - {item: "Chambers 51 (office) launch in Q3 FY27; five projects subject to RERA in Q3", status: given, value: "Q3 FY27 (subject to RERA)", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {item: "Pending hotel capex about Rs 5,000 cr (ongoing and upcoming); stabilised hotel revenue", status: "given (capex); not_in_this_document (revenue)", value: "capex about Rs 5,000 cr", source: "concall: transcript_Nov_2026.txt p.9 (Amit Mor: will get back on revenue)"}
+  - {item: "DIAL hotel handover to operator end Nov 2026; trading 3 to 4 weeks later; DIAL rent fully yielding by April 2027", status: given, value: "as stated", source: "concall: transcript_Nov_2026.txt p.11-13"}
+  - {item: "Chambers 51 and BKC office assets completed by end 2027", status: given, value: "end 2027", source: "concall: transcript_Nov_2026.txt p.12"}
+  - {item: "FY28 bookings or launches", status: not_in_this_document, value: null, source: "concall: transcript_Nov_2026.txt p.7 (management: see how this year closes)"}
+  - {item: "Commercial annuity exit rentals FY27 to FY31", status: given, value: "Rs 8,848 mn FY27 to Rs 48,916 mn FY31 (projection)", source: "deck p.32"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Share count, market capitalisation and share price: not in this pack", share_count: "not_in_this_document", source: "deck (whole); concall (whole)"}
+  - {fact: "Net debt Rs 1,21,223 mn as at 30-Sep-2026 (machine-written slide summary, not a table)", balance_sheet_date: "30-Sep-2026", base: "not stated", source: "deck p.11"}
+  - {fact: "Equity Rs 1,66,468 mn; debt Rs 1,61,039 mn including Rs 25,321 mn for ongoing capex; debt excluding ongoing capex Rs 1,35,718 mn; capital employed Rs 3,27,507 mn", balance_sheet_date: "30-Sep-2026 (H1 capital employed)", base: "not stated", source: "deck p.10 (d) checks: 18,341 + 94,141 + 19,260 + 33,385 + 1,341 = 1,66,468"}
+  - {fact: "Prestige share of JV debt not consolidated about Rs 2,400 cr (Rs 24,000 mn)", balance_sheet_date: "not stated", base: "Prestige share", source: "concall: transcript_Nov_2026.txt p.9"}
+  - {fact: "Free cash flow from sales Rs 5,80,873 mn: ongoing and completed Rs 2,40,742 mn plus upcoming Rs 3,40,131 mn", balance_sheet_date: "not stated", base: "Prestige share; ongoing balance to spend Rs 3,61,405 mn; upcoming Rs 3,58,636 mn", source: "deck p.25, p.56"}
+  - {fact: "Unrecognised revenue Rs 7,55,847 mn (Bengaluru Rs 3,32,589 mn; Mumbai Rs 1,56,342 mn; Hyderabad Rs 1,51,446 mn; NCR Rs 90,561 mn)", balance_sheet_date: "not stated", base: "not stated", source: "deck p.27"}
+  - {fact: "Commercial PG-share balance to spend Rs 1,29,295 mn (ongoing Rs 69,314 mn; upcoming Rs 59,981 mn)", balance_sheet_date: "not stated", base: "Prestige share", source: "deck p.33"}
+  - {fact: "Retail PG-share balance to spend Rs 44,665 mn (ongoing Rs 17,176 mn; upcoming Rs 27,489 mn)", balance_sheet_date: "not stated", base: "Prestige share", source: "deck p.39"}
+  - {fact: "Commercial exit rentals Sep 2026 Rs 8,630 mn on 9.36 mn sft economic interest; retail core exit rent Rs 2,775 mn", balance_sheet_date: "Sep 2026", base: "economic interest", source: "deck p.53, p.55"}
+  - {fact: "CPP deal: Rs 30,000 mn for about 27 percent of PHVL; Rs 15,000 mn received Oct 2026, balance Rs 15,000 mn in two tranches", balance_sheet_date: "Oct 2026", base: "PHVL", source: "deck p.41; concall: transcript_Nov_2026.txt p.4-5"}
+  - {fact: "Retail acquisition: Rs 590 cr is stated in the transcript but the sentence is garbled (INR520 crores, 90 to be precise. INR590 crores); deck gives no price", balance_sheet_date: "paid, shown in balance sheet at 30-Sep-2026 (concall)", base: "not stated", source: "concall: transcript_Nov_2026.txt p.13"}
+  - {fact: "Hospitality: 1,477 operating keys; 1,436 ongoing (967 Prestige share); 2,853 upcoming (2,319 Prestige share)", balance_sheet_date: "n/a", base: "keys", source: "deck p.40, p.44"}
+  - {fact: "Land bank 991 acres total, 806 acres Prestige share", balance_sheet_date: "not stated", base: "Prestige share as shown", source: "deck p.46"}
+break_signals:
+  - {signal: "Q2 PAT -44.0% YoY and PBT -37.6% YoY, against revenue -17.6% and EBITDA -7.5%", source: "deck p.7"}
+  - {signal: "H1 PBT -28.6% and PAT -31.5% YoY, against EBITDA -5.5% and revenue -2.1%; the deck attributes the gap to items below EBITDA, unquantified in the pack", source: "deck p.8"}
+  - {signal: "H1 sales -24% YoY (PG share -19%) while H1 collections +16%", source: "deck p.16"}
+  - {signal: "Apartments and villas average realisation Q2 Rs 12,529/sft, -16% YoY; plots -11% (deck); H1 apartments -14%", source: "deck p.15, p.16"}
+  - {signal: "H1 operating cash flow Rs 41,686 mn less investing outflow Rs 48,361 mn = -6,675 mn (d); funded by net debt drawn Rs 20,132 mn", source: "deck p.12 (d)"}
+  - {signal: "Finance cost H1 Rs 9,613 mn in cash flow (interest expense net Rs 6,521 mn in segment table)", source: "deck p.12, p.9"}
+  - {signal: "Office segment ROCE 12.44% (lowest of the segments) on Rs 1,49,562 mn capital employed, of which Rs 1,06,149 mn in ongoing capex", source: "deck p.10"}
+  - {signal: "Hotel pipeline: 2,853 upcoming keys vs 1,477 operating keys", source: "deck p.40"}
+  - {signal: "JV debt not consolidated about Rs 24,000 mn (Prestige share); debt-funded hotel and office capex", source: "concall: transcript_Nov_2026.txt p.9"}
+web_facts: []
+flags:
+  - {type: segment_total_does_not_match_group, detail: "H1 FY27 segment table total revenue Rs 47,353 mn (p.9) vs group Revenue Rs 50,578 mn (p.8), gap 3,225 (d); segment EBITDA excl. other income Rs 16,898 mn (p.9) vs EBITDA Rs 21,082 mn (p.8), gap 4,184 (d); segment PAT sum 5,362 (d) vs PAT 5,276 (p.9), gap 86 = JV line. The note explaining Others is cut off in the pack."}
+  - {type: hospitality_kpi_mismatch, detail: "H1 FY27 hotel average room rate Rs 15,524 and occupancy 71% (deck p.42) vs Rs 15,143 and 70% (concall p.3 'average room rate of INR15,143' and 'occupancy stood at 70%'). Same period, same metric."}
+  - {type: launch_gdv_mismatch, detail: "Q2 FY27 residential launch GDV Rs 41,800 mn (deck p.20, 3 projects) vs about Rs 4,020 cr = Rs 40,200 mn (concall p.2)."}
+  - {type: exit_rental_mismatch, detail: "Commercial exit rentals as of Sep 2026: Rs 8,630 mn (deck p.53) vs INR884 crores (concall p.3). Rs 884 cr = Rs 8,840 mn, which is close to the FY27 grand total Rs 8,848 mn (deck p.54) that includes Prestige Waterfront (0.42 mn sft, Rs 218 mn), a project not yet completed."}
+  - {type: stake_mismatch, detail: "CPP stake: about 27 percent (deck p.6, p.41) vs approximately 20 percent (concall p.3, Zayd Noaman). Concall p.5 (Amit Mor) gives about 16 percent now, rising to 27 percent after both tranches."}
+  - {type: area_sum_mismatch, detail: "Commercial upcoming projects: the six project rows sum to 19.55 mn sft (d) 6.52 + 2.04 + 0.63 + 4.70 + 5.66 (deck p.31), against the headline 19 mn sft (p.28 and p.31)."}
+  - {type: launched_area_mismatch, detail: "Prestige Forest Hills @ TPC Mulund Ph2: 2.45 mn sft (deck p.20 and p.22) vs 1.70 mn sft (deck p.24). H1 launched total 23.14 mn sft (p.20) vs 22.39 mn sft (p.24 sub-total). Also the Q1 completions table on p.21 is footed 'TOTAL Q2 FY27' (0.73 mn sft, Q1 table)."}

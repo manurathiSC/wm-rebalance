@@ -1,0 +1,116 @@
+# Data contract: fields captured for EVERY stock, whatever the portfolio. DRAFT 2026-12-08.
+# tier A = every universe name (cheap); tier B = holdings + shortlisted candidates + watchlist (full text pull).
+# Columns are looked up by header name. Every stored value carries source, as_of, pulled_on.
+
+model_workbook:                       # input of record, path from cycles/<c>/inputs.yaml
+  sheet: data_dump_model
+  header_row: 9                       # verify each cycle; extractor finds the row containing "_id" and "RIC"
+  key: "Ticker Symbol"                # RIC also kept
+  tier: A
+  groups:
+    identity: ["_id", "RIC", "ISIN", "Ticker Symbol", "Full Name", "GICS Sector", "GICS Industry", "GICS Sub industry_eikon",
+               "Smallcase Prop Indicator", "Business Description", "mcap_scaled_in_cr", "mcap_rank", "mcap_rank_trading_universe",
+               "date", "price_close_date", "nearest_actual_announcement_date"]
+    annual: ["total_revenue_2022..2026", "operating_profit_2022..2026", "operating_profit_margin_2022..2026", "net_income_2022..2026",
+             "net_income_ltm", "eps_2022..2026", "eps_actvalue_ltm", "total_equity_2021..2026", "total_capital_2021..2026",
+             "debt_to_equity_2022..2026"]
+    quarterly: ["prev_17_net_income", "prev_17_eps_incl_extra", "net_income_ttm_sum", "net_income_ttm_1_year_cagr",
+                "net_income_ttm_3_year_cagr", "prev_4_net_income_data_quality_comment"]
+    cash_flow_debt: ["cash_from_operating_activities_2021..2026", "free_cash_flow_2022..2026", "total_debt_outstanding_2021..2026",
+                     "total_cash_interest_paid_2021..2026", "cash_and_st_investments_fi0", "cash_and_st_investments_fi0_date",
+                     "AE+Stdebt+Ltdebt_fi0", "AE+Stdebt+Ltdebt_fi0_date", "cfo_avg"]
+    # AE+Stdebt+Ltdebt_fi0 is a current-liabilities item (accrued exp. + short-term debt + current part of LT debt), NOT debt.
+    # Kept only for reference; net debt comes from the DB freeze below (manager 2026-12-09).
+    # pe_median / pe_median_dist: the GICS INDUSTRY-GROUP median P/E (one value per group; period not confirmed) and
+    # pe / pe_median - 1. NOT the stock's own history (manager 2026-12-09). Packs print it as a peer-group median.
+    valuation: ["pe", "pe_median", "pe_median_dist", "raw_fwd_pe", "fwd_pe_1y_via_smart_estimate", "fwd_pe_2y_via_smart_estimate",
+                "dcf_g_high", "52_week_high", "52wk_dist", "close_current", "pct_change_1m", "pct_change_3m", "pct_change_6m", "pct_change_1y"]
+    estimates: ["eps_smart_estimate_2027..2029", "eps_median_2026..2027", "total_revenue_median_2026..2027", "fcf_median_2026..2027",
+                "fy1_total_revenue_growth_estimate", "fy1_eps_growth_estimate_via_smart_estimate", "fy2_eps_growth_estimate_via_smart_estimate",
+                "three_year_revenue_growth", "three_year_eps_growth", "three_year_fcf_growth"]
+    shareholding: ["date_t", "date_t_minus_1", "<holder>_shareholding_pct_t", "<holder>_shareholding_pct_t_minus_1", "<holder>_shareholding_pct_abs_change"]
+    shareholding_holders: [promoter, promoter_pledged, pledged, mf, fii, dii, insurance, retail]
+    street: ["num_recommendations", "buy_ratio", "hold_ratio", "sell_ratio", "num_recommendations_3m_ago", "buy_ratio_3m_ago",
+             "hold_ratio_3m_ago", "sell_ratio_3m_ago", "delta_buy", "delta_sell", "rec_days_since_new", "num_mfs_holding"]
+    quant_scores: ["<s>_score", "<s>_bucket", "<s>_score_500_rank", "<s>_score_percentile", "<s>_score_bottom_25"]
+    quant_score_names: [quality, stg, ltg, value, rs1yr, momentum]
+    liquidity: ["avg_liq_in_cr", "liq_perc_days_rpt", "liq_one_mil_perc_rpt", "liq_max_rpt", "intraday_liquidity_min", "intraday_liquidity_median"]
+    eligibility: ["ptt_fail", "asm_flag", "gsm_flag", "liquidity_check_pass", "promoter_pledge_flag", "mf_sdp_check_all_cap",
+                  "not_in_psu", "summary_data_check_pass", "summary_data_check_fail_comment", "fail_comment_merged", "count_of_all_checks_failing"]
+    other_smallcases: ["scid", "drifted_weight_details"]
+  derived:                            # computed by the extractor, never read from the workbook
+    roe_Y: "net_income_Y / avg(total_equity_Y, total_equity_Y-1) * 100   # workbook roe_YYYY is lagged one year (checked 2026-12-08)"
+    pb: "mcap / total_equity_latest"
+    # From the DB freeze (rebal.py db-freeze -> cycles/<c>/data/db/rebal_data_bank_valuation_<rebal_date>.csv; inputs.db_rebal_date):
+    net_debt_fy: "total_debt_outstanding_<FY> - the first of cash_and_st_investments_fi0 / fi-1 / fi-2 whose date == total_debt_outstanding_date_<FY>; blank + net_debt_flag if no cash field has that date (never mixed dates); n/m for GICS groups Banks / Financial Services / Insurance. DB has total debt only at FY-end; a Sep figure comes from the company's half-year balance sheet."
+    cash_latest: "cash_and_st_investments_fi0 with its date (usually 30-Sep), shown separately"
+    gross_debt_trend: "total_debt_outstanding_2021..2026 (FY-end)"
+    pe_on_5y_avg_eps: "close_current / mean(eps_2022..2026 from rebal_data_bank); blank if any year missing or the mean <= 0; printed in a pack only where the sub-sector lists it (sector yaml valuation.metrics)"
+    ltm_vs_5y_avg_eps: "eps_actvalue_ltm / mean(eps_2022..2026); >1.3 earnings above normal, <0.8 below"
+    quarterly_net_income_last8: "last 8 of prev_17_net_income (oldest to newest); attributable to owners, not reported PAT"
+  do_not_use: ["roe_2023..2026", "roce_2023..2026",   # lagged; ROCE pending a confirmed formula
+               "AE+Stdebt+Ltdebt_fi0 as debt",         # current-liabilities item (2026-12-09)
+               "pe_median as own-history P/E",         # GICS industry-group median (2026-12-09)
+               "DB stock_funda_data_qtr / stock_funda_data_ann"]   # very old tables (manager 2026-12-09)
+  universe_rank: "mcap_rank_trading_universe <= 1000 (latest close, trading stocks); mcap_rank is as of the shareholding date"
+  liquidity_check:                    # how the model's liquidity_check_pass is built (model_values rows 2-3, Dec-26 file)
+    lookback: "turnover_liq_check_lookback_start_date .. _end_date (Dec-26: 31-Aug to 30-Nov 2026); upstream DB liquidity_check"
+    tests:
+      liq_perc_days_rpt: ">= 90%: share of days on which Rs 10 lakh (10^6) is less than 25% of that day's traded value"
+      liq_one_mil_perc_rpt: "< 20%: Rs 10 lakh / average daily traded value"
+      liq_max_rpt: "< 50%: Rs 10 lakh / traded value on the least-traded day"
+    also_shown: ["avg_liq_in_cr (average daily traded value, Rs cr)", "intraday_liquidity_min/median (separate intraday check, Dec-26 lookback 27-Oct to 26-Nov)"]
+
+prices:                               # tier A
+  stock_close: {source: "DB merged_historical_data_with_rics (ticker, date, close)", dates: [last_rebalance, cutoff_date, daily series for drawdown]}
+  index_close: {source: "DB index_price_data (NIFTY 500, NIFTY METAL, NIFTY REALTY, NIFTY INFRA daily)", cross_check: "niftyindices.com historical data (scrape; find the current endpoint, the old getHistoricaldatatabletoString returned HTML on 2026-12-08)", fallback: "finlens get_index_prices / Tickertape"}
+  portfolio: {weights: "Redash 1235 (scidList)", index: "Redash 2396 (scids)"}
+
+quarterly_pnl:                        # tier B; not in the workbook
+  fields: [revenue, ebitda, ebitda_margin, pbt, reported_pat, eps]
+  quarters: 8
+  source_order: ["screener.in (D6 pilot)", "wm-quaterly-ppt JSON", "Tickertape in_stock_financials_read"]
+
+# S3 is primary for qs / concall / broker / ppt; SQL is the fallback (SQL refresh is not always done). Decided 2026-12-08.
+# Select by QUARTER FOLDER ({Q} = inputs.results_quarter, plus the previous quarter), never by date filter.
+# Bucket s3://wm-sagemaker-data/, profile 682914319924_WmReadOnlyPermissionSet. A missing folder is a gap, not "no data".
+qs:                                   # score tier A, rationales tier B
+  source: "aiQSPanel_output/{T}/combined/score_<as_of>.json (latest + previous)"
+  parts: ["aiQSPanel_output/{T}/concall/{Q}/score_<ann_id>.json", "aiQSPanel_output/{T}/broker/{Q}/score_<doc>_n<k>.json", "aiQSPanel_output/{T}/news/score_<as_of>.json"]
+  fields: [qs, as_of, target_period, mgs, rss, bos, brs, nps, nns, rationales, na_dimensions, caps_applied, sector]
+  fallback: "DB company_qs_latest (score only, lags)"
+  note: "QS is not the model's quality_score."
+
+concall:                              # tier B
+  source: "aiConcall_output/{T}/{Q}/"
+  files: {summary: "OverallSummary_*.txt", positives: "Pos_*.json", negatives: "Neg_*.json", plans: "Plan_*.json", execution: "Exec_*.json",
+          clusters: "Clusters_*.json", transcript_chunks: "Main_*.json", meta: "TTMetaData_*.json (broadcast_time, pdf_url, ann_id)"}
+  fallback: ["screener.in Concalls list: Transcript + PPT PDFs (rebal.py gapfill -> stocks/<T>/screener/<Q>/)", "transcript PDF (pdf_url in TTMetaData)"]
+  # DB concall_data and finlens are copies of S3: never a fallback (manager 2026-12-09). DB is read only to show the same gap.
+
+broker:                               # tier B
+  source: "aiBrokerReport_output/{T}/{Q}/"
+  files: {meta: "Metadata_<doc>.json (broker_name, rating, target_price, period)",
+          main: "Main_<doc>.json (date_of_recommendation, companies[].rating / target_price / previous_target_price / current_market_price / investment_hypothesis / catalysts / risk_factors, page_summaries, page_themes)"}
+  fallback: ["DB broker_report_documents + broker_report_content"]   # finlens = same S3 outputs, not a fallback (manager 2026-12-09)
+
+news:                                 # tier B; the only date-filtered text source (not in S3)
+  source: "DB news_themes (dates since last rebalance)"
+  fields: [theme, date, pos_score, neg_score, theme_details]
+
+ppt:                                  # tier B
+  source: "aiPPT_output/{T}/{Q}/PPT_*.json"
+  fallback: "local wm-quaterly-ppt/output/<T>/<Q>/"
+  check: "deck type: results deck vs investor-day deck"
+
+manager_comments:                     # tier B
+  source: "DB company_comment (read only)"
+
+history:                              # tier B
+  thesis_register: "<portfolio>/thesis_register.csv"
+  decision_log: "<portfolio>/decision_log.csv"
+  last_cards: "<portfolio>/rebalance_<prev>/report/ (next-quarter block)"
+
+trusts:                               # REITs / InvITs: not covered by the model workbook
+  source: ["Rebalance data bank.xlsm (Data board / Main board)", "trust IR databook + press release", "NSE/BSE filings"]
+  fields: [nav, dpu, noi_or_ebitda, occupancy_or_availability, ltv_or_net_debt, wale_or_concession_life]

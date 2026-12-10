@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "BANSALWIRE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Metals & materials — steel wire manufacturer",
+  "mgs": 7,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 4,
+  "nns": 10,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 4
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Margins recovered from ~INR 2/kg during early-quarter disruption to a normalized INR 7–8/kg run-rate after repricing new orders, evidencing execution and pricing power",
+      "Management guides to about 20% volume growth for the rest of the year with EBITDA growth at least tracking volumes, supported by capacity headroom",
+      "Revenue up ~25% YoY to INR 1,168 crore with sales volume at 112,000 MT (vs 104,000 MT YoY), indicating delivered growth despite disruptions",
+      "B2C channel contributed ~10% of quarterly revenue and has doubled vs last year, supporting a richer mix and incremental growth avenue",
+      "Specialty wire traction: first steel cord trial order from a leading Indian tire maker and IHT approvals progressing (commercial scale pending), pointing to future higher-margin growth",
+      "Strong cash generation: ~INR 120–121 crore operating/free cash flow in the quarter, aided by working capital discipline and channel financing",
+      "Ample capacity runway: ~6.8 lakh tonnes installed plus ~60,000 tonnes commissionable, with specialty wire capacity set to rise from 9,000 to 15,000 tonnes (IHT+OHT)"
+    ],
+    "rss": [
+      "Input-cost spike (gas/packaging/consumables) drove a realized EBITDA squeeze to ~INR 2/kg in early quarter; some plants saw gas costs nearly triple and blended gas cost up ~1.5x",
+      "Temporary energy/gas supply disruptions tied to West Asia and industrial gas shortages curtailed production early in the quarter",
+      "Mitigation evidenced: cost-plus pricing resumed on new orders and ~70%–80% inventory backed by firm orders, restoring margins to ~INR 7–8/kg in the second half",
+      "Operations normalized with utilization around 75% by quarter-end, indicating recovery from supply disruptions",
+      "Structural export headwind in specialty wire due to INR 10–15/kg RM cost disadvantage vs China, but risk is bounded by a large domestic market focus",
+      "No legal, regulatory, governance, or auditor-related issues acknowledged on the call; no guidance withdrawal"
+    ],
+    "bos": [
+      "no broker score for BANSALWIRE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for BANSALWIRE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Company-specific item: Bansal Wire Industries approved a stock split on 2026-08-12 (1 share of face value ₹5 split into 5 shares of face value ₹1).",
+      "The article clears the positive-margin filter (positive 0.6 − negative 0.0 = +0.6), placing it in the NPS candidate pool.",
+      "Substance is administrative/liquidity-focused rather than a fundamental business catalyst (no order win, capacity commissioning, partnership, or revenue beat disclosed).",
+      "A second article is a duplicate of the same underlying event (same date and details) and is deduplicated per the rubric."
+    ],
+    "nns": [
+      "No news items in the window have margin ≤ −0.2; both retrieved items are positive-leaning corporate action pieces (margin +0.6).",
+      "Theme details contain no enforcement/fraud/default indicators (no CBI/IT/SEBI/ED action, no accounting irregularities, no bankruptcy/default reported).",
+      "No company-specific negatives such as disputes, missed milestones, market share loss, or executive exits are reported in the covered period.",
+      "With only a routine stock split covered and no negative developments, the news flow is clean of genuine negatives in this window."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 41,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 41,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BANSALWIRE/concall/Q1FY27/score_6a69761801da9335ffc6a4ae.json",
+      "anchor_date": "2026-07-28T17:50:48.000Z",
+      "age_days": 41,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a69761801da9335ffc6a4ae",
+        "run_name": "BANSALWIRE_Q1FY27_6a69761801da9335ffc6a4ae"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for BANSALWIRE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BANSALWIRE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

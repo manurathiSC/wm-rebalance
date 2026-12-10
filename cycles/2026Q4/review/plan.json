@@ -1,0 +1,729 @@
+{
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-09",
+ "root": "C:/Users/manur/Repos/wm-rebalance",
+ "portfolios": {
+  "infra": {
+   "scid": "SCTR_0005",
+   "name": "Infra Tracker",
+   "folder": "infra_tracker",
+   "benchmark": "Nifty 500",
+   "rules": "config/action_rules.yaml#infra",
+   "sector_config": "config/sectors/infra.yaml",
+   "groups": {
+    "generation": {
+     "subsectors": [
+      "power_generation",
+      "renewable_ipp"
+     ],
+     "holdings": [
+      "NTPC"
+     ],
+     "universe": [
+      "ACMESOLAR",
+      "ADANIGREEN",
+      "ADANIPOWER",
+      "CESC",
+      "CLEANMAX",
+      "JNPR",
+      "JPPOWER",
+      "JSWENERGY",
+      "KPIGREEN",
+      "NHPC",
+      "NTPC",
+      "NTPCGREEN",
+      "RPOWER",
+      "SEITINVIT",
+      "SJVN",
+      "TATAPOWER",
+      "TORNTPOWER",
+      "VEDPOWER"
+     ]
+    },
+    "networks": {
+     "subsectors": [
+      "transmission",
+      "telecom_towers"
+     ],
+     "holdings": [
+      "INDIGRID",
+      "POWERGRID"
+     ],
+     "universe": [
+      "ADANIENSOL",
+      "INDIGRID",
+      "INDUSTOWER",
+      "PGINVIT",
+      "POWERGRID"
+     ]
+    },
+    "electrical_equipment": {
+     "subsectors": [
+      "heavy_electrical",
+      "capital_goods"
+     ],
+     "holdings": [
+      "CGPOWER",
+      "ENRIN",
+      "SIEMENS"
+     ],
+     "universe": [
+      "ABB",
+      "ATLANTAELE",
+      "BHEL",
+      "CGPOWER",
+      "CUMMINSIND",
+      "ELECON",
+      "ENRIN",
+      "GVT&D",
+      "KANOHAR",
+      "KIRLOSENG",
+      "POWERICA",
+      "POWERINDIA",
+      "QPOWER",
+      "SCHNEIDER",
+      "SHILCTECH",
+      "SIEMENS",
+      "TARIL",
+      "TDPOWERSYS",
+      "THERMAX",
+      "TRITURBINE",
+      "VOLTAMP"
+     ]
+    },
+    "renewable_equipment": {
+     "subsectors": [
+      "renewable_equipment"
+     ],
+     "holdings": [],
+     "universe": [
+      "EMMVEE",
+      "INOXGREEN",
+      "INOXWIND",
+      "PREMIERENE",
+      "SAATVIKGL",
+      "SUZLON",
+      "SWSOLAR",
+      "UTLSOLAR",
+      "VIKRAMSOLR",
+      "WAAREEENER"
+     ]
+    },
+    "cables_wires": {
+     "subsectors": [
+      "cables_wires"
+     ],
+     "holdings": [
+      "APARINDS",
+      "KEI",
+      "POLYCAB"
+     ],
+     "universe": [
+      "APARINDS",
+      "DIACABS",
+      "FINCABLES",
+      "KEI",
+      "POLYCAB",
+      "RRKABEL",
+      "UNIVCABLES",
+      "VMARCIND"
+     ]
+    },
+    "epc": {
+     "subsectors": [
+      "epc",
+      "water"
+     ],
+     "holdings": [
+      "LT",
+      "NCC",
+      "TECHNOE"
+     ],
+     "universe": [
+      "AFCONS",
+      "AHLUCONT",
+      "CEMPRO",
+      "DBL",
+      "ENGINERSIN",
+      "KEC",
+      "KPIL",
+      "LCCPROJECT",
+      "LT",
+      "NCC",
+      "POWERMECH",
+      "SKIPPER",
+      "TECHNOE",
+      "TRANSRAILL",
+      "WAAREERTL",
+      "WABAG",
+      "WELENT"
+     ]
+    },
+    "transport_build": {
+     "subsectors": [
+      "roads",
+      "rail_govt"
+     ],
+     "holdings": [],
+     "universe": [
+      "BEML",
+      "CAPINVIT",
+      "CEIGALL",
+      "CITIUSINVT",
+      "CUBEINVIT",
+      "GRINFRA",
+      "INDUSINVIT",
+      "IRB",
+      "IRBINVIT",
+      "IRBIT",
+      "IRCON",
+      "JWL",
+      "NBCC",
+      "NHIT",
+      "RIIT",
+      "RITES",
+      "RVNL",
+      "TEXRAIL",
+      "TITAGARH",
+      "VERTIS"
+     ]
+    },
+    "ports_airports": {
+     "subsectors": [
+      "ports",
+      "airports"
+     ],
+     "holdings": [
+      "ADANIPORTS",
+      "JSWINFRA"
+     ],
+     "universe": [
+      "ADANIPORTS",
+      "GMRAIRPORT",
+      "GPPL",
+      "JSWINFRA"
+     ]
+    },
+    "cement": {
+     "subsectors": [
+      "cement"
+     ],
+     "holdings": [
+      "ULTRACEMCO"
+     ],
+     "universe": [
+      "ACC",
+      "AMBUJACEM",
+      "BIRLACORPN",
+      "DALBHARAT",
+      "GRASIM",
+      "INDIACEM",
+      "JKCEMENT",
+      "JKLAKSHMI",
+      "JSWCEMENT",
+      "NUVOCO",
+      "RAMCOCEM",
+      "SHREECEM",
+      "STARCEMENT",
+      "ULTRACEMCO"
+     ]
+    }
+   },
+   "returns_md": "infra_tracker/rebalance_2026Q4/data/returns_SCTR_0005.md",
+   "funnel": "cycles/2026Q4/stage8/infra/funnel.csv",
+   "report_dir": "infra_tracker/rebalance_2026Q4/report"
+  },
+  "ai_dc": {
+   "scid": "SCNM_0027",
+   "name": "AI & Data Center Value Chain Theme",
+   "folder": "ai_dc_theme",
+   "benchmark": "Nifty 500",
+   "rules": "config/action_rules.yaml#ai_dc",
+   "sector_config": "config/sectors/ai_dc.yaml",
+   "groups": {
+    "build_dc": {
+     "subsectors": [
+      "dc_platforms",
+      "construction_mep"
+     ],
+     "holdings": [
+      "ANANTRAJ",
+      "TECHNOE"
+     ],
+     "universe": [
+      "ADANIENT",
+      "ANANTRAJ",
+      "KEC",
+      "LODHA",
+      "LT",
+      "POWERMECH",
+      "RELIANCE",
+      "TECHNOE"
+     ]
+    },
+    "power_for_dc": {
+     "subsectors": [
+      "power_backup",
+      "renewable_power_for_dc"
+     ],
+     "holdings": [
+      "CUMMINSIND"
+     ],
+     "universe": [
+      "CLEANMAX",
+      "CUMMINSIND",
+      "INOXGREEN",
+      "INOXWIND",
+      "KIRLOSENG",
+      "POWERICA",
+      "SAATVIKGL",
+      "SUZLON",
+      "SWSOLAR",
+      "TATAPOWER",
+      "WAAREEENER",
+      "WAAREERTL"
+     ]
+    },
+    "electrical_dc": {
+     "subsectors": [
+      "electrical_infra",
+      "cables"
+     ],
+     "holdings": [
+      "CGPOWER",
+      "GVT&D",
+      "KEI",
+      "SCHNEIDER",
+      "SIEMENS",
+      "TDPOWERSYS"
+     ],
+     "universe": [
+      "ABB",
+      "APARINDS",
+      "CGPOWER",
+      "DIACABS",
+      "GVT&D",
+      "KEI",
+      "MARINE",
+      "POLYCAB",
+      "POWERINDIA",
+      "SCHNEIDER",
+      "SHILCTECH",
+      "SIEMENS",
+      "TDPOWERSYS"
+     ]
+    },
+    "inside_dc": {
+     "subsectors": [
+      "cooling",
+      "compute_it",
+      "connectivity"
+     ],
+     "holdings": [
+      "BBOX",
+      "BHARTIARTL",
+      "BLUESTARCO",
+      "KRN",
+      "NETWEB"
+     ],
+     "universe": [
+      "BBOX",
+      "BHARTIARTL",
+      "BLUESTARCO",
+      "E2E",
+      "ESDS",
+      "HFCL",
+      "KRN",
+      "LTTS",
+      "NETWEB",
+      "RAILTEL",
+      "STLTECH",
+      "TATACOMM",
+      "TEJASNET",
+      "VOLTAS"
+     ]
+    }
+   },
+   "returns_md": "ai_dc_theme/rebalance_2026Q4/data/returns_SCNM_0027.md",
+   "funnel": "cycles/2026Q4/stage8/ai_dc/funnel.csv",
+   "report_dir": "ai_dc_theme/rebalance_2026Q4/report"
+  }
+ },
+ "stocks": [
+  {
+   "ticker": "ADANIPORTS",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "ports",
+     "review_group": "ports_airports"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/ADANIPORTS/pack.md",
+   "card_md": "cycles/2026Q4/cards/ADANIPORTS.md",
+   "card_json": "cycles/2026Q4/cards/ADANIPORTS.json"
+  },
+  {
+   "ticker": "ANANTRAJ",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "dc_platforms",
+     "review_group": "build_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/ANANTRAJ/pack.md",
+   "card_md": "cycles/2026Q4/cards/ANANTRAJ.md",
+   "card_json": "cycles/2026Q4/cards/ANANTRAJ.json"
+  },
+  {
+   "ticker": "APARINDS",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "cables_wires",
+     "review_group": "cables_wires"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/APARINDS/pack.md",
+   "card_md": "cycles/2026Q4/cards/APARINDS.md",
+   "card_json": "cycles/2026Q4/cards/APARINDS.json"
+  },
+  {
+   "ticker": "BBOX",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "compute_it",
+     "review_group": "inside_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/BBOX/pack.md",
+   "card_md": "cycles/2026Q4/cards/BBOX.md",
+   "card_json": "cycles/2026Q4/cards/BBOX.json"
+  },
+  {
+   "ticker": "BHARTIARTL",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "connectivity",
+     "review_group": "inside_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/BHARTIARTL/pack.md",
+   "card_md": "cycles/2026Q4/cards/BHARTIARTL.md",
+   "card_json": "cycles/2026Q4/cards/BHARTIARTL.json"
+  },
+  {
+   "ticker": "BLUESTARCO",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "cooling",
+     "review_group": "inside_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/BLUESTARCO/pack.md",
+   "card_md": "cycles/2026Q4/cards/BLUESTARCO.md",
+   "card_json": "cycles/2026Q4/cards/BLUESTARCO.json"
+  },
+  {
+   "ticker": "CGPOWER",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "heavy_electrical",
+     "review_group": "electrical_equipment"
+    },
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "electrical_infra",
+     "review_group": "electrical_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/CGPOWER/pack.md",
+   "card_md": "cycles/2026Q4/cards/CGPOWER.md",
+   "card_json": "cycles/2026Q4/cards/CGPOWER.json"
+  },
+  {
+   "ticker": "CUMMINSIND",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "power_backup",
+     "review_group": "power_for_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/CUMMINSIND/pack.md",
+   "card_md": "cycles/2026Q4/cards/CUMMINSIND.md",
+   "card_json": "cycles/2026Q4/cards/CUMMINSIND.json"
+  },
+  {
+   "ticker": "ENRIN",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "heavy_electrical",
+     "review_group": "electrical_equipment"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/ENRIN/pack.md",
+   "card_md": "cycles/2026Q4/cards/ENRIN.md",
+   "card_json": "cycles/2026Q4/cards/ENRIN.json"
+  },
+  {
+   "ticker": "GVT&D",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "electrical_infra",
+     "review_group": "electrical_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/GVT&D/pack.md",
+   "card_md": "cycles/2026Q4/cards/GVT&D.md",
+   "card_json": "cycles/2026Q4/cards/GVT&D.json"
+  },
+  {
+   "ticker": "INDIGRID",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "transmission",
+     "review_group": "networks"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/INDIGRID/pack.md",
+   "card_md": "cycles/2026Q4/cards/INDIGRID.md",
+   "card_json": "cycles/2026Q4/cards/INDIGRID.json"
+  },
+  {
+   "ticker": "JSWINFRA",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "ports",
+     "review_group": "ports_airports"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/JSWINFRA/pack.md",
+   "card_md": "cycles/2026Q4/cards/JSWINFRA.md",
+   "card_json": "cycles/2026Q4/cards/JSWINFRA.json"
+  },
+  {
+   "ticker": "KEI",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "cables_wires",
+     "review_group": "cables_wires"
+    },
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "cables",
+     "review_group": "electrical_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/KEI/pack.md",
+   "card_md": "cycles/2026Q4/cards/KEI.md",
+   "card_json": "cycles/2026Q4/cards/KEI.json"
+  },
+  {
+   "ticker": "KRN",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "cooling",
+     "review_group": "inside_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/KRN/pack.md",
+   "card_md": "cycles/2026Q4/cards/KRN.md",
+   "card_json": "cycles/2026Q4/cards/KRN.json"
+  },
+  {
+   "ticker": "LT",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "epc",
+     "review_group": "epc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/LT/pack.md",
+   "card_md": "cycles/2026Q4/cards/LT.md",
+   "card_json": "cycles/2026Q4/cards/LT.json"
+  },
+  {
+   "ticker": "NCC",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "epc",
+     "review_group": "epc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/NCC/pack.md",
+   "card_md": "cycles/2026Q4/cards/NCC.md",
+   "card_json": "cycles/2026Q4/cards/NCC.json"
+  },
+  {
+   "ticker": "NETWEB",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "compute_it",
+     "review_group": "inside_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/NETWEB/pack.md",
+   "card_md": "cycles/2026Q4/cards/NETWEB.md",
+   "card_json": "cycles/2026Q4/cards/NETWEB.json"
+  },
+  {
+   "ticker": "NTPC",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "power_generation",
+     "review_group": "generation"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/NTPC/pack.md",
+   "card_md": "cycles/2026Q4/cards/NTPC.md",
+   "card_json": "cycles/2026Q4/cards/NTPC.json"
+  },
+  {
+   "ticker": "POLYCAB",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "cables_wires",
+     "review_group": "cables_wires"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/POLYCAB/pack.md",
+   "card_md": "cycles/2026Q4/cards/POLYCAB.md",
+   "card_json": "cycles/2026Q4/cards/POLYCAB.json"
+  },
+  {
+   "ticker": "POWERGRID",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "transmission",
+     "review_group": "networks"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/POWERGRID/pack.md",
+   "card_md": "cycles/2026Q4/cards/POWERGRID.md",
+   "card_json": "cycles/2026Q4/cards/POWERGRID.json"
+  },
+  {
+   "ticker": "SCHNEIDER",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "electrical_infra",
+     "review_group": "electrical_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/SCHNEIDER/pack.md",
+   "card_md": "cycles/2026Q4/cards/SCHNEIDER.md",
+   "card_json": "cycles/2026Q4/cards/SCHNEIDER.json"
+  },
+  {
+   "ticker": "SIEMENS",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "heavy_electrical",
+     "review_group": "electrical_equipment"
+    },
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "electrical_infra",
+     "review_group": "electrical_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/SIEMENS/pack.md",
+   "card_md": "cycles/2026Q4/cards/SIEMENS.md",
+   "card_json": "cycles/2026Q4/cards/SIEMENS.json"
+  },
+  {
+   "ticker": "TDPOWERSYS",
+   "lenses": [
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "electrical_infra",
+     "review_group": "electrical_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/TDPOWERSYS/pack.md",
+   "card_md": "cycles/2026Q4/cards/TDPOWERSYS.md",
+   "card_json": "cycles/2026Q4/cards/TDPOWERSYS.json"
+  },
+  {
+   "ticker": "TECHNOE",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "epc",
+     "review_group": "epc"
+    },
+    {
+     "portfolio": "ai_dc",
+     "role": "held",
+     "subsector": "construction_mep",
+     "review_group": "build_dc"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/TECHNOE/pack.md",
+   "card_md": "cycles/2026Q4/cards/TECHNOE.md",
+   "card_json": "cycles/2026Q4/cards/TECHNOE.json"
+  },
+  {
+   "ticker": "ULTRACEMCO",
+   "lenses": [
+    {
+     "portfolio": "infra",
+     "role": "held",
+     "subsector": "cement",
+     "review_group": "cement"
+    }
+   ],
+   "pack": "cycles/2026Q4/stocks/ULTRACEMCO/pack.md",
+   "card_md": "cycles/2026Q4/cards/ULTRACEMCO.md",
+   "card_json": "cycles/2026Q4/cards/ULTRACEMCO.json"
+  }
+ ]
+}

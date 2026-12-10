@@ -1,0 +1,11 @@
+# Manager decisions at G1 for ai_dc, cycle 2026Q4 (applied by `rebal.py universe-review`).
+decided_on: 2026-12-08
+rules:
+  - "Unsure leads are included only if a data-centre exposure passage is found (grade A or B, quoted with source); otherwise left out."
+candidate_overrides:   # blocked by a hard check, but the manager lets them be candidates this cycle (2026-12-09)
+  decided_on: 2026-12-09
+  tickers: [HFCL, RAILTEL, STLTECH, LODHA, MARINE, SHILCTECH, INOXGREEN, SWSOLAR]
+  note: "Manager override at G1; the failed check stays on the card. Not carried to the next cycle."
+overrides:
+  UNIVCABLES: {include: "no", note: "no DC exposure found (no concall/PPT/news in any source); manager rule 2026-12-08"}
+  FUSIONCX:   {include: "no", note: "no DC exposure found (no concall/PPT/news; RHP not checked); manager rule 2026-12-08"}

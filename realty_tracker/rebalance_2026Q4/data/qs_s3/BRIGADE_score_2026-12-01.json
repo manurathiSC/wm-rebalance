@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "BRIGADE",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Real estate developer (residential, office leasing, retail, hospitality)",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 8,
+  "brs": 8,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Launched 2.4 million sq ft in Q2 with estimated GDV ~INR3,000 crores; key launch Brigade Barcelona generated ~INR475 crores in the launch quarter and Misty Greens Mysuru nearly sold out",
+      "Q2 residential net sales reached INR1,827 crores on 1.32 msf, up 72% in value and 78% in area versus Q1, evidencing momentum",
+      "Average realization improved to INR13,841 per sq ft, up 29% year on year, indicating pricing power and richer mix",
+      "Presales guidance of INR9,000 crores for FY27 reiterated with ~INR7,000 crores targeted in H2 and ~INR7,600 crores of launchable GDV visible",
+      "Commercial portfolio at 9.6 msf with 90% occupancy; office-only lease revenue INR201 crores (+8% YoY) and new leases at ~15% higher rents",
+      "Consolidated EBITDA margin expanded to 38% (from 26% YoY) and PAT up 29% YoY, supporting reinvestment capacity",
+      "Medium-term annuity pipeline articulated: office operational area expected to rise to ~12.4 msf by FY29 and rental income guided to ~INR1,700 crores by FY29",
+      "Business development of ~12.5–13 msf added in H1 implying ~INR13,000 crores GDV, and land bank expanded ~12 msf, reinforcing future growth visibility"
+    ],
+    "rss": [
+      "Collections lagged a significant September billing milestone, leaving ~INR250–260 crores outstanding at quarter-end and increasing trade receivables by ~INR200 crores, pressuring near-term cash flow",
+      "Slower-than-prior project absorption noted (current project vs Brigade Gateway Hyderabad), implying longer conversion timelines",
+      "Launch timing risk: one Chennai project pushed to January next calendar year and another may slip into the next financial year due to pending approvals",
+      "Management framed the receivables issue as timing-related and expects full-year operating cash flow to exceed FY26, with H2 collections improving from milestone receipts",
+      "Liquidity and leverage described as comfortable: net debt-to-equity at ~0.31 with intent to remain below 0.5x while funding growth",
+      "FY27 residential presales target of INR9,000 crores and revenue recognition guidance (~INR5,000 crores; margins 22–24%) reiterated, suggesting risks are contained rather than structural"
+    ],
+    "bos": [
+      "BUY rating with TP INR700 vs CMP INR579 implies +21% upside, anchoring a conviction call",
+      "Named, near-term catalyst: launch of Floris, Phase I of Brigade Autograph (East Bengaluru) with strong channel response",
+      "Quantified trigger: Q3FY27 pre-sales expected at INR30–35bn, linked to achieving H2FY27 pre-sales target of ~INR61bn",
+      "Specific launch pipeline by city (North Bengaluru ~0.6 msf, Chennai ~1 msf, Hyderabad ~1 msf) tied to pre-sales momentum",
+      "NAV-led thesis tied to identifiable project GDVs (~INR61.6bn; 4.9 msf saleable) and timing of launch quarters, not just generic growth",
+      "Reinforcing base: sizeable annuity portfolio (INR87bn; ~INR267/share) and hospitality valued at 15x FY28E EBITDA supporting recurring income and NAV"
+    ],
+    "brs": [
+      "No explicit risk_factors listed; no governance, regulatory or fraud flags raised by the broker",
+      "Core downside identified is execution risk: if launches/sales do not convert as modelled, margins and profit forecasts could be revised down",
+      "Valuation sensitivity flagged as material: higher cap rates, weaker hospitality multiples, or lower realizations would materially reduce NAV/TP",
+      "Cash-flow/working capital exposure noted: negative FCF in earlier years and sensitivity to timing of collections and capex can pressure returns",
+      "Broker sentiment is aligned (single broker BUY) with no rating conflict, indicating risks are seen as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "Standout positive: Brigade Autograph launch generated Rs 16 billion in initial sales (Nov 24–25, 2026), with the project carrying a Rs 120 billion GDV; shares jumped ~6.2% on the news, indicating strong, realized demand",
+      "Large-scale growth plan announced (Oct 08, 2026): Rs 400 billion investment over three years for a 40 msf pipeline, including licenses for three World Trade Centres (two in Bengaluru, one in Coimbatore)",
+      "Hospitality expansion via signed management agreements with Hyatt for two Hyatt Regency hotels in Bengaluru, adding 600 rooms tied to mixed-use developments (Oct 26, 2026)",
+      "New city project launch with quantified upside: ‘Brigade Barcelona’ in Hyderabad with revenue potential exceeding Rs 27 billion (Sep 04, 2026)",
+      "Incremental commercial addition: 65,000 sq ft managed office in Chennai with projected ~Rs 100 million annual revenue (Nov 26, 2026)"
+    ],
+    "nns": [
+      "Regulatory risk item (Sep 24, 2026): Show cause notice over alleged discrepancies in Input Tax Credit availment and differences in reported revenue, indicating a potential tax inquiry with possible financial implications",
+      "The notice is administrative (no raid/penalty/order restricting operations reported), so severity is moderate and does not trigger enforcement auto-caps",
+      "Contextual but not anchoring negatives: mixed-tone coverage noted H1FY27 sales volume down 28% y/y, pre-sales down 8% to Rs 2,888 crore, and net debt rising to Rs 2,088 crore (net debt/equity 0.31x), warranting attention but below enforcement severity"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 29,
+      "broker": 11,
+      "news": 0
+    },
+    "max_age_days": 29,
+    "concall_minus_broker_days": -18
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BRIGADE/concall/Q2FY27/score_6aea2379bf0d3c9c423adf8f.json",
+      "anchor_date": "2026-11-02T00:00:00.000Z",
+      "age_days": 29,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aea2379bf0d3c9c423adf8f",
+        "run_name": "BRIGADE_Q2FY27_6aea2379bf0d3c9c423adf8f"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BRIGADE/broker/Q2FY27/score_2ec3523f10071c53dd51b911_n1.json",
+      "anchor_date": "2026-11-20",
+      "age_days": 11,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "2ec3523f10071c53dd51b911"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BRIGADE/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "part": "combined",
+  "ticker": "ADANIENT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Infrastructure conglomerate (airports, roads, new energy, data centers, copper, mining services)",
+  "mgs": 9,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 3,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "NNS capped at 3: Fraud or accounting allegation reported in news (SEC civil securities-fraud settlement involving Adani executives)",
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions",
+    "Composite ceiling: worst dimension NNS=3 capped QS at 5.9 (uncapped would be 7.0)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Copper business added to reported numbers with Q1 sales volume 64.7 KT, revenue INR 10,922 crore and EBITDA INR 749 crore at 52% utilization; management guides near-term quarterly EBITDA around INR 800 crore as utilization rises toward 75%",
+      "Record consolidated performance: total income up 50% YoY to INR 33,546 crore and EBITDA up 49% YoY to INR 5,642 crore, indicating step-change contribution from new assets",
+      "400 MW data center contract signed (part of the publicly disclosed Google Vizag deal), taking signed capacity to ~1 GW; operational capacity expected to expand materially over the next 2–3 years",
+      "Airports: Q1 passenger traffic 24.2 million; total income up 39% YoY to INR 3,763 crore and EBITDA up 49% YoY to INR 1,633 crore; regulatory asset base expected to rise from ~INR 37,000 crore to close to INR 70,000 crore, reinforcing forward earnings visibility",
+      "Ganga Expressway inaugurated with tolling commenced on May 15 and another ~620 lane-km BOT road added, supporting multi-year revenue ramp in roads",
+      "Rs 15,000 crore QIP completed (~4x subscribed), materially strengthening liquidity to fund the unchanged high-capex growth pipeline"
+    ],
+    "rss": [
+      "Management flagged a sustained depreciation drag at airports due to rapid asset additions and rising regulatory asset base, meaning reported PAT will lag cash generation near term; clearer cash-earnings disclosure only over the next 12–18 months",
+      "Passenger growth was muted at ~4% in the quarter, with management attributing this to external headwinds (Middle East crisis, higher ATF prices), which can constrain near-term volume-led operating leverage",
+      "Sequential interest expense rose from INR 1,905 crore to INR 2,414 crore as newly capitalized assets (e.g., Ganga Expressway, airports) began contributing interest to P&L, underscoring the burden of the high-capex phase",
+      "Mitigants articulated but still developing: airports positioned as RAB assets with RAB expected to nearly double (~INR 37,000 crore to ~INR 70,000 crore) and strong non-aero growth (+53% YoY) to support economics, yet the earnings translation remains back-ended"
+    ],
+    "bos": [
+      "no broker score found for ADANIENT"
+    ],
+    "brs": [
+      "no broker score found for ADANIENT"
+    ],
+    "nps": [
+      "AEL formed a 50:50 JV with IHC Group’s IRH for a USD 11.5 billion integrated aluminium project in Odisha (4 mtpa alumina refinery, 2 mtpa smelter, 4,000 MW captive power, 1 mtpa downstream park), billed as India’s largest metallurgy FDI and Odisha’s biggest FDI; multiple articles dated Jul 2–8 carried strongly positive margins (≥ +0.9).",
+      "Kutch Copper (AEL subsidiary) secured LME brand registration for ‘Adani Copper’ Grade-A cathodes (effective Jul 10), enhancing global marketability; articles on Jul 3 and Jul 7 flagged this milestone with strong positive sentiment.",
+      "AEL successfully upsized and completed a Rs 150 billion (~$1.58b) QIP at Rs 2,883/share, oversubscribed and attracting global long-only, SWFs (e.g., ADIA) and domestic MFs; proceeds earmarked for airports, AI-ready data centers, PVC, and debt reduction (Jul 2–8 items, margin ≥ +0.85).",
+      "AdaniConneX secured an $800 million four-year bridge loan from eight global lenders to fund early-stage data-center development, indicating execution momentum and lender confidence (Aug 14 items, margin ≥ +0.8)."
+    ],
+    "nns": [
+      "AEL recorded a Q1 FY27 consolidated net loss of Rs 11.60 billion (first loss in 17 quarters) driven by a one-time Rs 26.44 billion OFAC sanctions settlement charge related to Iranian oil/gas shipping; articles on Jul 29 reported this with negative margins (≤ −0.7).",
+      "US legal coverage detailed civil securities-fraud settlements with the SEC ($6m for Gautam Adani and $12m for Sagar Adani) — explicit fraud-related allegations reported within the window (Jul 11–12 items), triggering the fraud/irregularity auto-cap.",
+      "Court proceedings initially scrutinized the DOJ’s motion to drop criminal charges, with a judge ordering sworn affidavits before eventual dismissal, reflecting ongoing legal overhang at the time (Jul 12–15 coverage, negative margins ≤ −0.7).",
+      "Regulatory action at Mumbai Airport (AEL-controlled) over duty-free nicotine pouch sales: the government called it a ‘substantive violation’ posing ‘serious public health risk,’ creating legal uncertainty for airport retail (Jul 13–17 items, margins ~ −0.9).",
+      "Fitch flagged governance and group structure concerns for MIAL with an ESG Relevance Score ‘4,’ a negative credit factor tied to concentrated/complex ownership (Jun 29, negative margin −1.0)."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 33,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 33,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIENT/concall/Q1FY27/score_6a7402184e7abff3c63b4d80.json",
+      "anchor_date": "2026-08-05T19:21:53.000Z",
+      "age_days": 33,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7402184e7abff3c63b4d80",
+        "run_name": "ADANIENT_Q1FY27_6a7402184e7abff3c63b4d80"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for ADANIENT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIENT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

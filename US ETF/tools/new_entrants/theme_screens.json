@@ -1,0 +1,26 @@
+{
+  "_about": "One entry per portfolio: how to find candidates for it among ETFs that are new to the universe. theme_config is the theme review file that holds the earlier members and screened decisions (theme_review_20261001/themes). regex is matched case-insensitively on name + Objective + themes_tag; name_regex on the name only; shelf_regex on primary/original shelf and subshelf and etf_type. A hit matches ANY of the three. portfolio = the live smallcase's folder slug in ../../portfolios.json (runs then go to portfolios/<slug>/new_entrants/<date>/); leave it out for a theme-review blueprint that is not live yet. hard_exclude_shelf lists shelves that are counted but never listed (leveraged / inverse products). Add a new entry the first time a portfolio is run, and never weaken an existing one: widen it and note why in history.",
+  "systematic_long_short_equity": {
+    "theme_config": "systematic_long_short_equity.json",
+    "portfolio": "global_long_short_etf_model",
+    "aliases": [
+      "Long-Short ETF",
+      "Long Short ETF",
+      "Long/Short",
+      "Long-Short",
+      "SCUSMX_0002",
+      "systematic-long-short-equity",
+      "Long–Short & Market-Neutral Equity",
+      "market neutral"
+    ],
+    "regex": "long[/ -]?short|market[- ]neutral|130/30|dollar[- ]neutral|beta[- ]neutral|anti[- ]beta|absolute return|style premi|risk premi|hedge[- ]fund|short (position|sale|selling|exposure|book)|sells? (securities )?short|net (long |short )?exposure|gross exposure|equity hedged|multi[- ]?strateg|multi[- ]?alternative|event[- ]driven",
+    "name_regex": "hedged|neutral|alternative|\\bquant|systematic|\\balpha\\b|long/short|absolute",
+    "shelf_regex": "Long/Short Equity|Market Neutral|Dedicated Short|Relative Value|Alternatives \\| Other|Multi-cap Alternative|nan Alternative",
+    "hard_exclude_shelf": [
+      "Leveraged / Inverse"
+    ],
+    "history": [
+      "2026-12-04: rebuilt from the theme's screen_note (the 2026-10 screen kept no regex) for the 2026-11-27 universe."
+    ]
+  }
+}

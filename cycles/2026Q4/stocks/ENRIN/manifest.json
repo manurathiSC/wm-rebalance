@@ -1,0 +1,56 @@
+{
+ "ticker": "ENRIN",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-17",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "db_broker_docs": 1,
+  "news": 0,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/ENRIN/Q2FY27/ empty",
+  "broker: S3 folder aiBrokerReport_output/ENRIN/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/ENRIN/Q2FY27/ empty",
+  "concall: DB fallback rows 0",
+  "broker: DB fallback docs 1"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/ENRIN/combined/score_2026-09-07.json",
+   "bytes": 3456,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/ENRIN/combined/score_2026-12-01.json",
+   "bytes": 1935,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/ENRIN/Q1FY27/Main_ENRIN_Q1FY27_778111b0f18520ba87b287f2.json",
+   "bytes": 57087,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/ENRIN/Q1FY27/Metadata_ENRIN_Q1FY27_778111b0f18520ba87b287f2.json",
+   "bytes": 401,
+   "status": "kept"
+  }
+ ]
+}

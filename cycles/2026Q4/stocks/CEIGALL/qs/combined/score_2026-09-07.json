@@ -1,0 +1,101 @@
+{
+  "part": "combined",
+  "ticker": "CEIGALL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / EPC / infrastructure and renewables",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 8,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at INR18,568 crore with 39 ongoing projects (~four years visibility), diversified across highways, metro, renewables, and T&D",
+      "Full-year revenue growth guidance raised to a minimum 15% (from earlier 10%–15%), signalling stronger confidence",
+      "Appointed dates received post quarter-end for VRK 11, VRK 12, and Indore–Ujjain HAM, enabling commencement of execution",
+      "Concrete wins/milestones: PPA signed for Morena solar BESS; L1 for standalone BESS; concession agreement signed for Ambala–Chandigarh–Zirakpur HAM; L1 JV for an Arunachal highway project",
+      "Successful monetization of first HAM asset (Malout–Abohar–Sadhuwali) validating capital recycling and freeing capital for redeployment"
+    ],
+    "rss": [
+      "Land acquisition constraint on Southern Ludhiana: only 62% land available, capping execution to ~15% this year — a tangible project-level delay risk",
+      "Management flagged weather-related timing impacts in Q1 (monsoon), though framed as seasonal rather than structural",
+      "Sizeable staged equity commitments guided (INR859 crore in FY27 and INR744 crore in FY28), indicating funding needs albeit with a plan (including CP issuance) to manage finance costs",
+      "No legal, regulatory, or governance actions/issues acknowledged on the call; margin guidance maintained and broader order book provides diversification against the localized land risk"
+    ],
+    "bos": [
+      "no broker score for CEIGALL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for CEIGALL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "REC Power Development & Consultancy issued an LoI to Ceigall for a Gujarat common transmission system valued at ~Rs 53bn (US$561m), explicitly naming the company and project scope (date: 2026-09-07/09-03).",
+      "Project scope includes a 765/400 kV air‑insulated substation and ~300 km of transmission lines, with execution expected within 36 months — concrete, time‑bound deliverables.",
+      "The asset carries regulated annual transmission charges (ATC) of Rs 6.09bn for 35 years, creating a long‑duration annuity‑like revenue stream.",
+      "Materiality: the award equals ~29% of Ceigall’s order book as of June 30, 2026, indicating a step‑change in scale for the company.",
+      "Market validation: articles note a >4% share price jump and trading volumes >4x 30‑day average on announcement, signaling investor recognition of the development’s significance (2026-09-03 to 2026-09-04)."
+    ],
+    "nns": [
+      "Tender Cancellation by PWD Delhi (2026-08-17) — a company‑specific setback indicating loss of a potential project/contract.",
+      "Context from prior coverage: Ceigall had earlier emerged L1 for a Delhi PWD tender of ~Rs 3.31bn (2026-06-30), so the cancellation likely removes a meaningful prospective order.",
+      "Stock Performance and Market Volatility article (2026-08-24) cites a 20% decline in less than two months and shares 22% below the Aug 2024 issue price — negative tone but largely market/price‑action related rather than operational.",
+      "No enforcement actions, fraud/accounting allegations, or defaults reported in the window, indicating the negative items are isolated and non‑severe."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 24,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CEIGALL/concall/Q1FY27/score_6a7fdf938509acd76685e000.json",
+      "anchor_date": "2026-08-14T16:59:27.000Z",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7fdf938509acd76685e000",
+        "run_name": "CEIGALL_Q1FY27_6a7fdf938509acd76685e000"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for CEIGALL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CEIGALL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

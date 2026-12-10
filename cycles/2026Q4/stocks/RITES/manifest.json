@@ -1,0 +1,158 @@
+{
+ "ticker": "RITES",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 6,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 11,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/RITES/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/RITES/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/RITES/combined/score_2026-09-07.json",
+   "bytes": 7857,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/RITES/combined/score_2026-12-01.json",
+   "bytes": 5650,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/RITES/concall/Q2FY27/score_6af75279513529a3b579d23f.json",
+   "bytes": 2473,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/Clusters_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 6595,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/Exec_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 3568,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/Main_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 314412,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/Neg_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 3473,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/OverallSummary_RITES_Q2FY27_6af75279513529a3b579d23f.txt",
+   "bytes": 1223,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/Plan_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 4128,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/Pos_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 5639,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q2FY27/TTMetaData_RITES_Q2FY27_6af75279513529a3b579d23f.json",
+   "bytes": 292,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/Clusters_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 6153,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/Exec_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 3139,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/Main_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 247448,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/Neg_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 1396,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/OverallSummary_RITES_Q1FY27_6a7beb164f55f13979882cfc.txt",
+   "bytes": 1179,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/Plan_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 4890,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/Pos_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 5551,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/RITES/Q1FY27/TTMetaData_RITES_Q1FY27_6a7beb164f55f13979882cfc.json",
+   "bytes": 292,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RITES/Q1FY27/Main_RITES_Q1FY27_06aaf1d291d51b014c0c99ef.json",
+   "bytes": 56657,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RITES/Q1FY27/Main_RITES_Q1FY27_849cd8ce6ae99796159c51f8.json",
+   "bytes": 44771,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RITES/Q1FY27/Main_RITES_Q1FY27_9078256007cfd5321fd72ecd.json",
+   "bytes": 78169,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RITES/Q1FY27/Metadata_RITES_Q1FY27_06aaf1d291d51b014c0c99ef.json",
+   "bytes": 377,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RITES/Q1FY27/Metadata_RITES_Q1FY27_849cd8ce6ae99796159c51f8.json",
+   "bytes": 350,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiBrokerReport_output/RITES/Q1FY27/Metadata_RITES_Q1FY27_9078256007cfd5321fd72ecd.json",
+   "bytes": 377,
+   "status": "downloaded"
+  }
+ ]
+}

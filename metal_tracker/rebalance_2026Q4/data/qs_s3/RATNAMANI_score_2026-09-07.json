@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "RATNAMANI",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 9.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 9
+  },
+  "qs": 9.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for RATNAMANI in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for RATNAMANI in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for RATNAMANI in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for RATNAMANI in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Subsidiary Ratnamani Finow Spooling Solutions received export orders aggregating $286 million (~₹2,700 crore) for spools/hangers — a company-specific, named development",
+      "Execution is slated over 2–3 years with a defined delivery model (in-plant manufacturing plus subcontracting) and sales on a Mercantile Trade Transaction basis, indicating credible, executable backlog",
+      "Market reaction was strong (share price up 18% intraday and 21% over two days), signaling the order’s perceived materiality",
+      "Context for scale: June-quarter consolidated revenue was ₹9.72 billion (~₹972 crore), so the order value is large relative to recent revenue, reinforcing a step-change impact",
+      "Duplicate articles about the same order were treated as a single underlying event for scoring, per the deduplication rule"
+    ],
+    "nns": [
+      "No articles cleared the negative margin filter (margin ≤ −0.2); coverage is primarily the large order win and neutral quarterly results",
+      "June-quarter results pieces report revenue (₹9.72 billion) and net profit (₹821.6 million) without citing losses, guidance misses, or operational setbacks",
+      "No mentions of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, defaults, or bankruptcies in any theme_details",
+      "Duplicate positive articles relate to the same event; there are no distinct company-specific negative developments within the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for RATNAMANI in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for RATNAMANI in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/RATNAMANI/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

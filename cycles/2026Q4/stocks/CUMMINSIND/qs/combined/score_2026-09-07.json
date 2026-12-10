@@ -1,0 +1,121 @@
+{
+  "part": "combined",
+  "ticker": "CUMMINSIND",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / industrial engines and power solutions",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 8,
+  "brs": 8,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 6.7,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 6.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Q1 FY27 sales rose 18% YoY to INR 3,375 crores; domestic sales up 22% to INR 2,854 crores — delivered growth, not just outlook",
+      "Domestic power generation revenue at INR 1,424 crores, up 35% YoY and 10% QoQ; demand outpacing capacity in high-horsepower with capacity being added at specific nodes",
+      "Data center pipeline extends into next year and the year after, with customers requesting earlier deliveries; data centers contributed 40% of power-generation revenue in the quarter",
+      "Rail segment supported by a healthy order book and strong execution; management expects growth to continue through the current financial year with additional products under development",
+      "Plant utilization at 70–75% and trending higher; management says it is largely able to meet demand while adding capacity at select nodes",
+      "Distribution business guided to ~20% growth over this year and the next few years, supported by a broad service network (3,500 engineers, 450 touchpoints) and service/digital levers"
+    ],
+    "rss": [
+      "Profit before tax before exceptional items at INR 721 crores, marginally lower YoY and down 12% sequentially, evidencing margin pressure",
+      "Unusually severe commodity inflation (steel, pig iron, aluminum, copper) plus freight and supply-chain pressures; price realization lags raw-material costs by at least a quarter",
+      "Management has raised prices but further increases depend on market acceptance and it did not commit to returning to historic gross-margin levels",
+      "Low-horsepower exports declined 20% YoY; Middle East disruption creating lumpy, hard-to-forecast exports with limited visibility",
+      "Employee costs reset higher due to merit increases and variable comp true-ups despite flat headcount; management expects this higher base to persist through the year",
+      "Order visibility typically only 2–3 months ahead and inflation/geopolitics flagged as watchpoints, indicating ongoing execution and demand risk"
+    ],
+    "bos": [
+      "Core upside thesis anchored to data‑center demand driving Power Generation; DC contributed ~40% of domestic powergen in Q1FY27 (PL, Motilal, Mirae)",
+      "Specific trigger: price hikes implemented in Q2FY27 with expected margin benefits by Q3FY27 as backlogs roll off (PL; Motilal notes hikes at the start of 2QFY27)",
+      "Aftermarket/distribution monetisation (service contracts, warranty renewals) cited as a durable earnings lever supporting recovery (Motilal; PL)",
+      "Execution catalyst around BESS: Phaltan pilot in place and first commercial order expected, converting enquiries into revenue (PL; Mirae highlights conversion of BESS/container products)",
+      "Cross‑broker corroboration with two BUYs (Mirae TP Rs6,300; Motilal TP Rs6,500, +20% implied) versus CMP ~Rs5,390–5,402; PL raises TP to Rs5,323 despite a Hold",
+      "Valuation framework and forward growth (mid‑teens revenue/PAT CAGRs and segment CAGRs) underpin the upside case tied to DC strength and margin restoration (Mirae, Motilal)"
+    ],
+    "brs": [
+      "Worst risk flagged: margin compression from commodity inflation and delayed price pass‑through; risk that pricing may not gain customer acceptance, forcing estimate cuts/re‑rating (PL; Motilal; Mirae)",
+      "High dependence on data‑center momentum; a slowdown in DC enquiries/bookings would weaken demand visibility and the thesis (PL; Mirae; Motilal)",
+      "Export weakness and geopolitical headwinds (notably Middle East dispatches) create uneven external demand (PL; Mirae; Motilal)",
+      "Supply‑chain/supply constraints and freight costs add execution risk, including temporary parts availability issues impacting Distribution (PL; Mirae)",
+      "Management refraining from formal guidance increases forecast uncertainty (Mirae)",
+      "No governance, fraud, or regulatory enforcement actions flagged by any broker; sentiment broadly aligned with two BUYs vs one HOLD, pointing to operational—not structural—risks"
+    ],
+    "nps": [
+      "2026-08-07: Domestic revenue up 22% YoY with data centers +135% YoY, now 17% of total revenue — clear, company-specific demand driver (margin filter +0.9)",
+      "2026-06-24: Company guides to double-digit FY27 revenue growth on India infra capex (airports, data centers, ports, railways) and named PSU demand (Indian Railways, BEML, ONGC) — specific tailwinds (margin filter +0.95)",
+      "2026-07-06: Cummins India launches air-quality DSS in Pune with CII and NITI Aayog under its CABL initiative, signaling sustainability/tech leadership and stakeholder engagement (margin filter +0.8)"
+    ],
+    "nns": [
+      "2026-08-07: Q1FY27 gross margin contracted 350 bps to 33.5% and EBITDA declined 1.2% YoY despite 18% revenue growth; contraction higher than expected — tangible profitability pressure (margin filter −0.8)",
+      "2026-08-06: Stock fell up to 4.9% pre-open and 4.02% intraday as expenses rose 22.8% (raw materials), limiting PAT growth to +0.83% YoY — immediate market reaction to cost/margin stress (margin filter −0.8)",
+      "2026-06-22: KOEL’s aggressive push into hyperscaler DC/HHP gensets (tech parity to QSK78/QSK65) with share rising to near double-digits challenges Cummins India’s ~80% DC share — structural competitive risk (margin filter −0.85)",
+      "2026-07-09: Income Tax Department appealed an ITAT order that granted Rs 2.11 bn relief — legal overhang that could reverse prior benefit (margin filter −0.7)",
+      "2026-08-05: Managing Director Shveta Arya resigned effective Aug 31 — leadership transition risk (margin filter −0.2)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 27,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUMMINSIND/concall/Q1FY27/score_6a7beb1b4f55f1397988b9e5.json",
+      "anchor_date": "2026-08-11T17:23:45.000Z",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7beb1b4f55f1397988b9e5",
+        "run_name": "CUMMINSIND_Q1FY27_6a7beb1b4f55f1397988b9e5"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUMMINSIND/broker/Q1FY27/score_df7f953db5f3d8cc9235be1b_n3.json",
+      "anchor_date": "2026-08-07",
+      "age_days": 31,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "df7f953db5f3d8cc9235be1b",
+          "8000811ea80525ed42c7a525",
+          "d5cf4828ec5f3c5688735983"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUMMINSIND/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

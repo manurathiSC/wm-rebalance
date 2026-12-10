@@ -1,0 +1,16 @@
+{
+  "ticker": "ULTRACEMCO",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/ULTRACEMCO/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3892cb51-dbcd-43ad-955f-fe9fafe54003.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23343341/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abada049-22e4-4ac0-8c18-1ff1787555a7.pdf",
+    "rec": "https://www.ultratechcement.com/content/dam/ultratechcementwebsite/pdf/financials/earnings-call/q2fy27-earnings-call-audio.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

@@ -1,0 +1,16 @@
+{
+  "ticker": "WAAREERTL",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/WAAREERTL/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e64edd67-3d56-4adb-967b-2edac46328b7.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23345095/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3e3aa240-4e5f-430f-a4a5-7ff63a292386.pdf",
+    "rec": "https://waareertl.com/upload/media/waaree_rtl_earning_call_audio_q2fy27_1792587032.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

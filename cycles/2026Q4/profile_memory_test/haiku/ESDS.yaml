@@ -1,0 +1,65 @@
+ticker: "ESDS"
+source_document: "cycles/2026Q4/stocks/ESDS/screener/Q2FY27/ppt_Nov_2026.txt"
+business_type: platform_operator
+template_fit: partly_fits
+template_fit_reason: "Company calls itself an AI-enabled cloud, managed services, data centre and software provider (p9). IaaS is 50.5% of H1 revenue; managed services 31.2% and SaaS 18.3% (p9), so a pure DC-platform template misses about half the revenue."
+segments:
+  - {name: "IaaS (colocation and data centre services, cloud and cloud computing, GPUaaS)", what_it_does: "Colocation in own DCs; public, private, hybrid and community cloud; GPU-as-a-service (p10, p11)", share: "50.5% of H1 FY27 revenue from operations (Rs 1,372.8 Mn of Rs 2,719.9 Mn) (p9, p10, p18)", page: "9, 10, 11"}
+  - {name: "Managed Services", what_it_does: "24/7 IT support, backup and DR, DBA (incl. SAP HANA), SOC, managed network services (p13)", share: "31.2% of H1 FY27 revenue (Rs 849.4 Mn) (p9, p13)", page: "9, 13"}
+  - {name: "SaaS", what_it_does: "WAF, data-centre monitoring suite, vulnerability scanner, web VPN, GPU monitoring tool, SPOCHUB marketplace (p14, p28)", share: "18.3% of H1 FY27 revenue (Rs 497.7 Mn) (p9, p14)", page: "9, 14"}
+company_leads_with:
+  - {fact: "IPO: fresh issue Rs 7,200 Mn, date of issue 4 Sep 2026. Rs 5,760 Mn planned for cloud equipment and DC infrastructure. Rs 6,730.9 Mn unutilised at 30 Sep 2026 (p8)", page: "8"}
+  - {fact: "AI infrastructure agreement with an Australia-based neocloud: contract value USD 1,250 Mn (about Rs 118,312.5 Mn), 8,208 NVIDIA B300 GPUs, 5-year term plus 2-year option. Delivery targeted Sep 2026. Revenue expected from Q3 FY27 (p12)", page: "12"}
+  - {fact: "SPOCHUB (subsidiary) received an advance of Rs 11,766.35 Mn from an overseas enterprise for a new GPUaaS project (p11; footnote p10)", page: "10, 11"}
+  - {fact: "GPUaaS launched Nov 2025. Source report (Nexdigm) puts India GPU cloud market at USD 67.31 Mn in FY25 and USD 513.67 Mn in FY30E (p11, p12)", page: "11, 12"}
+  - {fact: "H1 FY27 revenue Rs 2,719.9 Mn (+24.6% YoY). Q2 FY27 revenue Rs 1,383.4 Mn (+47.5% YoY, +3.5% QoQ) (p18, p22)", page: "18, 22"}
+  - {fact: "Q2 FY27 EBITDA margin 41.8%, PAT Rs 310.9 Mn (+40.7% YoY). IPO expense of Rs 23.4 Mn is inside Q2 costs; Q2 EBITDA would be Rs 601.0 Mn without it (p22, p23)", page: "22, 23"}
+  - {fact: "Managed Services fell to Rs 849.4 Mn in H1 FY27 from Rs 946.9 Mn in H1 FY26 (-10%) (p13). SaaS rose to Rs 497.7 Mn from Rs 335.6 Mn (p14)", page: "13, 14"}
+  - {fact: "eNlight Cloud rebranded SWARAJ Cloud effective June 2026 (p7 footnote; p10)", page: "7, 10"}
+  - {fact: "Number of data centres: 5 (p22). Data centres in Nashik, Airoli (Navi Mumbai), Bengaluru, Mohali and Noida (p7)", page: "7, 22"}
+  - {fact: "Revenue retention rate 86.7% in H1 FY27 (p6, p27). Total customers 2,545 at H1 FY27 vs 1,850 at H1 FY26 (p20)", page: "6, 20, 27"}
+memory_draft_check:
+  - {claim: "Data centres + managed cloud: Nashik-based", verdict: confirmed, correction: "Started in Nashik as a web hosting and managed services provider in 2005 (p7)", page: "7"}
+  - {claim: "Data centres + managed cloud: own DCs in Nashik, Mumbai, Bengaluru", verdict: changed, correction: "Also Mohali (2022) and Noida (2025). Mahape servers moved to Airoli in 2024. Five DCs in total (p7, p22)", page: "7, 22"}
+  - {claim: "Data centres + managed cloud: eNlight cloud", verdict: changed, correction: "Renamed SWARAJ Cloud effective June 2026 (p7 footnote)", page: "7"}
+  - {claim: "Data centres + managed cloud: govt and BFSI clients", verdict: confirmed, correction: "Government 26.5% and BFSI 23.4% of H1 FY27 revenue. Enterprise is the largest at 50.1% (p27)", page: "27"}
+  - {claim: "Listing: DRHP around 2021 did not go ahead; listing date unknown", verdict: changed, correction: "Listed on NSE and BSE. IPO fresh issue dated 4 Sep 2026 (p8). The 2021 DRHP is not in the document (GEF investments in 2019-2021 are on p7)", page: "7, 8"}
+  - {claim: "Software: some software / ERP products for government", verdict: changed, correction: "Software sits in SaaS, 18.3% of H1 revenue (p9, p14). Products are SWARAJ Cloud, WAF, Web VPN, IoT and Meet (p29). ERP is not mentioned", page: "9, 14, 29"}
+kpis:
+  - {id: revenue_from_operations, company_name_for_it: "Revenue from operations", unit: "Rs Mn", disclosed: yes, page: "18, 22", kind: shared}
+  - {id: ebitda_and_margin, company_name_for_it: "EBITDA and EBITDA margin", unit: "Rs Mn, %", disclosed: yes, page: "22", kind: shared}
+  - {id: pat_and_margin, company_name_for_it: "PAT and PAT margin", unit: "Rs Mn, %", disclosed: yes, page: "22, 23", kind: shared}
+  - {id: iaas_revenue, company_name_for_it: "IaaS revenue", unit: "Rs Mn", disclosed: yes, page: "10", kind: own}
+  - {id: managed_services_revenue, company_name_for_it: "Managed Services revenue", unit: "Rs Mn", disclosed: yes, page: "13", kind: own}
+  - {id: saas_revenue, company_name_for_it: "SaaS revenue", unit: "Rs Mn", disclosed: yes, page: "14", kind: own}
+  - {id: dc_count, company_name_for_it: "Number of Data Centres", unit: "count", disclosed: yes, page: "22", kind: own}
+  - {id: dc_capacity, company_name_for_it: "Data centre capacity (MW or racks)", unit: "MW", disclosed: no, page: "not_in_document", kind: own}
+  - {id: dc_utilisation, company_name_for_it: "Utilisation", unit: "%", disclosed: no, page: "not_in_document", kind: own}
+  - {id: total_customers, company_name_for_it: "Total Customers", unit: "count", disclosed: yes, page: "20, 21, 27", kind: shared}
+  - {id: revenue_retention_rate, company_name_for_it: "Revenue Retention Rate", unit: "%", disclosed: yes, page: "6, 27", kind: shared}
+  - {id: avg_revenue_per_customer, company_name_for_it: "Average revenue per customer", unit: "Rs Mn", disclosed: yes, page: "20, 27", kind: shared}
+  - {id: revenue_by_customer_industry, company_name_for_it: "Revenue by customer industry (Enterprise, Government, BFSI)", unit: "%", disclosed: yes, page: "27", kind: shared}
+  - {id: ai_contract_value, company_name_for_it: "AI infrastructure agreement contract value", unit: "USD Mn", disclosed: yes, page: "12", kind: own}
+  - {id: spochub_advance, company_name_for_it: "Advance from overseas customer (SPOCHUB)", unit: "Rs Mn", disclosed: yes, page: "11", kind: own}
+  - {id: ipo_proceeds_unutilised, company_name_for_it: "Unutilised IPO proceeds", unit: "Rs Mn", disclosed: yes, page: "8", kind: own}
+  - {id: capex_plan, company_name_for_it: "Planned capex (IPO use on DC equipment and infrastructure)", unit: "Rs Mn", disclosed: partly, page: "8", kind: own}
+  - {id: dso, company_name_for_it: "Days Sales Outstanding", unit: "days", disclosed: partly, page: "22", kind: shared}
+  - {id: government_receivable_days, company_name_for_it: "Government receivable days", unit: "days", disclosed: no, page: "not_in_document", kind: own}
+  - {id: headcount_and_rnd, company_name_for_it: "Employees; R&D headcount", unit: "count", disclosed: yes, page: "15, 29", kind: shared}
+guidance:
+  - {item: "Revenue or EBITDA guidance", value: "not_in_document", page: "not_in_document"}
+  - {item: "AI cluster delivery", value: "Target completion Sep 2026; revenue from Q3 FY27", page: "12"}
+  - {item: "IPO fund use", value: "Rs 5,760 Mn DC equipment and infrastructure; Rs 910.5 Mn general corporate purposes (planned)", page: "8"}
+  - {item: "Renewable energy", value: "100% renewable power in four years (qualitative)", page: "31"}
+valuation:
+  primary: ["EV/EBITDA on H1 FY27 EBITDA adjusted for IPO expense (Rs 1,161.0 Mn, p23). EV needs market data, not in the document"]
+  cross_check: ["P/E on H1 FY27 diluted EPS Rs 5.38 (p22)", "EV against the Rs 118,312.5 Mn AI contract value (p12), flagged as contracted not earned"]
+  not_used: ["EV per MW of DC capacity (MW not disclosed)", "Memory-draft DRHP timeline (not in document)"]
+  why: "Half of revenue is IaaS and a large GPU contract has not yet started billing. Earnings quality depends on delivery, so use EV/EBITDA on current earnings with the contract valued separately."
+break_signals:
+  - "AI cluster delivery slips past Sep 2026 or revenue does not start in Q3 FY27 (p12)"
+  - "SPOCHUB advance Rs 11,766.35 Mn (p11) is not converted into deliveries, or the project stalls"
+  - "IPO cash of Rs 6,730.9 Mn (p8) sits idle rather than going into DC capex"
+  - "Managed Services keeps falling year on year (-10% in H1 FY27, p13)"
+  - "Revenue retention falls below 86.7% (p6) or customer count shrinks (p21)"
+  - "EBITDA margin falls from 41.8% in Q2 FY27 (p22) with no offset from the GPU business"

@@ -1,0 +1,101 @@
+{
+  "part": "combined",
+  "ticker": "GPIL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Metals & mining / steel (integrated iron ore–to–pellet producer)",
+  "mgs": 6,
+  "rss": 7,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.2,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Mining guidance of 3.4 Mt for FY27 reiterated; pellet plant utilization guided to rise to 80–85% in FY27 and full ~4.5 Mt run-rate from FY28 — forward momentum but not a step-change or guidance raise",
+      "Beneficiation capex of INR218 cr already incurred; management targets mining cost reduction from INR3,000–3,500/t to <INR2,700/t from FY28, with every INR100/t saving expected to add INR45–50 cr of EBITDA on 5–6 Mt — concrete, quantified medium-term lever",
+      "CRM complex relocation to Maharashtra expected to lift margins by 2–3% to ~10–11% with commissioning targeted by Dec-2027 and capex revised to ~INR1,100 cr — a structured project plan with clearer economics",
+      "BESS platform progressing: groundwork/equipment planning in place, domestic EMS/PCS tie-ups finalized, first container rollout targeted Q1 FY28, and quoting has begun — early path to commercialization",
+      "Delivered initiatives include commissioning of 25 MW solar and a 6.9 MW WRHB unit (WRHB capacity now 49 MW) and deployment of EV mining fleet (cited ~75% lower opex and ~88% lower CO2) — execution against cost/ESG roadmap",
+      "Stronger balance sheet stance: projects to be funded via free cash flow after deferring the steel plant, removing need for a large debt raise — supports self-funded growth",
+      "Offsetting factor: pellet output for FY27 guided slightly below 4.0 Mt due to a temporary plant shutdown, and management will update guidance only when visibility improves — keeps the signal short of a re-rating catalyst"
+    ],
+    "rss": [
+      "Profitability constrained near term by limited captive mining due to overburden dumping space; government land/tree-cutting approvals pending — approvals expected by end-Sep with dumping from Oct and ramp through Q4/Q1 next FY",
+      "Higher input costs acknowledged: increased iron ore procurement from market and elevated coal prices (including a West Asia-related spike) pressured Q1 margins",
+      "One pellet plant shut due to limited ore availability and high gas pricing; expected to remain offline through August, with FY27 pellet volumes slightly below earlier ~4.0 Mt indication",
+      "Mitigations articulated but still in progress: private-land dumping started, beneficiation at mine sites to lower transport cost by ~INR1,000/t and reduce merchant-ore dependence; path to <10% merchant ore by Q4 and 100% captive in FY28",
+      "No legal/regulatory/governance issues disclosed on the call; CRISIL long-term rating reaffirmed at AA- Stable, supporting contained financial risk"
+    ],
+    "bos": [
+      "no broker score found for GPIL"
+    ],
+    "brs": [
+      "no broker score found for GPIL"
+    ],
+    "nps": [
+      "Commencement of 6.91 MW Waste Heat Recovery Power Plant operations in Raipur (company-specific capacity commissioning), which can lower energy costs and improve efficiency; item clears the +0.2 margin filter (≈+0.70)",
+      "June quarter results reported: consolidated revenue INR 17.5 billion and net profit INR 2.22 billion; coverage tone positive (margins ≈+0.4 to +0.7) though no explicit beat cited, so supportive but routine",
+      "Deduplicated near-identical articles on the WHR commissioning and results into their underlying single developments before assessing materiality"
+    ],
+    "nns": [
+      "Temporary suspension of operations at the 2 million-tonne iron ore pellet plant in Raipur due to curtailed GAIL gas supplies, higher gas prices, and monsoon-led ore output reduction; negative margin ≈−0.60 qualifies for NNS pool",
+      "Company guides that Q2FY27 pellet production, sales volumes, and overall profitability will be negatively impacted; shares fell about 2.3% on the announcement (YTD −5.9%), indicating a tangible but likely short-term hit",
+      "No enforcement action, fraud, or default reported in the window, so no automatic caps apply; the issue appears operational and temporary rather than structural"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 25,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GPIL/concall/Q1FY27/score_6a7e8e184f55f13979cbcf65.json",
+      "anchor_date": "2026-08-13T12:50:36.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e184f55f13979cbcf65",
+        "run_name": "GPIL_Q1FY27_6a7e8e184f55f13979cbcf65"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for GPIL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GPIL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

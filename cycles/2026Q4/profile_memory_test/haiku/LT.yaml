@@ -1,0 +1,77 @@
+ticker: LT
+source_document: cycles/2026Q4/stocks/LT/screener/Q2FY27/ppt_Oct_2026.txt
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Core EPC order book fits; Technology (LTM, LTTS), Financial Services and Realty need their own lenses (p20, p21, p22)."
+segments:
+  - {name: "Infrastructure & Utilities", what_it_does: "Heavy civil, buildings & factories, transportation infra, water effluent & treatment, power T&D, metals & minerals (p12)", share: "31.9% of Q2 revenue (25,133 of 78,750 Cr; computed, p31)", page: "12, 31"}
+  - {name: "Energy - Conventional", what_it_does: "Hydrocarbon projects and CarbonLite Solutions (p12, p17)", share: "22.0% of Q2 revenue (17,285 Cr; computed, p31)", page: "12, 31"}
+  - {name: "Energy - Green", what_it_does: "Solar, onshore and offshore wind, hydrogen / ammonia (p12)", share: "14.6% of Q2 revenue (11,493 Cr; computed, p31)", page: "12, 31"}
+  - {name: "Manufacturing & Products", what_it_does: "Heavy Engineering, Precision Engineering & Systems, Others (CE&IPDD, electronics, electrolyser manufacturing) (p12, p33)", share: "5.7% of Q2 revenue (4,480 Cr; computed, p31)", page: "12, 31, 33"}
+  - {name: "Technology, Platforms & Services", what_it_does: "LTM (not expanded in document), LTTS, Others (semiconductor design, data centre, digital platforms) (p20)", share: "18.8% of Q2 revenue (14,826 Cr; computed, p31); LTM 117.5 bn, LTTS 30.1 bn (p20)", page: "20, 31"}
+  - {name: "Financial Services", what_it_does: "Lending: retail-led book, collection and asset quality disclosed (p21)", share: "6.7% of Q2 revenue (5,307 Cr; computed, p31)", page: "21, 31"}
+  - {name: "Realty", what_it_does: "Residential realty; handovers and pre-sales tied to launch timing (p22)", share: "0.3% of Q2 revenue (225 Cr; computed, p31)", page: "22, 31"}
+  - {name: "Development Projects", what_it_does: "Hyderabad Metro (held for sale, p12); Nabha Power divested w.e.f. 25-Jun-2026 (p12)", share: "0% of Q2 revenue (nil; EBITDA -12 Cr, p31)", page: "12, 31"}
+company_leads_with:
+  - {fact: "Q2 order inflow Rs 1,477 bn, +28% YoY; highest-ever quarterly inflow, led by Ultra Mega and Mega orders in Energy-Conventional", page: "5, 8"}
+  - {fact: "Order book Rs 8,535 bn at 30-Sep-26, +28% YoY; international 54% of order book", page: "5, 8"}
+  - {fact: "Q2 revenue Rs 787.5 bn, +16% YoY; EBITDA margin 8.7% vs 10.0% a year ago", page: "5, 9"}
+  - {fact: "Q2 reported PAT Rs 52 bn, +33% YoY; H1 reported PAT Rs 93.2 bn, +24%", page: "6, 10"}
+  - {fact: "Net working capital 1.7% of revenue at Sep-26 vs 10.2% at Sep-25, described as a record low", page: "5, 6"}
+  - {fact: "Hyderabad Metro held for sale and no longer consolidated; Nabha Power divested w.e.f. 25-Jun-2026", page: "10, 12"}
+  - {fact: "Realty: order inflow down on launch deferrals; Q2 revenue Rs 2.2 bn, -43% YoY", page: 22}
+  - {fact: "Financial Services: book Rs 1,366.4 bn at Sep-26, +28% YoY; PAT to group (H1) Rs 12.4 bn, +30%", page: 21}
+  - {fact: "Energy-Green order inflow down on solar deferrals; Infrastructure & Utilities margin 5.7% (-50 bps) on WET cost pressure", page: "15, 16, 18"}
+  - {fact: "Group cash and current investments Rs 974 bn at Sep-26 (Rs 804 bn at Mar-26); net debt / equity 0.33x", page: "27, 28"}
+memory_draft_check:
+  - {claim: "Infrastructure projects: largest segment, ~40-50% of group revenue", verdict: changed, correction: "Infrastructure & Utilities is the largest segment but 31.9% of Q2 revenue (p31); p15 shows 32%", page: "15, 31"}
+  - {claim: "Infrastructure projects: composition civil, power T&D, water, buildings & factories, transportation, minerals & metals", verdict: confirmed, correction: "Heavy civil, buildings & factories, transportation infra, water, power T&D, metals & minerals (p12)", page: 12}
+  - {claim: "Energy projects: hydrocarbon onshore/offshore (Middle East heavy) + power + green energy", verdict: changed, correction: "Power T&D sits in Infrastructure & Utilities, not Energy (p12); Energy-Conventional is hydrocarbon + CarbonLite (p12); Middle East is 40% of order book (p14)", page: "12, 14"}
+  - {claim: "Hi-tech manufacturing: defence, heavy engineering, precision engineering", verdict: changed, correction: "Segment named Manufacturing & Products with Heavy Engineering and Precision Engineering & Systems (p33); 'defence' not stated", page: 33}
+  - {claim: "IT & technology services: LTIMindtree (~68%) and L&T Technology Services (~74%) listed", verdict: confirmed, correction: "Segment confirmed as Technology, Platforms & Services with LTM (not expanded) and LTTS (p20)", page: 20}
+  - {claim: "IT & technology services: stake percentages ~68% and ~74%", verdict: not_in_document, correction: "No stake percentages in document", page: 20}
+  - {claim: "Financial services: segment (L&T Finance)", verdict: confirmed, correction: "Financial Services segment confirmed (p21); L&T Finance appears only as a cash holding (p28)", page: "21, 28"}
+  - {claim: "Financial services: L&T Finance ~66% stake", verdict: not_in_document, correction: "No stake percentage in document", page: 28}
+  - {claim: "Development projects: Hyderabad metro; power plant(s)", verdict: changed, correction: "Hyderabad Metro held for sale; power asset is Nabha Power, divested 25-Jun-2026 (p12)", page: 12}
+  - {claim: "Others/new: realty, semiconductor design, green hydrogen, data centres", verdict: confirmed, correction: "Realty (p22); semiconductor design and data centre within TPS Others (p20); hydrogen / ammonia (p12)", page: "12, 20, 22"}
+  - {claim: "International share ~40-50% of order book, mostly Middle East", verdict: changed, correction: "International is 54% of order book (p8); Middle East is 40% (p14), India 46%", page: "8, 14"}
+kpis:
+  - {id: order_inflow, company_name_for_it: "Order inflow", unit: "Rs bn", disclosed: yes, page: "5, 8", kind: shared}
+  - {id: order_book, company_name_for_it: "Order book (period end)", unit: "Rs bn", disclosed: yes, page: "5, 8", kind: shared}
+  - {id: international_share_of_order_book, company_name_for_it: "International share of order book", unit: "%", disclosed: yes, page: "8, 14", kind: shared}
+  - {id: revenue, company_name_for_it: "Revenue from operations", unit: "Rs bn", disclosed: yes, page: "5, 9", kind: shared}
+  - {id: ebitda_margin, company_name_for_it: "EBITDA margin (group)", unit: "%", disclosed: yes, page: 9, kind: shared}
+  - {id: reported_pat, company_name_for_it: "Reported PAT", unit: "Rs bn", disclosed: yes, page: "6, 10", kind: shared}
+  - {id: nwc_pct_revenue, company_name_for_it: "Net working capital % revenue", unit: "%", disclosed: yes, page: "5, 6", kind: shared}
+  - {id: roe_ttm, company_name_for_it: "ROE (TTM)", unit: "%", disclosed: yes, page: 6, kind: shared}
+  - {id: cash_and_current_investments, company_name_for_it: "Cash and current investments (group)", unit: "Rs bn", disclosed: yes, page: 28, kind: shared}
+  - {id: net_debt_to_equity, company_name_for_it: "Net debt / equity", unit: "x", disclosed: yes, page: 27, kind: shared}
+  - {id: ppm_return_on_funds, company_name_for_it: "PP&M segment result / funds employed (TTM)", unit: "%", disclosed: yes, page: 23, kind: own}
+  - {id: infra_utilities_ebitda_margin, company_name_for_it: "Infrastructure & Utilities EBITDA margin", unit: "%", disclosed: yes, page: 16, kind: own}
+  - {id: energy_conventional_ebitda_margin, company_name_for_it: "Energy - Conventional EBITDA margin", unit: "%", disclosed: yes, page: 17, kind: own}
+  - {id: ltm_ltts_revenue, company_name_for_it: "LTM and LTTS revenue", unit: "Rs bn", disclosed: yes, page: 20, kind: own}
+  - {id: fs_book, company_name_for_it: "Financial services book", unit: "Rs bn", disclosed: yes, page: 21, kind: own}
+  - {id: fs_provision_coverage, company_name_for_it: "Provision coverage ratio (FS)", unit: "%", disclosed: yes, page: 21, kind: own}
+  - {id: realty_order_inflow, company_name_for_it: "Realty order inflow / pre-sales", unit: "Rs bn", disclosed: no, page: 22, kind: own}
+  - {id: prospects_pipeline, company_name_for_it: "Addressable prospects pipeline", unit: "Rs trillion", disclosed: partly, page: 8, kind: own}
+guidance:
+  - {item: "Numeric guidance (growth, margin, order inflow)", value: "none in document", page: null}
+valuation:
+  primary:
+    - "SOTP: PP&M segment EBITDA H1FY27 Rs 7,315 Cr (p31) on EV/EBITDA"
+    - "TPS (LTM, LTTS) H1FY27 EBITDA Rs 5,694 Cr (p31) on segment multiple; listed subsidiary stakes at market less discount (stake % not in document)"
+    - "Financial Services H1FY27 EBITDA Rs 2,690 Cr (p31) against book Rs 1,366.4 bn (p21)"
+  cross_check:
+    - "ROE (TTM) 16.7% (p6)"
+    - "PP&M segment result / funds employed 57.3% TTM (p23)"
+  not_used:
+    - "Group consolidated P/E alone: mixes construction, FS and listed subs; Hyderabad Metro deconsolidation changes the base (p10)"
+  why: "Document gives segment EBITDA, book and returns but no prices or stake %; market inputs must come from outside the document."
+break_signals:
+  - "Order inflow growth turns negative after Q2's mega-order spike; Energy-Green deferrals (p18) and realty pre-sales decline (p22)"
+  - "Core margin compression continues: group EBITDA margin 8.7% vs 10.0% (p9); Infrastructure & Utilities 5.7% (p16)"
+  - "Middle East concentration: 40% of order book (p14)"
+  - "Higher credit cost in Financial Services (p9)"
+  - "Adverse forex in LTM and LTTS SG&A (p9)"
+  - "Net working capital rises back from 1.7% of revenue (p5)"
+  - "PAT leans on one-time items: LTTS SWC divestment gain (p20) and other income (p10)"

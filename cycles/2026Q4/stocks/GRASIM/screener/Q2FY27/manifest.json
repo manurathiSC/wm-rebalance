@@ -1,0 +1,16 @@
+{
+  "ticker": "GRASIM",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/GRASIM/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e11272b3-a107-4c40-ba9c-506e72b2cab9.pdf",
+    "ai_summary": "https://www.screener.in/concalls/summary/23411501/",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff99dd9f-4491-4b13-a13f-38c84593d7ae.pdf",
+    "rec": "https://www.grasim.com/Upload/PDF/earnings-call-audio-q2fy27.mp3"
+  },
+  "pulled_on": "2026-12-09",
+  "why": "S3 concall ok, S3 ppt MISSING",
+  "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+}

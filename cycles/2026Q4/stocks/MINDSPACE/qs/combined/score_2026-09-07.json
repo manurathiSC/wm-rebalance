@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "MINDSPACE",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for MINDSPACE"
+    ],
+    "rss": [
+      "no concall score found for MINDSPACE"
+    ],
+    "bos": [
+      "no broker score for MINDSPACE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for MINDSPACE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Q1 FY27 results: consolidated net profit Rs 2.62 billion; revenue from operations Rs 9.46 billion (+26.4% YoY); net operating income ~Rs 788 crore (+27.8% YoY); distribution declared Rs 6.67 per unit (~Rs 442 crore), up 15.2% YoY — company-specific operating and cash distribution strength",
+      "Completed Rs 6 billion two-year bond issuance at a 7.4913% quarterly coupon (Jul 31–Aug 3), rated AAA (Crisil), demonstrating strong market access and credit quality",
+      "Completed Rs 5 billion two-year bond issuance at a 7.6335% quarterly coupon (Aug 21–27), rated AAA (Icra/Crisil), with anchor interest of Rs 1.5 billion from Aditya Birla, Mirae, HSBC, and UTI MF; protective 25 bps step-up per notch downgrade indicates disciplined terms",
+      "Multiple successful debt raises within the window, including well-subscribed bids and AAA ratings, reinforce balance sheet flexibility alongside strong quarterly performance"
+    ],
+    "nns": [
+      "No articles in the window met the negative-margin filter (margin ≤ −0.2); coverage was dominated by positive items (strong quarterly results and successful bond issuances)",
+      "No company-specific adverse developments reported: no tenant losses, missed milestones, executive exits, or operational incidents identified in theme_details",
+      "No enforcement or fraud triggers present (no CBI/SEBI/ED/IT actions, no accounting allegations, no defaults/bankruptcy) — several items instead highlight AAA credit ratings",
+      "Fundraising coverage reflects normal course capital markets activity with favorable terms, not distress or negative covenants impacting operations"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for MINDSPACE"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for MINDSPACE in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MINDSPACE/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

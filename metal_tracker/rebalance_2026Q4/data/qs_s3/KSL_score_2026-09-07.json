@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "KSL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 2,
+  "nns": 3,
+  "qs_weighted": 2.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 2
+  },
+  "qs": 2.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for KSL"
+    ],
+    "rss": [
+      "no concall score found for KSL"
+    ],
+    "bos": [
+      "no broker score found for KSL"
+    ],
+    "brs": [
+      "no broker score found for KSL"
+    ],
+    "nps": [
+      "No article in the window cleared the +0.2 positive-minus-negative margin filter — no clear positive catalysts to evaluate",
+      "June-quarter results coverage (Rs 4.65b revenue, Rs 682.5m net profit dated 2026-08-07) is purely factual/neutral with no beat, growth highlight, or guidance upgrade",
+      "No company-specific positives such as order wins, capacity additions, partnerships, or policy tailwinds named in the coverage"
+    ],
+    "nns": [
+      "CPCB issued an enforcement order to close Kalyani Steels’ Koppal, Karnataka plant for alleged violations of the Environment (Protection) Act, 1986 (2026-07-14)",
+      "The company acknowledged compliance with the order, implying immediate operational impact, and is seeking revocation — a formal external action rather than a warning",
+      "Market reaction noted: stock down ~4.1% to Rs 932.4, indicating materiality of the event",
+      "A separate governance overhang exists: Supreme Court referred the Kalyani family dispute (including promoter stakes in Kalyani Steels) to mediation (2026-07-13), though this is less severe than the plant-closure enforcement",
+      "Duplicate articles on the CPCB closure were treated as a single underlying event; this single severe regulatory action anchors the negative score"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for KSL"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for KSL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KSL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

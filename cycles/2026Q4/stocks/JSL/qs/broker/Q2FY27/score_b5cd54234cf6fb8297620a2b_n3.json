@@ -1,0 +1,38 @@
+{
+  "part": "broker",
+  "ticker": "JSL",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-24",
+  "bos": 8,
+  "brs": 7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "All three brokers maintain Buy with explicit upside: TP INR 835 (ICICI), INR 849 (Systematix), INR 910 (Motilal) vs CMP ~INR 684–687, implying +22% to +33%",
+      "Named, dated execution catalysts: downstream HRAP/HAPL9 commissioning by FY27-end/early FY28 and end-CY2026/early CY2027; ramp-up of 1.2mtpa Indonesia SMS",
+      "Management upgraded EBITDA/t guidance to INR 20,000–22,000 (from INR 18,000–20,000), with brokers anchoring the thesis on product-mix-led margin uplift",
+      "Regulatory trigger identified with timing: anti-dumping/QCO clarity expected by Dec 2026; DGTR ADD investigation timeline referenced to Mar 31, 2027",
+      "Balance-sheet support cited across brokers (net debt ~INR 31–36.6bn; net debt/EBITDA ~0.55x), enabling capex and execution of expansion",
+      "Cross-broker corroboration of long-term 3.5mt FY29 sales volume target as a medium-term driver tied to capacity ramps"
+    ],
+    "brs": [
+      "Regulatory risk flagged as material by all brokers: QCO suspension and extended ADD investigation (possible decision by Dec 2026; DGTR extended to Mar 31, 2027) raising import pressure and pricing uncertainty",
+      "Import surge quantified: first four months of FY27 imports ≈ two-thirds of FY26 total, intensifying competitive pressure, especially in 200-series grades",
+      "Export headwinds: European duty-free quota curtailed from ~12kt to 5.5–6kt, reducing Europe-bound volumes and affecting mix",
+      "Execution risks: downstream commissioning timelines and land acquisition delays for the Maharashtra project could impair volume/margin recovery and cash conversion",
+      "Commodity sensitivity repeatedly noted: nickel/ferrochrome price volatility and energy-cost risk can compress margins",
+      "Despite these risks, broker sentiment is aligned on Buy with modest TP trims, and no governance/legal enforcement actions are flagged"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 3,
+    "doc_ids": [
+      "b5cd54234cf6fb8297620a2b",
+      "c084c58404df0d5d0cab9106",
+      "c1404078b8d2fdf8c58c201d"
+    ]
+  }
+}

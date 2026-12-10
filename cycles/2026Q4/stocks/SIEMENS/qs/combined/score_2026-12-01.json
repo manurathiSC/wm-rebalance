@@ -1,0 +1,108 @@
+{
+  "part": "combined",
+  "ticker": "SIEMENS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 5,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 6.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for SIEMENS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for SIEMENS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "Emkay retains BUY with TP Rs4,300 (valued at 60x 1HFY29E EPS) vs CMP ~Rs3,578, indicating ~20% upside contingent on backlog conversion and localization execution",
+      "PL Capital rates Accumulate with TP INR3,821 (50x Sep’28E), hinging on Smart Infrastructure momentum, pricing/localisation and Mobility execution (80 locomotive deliveries targeted)",
+      "Cross-broker corroboration of specific catalysts: localization/capacity additions at Goa GIS and Aurangabad bogie facilities, and data‑centre demand contributing ~8–10% of SI order inflows",
+      "Named execution catalyst: 9K HP locomotive program with targeted 80 deliveries in FY27 underpinning near-term revenue and backlog conversion",
+      "Order-book visibility supports the thesis: order backlog cited at ~Rs470.3bn (Q2FY27) and Mobility book‑to‑bill at 1.65x providing execution runway"
+    ],
+    "brs": [
+      "Broker divergence present: YES Securities re-initiates with REDUCE (TP INR3,400) citing limited valuation comfort and execution/margin risks versus Emkay BUY and PL Accumulate",
+      "Execution risk on the mega 1,200 x 9,000 HP locomotive order; slippage would delay revenue recognition and weigh on margins and cash flows (explicitly flagged by multiple brokers)",
+      "Digital Industries import dependence and FX sensitivity with DI margins guided at 5–7% and pricing pass‑through lag creating risk of margin slippage",
+      "Commodity inflation (copper/silver/aluminium) and higher freight costs pressuring margins; Q2FY27 gross margin contracted ~200bps YoY and material costs ~73% of revenue cited",
+      "Localization/capacity ramp‑up risks (Goa GIS, Aurangabad bogie) and sub‑80% capacity utilization constrain conversion; lumpy, concentrated orders add timing volatility",
+      "Working‑capital and capex build can pressure cash conversion; brokers flag FCF sensitivity to WC normalization and capex timing, making valuation dependent on execution"
+    ],
+    "nps": [
+      "H1FY27 new orders up 26% YoY to Rs 12,560 crore; order backlog up 12% to Rs 47,030 crore — concrete, company-specific growth indicators",
+      "Q2 FY2027 performance: revenue +17% YoY to Rs 5,734 crore; PAT Rs 504 crore; new orders +37.8% to Rs 6,228 crore — evidences strong demand and execution",
+      "Strategic expansion/localization in India (Goa facilities; gas-insulated switchgear and vacuum interrupters) and focus on high-growth verticals (data centers, railways including electrification/signaling/Kavach) — credible growth initiatives",
+      "Smart Infrastructure momentum: orders +30.4% with the division contributing 56% of overall revenue — reinforces breadth of demand",
+      "Management commentary/news signal continued ordering momentum supported by rising private capex and steady government infrastructure spend"
+    ],
+    "nns": [
+      "Material profitability compression: H1FY27 EBITDA margin contracted to 10.2% from 12.8% YoY; Smart Infrastructure margin fell to 12.1% from 15.5%",
+      "Quarterly pressure quantified: Q2FY27 gross margin down 260 bps; EBITDA margin down 150 bps; H1FY27 EBITDA and net profit declined 6% despite revenue growth",
+      "Identified drivers: elevated commodity prices, rupee depreciation/FX volatility, higher material costs, and ongoing R&D/localization investments",
+      "Forward-looking tone remains cautious: multiple items flag continued near-term margin pressure and macro/supply-chain headwinds",
+      "Valuation/margin concerns in coverage: broker/press summaries cite rich valuation (e.g., P/E ~53x), a 'Reduce' rating/trimmed target, and margin profile vs peers, adding to downside risk context"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 5,
+      "news": 0
+    },
+    "max_age_days": 5,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for SIEMENS in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SIEMENS/broker/Q2FY27/score_a97085ea97902f70b7d97138_n3.json",
+      "anchor_date": "2026-11-26",
+      "age_days": 5,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "a97085ea97902f70b7d97138",
+          "77e23aba84254dd90b4b1e9d",
+          "ab9db710f39ff9d11223342e"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SIEMENS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

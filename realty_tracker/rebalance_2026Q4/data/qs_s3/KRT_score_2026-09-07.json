@@ -1,0 +1,79 @@
+{
+  "part": "combined",
+  "ticker": "KRT",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": "NA",
+  "worst_dimension": null,
+  "qs": "NA",
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "No data available in any source (concall, broker, news) — all six dimensions NA; composite score cannot be computed."
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for KRT"
+    ],
+    "rss": [
+      "no concall score found for KRT"
+    ],
+    "bos": [
+      "no broker score found for KRT"
+    ],
+    "brs": [
+      "no broker score found for KRT"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for KRT"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for KRT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KRT/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:12+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

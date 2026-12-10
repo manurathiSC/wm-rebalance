@@ -1,0 +1,35 @@
+{
+  "part": "broker",
+  "ticker": "BRIGADE",
+  "period": "Q2FY27",
+  "anchor_date": "2026-11-20",
+  "bos": 8,
+  "brs": 8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "BUY rating with TP INR700 vs CMP INR579 implies +21% upside, anchoring a conviction call",
+      "Named, near-term catalyst: launch of Floris, Phase I of Brigade Autograph (East Bengaluru) with strong channel response",
+      "Quantified trigger: Q3FY27 pre-sales expected at INR30–35bn, linked to achieving H2FY27 pre-sales target of ~INR61bn",
+      "Specific launch pipeline by city (North Bengaluru ~0.6 msf, Chennai ~1 msf, Hyderabad ~1 msf) tied to pre-sales momentum",
+      "NAV-led thesis tied to identifiable project GDVs (~INR61.6bn; 4.9 msf saleable) and timing of launch quarters, not just generic growth",
+      "Reinforcing base: sizeable annuity portfolio (INR87bn; ~INR267/share) and hospitality valued at 15x FY28E EBITDA supporting recurring income and NAV"
+    ],
+    "brs": [
+      "No explicit risk_factors listed; no governance, regulatory or fraud flags raised by the broker",
+      "Core downside identified is execution risk: if launches/sales do not convert as modelled, margins and profit forecasts could be revised down",
+      "Valuation sensitivity flagged as material: higher cap rates, weaker hospitality multiples, or lower realizations would materially reduce NAV/TP",
+      "Cash-flow/working capital exposure noted: negative FCF in earlier years and sensitivity to timing of collections and capex can pressure returns",
+      "Broker sentiment is aligned (single broker BUY) with no rating conflict, indicating risks are seen as manageable rather than thesis-breaking"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 1,
+    "doc_ids": [
+      "2ec3523f10071c53dd51b911"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+ticker: JSWSTEEL
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/JSWSTEEL/ppt/Q2FY27/PPT_JSWSTEEL_Q2FY27_b5eb78a62109e62e9aed5f2a.json", kind: deck, period: "Q2 FY27 / H1 FY27, FY26 PF and reported comparatives", doc_date: 2026-10-23}
+  - {path: "cycles/2026Q4/stocks/JSWSTEEL/concall/Q2FY27/OverallSummary_JSWSTEEL_Q2FY27_6ae411a461c4c8ff4b325cdc.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/JSWSTEEL/concall/Q2FY27/Pos_JSWSTEEL_Q2FY27_6ae411a461c4c8ff4b325cdc.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/JSWSTEEL/concall/Q2FY27/Neg_JSWSTEEL_Q2FY27_6ae411a461c4c8ff4b325cdc.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/JSWSTEEL/concall/Q2FY27/Plan_JSWSTEEL_Q2FY27_6ae411a461c4c8ff4b325cdc.json", kind: concall_summary, period: "Q2 FY27 (plans to FY32)", doc_date: 2026-10-29}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Integrated steel producer: flats, longs, value-added and special steel fit commodity_converter. Captive mines and coking coal (Mozambique, washeries), the B2B platform JSW One, retail brands and the JSW JFE JV are outside the converter template; the deck gives no revenue split for them."
+template_fit_source: "deck p.5, p.6, p.25, p.27, p.30, p.40; concall: Plan_JSWSTEEL_Q2FY27 (bullets 10, 21)"
+segments:
+  - {name: "India flat steel (Vijayanagar, Dolvi, Khopoli, Vasind, Raigarh flat lines)", what_it_does: "HR, CR, coated and galvanised steel; Q2 FY27 crude steel from flat routes 5.41 mt", share: "not_in_this_document (volumes only)", base: "Q2 FY27 production, India operations", source: "deck p.25"}
+  - {name: "India long products (incl. alloy longs)", what_it_does: "Long steel and special alloy longs; Q2 FY27 crude steel from long routes 1.22 mt", share: "not_in_this_document (volumes only)", base: "Q2 FY27 production, India operations", source: "deck p.25, p.26"}
+  - {name: "Value-added and special products (VASP)", what_it_does: "HRPO, CRFH, CRCA, electrical steel, galvanised, colour coated, tinplate, special bars; 4.11 mt in Q2 FY27", share: "56% of Q2 FY27 India sales volume", base: "Q2 FY27 India sales volume", source: "deck p.26"}
+  - {name: "JVML - JSW Vijayanagar Metallics (subsidiary)", what_it_does: "Vijayanagar steelmaking; Q2 FY27 revenue Rs 7,582 cr, adjusted EBITDA Rs 1,630 cr, PAT Rs 1,000 cr", share: "not_in_this_document (no group share given)", base: "Q2 FY27", source: "deck p.49"}
+  - {name: "JSW Steel Coated Products (subsidiary)", what_it_does: "Coated products; Q2 FY27 revenue Rs 11,344 cr, adjusted EBITDA Rs 708 cr", share: "not_in_this_document (no group share given)", base: "Q2 FY27", source: "deck p.49"}
+  - {name: "Retail and branded products (JSW Neosteel, JSW Shoppe, Shoppe Connect)", what_it_does: "Retail sales 2,145 kt in Q2 FY27 (branded 1,041 kt); 2,291 branded stores (662 Shoppe, 1,629 Shoppe Connect)", share: "not_in_this_document", base: "n/a", source: "deck p.27"}
+  - {name: "JSW One (B2B commerce, 66.15% owned) incl. One Helix Fintech and JOFL (NBFC)", what_it_does: "Technology-led B2B steel and cement platform; Q2 FY27 GMV Rs 6,989 cr (+77% YoY), EBITDA Rs 21.7 cr, PBT Rs 14.1 cr; JOFL AUM Rs 370 cr; DRHP filed Sep-26", share: "not_in_this_document", base: "Q2 FY27", source: "deck p.30, p.31, p.5"}
+  - {name: "JSW JFE Steel Ltd (JJSL) and JJKSL 50:50 JV (Odisha, from BPSL steel business)", what_it_does: "BPSL steel business transferred to JSW Sambalpur Steel on 27-Mar-26 and into JJSL; JFE second tranche Rs 7,875 cr at end-Jun-26; JJSL Q2 FY27 revenue Rs 6,818 cr, adjusted EBITDA Rs 1,137 cr, PAT Rs (28) cr; group share of JV profit Rs 292 cr in Q2", share: "equity-accounted; not in revenue", base: "Q2 FY27", source: "deck p.6, p.52, p.33, p.28"}
+  - {name: "Bhushan Power and Steel (BPSL, subsidiary, de-consolidated)", what_it_does: "Steel business transferred to JSW Sambalpur Steel Ltd; de-consolidated with effect from 27-Mar-26; FY26 shown pro forma excluding BPSL", share: "none (out of perimeter)", base: "n/a", source: "deck p.5, p.6, p.28"}
+  - {name: "USA - Ohio operations and Plate & Pipe Mill", what_it_does: "Ohio slab and HRC; plate and pipe mill (Texas per concall); Q2 FY27 Ohio revenue US$185.6 mn, combined US EBITDA US$18.9 mn", share: "not_in_this_document", base: "Q2 FY27 (US$)", source: "deck p.50, p.28; concall: Neg_JSWSTEEL_Q2FY27 (bullet 5)"}
+  - {name: "Piombino, Italy", what_it_does: "Rolled products (bars, wire rod, rails) and grinding balls; Q2 FY27 revenue EUR 91.06 mn, operating EBITDA EUR 6.98 mn", share: "not_in_this_document", base: "Q2 FY27 (EUR)", source: "deck p.51"}
+  - {name: "Standalone JSW Steel (India, parent)", what_it_does: "Parent steelmaking and marketing; Q2 FY27 revenue Rs 42,008 cr, reported EBITDA Rs 7,361 cr, PAT Rs 3,396 cr; amalgamated subsidiaries (Amba River Coke, Monnet Cement, JSW Retail and Distribution, Piombino Steel) from 1-Apr-26", share: "about 77% of consolidated revenue (d) 42,008 / 54,486", base: "Q2 FY27 (intercompany not eliminated)", source: "deck p.47 (restated note), p.33 (d)"}
+  - {name: "Mining and raw materials (iron ore mines, Mozambique coking coal, washeries)", what_it_does: "25 iron ore mines (13 operational); MdR Mozambique coking coal mine expansion to 9 mtpa, capex approved; Karnataka mines Q4 FY27; washeries at Parbatpur and Dugda", share: "none (capex and development stage)", base: "n/a", source: "deck p.5, p.40; concall: Plan_JSWSTEEL_Q2FY27 (bullets 10-12, 21)"}
+  - {name: "Pellets (JVML 8 mtpa pellet plant; Utkal 2 x 8 mtpa pellet plants)", what_it_does: "Pellet capacity under construction or planned", share: "none (capex stage)", base: "n/a", source: "deck p.40, p.41; concall: Plan_JSWSTEEL_Q2FY27 (bullet 7)"}
+  - {name: "Scrap processing (Khopoli, 0.5 mtpa)", what_it_does: "Baler commissioned Q2 FY27; shredder due Q3 FY27", share: "none", base: "n/a", source: "deck p.16"}
+  - {name: "Odisha slurry pipeline (302 km, 30 mtpa)", what_it_does: "Transferred to JSW Infrastructure in FY25; commissioning by Mar-27", share: "none (not JSW Steel's asset per deck footnote)", base: "n/a", source: "deck p.41 footnote"}
+  - {name: "Renewable energy (solar, wind)", what_it_does: "About 1.1 GW commissioned (deck); above 1,000 MW and 2.5 GW total after remaining 1.5 GW (concall)", share: "none", base: "n/a", source: "deck p.14; concall: Plan_JSWSTEEL_Q2FY27 (bullet 40)"}
+company_leads_with:
+  - {fact: "Consolidated PAT Rs 5,359 cr in Q2 FY27 vs Rs 1,662 cr in Q2 FY26 PF (+222% (d)); reported EBITDA Rs 10,120 cr vs Rs 6,395 cr PF (+58% (d))", period: "Q2 FY27", base: consolidated, source: "deck p.33"}
+  - {fact: "Net debt fell to Rs 44,482 cr at 30-Sep-26 from Rs 46,157 cr at 30-Jun-26 and Rs 79,153 cr at 30-Sep-25; company ND/EBITDA 1.28x (LTM basis) and ND/Equity 0.39x", period: "30-Sep-26", base: consolidated, source: "deck p.37, p.38"}
+  - {fact: "JSW JFE JV transaction: BPSL steel business moved to JSW Sambalpur Steel on 27-Mar-26 and de-consolidated; FY26 PF revenue Rs 1,70,186 cr vs reported Rs 1,85,470 cr; FY26 reported PAT includes Rs 17,359 cr exceptional gain", period: "FY26", base: "PF vs reported consolidated", source: "deck p.6, p.33"}
+  - {fact: "Ratings: Moody's upgraded to Baa3 (investment grade, stable) from Ba1; Fitch BB+ (positive) from BB; CARE, ICRA and India Ratings AA+ (stable)", period: "Q2 FY27 (rating actions)", base: "company", source: "deck p.5, p.38"}
+  - {fact: "Consolidated revenue Rs 54,486 cr, +31% YoY PF; crude steel 7.27 mt (+5% YoY) and sales 7.46 mt (+13% YoY), both records; India capacity utilisation 88%", period: "Q2 FY27", base: consolidated, source: "deck p.5, p.28, p.33"}
+  - {fact: "Capex: Rs 1,59,538 cr total programme including Rs 96,888 cr carried forward; Rs 11,136 cr spent in H1 FY27; balance Rs 1,48,402 cr over 5-6 years; FY27 spend Rs 22,000-24,000 cr", period: "H1 FY27 / FY27 guide", base: "consolidated programme", source: "deck p.40; concall: Plan_JSWSTEEL_Q2FY27 (bullets 4, 14)"}
+  - {fact: "Value-added and special products 4.11 mt in Q2 FY27 (56% of India sales), down from 59% in Q2 FY26 PF while volume rose 11%", period: "Q2 FY27", base: "India operations", source: "deck p.26"}
+kpis:
+  - {id: revenue, name_in_document: "Revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.33, p.5", kind: own, latest: {value: 54486, period: "Q2 FY27", base: consolidated, source: "deck p.33"}}
+  - {id: reported_ebitda, name_in_document: "Reported EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.33", kind: own, latest: {value: 10120, period: "Q2 FY27", base: consolidated, source: "deck p.33"}}
+  - {id: adj_ebitda, name_in_document: "Adjusted EBITDA (excl. FX on long-term borrowings)", unit: "Rs cr", disclosed: yes, where: "deck p.33", kind: own, latest: {value: 9941, period: "Q2 FY27", base: consolidated, source: "deck p.33"}}
+  - {id: pat, name_in_document: "Profit after tax", unit: "Rs cr", disclosed: yes, where: "deck p.33", kind: own, latest: {value: 5359, period: "Q2 FY27", base: consolidated, source: "deck p.33"}}
+  - {id: crude_steel_consol, name_in_document: "Crude steel production, consolidated", unit: "mt", disclosed: yes, where: "deck p.28, p.34", kind: own, latest: {value: 7.27, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: sales_consol, name_in_document: "Steel sales, consolidated", unit: "mt", disclosed: yes, where: "deck p.28, p.25", kind: own, latest: {value: 7.46, period: "Q2 FY27", base: consolidated, source: "deck p.28"}}
+  - {id: vasp_sales, name_in_document: "Value-added and special products sales (India)", unit: "mt", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 4.11, period: "Q2 FY27", base: "India operations", source: "deck p.26"}}
+  - {id: capacity_utilisation_india, name_in_document: "India capacity utilisation", unit: "%", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 88, period: "Q2 FY27", base: "India operations", source: "deck p.5"}}
+  - {id: net_debt, name_in_document: "Net debt (excludes leases and revenue acceptances)", unit: "Rs cr", disclosed: yes, where: "deck p.37, p.38", kind: own, latest: {value: 44482, period: "30-Sep-26", base: consolidated, source: "deck p.37"}}
+  - {id: cash, name_in_document: "Cash and cash equivalents", unit: "Rs cr", disclosed: yes, where: "deck p.37", kind: own, latest: {value: 21768, period: "30-Sep-26", base: consolidated, source: "deck p.37"}}
+  - {id: nd_ebitda, name_in_document: "Net debt / EBITDA (company, LTM)", unit: "x", disclosed: yes, where: "deck p.37, p.38", kind: own, latest: {value: 1.28, period: "30-Sep-26", base: consolidated, source: "deck p.37"}}
+  - {id: retail_sales, name_in_document: "Retail sales", unit: "kt", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 2145, period: "Q2 FY27", base: "India operations", source: "deck p.27"}}
+  - {id: jsw_one_gmv, name_in_document: "JSW One GMV", unit: "Rs cr", disclosed: yes, where: "deck p.30, p.31", kind: own, latest: {value: 6989, period: "Q2 FY27", base: "JSW One", source: "deck p.31"}}
+  - {id: ltifr, name_in_document: "LTIFR (integrated plants)", unit: "rate", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 0.26, period: "H1 FY27", base: "integrated plants, excl. Raigarh", source: "deck p.14"}}
+  - {id: specific_energy, name_in_document: "Specific energy consumption", unit: "Gcal/tcs", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 5.64, period: "H1 FY27", base: "integrated plants, excl. Raigarh", source: "deck p.18"}}
+  - {id: ghg_intensity, name_in_document: "GHG emission intensity", unit: "tCO2/tcs", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 2.40, period: "H1 FY27", base: "integrated plants, excl. Raigarh", source: "deck p.18"}}
+guidance:
+  - {item: "Consolidated FY27 volumes: production 29.75 mt, sales 28.6 mt", status: given, value: "production 29.75 mt; sales 28.6 mt", source: "deck p.28"}
+  - {item: "FY27 capex Rs 22,000-24,000 cr", status: given, value: "Rs 22,000-24,000 cr", source: "deck p.40; concall: Plan_JSWSTEEL_Q2FY27 (bullet 4)"}
+  - {item: "India capacity target 62 mt by FY32 (plus JVs)", status: given, value: "62 mt India, 16 mt JVs by FY32E", source: "deck p.9"}
+  - {item: "India capacity goal 78 mt by 2032 (basis differs from deck, see flags)", status: given, value: "78 mt", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 5); concall: Pos_JSWSTEEL_Q2FY27 (bullet 4)"}
+  - {item: "Approved capacity 64.8 mt FY31E, 79.5 mt FY32E (group incl. USA and JVs)", status: given, value: "64.8 mt FY31E; 79.5 mt FY32E", source: "deck p.9"}
+  - {item: "JSW JFE JV expansion of 5 mtpa to 9.5 mt total by FY31", status: given, value: "9.5 mt by FY31", source: "deck p.9; concall: Plan_JSWSTEEL_Q2FY27 (bullet 13)"}
+  - {item: "Utkal phase-2 (5 mtpa) approved, total site 10 mt; Phase-1 commissioning Q3 FY30 and Q1 FY31", status: given, value: "Q3 FY30 / Q1 FY31", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 6); deck p.41"}
+  - {item: "JVML Vijayanagar Phase-II 5 mtpa commissioning by FY30", status: given, value: "FY30", source: "deck p.41"}
+  - {item: "Dolvi Phase-III expansion 10 to 15 mtpa by Sep-27", status: given, value: "Sep-27", source: "deck p.41"}
+  - {item: "Slurry pipeline (Odisha) commissioning by Mar-27", status: given, value: "Mar-27", source: "deck p.41; concall: Plan_JSWSTEEL_Q2FY27 (bullet 5)"}
+  - {item: "Downstream lines: CRNO Vijayanagar Mar-28; Khopoli CGL-2 Q1 FY28 and CGL-3 Q1 FY29; Rajpura FY28; Raigarh section Q3 FY29, rail Q1 FY30; Vasind CRM Q2 FY30", status: given, value: "as stated", source: "deck p.42; concall: Plan_JSWSTEEL_Q2FY27 (bullet 9)"}
+  - {item: "Mozambique coking coal (9 mt) production from CY28", status: given, value: "CY28", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 10); deck p.5"}
+  - {item: "Karnataka iron ore mines (about 4 mt) commissioning Q4 FY27", status: given, value: "Q4 FY27", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 11)"}
+  - {item: "Coking coal washeries Parbatpur and Dugda operational next year (about 3.5 mtpa clean coal)", status: given, value: "next year (FY28 basis)", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 12)"}
+  - {item: "Capex to be self-funded: annual operating cash generation Rs 25,000-30,000 cr even under stressed pricing", status: given, value: "Rs 25,000-30,000 cr a year", source: "concall: Pos_JSWSTEEL_Q2FY27 (bullet 6); concall: Plan_JSWSTEEL_Q2FY27 (bullet 35)"}
+  - {item: "Volumes to rise in Q3 with full BF-3 and JVML output; on track for production and sales guidance", status: given, value: null, source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 15)"}
+  - {item: "Domestic steel consumption growth 7-8% in FY27", status: given, value: "7-8%", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 2); concall: Pos_JSWSTEEL_Q2FY27 (bullet 1)"}
+  - {item: "Coking coal cost up about USD 25/t in Q3; iron ore marginally higher", status: given, value: "about USD 25/t", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 16); concall: Neg_JSWSTEEL_Q2FY27 (bullet 3)"}
+  - {item: "Margin lift vs Q2 expected from price realisation and operating actions (qualitative)", status: given, value: null, source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 22)"}
+  - {item: "Renewable energy base above 2.5 GW after remaining 1.5 GW commissioning", status: given, value: "2.5 GW", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 40)"}
+  - {item: "JV peak net debt modelled through a calibrated simulation; JV debt to decline progressively", status: given, value: null, source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 25)"}
+  - {item: "Dividend policy", status: not_in_this_document, value: null, source: "deck (whole); concall Pos/Neg/Plan read"}
+  - {item: "Quantified EBITDA or margin guidance for FY27", status: not_in_this_document, value: null, source: "deck (whole); concall Pos/Neg/Plan read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Net debt Rs 44,482 cr at 30-Sep-26; cash Rs 21,768 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.37"}
+  - {fact: "Net debt Rs 46,157 cr at 30-Jun-26; Rs 79,153 cr at 30-Sep-25", balance_sheet_date: "30-Jun-26 / 30-Sep-25", base: consolidated, source: "deck p.37"}
+  - {fact: "Company LTM leverage 1.28x implies LTM EBITDA of about Rs 34,750 cr (d) 44,482 / 1.28; LTM from deck p.33 gives Rs 32,955 cr reported (d) and Rs 33,967 cr adjusted (d)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.33, p.37 (see flags)"}
+  - {fact: "Q2 FY27 PAT Rs 5,359 cr, of which JV share Rs 292 cr; H1 FY27 PAT Rs 10,055 cr, JV share Rs 194 cr", period: "Q2 / H1 FY27", base: consolidated, source: "deck p.33"}
+  - {fact: "Diluted EPS Rs 21.59 for Q2 FY27 implies about 248.2 cr shares (d) 5,359 / 21.59; Rs 40.61 for H1", share_count: "about 248.2 cr (Q2, diluted, implied)", source: "deck p.33 (d)"}
+  - {fact: "FY26 PF PAT Rs 8,575 cr vs reported Rs 25,508 cr; reported includes exceptional gain Rs 17,359 cr; PF exceptional Rs (611) cr", period: "FY26", base: "PF vs reported consolidated", source: "deck p.33"}
+  - {fact: "Standalone H1 FY27 PAT Rs 9,146 cr; H1 FY27 reported EBITDA Rs 13,967 cr; standalone Q2 other income Rs 413 cr vs Rs 3,358 cr in Q1", period: "H1 FY27", base: standalone, source: "deck p.48"}
+  - {fact: "Market capitalisation and share price: not in the pack", period: "n/a", base: "n/a", source: "none"}
+  - {fact: "Total capex programme Rs 1,59,538 cr (incl. Rs 96,888 cr carried forward and Rs 62,650 cr new approvals); balance Rs 1,48,402 cr after Rs 11,136 cr spent in H1 FY27", period: "1-Apr-26 onward", base: consolidated, source: "deck p.40 (d for new approvals: 159,538 - 96,888)"}
+  - {fact: "Capex mix: steelmaking capacity growth 67%, value-added facilities 12%, mining and cost saving 11%, sustenance 10%", period: "programme", base: consolidated, source: "deck p.40"}
+  - {fact: "JVML Vijayanagar Q2 FY27: revenue Rs 7,582 cr; adjusted EBITDA Rs 1,630 cr; PAT Rs 1,000 cr", period: "Q2 FY27", base: "JVML", source: "deck p.49"}
+  - {fact: "JSW Steel Coated Products Q2 FY27: revenue Rs 11,344 cr; adjusted EBITDA Rs 708 cr", period: "Q2 FY27", base: "subsidiary", source: "deck p.49"}
+  - {fact: "JSW One: GMV Rs 6,989 cr (+77% YoY); EBITDA Rs 21.7 cr; PBT Rs 14.1 cr; JOFL AUM Rs 370 cr; group owns 66.15%", period: "Q2 FY27", base: "JSW One", source: "deck p.30, p.31"}
+  - {fact: "JJSL Q2 FY27 revenue Rs 6,818 cr, adjusted EBITDA Rs 1,137 cr; JFE second tranche Rs 7,875 cr at end-Jun-26", period: "Q2 FY27", base: "JV", source: "deck p.52, p.6"}
+  - {fact: "Broker target price: not in the pack", period: "n/a", base: "n/a", source: "none"}
+break_signals:
+  - {signal: "Other income fell to Rs 413 cr in Q2 FY27 from Rs 3,358 cr in Q1 FY27 (standalone); standalone PAT Rs 3,396 cr vs Rs 5,750 cr in Q1 (-41% (d))", source: "deck p.48"}
+  - {signal: "Coking coal cost up about USD 10/t in Q2 and about USD 25/t expected in Q3; realisations down sequentially on lower long steel prices", source: "concall: Neg_JSWSTEEL_Q2FY27 (bullet 3); concall: Plan_JSWSTEEL_Q2FY27 (bullet 16); deck p.34"}
+  - {signal: "India operating costs up QoQ mainly from coking coal and input costs", source: "deck p.34"}
+  - {signal: "Ohio: crude steel production -16% YoY and sales -30% YoY in Q2 FY27; Ohio slab sales 1,12,663 t vs 2,31,024 t in Q2 FY26 (-51% (d))", source: "deck p.28, p.50"}
+  - {signal: "Piombino rolled-product sales 65,387 t vs 74,705 t in Q2 FY26 (-12.5% (d)); plate mill sales in Ohio group fell 27% (d) 93,995 vs 1,29,124 t", source: "deck p.51, p.50"}
+  - {signal: "Iron ore supply tight after derailment-related issues and monsoon; softer iron ore expected over next few quarters", source: "concall: Neg_JSWSTEEL_Q2FY27 (bullet 6)"}
+  - {signal: "Long steel prices volatile and sharply lower on monsoon, Middle East tension and labour shortages; pricing recovering in Q2 end", source: "concall: Neg_JSWSTEEL_Q2FY27 (bullet 4); concall: Plan_JSWSTEEL_Q2FY27 (bullet 27)"}
+  - {signal: "Capex plan raised from Rs 1.3 lakh cr to Rs 1.48 lakh cr (concall) with spend over 5-6 years", source: "concall: Plan_JSWSTEEL_Q2FY27 (bullet 14); deck p.40"}
+  - {signal: "Scheduled maintenance at Texas plate and pipe mill and shutdown effects at overseas units", source: "concall: Neg_JSWSTEEL_Q2FY27 (bullet 5)"}
+  - {signal: "Standalone Q2 FY27 PAT 3,396 cr vs Q2 FY26 2,417 cr; consolidated depends on JV share and finance cost; interest cost down 29% YoY", source: "deck p.34, p.48"}
+web_facts: []
+flags:
+  - {type: net_debt_ebitda_base, detail: "Company states ND/EBITDA 1.28x (LTM) on net debt Rs 44,482 cr, implying LTM EBITDA of about Rs 34,750 cr (d). From deck p.33 (FY26 PF + H1 FY27 - H1 FY26 PF) LTM is Rs 32,955 cr reported (d) and Rs 33,967 cr adjusted (d). The base of the 1.28x is not shown in the pack."}
+  - {type: deleveraging_amount, detail: "Deck p.38 says deleveraging of about Rs 37,000 cr completed. Deck p.37 shows net debt down Rs 34,671 cr (d) from Rs 79,153 cr at 30-Sep-25 and Rs 1,675 cr (d) from 30-Jun-26. Concall Pos bullet 6 says gross debt fell by more than Rs 29,000 cr in H1. The Rs 37,000 cr base is not stated."}
+  - {type: capex_plan_total, detail: "Deck p.40: total programme Rs 1,59,538 cr (incl. Rs 96,888 cr carry-forward); balance to be spent Rs 1,48,402 cr. Concall Plan bullet 14 says the total plan rose from Rs 1.3 lakh cr to Rs 1.48 lakh cr. The concall figure equals the deck balance, not the deck total. Basis not reconciled."}
+  - {type: capacity_goal_basis, detail: "Deck p.9: India capacity 62 mt by FY32 (+ JVs, 16 mt). Concall Plan bullet 5 and Pos bullet 4: '78 mt India capacity goal by 2032'. 62 + 16 = 78 (d) only if JVs are included; deck p.9 also says 5.5 mt expansion at JJSL while deck p.5 and concall say 5 mtpa."}
+  - {type: utkal_phase_naming, detail: "Deck p.5 and p.40 call the 5 mtpa Utkal project 'Phase-II' (Rs 16,150 cr announced at Q2). Deck p.41 calls it 'Phase-I 5 mtpa greenfield' with two 8 mtpa pellet plants, BF and HSM by Q3 FY30. Concall Plan bullet 6 says Phase-2 approved, Phase-1 under construction, total site 10 mt."}
+  - {type: standalone_q2_fy26_volumes, detail: "Deck p.47 (standalone, restated) shows Q2 FY26 crude steel production and steel sales both 5.81 mt; other Q2 FY26 volume figures in deck p.25 and p.28 are on a different basis. Worth confirming the restated base before use."}

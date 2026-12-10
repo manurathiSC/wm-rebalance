@@ -1,0 +1,123 @@
+{
+  "part": "combined",
+  "ticker": "ULTRACEMCO",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Cement & building materials",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 8,
+  "nps": 8,
+  "nns": 7,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Q1 FY27 was the strongest first quarter ever across volumes, revenue, EBITDA and PAT; operating EBITDA/ton stayed above INR1,200 despite a sharp imported fuel shock",
+      "Domestic grey cement volumes rose 13.1% YoY and capacity utilisation improved to 81%, indicating strong underlying demand momentum",
+      "Commissioned ~12 MT of new capacity in April 2026 and crossed 200 MT capacity a year ahead of plan (domestic 200.1 MT; total 205.5 MT), evidencing delivered scale-up",
+      "Expansion under execution backed by ~INR17,000 cr capex over 2–2.5 years to take consolidated capacity >242 MT and grey cement to 212.7 MT by FY27, with every ton backed by secured limestone and funded via internal accruals; net debt/EBITDA improved to 0.87x",
+      "Brand conversion of Kesoram and India Cements to UltraTech completed ahead of plan, supporting premium realisation and market share; India Cements’ EBITDA/ton improved sequentially to INR603",
+      "Renewable power capacity at 1,897 MW covering 47% of power needs, reinforcing structural cost buffers for scalable growth; all-India exit prices improved through June",
+      "New growth vertical (wires & cables) on schedule for Q3 FY27 commissioning with INR888 cr already spent/committed"
+    ],
+    "rss": [
+      "Management expects a sequential cost increase of INR130–140/ton in Q2 FY27 due to war-related fuel inflation and seasonal maintenance impacts",
+      "Fuel cost rose 5% QoQ (INR874 to INR915/ton); coal costs around INR2 per kcal (USD134/ton) with inventory fully loaded at that level, pressuring near-term margins",
+      "Ocean freight insurance premiums increased to 4–5% from below 1%, adding logistics cost pressure",
+      "Monsoon seasonality to make Q2 look softer with operating deleverage; regional demand already softened as wetter conditions emerged",
+      "Management acknowledged margin protection is not assured given repeated cost increases and difficulty isolating geopolitical vs seasonal drivers",
+      "Industry expansion uncertainty as peers may revisit capacity plans, creating potential utilisation/pricing risk alongside UltraTech’s large expansion pipeline",
+      "Mitigations exist (47% green power, efficiency gains, lower lead distance, scale benefits), but management still characterises the near-term environment as materially inflationary"
+    ],
+    "bos": [
+      "Both Motilal Oswal and Axis Direct reiterate Buy with TP INR13,800–14,000 vs CMP ~INR11,800–11,900, implying +16–18% upside",
+      "Named, quantified cost-efficiency catalyst: cumulative INR185/t benefit delivered with guidance for INR300/t savings by FY28; brokers model margin uplift from this",
+      "Capacity expansion as a concrete trigger: 8.7 mtpa commissioned in Q1FY27 and pathway to 237 mt capacity by FY28E with projected market share ~31.6%",
+      "Integration of acquired assets (Kesoram, ICEM) explicitly cited to boost realizations and margins, supporting a structural rerating case",
+      "Energy mix transition as an identified lever: green power at ~45.6% in Q1FY27 with a target of ~85% by FY30 to reduce input-cost volatility",
+      "Cross-broker corroboration on the same thesis pillars (scale-led volume growth, efficiency programs, premiumisation) and valuation anchored to FY27–FY28 EV/EBITDA multiples"
+    ],
+    "brs": [
+      "Execution risk on rapid capacity ramp-up and integration of recent acquisitions highlighted as a key single point of failure across brokers",
+      "Pricing power may be limited by competitive intensity and ongoing capacity additions; industry price hikes expected to be gradual",
+      "Fuel and logistics inflation flagged with specifics (e.g., fuel cost INR1.90/Kcal, anticipated diesel price increases), which could compress EBITDA/t",
+      "Seasonality/monsoon and scheduled kiln maintenance noted as near-term profit headwinds; risk that premium product mix may not sustain",
+      "Model sensitivity to cost-savings delivery and cash conversion; failure to hit targeted INR/t savings or FCF could pressure leverage and estimates",
+      "No governance, legal, or enforcement actions flagged; broker sentiment aligned on Buy, indicating risks are operational/manageable rather than structural"
+    ],
+    "nps": [
+      "Diversification into wires & cables (Ultravolt) with Rs18 billion capex and immediate commercial production start at the Gujarat plant on Sep 1, 2026 — a concrete, company‑specific move beyond core cement (margin +0.7 to +0.85 items on Sep 1–4).",
+      "Brokerages (Morgan Stanley, Jefferies, Motilal Oswal) explicitly lauded the initiative and quantified impact at 3%–7% of FY30 revenue/EBITDA, with Rs10 billion potential annual revenue and 10%–12% margins — substantive external validation (Sep 4).",
+      "Ultravolt’s go‑to‑market detail (targeting 100,000 retailers and 5,000 UBS outlets) signals credible execution planning rather than a vague announcement (Sep 3).",
+      "Credit strength affirmed: CRISIL reaffirmed AAA/Stable on multiple instruments and A1+ on CP, reinforcing funding capacity to execute strategy (Aug 17; margin +0.95).",
+      "Financing capability evidenced by successful Rs50 billion multi‑tranche NCD issue at ~7.22%–7.25% with AAA ratings (Aug 3; margin +0.75), supporting the growth/diversification agenda."
+    ],
+    "nns": [
+      "Largest shareholder (Pilani Investment & Industries, ABG entity) executed an upsized selldown of ~2.5 million shares for Rs29 billion at a 2.6% discount; stock fell ~1.8% on the news (Aug 13; margin −0.3).",
+      "The selldown is company‑specific and market‑moving but non‑operational and non‑recurring in nature, fitting a moderate negative severity rather than a structural risk.",
+      "No enforcement actions, fraud allegations, or defaults reported in the window — no auto‑caps triggered; other potentially negative labor headlines were resolved amicably the same day, limiting ongoing risk."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 46,
+      "broker": 27,
+      "news": 0
+    },
+    "max_age_days": 46,
+    "concall_minus_broker_days": -19
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ULTRACEMCO/concall/Q1FY27/score_6a62de93da5345b8d9c465c2.json",
+      "anchor_date": "2026-07-23T18:39:48.000Z",
+      "age_days": 46,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a62de93da5345b8d9c465c2",
+        "run_name": "ULTRACEMCO_Q1FY27_6a62de93da5345b8d9c465c2"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ULTRACEMCO/broker/Q1FY27/score_abd6612fa2d6242a1049075b_n3.json",
+      "anchor_date": "2026-08-11",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "abd6612fa2d6242a1049075b",
+          "7375954173fff2a9d26d265c",
+          "540222c18ded04d61d0ef63c"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ULTRACEMCO/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

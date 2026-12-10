@@ -1,0 +1,12 @@
+# ai_dc triage batch B (inside_dc), cycle 2026Q4
+
+Source of evidence: finlens concall processed summaries (Q2FY27). `search_across_sources` returned nothing for any ticker, so evidence is from `get_source_data` and descriptions. No lead reached grade A or B, so there are no `fits_*` verdicts.
+
+| Ticker | Verdict | Sub-sector | Grade | Reason | Evidence quote and source | Needed to settle |
+|---|---|---|---|---|---|---|
+| JPL | unsure | connectivity | C | Telco with enterprise cloud and compute ambitions, but no DC capacity (MW) or DC connectivity revenue disclosed in the Q2FY27 concall summary | "Jio plans to combine broadband, cloud, compute, and security into integrated solutions for merchants and enterprises." - JPL concall Q2FY27 analyst cluster 'Enterprise Expansion And SMB Digitalization' (processed summary, no page) | Jio Platforms RHP or investor PPT with enterprise/DC revenue or MW |
+| ORIENTCABL | unsure | connectivity | C | Networking and optical-fibre cable maker that lists data centres as an end market, but no DC revenue share or DC order disclosed | "The company is positioning itself to benefit from multiple structurally growing markets, including telecom, broadband, data centers, renewable energy, electric mobility, railways, defence, and public safety." - ORIENTCABL concall Q2FY27 positive theme 'Expansion into Attractive High-Growth End Markets' (processed summary, no page) | IPO prospectus end-user revenue split, or concall Q&A giving DC share |
+| FUSIONCX | unsure | - | C | BPO and CX services; Omind arm sells data infrastructure services to AI labs, which reads as data work not DC build, but the description is too thin to rule out | none | RHP revenue split for Omind data infrastructure services |
+| PACEDIGITK | unsure | - | C | Mix is BESS and energy EPC plus telecom OFC and BSNL work; DC mentioned only as a future power and BESS opportunity, no DC order or revenue | "It also sees significant opportunity in data center power demand across India and globally, viewing the jointly developed power and BESS solution as a strategic entry point into that market." - PACEDIGITK concall Q2FY27 positive theme 'Large multi-year market opportunity in BESS and data centers' (processed summary, no page) | A DC order announcement or concall Q&A on DC orders |
+
+not_relevant: INFY, HCLTECH, COFORGE, FRACTAL, AMAGI, BSOFT, CAPILLARY, GRASIM, SYRMA, VTL, TIIL, KIRLPNU, BOSCH-HCIL  (excluded: none)

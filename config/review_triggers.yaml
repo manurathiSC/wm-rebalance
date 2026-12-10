@@ -1,0 +1,72 @@
+# Workbook columns whose failure triggers a DEDICATED REVIEW of the stock. CONFIRMED by the manager 2026-12-08:
+# all 7 hard checks + summary_data_check_pass + summary_data_check_fail_comment; failing ANY one is flagged.
+# Verified 2026-12-08: summary_data_check_fail_comment = the 5 individual fail comments combined (1,213/1,213 rows).
+# Source: summary_data_<ts>_mf_2_5_non_model.xlsx, sheet data_dump_model (same columns in model_values). 1 = pass, 0 = fail.
+# Verified on the Dec-26 file (1,213 stocks): summary_data_check_pass == AND of the 7 hard checks below, on 1,213/1,213 rows.
+# Dec-26 counts are for the 1,000 stocks with mcap_rank_trading_universe <= 1000 (659 pass all seven).
+
+# Candidate rule CONFIRMED by the manager 2026-12-08 (option a): a candidate failing ANY check below is BLOCKED (listed with
+# the check, value and cut-off; no full card) unless the manager overrides it by name. Holdings are never blocked: HOLD-REVIEW.
+# Where to review: G1 page (stage1/<p>/universe_changes.md, section "Blocked as candidates"), then the candidates page
+# (stage 8, "Blocked") where overrides are given.
+dedicated_review:            # any fail -> holding: HOLD-REVIEW with its own section; candidate: blocked unless the manager overrides
+  - column: trading_on_<date>
+    means: "traded on the workbook's price date"
+    comment_column: null
+    dec26_fails_rank_le_1000: 0
+  - column: ptt_fail
+    means: "not on the exchange's permitted-to-trade restriction list (1 = clear)"
+    comment_column: ptt_fail_comment            # e.g. "in_ptt"
+    dec26_fails_rank_le_1000: 16
+  - column: asm_flag
+    means: "not under exchange ASM surveillance (1 = clear)"
+    comment_column: asm_gsm_comment             # e.g. "in_asm"
+    dec26_fails_rank_le_1000: 13
+  - column: gsm_flag
+    means: "not under exchange GSM surveillance (1 = clear)"
+    comment_column: asm_gsm_comment
+    dec26_fails_rank_le_1000: 1
+  - column: liquidity_check_pass
+    means: "passes all three tests below; lookback turnover_liq_check_lookback_start/end_date (Dec-26: 31-Aug to 30-Nov 2026)"
+    comment_column: liquidity_fail_comment      # e.g. "liq_perc_days [cutoff: 90, got: 88.1356]"
+    tests:                                      # values are in percent; verified to reproduce the flag on 1,213/1,213 rows
+      liq_perc_days_rpt: ">= 90  (% of days on which Rs 10 lakh is less than 25% of that day's traded value)"
+      liq_one_mil_perc_rpt: "< 20  (Rs 10 lakh as % of average daily traded value)"
+      liq_max_rpt: "< 50  (Rs 10 lakh as % of traded value on the least-traded day)"
+    also_show: [avg_liq_in_cr, intraday_liquidity_min, intraday_liquidity_median]
+    dec26_fails_rank_le_1000: 80
+  - column: promoter_pledge_flag
+    means: "promoter pledge and total pledge below the cut-offs (cut-offs are percentiles recomputed each run)"
+    comment_column: promoter_pledge_fail_comment  # e.g. "promoter_pledged [cutoff: 39.4469, got: 46.9491]"
+    raw: [promoter_pledged_shareholding_pct_t, pledged_shareholding_pct_t]
+    dec26_fails_rank_le_1000: 46
+  - column: mf_sdp_check_all_cap
+    means: "MF holding at or above the cut-off (2.5% in the mf_2_5 run) and default-probability (SDP) below the cut-off"
+    comment_column: mf_sdp_all_cap_fail_comment  # e.g. "mf_shareholding_top100 [cutoff: 2.5, got: 0.3487]"
+    raw: [mf_shareholding_pct_t, raw_sdp]
+    dec26_fails_rank_le_1000: 265
+  - column: summary_data_check_pass
+    means: "all seven above pass (verified: AND of the seven on 1,213/1,213 rows)"
+    comment_column: summary_data_check_fail_comment   # every failing check with cut-off and value; shown verbatim on every card
+
+show_not_trigger:            # shown on every card; context, not a review trigger (manager may promote any of these)
+  - {column: not_in_psu, means: "PSU check (1 = not PSU); not part of summary_data_check_pass"}
+  - {column: mf_sdp_check_smallcap, means: "small-cap variant; blank for 250 stocks"}
+  - {column: count_of_all_checks_failing, means: "hard + soft checks failing (soft = bottom-10% quality / growth / value / price flags)"}
+  - {column: fail_comment_merged, means: "every failing check with cut-off and value"}
+  - {column: scores_bottom_comment, means: "quant scores in the bottom quintile"}
+
+dedicated_review_contents:   # what the review section on the card must show
+  - "which check failed, the value vs the cut-off, and how far from passing"
+  - "was it failing last cycle too (from the previous cycle's frozen extract)? new fail vs repeat fail"
+  - "cause: temporary (e.g. an ASM stage, one illiquid month) or structural (thin float, persistent pledge)"
+  - "cross-check with an independent source: NSE ASM/GSM lists, shareholding filing for pledge, DB liquidity_check (not finlens: same data)"
+  - "suggested call (holding: HOLD-REVIEW or EXIT; candidate: blocked) with one-line reason; the manager decides"
+  - "OVERRIDDEN candidate (status override in stage1/<p>/candidate_status.csv): print its `banner` verbatim at the top of
+     the card and next to the name on the candidates, decisions and scorecards pages: '⚠ OVERRIDE: fails <check> (<value>
+     vs cut-off <cut-off>); allowed as a candidate by the manager on <date>.' The fail is never hidden because of the override."
+
+# Added 2026-12-09 at the manager's request: overrides are highlighted wherever the stock appears in a final md report.
+# Source file for every later stage: cycles/<c>/stage1/<p>/candidate_status.csv
+#   columns: ticker, status (held / eligible / blocked / override), failed_checks, check_detail (value vs cut-off),
+#            override_by, override_date, banner (the exact line to print)

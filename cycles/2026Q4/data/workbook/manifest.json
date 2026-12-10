@@ -1,0 +1,41 @@
+{
+  "workbook": "G:\\.shortcut-targets-by-id\\0B7f_UMMZHM_JNXljMVVXY2VPcHM\\Investment Research_N\\Smallcases\\Rebalance support\\Dec 2026\\summary_data_2026-12-03_mf_2_5_non_model.xlsx",
+  "workbook_mtime": 1796396211.685,
+  "pulled_on": "2026-12-08",
+  "sheets": {
+    "data_dump_model": {
+      "header_row": 9,
+      "columns": 582,
+      "rows": 1213
+    },
+    "model_values": {
+      "header_row": 5,
+      "columns": 165,
+      "rows": 1213,
+      "blank_rows_skipped": 339
+    }
+  },
+  "stock_master": {
+    "columns": 245,
+    "contract_columns_missing": [
+      "ltg_bucket"
+    ],
+    "trading_column": "trading_on_2026-12-02",
+    "summary_pass_inconsistent_rows": 0,
+    "as_of": {
+      "date": "2026-11-20 00:00:00",
+      "price_close_date": "2026-12-02 00:00:00",
+      "date_t": "2026-11-20 00:00:00",
+      "date_t_minus_1": "2026-08-31",
+      "turnover_liq_check_lookback_start_date": "2026-08-31 00:00:00",
+      "turnover_liq_check_lookback_end_date": "2026-11-30 00:00:00"
+    },
+    "rebuilt_from_frozen_on": "2026-12-09"
+  },
+  "db_freeze": {
+    "file": "cycles\\2026Q4\\data\\db\\rebal_data_bank_valuation_2026-12-04.csv",
+    "rows": 3067,
+    "rebal_date": "2026-12-04",
+    "workbook_rows_without_db_row": 21
+  }
+}

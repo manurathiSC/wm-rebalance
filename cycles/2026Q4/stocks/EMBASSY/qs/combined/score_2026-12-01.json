@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "EMBASSY",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for EMBASSY"
+    ],
+    "rss": [
+      "no concall score found for EMBASSY"
+    ],
+    "bos": [
+      "no broker score for EMBASSY in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for EMBASSY in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Declared highest-ever quarterly distribution of Rs 7.07 per unit (+9% YoY) alongside revenue up 16% YoY to Rs 1,303 crore and NOI up 15% YoY to Rs 1,069 crore (10/28/2026)",
+      "Leased 1.5 msf in Q2 FY2027, including a 0.5 msf full-building pre-lease in Bengaluru at a 15% premium to market and new leases at an average +9% premium; portfolio occupancy improved to 93% by value (Mumbai 100%) (10/28/2026)",
+      "Delivered a 0.6 msf office block at Embassy Splendid TechZone, Chennai, fully committed to a leading US GCC; maintains a 5.6 msf development pipeline in Bengaluru and Chennai (10/28/2026)",
+      "Raised Rs 2,050 crore debt at 7.14%, including a pioneering Rs 1,000 crore first bank financing to an Indian REIT at the trust level under RBI’s new framework; inclusion in Nifty 500 and Nifty Midcap 150 (only REIT in latter) boosts visibility (10/28/2026)",
+      "Completed acquisition of 8,048 sq ft fully leased retail space at FIFC, BKC, Mumbai for Rs 482.88 million, strengthening a flagship asset (10/06/2026)"
+    ],
+    "nns": [
+      "No articles in the window have margin ≤ −0.2; coverage is overwhelmingly positive on distributions, leasing, occupancy, and financing",
+      "SEBI ‘fit and proper’ review concluded no disqualification; only advisory letters for a past disclosure lapse with no penalties or operational restrictions — not an enforcement action cap trigger (09/30/2026)",
+      "No reports of defaults, fraud, raids, or bankruptcy; multiple financings (Rs 10 billion FRNs at initial 6.97% coupon) received AAA ratings and were fully subscribed (09/24/2026, 09/30/2026)",
+      "Operating metrics improved (occupancy to 93% by value; strong GCC-led leasing), with no company-specific adverse incidents reported in the period (10/28/2026)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for EMBASSY"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for EMBASSY in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/EMBASSY/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

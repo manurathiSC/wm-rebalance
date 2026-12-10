@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "ADANIENT",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Diversified infrastructure / industrial conglomerate",
+  "mgs": 9,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 3,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 3
+  },
+  "qs": 5.9,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "NNS capped at 3: SEBI enforcement action reported in news — monetary settlements paid by Adani Enterprises and other Adani entities (Sep 22–28, 2026)",
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions",
+    "Composite ceiling: worst dimension NNS=3 capped QS at 5.9 (uncapped would be 6.8)"
+  ],
+  "rationales": {
+    "mgs": [
+      "CARE upgraded Adani Enterprises to AA/stable (highest in its history), alongside record H1 EBITDA of ₹11,958 crore — evidencing step-up in financial strength and delivery",
+      "AdaniConneX signed a new 240 MW hyperscale deal, taking cumulative contracted DC capacity above 1.2 GW; 94.6 MW already operational and 29.2 MW handed over in the quarter",
+      "Adani Solar completed expansion to 10 GW module capacity with order book fully booked; domestic module sales up 35% YoY and wind turbine sales up 25% YoY",
+      "Airports delivered record H1 EBITDA of ₹3,275 crore; Navi Mumbai International Airport commenced international operations and is expanding routes",
+      "Large-scale PVC project (1 MMTPA) ~60% complete on spend and construction, pointing to another imminent earnings platform"
+    ],
+    "rss": [
+      "Management flagged weak visibility in coal trading, calling it largely market-driven and difficult to forecast amid India’s coal shortage — a real, unmitigated uncertainty for that segment",
+      "Airport expansion will remain capital intensive through 2029–30 with multiple large projects underway, implying sustained capex and execution risk",
+      "Data center capex inflation acknowledged; mitigation relies on reflecting higher capex per MW in pricing to protect ROCE (response articulated but still being executed)",
+      "Toll project ramp-up was slightly behind plan due to rains/floods, with catch-up expected over the next two quarters — timing risk acknowledged",
+      "No legal/regulatory or governance issues acknowledged; credit rating upgrade to AA/stable supports overall credit profile despite investment intensity"
+    ],
+    "bos": [
+      "no broker score found for ADANIENT"
+    ],
+    "brs": [
+      "no broker score found for ADANIENT"
+    ],
+    "nps": [
+      "Adani Airport Holdings (AAHL) raised ~$1.03 billion in primary equity from Temasek, BlackRock-managed funds, Alpha Wave Global, and Premji Invest at a pre-money valuation of ~$18 billion; first external equity raise, creating a strong institutional benchmark (Sep 9–10, 2026).",
+      "Additional ~$300 million primary equity from 360 ONE at the same ~$18 billion valuation, taking total AAHL equity raised to about $1.35 billion; proceeds earmarked to modernize airports, develop ‘airport cities,’ and scale capacity from ~96m to 200m passengers annually (Nov 23–25, 2026).",
+      "Strategic raw-material security: Kutch Copper signed a 3-year ~$1 billion deal with Attero for 2,000 MT/month copper anode, complementing an MoU with Codelco, de-risking feedstock for the Mundra smelter and supporting expansion (Nov 24–25, 2026).",
+      "Strong AEL operating print and third-party validation: Q2 FY27 revenue +74% YoY to ₹38,023 crore and EBITDA +62% YoY to ₹6,316 crore; Data Centres tied-up capacity >1.2 GW; Jefferies maintained ‘Buy’ with higher FY27 EBITDA estimates (Oct 29, 2026)."
+    ],
+    "nns": [
+      "Operational disruptions at Navi Mumbai International Airport (NMIA): cargo clearance delays of several days, IT system mismatches, manpower/equipment shortages; exporters’ logistics costs up ~20%; some international cargo operators suspended services or diverted flights (Nov 30, 2026).",
+      "Escalating dispute over shifting international flights from Mumbai to NMIA: objections from Gulf carriers (threats of diplomatic escalation), IATA/airlines’ resistance, and intervention by Maharashtra leadership opposing a full shift; indicates material operational and stakeholder friction (Nov 11–13, 2026).",
+      "Regulatory/legal setback at airports retail: court rejected Adani’s plea that duty-free sales are exempt from domestic laws amid a nicotine-pouch crackdown, setting a precedent that could affect airport retail operations (Sep 23–25, 2026).",
+      "SEBI settlements: Adani Enterprises and other Adani entities paid monetary amounts to settle disclosure/governance proceedings (e.g., ~₹1.48 crore cumulative; ~₹1.51 crore across five entities) — formal regulatory action reported in news, which triggers the NNS enforcement cap (Sep 22–28, 2026)."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 28,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 28,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIENT/concall/Q2FY27/score_6aeaa91fbf0d3c9c42bc21d4.json",
+      "anchor_date": "2026-11-03T18:15:08.000Z",
+      "age_days": 28,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aeaa91fbf0d3c9c42bc21d4",
+        "run_name": "ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for ADANIENT"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/ADANIENT/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

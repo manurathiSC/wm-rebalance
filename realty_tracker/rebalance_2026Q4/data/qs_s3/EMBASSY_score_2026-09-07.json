@@ -1,0 +1,88 @@
+{
+  "part": "combined",
+  "ticker": "EMBASSY",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 8.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for EMBASSY"
+    ],
+    "rss": [
+      "no concall score found for EMBASSY"
+    ],
+    "bos": [
+      "no broker score for EMBASSY in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for EMBASSY in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Operational outperformance: Q1 FY2027 leasing of 1.3 msf across 17 deals, including 0.7 msf new leases at +11% re-leasing spread and 0.6 msf renewals at +9%; portfolio occupancy at 93% by value (Mumbai 100%, Bengaluru 95%, Noida 93%, Chennai 92%)",
+      "Financial delivery: Revenue from operations and NOI up 17% YoY to Rs 1,241 crore and Rs 1,020 crore; distributions of Rs 598 crore (Rs 6.31/unit), up 9% YoY; hotel NOI up 6% YoY with occupancy +100 bps to 61% and ADR +5%",
+      "Forward visibility: 6.2 msf development pipeline with Rs 3,500 crore outlay and ~60% of next two years’ deliveries pre-leased; hospitality expansion with 211-key Hilton Garden Inn launched and a 318-key 5-star Hilton + 37k sq ft convention center slated to open later this year",
+      "Balance-sheet strength: CRISIL reaffirmations at AAA/Stable (long-term, NCDs) and A1+ (CP), plus a new AAA/Stable assignment on a fresh NCD program, indicating strong creditworthiness",
+      "Capital access evidenced: Successful 3-year bond raise of Rs 700 crore at a 7.49% quarterly coupon (AAA-rated by Crisil and Care), with named anchor interest and a step-up protection clause in planned issuance coverage",
+      "ESG/recognition: Inclusion in the Dow Jones Sustainability Indices (first Indian REIT) and new domestic indices; solar plant generated 44 million units in Q1 contributing a stabilised quarterly NOI of Rs 23 crore"
+    ],
+    "nns": [
+      "Secondary selldown: Bain Capital’s affiliate (APAC Company XXIII) fully exited via a Rs 23 billion block at Rs 435 per unit, a 3.9% discount to the prior close (Rs 452.61); base 41.9m shares (4.42% of capital) plus 11.6m upsize (1.22%)",
+      "Market reaction: Units declined 2.9% on the day, closing at Rs 439.64, indicating a near-term technical overhang rather than an operational issue",
+      "Nature of event: One-off shareholder exit with no impact on assets, tenants, or operations — a minor, non-recurring negative typical for REITs",
+      "No enforcement/fraud/default: Across the window, there are no reports of CBI/IT/SEBI/ED action, fraud/accounting allegations, or credit defaults that would trigger auto-caps or indicate a severe company-specific issue"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for EMBASSY"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for EMBASSY in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/EMBASSY/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

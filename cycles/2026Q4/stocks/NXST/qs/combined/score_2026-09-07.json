@@ -1,0 +1,88 @@
+{
+  "part": "combined",
+  "ticker": "NXST",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for NXST in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for NXST in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for NXST in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NXST in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Strategic expansion: company plans to sign definitive agreements for two mall acquisitions in eastern India within 60–90 days, with a pipeline of eight assets and a target to double its 10.7 msf portfolio by 2030 (margin +0.9/+0.95 items).",
+      "Concrete deals underpinning growth: announced acquisition of Diamond Plaza, Kolkata for ₹347.5 crore (expected close H1 FY27) and first under-construction development via partnership with Runwal (700,000 sq ft Dombivli mall; >₹900 crore investment), indicating credible capacity expansion.",
+      "Financial outperformance and outlook: Q1 FY27 NOI up 11% YoY to ₹510 crore, consumption up 17% YoY to ₹3,850 crore; management expects NDCF per unit at the upper end of ₹9.8–10 while maintaining FY27 NOI growth guidance of 7–8%.",
+      "Balance sheet supports growth: low LTV around 18% and nearly $1 billion in available debt headroom to fund acquisitions, reducing execution risk for the expansion strategy.",
+      "Operational and cash flow strength: 12th consecutive quarter of 100% distribution payout (₹2.442 per unit in the June quarter), 96% occupancy, and continued double-digit consumption growth into July."
+    ],
+    "nns": [
+      "No articles in the window describe enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, defaults, or bankruptcies; auto-cap triggers not present.",
+      "Coverage is uniformly positive to neutral; there are no reports of customer disputes, missed guidance, market share loss, or executive departures.",
+      "Debt-related items (commercial paper issuance up to ₹1 billion; intent to use debt given ~18% LTV) read as routine financing with ample headroom rather than stress.",
+      "Operational and financial metrics (96% occupancy, NOI +11% YoY to ₹510 crore, consistent distributions) are inconsistent with any deteriorating or negative situation.",
+      "The NNS margin filter yielded no items with margin ≤ −0.2; the negative candidate pool is effectively empty in this period."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for NXST in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NXST in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NXST/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

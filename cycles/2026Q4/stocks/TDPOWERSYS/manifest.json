@@ -1,0 +1,96 @@
+{
+ "ticker": "TDPOWERSYS",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-17",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 2,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "db_broker_docs": 0,
+  "news": 10,
+  "comments": 0
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/TDPOWERSYS/Q2FY27/ empty",
+  "broker: S3 folder aiBrokerReport_output/TDPOWERSYS/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/TDPOWERSYS/Q2FY27/ empty",
+  "concall: DB fallback rows 0",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/TDPOWERSYS/combined/score_2026-09-07.json",
+   "bytes": 7360,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/TDPOWERSYS/combined/score_2026-12-01.json",
+   "bytes": 3847,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/Clusters_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 5436,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/Exec_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 2846,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/Main_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 403104,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/Neg_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 2372,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/OverallSummary_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.txt",
+   "bytes": 1203,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/Plan_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 4931,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/Pos_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 5216,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/TDPOWERSYS/Q1FY27/TTMetaData_TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e.json",
+   "bytes": 297,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/TDPOWERSYS/Q1FY27/Main_TDPOWERSYS_Q1FY27_9144bf87014bb0e73cc9e72a.json",
+   "bytes": 46022,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/TDPOWERSYS/Q1FY27/Metadata_TDPOWERSYS_Q1FY27_9144bf87014bb0e73cc9e72a.json",
+   "bytes": 363,
+   "status": "kept"
+  }
+ ]
+}

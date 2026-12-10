@@ -1,0 +1,452 @@
+{
+  "theme_id": "systematic_long_short_equity",
+  "name": "Long–Short & Market-Neutral Equity",
+  "source_portfolios": [
+    "systematic-long-short-equity"
+  ],
+  "order": 4,
+  "group": "Alternative Premia",
+  "role": "Equity-alpha diversifier",
+  "screen_note": "Every ETF the engine files as Long-Short Equity, Equity Market Neutral, Equity Hedged, Multistrategy, Multialternative or Event Driven (98), plus names and objectives across all 5,210 that mention long/short, market neutral, 130/30, dollar- or beta-neutral, anti-beta, absolute return, style or risk premia, hedge-fund strategies, short positions or short selling, net or gross exposure, and fund names with hedged, neutral, alternative, quant, systematic or alpha.",
+  "hypothesis": "Every fund here owns stocks it expects to beat the market and sells short stocks it expects to lag, so part of its return comes from the gap between the two books rather than from the market itself. The original page kept these apart from active core equity because gross exposure, net exposure, how the shorts are made and whether the book is neutral decide the outcome, and asked for representatives to be chosen on exposure, factor tilts and measured correlation. The funds split by net exposure. The net-long half stays roughly 40% to 110% net long: model rankings (CLSE on value, growth, momentum and quality; FTLS on earnings quality; EHLS on price momentum; LSEQ with a macro regime model), a 130/30 index (CSM) and manager-picked books (ORR, CBLS, FFLS, LBAY). Over the three-year window they correlate from 0.24 (LSEQ) to 0.93 (CSM) with QUS, State Street's long-only factor fund, which serves here as the stock-market yardstick, so most of them carry a good deal of market risk. The market-neutral half aims at little or no net stock exposure: MKTN (a sector-balanced quantitative stock book), FLSP (value, momentum and carry across stocks, bonds, commodities and currencies) and BTAL (long low-beta, short high-beta stocks). They correlate 0.04 (FLSP), 0.08 (MKTN) and -0.45 (BTAL) with QUS and at most 0.15 with one another (MKTN/BTAL). Short positions are expensive to carry: total expenses, including dividends and borrowing on the shorts, run from 0.45% (CSM) to 3.35% (EHLS), and 10.91% for ORR. Construction rule: zero or one ETF in each subsection; a fund that tracks the market is not held as a diversifier. Research moved LBAY to the manager-picked funds (an income-oriented book with covered calls, 75-110% net long) and gave FLSP its own subsection, since much of its risk sits outside stocks. QUS is here only for comparison: no State Street fund sells stocks short. Five members have short records: ORR (January 2025) and MKTN (September 2025) have figures since launch (422 and 248 shared trading days behind their correlations), EHLS and LSEQ 2Y figures, CLSE figures since February 2022.",
+  "halves": {
+    "Net-long long/short": [
+      "Systematic Long–Short Equity",
+      "130/30 Active Extension",
+      "Discretionary Long/Short Equity"
+    ],
+    "Market-neutral": [
+      "Equity Market Neutral",
+      "Multi-Asset Style Premia",
+      "Anti-Beta Factor Spread"
+    ],
+    "Comparison only": [
+      "Multi-Factor Stock Selection (State Street comparison)"
+    ]
+  },
+  "confidence": {
+    "CSM": "MEDIUM",
+    "ORR": "MEDIUM",
+    "CBLS": "MEDIUM",
+    "FFLS": "MEDIUM",
+    "MKTN": "MEDIUM",
+    "BTAL": "MEDIUM",
+    "QUS": "LOW"
+  },
+  "members": [
+    {
+      "ticker": "CLSE",
+      "subsection": "Systematic Long–Short Equity",
+      "status": "EXISTING"
+    },
+    {
+      "ticker": "FTLS",
+      "subsection": "Systematic Long–Short Equity",
+      "status": "EXISTING"
+    },
+    {
+      "ticker": "EHLS",
+      "subsection": "Systematic Long–Short Equity",
+      "status": "EXISTING"
+    },
+    {
+      "ticker": "LSEQ",
+      "subsection": "Systematic Long–Short Equity",
+      "status": "EXISTING"
+    },
+    {
+      "ticker": "CSM",
+      "subsection": "130/30 Active Extension",
+      "status": "PROPOSED_ADDITION"
+    },
+    {
+      "ticker": "ORR",
+      "subsection": "Discretionary Long/Short Equity",
+      "status": "PROPOSED_ADDITION"
+    },
+    {
+      "ticker": "CBLS",
+      "subsection": "Discretionary Long/Short Equity",
+      "status": "PROPOSED_ADDITION"
+    },
+    {
+      "ticker": "FFLS",
+      "subsection": "Discretionary Long/Short Equity",
+      "status": "PROPOSED_ADDITION"
+    },
+    {
+      "ticker": "LBAY",
+      "subsection": "Discretionary Long/Short Equity",
+      "status": "EXISTING"
+    },
+    {
+      "ticker": "MKTN",
+      "subsection": "Equity Market Neutral",
+      "status": "PROPOSED_ADDITION"
+    },
+    {
+      "ticker": "FLSP",
+      "subsection": "Multi-Asset Style Premia",
+      "status": "EXISTING"
+    },
+    {
+      "ticker": "BTAL",
+      "subsection": "Anti-Beta Factor Spread",
+      "status": "PROPOSED_ADDITION"
+    },
+    {
+      "ticker": "QUS",
+      "subsection": "Multi-Factor Stock Selection (State Street comparison)",
+      "status": "PROPOSED_ADDITION"
+    }
+  ],
+  "screened": [
+    {
+      "ticker": "HEFT",
+      "reason": "Hedgeye's macro-thematic fund: about 40% in commodity, managed-futures and Treasury ETFs beside a small long/short stock book, so it is a multi-asset macro fund rather than equity long/short ($103m). Belongs with multi-asset."
+    },
+    {
+      "ticker": "HELS",
+      "reason": "Hedgeye's 130/30 fund, the same structure as CSM; small ($24m)."
+    },
+    {
+      "ticker": "WTLS",
+      "reason": "WisdomTree long-only US equity core plus a long/short sleeve; very small ($12m), about $10k traded a day."
+    },
+    {
+      "ticker": "BFLX",
+      "reason": "BlackRock flexible equity fund that can use shorts and derivatives; very small ($11m)."
+    },
+    {
+      "ticker": "ZIG",
+      "reason": "Long-only since it became actively managed in December 2021: about 30 deep-value US stocks with no short book (its stored objective still names one); very small ($32m), about $10k traded a day."
+    },
+    {
+      "ticker": "AINT",
+      "reason": "FINQ's dollar-neutral AI stock-ranking model; very small ($7m)."
+    },
+    {
+      "ticker": "MEMA",
+      "reason": "Man's quantitative emerging-market stock fund that can go long and short; very small ($13m)."
+    },
+    {
+      "ticker": "HFEQ",
+      "reason": "Replicates the equity long/short hedge-fund sector with ETFs and index futures rather than single-stock shorts; very small ($16m)."
+    },
+    {
+      "ticker": "NLSI",
+      "reason": "Long/short US stocks with an options-income overlay; very small ($2m)."
+    },
+    {
+      "ticker": "CLIX",
+      "reason": "A one-sector pair trade (long online retailers, short store retailers); very small ($7m), drawdown -73.2% full history."
+    },
+    {
+      "ticker": "SHRT",
+      "reason": "Gotham stock picking held about 50% net short: a bear-market hedge rather than market-light stock selection; very small ($15m)."
+    },
+    {
+      "ticker": "HDGE",
+      "reason": "Short-only stock selection (Ranger): a hedge that loses when stocks rise; CAGR -13.8% full history, drawdown -57.6%."
+    },
+    {
+      "ticker": "DWSH",
+      "reason": "Short-only: shorts the weakest US large caps on relative strength; very small ($9m), CAGR -13.4% full history."
+    },
+    {
+      "ticker": "EMPB",
+      "reason": "Algorithmic bets on sectors and asset classes expected to beat US stocks, not single-stock long/short; very small ($21m)."
+    },
+    {
+      "ticker": "HFSP",
+      "reason": "S&P 500 exposure or cash on a trading model; very small ($1m)."
+    },
+    {
+      "ticker": "TDAQ",
+      "reason": "Nasdaq-100 exposure with daily options income (filed as long-short); no short stock book. Belongs with derivative income."
+    },
+    {
+      "ticker": "ATTR",
+      "reason": "US large caps with options that hedge tail risk (filed as long-short); no short stock book; small ($94m). Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "MARB",
+      "reason": "Was a merger-arbitrage fund until 24 June 2026, when it became First Trust Equity Market Neutral (ticker now NTRL), so its sheet record (CAGR 1.5% full history) is merger arbitrage; very small ($20m) and not in the broker file."
+    },
+    {
+      "ticker": "QAI",
+      "reason": "Hedge-fund multi-strategy replication ($995m); equity long/short is one style among many. Belongs with other alternative premia."
+    },
+    {
+      "ticker": "IALT",
+      "reason": "iShares multi-strategy alternatives ($583m) across asset classes; equity long/short is one sleeve among several. Belongs with other alternative premia."
+    },
+    {
+      "ticker": "QALT",
+      "reason": "DBi multi-strategy hedge-fund replication through futures ($192m); equity long/short is one style among several. Belongs with other alternative premia."
+    },
+    {
+      "ticker": "HFND",
+      "reason": "Multi-strategy hedge-fund replication; small ($33m). Belongs with other alternative premia."
+    },
+    {
+      "ticker": "HDG",
+      "reason": "Hedge-fund factor replication that is mostly long equity exposure; very small ($22m)."
+    },
+    {
+      "ticker": "QIS",
+      "reason": "Third-party quantitative strategies through swaps; very weak sheet record (CAGR -23.7% full history, drawdown -65.5%)."
+    },
+    {
+      "ticker": "MSTB",
+      "reason": "Goes long or short the S&P 500 itself on market-state models: market timing, not stock selection; drawdown -26.3% (theme 02 screened it next to HTUS)."
+    },
+    {
+      "ticker": "MSTQ",
+      "reason": "MSTB's timing model applied to growth stocks; small ($39m)."
+    },
+    {
+      "ticker": "HTUS",
+      "reason": "Already in theme 02 ('Tactical Equity Switching'): long or short S&P 500 ETFs on a timing model, not stock selection; left there."
+    },
+    {
+      "ticker": "PHDG",
+      "reason": "S&P 500 stocks hedged with VIX futures by a rules-based index: no stock selection; CAGR 4.4% full history."
+    },
+    {
+      "ticker": "CAOS",
+      "reason": "Options-based tail hedge; already assigned on the blueprint page to 'Continuous Risk-Managed Equity'; left there."
+    },
+    {
+      "ticker": "SIXH",
+      "reason": "Equities with index call writing to cut market exposure; already assigned on the blueprint page to 'Continuous Risk-Managed Equity'; left there."
+    },
+    {
+      "ticker": "QFLR",
+      "reason": "Nasdaq-100 with a managed options floor; already assigned on the blueprint page to 'Continuous Risk-Managed Equity'; left there."
+    },
+    {
+      "ticker": "HELO",
+      "reason": "S&P 500 stocks with a laddered put-spread collar ($4.1bn): options lower market exposure; no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "ACIO",
+      "reason": "Large-cap stocks with an options collar ($2.4bn); no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "SFLR",
+      "reason": "Large caps with an options floor that limits losses ($2.0bn); no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "FHEQ",
+      "reason": "Large caps with an options hedge ($884m); no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "HEGD",
+      "reason": "Large-cap equity with Swan's put-option hedge ($692m); no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "HEDG",
+      "reason": "S&P 500 with call writing as the hedge ($401m); no short stock book. Belongs with derivative income or risk-shaped equity."
+    },
+    {
+      "ticker": "HEQT",
+      "reason": "S&P 500 ETFs with a put-spread collar ($323m); no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "HOLA",
+      "reason": "International stocks with a laddered options hedge ($288m); no short stock book. Belongs with risk-shaped equity."
+    },
+    {
+      "ticker": "XBOX",
+      "reason": "Box spreads, a T-bill substitute (filed as equity market neutral); no stock exposure."
+    },
+    {
+      "ticker": "GVIP",
+      "reason": "Already in theme 01 ('Hedge-Fund 13F Disclosures'): the stocks hedge funds own most, long-only; left there."
+    },
+    {
+      "ticker": "GURU",
+      "reason": "Already in theme 01 ('Hedge-Fund 13F Disclosures'): long-only 13F guru holdings; left there."
+    },
+    {
+      "ticker": "EVNT",
+      "reason": "Already in theme 01 ('Merger Arbitrage & Event-Driven'): long/short positions around corporate events, mostly merger arbitrage; left there."
+    },
+    {
+      "ticker": "ABEQ",
+      "reason": "Long-only value stocks with an aim of positive absolute returns; no short positions."
+    },
+    {
+      "ticker": "VAMO",
+      "reason": "Cheap, trending US stocks hedged at the market level with S&P 500 futures when its signals turn negative, not a short stock book; small ($48m)."
+    },
+    {
+      "ticker": "AAVM",
+      "reason": "Fund of Alpha Architect's value and momentum stock ETFs; small ($26m)."
+    },
+    {
+      "ticker": "CCOR",
+      "reason": "Dividend stocks with index options hedges, no short stock book; CAGR -1.2% full history."
+    },
+    {
+      "ticker": "DIVY",
+      "reason": "Dividend-paying US stocks (filed as multialternative), no short stock book; very small ($28m)."
+    },
+    {
+      "ticker": "CEFS",
+      "reason": "Buys closed-end funds trading below their asset value (Saba's activist approach): discount capture, not long/short stock selection."
+    },
+    {
+      "ticker": "KAMO",
+      "reason": "Long/short credit, not stocks. Belongs with fixed income."
+    },
+    {
+      "ticker": "HF",
+      "reason": "Multi-asset ETF allocation with equity exposure from 20% net short to 100% long; very small ($20m). Belongs with multi-asset (theme 02 screened it)."
+    }
+  ],
+  "selection": {
+    "summary": "Four ETFs in four of the seven subthemes. CLSE is the systematic net-long fund, ORR the manager-picked one, MKTN the market-neutral stock book and FLSP the multi-asset style premia. The highest correlation inside the selection is 0.41 (CLSE/ORR) and the most shared holdings 1% (ORR/MKTN), and MKTN and FLSP correlate under 0.10 with every other pick, so the two market-neutral picks are the real diversifiers while CLSE and ORR keep part of their return tied to stocks (0.61 and 0.54 with QUS). Three subthemes are left empty: the 130/30 slot (CSM is 0.93 with QUS, market exposure with a tilt), anti-beta (BTAL lost money since December 2020: CAGR -8.1%, Sharpe -0.35) and the State Street comparison. Two picks have short records (ORR since January 2025, MKTN since September 2025), and ORR's total expenses are 10.91% because of its short-sale costs; both caveats are stated in their reasons. Alternates: FTLS for CLSE; FFLS for ORR. All figures are from the selection-engine sheets; correlations and shared holdings are from the price and holdings database.",
+    "selected": {
+      "CLSE": "The systematic pick. Convergence's model ranks US mid and large caps on value, growth, momentum and quality, buys the best and shorts the worst in single stocks, and stays 50-100% net long. It is less tied to the market than FTLS (0.61 with QUS against 0.79) and correlates 0.41 with ORR, 0.07 with MKTN and 0.09 with FLSP. CAGR 19.1% since February 2022 (20.1% with distributions, per the audit), Sharpe 1.33, drawdown -16.5%. $614m, $0.54m a day, 1.52% total expenses (0.57% of them short-sale costs), and the only long/short member with fractional orders. EHLS repeats it (0.79 with CLSE); FTLS (0.70) is the alternate.",
+      "ORR": "The manager-picked pick. David Orr's team buys companies it judges cheap on their cash flows, about 46% in Japan and 22% in Mexico, and shorts US stocks, index ETFs and yield vehicles; at 30 June 2026 it was about 78% net long and 198% gross. Its non-US long book makes it the most distinct net-long fund beside CLSE (0.41 with CLSE, 0.54 with QUS), and it is the largest and most traded manager-picked fund ($367m, $1.59m a day). Its figures cover about 19 months, since January 2025 (CAGR 27.3% since launch, Sharpe 1.66, drawdown -9.9%; 422 shared trading days behind its correlations), so they cannot be ranked against the full-history records. The catch is cost: total expenses of 10.91%, of which 9.61% is dividends, borrowing and brokerage on its short positions; the sheet figures are after those costs. About half its hedge is index-ETF shorts rather than matched single-stock shorts. FFLS (0.40 with ORR) is the alternate.",
+      "MKTN": "The market-neutral stock pick. Federated Hermes' quantitative model buys stocks it expects to beat the market and shorts those it expects to lag, roughly balanced by sector and aiming for zero beta (about 95% long and 74% short at 30 June 2026). Over its 248 shared trading days it is almost unrelated to stocks and to the other picks: 0.08 with QUS, 0.07 with CLSE, -0.01 with ORR, 0.06 with FLSP. Its figures cover about 11 months, since September 2025 (CAGR 13.0% since launch, Sharpe 1.84, drawdown -4.1%), too short to judge the model on. $94m, about $80k traded a day, 1.94% net expenses (2.27% gross; waiver to March 2027), including 0.96% of short-sale dividends.",
+      "FLSP": "The style-premia pick. Franklin's model trades value, momentum and carry across stock indices, bonds, commodities and currencies, plus a quality, value and momentum long/short stock book, mostly through futures and swaps. It is the pick least tied to stocks: 0.04 with QUS, 0.09 with CLSE, -0.10 with ORR, 0.06 with MKTN. CAGR 5.0% since December 2020 (8.1% with distributions, per the audit), Sharpe 0.42, drawdown -14.1%: a modest record, but positive, where BTAL lost money over the same period (CAGR -8.1%, Sharpe -0.35). $908m, $0.13m a day, 0.65% fee (the blueprint's 0.46% is out of date). It is only partly an equity fund: much of its risk sits in bond, commodity and currency trades."
+    },
+    "not_selected": {
+      "FTLS": "The largest fund in the theme ($2.3bn), with a record since December 2020 of CAGR 10.5% (11.6% with distributions, per the audit), Sharpe 1.00 and drawdown -11.9%, the shallowest of the net-long funds over that period. But it is more tied to the market than CLSE (0.79 with QUS against 0.61), correlates 0.81 with CSM and 0.70 with CLSE, and its earnings-quality model passes through First Trust's own research and an optimiser. About 61% net long in October 2026; 1.38% total expenses; $0.45m a day. The alternate to CLSE for an investor who prefers size.",
+      "EHLS": "A pure price-momentum model doing the same job as CLSE: 0.79 with CLSE. Total expenses 3.35% (mostly short-sale costs), $63m and about $20k traded a day. 2Y CAGR 14.4% (15.0% with distributions), Sharpe 0.80, drawdown -19.4%, a different window from CLSE's.",
+      "LSEQ": "A macro regime model sets its net exposure (typically 40-60% net long) and factor tilts, with quantitative stock picks. It is the net-long fund least tied to the market (0.24 with QUS) and correlates 0.50 with CLSE, but it is very small ($15m, about $40k a day) and costs 2.28% in total. 2Y CAGR 13.3% (14.6% with distributions), Sharpe 0.87, drawdown -10.9%. Shares 28% of its holdings with FFLS, almost all of it the cash both hold against their shorts.",
+      "CSM": "A 130/30 index fund whose beta is held within 0.05 of the market's: 0.93 with QUS and 0.81 with FTLS, so it is stock-market exposure with a factor tilt, not a diversifier. Over the same period since December 2020 it moved like QUS (CAGR 14.5% against 11.9%, drawdown -24.5% against -22.8%, Sharpe 0.89 against 0.87; CSM not in audit). Cheapest long/short member (0.45%), $524m, but about $70k traded a day.",
+      "CBLS": "Clough's theme-driven research book with a stated 30-70% net band and single-stock shorts, the closest to a classic hedge-fund long/short. But it correlates 0.73 with EHLS and 0.64 with CLSE, and over the same period since December 2020 its record trails FTLS's (CAGR 7.1% against 10.5%, drawdown -31.6% against -11.9%, Sharpe 0.50 against 1.00). Very small ($55m), about $10k a day, 1.89% total expenses; the adviser changed from Changebridge to Clough in August 2023 (same portfolio manager).",
+      "FFLS": "Gary Black's growth-theme book with single-stock shorts, about 46% net long in October 2026 and no stated range. It would also diversify CLSE (0.45 with CLSE, 0.40 with ORR), but it is very small ($43m), trades about $10k a day, and its record since June 2023 is CAGR 6.0%, Sharpe 0.54, drawdown -16.6%. 1.24% net fee under a cap that excludes short-sale costs. The alternate to ORR for an investor who wants a US book hedged with single-stock shorts.",
+      "LBAY": "An income-oriented book: shareholder-yield stocks long, overvalued stocks and ETFs short, covered calls, 75-110% net long, so research moved it to the manager-picked funds. Over the same period since December 2020 it trails FTLS (CAGR 5.7% against 10.5%, 9.2% with distributions; Sharpe 0.46 against 1.00; drawdown -22.0% against -11.9%). Very small ($18m), about $10k traded a day, and it correlates at most 0.38 with any member (QUS).",
+      "BTAL": "Long the lowest-beta and short the highest-beta stocks in each sector, dollar-neutral: built to rise when the market falls. It does diversify (-0.45 with QUS, -0.52 with CLSE), but it has cost money: CAGR -8.1% since December 2020, Sharpe -0.35, drawdown -49.9%. It is a hedge that pays in sell-offs, not a return source; MKTN and FLSP give low correlation without that drag. $276m, $1.19m a day, 1.40% net expenses.",
+      "QUS": "Comparison only: long-only US stocks split between value, quality and minimum-volatility indices, with no short book. CAGR 11.9% since December 2020, Sharpe 0.87, drawdown -22.8%: stock-market exposure, 0.93 with CSM and 0.79 with FTLS. 0.15% fee."
+    },
+    "groups": [
+      {
+        "name": "Model-ranked net-long stock books",
+        "tickers": [
+          "CLSE",
+          "FTLS",
+          "EHLS",
+          "LSEQ"
+        ],
+        "basis": "Same thesis",
+        "why_same": "All four rank US stocks with a model, buy the top, short the bottom with single-stock shorts and stay net long. CLSE correlates 0.70 with FTLS, 0.79 with EHLS and 0.50 with LSEQ.",
+        "chosen": [
+          "CLSE"
+        ]
+      },
+      {
+        "name": "Market exposure with a factor tilt",
+        "tickers": [
+          "CSM",
+          "QUS"
+        ],
+        "basis": "Price",
+        "why_same": "CSM is 100% net long with its beta pinned to the market's, and QUS is long-only; they correlate 0.93.",
+        "chosen": []
+      },
+      {
+        "name": "Manager-picked net-long books",
+        "tickers": [
+          "ORR",
+          "CBLS",
+          "FFLS",
+          "LBAY"
+        ],
+        "basis": "Same thesis",
+        "why_same": "All four are run on manager judgment and stay net long (about 46% to 110%). They correlate only -0.05 to 0.51 with one another (CBLS/LBAY -0.05, CBLS/FFLS 0.51), so they are one job done in different ways.",
+        "chosen": [
+          "ORR"
+        ]
+      }
+    ],
+    "empty_subsections": {
+      "130/30 Active Extension": "CSM is the only 130/30 member, and with its beta pinned to the market's it moves like QUS (0.93): market exposure with a tilt, not a diversifier.",
+      "Anti-Beta Factor Spread": "BTAL is a hedge that lost money over the period since December 2020 (CAGR -8.1%, Sharpe -0.35, drawdown -49.9%); MKTN and FLSP give low correlation without that drag.",
+      "Multi-Factor Stock Selection (State Street comparison)": "Comparison only. QUS is long-only US stocks (0.93 with CSM), not a long/short fund."
+    },
+    "allow_pairs": [],
+    "allow_multiple_in_subsection": []
+  },
+  "fractional_basket": {
+    "summary": "Two of the theme's 13 ETFs allow fractional orders: CLSE and QUS. The fractional recommendation is CLSE alone, the same systematic net-long fund as in Recommendation 1. It loses ORR, MKTN and FLSP, so it has no market-neutral fund, no manager-picked book and no style premia: what is left still carries a good part of the stock market's risk (CLSE 0.61 with QUS). QUS is fractional but is the long-only comparison. QFLR is fractional but was screened out (options-hedged Nasdaq-100).",
+    "selected": {
+      "CLSE": "Same role as in Recommendation 1: model-ranked US stocks long and short, 50-100% net long, $614m and $0.54m traded a day. MKTN (0.07 with CLSE) or FLSP (0.09) would be the first additions if they allowed fractional orders."
+    },
+    "not_selected": {
+      "QUS": "Fractional, but the long-only State Street comparison: 0.61 with CLSE and 0.93 with CSM, stock-market exposure rather than a long/short fund.",
+      "QFLR": "Fractional, but an options-floored Nasdaq-100 fund, screened out of this theme (blueprint 'Continuous Risk-Managed Equity')."
+    },
+    "empty_subsections": {
+      "130/30 Active Extension": "CSM does not allow fractional orders.",
+      "Discretionary Long/Short Equity": "No fractional option: ORR, CBLS, FFLS and LBAY do not allow fractional orders.",
+      "Equity Market Neutral": "MKTN does not allow fractional orders.",
+      "Multi-Asset Style Premia": "FLSP does not allow fractional orders.",
+      "Anti-Beta Factor Spread": "BTAL does not allow fractional orders.",
+      "Multi-Factor Stock Selection (State Street comparison)": "QUS allows fractional orders but is comparison only (long-only stocks)."
+    }
+  },
+  "state_street": {
+    "searched": "All 178 ETFs in the universe whose names carry State Street, SPDR or SSGA, checked against this theme's keywords (long/short, market neutral, hedged, factor, low volatility, beta), categories and objectives.",
+    "summary": "No State Street fund sells stocks short. The closest is QUS (MSCI USA StrategicFactors), which picks and weights stocks on value, quality and low volatility as the long books here do, but never shorts. It is included as a LOW-confidence comparison member and not picked: 0.93 with CSM, 0.79 with FTLS and -0.45 with BTAL. Thirteen more State Street funds touch the theme and are set aside.",
+    "considered": [
+      {
+        "ticker": "LGLV",
+        "reason": "US large caps with the lowest volatility, long-only: it lowers market sensitivity without a short book (BTAL's long side without the short side)."
+      },
+      {
+        "ticker": "SMLV",
+        "reason": "Small-cap low-volatility stocks, long-only; no short book."
+      },
+      {
+        "ticker": "ONEV",
+        "reason": "Russell 1000 low-volatility focus, long-only; no short book."
+      },
+      {
+        "ticker": "ONEO",
+        "reason": "Russell 1000 multi-factor fund led by momentum, long-only; very small ($28m)."
+      },
+      {
+        "ticker": "ONEY",
+        "reason": "Russell 1000 yield focus, long-only; no short book."
+      },
+      {
+        "ticker": "QEFA",
+        "reason": "The StrategicFactors mix in developed markets outside the US, long-only; QUS represents the family here."
+      },
+      {
+        "ticker": "QWLD",
+        "reason": "The StrategicFactors mix on world stocks, long-only; QUS represents the family here."
+      },
+      {
+        "ticker": "QEMM",
+        "reason": "The StrategicFactors mix in emerging markets, long-only; very small ($53m)."
+      },
+      {
+        "ticker": "VLU",
+        "reason": "S&P 1500 value tilt, long-only; no short book."
+      },
+      {
+        "ticker": "SPDG",
+        "reason": "Sector-neutral weighting of a long-only dividend index; no short positions and very small ($13m)."
+      },
+      {
+        "ticker": "XLSR",
+        "reason": "Rotates among S&P 500 sector funds: long-only."
+      },
+      {
+        "ticker": "MMTM",
+        "reason": "S&P 1500 momentum tilt, long-only; already in theme 03 as its comparison member."
+      },
+      {
+        "ticker": "HECO",
+        "reason": "Digital-asset stocks with an options hedge, not a short stock book; not tradable on the broker file."
+      }
+    ]
+  }
+}

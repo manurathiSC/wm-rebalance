@@ -1,0 +1,37 @@
+# Mechanical action rules: applied FIRST by the stock-card agent, then sense-checked. A call that differs from the rule
+# must say why in one line. Never a weight. Marks: G / A / R (config/sectors/<p>.yaml mark_rule_default + KPI defs).
+#
+# Status: realty CONFIRMED (realty_tracker/CLAUDE.md, 2026-12-01..04); metal DRAFT (metal_tracker/CLAUDE.md, M1-M7 open);
+# infra and ai_dc DRAFT 2026-12-09, written by Claude from the Metal/Realty rules: MANAGER TO CONFIRM before the trial.
+
+portfolios:
+  realty:
+    status: CONFIRMED
+    source: realty_tracker/CLAUDE.md ("Developer mark rules", "REIT mark rules", "Action rule")
+  metal:
+    status: DRAFT
+    source: metal_tracker/CLAUDE.md ("Mark rules", "Draft action rule")
+  infra: &generic
+    status: DRAFT (2026-12-09, manager to confirm)
+    core_kpis: "the KPIs listed for the stock's sub-sector in config/sectors/<p>.yaml; 'Profit' is low weight and never core"
+    holdings:
+      EXIT:
+        - "two or more core KPIs R"
+        - "a core KPI R for the second quarter running AND the related guidance cut or withdrawn"
+        - "theme fit broken: the business no longer passes its sub-sector's inclusion test (Infra), or AI & DC tier below medium with no dated DC order in the last 2 quarters"
+        - "governance event: auditor resignation, regulator order on accounts, promoter fraud, pledge invoked"
+      HOLD-REVIEW:
+        - "one core KPI R"
+        - "any hard check fails (model workbook; D9, 2026-12-08); show value vs cut-off"
+        - "a last-quarter watch item missed (first cycle: none exist)"
+        - "AI & DC: theme tier fell two tiers, or the tier rests on grade C/D evidence only"
+        - "ASM Stage I: flag (HOLD-REVIEW); Stage II or higher, or any GSM: EXIT (Metal proposal D2, pending)"
+      HOLD: "none of the above"
+      context_only: "price vs benchmark, valuation, QS, broker ratings, liquidity above the model cut-off: they name the weakest holding but never move a call on their own"
+    candidates:
+      not_carded: "status blocked in stage1/<p>/candidate_status.csv (listed with the failed check on the candidates page)"
+      ADD: "status eligible or override (override banner printed); no core KPI R; AI & DC tier medium or better with A/B evidence; and CLEARLY better than the weakest holding in the same sub-sector on marks (not on price alone)"
+      WATCH: "good marks but not clearly better than the weakest holding, or a data gap blocks a mark"
+      REJECT: "a core KPI R, theme fit not shown, or worse than the weakest holding"
+    churn_rule: "a candidate replaces a holding only if it clearly beats the weakest holding (Realty lesson); max 15 stocks (D7)"
+  ai_dc: *generic

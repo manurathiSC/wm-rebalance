@@ -1,0 +1,107 @@
+{
+  "part": "combined",
+  "ticker": "JSWSTEEL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 8,
+  "nps": 9,
+  "nns": 6,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for JSWSTEEL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for JSWSTEEL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Specific, named capacity catalysts with timelines: BF-3 ramp at Vijayanagar (near-term), Dolvi commissioning by Sep-27, CRNO line by Mar-28, CGL by Q2FY29, and a roadmap to 79.5mt by FY32e",
+      "Cross-broker corroboration on volume-led thesis and guidance: both cite FY27 production/sales guidance of 29.75mt/28.6mt and BF-3 ramp as key near-term driver",
+      "Balance-sheet catalyst: Rs78.75bn JFE infusion (Jun-26) aiding deleveraging and finance-cost reduction; net debt down to ~Rs461.6bn/Q1FY27 (AR) corroborated by PL net-debt progression",
+      "Product-mix/realization upside evidenced by Q1FY27 ASP ~Rs75,782/t and EBITDA/t >Rs15k, with stronger VAP/VASP and auto OEM mix (both brokers)",
+      "Raw-material/logistics self-help catalysts: operationalisation of captive coal/iron ore, Dugda washery takeover (Jun'26), Mozambique coking coal project, and Odisha slurry pipeline savings",
+      "Valuation re-rating on execution: AR uses 9.5x FY28e EV/EBITDA for TP Rs1,480 (Buy); PL uses 8.5x for TP Rs1,351 (Accumulate), both implying upside from CMP Rs1,237"
+    ],
+    "brs": [
+      "Input-cost headwinds quantified: coking coal +US$17/t QoQ in Q1 and expected +US$12–15/t in Q2; iron ore +INR200–230/t; freight/shipping/gas impact ~US$20/t from West Asia conflict (PL)",
+      "Execution/slippage risk on large capex: FY27 capex Rs220–240bn with multiple project milestones; delays or cost overruns (PL flags Dolvi Phase-III cost increases) would impair leverage/margins (both brokers)",
+      "RM integration and inventory-lag risks: margin benefits from RM easing flow through with a timing lag; reversal of inventory drawdown could weaken near-term EBITDA (both brokers)",
+      "Demand-side sensitivities: retail channel destocking, monsoon as a monitorable, and reliance on 7–9% domestic steel demand growth to meet guidance (PL and AR concall takeaways)",
+      "No governance/regulatory flags or enforcement actions cited; broker sentiment aligned positive (Buy/Accumulate), indicating risks are real but manageable rather than structural"
+    ],
+    "nps": [
+      "Most material: Moody's upgraded JSW Steel to investment grade (Baa3 from Ba1) with an outlook reported as positive in detailed coverage, citing Rs375.5bn (~US$3.9bn) debt reduction from the BPSL stake sale and projecting debt/EBITDA improving to 2–2.5x (from 3.4x) — an already-consummated capital-markets milestone likely to lower funding costs and broaden the investor base",
+      "The upgrade note also forecasts EBITDA rising to ~Rs350bn (from Rs295bn), reinforcing improved credit strength and capacity to fund growth",
+      "Strategic 50:50 JV with POSCO to build a 6 MTPA integrated steel mill in Odisha (premium grades, completion targeted 2031) strengthens high-value product positioning and long-term capacity",
+      "Raw-material integration push: order placed for two new 8 MTPA pellet plants (total 16 MTPA) at Paradeep to enhance pellet capacity, quality and environmental performance",
+      "Value-added product expansion: contract to install a 500,000 tpa continuous galvanizing line at Toranagallu to produce AHSS for automotive demand (startup 2028)",
+      "Operational/financial momentum corroborated by a Q1 beat (revenue Rs473.64bn vs Rs448.07bn est.; net profit Rs46.51bn, >100% YoY) and ongoing production growth updates"
+    ],
+    "nns": [
+      "Sector-wide cost headwind directly impacting JSW: global coking coal prices up ~25%, with coking coal ~40% of steelmaking costs; every $10 increase adds $7–$9/ton to costs, and price pass-through is constrained by cheaper Chinese imports",
+      "Company-specific disclosure: Q1 coking coal costs rose $17/ton vs the $15/ton internal estimate, contributing to an 18.4% rise in materials consumed; management flagged a further $12–$15/ton increase likely in Q2",
+      "While JSW is mitigating by diversifying coking coal sourcing (e.g., Mozambique), the margin squeeze is a real, near-term negative factor",
+      "No news in the window indicates enforcement actions, fraud/accounting issues, or defaults — limiting severity to operating cost pressures rather than structural or legal risks"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 51,
+      "news": 0
+    },
+    "max_age_days": 51,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for JSWSTEEL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWSTEEL/broker/Q1FY27/score_2fd5297ad8651c2861c701b5_n2.json",
+      "anchor_date": "2026-07-18",
+      "age_days": 51,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "2fd5297ad8651c2861c701b5",
+          "4f101a8a4cd06a1181905703"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JSWSTEEL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "PTCIL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 9,
+  "nns": 10,
+  "qs_weighted": 9.5,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 9
+  },
+  "qs": 9.5,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score found for PTCIL"
+    ],
+    "rss": [
+      "no concall score found for PTCIL"
+    ],
+    "bos": [
+      "no broker score for PTCIL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for PTCIL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Aerolloy Technologies (wholly owned subsidiary) secured an agreement to supply titanium castings to Airbus for A320neo, A330neo, and A350 programs — a landmark, company-specific entry into a global commercial aerospace supply chain (margin ≈ +0.85)",
+      "Q1FY27 results were exceptionally strong: revenue ₹192 crore (+97.4% YoY), PAT ₹29.2 crore (+465.7% YoY), EBITDA margin 25.5% — evidencing scale-up in aerospace/defense programs (margin ≈ +0.98)",
+      "Strategic order win from BrahMos Aerospace for a major metallic airframe system and its integration — a significant, named defense contract (margin ≈ +0.85)",
+      "Market validation: stock rose 8–9% to an all-time high with a notable volume spike following the results",
+      "Deduplicated near-identical republications of the Airbus and BrahMos items; scoring anchored on the Airbus multi-program agreement as the single most material catalyst"
+    ],
+    "nns": [
+      "No articles in the window met the negative-margin filter (margin ≤ −0.2); coverage was positive or neutral",
+      "No enforcement actions (CBI/IT/SEBI/ED), fraud/accounting allegations, or defaults reported in any theme_details",
+      "Company-specific items were positive: Airbus multi-program supply agreement, BrahMos airframe system order, and strong Q1FY27 financials",
+      "A neutral-format June-quarter result item contained no adverse commentary or misses; overall news flow is clean of company-specific negatives"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score found for PTCIL"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for PTCIL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/PTCIL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

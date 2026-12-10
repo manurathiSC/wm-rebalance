@@ -1,0 +1,83 @@
+ticker: NXST
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/NXST/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/NXST/screener/Q2FY27/transcript_Nov_2026.txt", kind: concall_transcript, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
+business_type: rent_owner
+template_fit: partly_fits
+template_fit_reason: "Retail malls (90.5% of GAV) and offices (5.5%) are rent-owner assets. Hospitality (3.6% of GAV, room-rate based operations) and solar (0.3%) sit outside the rent template."
+template_fit_source: "deck p.33; deck p.22; deck p.34"
+segments:
+  - {name: "Retail malls (consumption centres)", what_it_does: "15 cities, 10.7M sf retail portfolio, 3,200+ stores, about 1,100 brands; leased occupancy 97%", share: "90.5% of GAV (d) 28,758 / 31,769 cr", base: "GAV, Sep 26 valuation", source: "deck p.31; deck p.33"}
+  - {name: "Commercial offices", what_it_does: "1.25M sf across 3 assets; occupancy 90%, WALE 2.8 years", share: "5.5% of GAV (d) 1,758 / 31,769 cr", base: "GAV, Sep 26 valuation", source: "deck p.22; deck p.33"}
+  - {name: "Hospitality", what_it_does: "450 keys across 3 assets (excludes Radisson Ludhiana, under renovation); occupancy 73%, ADR Rs 10,004", share: "3.6% of GAV (d) 1,144 / 31,769 cr", base: "GAV, Sep 26 valuation", source: "deck p.22; deck p.33; deck p.34"}
+  - {name: "Solar", what_it_does: "67 MW+ renewable capacity (DC); about 55% renewable electricity in the portfolio (common area and HVAC)", share: "0.3% of GAV (d) 109 / 31,769 cr", base: "GAV, Sep 26 valuation", source: "deck p.28; deck p.33; deck p.34"}
+  - {name: "MBD Radisson, Ludhiana (under renovation)", what_it_does: "hotel renovation adding 27 keys; ADR expected up 20%; renovation capex Rs 35 cr", share: "not_in_this_document as revenue (excluded from hospitality KPIs)", base: "not stated", source: "deck p.11; deck p.22 footnote 2"}
+  - {name: "Galaxy Complex, Guwahati (forward purchase, Northeast entry)", what_it_does: "mall and hotel under construction, to be acquired from developer; RCC complete; completion 2028", share: "not_in_this_document; not in GAV", base: "not stated", source: "deck p.10; transcript: transcript_Nov_2026.txt p.3, p.7-8"}
+  - {name: "Nexus Runwal Gardens Mall, Dombivli (forward purchase, MMR)", what_it_does: "mall under construction; foundation and raft work near completion; completion 2028", share: "not_in_this_document; not in GAV", base: "not stated", source: "deck p.9; transcript: transcript_Nov_2026.txt p.3, p.7"}
+  - {name: "Acquisition pipeline (third-party operating malls)", what_it_does: "6 retail assets identified; 2 under due diligence (1.2M sf); Diamond Plaza, Kolkata expected to close soon", share: "not_in_this_document; not in GAV", base: "not stated", source: "deck p.5; transcript: transcript_Nov_2026.txt p.4, p.8"}
+  - {name: "Treasure Island (retail asset, share of NXST)", what_it_does: "retail asset in the GAV table; distribution from it Rs 4 cr in Q2 FY27", share: "GAV Rs 255 cr (d) 255 / 31,769 cr", base: "GAV, NXST share", source: "deck p.34; deck p.24"}
+  - {name: "Managed malls, not owned (South City Kolkata, Pavillion Pune)", what_it_does: "managed by the Manager for third parties; not in NXST GAV", share: "not_in_this_document", base: "n/a", source: "deck p.31 footnote 4"}
+  - {name: "Densification of owned malls", what_it_does: "Boulevard area at Nexus Elante (60,000 sf acquired); about 1.6 lakh sf at Ahmedabad; more sites under evaluation", share: "not_in_this_document", base: "n/a", source: "transcript: transcript_Nov_2026.txt p.7"}
+company_leads_with:
+  - {fact: "Q2 FY27 tenant sales Rs 3,909 cr, +13% YoY; H1 FY27 Rs 7,760 cr, +15% YoY; management says like-for-like with no asset added", period: "Q2 FY27 / H1 FY27", base: "portfolio, 100% stake KPIs", source: "deck p.5; deck p.6; transcript: transcript_Nov_2026.txt p.2, p.11"}
+  - {fact: "Q2 FY27 NOI Rs 504 cr, +8% YoY; H1 FY27 NOI Rs 1,014 cr, +9% YoY", period: "Q2 FY27 / H1 FY27", base: "trust, consolidated NOI", source: "deck p.7; deck p.30"}
+  - {fact: "Q2 FY27 distribution Rs 2.367 per unit (+8% YoY), Rs 359 cr; 100% NDCF payout, 13th consecutive quarter; H1 Rs 4.809 per unit (+9%)", period: "Q2 FY27 / H1 FY27", base: "trust, per unit", source: "deck p.24; deck p.25; deck p.30"}
+  - {fact: "Re-leased 0.5M sf in Q2 FY27 at 25% spread; 0.9M sf in H1 FY27 at 22% spread; leased occupancy 97%", period: "Q2 FY27 / H1 FY27", base: "retail portfolio", source: "deck p.5; deck p.14; deck p.31"}
+  - {fact: "Q2 FY27 revenue from operations Rs 670 cr after inter-company elimination (Rs 675 cr before); EBITDA Rs 478 cr after trust-level adjustments (Rs 481 cr before)", period: "Q2 FY27", base: "trust, two bases shown in deck", source: "deck p.7; deck p.24 footnotes 1 and 2"}
+  - {fact: "REIT-level net debt Rs 5,653 cr; net debt / EBITDA 2.9x (annualised H1); interest coverage 4.2x; average debt cost 7.2%; rating AAA / Stable", period: "Sep 2026", base: "trust, REIT level", source: "deck p.26"}
+  - {fact: "Acquisition pipeline of 6 retail assets; management targets 2-3 high-quality asset additions this year; Diamond Plaza, Kolkata expected to close soon", period: "Q2 FY27 call", base: "trust", source: "deck p.5; transcript: transcript_Nov_2026.txt p.4, p.8"}
+kpis:
+  - {id: tenant_sales, name_in_document: "Consumption (tenant sales)", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.6, p.31", kind: own, latest: {value: 3909, period: "Q2 FY27", base: "portfolio, 100% stake", source: "deck p.5"}}
+  - {id: noi, name_in_document: "Net Operating Income (NOI)", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.24, p.30", kind: own, latest: {value: 504, period: "Q2 FY27", base: trust, source: "deck p.7"}}
+  - {id: ebitda, name_in_document: "EBITDA (post trust-level adjustments)", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.24", kind: own, latest: {value: 478, period: "Q2 FY27", base: trust, source: "deck p.7; deck p.24 footnote 2"}}
+  - {id: revenue_from_operations, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.24", kind: own, latest: {value: 670, period: "Q2 FY27", base: "trust, post elimination", source: "deck p.7; deck p.24 footnote 1"}}
+  - {id: ndcf, name_in_document: "NDCF / distribution declared", unit: "Rs cr", disclosed: yes, where: "deck p.24, p.25", kind: own, latest: {value: 359, period: "Q2 FY27", base: trust, source: "deck p.24"}}
+  - {id: dpu, name_in_document: "Distribution per unit", unit: "Rs per unit", disclosed: yes, where: "deck p.24, p.25, p.30", kind: own, latest: {value: 2.367, period: "Q2 FY27", base: trust, source: "deck p.25"}}
+  - {id: dpu_h1, name_in_document: "Distribution per unit, H1", unit: "Rs per unit", disclosed: yes, where: "deck p.30", kind: own, latest: {value: 4.809, period: "H1 FY27", base: trust, source: "deck p.30"}}
+  - {id: trading_density, name_in_document: "Trading density", unit: "Rs psf pm", disclosed: yes, where: "deck p.31", kind: own, latest: {value: 1986, period: "Q2 FY27", base: "consumption centres", source: "deck p.31"}}
+  - {id: rent_to_sales, name_in_document: "Rent-to-sales", unit: "%", disclosed: yes, where: "deck p.31; transcript p.5", kind: own, latest: {value: 11.2, period: "Q2 FY27", base: "retail portfolio", source: "deck p.31"}}
+  - {id: leased_occupancy, name_in_document: "Leased occupancy (consumption centres)", unit: "%", disclosed: yes, where: "deck p.14, p.31", kind: own, latest: {value: 97, period: "Sep 2026", base: "retail portfolio", source: "deck p.31"}}
+  - {id: trading_occupancy, name_in_document: "Trading occupancy", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 94, period: "Sep 2026", base: "retail portfolio", source: "deck p.14"}}
+  - {id: footfalls, name_in_document: "Footfalls", unit: "M", disclosed: yes, where: "deck p.19, p.31", kind: own, latest: {value: 37, period: "Q2 FY27 (+4% YoY)", base: "consumption centres", source: "deck p.31"}}
+  - {id: net_debt_reit, name_in_document: "Net Debt (REIT level)", unit: "Rs cr", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 5653, period: "Sep 2026", base: "REIT level", source: "deck p.26"}}
+  - {id: net_debt_to_ebitda, name_in_document: "Net Debt to EBITDA (annualised H1)", unit: "x", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 2.9, period: "Sep 2026", base: trust, source: "deck p.26"}}
+  - {id: interest_coverage, name_in_document: "Interest Coverage Ratio", unit: "x", disclosed: yes, where: "deck p.26", kind: own, latest: {value: 4.2, period: "Sep 2026", base: trust, source: "deck p.26"}}
+  - {id: gav, name_in_document: "Gross Asset Value", unit: "Rs cr", disclosed: yes, where: "deck p.33, p.34", kind: own, latest: {value: 31769, period: "Sep 2026 independent valuation", base: "NXST share", source: "deck p.33"}}
+  - {id: nav_per_unit, name_in_document: "Net Asset Value per unit", unit: "Rs per unit", disclosed: yes, where: "deck p.31, p.34", kind: own, latest: {value: 172, period: "Sep 2026", base: trust, source: "deck p.34"}}
+guidance:
+  - {item: "FY27 distribution per unit", status: given, value: "Rs 9.8 to 10.0 per unit; on track after H1 Rs 4.809", source: "transcript: transcript_Nov_2026.txt p.2; deck p.5"}
+  - {item: "Net Operating Income FY27", status: not_in_this_document, value: null, source: "deck (whole); transcript (whole)"}
+  - {item: "DPU guidance and interest rates", status: given, value: "not affected by one 25 bps hike; WACC not changed until a breach is seen by year end", source: "transcript: transcript_Nov_2026.txt p.11"}
+  - {item: "Acquisitions", status: given, value: "2 to 3 high-quality assets this year; two assets under due diligence to close by March 2027", source: "transcript: transcript_Nov_2026.txt p.4, p.8; deck p.5"}
+  - {item: "Consumption growth Q3 FY27", status: given, value: "broadly in line with H1 growth of about 15%", source: "transcript: transcript_Nov_2026.txt p.5"}
+  - {item: "Rent-to-sales target", status: given, value: "13-14% medium term (Pratik Dantara) or 12-14% (Nirzar Jain); upper end by FY30 (see flags)", source: "transcript: transcript_Nov_2026.txt p.5, p.6"}
+  - {item: "Forward purchase yield on cost", status: given, value: "12-13% on Galaxy Guwahati and Runwal Dombivli", source: "transcript: transcript_Nov_2026.txt p.9"}
+  - {item: "Radisson Ludhiana yield on cost", status: given, value: "15%+ (deck) or 17% (call); see flags", source: "deck p.11; transcript: transcript_Nov_2026.txt p.3"}
+  - {item: "Galaxy Guwahati and Runwal completion", status: given, value: "completion in 2028", source: "deck p.9; deck p.10; transcript: transcript_Nov_2026.txt p.3"}
+  - {item: "Hyderabad repurposing", status: given, value: "about 33-34% of mall repurposed; benefits from Q1 and Q2 FY28", source: "transcript: transcript_Nov_2026.txt p.10"}
+  - {item: "Pre-leasing of new malls", status: given, value: "30-50% of key discussions; anchors being signed", source: "transcript: transcript_Nov_2026.txt p.9"}
+  - {item: "Lease expiries", status: given, value: "about 50% of gross rentals expire by FY30 with about 20% mark-to-market", source: "deck p.15; transcript: transcript_Nov_2026.txt p.3"}
+  - {item: "Net zero Scope 1 and 2", status: given, value: "by 2030", source: "deck p.28"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "REIT-level net debt Rs 5,653 cr; gross debt Rs 6,219 cr; implied cash about Rs 566 cr (d)", balance_sheet_date: "30-Sep-26", base: "REIT level", source: "deck p.26"}
+  - {fact: "GAV Rs 31,769 cr at Sep 2026 independent valuation; NXST share", balance_sheet_date: "30-Sep-26", base: "NXST share", source: "deck p.33; deck p.34 footnote 1"}
+  - {fact: "NAV Rs 172 per unit at Sep 26 (Rs 159 at Sep 25)", balance_sheet_date: "30-Sep-26", base: trust, source: "deck p.34"}
+  - {fact: "Units outstanding 151.5 cr; Q2 distribution Rs 359 cr; H1 distribution Rs 729 cr", source: "deck p.25; transcript: transcript_Nov_2026.txt p.2"}
+  - {fact: "Average debt cost 7.2%; about 58% of debt floating; interest coverage 4.2x; debt headroom about USD 1 bn", source: "deck p.26; transcript: transcript_Nov_2026.txt p.11"}
+  - {fact: "Forward purchases (Galaxy Guwahati, Runwal Dombivli) at 12-13% yield on cost; purchase prices not in pack", perimeter: "Galaxy Guwahati; Runwal Dombivli", source: "transcript: transcript_Nov_2026.txt p.9"}
+  - {fact: "MBD Radisson renovation capex Rs 35 cr; 27 keys added", perimeter: "MBD Radisson, Ludhiana", source: "deck p.11"}
+break_signals:
+  - {signal: "58% of debt is floating; one 25 bps rate hike in the last MPC; WACC unchanged for now", source: "transcript: transcript_Nov_2026.txt p.11"}
+  - {signal: "Rent-to-sales 11.2%, against about 12% historically; management says sales growth has outpaced rents after acquisitions", source: "deck p.31; transcript: transcript_Nov_2026.txt p.5, p.6"}
+  - {signal: "Consumption growth depends on jewellery (+54%, about 7% of consumption); ex-jewellery and electronics growth about 9.5-10%", source: "transcript: transcript_Nov_2026.txt p.3, p.4, p.7"}
+  - {signal: "Hyderabad: muted quarter; hypermarket removed early and about a third of the mall being repurposed", source: "transcript: transcript_Nov_2026.txt p.10"}
+  - {signal: "Cap rates: acquisition talks now price in a higher cost of capital", source: "transcript: transcript_Nov_2026.txt p.12"}
+  - {signal: "CEO succession: Siddharth Nawal takes over from 1 January 2027; Dalip Sehgal's last call", source: "transcript: transcript_Nov_2026.txt p.4"}
+web_facts: []
+flags:
+  - {type: target_mismatch, detail: "Rent-to-sales medium-term target: 13-14% (Pratik Dantara, transcript p.5) vs 12-14% (Nirzar Jain, transcript p.5); timing 'upper end by FY30' (transcript p.5) vs '3-4 years' (transcript p.6). Not reconciled."}
+  - {type: yield_mismatch, detail: "Radisson Ludhiana yield on cost: 15%+ (deck p.11) vs 17% (transcript p.3). Not reconciled."}
+  - {type: layout_ambiguity, detail: "Deck p.22: Office and Hospitality panels both show 'INR 36 Cr Revenue from Operations'. Footnote 3 gives reported hospitality revenue INR 39 cr and EBITDA INR 13 cr. Which panel is which is not clear from the extracted layout; not reconciled."}

@@ -1,0 +1,109 @@
+{
+  "part": "combined",
+  "ticker": "CUMMINSIND",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 7,
+  "brs": 8,
+  "nps": 7,
+  "nns": 4,
+  "qs_weighted": 6.5,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 4
+  },
+  "qs": 6.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for CUMMINSIND in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for CUMMINSIND in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "All brokers maintain Buy: Mirae TP Rs5,200 vs CMP Rs4,052; Motilal Oswal TP Rs5,600 (+32% upside) vs CMP Rs4,228; PL TPs Rs5,236/Rs5,334 vs CMP ~Rs4,233/4,059 — signaling upside conviction",
+      "Specific near-term catalyst with trigger: price hikes implemented in Q2FY27 with benefit expected by Q3 FY27 (PL 05-Nov-26) to drive margin recovery",
+      "Cross-broker thesis alignment on data-centre demand as a structural driver; PL cites data centres contributing 30–40% of Power Generation sales and AI-led infra supporting enquiry pipelines",
+      "Optionality from BESS: early customer traction and commercialization potential flagged by Mirae and Motilal Oswal as incremental growth driver if enquiry pipeline converts",
+      "Execution catalyst: PL highlights ramp-up of QSK60 production to ease supply constraints and enable higher sales",
+      "Model-backed growth underpinning targets: Mirae models FY26–29 revenue/PAT CAGRs of 16%/14%; Motilal Oswal forecasts segment CAGRs (Powergen 19%, Distribution 17%, Exports 16%) with margin improvement"
+    ],
+    "brs": [
+      "Worst broker-flagged risk is margin pressure from input-cost inflation and adverse product mix; Q2FY27 EBITDA margin at ~15.3% with commentary of sharp compression (PL notes ~658bps contraction)",
+      "Delayed pricing realization risk: brokers warn that benefits of price hikes lag due to execution of older contracted orders; failure to pass-through would necessitate estimate/TP cuts",
+      "Operational/supply risks: supply-chain constraints and capacity bottlenecks (including QSK60 ramp) and execution timing in Power Generation could depress revenue recognition and margins (PL, Motilal Oswal)",
+      "Estimate cuts reflect material near-term risk: Motilal Oswal trimmed FY27/FY28/FY29 estimates by 13%/9%/8% on lower gross margin assumptions",
+      "Export/geopolitical sensitivity flagged (Motilal Oswal, PL) adds volatility but is treated as manageable rather than structural",
+      "Broker sentiment remains aligned on Buy with no governance/regulatory flags — risks are operational/manageable rather than severe"
+    ],
+    "nps": [
+      "11/18: Company-specific cash flow strength — operating cash flow up ~37% YoY to ~₹1,020 crore and free cash flow up ~48% YoY to ~₹930 crore, driven by working-capital improvement (credible, realized positive)",
+      "11/27: Named order wins — supply contracts for Magnetic Switches (Part No. 3050692) for 1400 HP DEMU DPC and for Traction Engine Harnesses for SPARME/DDU (evidence of ongoing demand)",
+      "11/16: Additional contract award for Panel Air Filters (Part No. 4021086) with 30‑month warranty (incremental but company-specific)",
+      "11/18: Demand outlook highlights — data centers accounting for 30–40% of powergen sales with strong inquiry pipeline; management/coverage pointing to high-teen growth in powergen and double‑digit in industrial over 2–3 years (supports medium-term growth narrative, though largely forward-looking)"
+    ],
+    "nns": [
+      "11/05: Q2 miss and market reaction — profit down 18.5% YoY with profit ~25% below estimates; stock plunged ~14.7% to a nine‑month low, citing gross margin contraction (a severe, realized setback)",
+      "11/17: Broker downgrades/estimate cuts — multiple houses (Kotak, BofA, PhillipCapital, Nomura) cited prolonged margin pressure; EBITDA margin contracted 658 bps to 15.3% (reinforces severity and persistence of margin issues)",
+      "11/18: Reported margin compression — gross margin down 440 bps to 32.1%; EBITDA down ~27% YoY to ~₹500 crore; H1FY27 EBITDA/PAT down ~15% YoY (company-specific deterioration in profitability)",
+      "11/18: Operational headwinds — continued margin pressure expected over next couple of quarters; soft execution in railway engine projects due to inventory issues; supply constraints hitting compressor deliveries (operational negatives likely to persist near term)",
+      "10/28: Tax demand and penalty totaling ₹51.9 million each (administrative hit; comparatively small vs company scale, but still a negative datapoint)"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 14,
+      "news": 0
+    },
+    "max_age_days": 14,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for CUMMINSIND in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUMMINSIND/broker/Q2FY27/score_2e88e181aea9dddb798b307a_n4.json",
+      "anchor_date": "2026-11-17",
+      "age_days": 14,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 4,
+        "doc_ids": [
+          "2e88e181aea9dddb798b307a",
+          "b305de23ca4788a4911bcb2b",
+          "c35b394ab8af96365f4182a0",
+          "7b6962eb6183756e7fc88c60"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/CUMMINSIND/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

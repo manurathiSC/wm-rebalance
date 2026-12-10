@@ -1,0 +1,73 @@
+ticker: TECHNOE
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/TECHNOE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter ended 30-Sep-26)", doc_date: unknown}
+  - {path: "cycles/2026Q4/profiles/packs/TECHNOE.txt", kind: input_pack, period: "Q2FY27", doc_date: 2026-12-10}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Transmission EPC (65% of order book) fits an EPC contractor. TBCB assets and smart-metering O&M are contracted annuities (contracted_cash_flow). Data-centre colocation and cloud services have no matching template label. Concall not read; no revenue split by segment in the deck."
+template_fit_source: "deck p.10 (order book mix), p.12, p.14, p.15, p.17, p.19"
+segments:
+  - {name: "Transmission EPC", what_it_does: "EHV substations and transmission lines built for PGCIL, state transcos and others; 400/220/132 kV substation work (NERES XVI in progress)", share: "~65% of order book (EPC order book Rs 66,023 Mn)", base: "order book 30-Sep-26", source: "deck p.10, p.14"}
+  - {name: "Transmission TBCB assets (Engine I)", what_it_does: "Ownership of transmission assets won through TBCB bids; 4 won, 3 monetised to IndiGrid and platform partners; annuity cash flows", share: "~4% of order book (TBCB order book Rs 4,235 Mn)", base: "order book 30-Sep-26", source: "deck p.10, p.13, p.14, p.12"}
+  - {name: "Smart metering (AMI) with O&M annuity", what_it_does: "Installs and runs smart meters in MP, J&K, Jharkhand, Tripura; 27-month installation plus 93-month O&M phase; 2.24 Mn meters awarded", share: "~14% of order book", base: "order book 30-Sep-26", source: "deck p.10, p.13, p.15"}
+  - {name: "Distribution", what_it_does: "not described in deck (order-book label only)", share: "~7% of order book", base: "order book 30-Sep-26", source: "deck p.10"}
+  - {name: "FGD", what_it_does: "not described in deck (order-book label only)", share: "~7% of order book", base: "order book 30-Sep-26", source: "deck p.10"}
+  - {name: "Data centres (Techno Digital, Engine II)", what_it_does: "Own-and-operate data-centre campuses: Chennai Phase 1 live (24 MW), Noida Phase 0 live (500 kW IT, Phase 1 of 5 MW due FY27 end), Kolkata 12 MW under construction, Andhra Pradesh under construction; Gurgaon 0.4 MW and Mumbai 0.8 MW edge DCs live; plan 250 MW by FY32", share: "~3% of order book; revenue not in this document", base: "order book 30-Sep-26", source: "deck p.10, p.16, p.17"}
+  - {name: "Edge network and cloud services (Engine II)", what_it_does: "102 edge locations in 23 states with RailTel fibre access; private, hybrid and sovereign cloud and managed services run from Gurgaon under a DoT licence", share: "not_in_this_document", base: "n/a", source: "deck p.17, p.19"}
+  - {name: "IPTL and DPTL SPVs (IndiGrid partnership)", what_it_does: "Ishanagar (IPTL) commissioning done, 90% of order value received in Q3; Dhule (DPTL) under execution, expected closure Mar-27; partnership with IndiGrid; stake size not stated", share: "not_in_this_document", base: "n/a", source: "deck p.14"}
+company_leads_with:
+  - {fact: "H1 FY27 consolidated revenue Rs 17,382 Mn, +27% YoY vs Rs 13,694 Mn; core EBITDA Rs 2,810 Mn, +38%", period: "H1 FY27", base: consolidated, source: "deck p.5, p.7"}
+  - {fact: "Q2 FY27 consolidated revenue Rs 11,079 Mn, +31% YoY; core EBITDA Rs 1,814 Mn, +63%; core EBITDA margin 16.38% vs 13.2%", period: "Q2 FY27", base: consolidated, source: "deck p.6, p.7"}
+  - {fact: "Order inflow Q2 FY27 Rs 15,284 Mn; H1 Rs 21,950 Mn; total order book ~Rs 101,000 Mn; L1 ~Rs 11,910 Mn awaiting award; Rs 3,110 Mn won after Q2", period: "Q2 FY27 / H1 FY27", base: "order book 30-Sep-26", source: "deck p.5, p.6, p.10"}
+  - {fact: "Data centres: Chennai Phase 1 live (24 MW); cumulative DC capex ~Rs 658 Cr; ~150 MW IT load under discussion, 30+ open opportunities", period: "as at 30-Sep-26", base: "portfolio", source: "deck p.17, p.18"}
+  - {fact: "Smart-metering installation 85% at 30-Oct-26, up from 70% at FY26 close; company targets 100% by end FY27", period: "as at 30-Oct-26", base: "AMI portfolio", source: "deck p.15, p.6"}
+  - {fact: "Consolidated PAT Rs 1,585 Mn in Q2 FY27, +52.4%; standalone PAT Rs 1,361 Mn, +10.3%, with effective tax rate 23.2% vs 14.4%", period: "Q2 FY27", base: "consolidated and standalone", source: "deck p.7, p.9"}
+  - {fact: "Other current assets (contract assets, per management) rose to Rs 20,428 Mn from Rs 17,048 Mn; investments fell to Rs 20,580 Mn from Rs 22,007 Mn as QIP funds were deployed", period: "30-Sep-26 vs 31-Mar-26", base: consolidated, source: "deck p.8"}
+kpis:
+  - {id: order_book, name_in_document: "Total order book (unexecuted value)", unit: "Rs Mn", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 101000, period: "as at 30-Sep-26", base: "not stated (approx.)", source: "deck p.10"}}
+  - {id: order_inflow, name_in_document: "New orders won", unit: "Rs Mn", disclosed: yes, where: "deck p.5, p.6, p.10", kind: own, latest: {value: 15284, period: "Q2 FY27", base: "not stated", source: "deck p.6, p.10"}}
+  - {id: order_inflow_h1, name_in_document: "Order inflow", unit: "Rs Mn", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 21950, period: "H1 FY27", base: "not stated", source: "deck p.5"}}
+  - {id: revenue, name_in_document: "Revenue from Operations", unit: "Rs Mn", disclosed: yes, where: "deck p.5, p.7, p.9", kind: own, latest: {value: 11079, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: core_ebitda_margin, name_in_document: "Core EBITDA %", unit: "%", disclosed: yes, where: "deck p.6, p.7, p.9", kind: own, latest: {value: 16.38, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: core_ebitda_margin_standalone, name_in_document: "Core EBITDA % (standalone)", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 13.45, period: "Q2 FY27", base: standalone, source: "deck p.9"}}
+  - {id: pat, name_in_document: "PAT - Continued Operations", unit: "Rs Mn", disclosed: yes, where: "deck p.7, p.9", kind: own, latest: {value: 1585, period: "Q2 FY27", base: consolidated, source: "deck p.7"}}
+  - {id: ami_install_pct, name_in_document: "Portfolio-wide installation", unit: "%", disclosed: yes, where: "deck p.6, p.15", kind: own, latest: {value: 85, period: "as at 30-Oct-26", base: "AMI portfolio", source: "deck p.15"}}
+  - {id: dc_operational_mw, name_in_document: "Campus capacity (Chennai Phase 1 live)", unit: "MW (IT load unless marked)", disclosed: yes, where: "deck p.5, p.17", kind: own, latest: {value: 24, period: "as at 30-Sep-26", base: "IT load", source: "deck p.17"}}
+  - {id: dc_capex_cum, name_in_document: "Cumulative data centre capex", unit: "Rs Cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 658, period: "cumulative to 30-Sep-26", base: "portfolio", source: "deck p.18"}}
+  - {id: dc_revenue, name_in_document: "Data centre revenue", unit: "Rs Mn", disclosed: no, where: "not_in_this_document", kind: own, latest: {value: null, period: "n/a", base: "n/a", source: "deck (whole); concall not read"}}
+  - {id: customer_concentration, name_in_document: "Key customers (Vertical Share)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 37, period: "as at 30-Sep-26", base: "basis not stated (PGCIL)", source: "deck p.10"}}
+guidance:
+  - {item: "Core EBITDA margin (standalone)", status: given, value: "within 13-14% guided band", source: "deck p.9"}
+  - {item: "AMI portfolio completion", status: given, value: "100% by end FY27; J&K Q3 FY27; Jharkhand and Tripura Q4 FY27", source: "deck p.6, p.15"}
+  - {item: "Noida Phase 1 (5 MW)", status: given, value: "completion by end FY27", source: "deck p.17"}
+  - {item: "Andhra Pradesh data centre", status: given, value: "live by H1 FY28", source: "deck p.6, p.17"}
+  - {item: "Kolkata campus", status: given, value: "live by FY29", source: "deck p.17"}
+  - {item: "Dhule (DPTL) closure", status: given, value: "expected Mar-27", source: "deck p.14"}
+  - {item: "Data-centre portfolio", status: given, value: "250 MW planned by FY32", source: "deck p.16"}
+  - {item: "Revenue, order inflow, margin (group)", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
+  - {item: "Capex plan and funding for DC and TBCB", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Balance sheet 30-Sep-26 (consolidated): cash and equivalents Rs 2,657 Mn; current investments Rs 20,580 Mn; non-current financial liabilities Rs 9 Mn; current borrowings not shown in deck", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.8"}
+  - {fact: "Debt-free balance sheet claimed; no borrowings figure given in deck", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.12"}
+  - {fact: "Total equity (shareholders funds) Rs 43,344 Mn", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.8"}
+  - {fact: "Share count and market cap not in deck", share_count: "not_in_this_document", source: "deck (whole)"}
+  - {fact: "Data-centre cumulative capex Rs 658 Cr (Chennai Rs 565 Cr) with 250 MW plan by FY32", source: "deck p.16, p.18"}
+  - {fact: "Smart-metering project value ~Rs 26,120 Mn; 120-month term (27 install + 93 O&M)", source: "deck p.15"}
+  - {fact: "Monetisation of completed TBCB SPVs to IndiGrid and platform partners (3 of 4 monetised); proceeds not stated", source: "deck p.12, p.13"}
+  - {fact: "Other current assets (contract assets) Rs 20,428 Mn at 30-Sep-26 vs Rs 17,048 Mn at 31-Mar-26", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.8"}
+break_signals:
+  - {signal: "Other current assets (mainly contract assets) up Rs 3,380 Mn in H1 FY27 (d) 20,428 - 17,048; realisation depends on billing milestones", source: "deck p.8"}
+  - {signal: "Consolidated core EBITDA margin 16.38% vs standalone 13.45% in Q2 FY27 (d) gap 2.93 pts; management attributes the gap to SPV-level margins, especially smart metering", source: "deck p.7, p.9"}
+  - {signal: "Other income down to Rs 285 Mn from Rs 375 Mn in Q2 as capital goes into TBCB assets", source: "deck p.6, p.7"}
+  - {signal: "Smart-metering installation 85% vs schedule of 100% by end FY27; three AMI lots due Q3 and Q4 FY27", source: "deck p.6, p.15"}
+  - {signal: "Build-out is back-loaded per CEA data quoted by company; company's own execution slide cites September share of H1 output", source: "deck p.22"}
+  - {signal: "Data centres: capex Rs 658 Cr cumulative with no DC revenue disclosed in this document", source: "deck p.18; concall not read"}
+web_facts: []
+flags:
+  - {type: column_ambiguous, detail: "Standalone P&L p.9: 'PAT - Discontinued Operations' shows 252 in one column only; the extracted layout does not show whether it is Q2/H1 FY27 or FY26 column. Not used as a fact."}
+  - {type: basis_mismatch, detail: "Andhra Pradesh DC: 2 MW (facility load) on p.5 and p.6 vs 1.35 MW on p.17 (IT-load basis per p.17 footnote). Both figures kept; basis to confirm."}
+  - {type: basis_unstated, detail: "Key customers table p.10 labelled 'Vertical Share'; the basis (order book, revenue or receivables) is not stated."}
+  - {type: missing_document, detail: "Concall for Q2FY27 not in pack (no S3 summary, no transcript); guidance, revenue split and capex plans are unverified."}

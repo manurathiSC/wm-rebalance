@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "NETWEB",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Technology hardware — AI/HPC systems OEM and data-center infrastructure",
+  "mgs": 9,
+  "rss": 8,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 7,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 7
+  },
+  "qs": 7.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record quarter delivered: revenue INR 8,197 million (+172% YoY), PAT INR 853 million (+180% YoY), EBITDA INR 1,205 million with 14.7% margin",
+      "Quantified forward visibility: order book INR 25,069.35 million, L1 INR 8,480.47 million, and pipeline INR 104,100 million — management says this supports ~2 years",
+      "AI segment inflection: INR 5,105.70 million (62% of revenue), +484% YoY, indicating a step-change growth engine",
+      "Execution evidence: ~INR 430 crore of a previously cited INR 1,600 crore strategic order executed in the quarter; pipeline conversion framework of ~60% reiterated",
+      "Scalable operations without heavy capex: facilities sufficient for turnover >INR 3,000 crore; no major new capex planned, supporting growth without dilution of returns"
+    ],
+    "rss": [
+      "Primary risk disclosed: memory prices expected to remain elevated for the next couple of quarters, potentially up to ~1 year, creating input-cost pressure",
+      "Mitigation articulated and partly proven: long-term supplier relationships, advance inventory planning, and value-based pricing; margins maintained within 13–14% framework with Q1 EBITDA margin at 14.7%",
+      "Working capital intensity rising (inventory days increased to 110) framed as deliberate stocking to ensure delivery; receivable days improved to 78, cash conversion cycle at 96 days",
+      "Management acknowledges quarter-to-quarter revenue timing is hard to forecast, but reiterates ~60% pipeline conversion over 18–24 months",
+      "No legal, regulatory, or governance issues acknowledged; an accounting policy alignment (inventory valuation restatement) disclosed without adverse finding"
+    ],
+    "bos": [
+      "ICICI Securities maintains Buy with TP INR 5,360 (+23% vs CMP) and explicitly ties upside to sovereign IndiaAI-led demand and strategic order execution",
+      "Named, quantified catalyst: IndiaAI mission-led strategic order of INR 4,300mn boosting near-term visibility",
+      "Strong visibility metrics: order book INR 25,069mn, L1 pipeline INR 8,480mn, and total order pipeline INR 104,100mn with expected ~60% conversion supporting a FY27 near-term doubling narrative",
+      "Margin and mix catalyst: shift toward higher-margin AI/EW products; FY27E EBITDA INR 6,061 and margin 13.4% underpin raised estimates",
+      "Execution enablers cited: high repeat-customer revenue (98.92%) and improved cash-conversion metrics, alongside strengthened supplier partnerships"
+    ],
+    "brs": [
+      "Core risk is execution on lumpy, non-annuity strategic orders; a miss on the ~60% conversion assumption or delays in mission-led orders could unwind growth and margins",
+      "Margin pressure risk highlighted during large order execution and from raw-material cost inflation/supply-chain constraints",
+      "Concentration risk: growth heavily skewed to top three segments and sharp AI & EW uptick, raising single-event dependency",
+      "Valuation sensitivity: one-year forward P/E of 66x makes the thesis contingent on flawless execution; re-rating could reverse on any slip",
+      "Working-capital/collections dependency noted — cash-flow and leverage assumptions hinge on disciplined WC and steady orderbook conversion",
+      "No governance, fraud, or regulatory enforcement actions flagged; broker sentiment aligned on Buy with raised estimates, indicating risks are seen as manageable"
+    ],
+    "nps": [
+      "Completed QIP raising Rs 12 billion (~US$126m), with shares priced at the top of the Rs 4,710–4,790 band and the issue significantly oversubscribed by ~30 investors (Aug 19 coverage)",
+      "Private placement/QIP details specify 25,05,219 shares at Rs 4,790, bringing in USD 125.52m (INR 12bn), with marquee institutions participating (Think India Opportunities Master Fund LP, ICICI Prudential funds, Nomura Mother Fund, Invesco, etc.) (Aug 24 coverage)",
+      "Q1 results: net profit more than doubled to ₹85.32 crore; revenue from operations more than doubled to ₹819.6 crore (July 29 coverage)",
+      "Positive structural outlook tied to AI/HPC demand and data center investments; the company is positioned with partners AMD, Intel, Nvidia, and Samsung (June 29 outlook piece)",
+      "Stock strength items (e.g., ~10% surge; ~45% gain over six months) corroborate positive sentiment but were not the primary driver versus the completed, oversubscribed capital raise (July 31, Sept 3 coverage)"
+    ],
+    "nns": [
+      "June 29 article: stock fell 10% intraday and 13% over two sessions after the board announced a meeting to consider fund-raising (equity/debentures/QIP), triggering dilution concerns at premium valuations",
+      "The negative item is company-specific but relates to capital-raising sentiment rather than an operational setback or regulatory action",
+      "No news in the window reports enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or defaults that would indicate a severe negative",
+      "Subsequent coverage centers on successful completion of the QIP and robust operating performance, suggesting the June 29 decline was a transient market reaction to anticipated dilution"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 37,
+      "broker": 39,
+      "news": 0
+    },
+    "max_age_days": 39,
+    "concall_minus_broker_days": 2
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NETWEB/concall/Q1FY27/score_6a6f87fb4e7abff3c60afdde.json",
+      "anchor_date": "2026-08-01T12:39:32.000Z",
+      "age_days": 37,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6f87fb4e7abff3c60afdde",
+        "run_name": "NETWEB_Q1FY27_6a6f87fb4e7abff3c60afdde"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NETWEB/broker/Q1FY27/score_f9ff55e10bf72428f97b35f9_n1.json",
+      "anchor_date": "2026-07-30",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "f9ff55e10bf72428f97b35f9"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NETWEB/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "NXST",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/NXST/consolidated/",
+  "entry": {
+    "period": "Nov 2026",
+    "period_dt": "2026-11-01",
+    "ppt": "https://www.nexusselecttrust.com/resources/assets/pdf/Earnings-Update-Q2-FY27.pdf",
+    "transcript": "https://www.nexusselecttrust.com/resources/assets/pdf/NXST-Transcript-Q2-FY27-vf.pdf"
+  },
+  "documents": {
+    "ppt": {
+      "file": "ppt_Nov_2026.pdf",
+      "url": "https://www.nexusselecttrust.com/resources/assets/pdf/Earnings-Update-Q2-FY27.pdf",
+      "source": "screener.in entry (nexusselecttrust.com): Q2 FY27 Earnings Update, 3 Nov 2026"
+    },
+    "transcript": {
+      "file": "transcript_Nov_2026.pdf",
+      "url": "https://www.nexusselecttrust.com/resources/assets/pdf/NXST-Transcript-Q2-FY27-vf.pdf",
+      "source": "nexusselecttrust.com results-publications page (not on screener): Q2 FY27 earnings call transcript, 3 Nov 2026"
+    }
+  },
+  "pulled_on": "2026-12-10",
+  "why": "one-off replacement/fill, manager request 2026-12-10: results deck for Q2 FY27 (S3 deck wrong or missing)",
+  "s3_deck_not_used": "Blackstone Connect 2026 investor-day presentation (24 Nov 2026), not the Q2 FY27 results",
+  "rule": "screener/REIT-site fill; screener deck takes priority in profile_pack over the S3 deck; text checked for Q2 FY27 / 30 Sep 2026",
+  "replaced_manifest": {
+    "ticker": "NXST",
+    "results_quarter": "Q2FY27",
+    "screener_page": "https://www.screener.in/company/NXST/consolidated/",
+    "entry": {
+      "period": "Nov 2026",
+      "period_dt": "2026-11-01",
+      "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e340398-f69d-4db5-8fa8-fc5bafe7db45.pdf"
+    },
+    "pulled_on": "2026-12-09",
+    "why": "S3 concall MISSING, S3 ppt ok",
+    "rule": "screener.in fill; S3 is primary; never used when S3 has the quarter"
+  }
+}

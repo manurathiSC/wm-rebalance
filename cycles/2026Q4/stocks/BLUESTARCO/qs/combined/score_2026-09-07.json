@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "BLUESTARCO",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / HVAC & consumer durables",
+  "mgs": 8,
+  "rss": 5,
+  "bos": 7,
+  "brs": 6,
+  "nps": 2,
+  "nns": 9,
+  "qs_weighted": 6.2,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 2
+  },
+  "qs": 3.9,
+  "na_dimensions": [],
+  "caps_applied": [
+    "Composite ceiling: worst dimension NPS=2 capped QS at 3.9 (uncapped would be 6.2)"
+  ],
+  "rationales": {
+    "mgs": [
+      "Data center MEP scaling with ~Rs 1,500 crore inflow already in FY27 and expected full-year inflow of ~Rs 3,000 crore; FY27 revenue guided to ~Rs 1,350–1,400 crore, with potential to ~Rs 2,100 crore next year",
+      "Carried-forward order book at Rs 7,764 crore (up 13.5% YoY) providing execution visibility; E&M Projects and Commercial AC order inflow at Rs 2,435 crore, up 24% YoY led by data centers",
+      "Management frames data center MEP as highly profitable and cash generative with shorter cycles, favorable payment terms, and escalation protection",
+      "Net cash position strengthened to Rs 900 crore vs Rs 371 crore YoY, improving financial flexibility to fund growth",
+      "International/export momentum: FY26 exports of ~$80–85m (vs ~$55–60m two years prior) with U.S. CDM shipments underway; medium-term export growth target of +$100m by FY28",
+      "Full-year operating margin outlook reinforced (Segment II >6.5%; Segment I 6.5–7%), with management guiding sequential improvement in Q3/Q4 as cost take-outs and portfolio changes flow through"
+    ],
+    "rss": [
+      "Only ~5% of a targeted 13% price increase was passed through amid commodity inflation and rupee depreciation, compressing profitability",
+      "PBT before exceptional items declined 23.7% YoY despite 13.3% revenue growth, evidencing margin stress",
+      "Segment II EBIT margin fell sharply to 2.9% from 5.8% even with 12.8% revenue growth; commercial refrigeration degrew ~13–15%, dragging segment profitability",
+      "Competitive intensity in room ACs forced defensive pricing and higher promotional/financing spend; market share dipped in April and the quarter ended ~30 bps lower",
+      "Management flagged limited ability to raise prices further and cited excess industry capacity (near double demand) intensifying price competition",
+      "Channel inventory overhang and volatile demand after a shortened summer reduce near-term visibility; management expects only marginal Q2 improvement with a recovery weighted to Q3/Q4 and external variables (FX, commodities, war) still a swing factor"
+    ],
+    "bos": [
+      "Specific data-centre MEP growth catalyst: ~INR15bn Q1FY27 order inflow with FY27 guidance of ~INR30bn orders and ~INR14bn revenue, indicating concrete scale-up targets",
+      "Management reiterates Unitary Products EBIT margin guidance >6.5% for FY27 versus depressed current levels, framing a clear margin-recovery upside",
+      "Thesis details tangible levers (product-portfolio optimisation, value engineering, cost-reduction initiatives) to drive margin improvement rather than generic growth claims",
+      "Named catalysts include broader price pass-through and seasonal demand in commercial refrigeration, offering identifiable near-term triggers",
+      "Despite a downgrade to Accumulate and TP cut (INR1,873 to INR1,653), the broker anchors upside on converting the data-centre MEP pipeline and achieving margin restoration, implying moderate but real conviction"
+    ],
+    "brs": [
+      "Most material risk flagged: execution/order-to-revenue conversion on large data-centre MEP projects; the broker states failure would necessitate valuation and possibly rating revision",
+      "Near-term margin stress is acute: UCP EBIT margin contracted 290bps to 2.9%, evidencing profitability vulnerability",
+      "Cost pass-through constraints: management intended ~13% but achieved only ~5% price hikes, leaving input-cost inflation and INR depreciation to squeeze margins",
+      "Working-capital/inventory overhang and elevated advertising/trade-spend pressure cash flows; broker highlights inconsistent operating cash flow and FCF",
+      "Return ratios moderate (RoCE FY27E 20.0%) and the note warns leverage/valuation metrics could deteriorate absent margin rebound, underscoring financial risk beyond simple input-cost volatility"
+    ],
+    "nps": [
+      "No article cleared the +0.2 margin filter for positives; the two unique items were either neutral (margin 0.0) or mixed (margin −0.1)",
+      "June quarter report simply states numbers (₹1.03 bn consolidated net profit; ₹33.78 bn revenue) with no beat/record claim, order win, partnership, commissioning, or policy approval",
+      "The ‘data centre enquiry momentum’ note is qualitative and embedded in a mixed-tone piece and not tied to a concrete, company-specific win or execution milestone",
+      "Duplicate publications were deduplicated — the underlying events are the same and do not add additional positive substance"
+    ],
+    "nns": [
+      "No item met the ≤ −0.2 margin threshold; the most negative piece had margin −0.1, indicating mixed rather than strongly negative coverage",
+      "No news of enforcement actions (SEBI/ED/CBI/IT), fraud/accounting issues, defaults, or operational incidents in the window",
+      "Negative elements cited are macro/sectoral (higher input costs, West Asia conflict) and company caution on project selection/closures, not a discrete, severe company-specific event",
+      "Duplicate articles reflect the same underlying updates and do not indicate multiple distinct negative developments"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 25,
+      "broker": 30,
+      "news": 0
+    },
+    "max_age_days": 30,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BLUESTARCO/concall/Q1FY27/score_6a7e8e124f55f13979cb1235.json",
+      "anchor_date": "2026-08-13T18:44:34.000Z",
+      "age_days": 25,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7e8e124f55f13979cb1235",
+        "run_name": "BLUESTARCO_Q1FY27_6a7e8e124f55f13979cb1235"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BLUESTARCO/broker/Q1FY27/score_ee9b99ce5f8f867f4b4fdcc0_n1.json",
+      "anchor_date": "2026-08-08",
+      "age_days": 30,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "ee9b99ce5f8f867f4b4fdcc0"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/BLUESTARCO/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

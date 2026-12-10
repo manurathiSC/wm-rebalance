@@ -1,0 +1,128 @@
+{
+ "ticker": "BBOX",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-17",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 1,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 3,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/BBOX/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/BBOX/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/BBOX/combined/score_2026-09-07.json",
+   "bytes": 5435,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/BBOX/combined/score_2026-12-01.json",
+   "bytes": 5136,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/BBOX/concall/Q2FY27/score_6affc112513529a3b5185bf0.json",
+   "bytes": 2231,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/Clusters_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 6642,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/Exec_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 3862,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/Main_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 451898,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/Neg_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 733,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/OverallSummary_BBOX_Q2FY27_6affc112513529a3b5185bf0.txt",
+   "bytes": 1182,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/Plan_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 7630,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/Pos_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 6675,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q2FY27/TTMetaData_BBOX_Q2FY27_6affc112513529a3b5185bf0.json",
+   "bytes": 291,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/Clusters_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 5925,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/Exec_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 5671,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/Main_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 394744,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/Neg_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 636,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/OverallSummary_BBOX_Q1FY27_6a87c8968509acd766341fcc.txt",
+   "bytes": 1224,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/Plan_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 14314,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/Pos_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 6420,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/BBOX/Q1FY27/TTMetaData_BBOX_Q1FY27_6a87c8968509acd766341fcc.json",
+   "bytes": 291,
+   "status": "kept"
+  }
+ ]
+}

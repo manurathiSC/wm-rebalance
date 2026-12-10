@@ -1,0 +1,27 @@
+# Dec-26 rebalance inputs, filled by Claude 2026-12-08 from the Dec-26 work (manager to confirm the rebalance date).
+cycle: 2026Q4
+rebalance_date:                       # asked at the decision-log step (stage 10)
+cutoff_date: 2026-12-03               # kept = Metal's frozen return attribution; workbook prices are to 2-Dec (1-day gap shown in reports)
+results_quarter: Q2FY27
+results_cutoff: 2026-10-15            # as used by the Metal and Realty freshness audits
+last_rebalance:                       # from smallcase_meta.last_rebalanced
+  SCTR_0008: 2026-09-16
+  SCTR_0010: 2026-09-16
+  SCTR_0005: 2026-09-16             # Redash 1235 rebalance date (smallcase_meta shows 17-Sep); confirmed by the manager 2026-12-09
+  SCNM_0027: 2026-09-17
+drive_folder: "G:/.shortcut-targets-by-id/0B7f_UMMZHM_JNXljMVVXY2VPcHM/Investment Research_N/Smallcases/Rebalance support/Dec 2026/"
+model_workbook: summary_data_2026-12-03_mf_2_5_non_model.xlsx   # numbers of record = the 8-Dec freeze in data/workbook/.
+                                      # The Drive file was changed on 9-Dec 12:24: IGNORE it for Dec-26 (manager 2026-12-09); never re-freeze.
+db_rebal_date: 2026-12-04             # rebal_data_bank snapshot for net debt + 5y EPS (handoff 2026-12-09 verified on this date)
+other_files:
+  negative_list: Negative list.xlsm
+  data_bank: Rebalance data bank.xlsm
+  asm: ASM stocks.xlsm
+  gsm: GSM stocks.xlsm
+watchlist:
+  metal: []
+  realty: []
+  infra: []
+  ai_dc: []
+portfolios: [metal, realty, infra, ai_dc]
+notes: "Setup quarter for Infra and AI & DC (first theses, first universe, TD Power / KRN / Black Box exceptions)."

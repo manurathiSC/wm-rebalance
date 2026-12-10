@@ -1,0 +1,103 @@
+{
+  "part": "combined",
+  "ticker": "SIEMENS",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 4,
+  "brs": 6,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "bos",
+    "value": 4
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for SIEMENS in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for SIEMENS in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Both brokers maintain non-bullish stances (PL: Hold, TP INR3,831 vs CMP INR4,011; MOFS: Neutral, TP INR3,600 vs CMP INR4,011, ~10% downside), signaling limited upside conviction",
+      "Named upside elements are broad and contingent (Smart Infra spending, order-book strength, automation inflows), not tied to specific trigger dates or events",
+      "Mobility catalyst framed as a \"progressive ramp-up of locomotive deliveries\" without concrete timing; DI recovery depends on improved localization and easing input costs",
+      "PL highlights completed LVM business sale and a one-time Mobility gain — historical/one-off items rather than forward catalysts",
+      "MOFS cut estimates by 8%/2% (FY27/FY28) and still values at 45x Sep’28E, indicating optimism is tempered by margin/currency headwinds rather than a differentiated upside thesis"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: governance overhang from related-party transactions with the parent at lower-than-market valuations (MOFS) that could weigh on stock performance",
+      "Material margin risk from commodity inflation and INR depreciation cited by both brokers; PL reports EBITDA margin compression of 430 bps to 8.4% with adj. EBITDA down 24.2% YoY",
+      "MOFS explicitly cuts FY27/FY28 estimates by 8%/2% to bake in commodity and currency volatility, underscoring sensitivity of earnings to these cost headwinds",
+      "Execution risks highlighted: aggressive bidding could compress margins; Mobility delivery ramp and DI localization are necessary for recovery but uncertain in timing (MOFS)",
+      "PL flags working-capital and cash-flow volatility as a headwind to free cash flow and valuation support; broker sentiment is aligned (Hold/Neutral) with no rating conflict"
+    ],
+    "nps": [
+      "Supreme Court dismissed the Tax Department's SLP against Siemens (2026-08-20), conclusively resolving litigation in Siemens' favor and removing a potential financial liability/uncertainty — a company-specific, credible positive legal outcome",
+      "Q1 FY2027 performance: revenue up 14.8% to INR 47.14 billion, new orders up 16.5% to INR 6,328 crore, order backlog up 9.6% to INR 46,670 crore, and net profit at INR 21.43 billion aided by a one-time INR 2,099 crore gain from the LVM business sale — evidencing robust demand and balance-sheet strengthening",
+      "Named order win: propulsion systems and TCMS for 12 trainsets for the Pune Metro extension via Titagarh Rail Systems (2026-06-15), reinforcing Mobility and local manufacturing under 'Make in India'",
+      "Additional product tender award for a Sinumerik machine control panel (2026-06-14) indicates ongoing commercial activity, albeit smaller in scale"
+    ],
+    "nns": [
+      "No articles in the window cleared the negative-margin filter (margin ≤ −0.2) — the news flow lacked company-specific negative developments",
+      "No enforcement action, fraud/accounting allegation, default, or bankruptcy was reported; the only legal item (Supreme Court SLP) was resolved favorably for Siemens",
+      "While Q1 noted margin pressure from commodity prices, FX, and materials, this was embedded in otherwise positive results and not presented as a standalone adverse event in the coverage"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 26,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for SIEMENS in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SIEMENS/broker/Q1FY27/score_ae81579127e31c707ef6a7c8_n2.json",
+      "anchor_date": "2026-08-12",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "ae81579127e31c707ef6a7c8",
+          "83777d722e2c43be19b3a87b"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SIEMENS/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

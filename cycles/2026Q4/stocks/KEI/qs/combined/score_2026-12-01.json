@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "KEI",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "capital goods / electrical equipment (wires & cables)",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 8,
+  "brs": 7,
+  "nps": 7,
+  "nns": 5,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 5
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Delivered Q2 FY27 net sales of INR 3,776 crores, up 38.5% YoY; H1 growth ~31% with EBITDA margin ~11%, evidencing momentum already delivered",
+      "Order book disclosed at INR 4,927 crores (Wire & Cable) plus INR 258 crores (EPC), including INR 991 crores of export orders with ~50% from the U.S. and 3–4 month conversion visibility",
+      "Sanand ramp underway with cumulative capex at INR 1,876 crores and monthly billing around INR 200 crores, targeting INR 250–300 crores/month next quarter",
+      "Management reaffirmed >25% revenue growth for the year and 11–12% EBITDA margin guidance, with operating leverage improvement as Sanand utilization rises",
+      "Strengthened go-to-market: retail dealer/distributor mix increased to 59% of sales and active dealers at 2,146, supporting sustained volume growth",
+      "Balance sheet supports growth — debt-free with INR 698 crores cash, enabling internally funded capex of ~INR 600 crores annually over next 3–4 years"
+    ],
+    "rss": [
+      "Near-term margin pressure acknowledged: EBITDA margin guided around 11% for the year due to competition, despite mix/scale levers",
+      "Exports softer near term (H1 export sales INR 834 crores vs INR 846 crores YoY) attributed to war-related disruption",
+      "Inventory and working capital elevated due to Sanand stocking and copper valuation effects; normalization targeted only by March 2027",
+      "EPC wind-down to continue incurring small EBIT losses (INR 5–7 crores) for the next 1–2 quarters",
+      "Mitigations articulated: strong export order book of INR 991 crores with 3–4 month turnover, pricing pass-through via natural hedge and bi-monthly retail price resets",
+      "Financial risk contained by debt-free status and INR 698 crores cash, reducing balance-sheet stress during the ramp"
+    ],
+    "bos": [
+      "Central, company-specific catalyst: Sanand Phase II (EHV/HT) slated to commence commercial production by Mar'27, with MOFS estimating incremental peak revenue potential of INR 15–17b",
+      "Execution milestones with dates/conditions: management guides >25% FY27 revenue growth and ~11% EBITDA margin; brokers cite Sanand utilization ramp and Q3FY27 monthly run-rate as triggers for margin recovery to ~11–12%",
+      "Order-book backed visibility: pending order book of ~INR 51.8–51.9b, including INR 9.9b exports, with PL noting export orders expected to be executed over the next 3–4 months",
+      "Cross-broker corroboration on the same thesis: PL, MOFS and Nuvama all anchor upside to Sanand ramp-up, EHV contribution and C&W margin improvement alongside export traction",
+      "Buy ratings with material upside: PL Buy TP INR 5,961 (35x Sep'28E), MOFS Buy TP INR 5,180 (40x FY28E), Nuvama Buy TP INR 5,580 vs CMP ~INR 3,880–4,240, signaling conviction despite near-term execution caveats"
+    ],
+    "brs": [
+      "Most material broker-flagged risk: Sanand ramp-up execution — PL warns utilization may remain below target, impeding margin recovery; MOFS flags timely commissioning/stabilization as key",
+      "Working-capital/inventory strain tied to the new plant: PL highlights inventory build and potential cash-flow pressure; Nuvama reports working capital at 108 days (+16 days) on higher inventories",
+      "EPC drag persists: MOFS expects residual EPC losses (INR 50–70m/quarter) and Nuvama reports a -INR 89m EPC loss in the quarter, weighing on consolidated profitability",
+      "Export concentration: PL/MOFS note large US share in export orders, raising demand/execution sensitivity",
+      "Valuation/execution sensitivity acknowledged by brokers: MOFS cut TP to INR 5,180 and cautions that any slippage in C&W margins or Sanand ramp would pressure the implied multiple and returns"
+    ],
+    "nps": [
+      "2026-10-22: Positive analyst coverage — Jefferies India maintained Buy with a ₹6,150 PT (45–58% implied upside); median PT from 23 brokers at ₹5,821; analysts project 19%+ medium-term EPS CAGR; management updated FY27E guidance to ~25% revenue growth and ~11% margin",
+      "2026-10-22: Strategic expansion detail — KEI is one of only two domestic players in EHV cables; capacity expansion at Sanand to commence in phases from Dec-2025; positioned to benefit from a projected 2.6x rise in power transmission capex (FY26E–30E); order book ₹5,185 crore",
+      "2026-10-22: Broad-based growth drivers — domestic W&C revenue up 46% YoY, exports up 7% YoY; retail mix rose to 59% with 2,146 dealers, supporting sustained growth",
+      "2026-10-08: Favourable tax outcome — tax demand reduced to ₹22.3 million, a company-specific positive resolution"
+    ],
+    "nns": [
+      "2026-10-22: Stock fell 10–11.5% to a nine‑month/near 52‑week low on heavy volumes after Q2 FY27, driven by margins below expectations in cables & wires despite strong YoY growth; EBITDA margin reported ~10–10.62%",
+      "2026-09-11: Jefferies cut price target citing increasing competition concerns — a company‑specific headwind to future profitability",
+      "2026-10-22: Additional Q2 commentary highlighted margin contraction/being below estimates as the key worry even as revenue/PAT grew and order book stood at ₹5,185 crore, reinforcing that the miss (not sector noise) drove the negative move"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 33,
+      "broker": 40,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": 7
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KEI/concall/Q2FY27/score_6ae411a461c4c8ff4b325daa.json",
+      "anchor_date": "2026-10-29T17:24:55.000Z",
+      "age_days": 33,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6ae411a461c4c8ff4b325daa",
+        "run_name": "KEI_Q2FY27_6ae411a461c4c8ff4b325daa"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KEI/broker/Q2FY27/score_0e031e6ccf39e45c949c4804_n3.json",
+      "anchor_date": "2026-10-22",
+      "age_days": 40,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "0e031e6ccf39e45c949c4804",
+          "26b1a319c2f3bc0aea5a56d0",
+          "032788f039ccd95ec3c26ceb"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/KEI/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

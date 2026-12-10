@@ -1,0 +1,117 @@
+{
+ "ticker": "CEIGALL",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-07-17",
+ "pulled_on": "2026-12-09",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 0,
+  "concall_Q2FY27": 8,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 0,
+  "broker_Q1FY27": 0,
+  "ppt_Q2FY27": 0,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_broker_docs": 0,
+  "news": 28,
+  "comments": 0
+ },
+ "gaps": [
+  "broker: S3 folder aiBrokerReport_output/CEIGALL/Q2FY27/ empty",
+  "ppt: S3 folder aiPPT_output/CEIGALL/Q2FY27/ empty",
+  "broker: DB fallback docs 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/CEIGALL/combined/score_2026-09-07.json",
+   "bytes": 5137,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/Clusters_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 5977,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/Exec_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 4864,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/Main_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 220303,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/Neg_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 1140,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/OverallSummary_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.txt",
+   "bytes": 1244,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/Plan_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 5360,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/Pos_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 6752,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q2FY27/TTMetaData_CEIGALL_Q2FY27_6af68694513529a3b5f7a2dd.json",
+   "bytes": 294,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/Clusters_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 6041,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/Exec_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 3294,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/Main_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 246759,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/Neg_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 562,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/OverallSummary_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.txt",
+   "bytes": 1239,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/Plan_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 4004,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/Pos_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 4343,
+   "status": "downloaded"
+  },
+  {
+   "key": "aiConcall_output/CEIGALL/Q1FY27/TTMetaData_CEIGALL_Q1FY27_6a7fdf938509acd76685e000.json",
+   "bytes": 294,
+   "status": "downloaded"
+  }
+ ]
+}

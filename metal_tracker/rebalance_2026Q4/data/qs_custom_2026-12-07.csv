@@ -1,0 +1,27 @@
+ticker,as_of,target_period,qs,prev_as_of,prev_qs,qs_change,mgs,rss,bos,brs,nps,nns,worst_dim,concall_period,concall_date,broker_period,broker_date,broker_reports,news_date,max_age_days,qs_weighted,flag
+APLAPOLLO,2026-12-01,Q2FY27,5.8,2026-09-07,3.9,1.9,8,4,8,5,7,3,nns,Q2FY27,2026-10-29,Q2FY27,2026-11-25,7,2026-12-01,33,5.8,ok
+SHYAMMETL,2026-12-01,Q2FY27,8.5,2026-09-07,8.5,0.0,8,8,NA,NA,8,10,mgs,Q2FY27,2026-11-07,,,,2026-12-01,24,8.5,"no broker; NA dims bos/brs; caps Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+WELCORP,2026-12-01,Q2FY27,8.2,2026-09-07,7.5,0.7,9,8,8,7,9,8,brs,Q2FY27,2026-11-04,Q2FY27,2026-11-01,1,2026-12-01,30,8.2,ok
+JSL,2026-12-01,Q2FY27,6.7,2026-09-07,7.5,-0.8,7,6,8,7,7,5,nns,Q2FY27,2026-10-28,Q2FY27,2026-10-24,3,2026-12-01,38,6.7,ok
+JSWSTEEL,2026-12-01,Q2FY27,6.8,2026-09-07,7.8,-1.0,8,7,8,6,8,4,nns,Q2FY27,2026-10-29,Q2FY27,2026-10-25,2,2026-12-01,37,6.8,ok
+HINDALCO,2026-12-01,Q2FY27,7.3,2026-09-07,7.2,0.1,8,6,9,7,8,6,rss,Q2FY27,2026-11-12,Q2FY27,2026-11-11,4,2026-12-01,20,7.3,ok
+NMDC,2026-12-01,Q2FY27,6.2,2026-09-07,7.8,-1.6,NA,NA,8,5,8,4,nns,,,Q2FY27,2026-11-14,3,2026-12-01,17,6.2,"no concall; NA dims mgs/rss; caps Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+JINDALSTEL,2026-12-01,Q2FY27,8.0,2026-09-07,7.5,0.5,8,8,9,7,NA,NA,brs,Q2FY27,2026-10-30,Q2FY27,2026-10-25,3,2026-12-01,37,8.0,"NA dims nps/nns; caps Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+SAIL,2026-12-01,Q2FY27,6.5,2026-09-07,7.5,-1.0,6,6,8,6,7,6,mgs,Q2FY27,2026-10-31,Q2FY27,2026-10-29,3,2026-12-01,33,6.5,ok
+MOIL,2026-09-07,Q1FY27,8.2,,,,NA,NA,7,8,8,10,bos,,,Q1FY27,2026-08-03,1,2026-09-07,35,8.2,"target_period Q1FY27 != Q2FY27; no concall; broker period Q1FY27; NA dims mgs/rss; caps Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+NATIONALUM,2026-12-01,Q2FY27,7.8,2026-09-07,7.7,0.1,8,6,9,7,9,8,rss,Q2FY27,2026-11-09,Q2FY27,2026-11-04,2,2026-12-01,27,7.8,ok
+TATASTEEL,2026-12-01,Q2FY27,6.7,2026-09-07,5.9,0.8,8,6,8,6,8,4,nns,Q2FY27,2026-11-12,Q2FY27,2026-11-25,6,2026-12-01,19,6.7,ok
+RATNAMANI,2026-12-01,Q2FY27,7.2,2026-09-07,9.5,-2.3,8,6,NA,NA,5,10,nps,Q2FY27,2026-11-12,,,,2026-12-01,19,7.2,"no broker; NA dims bos/brs; caps Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+JINDALSAW,2026-12-01,Q2FY27,5.8,2026-09-07,5.7,0.1,7,5,7,5,6,5,rss,Q2FY27,2026-10-22,Q2FY27,2026-10-19,1,2026-12-01,43,5.8,ok
+GPIL,2026-12-01,Q2FY27,9.0,2026-09-07,6.2,2.8,NA,NA,NA,NA,8,10,nps,,,,,,2026-12-01,0,9.0,"no concall; no broker; NA dims mgs/rss/bos/brs; caps Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+MAHSEAMLES,2026-09-07,Q1FY27,7.5,,,,NA,NA,NA,NA,6,9,nps,,,,,,2026-09-07,0,7.5,"target_period Q1FY27 != Q2FY27; no concall; no broker; NA dims mgs/rss/bos/brs; caps Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+VENUSPIPES,,,,,,,,,,,,,,,,,,,,,,MISSING in S3
+KSL,2026-09-07,Q1FY27,2.5,,,,NA,NA,NA,NA,2,3,nps,,,,,,2026-09-07,0,2.5,"target_period Q1FY27 != Q2FY27; no concall; no broker; NA dims mgs/rss/bos/brs; caps Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+PTCIL,2026-12-01,Q2FY27,8.5,2026-09-07,9.5,-1.0,NA,NA,8,7,9,10,brs,,,Q2FY27,2026-11-16,1,2026-12-01,15,8.5,"no concall; NA dims mgs/rss; caps Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+USHAMART,2026-12-01,Q2FY27,3.9,2026-09-07,5.9,-2.0,NA,NA,NA,NA,7,2,nns,,,,,,2026-12-01,0,4.5,"no concall; no broker; NA dims mgs/rss/bos/brs; caps NNS capped at 3: ED/CBI enforcement action with asset attachment reported in news theme_details (formal action with real consequence)/Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions/Composite ceiling: worst dimension NNS=2 capped QS at 3.9 (uncapped would be 4.5)"
+GRAVITA,2026-12-01,Q2FY27,7.7,2026-09-07,7.7,0.0,7,6,8,8,7,10,rss,Q2FY27,2026-10-31,Q2FY27,2026-10-29,2,2026-12-01,33,7.7,ok
+JAINREC,2026-12-01,Q2FY27,7.0,2026-09-07,7.2,-0.2,8,6,NA,NA,NA,NA,rss,Q2FY27,2026-11-12,,,,2026-12-01,19,7.0,"no broker; NA dims bos/brs/nps/nns; caps Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+MIDHANI,2026-09-07,Q1FY27,7.2,,,,7,5,8,6,8,9,rss,Q1FY27,2026-08-22,Q1FY27,2026-08-18,1,2026-09-07,20,7.2,target_period Q1FY27 != Q2FY27; concall period Q1FY27; broker period Q1FY27
+SBCL,2026-09-07,Q1FY27,7.8,,,,7,6,NA,NA,8,10,rss,Q1FY27,2026-08-13,,,,2026-09-07,25,7.8,"target_period Q1FY27 != Q2FY27; concall period Q1FY27; no broker; NA dims bos/brs; caps Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+BANSALWIRE,2026-09-07,Q1FY27,7.0,,,,7,7,NA,NA,4,10,nps,Q1FY27,2026-07-28,,,,2026-09-07,41,7.0,"target_period Q1FY27 != Q2FY27; concall period Q1FY27; no broker; NA dims bos/brs; caps Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+VSSL,,,,,,,,,,,,,,,,,,,,,,MISSING in S3

@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "APARINDS",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / electrical equipment — power conductors, cables, specialty oils",
+  "mgs": 8,
+  "rss": 7,
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record order book at INR 12,025 crores as of Sep 30 with clear execution visibility — large portion to execute over next 18 months and ~25% within 2–3 months",
+      "Q2 FY27 new orders of INR 4,725 crores, up 82% YoY, including ~INR 3,000 crores from UK/US utilities; first Z-type conductor order for offshore wind and large OPGW wins (e.g., KPCL ~INR 960 crores)",
+      "Cable order book above INR 30 billion, with nearly INR 1,000 crores tied to Google/Amazon data center projects; Google order >INR 500 crores targeted for execution by March",
+      "Delivered H1 performance at record levels: revenue INR 13,522 crores and EBITDA INR 1,602 crores with margin expansion; Q2 EBITDA margin improved to 11.4%",
+      "Financing tailwind: INR 2,500 crores QIP completed and credit rating upgraded to AA, supporting working-capital capacity and growth execution",
+      "Execution traction cited: delivery of transmission lines from older contracts at an all-time high, reinforcing backlog convertibility"
+    ],
+    "rss": [
+      "Shipment timing/revenue recognition risk: ~INR 800 crores of DDP shipments in transit delayed export recognition; management expects booking in Q3 (bounded but near-term volatility)",
+      "Input-cost and freight inflation remain severe (aluminum premiums at 4-year high; copper/aluminum spikes; freight up 2–3x in some lanes), with mitigation via pricing selectivity and contracted buying but not fully de-risked",
+      "Underlying volume softness: H1 overall volumes down ~8%; oil volumes down ~20% in the quarter due to selective sales and working-capital discipline, indicating throughput constraints",
+      "Execution disruptions: heavy rains cut ~20 days at Silvassa CTC complex; TBCB projects carry strict timelines and delay penalties, heightening timing risk",
+      "Competitive intensity from Chinese exporters in standard products and new domestic entrants raises margin erosion risk; reliance on premium mix/engineering to defend share",
+      "Mitigations articulated but still developing: premiumization (HTLS/OPGW), focus on higher-quality customers, cable EBITDA margin delivery/guidance (11–12%), and balance-sheet strengthening via QIP"
+    ],
+    "bos": [
+      "Record conductor order book of INR120.3bn provides multi-year execution visibility and underpins revenue outlook",
+      "Named higher-margin demand drivers: premium conductors (AL-59, HTLS) and reconductoring tied to revised CEA norms",
+      "Specific customer wins in data-centre cables (Google and Amazon) support premium-product mix and margin resilience",
+      "Proposed overseas expansion via up to US$100mn investment in wholly owned PSPL plus capacity additions expand addressable market",
+      "US SPARC programme (~US$1.9bn federal funding) cited as a policy tailwind for reconductoring demand",
+      "QIP proceeds of INR25bn earmarked for working capital strengthen ability to execute larger orders; SoTP-based TP INR16,674 with Accumulate stance reflects measured but real upside catalysts"
+    ],
+    "brs": [
+      "Management caution that current elevated margins are not a normalised run-rate — a material risk to earnings sustainability and the SoTP-led thesis if premiumisation stalls",
+      "Valuation sensitivity highlighted: Conductors/Cables valued at 43x and Specialty Oil at 18x; any PAT shortfall or multiple compression could materially weaken the TP (PER FY26 65.1x; FY27E 38.1x)",
+      "Working-capital and cash-conversion risk: volatile OCF and forecast FY27E FCF negative at (INR) 8,553mn, exposing the stock to de-rating if cash flow lags earnings",
+      "Execution/timing risks: delayed customer clearances and DDP shipment timing causing US sales volatility and divergence between revenue recognition and cash flows; large-order scheduling risk over 2–3 years",
+      "Macro/competitive headwinds flagged: supply-chain disruptions from Middle East conflict and persistent Chinese competition in non-US markets",
+      "Operational and expansion uncertainties: heavy rainfall disrupted CTC production (~20 days) and uncertainty over timing/scale/finalisation of the PSPL overseas investment"
+    ],
+    "nps": [
+      "Approved further investment of up to USD 100 million in Petroleum Specialties Pte (2026-10-29) — a sizable, company-specific expansion plan that cleared the +0.2 margin filter",
+      "Acquisition: subsidiary to buy 70% of Hebei Jinghuan Cable Co. for ~CNY 24.85–24.9 million (~USD 3.73m) to diversify manufacturing for aluminum overhead conductors across geographies (2026-10-30/11-04) — a concrete, named M&A step within the margin-positive pool",
+      "September quarter results flagged as strong: consolidated PAT INR 4.47 billion and revenue INR 69.31 billion; share price up ~2.6% on the print (2026-10-29) — company-specific performance catalyst within the positive pool",
+      "AI-infrastructure beneficiary coverage (2026-10-14) is largely thematic; noted but not the primary driver compared to the quantified expansion/M&A items"
+    ],
+    "nns": [
+      "No items met the NNS candidate threshold (margin ≤ −0.2); the tax department ‘investigation visit’ article (2026-11-26) carried margin ~−0.1 and the company stated no impact on financials/operations",
+      "No reports in the window of raids, penalties, fraud/accounting allegations, major defaults, or bankruptcy — hence no auto-cap triggers",
+      "Other company-specific coverage in the period was expansionary (USD 100m subsidiary investment approval) and M&A (70% stake in Hebei Jinghuan), with no offsetting adverse developments reported"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 27,
+      "broker": 32,
+      "news": 0
+    },
+    "max_age_days": 32,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/APARINDS/concall/Q2FY27/score_6aecc67cbf0d3c9c4245387f.json",
+      "anchor_date": "2026-11-04T18:11:24.000Z",
+      "age_days": 27,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aecc67cbf0d3c9c4245387f",
+        "run_name": "APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/APARINDS/broker/Q2FY27/score_eecbdfa7a1164b71cebf9146_n1.json",
+      "anchor_date": "2026-10-30",
+      "age_days": 32,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "eecbdfa7a1164b71cebf9146"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/APARINDS/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "part": "combined",
+  "ticker": "SOBHA",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Real estate — residential developer",
+  "mgs": 9,
+  "rss": 7,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 7
+  },
+  "qs": 8.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Record quarterly presales of INR 3,656 crores in Q1 FY27, up 76% YoY, with 2.34 msf sold at INR 15,655/sq ft average realization",
+      "Strong launch sell-through: ~40% of released inventory sold at SOBHA One World launch and ~60% sold at SOBHA Crescent in Q1",
+      "Robust forward pipeline: 20.77 msf across 17 projects; 8.2 msf targeted for launch over the remaining nine months of FY27",
+      "FY27 presales growth guidance of at least 30% reiterated, supported by targeted completions of 6.0–6.5 msf (vs. 5.4 msf last year)",
+      "High earnings visibility: INR 20,553 crores revenue yet to be recognized; receivables ~INR 31,000 crores vs remaining costs ~INR 19,000 crores implying ~INR 12,000 crores margin cash flow",
+      "Balance sheet strength supports growth: net cash ~INR 659 crores; net debt expected around zero; average borrowing cost 7.62%",
+      "Profitability inflection guided: EBITDA margin expected to rise from ~9.7% now to ~17–20% by Q4 with higher-margin handovers"
+    ],
+    "rss": [
+      "Softer collections in Q1 due to late-quarter sales and labor shortages delaying milestone achievements and billing; management expects normalization as bookings convert",
+      "Structural margin headwind disclosed from mix shift toward joint development projects and absence of prior high-contribution land-owned projects",
+      "Mitigation articulated: sequential margin improvement expected in H2 with higher-margin handovers; Q3/Q4 guided stronger (EBITDA margin ~17–20% by Q4)",
+      "Cost pressure note: 60% minimum wage hike in Karnataka viewed as absorbable within project budgets by management",
+      "Financial risk contained: net cash position (~INR 659 crores) and plan to keep net debt around zero; NCD drawdowns tied to acquisitions rather than liquidity stress",
+      "No legal, regulatory, or governance issues acknowledged on the call"
+    ],
+    "bos": [
+      "All three brokers rate Buy with meaningful upside: MOFSL TP INR 1,820 (+25%), Choice TP INR 1,840 (+26.4%), Nuvama TP INR 1,702 (+18%)",
+      "Specific, quantified launch catalysts: FY27 plan to launch ~8.2 msf across nine projects with GDV ~INR 120b (Choice) and an overall upcoming pipeline of 20.8 msf with GDV INR 296b across 17 projects (MOFSL), with tranches expected in FY27",
+      "Strong, company-specific demand signal: 1QFY27 pre-sales INR 36.6b, +76% YoY, led by Bengaluru and the >INR50m luxury band, lifting realizations (MOFSL)",
+      "Visibility from inventory monetisation: 14.94 msf existing inventory expected to drive INR 192.24b in pre-sales (Choice)",
+      "Operational margin catalyst identified: completion of high-margin projects with an EBITDA margin target of 17–20% by end-FY27 (MOFSL)",
+      "Funding in place to support growth: board-approved private NCD program up to INR 10b for land and expansion (Choice)",
+      "Cross-broker corroboration on thesis focus: Nuvama emphasizes continued large-scale launches, improving realizations, and Bengaluru-driven volumes"
+    ],
+    "brs": [
+      "Worst broker-flagged risk centers on cash-flow/liquidity: MOFSL cites delayed milestone collections, back-ended launches, and higher planned land payments potentially rising to INR 15–16b, alongside net operational cash flow deterioration in the quarter",
+      "Concentration and demand-mix risks: heavy reliance on Bengaluru and the >INR50m luxury segment increases sensitivity to high-end demand (MOFSL)",
+      "Execution/collection timing risks flagged as central: delays in launch execution or completions and weakening collections due to timing or labor shortages (Choice)",
+      "Macro/regulatory demand risks acknowledged without specific enforcement: broad-based slowdown and probable regulatory changes (Choice); demand sensitivity to customer response and geopolitical sentiment (Nuvama)",
+      "Despite these risks, broker sentiment is aligned on Buy with no governance or fraud flags, indicating risks are material but viewed as manageable"
+    ],
+    "nps": [
+      "Record Q1 FY27 pre-sales of Rs 3,656 crore (+76% YoY; ~+70% QoQ) with 6.89 mn sq ft launched and avg realization up 9% YoY — explicitly cited as exceeding analyst expectations (2026-07-06 articles)",
+      "FY26 highest-ever annual pre-sales of ₹8,140 crore (+30% YoY) with management guiding ~30% pre-sales growth in FY27 and a heavy H1 launch pipeline (~1 crore sq ft) plus 2 crore sq ft over 4–6 quarters (2026-07-07)",
+      "Project launch catalysts support future sales: SOBHA OneWorld (Greater Whitefield, integrated township) and new city launches like SOBHA Elysia in GIFT City and debut in Mumbai with SOBHA Inizio Parel, indicating geographic expansion (2026-06-12, 2026-07-27, 2026-06-19)",
+      "Broker support: Kotak Securities 'ADD' with fair value ₹1,700 vs CMP ₹1,460 and attractive ~7.4x FY27E EV/EBITDA adds credibility to the positive momentum (2026-07-07)"
+    ],
+    "nns": [
+      "No news in the window reports enforcement actions (CBI/IT/SEBI/ED), fraud/accounting issues, or defaults/bankruptcy — auto-cap triggers are absent across the set",
+      "A marginally negative-toned item notes stock underperformance vs Nifty Realty in 2026 (0.5% vs 2%) but frames outlook as improving; this is not a concrete adverse event (2026-07-06)",
+      "Consideration of NCD issuance via private placement is disclosed without terms or stress indicators, reading neutral rather than a liquidity concern (2026-07-14)",
+      "Broader coverage is dominated by sales outperformance, launches, and market education/promotions, with no company-specific operational setbacks or regulatory disputes identified in the window"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 42,
+      "broker": 48,
+      "news": 0
+    },
+    "max_age_days": 48,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SOBHA/concall/Q1FY27/score_6a68249401da9335ff482880.json",
+      "anchor_date": "2026-07-27T15:02:32.000Z",
+      "age_days": 42,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a68249401da9335ff482880",
+        "run_name": "SOBHA_Q1FY27_6a68249401da9335ff482880"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SOBHA/broker/Q1FY27/score_436706f3dcfb996a31406c9f_n3.json",
+      "anchor_date": "2026-07-21",
+      "age_days": 48,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "436706f3dcfb996a31406c9f",
+          "77e05cc08c63a67c07aeab38",
+          "6690ac18bb7a866b0dafbd16"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SOBHA/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

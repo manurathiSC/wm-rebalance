@@ -1,0 +1,99 @@
+{
+  "part": "combined",
+  "ticker": "WAAREERTL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "capital goods / renewables EPC",
+  "mgs": 8,
+  "rss": 6,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.0,
+  "na_dimensions": [
+    "bos",
+    "brs",
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS, NPS, NNS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Unexecuted order book of ~₹5,300 crore with 12–18 months execution visibility; ~₹925 crore already executed from backlog",
+      "Strong execution in Q1 with 888.81 MWp completed; handling very large packages (2 GW, 1 GW, 500 MW) across 7–8 states",
+      "Q1 FY27 revenue ₹924.25 crore (+53.23% YoY), EBITDA ₹173.48 crore, PAT ₹118.97 crore (+37.7% YoY) — delivered, not just guided",
+      "Acquired 55% of Associated Power Structures, expanding into T&D and integrated EPC; adds 108,000 MTPA manufacturing capacity",
+      "Active pipeline pursued of ~27 GW domestically and ~10 GW internationally with expectation of conversion in coming quarters",
+      "Recurring/adjacent platforms expanding: O&M at ~1.15 GWp; IPP assets of 82 MWp in financials with ~198 MWp pipeline; ~₹200 crore BESS orders unexecuted and bidding activity ongoing"
+    ],
+    "rss": [
+      "Consolidated margin dilution acknowledged due to lower-margin T&D mix post APSPL consolidation, despite stable/improving standalone EPC margins",
+      "APSPL acquisition funded ~75% by debt, with management flagging added interest burden to flow through in coming quarters",
+      "Management expects process improvements and cost reductions to support margins but did not quantify the impact; mitigation remains unproven",
+      "Acknowledged tougher competition and solar overcapacity; stated intent to bid only where profitability thresholds are met",
+      "Operating cash flow expected to remain intact, but fundraising/finance costs will weigh as business expands",
+      "No legal, regulatory, or governance issues disclosed; working capital cycle guided at ~60–90 days and BESS margins expected broadly in line with overall profile"
+    ],
+    "bos": [
+      "no broker score found for WAAREERTL"
+    ],
+    "brs": [
+      "no broker score found for WAAREERTL"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 39,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 39,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREERTL/concall/Q1FY27/score_6a6c191501da9335ffb5c7b5.json",
+      "anchor_date": "2026-07-30T17:47:01.000Z",
+      "age_days": 39,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6c191501da9335ffb5c7b5",
+        "run_name": "WAAREERTL_Q1FY27_6a6c191501da9335ffb5c7b5"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for WAAREERTL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/WAAREERTL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:17+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

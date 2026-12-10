@@ -1,0 +1,87 @@
+{
+  "part": "combined",
+  "ticker": "GPIL",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for GPIL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for GPIL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score found for GPIL"
+    ],
+    "brs": [
+      "no broker score found for GPIL"
+    ],
+    "nps": [
+      "Board-approved strategic capex and investments (2026-11-13): INR 2.45 bn total, including INR 1.35 bn for a 3 GWh BESS project in Maharashtra and INR 1.10 bn additional investment in subsidiary GNEPL for C&I energy storage — a company-specific diversification into energy/storage that cleared the +0.2 margin filter",
+      "Additional modernization/expansion capex (2026-11-13): INR 1.0 bn for a new container manufacturing line, INR 1.0 bn for 50 EV dumpers to enhance logistics, and INR 0.2 bn into GESPL for EPC — concrete, named spending toward growth initiatives",
+      "Consent to Operate for enhanced SMS capacity (2026-10-28): regulatory approval from Chhattisgarh Environment Conservation Board to operate increased Steel Melting Shop capacity from 525,000 to 575,000 MTPA, enabling higher output",
+      "Environmental clearance in Maharashtra (2026-10-06): fresh approval from the Environment Ministry for an industrial building supporting capacity expansion; shares rose ~2% on the news",
+      "Operational facilitation at Ari Dongri mines (2026-11-19): permission to fell trees over 60.84 hectares for overburden and mine refuse dumping, easing ongoing iron ore mining operations"
+    ],
+    "nns": [
+      "No articles met the NNS margin filter (margin ≤ −0.2); coverage was positive or neutral, centered on approvals and capex",
+      "No enforcement actions (CBI/IT/SEBI/ED), fraud/accounting allegations, or default/bankruptcy were reported in any item within the window",
+      "Regulatory items were approvals that expand operating capacity (e.g., SMS capacity consent, environmental clearance), not penalties or restrictions",
+      "Financial coverage of Q2 results (revenue INR 16,315.3 mn; net profit INR 847 mn) was neutral and did not report misses, disputes, or adverse events"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for GPIL in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score found for GPIL"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GPIL/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

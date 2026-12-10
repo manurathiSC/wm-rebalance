@@ -1,0 +1,116 @@
+{
+  "part": "combined",
+  "ticker": "NCC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "EPC / infrastructure construction",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 7,
+  "brs": 7,
+  "nps": 7,
+  "nns": 10,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book at ~INR 81,214 crores as of 30 June 2026 with slow/non-moving jobs excluded; book-to-bill ~3.5x providing multi-year visibility and active executability across seven divisions",
+      "Record Q1 with consolidated revenue of INR 5,842 crores (+12% YoY) and consolidated EBITDA margin improving to 9.4% from 8.8%, evidencing execution momentum",
+      "FY27 guidance articulated: order inflows INR 22,000–25,000 crores, revenue growth 8%–10%, EBITDA margin 8.5%–9.0% — constructive outlook backed by delivered Q1 performance",
+      "New order inflows of INR 3,889 crores in Q1 (INR 4,542 crores including July) with contribution expected from Q3, supporting near-term execution",
+      "Smart meter program ~45% installed; capex fully funded with no further equity requirement, O&M revenue to begin post-March 2027 (every 1 lakh meters ~INR 1 crore O&M), underwritten at 18% IRR",
+      "Large prospective bid pipeline (~INR 2.5 lakh crores) and mobilization/progress on key projects (e.g., Ken-Betwa; BharatNet execution moving), reinforcing continuity of work"
+    ],
+    "rss": [
+      "Leverage/liquidity pressure: consolidated debt rose to INR 4,020 crores (net debt INR 3,513 crores); standalone net debt INR 2,008 crores; cash and cash equivalents declined to INR 402 crores",
+      "BharatNet fixed-price exposure (balance order book ~INR 6,500 crores) faces OFC/aluminum/copper/petroleum-linked cost inflation; management acknowledged current OFC prices could reduce profitability and potentially lead to losses if persistent",
+      "JJM collection risk: UP water receivables INR 1,043 crores with only INR 110 crores collected in Q1; broader JJM receivables INR 2,771 crores; dependence on timely client fund releases and sub judice disputes",
+      "Unbilled revenue elevated at INR 7,414 crores (~38% of revenue), indicating working capital intensity and cash-conversion risk",
+      "Standalone profitability softened despite revenue growth: PBT margin fell to 5.12% (from 5.43%) and PAT margin to 3.8% (from 4.29%), signaling earnings strain",
+      "Mitigations noted but not yet proven: ~81% of contracts have price-escalation clauses; July JJM collections of INR 413 crores; ongoing discussions with authorities on BharatNet pricing/supply issues"
+    ],
+    "bos": [
+      "BUY rating with unchanged TP INR 195 vs CMP INR 146 implies clear upside, explicitly anchored to FY27 guidance and earnings recovery",
+      "Specific, quantifiable catalysts: FY27 EBITDA margin guidance of 8.5–9.0% and order inflow target of INR 220–250bn",
+      "Large multi-year backlog supports visibility — consolidated order book INR 812bn (book-to-bill ~3.5x); standalone INR 713bn (~4x TTM revenue)",
+      "Execution evidence: Q1FY27 outperformance with Sales INR 49,115mn and EBITDA INR 4,425mn; improving collections from JJM (INR 6.1bn in Q1FY27) and smart meter ramp seen as incremental drivers"
+    ],
+    "brs": [
+      "Single most material risk flagged is working-capital/collections timing: elevated unbilled revenue of INR 74.1bn (38% of annualised revenue) and milestone-billing exposure could strain cash flows and raise leverage if milestones slip",
+      "Leverage sensitivity highlighted — debt trajectory depends on EPC vs asset-backed mix; broker notes a recent uptick with standalone debt cited at INR 24.1bn in Q1FY27 and net debt exhibit at INR 20.08bn, tied to smart-meter funding/capex",
+      "Dependence on government fund releases, approvals, and RoW/land clearances could delay revenue recognition and execution",
+      "Despite these real operational risks, the broker maintains BUY and points to normalization in JJM collections (INR 6.1bn in Q1FY27) and FY27 deleveraging expectations, indicating risks are manageable and not governance/regulatory in nature"
+    ],
+    "nps": [
+      "2026-07-31: NCC reported three new orders totaling Rs 10.53 billion; a clear, company-specific order intake update that expands the backlog (margin +0.9)",
+      "2026-08-31: Announced three additional orders worth Rs 4.3 billion, reinforcing pipeline visibility (margin +0.85)",
+      "2026-06-30: Disclosed new orders of Rs 5.35 billion, adding to future revenue potential (margin +0.85)",
+      "2026-08-07: Quarterly profit rise noted with a 2.1% pre-open share gain; a company-specific positive with market confirmation (margin +0.85)",
+      "Duplicate monthly order-win notices (June and July) were treated as a single underlying update each and not double-counted"
+    ],
+    "nns": [
+      "No articles in the window had margin ≤ -0.2; no company-specific negative developments were reported",
+      "AGM scrutinizer’s report/voting results and investor presentation/analyst call transcript notices are routine governance/administrative items with neutral tone",
+      "Related party transactions were disclosed as board-approved and on an arm’s-length basis; no dispute, penalty, or allegation indicated",
+      "No mentions of enforcement actions (CBI/SEBI/IT/ED), fraud/accounting issues, defaults, or operational incidents; hence no auto-caps triggered and news flow appears clean"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 27,
+      "broker": 30,
+      "news": 0
+    },
+    "max_age_days": 30,
+    "concall_minus_broker_days": 3
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NCC/concall/Q1FY27/score_6a7beb194f55f1397988952f.json",
+      "anchor_date": "2026-08-11T17:13:51.000Z",
+      "age_days": 27,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7beb194f55f1397988952f",
+        "run_name": "NCC_Q1FY27_6a7beb194f55f1397988952f"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NCC/broker/Q1FY27/score_7c6ca04495258d8a99161b96_n1.json",
+      "anchor_date": "2026-08-08",
+      "age_days": 30,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "7c6ca04495258d8a99161b96"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NCC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

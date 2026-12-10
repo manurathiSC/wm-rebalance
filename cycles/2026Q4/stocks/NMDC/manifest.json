@@ -1,0 +1,107 @@
+{
+ "ticker": "NMDC",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 0,
+  "broker_Q2FY27": 6,
+  "broker_Q1FY27": 4,
+  "ppt_Q2FY27": 2,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 17,
+  "comments": 2
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/NMDC/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/NMDC/combined/score_2026-09-07.json",
+   "bytes": 6621,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/NMDC/combined/score_2026-12-01.json",
+   "bytes": 5744,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/NMDC/broker/Q2FY27/score_94d0b071841b8c67e405745a_n3.json",
+   "bytes": 2493,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q2FY27/Main_NMDC_Q2FY27_4539f54b8f53a85ab1870b33.json",
+   "bytes": 49190,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q2FY27/Main_NMDC_Q2FY27_6758926e191ae67fd6c1a569.json",
+   "bytes": 32776,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q2FY27/Main_NMDC_Q2FY27_94d0b071841b8c67e405745a.json",
+   "bytes": 46982,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q2FY27/Metadata_NMDC_Q2FY27_4539f54b8f53a85ab1870b33.json",
+   "bytes": 364,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q2FY27/Metadata_NMDC_Q2FY27_6758926e191ae67fd6c1a569.json",
+   "bytes": 346,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q2FY27/Metadata_NMDC_Q2FY27_94d0b071841b8c67e405745a.json",
+   "bytes": 348,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q1FY27/Main_NMDC_Q1FY27_8279b3448469c35107ff0ff6.json",
+   "bytes": 30086,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q1FY27/Main_NMDC_Q1FY27_94c8abe30add913bbd4d1529.json",
+   "bytes": 63661,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q1FY27/Metadata_NMDC_Q1FY27_8279b3448469c35107ff0ff6.json",
+   "bytes": 381,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/NMDC/Q1FY27/Metadata_NMDC_Q1FY27_94c8abe30add913bbd4d1529.json",
+   "bytes": 364,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/NMDC/Q2FY27/Metadata_NMDC_Q2FY27_ddd46c4d76d864d6e03fbe0a.json",
+   "bytes": 438,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/NMDC/Q2FY27/PPT_NMDC_Q2FY27_ddd46c4d76d864d6e03fbe0a.json",
+   "bytes": 46610,
+   "status": "kept"
+  }
+ ]
+}

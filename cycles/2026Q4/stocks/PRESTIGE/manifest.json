@@ -1,0 +1,177 @@
+{
+ "ticker": "PRESTIGE",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "prev_quarter": "Q1FY27",
+ "news_since": "2026-09-16",
+ "pulled_on": "2026-12-08",
+ "sections": {
+  "qs_combined": [
+   "2026-09-07",
+   "2026-12-01"
+  ],
+  "qs_concall_Q2FY27": 0,
+  "qs_broker_Q2FY27": 1,
+  "concall_Q2FY27": 0,
+  "concall_Q1FY27": 8,
+  "broker_Q2FY27": 10,
+  "broker_Q1FY27": 6,
+  "ppt_Q2FY27": 2,
+  "ppt_Q1FY27": 0,
+  "broker_UNKNOWN": 0,
+  "db_concall_Q2FY27": 0,
+  "news": 22,
+  "comments": 1
+ },
+ "gaps": [
+  "concall: S3 folder aiConcall_output/PRESTIGE/Q2FY27/ empty",
+  "concall: DB fallback rows 0"
+ ],
+ "files": [
+  {
+   "key": "aiQSPanel_output/PRESTIGE/combined/score_2026-09-07.json",
+   "bytes": 8216,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/PRESTIGE/combined/score_2026-12-01.json",
+   "bytes": 6128,
+   "status": "kept/downloaded"
+  },
+  {
+   "key": "aiQSPanel_output/PRESTIGE/broker/Q2FY27/score_b3d1ece273f707220b4f4709_n5.json",
+   "bytes": 2693,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/Clusters_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 6568,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/Exec_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 3486,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/Main_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 444152,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/Neg_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 3617,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/OverallSummary_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.txt",
+   "bytes": 1093,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/Plan_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 8467,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/Pos_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 5116,
+   "status": "kept"
+  },
+  {
+   "key": "aiConcall_output/PRESTIGE/Q1FY27/TTMetaData_PRESTIGE_Q1FY27_6a7402174e7abff3c63b0b34.json",
+   "bytes": 295,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Main_PRESTIGE_Q2FY27_8cbe04e69b5e2ba4b8d61864.json",
+   "bytes": 75991,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Main_PRESTIGE_Q2FY27_9164c8628e082f8edfa3c110.json",
+   "bytes": 49834,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Main_PRESTIGE_Q2FY27_9833bc4f04e029d551dc72ef.json",
+   "bytes": 44301,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Main_PRESTIGE_Q2FY27_98af89a4ea4e905470516ad2.json",
+   "bytes": 32903,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Main_PRESTIGE_Q2FY27_b3d1ece273f707220b4f4709.json",
+   "bytes": 35692,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Metadata_PRESTIGE_Q2FY27_8cbe04e69b5e2ba4b8d61864.json",
+   "bytes": 391,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Metadata_PRESTIGE_Q2FY27_9164c8628e082f8edfa3c110.json",
+   "bytes": 374,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Metadata_PRESTIGE_Q2FY27_9833bc4f04e029d551dc72ef.json",
+   "bytes": 388,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Metadata_PRESTIGE_Q2FY27_98af89a4ea4e905470516ad2.json",
+   "bytes": 375,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q2FY27/Metadata_PRESTIGE_Q2FY27_b3d1ece273f707220b4f4709.json",
+   "bytes": 379,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q1FY27/Main_PRESTIGE_Q1FY27_06ba9ab0edf6ad124038a6e9.json",
+   "bytes": 33481,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q1FY27/Main_PRESTIGE_Q1FY27_18d287e708a8f254471d55e5.json",
+   "bytes": 47020,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q1FY27/Main_PRESTIGE_Q1FY27_65dcb54c236611b4a0b10193.json",
+   "bytes": 49733,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q1FY27/Metadata_PRESTIGE_Q1FY27_06ba9ab0edf6ad124038a6e9.json",
+   "bytes": 374,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q1FY27/Metadata_PRESTIGE_Q1FY27_18d287e708a8f254471d55e5.json",
+   "bytes": 378,
+   "status": "kept"
+  },
+  {
+   "key": "aiBrokerReport_output/PRESTIGE/Q1FY27/Metadata_PRESTIGE_Q1FY27_65dcb54c236611b4a0b10193.json",
+   "bytes": 374,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/PRESTIGE/Q2FY27/Metadata_PRESTIGE_Q2FY27_0ba84d338119704461731960.json",
+   "bytes": 432,
+   "status": "kept"
+  },
+  {
+   "key": "aiPPT_output/PRESTIGE/Q2FY27/PPT_PRESTIGE_Q2FY27_0ba84d338119704461731960.json",
+   "bytes": 191633,
+   "status": "kept"
+  }
+ ]
+}

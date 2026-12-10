@@ -1,0 +1,118 @@
+{
+  "part": "combined",
+  "ticker": "POWERGRID",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Electric utilities — transmission infrastructure",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 7,
+  "brs": 6,
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Won 6 of 19 competitive-bid projects with ~Rs. 2,200 crore gross annual tariff, adding tangible forward revenue",
+      "Works in hand of ~Rs. 1.75 lakh crore and a bidding pipeline of ~Rs. 1.19 lakh crore provide multi-year execution visibility",
+      "Q1 capitalization accelerated to Rs. 5,277 crore vs. Rs. 1,683 crore in the prior quarter, tracking ahead of Rs. 30,000 crore annual guidance",
+      "Entered the first synchronous condenser project, opening a new grid-support asset class beyond traditional transmission",
+      "Collections remain robust (104% realization; receivable days improved to 12), supporting self-funded growth and consistent execution"
+    ],
+    "rss": [
+      "Q1 profit diluted by ~Rs. 560 crore due to regulatory timing mechanics rather than operational weakness",
+      "Mitigations inherent in the regime: tariff accrual post-commissioning, deemed-DOCO for TBCB, interim interest at SBI MCLR +150 bps, and FX losses treated as pass-through",
+      "About Rs. 300 crore of RTM revenue expected to accrue once deemed-DOCO approvals are received, indicating timing-related recovery",
+      "Execution and input risks acknowledged, but management cites easing supply constraints and broader OEM participation improving delivery timelines and pricing",
+      "Strong collections (104% realization) and receivable days at 12 suggest limited counterparty/credit risk; no legal/regulatory enforcement or governance issues acknowledged on the call"
+    ],
+    "bos": [
+      "ICICI Securities maintains BUY with TP INR 360 vs CMP INR 272 (+32%), tying upside to FY27 guidance delivery (capex INR 370bn; commissioning INR 300bn) and a large work-in-hand of INR 1.76trn with ~INR 1.2trn bid pipeline",
+      "Specific near-term catalyst named by ICICI: expectation of two HVDC project awards in the year; upside triggers include higher-than-expected commissioning/margins and ramp-up in bidding activity (incl. HVDC awards)",
+      "PL Capital retains BUY (TP INR 331) citing Q1 order win INR 105bn and works-in-hand INR 1.7trn, and flags upside to FY27E capitalisation if execution accelerates; ~4% dividend yield supports total returns",
+      "Cross-broker corroboration on execution/capitalisation as triggers: Nuvama ties upside to meeting/exceeding FY27/28 capitalisation guidance (INR 300bn/INR 350bn) and successful HVDC/TBCB execution (Barmer HVDC bid submitted)",
+      "Emerging regulated avenues (BESS via CERC amendment; ~21 HVDC projects in pipeline) cited by PL Capital/Nuvama add identifiable optionality beyond generic sector growth"
+    ],
+    "brs": [
+      "Structural return risk highlighted by Nuvama: rising share of lower-yield TBCB projects could drive down IRRs and weigh on core RoE, limiting rerating (HOLD, TP INR 283)",
+      "Regulatory/tariff risks flagged across brokers: ICICI notes a negative INR 2.3bn profit impact from reduced interest on differential tariff (CERC orders); PL Capital warns that CERC outcomes can materially affect reported PAT",
+      "Execution/award timing risk repeatedly cited: ICICI lists delays in project execution/awards; Nuvama flags land/RoW issues and long HVDC construction periods delaying revenue recognition",
+      "Financing/leverage and accounting drag risks from PL Capital: rising depreciation and interim interest on newly commissioned assets depress near-term profits; leverage could rise if capex stays high and capitalisation slows",
+      "Operational supply-side risk present: Nuvama notes equipment supply constraints can slow commissioning, though easing trends are observed",
+      "Some divergence in broker stance (2x BUY vs 1x HOLD) indicates these risks temper the upside case rather than being merely generic"
+    ],
+    "nps": [
+      "Declared successful bidder for an inter-state transmission project under TBCB with quoted annual transmission charges of Rs 32.44 billion (article dated 2026-09-02) — a large, company-specific order win that directly adds future regulated revenue",
+      "Won a BOOT-based inter-state transmission project in Gujarat with annual transmission charges of Rs 11.52 billion (2026-09-03) — incremental confirmation of strong order inflows",
+      "Secured JPY 80 billion green loan financing from JBIC and co-lenders for the Khavda–Nagpur HVDC project (multiple reports 2026-07-06 to 2026-07-14) — a major, ring-fenced funding milestone enabling a flagship project",
+      "Prime Minister inaugurated/dedicated POWERGRID projects worth ~Rs 4,370 crore and laid foundation for an additional Rs 5,550 crore REZ transmission system (2026-08-04) — high-visibility commissioning pipeline tied to renewable integration",
+      "Q1 FY2026-27 reported consolidated PAT of Rs 3,598 crore and system availability at ~99.80% (2026-08-07) — supportive operating/financial delivery amid expansion"
+    ],
+    "nns": [
+      "Post-results coverage flagged a 0.88% YoY drop in Q1 profit to Rs 35.98 billion with the stock down ~2.8–3.27% on the day (2026-08-06) — a real, company-specific near-term earnings softness",
+      "Broker commentary in the same piece cited delays in capitalization and a higher equity base as near-term drags on earnings momentum (2026-08-06)",
+      "No enforcement actions, fraud allegations, or default/bankruptcy reported in the window — negatives are operational/near-term rather than severe or structural"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 24,
+      "broker": 29,
+      "news": 0
+    },
+    "max_age_days": 29,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERGRID/concall/Q1FY27/score_6a7fdf9c8509acd76686e05d.json",
+      "anchor_date": "2026-08-14T18:51:19.000Z",
+      "age_days": 24,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a7fdf9c8509acd76686e05d",
+        "run_name": "POWERGRID_Q1FY27_6a7fdf9c8509acd76686e05d"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERGRID/broker/Q1FY27/score_d102ca2f3a8c2a70d316109b_n3.json",
+      "anchor_date": "2026-08-09",
+      "age_days": 29,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 3,
+        "doc_ids": [
+          "d102ca2f3a8c2a70d316109b",
+          "acbee4a56232dd24b740bc71",
+          "87f19f622781a49a29bf1e4a"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/POWERGRID/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

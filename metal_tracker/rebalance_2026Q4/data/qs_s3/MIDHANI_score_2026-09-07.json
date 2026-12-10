@@ -1,0 +1,117 @@
+{
+  "part": "combined",
+  "ticker": "MIDHANI",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Specialty metals and alloys for defense/aerospace (industrial/capital goods)",
+  "mgs": 7,
+  "rss": 5,
+  "bos": 8,
+  "brs": 6,
+  "nps": 8,
+  "nns": 9,
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 7.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Order book disclosed at ~Rs. 2,329 crore (66% defense, 21% space/ISRO) providing strong execution visibility",
+      "Delivered Q1FY27 revenue growth of 40.46% YoY to Rs. 239.49 crore and PAT up 27.42% to Rs. 16.31 crore, indicating demand momentum",
+      "Received GE S400 certification enabling in-house testing services with direct monetization and no revenue sharing",
+      "Executed first commercial rolling order for 7000-series aluminum alloy on the wide plate mill; isothermal forging for a fighter aircraft engine program completed",
+      "Secured orders for four grades of super alloys and three grades of titanium alloys; titanium order book around Rs. 600 crore with ramp potential and higher-value mix shift"
+    ],
+    "rss": [
+      "Management acknowledged structural margin reset as business shifts fully to competitive bidding: sustainable EBITDA margin guided down from ~25% toward ~20%",
+      "Near-term margin pressure from input inflation: raw material price variance ~Rs. 13–14 crore and LPG impact ~Rs. 5 crore in Q1; furnaces are LPG-fired, heightening exposure",
+      "Limited pass-through under fixed-term freight/defense contracts, increasing risk of cost absorption when logistics or inputs spike",
+      "Operational constraints in availability/procurement of critical inputs (titanium/super alloy materials) can slow execution and affect mix and timing",
+      "Cancellation of proposed MIDHANI–NALCO aluminum JV plant (Nellore) removes a planned expansion route, indicating setback to diversification"
+    ],
+    "bos": [
+      "Maintained Buy with TP INR 510 (from INR 480) at 40x FY28E EPS and +19% upside signals strong conviction",
+      "GE Aerospace S400 certification already received — a concrete, company-specific catalyst enabling domestic testing and titanium alloy access",
+      "Global OEM export approvals (Rolls-Royce, Boeing, Airbus) expected within ~1 year — a time-bound trigger to open export channels",
+      "Ramp-up of newly commissioned VAR and attainment of NADCAP/NDT certifications cited to unlock qualified aerospace volumes",
+      "Favorable mix shift toward higher-margin titanium/superalloys backed by FY26 titanium melting ~700t and ~INR 6bn titanium orders",
+      "Order visibility underpinned by book-to-bill >1.5x and FY27 execution guidance of ~INR 15bn supporting multi-year revenue visibility"
+    ],
+    "brs": [
+      "Structural shift as nomination-based orders have ceased, moving to competitive bidding with a reset in the margin regime — a material profitability risk highlighted by the broker",
+      "Input-cost and raw-material availability risks explicitly flagged; Q1 adverse RM variance ~INR 140mn and LPG cost impact ~INR 50mn led to lower FY27/28 estimates",
+      "Dependency on timely certifications/OEM approvals; delays would jeopardize expected margin normalization and require guidance reassessment",
+      "Capex programme pending board approval and execution risk; model shows negative FCF in FY27E/FY28E and rising borrowings if working capital doesn’t unwind",
+      "Despite these risks, broker retains Buy, indicating risks are material but considered manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "GE Aerospace S400 approval secured (2026-08-13), with MIDHANI becoming the first Indian company approved for independent/international metallic material laboratory testing — a named, company-specific certification milestone",
+      "Immediate market reaction: share price jumped ~11% on the S400 news, indicating investors view it as materially positive",
+      "Quantified visibility: order book of ₹2,329 crore (~1.8x TTM revenue) and commentary on a strong pipeline support medium-term growth",
+      "Management outlook: guiding ~20% YoY revenue growth for FY27E–FY28E and EBITDA margin improvement to 23–25% (from 18–20%), aided by higher value-added mix and raw-material recycling",
+      "June quarter print disclosed profit of ₹164.7m on revenue of ₹2.39b (2026-08-12), adding company-specific, numbers-backed positive coverage"
+    ],
+    "nns": [
+      "No article in the window has margin ≤ −0.2 — the negative candidate pool is empty",
+      "Scan of all items shows no enforcement actions (CBI/IT/SEBI/ED), fraud/accounting allegations, or default/bankruptcy — no auto-cap triggers",
+      "The only adverse note (temporary EBITDA margin impact from higher raw-material costs) appears within strongly positive coverage and is not a standalone negative development",
+      "All dated items (2026-08-12 to 2026-08-13) focus on certification win, order book/visibility, and quarterly results rather than disputes, investigations, or operational setbacks"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 16,
+      "broker": 20,
+      "news": 0
+    },
+    "max_age_days": 20,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MIDHANI/concall/Q1FY27/score_6a8b377e8509acd766c22d6a.json",
+      "anchor_date": "2026-08-22T10:07:50.000Z",
+      "age_days": 16,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8b377e8509acd766c22d6a",
+        "run_name": "MIDHANI_Q1FY27_6a8b377e8509acd766c22d6a"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MIDHANI/broker/Q1FY27/score_160249753cf9a9151ea870f3_n1.json",
+      "anchor_date": "2026-08-18",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "160249753cf9a9151ea870f3"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/MIDHANI/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

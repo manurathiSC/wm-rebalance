@@ -1,0 +1,107 @@
+{
+  "part": "combined",
+  "ticker": "NMDC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 8,
+  "nps": 9,
+  "nns": 6,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "nns",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for NMDC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for NMDC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "bos": [
+      "Both brokers (Systematix 15 Aug 2026; Motilal Oswal 7 Aug 2026) rate Buy with explicit upside: TP Rs112 vs CMP Rs84 (+33%) and TP Rs98 vs CMP Rs85 (+15%)",
+      "Named, company-specific catalysts: ramp-up of Deposits 4 & 13; commissioning of conveyors and evacuation upgrades (Kirandul–Jagdalpur doubling); increase in EC limit toward 100mtpa",
+      "Product/realisation levers: Vizag blending hub (land ~1,100 acres; approved capex ~INR30b) to command premium; higher mix of branded blended ore and DRI-grade pellets; reduced low‑margin trading",
+      "Operational trajectory is quantified: guidance to approach ~60mt by FY28E; 1QFY27 production 15.1mt vs sales 11.7mt; average realisation Rs5,548/t; lump price Rs6,540/t supporting margin recovery",
+      "Valuation framed with defined mechanics (6.5x–6.7x FY28E EV/EBITDA, net cash add-back), giving a clear re-rating pathway contingent on executing the volume/margin ramp",
+      "Cross-broker corroboration that the volume ramp and logistics improvements are the primary EBITDA/margin drivers"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: adverse global/seaborne iron-ore price slump compressing domestic realisations (both reports cite weak global pricing/import-parity spread compression as a key downside)",
+      "Execution risk on mine development/commissioning and logistics (conveyors, rake movements, Kirandul–Jagdalpur doubling) could delay the volume-led EBITDA ramp",
+      "Regulatory/approval dependency: Environmental Clearance increases toward 100mtpa and potential policy changes could cap or delay volumes",
+      "Capital intensity and cash-flow sensitivity: heavy capex (INR60b FY27; INR70–100b p.a. FY28–30) and working-capital swings could pressure OCF/FCF if assumptions slip, despite a strong net cash position",
+      "Broker sentiment remains aligned on Buy with no governance/legal flags raised, indicating risks are viewed as real but manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "Resolution of Karnataka tax liability: Parliament’s MMDR Amendment Bill, 2026 overrules the Karnataka minerals tax bill, removing a disclosed contingent liability of about ₹15,800 crore for NMDC (article dated 2026-08-19) — a company-specific, thesis-changing de-risking.",
+      "Operational momentum: August 2026 iron ore production rose 21% YoY to 4.07 MT; cumulative 5M FY27 production hit 23.23 MT (+26% YoY) with Kirandul, Bacheli, and Donimalai achieving highest-ever monthly output — strong, quantified performance (2026-09-02/09-01; duplicates deduplicated).",
+      "Diversification into coal: Tokisud (Jharkhand) commissioning expected in Q2; Rohne coking coal block targeting production in FY28 (~2 MT), with coal projected to add ~₹5,000 crore revenue over three years — credible, company-specific growth vector (2026-08-19).",
+      "Higher-margin value-add: Pellet output targeted at 3–3.3 MT in FY27 (from 2.4 MT in FY26), including premium DRI-grade; pellets carry 42–43% EBITDA margins vs ~29% aggregate, supporting margin mix improvement (2026-08-19).",
+      "Strategic setup at GIFT City: incorporation of wholly owned subsidiary NMDC Global IFSC Ltd at the IFSC (GIFT City) to support international financial and business operations, approved by Ministry of Steel and DIPAM — governance/financing optionality (2026-09-02)."
+    ],
+    "nns": [
+      "Weak Q1FY27 update: production growth (+26%) far outpaced offtake (+1.8%), leading to inventory build-up; revenue up ~2% with flat EBITDA amid higher royalty and expenses — a real, company-specific operational/earnings negative (2026-08-19).",
+      "Pricing pressure: two iron ore price cuts totaling >7% in July–August with prices below Q2FY26 averages; near-term iron ore prices expected to stay under pressure due to higher domestic availability, weaker international prices, and slower steel capacity additions (2026-08-19).",
+      "Market reaction and broker stance: shares fell ~14% from 52-week high with price target cut by ICICI Securities and cautious commentary from other brokers; separate article noted a 2.5%–3.6% decline post results on weak offtake and pricing concerns (2026-08-17 & 2026-08-19).",
+      "Earlier report of potential Karnataka retrospective tax exposure (~₹15,786 crore; 2026-08-17) was subsequently addressed by the MMDR Amendment (2026-08-19) removing the liability, so it does not anchor current negative severity.",
+      "No enforcement actions, fraud allegations, or default/bankruptcy reported in the window — no auto-cap triggers; negatives are operational and market-driven rather than legal/regulatory."
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 23,
+      "news": 0
+    },
+    "max_age_days": 23,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for NMDC in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NMDC/broker/Q1FY27/score_8279b3448469c35107ff0ff6_n2.json",
+      "anchor_date": "2026-08-15",
+      "age_days": 23,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "8279b3448469c35107ff0ff6",
+          "94c8abe30add913bbd4d1529"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NMDC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

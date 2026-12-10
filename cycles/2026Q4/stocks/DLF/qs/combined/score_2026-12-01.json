@@ -1,0 +1,113 @@
+{
+  "part": "combined",
+  "ticker": "DLF",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Real estate developer (India)",
+  "mgs": 8,
+  "rss": 8,
+  "bos": 8,
+  "brs": 9,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 8.2,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.2,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "New sales bookings of ~INR 3,800 crores in the quarter, with Aureva effectively sold out and ~INR 1,900 crores recorded in Q2",
+      "Sustained pricing power in super-luxury: Dahlias prices up ~10%, average realizations >INR 1,00,000 per sq ft, South apartments at ~INR 100 crore/unit; cumulative Dahlias sales near 280 units",
+      "Record rental occupancy at 96% by area and 97% by value; DLF rental portfolio guided to exit at INR 175–180 crores per quarter (~INR 750 crores annually) excluding Atrium, with multiple assets commissioned (Atrium, Summit Plaza, Midtown Plaza)",
+      "Strong cash generation and liquidity supporting growth: collections INR 2,780 crores, operating cash flow ~INR 1,858 crores, net cash ~INR 15,100 crores even after ~INR 1,980 crores dividend",
+      "Strategic land bank enhancement executed: cleared encumbrance on 7.06 acres and added 7.48-acre collaboration, expanding Sector 61 to ~36 acres, bolstering future launch potential"
+    ],
+    "rss": [
+      "Seasonal/regulatory construction disruption (labor migration around Chhath and GRAP/AQI curbs) flagged as temporary with at most a quarter-level slippage expected",
+      "Reported revenue suppression attributed to completed-contract accounting and non-consolidation of certain JVs; timing issue rather than underlying demand or execution stress, with inflection guided for FY27–FY28",
+      "Higher other expenses (brokerage/marketing/overheads) tied to development build-out described as broadly normal and guided to remain around recent-quarter averages",
+      "No legal, regulatory, or governance issues acknowledged; company sits on net cash of ~INR 15,100 crores, enhancing resilience",
+      "Rental risk contained: record occupancy and recent commissioning (Atrium, Summit Plaza, Midtown Plaza) support recurring income stability"
+    ],
+    "bos": [
+      "ICICI Securities rates Buy with target price 943 vs CMP 675, indicating +40% upside",
+      "Named, time-bound catalysts: H2FY27 launches picking up, with specific projects Aureva (senior living) and Dahlias (super-luxury)",
+      "Geography-specific pipeline: planned higher-margin launches in Mumbai and Gurugram through remainder of FY27",
+      "Annuity engine catalyst: capex-led expansion of rental business with expected DCCDL rental EBITDA growth to lift recurring income and margins",
+      "Execution footing: near-term sales bookings have strengthened and cashflows support a strong net cash position, underpinning thesis credibility"
+    ],
+    "brs": [
+      "Primary broker-flagged risk is generic end-market softness: weakness in office leasing and residential demand",
+      "No governance, regulatory, or legal issues flagged; no fraud/accounting concerns mentioned",
+      "Balance sheet comfort implied by ‘strong net cash position’, limiting financial risk severity",
+      "Broker sentiment is aligned (Buy) with substantial upside; no cross-broker disagreement evident in this period"
+    ],
+    "nps": [
+      "Strategic JV with Everstone: DLF to invest ~Rs 3,750 crore for a majority stake in a JV targeting at least 20% stake and ~40% economic interest in IREO India Companies; company-specific expansion focused on Delhi/Gurugram; announced Nov 6–9, 2026; clears the +0.2 margin filter",
+      "Mumbai expansion momentum: Phase 1 of The Westpark fully sold out (>Rs 2,300 crore bookings in days) and Phase 2 launch (135 units, starting at Rs 6.9 crore) with MahaRERA registration, signaling strong demand in a new key market",
+      "Robust Q2 FY27 print: consolidated net profit Rs 1,301 crore (+11% YoY), new sales bookings Rs 3,800 crore, revenue Rs 2,298 crore, EBITDA Rs 1,060 crore — company-specific operational strength",
+      "Ultra-luxury senior living success: 'The Aureva' fully sold out, generating Rs 1,985 crore from 172 units, reinforcing pricing power and demand in premium segments"
+    ],
+    "nns": [
+      "Temporary operational headwinds: article cites seasonal labor migration and GRAP restrictions in NCR causing a short-term slowdown in construction activity/outflows (margin −0.20, included in NNS pool)",
+      "No news items report enforcement actions, fraud/accounting allegations, or defaults — no automatic NNS caps triggered",
+      "Other coverage in the window is predominantly positive (sell-outs, JV, strong quarterly metrics), with no company-specific severe or persistent negatives reported"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 40,
+      "broker": 44,
+      "news": 0
+    },
+    "max_age_days": 44,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DLF/concall/Q2FY27/score_6adad7147338a8ce7d440569.json",
+      "anchor_date": "2026-10-22T18:37:32.000Z",
+      "age_days": 40,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6adad7147338a8ce7d440569",
+        "run_name": "DLF_Q2FY27_6adad7147338a8ce7d440569"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DLF/broker/Q2FY27/score_edf22cab0d2b2497d71251f6_n1.json",
+      "anchor_date": "2026-10-18",
+      "age_days": 44,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "edf22cab0d2b2497d71251f6"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/DLF/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

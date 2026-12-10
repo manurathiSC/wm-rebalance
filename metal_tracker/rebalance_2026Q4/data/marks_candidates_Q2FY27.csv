@@ -1,0 +1,37 @@
+ticker,kpi,mark,number,source,verdict,red_count
+KSL,Volume,A!,"Volume n/d. Revenue Rs 494 cr: +8.4% YoY, +6.4% QoQ; H1 +6.7%",FIL p.7,SHORTLIST (conditional),0
+KSL,EBITDA per tonne / spread,G,Operating EBITDA margin 21.7% (d): up from 18.7% YoY and 19.7% QoQ. EBITDA/t n/d (margin used as proxy),FIL p.7 (d),SHORTLIST (conditional),0
+KSL,Capacity and capex,A!,H1 capex Rs 51 cr (1.9x depreciation); CWIP Rs 503 cr with the project undescribed; no schedule,FIL p.8-9,SHORTLIST (conditional),0
+KSL,Balance sheet,G,Net cash Rs 260 cr (d): borrowings Rs 530 cr vs cash and bank Rs 789 cr,FIL p.8 (d),SHORTLIST (conditional),0
+KSL,Cash flow,A,H1 OCF 80.9 less capex 51.4 = +29.5 (d); FY26 +79.3 (d); H1 FY26 n/d,FIL p.9,SHORTLIST (conditional),0
+KSL,Profit (low weight),G,"PAT Rs 79.9 cr: +27.7% YoY, +17.0% QoQ; EPS Rs 18.30",FIL p.7,SHORTLIST (conditional),0
+MAHSEAMLES,Volume,A,"Total pipe sales 248 kt vs 247 (+0.4%) in H1; Q2 +6.5% YoY. Seamless H1 199 kt (-3.4%); FY27 seamless guide 430 kt reiterated (H2 needs 230 kt, +8%)",JSON p.9; TR p.6-7,WATCH,1
+MAHSEAMLES,EBITDA per tonne / spread,R,"Seamless EBITDA/t Rs 9,220: -41% QoQ (15,660), -10.6% YoY. Management calls it 'entirely notional' (inventory valuation); unquantified",JSON p.9; TR p.4-5,WATCH,1
+MAHSEAMLES,Capacity and capex,G*,Telangana finishing line to be activated this year; cold-drawn line completed; Rs 852 cr capex from accruals; hot mill timing n/d,"JSON p.15; TR p.6, p.19",WATCH,1
+MAHSEAMLES,Balance sheet,G,"Net cash Rs 3,701 cr; gross debt Rs 5 cr",JSON p.13,WATCH,1
+MAHSEAMLES,Cash flow,A!,OCF and FCF n/d; net cash fell Rs 149 cr in H1; working-capital days n/d,JSON p.13; TR p.9,WATCH,1
+MAHSEAMLES,Profit (low weight),A,"Q2 PAT Rs 78 cr: -40% YoY, -71% QoQ (other income -2 vs +175); H1 Rs 349 cr, -4.1% (H1 governs)",JSON p.7,WATCH,1
+RATNAMANI,Volume,A!,"Volume n/d. Revenue +13.1% YoY (C) in Q2 but H1 -1.0% (C), -7.8% (S). FY27 revenue guide reiterated: H2 needs +25-40% YoY (d) but only about -0.5% to +6.9% on the Q2 run-rate (d; Q2 includes tariff and freight pass-through)",JSON p.5-8; CALL p.9,PASS this cycle,1
+RATNAMANI,EBITDA per tonne / spread,R,"EBITDA margin (C) 16.3%: -3.7 pp YoY (20.0%), -2.2 pp QoQ (18.5%). Standalone EBITDA -20% YoY. EBITDA/t n/d",JSON p.5-8 (d),PASS this cycle,1
+RATNAMANI,Capacity and capex,G,Spiral Mill-3 and 3LPE plant commissioned; RFSS induction bends start Q3 FY27; Jayva 60% complete,"JSON p.10-11, p.24; CALL p.3",PASS this cycle,1
+RATNAMANI,Balance sheet,G,Standalone debt-free (Sep-26); consolidated net cash Rs 414 cr at Mar-26,"JSON p.6, p.33; CALL p.2",PASS this cycle,1
+RATNAMANI,Cash flow,A*,"H1 OCF negative per an analyst, not disputed; figure n/d. Inventory plus receivables stretched by deferred exports",CALL p.11,PASS this cycle,1
+RATNAMANI,Profit (low weight),A,"PAT (C) Rs 133 cr: -14.5% YoY, +24.6% QoQ; H1 -15.1% (S -47%)",JSON p.5-8,PASS this cycle,1
+JINDALSAW,Volume,G,"Pipe sales 370 kt: +2.2% QoQ; H1 732 kt, +18.3% YoY. FY27 guide 'above FY26' needs only >644 kt in H2 (vs 757 kt H2 FY26). Pipe order book 1.73 mt, -10% YoY",JSON p.6-7; CALL p.12,PASS this cycle,2
+JINDALSAW,EBITDA per tonne / spread,R,"Standalone EBITDA margin 6.8%: -3.0 pp YoY (9.8%), -2.3 pp QoQ (9.1%); H1 EBITDA -32%. Blended EBITDA/t Rs 3,841 (d) vs 5,295 in Q1","JSON p.4-5, p.7 (d)",PASS this cycle,2
+JINDALSAW,Capacity and capex,A,"MENA exports halted since March (force majeure); ~600,000 t Saudi job-work order delayed; Abu Dhabi plant ~50%; Abu Dhabi seamless (USD ~330 mn) financial closure pending","JSON p.7, p.11-12; CALL p.5-8",PASS this cycle,2
+JINDALSAW,Balance sheet,G,"Standalone net debt Rs 2,245 cr, 1.45x LTM EBITDA (d), -4.3% QoQ, -32% YoY",JSON p.4-5; CALL p.3,PASS this cycle,2
+JINDALSAW,Cash flow,G*,"OCF n/d; working-capital debt fell 5.3% QoQ and 37.5% YoY, net debt down",JSON p.5,PASS this cycle,2
+JINDALSAW,Profit (low weight),R,"Standalone PAT Rs 707 mn: -10.8% YoY, -35.6% QoQ; PBT Rs 440 mn (-58% YoY); PAT above PBT only on a Rs 267 mn prior-year tax claim; H1 PAT -59%",JSON p.4,PASS this cycle,2
+VENUSPIPES,Volume,A!,Volume (tonnes) n/d. About 8% H1 volume growth vs the ~15% FY27 target; H2 'will look stronger'. Revenue +23.9% YoY,"CC p.5-8, p.18; JSON p.14",PASS this cycle,1
+VENUSPIPES,EBITDA per tonne / spread,R,"EBITDA margin 14.3%: -2.0 pp YoY (16.3%), -1.8 pp QoQ (16.1%). EBITDA/kg Rs 62 vs Rs 64",JSON p.13-14; CC p.7-9,PASS this cycle,1
+VENUSPIPES,Capacity and capex,G,Second seamless line from May-26; spooling commercial from Oct-26; data-centre capacity Jan-Feb 2027; FY27 capex Rs 130-140 cr,"CC p.8, p.12-13; JSON p.8",PASS this cycle,1
+VENUSPIPES,Balance sheet,G,"Net debt Rs 342 cr, 1.70x LTM EBITDA (d), up from 1.35x; Rs 372 cr preferential issue not yet in the balance sheet","JSON p.15; CC p.2, p.13",PASS this cycle,1
+VENUSPIPES,Cash flow,A,H1 OCF 44.4 (+28%) less capex about 105 = about -61 (d); OCF/EBITDA 43% vs 59% in FY26,JSON p.16; CC p.12,PASS this cycle,1
+VENUSPIPES,Profit (low weight),A,"PAT Rs 26.0 cr: -0.3% YoY, -1.5% QoQ; Rs 24-26 cr for seven quarters while revenue rose 258 to 361",JSON p.13-14; CC p.13,PASS this cycle,1
+GPIL,Volume,R,"Pellet sales +42% YoY but FY27 production guide cut: mining 3.4 -> 2.5 mt, pellets 4.0 (or 4.4) -> 3.5 mt. H2 mining must run +69% on Q2 (d)","DECK p.14, p.19; TR p.4",PASS this cycle,3
+GPIL,EBITDA per tonne / spread,R,"EBITDA margin 12.0%: -7.1 pp QoQ (19.1%), -7.9 pp YoY (19.9%). EBITDA Rs 196 cr, -41% QoQ. Pellet realisation Rs 9,354/t, -10% QoQ. EBITDA/t n/d","DECK p.15, p.17",PASS this cycle,3
+GPIL,Capacity and capex,A,"100 MW solar slipped ~2 months (Dec-26); CRM Dec-27 'might stretch to March 28'; mining permissions 'substantial delay' (tree felling 19-Nov, dumping 4-Dec); 45% of project cost is battery storage and containers","TR p.5, p.9, p.14; DECK p.23-26",PASS this cycle,3
+GPIL,Balance sheet,G!,"Net debt Rs 17 cr, 0.01x LTM EBITDA (d); net cash Rs 718 cr at Mar-26 (company says Rs 837 cr at FY26)","DECK p.18, p.29",PASS this cycle,3
+GPIL,Cash flow,A*,"No cash-flow statement. Net cash swung by about Rs 735 cr in H1 (d) with capex of Rs 1,328 cr to date on listed projects; management cites 'free cash about Rs 900 cr'","DECK p.18, p.26; TR p.7",PASS this cycle,3
+GPIL,Profit (low weight),R,"PAT Rs 85 cr: -62% QoQ, -47% YoY; H1 -19%. Exceptional item Rs -22 cr (nature n/d)",DECK p.17,PASS this cycle,3

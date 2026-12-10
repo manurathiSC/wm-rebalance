@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "JAINREC",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Metals recycling / materials",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.2,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.2,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Q1 FY27 revenue ~Rs. 2,725 cr up ~76% YoY, with EBITDA ~Rs. 110 cr (+22%) and PAT ~Rs. 69 cr (+23%) — delivered results indicating strong operating momentum",
+      "Copper share of revenue rose to 67% vs 55% in FY26, evidencing a strategic mix shift toward higher-value copper",
+      "Copper anode facility fully commissioned in Q1 FY27 (1,600 MT/month installed), with ~600 tonnes already sold — tangible execution, not just plans",
+      "Copper cathode Phase 1 commissioning guided for Q2 FY27 and the 750-ton cathode line is near start-up within about a month, adding imminent new capacity",
+      "Ahmedabad JV has commenced trial production; designed to process ~72,000 TPA of copper-bearing scrap and produce ~25,000 TPA of copper products at full ramp-up",
+      "Downstream copper wire rod (600 MT/month) and busbar/profile (1,500 MT/month) projects targeted for Q3 FY27 commissioning, reinforcing near-term capacity additions",
+      "Management expects value-added copper to lift margins by ~2% (~Rs. 25/tonne) as mix stabilizes, with stronger quarters anticipated over the next two years"
+    ],
+    "rss": [
+      "Serious safety incident: furnace accident at Gummidipoondi led to a fatality and injuries; however, assessments completed, corrective actions taken, and restart approval received on 27 Jul 2026",
+      "Lead segment margin pressure due to West Asia-linked raw material shortages, necessitating higher-cost local/import sourcing",
+      "Working-capital blockage from ~INR 20–30 cr of raw material stuck at Dubai port; management states the cargo is insured",
+      "Copper unit economics weakened: EBITDA/tonne ~Rs. 31,000 vs prior-year ~Rs. 36,000 and below the earlier Rs. 32,000–34,000 range, indicating ongoing margin pressure",
+      "Mitigations articulated but still developing: 100% commodity hedging policy maintained, India-based sourcing network expanded, operations resumed post-incident, and stabilization expected through Q2–Q3 FY27"
+    ],
+    "bos": [
+      "Broker reiterates Buy with +42% upside (TP INR460 vs CMP INR323), anchoring conviction",
+      "Specific catalyst: ramp-up and stabilisation of copper anode/cathode and downstream lines; anode capacity 1,600 MT/month, cathode 1,500 MT/month (first phase 750 MT)",
+      "Quantified upside: management expects ~INR25,000/MT incremental EBITDA from value-added copper at full utilisation",
+      "Evidence of progress: early customer approvals/trial production cited for copper value-added products",
+      "Regulatory trigger: at least 5% recycled-content requirement from FY28 seen as structural demand tailwind",
+      "Improving domestic scrap sourcing and normalization of West Asia logistics framed as near-term volume/margin unlocks",
+      "Valuation explicitly tied to FY28 EPS (25x multiple), reinforcing a project-delivery-driven upside path"
+    ],
+    "brs": [
+      "Most material risk flagged: dependence on imported scrap and West Asia logistics/supply disruptions constraining volumes and working capital",
+      "Execution risk on commissioning and customer qualification called the “single biggest determinant” of achieving projected margins/earnings",
+      "Near-term profitability under pressure from commissioning and elevated logistics costs; FY27/FY28 estimates cut by 10%/9%",
+      "Working-capital build and inventory tie-up heighten liquidity sensitivity; FCF negative until ramp (FY26: -INR7,045m; FY27E: -INR3,039m)",
+      "Additional execution risk on international projects (e.g., Kuwait) with delayed machinery dispatch",
+      "No governance or enforcement actions flagged; broker sentiment remains Buy, indicating risks seen as manageable rather than structural"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 30,
+      "broker": 34,
+      "news": 0
+    },
+    "max_age_days": 34,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JAINREC/concall/Q1FY27/score_6a78c27c4f55f139796feb1c.json",
+      "anchor_date": "2026-08-08T15:54:31.000Z",
+      "age_days": 30,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a78c27c4f55f139796feb1c",
+        "run_name": "JAINREC_Q1FY27_6a78c27c4f55f139796feb1c"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JAINREC/broker/Q1FY27/score_7d421c900e6580df45f702e4_n1.json",
+      "anchor_date": "2026-08-04",
+      "age_days": 34,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "7d421c900e6580df45f702e4"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JAINREC/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:17+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

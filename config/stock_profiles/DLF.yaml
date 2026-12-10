@@ -1,0 +1,98 @@
+ticker: DLF
+status: draft_haiku
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/DLF/ppt/Q2FY27/PPT_DLF_Q2FY27_d13ef129720705c854611517.json", kind: deck, period: "Q2 FY27 (quarter to 30.09.2026); H1 FY27; FY24 to FY26 history", doc_date: 2026-10-17}
+  - {path: "cycles/2026Q4/stocks/DLF/concall/Q2FY27/OverallSummary_DLF_Q2FY27_6adad7147338a8ce7d440569.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/DLF/concall/Q2FY27/Pos_DLF_Q2FY27_6adad7147338a8ce7d440569.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/DLF/concall/Q2FY27/Neg_DLF_Q2FY27_6adad7147338a8ce7d440569.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-22}
+  - {path: "cycles/2026Q4/stocks/DLF/concall/Q2FY27/Plan_DLF_Q2FY27_6adad7147338a8ce7d440569.json", kind: concall_summary, period: "Q2 FY27 and forward plan", doc_date: 2026-10-22}
+business_type: realty_developer
+holding_company: true
+template_fit: partly_fits
+template_fit_reason: "Development business (for-sale homes, sales-led, completed-contract revenue) fits realty_developer. Annuity business (about 50 msf of offices, malls and hospitality, mainly held through the DCCDL JV) fits rent_owner. Profits from the unlisted DCCDL and Atrium stakes are a large part of PAT (Q2 share of Cyber and other JV profit Rs 499 cr of PAT after JV Rs 1,301 cr), so the holding overlay is set. Held-stake values are not in the pack."
+template_fit_source: "deck p.7, p.19, p.20, p.27; deck p.9 note 1; deck p.12, p.15"
+segments:
+  - {name: "Development business (DLF Limited)", what_it_does: "Builds and sells for-sale homes: high-rise condominiums (super-luxury and luxury: Dahlias, Camellias, Arbour/Aureva, Privana), low-rise independent floors, plotted development, shop-cum-offices", share: "not_in_document (H1 revenue split not given)", base: "DLF Limited consolidated", source: "deck p.7, p.11, p.15; concall: Pos_DLF_Q2FY27 bullet 1"}
+  - {name: "Annuity business (group)", what_it_does: "Leases offices (about 44.6 msf) and retail malls (about 5 msf); hospitality (hotels, clubs) and services and asset management; about 50 msf operational, 96% occupancy by area", share: "H1 FY27 group rental income Rs 3,334 cr (DLF 223, DCCDL 2,926, Atrium 185); share of DLF Limited revenue not stated", base: "group rental, H1 FY27", source: "deck p.19, p.20, p.21"}
+  - {name: "DLF Cyber City Developers Ltd (DCCDL)", what_it_does: "Office, retail and services rental company in Gurugram, Chennai and other cities; not consolidated line by line (DLF takes its share of profit)", share: "66.67% owned (joint venture)", base: "DCCDL consolidated H1 FY27 revenue Rs 3,931 cr; EBITDA Rs 3,011 cr; PAT Rs 1,469 cr", source: "deck p.7, p.9 note 1, p.20, p.30"}
+  - {name: "Atrium Place", what_it_does: "Office asset (rental; H1 rental Rs 185 cr); DLF holds it through convertible debentures with fair-value gains booked in DLF numbers", share: "67% owned (joint venture)", base: "H1 FY27 rental income Rs 185 cr; EBITDA Rs 189 cr; net debt Rs 3,166 cr", source: "deck p.7, p.20, p.27 note 3"}
+  - {name: "Hospitality (hotels and clubs)", what_it_does: "Hotels and clubs owned by DLF Limited (The Lodhi, New Delhi is shown as an example); no revenue figure in the pack", share: "not_in_document", base: "n/a", source: "deck p.19 note 2, p.34"}
+  - {name: "Services and asset management", what_it_does: "Facility and asset management services across the portfolio (CAM and services business)", share: "not_in_document", base: "n/a", source: "deck p.7, p.19 note 3"}
+  - {name: "Midtown, Delhi DMPL (joint venture)", what_it_does: "Development joint venture", share: "50% owned", base: "not in pack", source: "deck p.7"}
+  - {name: "Mumbai (joint venture, Westpark)", what_it_does: "Development joint venture; Westpark, Mumbai: sales booked Rs 2,313 cr, balance margin Rs 423 cr (DLF share)", share: "51% owned", base: "project figures, cumulative to 30.09.2026", source: "deck p.7, p.15 note 2"}
+  - {name: "DLF Home Developers Ltd (subsidiary)", what_it_does: "Wholly owned subsidiary under DLF Limited; activity not described beyond the structure chart", share: "100% owned", base: "n/a", source: "deck p.7"}
+  - {name: "Other subsidiaries of DLF Limited", what_it_does: "Wholly owned; listed twice on the structure chart (under development and under annuity); activity not described in the documents read", share: "100% owned", base: "n/a", source: "deck p.7 (both lines)"}
+company_leads_with:
+  - {fact: "Q2 other income Rs 881 cr vs Rs 148 cr in Q1 (+495% QoQ); company says it includes a fair-value gain on Atrium CCDs, amount not separated. PAT after JV profits Rs 1,301 cr, +31% YoY (995)", period: "Q2 FY27", base: "DLF Limited consolidated", source: "deck p.27 and note 3"}
+  - {fact: "Q2 revenue from operations Rs 1,261 cr, -23% YoY (1,643) and -1% QoQ (1,280); gross margin 47% vs 51% QoQ", period: "Q2 FY27", base: "DLF Limited consolidated (excludes DCCDL)", source: "deck p.27"}
+  - {fact: "Q2 sales bookings Rs 3,800 cr; Dahlias price up about 10%; Aureva reported as fully sold out", period: "Q2 FY27", base: "DLF Limited", source: "deck p.5; concall: Pos_DLF_Q2FY27 bullet 1; concall: Plan_DLF_Q2FY27 bullet 2"}
+  - {fact: "Cash balances Rs 15,084 cr at 30.09.2026, of which Rs 12,270 cr sits in RERA 70% accounts (restricted to project use)", period: "30.09.2026", base: "DLF Limited", source: "deck p.13"}
+  - {fact: "Sales booked Rs 87,471 cr vs revenue recognised Rs 27,337 cr; balance revenue Rs 60,134 cr and residual margin Rs 28,700 cr on sold projects", period: "30.09.2026 (cumulative)", base: "DLF Limited, project totals", source: "deck p.15"}
+  - {fact: "DCCDL Q2 revenue Rs 2,014 cr (+11% YoY), EBITDA Rs 1,537 cr (+9%), PAT Rs 752 cr (+17%)", period: "Q2 FY27", base: "DCCDL consolidated", source: "deck p.30"}
+  - {fact: "Rental portfolio about 50 msf (group), occupancy 96% by area and 97% by value; management guides DLF Limited's own rental portfolio, excluding Atrium, to an exit run-rate of Rs 175 to 180 cr a quarter (4 quarters = Rs 700 to 720 cr a year (d); concall summary says about Rs 750 cr a year)", period: "H1 FY27 and guidance", base: "DLF Limited parent, ex-Atrium (not group; DLF own H1 rental Rs 223 cr, deck p.20)", source: "deck p.18, p.20, p.21; concall: Plan_DLF_Q2FY27 bullet 8; concall: Pos_DLF_Q2FY27 bullet 3"}
+  - {fact: "Revenue inflection expected in FY27 to FY28 on completed-contract accounting; about Rs 75,000 cr of launched projects to flow through the income statement over 2 to 5 years", period: "FY27 to FY32 (guidance)", base: "DLF Limited", source: "concall: Plan_DLF_Q2FY27 bullets 5, 19 and 20"}
+kpis:
+  - {id: sales_bookings, name_in_document: "Sales Bookings", unit: "INR cr", disclosed: yes, where: "deck p.5; concall Pos bullet 1", kind: own, latest: {value: 3800, period: "Q2 FY27", base: "DLF Limited", source: "deck p.5"}}
+  - {id: collections, name_in_document: "Collections", unit: "INR cr", disclosed: yes, where: "deck p.5, p.26", kind: own, latest: {value: 2780, period: "Q2 FY27", base: "DLF Limited; includes rental inflow 158; sales collections 2,622", source: "deck p.26 (label on p.5 is the subtotal, see flags)"}}
+  - {id: revenue_from_operations, name_in_document: "Revenue from operations", unit: "INR cr", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 1261, period: "Q2 FY27", base: "DLF Limited consolidated", source: "deck p.27"}}
+  - {id: ebitda_dlf, name_in_document: "EBITDA", unit: "INR cr", disclosed: yes, where: "deck p.9, p.27", kind: own, latest: {value: 1060, period: "Q2 FY27 (includes other income 881)", base: "DLF Limited consolidated", source: "deck p.27"}}
+  - {id: pat_after_jv, name_in_document: "PAT [after JV Profits]", unit: "INR cr", disclosed: yes, where: "deck p.27", kind: own, latest: {value: 1301, period: "Q2 FY27", base: "DLF Limited consolidated", source: "deck p.27"}}
+  - {id: net_cash, name_in_document: "Net Cash Position", unit: "INR cr", disclosed: yes, where: "deck p.5, p.13", kind: own, latest: {value: 15084, period: "30.09.2026", base: "DLF Limited cash balances; borrowings not in pack", source: "deck p.13"}}
+  - {id: dccdl_rental_income, name_in_document: "Rental Income (DCCDL)", unit: "INR cr", disclosed: yes, where: "deck p.5, p.30", kind: own, latest: {value: 1482, period: "Q2 FY27 (office 1,222 + retail 259 = 1,481 (d))", base: "DCCDL", source: "deck p.5; (d) from deck p.30"}}
+  - {id: dccdl_pat, name_in_document: "PAT (before exceptional items)", unit: "INR cr", disclosed: yes, where: "deck p.30", kind: segment_DCCDL, latest: {value: 752, period: "Q2 FY27", base: "DCCDL consolidated", source: "deck p.30"}}
+  - {id: dccdl_net_debt, name_in_document: "Net Debt", unit: "INR cr", disclosed: yes, where: "deck p.5, p.20, p.33", kind: segment_DCCDL, latest: {value: 18420, period: "30.09.2026", base: "DCCDL consolidated", source: "deck p.33"}}
+  - {id: dccdl_nd_ebitda, name_in_document: "Net Debt to EBITDA", unit: "x", disclosed: yes, where: "deck p.5, p.20, p.33", kind: segment_DCCDL, latest: {value: 3.1, period: "Q2 FY27 (annualised H1 EBITDA: 18,420 / (3,011 x 2) = 3.06 (d))", base: "DCCDL", source: "deck p.33 header; deck p.33 chart shows 3.0 (see flags)"}}
+  - {id: net_debt_to_gav, name_in_document: "Net Debt to GAV", unit: "%", disclosed: yes, where: "deck p.5, p.33", kind: segment_DCCDL, latest: {value: 18, period: "30.09.2026", base: "DCCDL, C&W basis GAV Rs 99,640 cr", source: "deck p.33"}}
+  - {id: exit_interest_rate, name_in_document: "Exit Interest Rate", unit: "%", disclosed: yes, where: "deck p.33", kind: segment_DCCDL, latest: {value: 7.04, period: "Q2 FY27", base: "DCCDL", source: "deck p.33"}}
+  - {id: occupancy, name_in_document: "Occupancy (by area / by value)", unit: "%", disclosed: yes, where: "deck p.18, p.19, p.21", kind: own, latest: {value: "96 / 97", period: "30.09.2026", base: "group operational portfolio", source: "deck p.21"}}
+  - {id: launched_inventory, name_in_document: "Launched", unit: "msf / INR cr", disclosed: yes, where: "deck p.12", kind: own, latest: {value: "14 msf / 56,270", period: "till H1 FY27 (sales potential, management estimate)", base: "DLF Limited", source: "deck p.12"}}
+  - {id: residual_margin, name_in_document: "Residual Gross Margins from Sales done", unit: "INR cr", disclosed: yes, where: "deck p.14, p.15", kind: own, latest: {value: 28700, period: "30.09.2026", base: "DLF Limited, sold projects", source: "deck p.14; deck p.15 total"}}
+  - {id: unsold_inventory_margin, name_in_document: "Margin potential from Inventory (launched but unsold)", unit: "INR cr", disclosed: yes, where: "deck p.14, p.15", kind: own, latest: {value: 10825, period: "30.09.2026", base: "DLF Limited", source: "deck p.14"}}
+  - {id: surplus_cash_potential, name_in_document: "Surplus Cash Potential from Launched Products", unit: "INR cr", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 42460, period: "30.09.2026 (management estimate)", base: "DLF Limited", source: "deck p.13"}}
+guidance:
+  - {item: "Rental run-rate exit (excluding Atrium)", status: given, value: "Rs 175 to 180 cr a quarter (perimeter: DLF Limited parent rental, not group; 4 x = Rs 700 to 720 cr a year (d)); concall summary says about Rs 750 cr a year", source: "concall: Plan_DLF_Q2FY27 bullet 8; concall: Pos_DLF_Q2FY27 bullet 3"}
+  - {item: "Other income per quarter", status: given, value: "about Rs 150 to 200 cr, with spikes from accounting items", source: "concall: Plan_DLF_Q2FY27 bullet 22"}
+  - {item: "Other expenses", status: given, value: "similar range; benchmark is the average of the last two quarters (no figure stated in the pack)", source: "concall: Plan_DLF_Q2FY27 bullet 21"}
+  - {item: "Revenue inflection and recognition", status: given, value: "FY27 to FY28 step-up; about Rs 75,000 cr of launched projects over 2 to 5 years", source: "concall: Plan_DLF_Q2FY27 bullets 5, 19, 20"}
+  - {item: "Embedded development value", status: given, value: "gross margin potential about Rs 40,000 cr and cash potential above Rs 42,500 cr (rounded; deck p.14 shows 39,525 and deck p.13 shows 42,460)", source: "concall: Pos_DLF_Q2FY27 bullet 4; deck p.13, p.14"}
+  - {item: "Launch timing", status: given, value: "Mumbai launch Q3; Gurgaon launch after; luxury-plus project in DLF City Phase 4 targeted for Q4 (land must be finalised first); no units or sizes stated", source: "concall: Plan_DLF_Q2FY27 bullets 13, 14, 16"}
+  - {item: "Experience Centre", status: given, value: "launch by December, subject to GRAP or other delays", source: "concall: Plan_DLF_Q2FY27 bullets 3, 4"}
+  - {item: "Land", status: given, value: "enlarged land transaction to conclude by Q4; 7.48-acre collaboration added (Sector 61 contiguous land to about 36 acres)", source: "concall: Plan_DLF_Q2FY27 bullet 12; concall: Pos_DLF_Q2FY27 bullet 5"}
+  - {item: "Completions", status: given, value: "Arbour next inflection; Downtown Gurgaon Blocks 5 to 8 and MOI G end FY28 to FY29; MOI Gurugram FY30; Chennai Blocks 4 and 5 (3.6 msf) operational next calendar year; Goa this FY (DCCDL)", source: "concall: Plan_DLF_Q2FY27 bullets 7, 9, 15, 18"}
+  - {item: "Construction slippage", status: given, value: "temporary seasonal and GRAP blip; at most one quarter of slippage", source: "concall: Plan_DLF_Q2FY27 bullet 10; concall: Neg_DLF_Q2FY27 bullet 1"}
+  - {item: "Dividend", status: given, value: "annual dividend guided; working toward a more predictable dividend from DCCDL to DLF; no figure for FY27", source: "concall: Plan_DLF_Q2FY27 bullet 11"}
+  - {item: "Price increases", status: given, value: "Dahlias about 10%; more increases possible; no further figure", source: "concall: Pos_DLF_Q2FY27 bullet 1; concall: Plan_DLF_Q2FY27 bullet 2"}
+  - {item: "Full-year FY27 revenue, EBITDA or PAT", status: not_in_this_document, value: null, source: "deck (whole) and all concall files read; no full-year figure"}
+  - {item: "Net debt target or capex plan (DLF Limited)", status: not_in_this_document, value: null, source: "deck (whole) and all concall files read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "DLF Limited cash balances Rs 15,084 cr: RERA 70% accounts Rs 12,270 cr and other cash Rs 2,814 cr; parent borrowings not in pack, so net cash is not verified", base: "DLF Limited, 30.09.2026", source: "deck p.13"}
+  - {fact: "Receivables from sold projects Rs 33,400 cr less pending cost to complete on launched projects Rs (21,000) cr = net receivables about Rs 12,400 cr", base: "DLF Limited, 30.09.2026", source: "deck p.13"}
+  - {fact: "Balance revenue on sold projects Rs 60,134 cr; balance margin Rs 28,700 cr; unsold launched inventory margin Rs 10,825 cr", base: "DLF Limited, 30.09.2026", source: "deck p.14, p.15"}
+  - {fact: "Land bank development potential 188 msf (balance 137 msf); operational 50 msf; 27 msf under execution and 25 msf in launch pipeline (development)", base: "group, management estimate incl. TOD/TDR, 100% of JVs", source: "deck p.16"}
+  - {fact: "DCCDL (66.67%) H1 FY27 revenue Rs 3,931 cr, EBITDA Rs 3,011 cr, PAT Rs 1,469 cr; net debt Rs 18,420 cr; GAV Rs 99,640 cr (C&W basis, 30.09.2026)", base: "DCCDL consolidated; ownership share is DLF's", source: "deck p.9, p.20, p.33"}
+  - {fact: "DLF share of Cyber and other JV profit Rs 499 cr in Q2 (Rs 486 cr in Q1), included in PAT after JV", base: "DLF Limited share", source: "deck p.27"}
+  - {fact: "Atrium Place (67%): H1 rental Rs 185 cr, EBITDA Rs 189 cr, net debt Rs 3,166 cr", base: "Atrium, H1 FY27", source: "deck p.20"}
+  - {fact: "DCCDL dividend Rs 629 cr in Q2; DLF's share of Rs 420 cr received; DLF paid Rs 1,980 cr dividend in Q2", base: "DLF Limited and DCCDL, Q2 FY27", source: "deck p.26, p.31"}
+  - {fact: "Net debt-to-GAV of DCCDL 18% and rental portfolio GAV Rs 91,945 cr (operating portfolio, C&W for DCCDL; DLF on 31.03.2026 basis)", base: "group operating portfolio", source: "deck p.21 note 1; deck p.33"}
+  - {fact: "Share count, share price, market cap, parent borrowings and balance sheet by company: not in the pack", base: "n/a", source: "deck (whole) and all concall files read; not_in_this_document"}
+break_signals:
+  - {signal: "Q2 revenue from operations -23% YoY; Q1 to Q2 gross margin 51% to 47%", source: "deck p.27"}
+  - {signal: "Q2 PAT growth relies on other income Rs 881 cr (vs Rs 148 cr in Q1), which includes a fair-value gain; the gain amount is not disclosed", source: "deck p.27 note 3"}
+  - {signal: "Dividend Rs 1,980 cr in Q2 left a net shortfall of Rs (117) cr after operations (Q1 surplus Rs 1,046 cr)", source: "deck p.26"}
+  - {signal: "DCCDL net surplus after capex and dividend Rs (288) cr in Q2 (Q1 Rs 11 cr)", source: "deck p.31"}
+  - {signal: "Pending cost to complete on launched projects Rs 21,000 cr vs receivables Rs 33,400 cr; this drags conversion of receivables to cash", source: "deck p.13 note and table"}
+  - {signal: "Luxury launches: Rs 53,015 cr of luxury potential (20 msf) still to be launched; luxury carries most of the future launch value", source: "deck p.12"}
+  - {signal: "Unsold launched inventory Rs 14,975 cr of surplus cash potential depends on sales conversion", source: "deck p.13"}
+  - {signal: "Completed-contract accounting pushes most revenue into FY27 to FY28 and later; Cyber City and Atrium are not consolidated despite control", source: "concall: Neg_DLF_Q2FY27 bullet 2; concall: Plan_DLF_Q2FY27 bullet 20"}
+  - {signal: "Quiet pre-sales in Q1 per management; next launches expected in the next two quarters", source: "concall: Plan_DLF_Q2FY27 bullet 24"}
+web_facts: []
+flags:
+  - {type: base_mismatch, detail: "EBITDA margin base changes by quarter. Q2 46% = 1,060 / (1,261 + 156 + 881) = 46.1% (d), i.e. includes other income. Q1 33% = 476 / (1,280 + 177) = 32.7% (d), i.e. excludes other income. On the Q2 base Q1 would be 29.7% (d) = 476 / 1,605. Margins are not comparable as printed (deck p.27)."}
+  - {type: base_definition, detail: "Deck p.9 'Revenue' H1 FY27 Rs 3,902 cr is total income, not revenue from operations. (d) revenue from ops 1,280 + 1,261 = 2,541; + RERA interest 177 + 156 = 2,874; + other income 148 + 881 = 3,903. H1 EBITDA 1,536 and PAT 2,095 do match deck p.27 (476 + 1,060; 794 + 1,301)."}
+  - {type: chart_vs_table, detail: "DCCDL Net Debt to EBITDA: the chart on deck p.33 shows Q2FY27 = 3.0 while the header on p.33 and deck p.5 and p.20 show 3.1. (d) 18,420 / (3,011 x 2) = 3.06, which supports 3.1."}
+  - {type: undisclosed_component, detail: "Q2 other income Rs 881 cr includes a fair-value gain on Atrium CCDs (deck p.27 note 3 and p.20 asterisk on DLF EBITDA of 930 for H1). The amount is not stated in the pack, so EBITDA and PAT cannot be shown ex-gain."}
+  - {type: label_mismatch, detail: "Deck p.5 'Collections INR 2,780 cr' is the sub-total inflow incl. rental inflow Rs 158 cr (deck p.26). Sales collections are Rs 2,622 cr (deck p.26)."}
+  - {type: implausible_value, detail: "Pos bullet 1 (concall summary) says South apartment pricing is 'around INR 100 crore per unit'; OverallSummary says average realizations are above INR 1,00,000 per sq ft. Unclear which is the summary's error; not used. tried (a)-(d)"}

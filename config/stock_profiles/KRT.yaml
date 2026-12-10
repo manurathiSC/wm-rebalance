@@ -1,0 +1,80 @@
+ticker: KRT
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/KRT/ppt/Q2FY27/PPT_KRT_Q2FY27_1c266201ad8a288bc3d40685.json", kind: deck, period: "Q2 FY27 (portfolio data as at 30-Sep-26; market cap as at 19-Nov-26)", doc_date: 2026-11-24}
+  - {path: "cycles/2026Q4/profiles/packs/KRT.txt", kind: input_pack, period: "Q2FY27", doc_date: 2026-12-10}
+business_type: rent_owner
+template_fit: fits
+template_fit_reason: "Office REIT with leased Grade-A assets, valued on yield. Some development (Sattva Global City, new construction Rs 198 Cr) and an acquisition pipeline sit alongside the leased portfolio. Concall not read."
+template_fit_source: "deck p.6, p.12, p.16, p.17"
+segments:
+  - {name: "Mumbai office portfolio", what_it_does: "Front-office hub; 90% of assets in Central Mumbai and BKC; select assets One BKC, One International Center, One Unity Center, Prima Bay", share: "33% of GAV", base: "GAV Rs 69k Cr at 30-Sep-26", source: "deck p.6, p.7, p.10"}
+  - {name: "Hyderabad office portfolio", what_it_does: "GCC hub; 86% of assets in HITEC City; includes Knowledge City, Knowledge Park, Sattva Knowledge Park", share: "31% of GAV", base: "GAV Rs 69k Cr at 30-Sep-26", source: "deck p.6, p.7, p.15"}
+  - {name: "Bengaluru office portfolio", what_it_does: "Growth hub; 58% of assets on the ORR; includes Sattva Knowledge Court, Exora Business Park; 9.2 msf development potential", share: "32% of GAV", base: "GAV Rs 69k Cr at 30-Sep-26", source: "deck p.6, p.7, p.14"}
+  - {name: "Chennai office asset", what_it_does: "Office asset in Chennai; the asset is not named in the owned-portfolio text (p.3 photo only). Sattva Knowledge City Chennai (2.7 msf) is a pipeline asset, not owned", share: "2% of GAV", base: "GAV at 30-Sep-26", source: "deck p.6, p.17"}
+  - {name: "Gurugram", what_it_does: "Office asset; no further detail in deck", share: "2% of GAV", base: "GAV at 30-Sep-26", source: "deck p.6"}
+  - {name: "GIFT City", what_it_does: "Office asset; no further detail in deck", share: "1% of GAV", base: "GAV at 30-Sep-26", source: "deck p.6"}
+  - {name: "Sattva Global City, Bengaluru (development)", what_it_does: "Campus; leasing via Sattva Endeavour and Sattva Spectrum; future development; new-construction NOI uplift Rs 198 Cr in the NOI bridge", share: "not_in_this_document", base: "n/a", source: "deck p.12, p.14 note, p.16"}
+  - {name: "Acquisition pipeline (sponsor, ROFO and third-party)", what_it_does: "32 msf pipeline: 14.4 msf sponsor-group assets, 6.7 msf ROFO, 10.9 msf third-party; not yet owned", share: "not owned", base: "32 msf pipeline", source: "deck p.17"}
+  - {name: "Solar assets (NOI component)", what_it_does: "Named in NOI footnote as a component whose impact is not shown separately; no figure", share: "not_in_this_document", base: "n/a", source: "deck p.14 note"}
+  - {name: "CAM services (NOI component)", what_it_does: "Named in NOI footnote as a component not shown separately; no figure", share: "not_in_this_document", base: "n/a", source: "deck p.14 note"}
+company_leads_with:
+  - {fact: "NOI Rs 1,140 Cr vs Rs 988 Cr, +15%; period label Q2 FY26 to Q2 FY27 (quarterly, not stated)", period: "Q2 FY27", base: "not stated", source: "deck p.11"}
+  - {fact: "NAV per unit Rs 127 from Rs 109 (+17%); total returns 20% since listing (price return to 30-Sep-26 plus four quarters of distributions)", period: "Sep-26 vs Sep-25 (NAV date not stated)", base: "per unit", source: "deck p.11, p.9 note 1"}
+  - {fact: "Committed occupancy 94% from 92% (by value); in-place rent Rs 101 psf from Rs 94 psf (+7%)", period: "Sep-25 to Sep-26", base: "portfolio", source: "deck p.11"}
+  - {fact: "Mumbai occupancy 95% at Sep-26 from 89% at Mar-26; 28% spread on 0.6 msf re-released or renewed in H1 FY27", period: "H1 FY27", base: "Mumbai slide", source: "deck p.10"}
+  - {fact: "Hyderabad repricing: 0.6 msf re-priced since listing, 41% spread achieved, ~Rs 43 psf incremental rent", period: "since listing to 30-Sep-26", base: "Hyderabad", source: "deck p.15"}
+  - {fact: "Fixed-rate debt moved from NIL to 29%; LTV 18%", period: "Sep-25 to Sep-26; LTV at 30-Sep-26", base: "REIT", source: "deck p.11, p.18"}
+  - {fact: "Acquisition pipeline 32 msf (14.4 sponsor, 6.7 ROFO, 10.9 third-party)", period: "as at deck date", base: "pan-India", source: "deck p.17"}
+kpis:
+  - {id: committed_occupancy, name_in_document: "Committed Occupancy (by Value)", unit: "%", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 94, period: "Sep-26", base: "portfolio", source: "deck p.11"}}
+  - {id: inplace_rent_psf, name_in_document: "In-Place Rent (Rs psf)", unit: "Rs psf", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 101, period: "Sep-26", base: "portfolio", source: "deck p.11"}}
+  - {id: noi_quarter, name_in_document: "NOI (Rs Cr) (Q2 FY26 - Q2 FY27)", unit: "Rs Cr", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 1140, period: "Q2 FY27 (quarter, period label)", base: "not stated", source: "deck p.11"}}
+  - {id: noi_fy26, name_in_document: "NOI FY2026", unit: "Rs Cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 4048, period: "FY2026", base: "not stated", source: "deck p.16"}}
+  - {id: nav_per_unit, name_in_document: "NAV (Rs p.u.)", unit: "Rs per unit", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 127, period: "date not stated (likely Sep-26)", base: "per unit", source: "deck p.11"}}
+  - {id: ltv, name_in_document: "LTV", unit: "%", disclosed: yes, where: "deck p.6, p.18", kind: own, latest: {value: 18, period: "30-Sep-26", base: "REIT", source: "deck p.18 (note 2)"}}
+  - {id: fixed_rate_debt, name_in_document: "Fixed Rate Debt (%)", unit: "%", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 29, period: "Sep-26", base: "REIT", source: "deck p.11"}}
+  - {id: gav, name_in_document: "Gross Asset Value", unit: "Rs Cr", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 69000, period: "30-Sep-26", base: "REIT", source: "deck p.6 (note 4)"}}
+  - {id: tla, name_in_document: "Total leasable area", unit: "msf", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 46, period: "30-Sep-26", base: "REIT", source: "deck p.6 (note 2)"}}
+  - {id: grade_a_assets, name_in_document: "Grade-A assets", unit: "count", disclosed: yes, where: "deck p.6", kind: own, latest: {value: 29, period: "not stated", base: "REIT", source: "deck p.6"}}
+  - {id: mtm_realisable, name_in_document: "Realizable average future MTM (till FY30)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 25, period: "H2 FY27 to FY30", base: "basis not stated (portfolio vs Mumbai)", source: "deck p.13"}}
+  - {id: expiries_msf_pa, name_in_document: "Avg p.a. expiries", unit: "msf", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 1.4, period: "H2 FY27 to FY30", base: "stated avg; see flags", source: "deck p.13"}}
+  - {id: mumbai_occupancy, name_in_document: "Occupancy (Mumbai select assets)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 95, period: "Sep-26", base: "Mumbai select assets", source: "deck p.10"}}
+  - {id: hyd_spread, name_in_document: "Spread achieved (Hyderabad)", unit: "%", disclosed: yes, where: "deck p.15", kind: own, latest: {value: 41, period: "since listing to 30-Sep-26", base: "Hyderabad", source: "deck p.15"}}
+  - {id: total_returns, name_in_document: "Total Returns", unit: "%", disclosed: yes, where: "deck p.11 (note on p.9)", kind: own, latest: {value: 20, period: "listing to 30-Sep-26 plus distributions to Q1 FY27", base: "unitholder", source: "deck p.11, p.9 note 1"}}
+  - {id: rentals_expiring_fy29_mumbai, name_in_document: "% Rentals expiring (till FY29)", unit: "%", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 34, period: "till FY29", base: "Mumbai select assets", source: "deck p.10"}}
+guidance:
+  - {item: "NOI CAGR FY26 to FY31P", status: given, value: "13% to 14% (NOI Rs 7,300 to 7,800 Cr by FY31P); see flags", source: "deck p.16, p.18 (note 3)"}
+  - {item: "Organic NOI growth FY26 to FY31P", status: given, value: "Rs 2,261 Cr (contracted 1,300; vacant lease-up 409; MTM 354; new construction 198)", source: "deck p.16"}
+  - {item: "Inorganic NOI growth FY26 to FY31P", status: given, value: "Rs 1,000 to 1,500 Cr", source: "deck p.16"}
+  - {item: "Debt headroom", status: given, value: "Rs 12,000 Cr at 35% LTV", source: "deck p.16"}
+  - {item: "MTM realisable till FY30", status: given, value: "25%", source: "deck p.13"}
+  - {item: "Distribution, DPU or payout guidance", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
+  - {item: "Cost of debt or debt maturity", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Gross asset value Rs 69,000 Cr (Rs 69k Cr)", balance_sheet_date: "30-Sep-26", base: "REIT", source: "deck p.6 (note 4)"}
+  - {fact: "Market cap Rs 50,000 Cr (Rs 50k Cr)", balance_sheet_date: "market cap as at 19-Nov-26", base: "REIT", source: "deck p.6 (note 5), p.19 note 1"}
+  - {fact: "NAV per unit Rs 127; date of NAV not stated on slide; unit count not in deck", share_count: "not_in_this_document", source: "deck p.11"}
+  - {fact: "LTV 18% at 30-Sep-26; implied debt (d) 0.18 x 69,000 = Rs 12,420 Cr", balance_sheet_date: "30-Sep-26", base: "REIT", source: "deck p.18 (note 2), p.6 (d)"}
+  - {fact: "Debt headroom Rs 12,000 Cr at 35% LTV (d) 0.35 x 69,000 = 24,150; less 12,420 = 11,730, consistent with stated ~12,000", source: "deck p.16"}
+  - {fact: "Fixed-rate debt 29% of debt (from NIL); floating share and interest cost not stated", balance_sheet_date: "Sep-26", source: "deck p.11"}
+  - {fact: "Total leasable area 46 msf; completed area 37 msf (note on p.4)", balance_sheet_date: "30-Sep-26", source: "deck p.6 (note 2), p.19 note (p.4)"}
+  - {fact: "Acquisition pipeline 32 msf; sponsor 14.4 msf, ROFO 6.7 msf, third-party 10.9 msf; no price or yield stated", source: "deck p.17"}
+  - {fact: "Sponsors: Blackstone (described as world's largest alternative asset manager, $1.4T AUM) and Sattva (India's leading developer, 80+ msf delivered); manager Knowledge Realty Office Management Services Pvt Ltd", source: "deck p.18, p.20"}
+break_signals:
+  - {signal: "Rent roll rolls slowly: base rentals expiring only 4% to 7% per period (H2 FY27 4%, FY28 7%, FY29 6%, FY30 6%); MTM depends on re-leasing at 22% to 33% above expiring rents", source: "deck p.13"}
+  - {signal: "Mumbai: 34% of rentals expire till FY29 with 31% average future MTM; occupancy ramp (89% to 95%) must hold", source: "deck p.10"}
+  - {signal: "NOI growth 15% vs in-place rent growth 7% in the same period; the gap is occupancy and other drivers, not stated", source: "deck p.11"}
+  - {signal: "Organic NOI growth Rs 2,261 Cr vs inorganic Rs 1,000 to 1,500 Cr: 31% to 40% of the FY31 target depends on acquisitions not yet owned (d) 1,000/3,261 to 1,500/3,261", source: "deck p.16"}
+  - {signal: "Rate exposure: fixed-rate share moved from NIL to 29%; the rate and maturity of the rest are not stated", source: "deck p.11"}
+  - {signal: "Market demand: CY28P absorption 99 msf vs 83 msf CY25 (market data from CBRE, JLL, ANSR, Embark, Nasscom, Zinnov, not company data)", source: "deck p.4, p.19 note (p.2)"}
+web_facts: []
+flags:
+  - {type: sum_mismatch, detail: "Geographic split (% of GAV) p.6: Gurugram 2 + GIFT 1 + Mumbai 33 + Hyderabad 31 + Bengaluru 32 + Chennai 2 = 101%; 'Top markets share' stated 95% vs 33+31+32 = 96%. Deck note says figures rounded (p.19). Both figures kept."}
+  - {type: average_mismatch, detail: "Expiries p.13: stated avg p.a. 1.4 msf vs simple average of H2 FY27 1.1, FY28 1.3, FY29 1.5, FY30 1.0 = (d) 1.225 msf. H2 FY27 is a half-year, so the stated basis is unclear."}
+  - {type: cagr_mismatch, detail: "NOI p.16 and p.18: headline 13% to 14% CAGR vs FY26 Rs 4,048 Cr to FY31P Rs 7,300 to 7,800 Cr; (d) (7,300/4,048)^(1/5) - 1 = 12.5%, (7,800/4,048)^(1/5) - 1 = 14.0%. The 13% low end needs about Rs 7,460 Cr."}
+  - {type: basis_unstated, detail: "MTM and expiry basis: p.10 Mumbai only shows 34% of rentals expiring till FY29; p.13 (no geography shown) implies 4+7+6 = 17% till FY29 (d). Portfolio vs Mumbai basis of p.13 not stated."}
+  - {type: date_basis, detail: "Market cap Rs 50k Cr at 19-Nov-26 (p.6 note 5) vs GAV and LTV at 30-Sep-26 (p.6 note 4, p.18 note 2). NAV date not stated on p.11."}
+  - {type: missing_document, detail: "Concall for Q2FY27 not in pack; no management commentary on leasing, debt cost or distributions. Machine-written slide summaries in the deck were not used as facts."}

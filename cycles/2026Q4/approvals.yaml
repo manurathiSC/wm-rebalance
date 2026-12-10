@@ -1,0 +1,18 @@
+# Gates for cycle 2026Q4. A stage after a gate does not run until the gate is signed (signed_by + date).
+G0_inputs_and_freshness:
+  review: [stage0/freshness.md, stage0/freshness.csv, stage0/regress_dec26.md]
+  signed_by: manu
+  date: 2026-12-08
+  notes: ""
+G1_universe:
+  review: []
+  signed_by: manu 
+  date: 2026-12-09
+G2_holdings:
+  review: []
+  signed_by:
+  date:
+G3_decisions:
+  review: []
+  signed_by:
+  date:

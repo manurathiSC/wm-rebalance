@@ -1,0 +1,171 @@
+stages:
+  inputs:
+    ran_at: '2026-12-10T12:43:08'
+    errors: []
+    warnings:
+    - 'metal: sector config config/sectors/metal.yaml not ported yet; universe and
+      review stages will skip it'
+    - 'realty: sector config config/sectors/realty.yaml not ported yet; universe and
+      review stages will skip it'
+  workbook:
+    ran_at: '2026-12-08T17:54:46'
+    outputs: cycles\2026Q4\data\workbook
+    rows: 1213
+    missing_contract_columns: 1
+    summary_pass_inconsistent: 0
+  freshness:
+    ran_at: '2026-12-08T17:55:12'
+    outputs: stage0/
+    stocks: 49
+    rows: 53
+  pull:
+    ran_at: '2026-12-08T18:41:27'
+    stocks: 54
+    errors: []
+    outputs: stocks/, stage2/pull_summary.csv
+  regress_dec26:
+    ran_at: '2026-12-08T17:56:40'
+    all_pass: true
+    report: cycles\2026Q4\stage0\regress_dec26.md
+  universe_scan:
+    ran_at: '2026-12-08T18:31:48'
+    portfolios:
+      infra:
+        seeds: 104
+        leads: 66
+      ai_dc:
+        seeds: 44
+        leads: 38
+  universe_review:
+    ran_at: '2026-12-09T12:51:42'
+    portfolios:
+      infra:
+        'yes': 117
+        review: 0
+        'no': 53
+        not_triaged: []
+        blocked: 26
+        overridden: 10
+        override_no_effect: []
+      ai_dc:
+        'yes': 47
+        review: 0
+        'no': 35
+        not_triaged: []
+        blocked: 4
+        overridden: 8
+        override_no_effect: []
+  universe_apply:
+    ran_at: '2026-12-09T12:49:27'
+    portfolios:
+      infra:
+        members: 117
+        dropped_since_last: []
+      ai_dc:
+        members: 47
+        dropped_since_last: []
+  screener_fill:
+    ran_at: '2026-12-09T18:20:16'
+    tickers: 38
+    concall_filled: 9
+    ppt_filled: 22
+    window: 2026-10-01..2026-12-01
+  quarterly:
+    ran_at: '2026-12-09T13:19:45'
+    stocks: 54
+    check:
+      differs: 21
+      match: 26
+      no workbook series: 7
+  redash_freeze:
+    ran_at: '2026-12-09T13:17:27'
+    '1235':
+      file: 1235_rebalances_2026-12-09.csv
+      rows: 1734
+    '2396':
+      file: 2396_index_2026-12-09.csv
+      rows: 5997
+  returns:
+    ran_at: '2026-12-09T13:18:31'
+    portfolios:
+      metal:
+        start: '2026-09-16'
+        end: '2026-12-03'
+        portfolio_pct: -3.84
+        benchmark_pct: -7.23
+        excess_pp: 3.39
+        holdings: 12
+        no_price: []
+        file: metal_tracker\rebalance_2026Q4\data\returns_SCTR_0008.md
+      realty:
+        start: '2026-09-16'
+        end: '2026-12-03'
+        portfolio_pct: 7.81
+        benchmark_pct: 15.97
+        excess_pp: -8.16
+        holdings: 12
+        no_price: []
+        file: realty_tracker\rebalance_2026Q4\data\returns_SCTR_0010.md
+      infra:
+        start: '2026-09-16'
+        end: '2026-12-03'
+        portfolio_pct: 0.9
+        benchmark_pct: 6.71
+        excess_pp: -5.82
+        holdings: 15
+        no_price: []
+        file: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.md
+      ai_dc:
+        start: '2026-09-17'
+        end: '2026-12-03'
+        portfolio_pct: -3.17
+        benchmark_pct: 6.14
+        excess_pp: -9.31
+        holdings: 14
+        no_price: []
+        file: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.md
+  packs:
+    ran_at: '2026-12-09T16:15:25'
+    stocks: 54
+    gaps:
+      broker: 20
+      ppt: 7
+      concall: 10
+      ppt_s3: 24
+      concall_s3: 9
+      qs: 3
+      qs_as_of: 3
+    kpis_to_extract: 178
+  review_plan:
+    ran_at: '2026-12-09T13:32:35'
+    portfolios:
+    - infra
+    - ai_dc
+    stocks: 25
+    groups: 13
+  funnel:
+    ran_at: '2026-12-09T13:32:54'
+    portfolios:
+      infra:
+        candidates: 102
+        ranked: 74
+        default_shortlist: 25
+        not_ranked: 26
+      ai_dc:
+        candidates: 33
+        ranked: 29
+        default_shortlist: 17
+        not_ranked: 4
+  db_freeze:
+    ran_at: '2026-12-09T16:12:53'
+    snapshot: '2026-12-04'
+    rows: 3067
+    file: cycles\2026Q4\data\db\rebal_data_bank_valuation_2026-12-04.csv
+  workbook_master_rebuild:
+    ran_at: '2026-12-09T16:14:14'
+    rows: 1213
+    db_freeze:
+      file: cycles\2026Q4\data\db\rebal_data_bank_valuation_2026-12-04.csv
+      rows: 3067
+      rebal_date: '2026-12-04'
+      workbook_rows_without_db_row: 21

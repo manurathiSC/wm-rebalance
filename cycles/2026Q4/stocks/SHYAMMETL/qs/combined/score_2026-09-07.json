@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "SHYAMMETL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Metals & mining — integrated steel and aluminium producer",
+  "mgs": 8,
+  "rss": 8,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 8.5,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 8
+  },
+  "qs": 8.5,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Delivered Q1 FY27 revenue of ~INR5,455–5,500 crores (+23% YoY), EBITDA of INR812 crores (+28% YoY) with EBITDA margin expansion of ~100 bps to ~14.9%, evidencing operating momentum",
+      "Commissioned aluminium foil facility in Odisha; operations started with more than 10 months of order bookings, providing tangible demand visibility",
+      "Color-coated plant commissioned in April 2026, lifting cold rolling capacity by 60% (0.25 mtpa to 0.4 mtpa), expanding downstream value-added mix",
+      "INR575 crores capex deployed in the quarter; ~INR9,580 crores capex to be invested over next 3–4 years, largely via internal accruals, supporting sustained growth",
+      "Management guides for >20% FY27 growth led by EBITDA expansion, with a cluster of commissioning events expected in Q3–Q4 to drive value-added volumes and margins",
+      "Acquired 26% in Emerge Green Power to reduce energy costs and support margins; aligns with Vision 2031 shift toward higher-value downstream portfolio and 15–17% long-term margin framework"
+    ],
+    "rss": [
+      "No legal, regulatory, governance, or enforcement issues acknowledged on the call",
+      "Management flagged global metals volatility and seasonal softness but framed them as temporary with constructive medium- to long-term demand",
+      "Energy cost/availability risk addressed via a 26% stake in Emerge Green Power to lower grid dependence and reduce operating costs",
+      "Domestic raw material sourcing and a commissioned beneficiation plant reduce import exposure and improve raw material efficiency",
+      "Aluminium foil facility is in commissioning and will take months to fully ramp, but >10 months of orders provide visibility that contains ramp-up risk",
+      "Working capital and inventory targeted at 2–3 months cover, indicating controlled liquidity management amid logistics volatility",
+      "Strategic decision to avoid high-cost iron ore mine acquisitions reduces the risk of uneconomic backward integration and capital misallocation"
+    ],
+    "bos": [
+      "no broker score for SHYAMMETL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for SHYAMMETL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    ],
+    "nps": [
+      "Commercial production started at the aluminium foil facility in Sambalpur (18,000 TPA), with the 60,000 TPA aluminium FRP line on track for commercial launch by Sep 2026 — a concrete, company-specific capacity addition (articles dated 2026-07-16/17)",
+      "Commissioning of a 1.5 MTPA beneficiation plant at Sambalpur with Rs 1.50 billion capex — tangible expansion of upstream capability (2026-07-29)",
+      "Strong stainless steel sales momentum: +40.2% YoY in June 2026, +12.92% YoY in July FY27, and +16.44% YoY in August 2026 — sustained volume growth across months (2026-07-06, 2026-08-06, 2026-09-07)",
+      "Strategic roadmap outlines value-added expansion with targeted FY26–FY31 revenue CAGR 18% and EBITDA CAGR 22%, and capex of Rs 16,100 crore, largely via internal accruals (2026-06-24)",
+      "Analyst reinforcement: JM Financial and Jefferies reiterated Buy ratings and raised target prices (to ~₹1,100–₹1,150), citing growth in higher-margin segments; stock hit a record high on expansion news (2026-06-18 and 2026-07-16)"
+    ],
+    "nns": [
+      "No articles in the window report company-specific negatives such as disputes, missed milestones, executive exits, or regulatory issues; all high-margin items are positive-toned",
+      "No enforcement action keywords (CBI, IT, SEBI, ED), fraud/accounting allegations, or default/bankruptcy reported across any item",
+      "The sentiment margin filter produced no NNS candidates (no items with margin ≤ −0.2), indicating absence of company-specific adverse developments",
+      "Any risks noted are generic execution considerations within positive outlook pieces, not reported adverse events affecting the company during the period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 45,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 45,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHYAMMETL/concall/Q1FY27/score_6a64301301da9335ffb2b70a.json",
+      "anchor_date": "2026-07-24T13:37:34.000Z",
+      "age_days": 45,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a64301301da9335ffb2b70a",
+        "run_name": "SHYAMMETL_Q1FY27_6a64301301da9335ffb2b70a"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for SHYAMMETL in Q1FY27 anchored at or before 2026-09-07 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SHYAMMETL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

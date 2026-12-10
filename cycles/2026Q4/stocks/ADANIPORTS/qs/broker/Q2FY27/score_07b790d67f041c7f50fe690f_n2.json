@@ -1,0 +1,35 @@
+{
+  "part": "broker",
+  "ticker": "ADANIPORTS",
+  "period": "Q2FY27",
+  "anchor_date": "2026-10-28",
+  "bos": 8,
+  "brs": 8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "bos": [
+      "Both brokers are positive: PL Capital Buy (TP INR2,248 vs CMP INR1,761) and Motilal Oswal Buy (TP INR2,130; +25% vs CMP INR1,703)",
+      "Upside thesis anchored to raised FY27 guidance (revenue INR440–460bn, EBITDA INR260–270bn, capex INR150–170bn) driven by higher-margin international ports and container terminal ramp-ups (CWIT/NQXT; international EBITDA margin 47.7%)",
+      "Named capacity catalysts with identifiable triggers: CT-5 at Mundra to commence operations shortly with volumes secured; Letter of Award for two dry-bulk berths at Paradip; commissioning of Haldia bulk terminal",
+      "Cross-broker corroboration on network expansion: Colombo transshipment capacity addition and rollout of integrated logistics and marine services to improve mix and margin visibility",
+      "Further upside/valuation levers cited by PL Capital include asset monetisation (Vizhinjam 49% stake sale in process) and sustained international-terminal scale-up"
+    ],
+    "brs": [
+      "Worst broker-flagged risk: geopolitical disruptions at international ports (explicitly Haifa/Middle East) that could depress container/transshipment demand and impact volumes/margins",
+      "Execution risk on named projects (CT-5, Colombo Phase II, Vizhinjam ramp-ups) is a stated condition for the Buy case; delays would affect volume and earnings progression",
+      "Asset-specific operational constraint noted: temporary impact in Tanzania due to a 100m berth extension",
+      "Financial sensitivity highlighted to capex phasing, cash generation and leverage; valuation depends on delivering port EBITDA and assigned multiples",
+      "Despite these risks, broker sentiment is aligned (both Buy) and no governance/regulatory enforcement or fraud flags are raised"
+    ]
+  },
+  "model": "gpt-5",
+  "scored_at": "2026-12-02T11:57:38+00:00",
+  "source": {
+    "report_count": 2,
+    "doc_ids": [
+      "07b790d67f041c7f50fe690f",
+      "16fe5e72ae892936cd137f75"
+    ]
+  }
+}

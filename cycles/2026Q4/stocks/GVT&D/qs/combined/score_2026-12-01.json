@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "GVT&D",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods — power transmission & grid equipment/EPC",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 7,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 7.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 7.8,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Q2 order intake up 52% YoY to INR 24.4 billion; H1 intake ~INR 35.8 billion up 11% YoY, indicating real, delivered demand conversion",
+      "Backlog at ~INR 214.4 billion (>3 years of revenue) provides multi‑year execution visibility",
+      "Q2 revenue grew 32% YoY to INR 20.3 billion; H1 revenue up 35% to INR 38.6 billion, evidencing execution strength",
+      "EBITDA of INR 5.5 billion (27.1% margin) at the high end of the mid‑20s band; H1 EBITDA margin ~26.2% with guidance reiterated",
+      "H1 cash generation of INR 10.1 billion and cash & equivalents ~INR 32.5 billion support net zero debt and capacity to invest",
+      "Capacity expansion program of ~INR 10 billion with ~20% incurred and factory utilization >75% positions for further growth"
+    ],
+    "rss": [
+      "Material export opportunities slipped: ~INR 31 billion related‑party export approval expired; a separate large related‑party project not booked after customer withdrew approval; U.S. data center order delayed/suspended",
+      "Domestic TBCB project cycles lengthened to ~24–30 months with 3–5 month lag to equipment awards, reducing near‑term order visibility",
+      "Supply chain/component bottlenecks persist: 765 kV bushing lead times 15–18 months; management cites supply chain as principal operating risk with potential severe impact from geopolitical disturbances",
+      "Pricing remains slightly pressured despite higher input costs (e.g., copper), creating margin sensitivity",
+      "HVDC near‑term execution pushed out: no meaningful HVDC revenue contribution this year or next; meaningful ramp only from FY28",
+      "Mitigations are present but still developing: diversified backlog skewed to private/PSU, advanced localization of transformers/valves/controls and Trench synergies for bushings/coils, strong cash and net‑zero debt"
+    ],
+    "bos": [
+      "Both brokers reiterate BUY with specific targets: PL Capital TP INR5,928 (vs CMP ~INR4,020) and Motilal Oswal TP INR5,100 (+27% potential), signalling upside conviction",
+      "Named, corroborated catalysts: finalisation/booking of Powergrid’s Barmer–Kalamb HVDC and TBCB packages referenced by both brokers",
+      "Explicit trigger/timing: HVDC project revenue expected to commence mainly from FY28/FY29, anchoring the medium‑term thesis",
+      "Export/data‑centre upside with a concrete item: pending ~USD151m US related‑party data‑centre transformer order to be finalised",
+      "Multi‑year visibility cited off a large INR214b order book and 2QFY27 inflows of INR24.4b; both notes tie upside to conversion of this backlog",
+      "Company‑specific margin/capacity levers: INR10–11b capex and HVDC component localisation to sustain margins and lift throughput (not just sector tailwinds)"
+    ],
+    "brs": [
+      "Execution/clearance timing on large HVDC projects flagged as critical (e.g., Barmer–Kalamb; Mumbai and Nathadwara awaiting NCT clearances) — delays would push out revenue recognition",
+      "Supply‑chain constraints (long lead times for high‑voltage bushings) and import dependencies could affect delivery timelines",
+      "Margin sensitivity to mix and competition: higher competition/new entrants in HVDC and potential margin dilution from HVDC execution/product‑mix shifts",
+      "Backlog conversion/working‑capital risks highlighted — receivables normalization could weaken cash conversion and pressure valuation",
+      "RPT dependency risk: ~USD151m US data‑centre transformer RPT finalisation/approvals lapsed or pending, which could temper export upside if delayed",
+      "Broker stance remains aligned at BUY with no governance or enforcement actions flagged, indicating risks are operational/manageable rather than severe"
+    ],
+    "nps": [
+      "Declared L1 (preferred) bidder for a 6,000 MW, ±800 kV HVDC LCC terminal (Barmer II–South Kalamb) for Power Grid; if finalized, analysts estimate backlog could rise to ~₹280 billion (~4.2x TTM revenue) — a large, company-specific catalyst though not yet formally awarded",
+      "Shares rallied 8–9% on the L1 announcement, indicating the market views the development as credible and material",
+      "Strong September-quarter print: net profit ₹4.31 billion (+44% YoY) and revenue ₹20.27 billion (~+32% YoY); stock rose up to ~5% on results day",
+      "Supportive external context: Emkay retained Buy with ₹5,300 TP; broader consensus cites 18 Buy ratings with ~₹5,244 median TP; company highlighted a robust net cash position of ~₹29.3 billion"
+    ],
+    "nns": [
+      "No articles met the negative-margin filter (margin ≤ −0.2); the coverage lacks any company-specific adverse development",
+      "The only mildly negative datapoint (Q1 FY27 order bookings −30% YoY) appears within an otherwise positive article and is not framed as a severe or persistent issue",
+      "No reports in the window of enforcement actions (CBI/IT/SEBI/ED), fraud/accounting allegations, defaults, or operational disruptions",
+      "Overall news flow is dominated by positive catalysts (L1 HVDC status, strong quarterly results) and neutral result summaries, with no offsetting negative event"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 26,
+      "broker": 31,
+      "news": 0
+    },
+    "max_age_days": 31,
+    "concall_minus_broker_days": 5
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GVT&D/concall/Q2FY27/score_6aecc67cbf0d3c9c424541d4.json",
+      "anchor_date": "2026-11-05T14:46:30.000Z",
+      "age_days": 26,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6aecc67cbf0d3c9c424541d4",
+        "run_name": "GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GVT&D/broker/Q2FY27/score_847910ffc6c922ba671444c4_n2.json",
+      "anchor_date": "2026-10-31",
+      "age_days": 31,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:57:38+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "847910ffc6c922ba671444c4",
+          "bf1d6700aaf9571392098cdd"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/GVT&D/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

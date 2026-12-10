@@ -1,0 +1,673 @@
+{
+  "CLSE": {
+    "ticker": "CLSE",
+    "name": "Convergence Long/Short Equity ETF",
+    "subsection": "Systematic Long–Short Equity",
+    "selection_method": "SYSTEMATIC_MODEL",
+    "net_exposure": "Stated net long range approximately 50-100% of total assets",
+    "gross_exposure": "About 110-220% implied by stated ranges (long 90-150%, short 20-70%); typical level not confirmed from issuer source",
+    "short_implementation": "Direct short sales of individual US stocks through prime brokerage arrangements",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1141819/000089418926008514/convergencelongshortequity.htm",
+    "secondary_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1141819/000089418924001917/R2.htm",
+      "https://stockanalysis.com/etf/clse/holdings/"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2022-02-18 (ETF, via reorganization of a predecessor mutual fund that began in December 2009)",
+    "expense_ratio": 0.0152,
+    "holdings_count": "~366 total long and short positions (secondary source, Oct 2026); long/short split not confirmed",
+    "rebalance": "Not confirmed from issuer source; actively traded with 262% portfolio turnover in the latest fiscal year",
+    "weighting": "Not confirmed from issuer source; position sizes set by the adviser from the ranking",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "CLSE is an actively managed ETF that holds long positions in US mid- and large-cap stocks ranked favourably by Convergence's proprietary model and sells short stocks the model ranks poorly. The ranking scores every stock on equally weighted valuation, growth, momentum and quality measures, and the fund keeps a net long position of roughly 50-100%. Stated objective: seek long-term capital growth.",
+    "easy_objective": "Grow capital over the long term by owning highly ranked US stocks and shorting poorly ranked ones.",
+    "easy_how_it_works": "A quantitative model scores US stocks on value, growth, momentum and quality, and the fund buys the top-scoring names and short-sells the weakest.",
+    "easy_summary": "CLSE has a straightforward goal: seek long-term capital growth. In simple terms, the fund buys US mid- and large-cap stocks that Convergence's multi-factor ranking scores well and short-sells those it scores badly, staying roughly 50-100% net long.",
+    "easy_result_driver": "Spread between top- and bottom-ranked stocks plus a large net-long market exposure",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Convergence's proprietary process ranks US stocks, mainly the upper half of the Russell 3000 by size, on valuation, growth, momentum and quality, with each measure equally weighted. Well-ranked, fundamentally sound companies are candidates to own; poorly ranked ones are candidates to short."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Longs run about 90-150% of assets and shorts about 20-70%, so the net long position stays around 50-100% and gross exposure can reach roughly 220%. Shorts are direct short sales through a prime broker, and trading is heavy (262% turnover last fiscal year)."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns come from the market exposure of the net-long book plus whether high-ranked longs beat low-ranked shorts. Dividends and borrowing costs on the shorts add about 0.57% a year to costs."
+      }
+    ],
+    "comparison_core_exposure": "Net-long US mid/large-cap multi-factor stock selection with a direct short book",
+    "comparison_when_helpful": "When stocks with strong value, growth, momentum and quality scores pull ahead of weak-scoring stocks in a rising or steady market",
+    "comparison_tradeoff": "With net exposure up to 100% and gross up to about 220%, it can fall nearly as much as the market while also losing on shorts in a junk-stock rally",
+    "return_driver": "Multi-factor stock-selection spread plus high net-long equity beta",
+    "implementation": "Active, quantitative multi-factor ranking, high turnover, direct short sales via prime broker",
+    "owns_targets": "Long and short US equities, mainly mid- and large-cap (upper half of the Russell 3000)",
+    "why_it_belongs": "It builds long and short books of single US stocks from a rules-based multi-factor ranking, which is the core mechanism of a systematic long-short fund. Objective evidence: seek long-term capital growth.",
+    "distinctive_feature": "Unlike a long-only fund it shorts 20-70% of assets in individual stocks; compared with FTLS (typically ~60% net) it allows a higher net long range (50-100%) and the largest gross exposure in the group, using direct shorts rather than swaps or index hedges.",
+    "combine_with": "Market-neutral or anti-beta funds (e.g. BTAL, MKTN) to lower overall equity beta",
+    "avoid_stacking_with": "Other high-net-long equity funds such as CSM or plain US large-cap index funds",
+    "fit_caveat": "Because it can run close to 100% net long with very high gross leverage, it may behave like a leveraged long equity fund rather than a hedged one in strong markets.",
+    "verification_notes": "Objective, fee table (1.52% total including 0.57% dividends and interest on short positions), exposure ranges, factor set, direct short sales, turnover and the 2022 ETF reorganization were confirmed from the March 2026 summary prospectus. The holdings count is from a secondary source; typical current gross/net levels, rebalance schedule and position weighting rules were not confirmed."
+  },
+  "FTLS": {
+    "ticker": "FTLS",
+    "name": "First Trust Long/Short Equity ETF",
+    "subsection": "Systematic Long–Short Equity",
+    "selection_method": "HYBRID",
+    "net_exposure": "About 61% net long (Oct 2, 2026); stated limits imply roughly 30-100% net, never above 100%",
+    "gross_exposure": "About 128% (long 94%, short 33%) as of Oct 2, 2026; stated ranges long 80-100%, short 0-50%",
+    "short_implementation": "Direct short sales of borrowed US-listed stocks (and may short ETFs); up to 20% in US equity index futures",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626001618/ftls_497k.htm",
+    "secondary_sources": [
+      "https://www.ftportfolios.com/Retail/Etf/EtfSummary.aspx?Ticker=FTLS",
+      "https://ftportfolios.com/ETF/FTLS"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2014-09-08",
+    "expense_ratio": 0.0138,
+    "holdings_count": "515 total holdings excluding cash (Oct 2026); long/short split not confirmed",
+    "rebalance": "Not confirmed from issuer source; actively traded with 245% portfolio turnover in the latest fiscal year",
+    "weighting": "Optimized: long and short baskets are combined through a portfolio optimization step",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "FTLS is an actively managed ETF that holds long and short positions in US-listed stocks and ETFs, ranked using the Sabrient Systems Earnings Quality Rank model together with First Trust's own research. Longs run 80-100% of net assets and shorts 0-50%, with net exposure capped at 100% (about 61% net long in October 2026). Stated objective: seek to provide investors with long-term total return.",
+    "easy_objective": "Earn long-term total return from a stock portfolio that is partly hedged with short positions.",
+    "easy_how_it_works": "Quantitative earnings-quality rankings pick stocks to own and stocks to short, and an optimizer combines the two books into one portfolio.",
+    "easy_summary": "FTLS has a straightforward goal: seek long-term total return. In simple terms, the fund owns US stocks with high earnings-quality rankings, short-sells weak-ranked stocks, and blends the two books with an optimizer while staying net long, recently around 60%.",
+    "easy_result_driver": "Earnings-quality selection spread plus a moderate net-long market exposure",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Securities are ranked with the Sabrient Systems Earnings Quality Rank (EQR) model, which grades the quality of reported earnings, combined with First Trust's proprietary research and quantitative tools."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Long positions run 80-100% of net assets and shorts 0-50%; net long exposure cannot exceed 100% (recently about 94% long, 33% short, 61% net, 128% gross). The long and short baskets are integrated and optimized into one portfolio, shorts are direct short sales, and up to 20% can sit in index futures."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns depend on the market move times the net-long exposure plus whether high-earnings-quality longs beat low-quality shorts. Margin interest and dividends on shorts add about 0.43% a year to costs."
+      }
+    ],
+    "comparison_core_exposure": "Moderately net-long US stock selection on earnings quality with a direct short book",
+    "comparison_when_helpful": "When investors reward companies with high-quality, cash-backed earnings over those with weak or aggressive accounting",
+    "comparison_tradeoff": "It keeps most of the market's direction, so it still falls in broad sell-offs, and the short book can lose sharply in a low-quality or short-squeeze rally",
+    "return_driver": "Earnings-quality selection spread plus moderate net-long equity beta",
+    "implementation": "Active, quantitative ranking (Sabrient EQR) plus adviser research, optimizer-built books, direct short sales, high turnover",
+    "owns_targets": "Long and short US exchange-listed stocks and ETFs, plus optional US equity index futures",
+    "why_it_belongs": "It ranks US stocks with a quantitative earnings-quality model and runs a separate short basket, giving a partly hedged, net-long stock-selection portfolio. Objective evidence: seek to provide investors with long-term total return.",
+    "distinctive_feature": "Its signal is built around one third-party model (Sabrient's Earnings Quality Rank) rather than a broad multi-factor score, and its gross exposure (about 128%) is far lower than CLSE's allowed range of up to about 220%; it shorts single stocks directly rather than via swaps, and is the longest-running fund in the group (2014).",
+    "combine_with": "Market-neutral or anti-beta funds (e.g. BTAL, MKTN) or core bond holdings",
+    "avoid_stacking_with": "Other moderately net-long long/short funds such as CLSE or LSEQ that add the same equity beta",
+    "fit_caveat": "The final portfolio passes through adviser research and an optimizer, so it is a hybrid quant-plus-judgment process rather than a purely rules-based model.",
+    "verification_notes": "Objective, 1.38% total expense ratio (includes 0.43% margin interest and dividend expense on shorts), long/short ranges, 100% net cap, Sabrient EQR use, futures allowance, turnover and portfolio managers were confirmed from the March 2026 summary prospectus; current exposures and holdings count come from the First Trust fund page. Rebalance frequency and the long/short position split were not confirmed."
+  },
+  "EHLS": {
+    "ticker": "EHLS",
+    "name": "Even Herd Long Short ETF",
+    "subsection": "Systematic Long–Short Equity",
+    "selection_method": "SYSTEMATIC_MODEL",
+    "net_exposure": "Stated range generally 10-90% net long (narrowed from 40-90% in the 2024 prospectus); typical level not confirmed",
+    "gross_exposure": "About 110-190% implied (long held at about 100%, short 10-90%); typical level not confirmed from issuer source",
+    "short_implementation": "Direct short sales of single stocks, with swap agreements allowed as a substitute",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126016329/ehls-497k_072926.htm",
+    "secondary_sources": [
+      "https://evenherd.com/ehls/",
+      "https://www.sec.gov/Archives/edgar/data/1924868/000199937125010180/ehls-497k_072925.htm"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2024-04-02 (fund page; summary prospectus cites April 1, 2024)",
+    "expense_ratio": 0.0335,
+    "holdings_count": "Stated ~75-300 long and ~50-200 short positions; current count not confirmed",
+    "rebalance": "Not confirmed from issuer source; algorithm re-evaluates positions as momentum changes (158% turnover in fiscal year to March 2026)",
+    "weighting": "Algorithm-sized positions, no single position above 5% at purchase",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "EHLS is an actively managed ETF in which sub-adviser Even Herd uses a proprietary relative-momentum algorithm to go long US-listed stocks and ADRs with strong upward price momentum and short those with downward momentum. It holds about 100% long and varies its short book between 10% and 90%, leaving it 10-90% net long. Stated objective: seeks long-term capital appreciation.",
+    "easy_objective": "Grow capital over the long term by owning rising stocks and shorting falling ones.",
+    "easy_how_it_works": "A momentum algorithm buys stocks with strong upward price trends and short-sells stocks with downward trends, changing the size of the short book with market conditions.",
+    "easy_summary": "EHLS has a straightforward goal: seek long-term capital appreciation. In simple terms, the fund holds a full long book of strong-momentum stocks and short-sells a variable book of weak-momentum stocks, ranging from 10% to 90% net long.",
+    "easy_result_driver": "Price-momentum spread between winners and losers plus a variable net-long exposure",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Even Herd's proprietary algorithm ranks stocks on relative price momentum and other market-trend data rather than company valuations. Longs come from stocks above $500 million in market value with strong upward momentum; shorts from stocks above $250 million with downward momentum."
+      },
+      {
+        "label": "The long and short books",
+        "text": "The fund keeps about 100% of assets long (roughly 75-300 stocks) and 10-90% short (roughly 50-200 stocks), so net exposure runs about 10-90% and gross about 110-190%. No position may exceed 5% when bought; shorts are direct short sales or swaps."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns depend on whether momentum leaders keep beating laggards and on how much net market exposure the algorithm is carrying. Momentum reversals hurt both books at once, and short-sale costs are high (total expenses 3.35% a year)."
+      }
+    ],
+    "comparison_core_exposure": "Momentum-driven US long/short stock book with a widely variable short side",
+    "comparison_when_helpful": "When market trends persist and the gap between rising and falling stocks keeps widening",
+    "comparison_tradeoff": "A sharp momentum reversal can hit the long winners and the short losers together, and short-borrow costs make it the most expensive fund in the group",
+    "return_driver": "Cross-sectional price-momentum spread plus variable net-long beta",
+    "implementation": "Active, algorithmic relative-momentum ranking, high turnover, direct short sales or swaps",
+    "owns_targets": "Long and short US-listed stocks and ADRs above $250-500 million market value, across cap sizes",
+    "why_it_belongs": "It builds both books from a single systematic momentum algorithm and runs a meaningful short book against a full long book, which fits a systematic long-short sleeve. Objective evidence: seeks long-term capital appreciation.",
+    "distinctive_feature": "It is a pure price-momentum model, whereas CLSE uses a multi-factor value/growth/momentum/quality ranking and FTLS an earnings-quality model; it also has the widest net-exposure swing (10-90%), can use swaps for shorts, and reaches further down the cap range.",
+    "combine_with": "Value-tilted or low-volatility holdings, or a market-neutral fund, to offset momentum-crash risk",
+    "avoid_stacking_with": "Momentum factor ETFs or trend-following funds that share the same signal",
+    "fit_caveat": "Its very high stated costs (3.35% including short-sale expenses) and short history since April 2024 mean the record of the model is thin, and a one-signal momentum book is less diversified than a multi-factor one.",
+    "verification_notes": "Objective, exposure ranges, momentum algorithm, cap thresholds, position counts, 5% cap, short method (short sales or swaps), turnover, managers and the 3.35% total expense ratio (includes short-sale dividends and interest; the fund page still shows the older 2.62%) were confirmed from the July 2026 summary prospectus. Current net/gross exposure, actual holdings count and a fixed rebalance schedule were not confirmed; a new adviser portfolio manager (Andy Hicks) was added July 2026."
+  },
+  "LSEQ": {
+    "ticker": "LSEQ",
+    "name": "Harbor Long-Short Equity ETF",
+    "subsection": "Systematic Long–Short Equity",
+    "selection_method": "SYSTEMATIC_MODEL",
+    "net_exposure": "Generally 40-60% net long; at times up to 150% net long",
+    "gross_exposure": "Not confirmed from issuer source; set dynamically by the sub-adviser's macroeconomic regime model",
+    "short_implementation": "Direct short sales of borrowed single stocks via prime brokerage",
+    "issuer_source": "https://www.harborcapital.com/static/8e48ab95056040c4e34a96fc564f7c1f/LSEQ_ETF_Summary_Prospectus.pdf",
+    "secondary_sources": [
+      "https://www.harborcapital.com/etf/LSEQ"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2023-12-04 (ETF; successor to the Disciplined Alpha Onshore Fund LP private fund, which began January 1, 2015)",
+    "expense_ratio": 0.0228,
+    "holdings_count": "156 total long and short positions on the Harbor fund page (Oct 2026); long/short split not confirmed",
+    "rebalance": "Not confirmed from issuer source; actively traded with 308% portfolio turnover in the latest fiscal year",
+    "weighting": "Not confirmed from issuer source; factor weights (value/neutral/momentum) shift with the macro regime",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "LSEQ is an actively managed ETF, sub-advised by Disciplined Alpha, that holds long and short positions in US large- and mid-cap stocks from the Russell 1000 range. A proprietary macroeconomic regime model sets gross and net exposure and tilts stock-selection factor weights toward value, neutral or momentum, while separate quantitative long and short models pick stocks within high-dispersion industry groups. Stated objective: the Fund seeks long-term growth of capital.",
+    "easy_objective": "Grow capital over the long term with a stock portfolio that is usually about half hedged.",
+    "easy_how_it_works": "A macro model decides how much market exposure to carry and which factors to favour, and separate quantitative models pick stocks to buy and stocks to short.",
+    "easy_summary": "LSEQ has a straightforward goal: seek long-term growth of capital. In simple terms, the fund uses a macroeconomic regime model to set its exposure and factor tilts, then buys and short-sells US large- and mid-cap stocks chosen by separate long and short models, usually staying 40-60% net long.",
+    "easy_result_driver": "Macro regime timing of net exposure and factor tilts plus long-versus-short stock selection",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Disciplined Alpha's macro regime model reads data on banks, jobs, housing, industry and markets to choose a value, neutral or momentum regime. Within the industry groups with the widest return dispersion, a long model scores stocks on valuation, quality, profitability and momentum (with factor choices informed by talks with company management and analysts), and a separate short model picks likely underperformers."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Net exposure is generally 40-60% long but can rise to 150%, and the regime model sets gross exposure; the fund can also use leverage, options, commodities and Treasury bills. Shorts are direct short sales of borrowed stock, and the book turns over heavily (308% last fiscal year)."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns depend on getting the regime call right (how much market exposure to carry and which factors to tilt to) and on long picks beating short picks. Short-sale dividends and interest add about 1.08% a year to costs."
+      }
+    ],
+    "comparison_core_exposure": "Regime-timed, roughly half-hedged US large/mid-cap stock selection",
+    "comparison_when_helpful": "When the macro regime model correctly shifts between value and momentum and dispersion within industry groups is high",
+    "comparison_tradeoff": "A wrong regime call can stack factor and market-timing losses on top of stock-selection losses, and net exposure can swing up to 150%",
+    "return_driver": "Macro-regime factor timing and net exposure plus selection spread",
+    "implementation": "Active, quantitative regime model with separate long and short multi-factor models, high turnover, direct short sales",
+    "owns_targets": "Long and short US large- and mid-cap stocks (Russell 1000 range), up to 15% US-listed foreign issuers",
+    "why_it_belongs": "It runs separate quantitative long and short stock models and a rules-based regime model that sets exposure, a systematic long-short design with a typical net long of 40-60%. Objective evidence: the Fund seeks long-term growth of capital.",
+    "distinctive_feature": "It is the only fund in the group whose net and gross exposure and factor weights are timed by a macroeconomic regime model; its typical 40-60% net long is lower than CLSE (50-100%) or FTLS (~60% recently), it is limited to the Russell 1000 range, and it shorts directly rather than via swaps like EHLS can.",
+    "combine_with": "Core long-only US equity or bond holdings that want a lower-beta equity sleeve",
+    "avoid_stacking_with": "Other macro- or factor-timing funds, or other ~50% net-long long/short funds such as FTLS",
+    "fit_caveat": "The long model's factors are shaped by conversations with company management and analysts and the regime calls are the sub-adviser's own, so it carries more judgment than the 'quantitative' label suggests, and net exposure can be pushed as high as 150%.",
+    "verification_notes": "Objective, 2.28% total expense ratio (includes 1.08% dividends and interest on short sales), 40-60% typical / 150% max net exposure, regime model, long/short models, direct short sales, 308% turnover, sub-adviser since 2023 and the December 4, 2023 ETF start (predecessor LP from 2015) were confirmed from the March 2026 summary prospectus. Gross exposure range, rebalance schedule, weighting rules and the long/short position split were not confirmed; the fund page shows 156 holdings and a 2015 inception date that refers to the predecessor."
+  },
+  "LBAY": {
+    "ticker": "LBAY",
+    "name": "Leatherback Long/Short Alternative Yield ETF",
+    "subsection": "Discretionary Long/Short Equity",
+    "selection_method": "HYBRID",
+    "net_exposure": "Generally 75-110% net long (stated range)",
+    "gross_exposure": "Not confirmed from issuer source",
+    "short_implementation": "Direct short sales of single US stocks and of sector-, cap-, geography- or factor-focused ETFs; may also buy puts",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1742912/000199937125021199/lbay-497k_122925.htm",
+    "secondary_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1742912/000089418920008266/leatherbackalternativeyiel.htm",
+      "https://www.sec.gov/Archives/edgar/data/1742912/000138713123003010/lbay-497_030823.htm"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2020-11-16",
+    "expense_ratio": 0.012,
+    "holdings_count": "Not confirmed from issuer source (secondary listings cite roughly 40 long and 20 short, 50-60 holdings)",
+    "rebalance": "Not confirmed from issuer source; 67% portfolio turnover in fiscal year to August 2025",
+    "weighting": "Not confirmed from issuer source; non-diversified, so positions can be concentrated",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "LBAY is an actively managed ETF, sub-advised by Leatherback Asset Management, that buys US-listed companies with sustainable shareholder yield (dividends plus buybacks plus debt paydowns) and other income securities, and short-sells stocks and ETFs it expects to fall because of overvaluation, accounting anomalies or poor governance. It stays 75-110% net long and may write covered calls on up to 100% of a position. Stated objective: seeks capital appreciation and income.",
+    "easy_objective": "Earn income and capital growth from high shareholder-yield stocks, with a short book against weak companies.",
+    "easy_how_it_works": "The manager uses quantitative and fundamental research to own income-paying, cash-returning companies and to short overvalued or poorly run ones, adding covered calls for extra income.",
+    "easy_summary": "LBAY has a straightforward goal: seek capital appreciation and income. In simple terms, the fund owns US companies that return cash through dividends, buybacks and debt paydowns, short-sells stocks and ETFs it judges overvalued or poorly governed, and stays 75-110% net long.",
+    "easy_result_driver": "Shareholder-yield and value stock picking with a near-full net-long equity exposure",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Leatherback combines quantitative screens and fundamental analysis to find US-listed large-, mid- and small-cap companies with sustainable shareholder yield; at least 80% of assets go to income-producing securities such as dividend stocks, preferreds, REITs, MLPs, BDCs and YieldCos. Shorts target overvaluation, accounting or financial anomalies and poor governance."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Net exposure is generally 75-110% long; gross exposure and position counts are not stated in the prospectus. Shorts are direct short sales of stocks or of sector, size, geography or factor ETFs, and the fund may write covered calls and buy puts; turnover is moderate (67%)."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns are driven mainly by the long income and value book, which keeps most of the market's direction, plus income from dividends and call premiums, with the short book adding or subtracting a smaller amount."
+      }
+    ],
+    "comparison_core_exposure": "Near-fully net-long US shareholder-yield equity income with a small short and covered-call overlay",
+    "comparison_when_helpful": "When dividend-paying, cash-returning value stocks lead and investors want equity income with a modest hedge",
+    "comparison_tradeoff": "At 75-110% net long it captures most of a market fall, and covered calls cap upside in strong rallies",
+    "return_driver": "Long shareholder-yield/value stock selection and income, modest short alpha",
+    "implementation": "Active, quantitative-plus-fundamental selection, direct short sales of stocks and ETFs, optional covered calls and puts",
+    "owns_targets": "Long US-listed income securities (dividend stocks, preferreds, REITs, MLPs, BDCs, YieldCos) across caps; short US stocks and ETFs",
+    "why_it_belongs": "It runs a genuine long and short equity book, but stock picks blend fundamental judgment with quantitative screens and the long book is built for income, so it fits a net-long, manager-driven long/short sleeve better than a systematic one. Objective evidence: seeks capital appreciation and income.",
+    "distinctive_feature": "It is the most net-long fund in the group (75-110%, versus 40-60% typical for LSEQ and about 60% recently for FTLS), the only one with an income objective and covered calls, and it can short ETFs as well as single stocks, whereas CLSE, FTLS, EHLS and LSEQ build both books from stock-ranking models.",
+    "combine_with": "Low-net or market-neutral funds (e.g. BTAL, MKTN) to bring overall net exposure down",
+    "avoid_stacking_with": "Dividend, shareholder-yield or covered-call equity income ETFs that duplicate its long book",
+    "fit_caveat": "With net exposure up to 110% and an income-oriented, concentrated long book, it behaves more like a value/dividend equity income fund than a hedged long-short fund, and 'quantitative' screening sits alongside heavy manager judgment.",
+    "verification_notes": "Objective, 1.20% total expense ratio (includes 0.22% dividend and interest expense on short positions), 75-110% net range, shareholder-yield selection, short targets, ETF shorts, covered calls, 67% turnover and the November 16, 2020 inception were confirmed from the December 2025 summary prospectus; a March 2023 supplement only moved trading duties to adviser Tidal. Gross exposure, holdings count, weighting and rebalance schedule were not confirmed from an issuer source; I recommend moving it from Systematic Long–Short Equity to Discretionary Long/Short Equity."
+  },
+  "FLSP": {
+    "ticker": "FLSP",
+    "name": "Franklin Systematic Style Premia ETF",
+    "subsection": "Multi-Asset Style Premia",
+    "selection_method": "SYSTEMATIC_MODEL",
+    "net_exposure": "Not confirmed from issuer source; no net-exposure target stated, but the fund aims for low correlation with traditional markets (issuer-reported correlation of 0.22 to world stocks, Jan 2020-Jun 2026)",
+    "gross_exposure": "Not confirmed from issuer source; prospectus says derivative exposures may significantly exceed fund assets (economic leverage)",
+    "short_implementation": "Mainly derivatives: equity index futures, equity and risk-premia total return swaps, currency forwards; may also short ETFs",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1655589/000165558926001100/c497k.htm",
+    "secondary_sources": [
+      "https://www.franklintempleton.com/forms-literature/download/28388-FF",
+      "https://www.franklintempleton.com/forms-literature/download/28388-SI"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2019-12-18",
+    "expense_ratio": 0.0065,
+    "holdings_count": "Not confirmed from issuer source",
+    "rebalance": "Not confirmed from issuer source; actively and frequently traded (68% turnover in latest fiscal year)",
+    "weighting": "Risk-based: capital split between the two sleeves by each sleeve's estimated risk contribution, kept within pre-set bounds",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "FLSP is an actively managed, quantitative fund that splits its risk between a top-down multi-asset risk-premia sleeve (value, momentum and carry across equities, bonds, commodities and currencies) and a bottom-up long/short stock sleeve (quality, value and momentum). Most of its long and short positions are taken through futures, total return swaps and currency forwards, and it aims for low correlation with stock and bond markets. Stated objective: Absolute return.",
+    "easy_objective": "Earn a positive return in rising or falling markets with low correlation to stocks and bonds.",
+    "easy_how_it_works": "Quant models buy cheap, trending, high-carry or high-quality assets and short the opposite, across stocks, bonds, commodities and currencies, mostly through derivatives.",
+    "easy_summary": "FLSP has a straightforward goal: earn an absolute return over time with low correlation to traditional markets. In simple terms, the fund uses quantitative models to go long assets and stocks that score well on value, momentum, carry and quality and short those that score badly, mostly through futures and swaps across several asset classes.",
+    "easy_result_driver": "Whether value, momentum, carry and quality factor spreads pay off across asset classes",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Proprietary quantitative models score assets on factors. The top-down sleeve ranks equity indices, bond markets, commodities and currencies on value, momentum and carry; the bottom-up sleeve ranks individual stocks on quality, value and momentum (for example return on equity, earnings yield, EBITDA to enterprise value and 12-month price momentum)."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Highly ranked assets are held long and poorly ranked assets are sold short, mostly via equity, bond and commodity index futures, total return swaps and currency forwards, with stock shorts obtained through index futures and swaps. Capital is split between the two sleeves by estimated risk contribution within pre-set bounds; the issuer does not publish a net or gross exposure range, and derivative exposure can significantly exceed assets."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns come from the spread between the long and short sides of each factor across many markets, not from the direction of the stock market; the fund also earns interest on the cash held as collateral for its derivatives."
+      }
+    ],
+    "comparison_core_exposure": "Multi-asset long/short factor (style premia) portfolio plus a long/short stock sleeve",
+    "comparison_when_helpful": "When value, momentum, carry and quality premia pay across stocks, bonds, commodities and currencies at the same time as traditional markets struggle",
+    "comparison_tradeoff": "Factor premia can underperform for long stretches together, and heavy derivative use and leverage can magnify losses",
+    "return_driver": "Cross-asset value, momentum, carry and quality factor spreads",
+    "implementation": "Active quant, two risk-weighted sleeves, mostly futures/swaps/forwards",
+    "owns_targets": "Long and short global equities, equity indices, bonds, commodities and currencies; any market cap, including emerging markets",
+    "why_it_belongs": "FLSP runs systematic long and short factor positions across asset classes and targets low correlation with traditional markets rather than a net-long stock exposure, which is the style-premia half of this subsection. Objective evidence: Absolute return.",
+    "distinctive_feature": "Unlike long-only funds, it profits from the gap between favoured and unfavoured assets, and unlike MKTN, which is a pure US stock long/short book, a large part of FLSP's risk sits in bond, commodity and currency factor trades run through derivatives.",
+    "combine_with": "Long-only equity and bond core holdings",
+    "avoid_stacking_with": "Other multi-asset style-premia or managed-futures funds with overlapping momentum and carry exposure",
+    "fit_caveat": "Because its multi-asset sleeve trades bonds, commodities and currencies, FLSP is only partly an equity long/short fund, and the issuer discloses no net-exposure target or sleeve split, so its market neutrality is an aim rather than a stated limit.",
+    "verification_notes": "Objective, both-sleeve strategy, factors, instruments, 0.65% total expense ratio (management fee only, no short-sale dividend/interest line and no fee waiver in the August 1, 2026 fee table), inception and managers confirmed from the summary prospectus and June 2026 fact sheet. Net and gross exposure, the actual risk split between sleeves, holdings count and rebalance frequency are not published in these issuer documents."
+  },
+  "CSM": {
+    "ticker": "CSM",
+    "name": "ProShares Large Cap Core Plus",
+    "subsection": "130/30 Active Extension",
+    "selection_method": "RULES_BASED_INDEX",
+    "net_exposure": "100% net long (130% long, 30% short), with index beta held within 0.05 of its large-cap benchmark",
+    "gross_exposure": "About 160% (130% long + 30% short)",
+    "short_implementation": "Total return swaps on a UBS 130/30 short basket (and a long basket swap), alongside directly held long stocks",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026000916/f46078d1.htm",
+    "secondary_sources": [
+      "https://www.proshares.com/our-etfs/strategic/csm",
+      "https://solactive.com/downloads/Master_Guideline_CS13030.pdf"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2009-07-13",
+    "expense_ratio": 0.0045,
+    "holdings_count": "~300 long, ~149 short (issuer, as of 6/30/2026)",
+    "rebalance": "Monthly (index rebalances on the third Friday of each month)",
+    "weighting": "Optimised to maximise multi-factor score exposure, with each stock within 0.4 percentage points of its benchmark weight and beta within 0.05 of the benchmark",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "CSM tracks the UBS 130/30 Index (formerly the Credit Suisse 130/30 Large Cap Index), which scores the 500 largest US companies on a 10-factor model and holds 130% long in positively scored stocks and 30% short in negatively scored stocks. The fund gets much of this exposure through total return swaps and is fully invested at all times, so it stays 100% net long. Stated objective: Investment results, before fees and expenses, that track the performance of the UBS 130/30 Index.",
+    "easy_objective": "Track a 130/30 version of the US large-cap stock market that leans toward stocks a factor model favours.",
+    "easy_how_it_works": "A 10-factor model scores 500 large US stocks; the fund holds 130% in the best-scored and shorts 30% in the worst-scored, rebalanced monthly.",
+    "easy_summary": "CSM has a straightforward goal: track the performance of the UBS 130/30 Index. In simple terms, the fund holds 130% long in large US stocks that a 10-factor model scores well and 30% short in stocks it scores badly, so it keeps full market exposure while adding a stock-selection tilt.",
+    "easy_result_driver": "The US large-cap market plus the long-short spread of the 10-factor model",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Each of the 500 largest US companies is scored on 10 factors: traditional value, relative value, historical growth, expected growth, profit trends, accelerating sales, earnings momentum, price momentum, price reversal and small size. Stocks with a positive combined score are eligible for the long side and stocks with a negative score for the short side."
+      },
+      {
+        "label": "The long and short books",
+        "text": "The index holds 130% long and 30% short, so net exposure is 100% and gross about 160%. Weights come from an optimiser that keeps each stock within 0.4 percentage points of its benchmark weight and the index beta within 0.05 of the large-cap benchmark; it rebalances monthly, and the fund holds long stocks directly plus long and short basket swaps (about 300 long and 149 short names)."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Most of the return is simply the US large-cap market, because the fund is fully net long; on top of that it earns or loses the spread between the factor-favoured longs and the shorted laggards, magnified by the extra 30% on each side."
+      }
+    ],
+    "comparison_core_exposure": "Full US large-cap market beta with a 130/30 multi-factor tilt",
+    "comparison_when_helpful": "When an investor wants core US large-cap exposure but with a modest, rules-based stock-selection tilt that can also profit from shorting weak stocks",
+    "comparison_tradeoff": "It falls almost as much as the market in sell-offs, and the factor tilt can lag a plain index for years",
+    "return_driver": "US large-cap equity beta plus 10-factor long/short selection",
+    "implementation": "Index-tracking, 130/30 multi-factor, monthly rebalance, swaps for the short book",
+    "owns_targets": "Long and short US large-cap stocks from the 500 largest US companies",
+    "why_it_belongs": "CSM is the classic 130/30 active-extension design: it keeps 100% net market exposure and uses a 30% short book to fund 30% of extra longs, so the short side adds selection rather than hedging. Objective evidence: Seeks investment results, before fees and expenses, that track the performance of the UBS 130/30 Index.",
+    "distinctive_feature": "Unlike a long-only index fund it can bet against weak stocks, but unlike the net-long long/short funds (CLSE, FTLS and others) its net exposure is fixed at 100% and its beta is pinned to the benchmark, so it never reduces market risk.",
+    "combine_with": "Market-neutral or anti-beta funds that offset its full market exposure",
+    "avoid_stacking_with": "Core US large-cap index funds (S&P 500) it already largely replicates",
+    "fit_caveat": "Because it is 100% net long with benchmark-matched beta and tight weight limits, CSM behaves much like the S&P 500 and offers no downside protection, so it is a long/short fund in mechanics more than in risk profile.",
+    "verification_notes": "Index, 10 factors, 130/30 structure, 0.45% total expense ratio (management fee only; no fee waiver and no separate short-sale dividend/interest line in the September 28, 2026 summary prospectus) and inception confirmed from issuer documents; monthly rebalance, optimiser constraints and the Credit Suisse-to-UBS rename confirmed from the Solactive/UBS index guideline. Holdings counts are from the ProShares fund page as of 6/30/2026."
+  },
+  "MKTN": {
+    "ticker": "MKTN",
+    "name": "Federated Hermes MDT Market Neutral ETF",
+    "subsection": "Equity Market Neutral",
+    "selection_method": "SYSTEMATIC_MODEL",
+    "net_exposure": "Targets zero beta (market neutral); no dollar range stated. At 6/30/2026 it was about 95% long and 74% short, roughly +20% net in dollars",
+    "gross_exposure": "No target stated; about 169% of net assets at 6/30/2026 (94.7% long + 74.3% short)",
+    "short_implementation": "Direct short sales of single US stocks; may use futures, options, forwards or swaps instead",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1849998/000162363226000303/mmnetfq457028sumproedg.htm",
+    "secondary_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1849998/000162363226001256/fhetf2630-form.htm"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2025-09-25",
+    "expense_ratio": 0.0194,
+    "holdings_count": "394 positions in total, long and short combined (6/30/2026)",
+    "rebalance": "Not confirmed from issuer source; actively traded by the quantitative model when trades are expected to pay after costs",
+    "weighting": "Model-driven, with diversification limits on single companies and groups of correlated companies; roughly balanced by sector",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "MKTN runs a quantitative US stock long/short portfolio: it buys stocks from a Russell 3000-type universe that its model predicts will beat the market and sells short stocks it predicts will lag, roughly balanced by sector so that the fund aims for zero beta. Returns are meant to come from stock selection on both sides plus interest on the cash held against the shorts. Stated objective: To seek to provide long-term capital appreciation while limiting exposure to general stock market risk.",
+    "easy_objective": "Grow capital over time from stock picking while keeping little exposure to the overall stock market's ups and downs.",
+    "easy_how_it_works": "A quantitative model buys US stocks it expects to beat the market and short-sells ones it expects to lag, balanced by sector to aim for zero market beta.",
+    "easy_summary": "MKTN has a straightforward goal: provide long-term capital appreciation while limiting exposure to general stock market risk. In simple terms, the fund uses a quantitative model to go long US stocks it expects to outperform and short stocks it expects to underperform, balancing the two books by sector so the market's direction matters little.",
+    "easy_result_driver": "The return gap between the model's long and short stock picks, plus cash interest",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "Federated MDTA's proprietary quantitative model ranks stocks, mainly from the Russell 3000 (all market caps), using fundamental and technical variables; it is style-agnostic, so both books hold growth and value stocks, and it trades only when the expected gain beats trading costs."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Stocks predicted to beat the market are held long and those predicted to lag are sold short directly, with the two books roughly balanced by sector (but not by industry) and limits on single-company and correlated-group exposure. The issuer states a zero-beta aim rather than a dollar range; at 6/30/2026 it was about 95% long and 74% short (gross about 169%, about +20% net in dollars) across 394 positions."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Results depend on the long picks beating the short picks, plus interest earned on the cash collateral from short sales, minus a high cost of carrying the shorts (short-sale dividend costs alone were 0.96% a year in the fee table)."
+      }
+    ],
+    "comparison_core_exposure": "Quant US stock-selection spread with near-zero market beta",
+    "comparison_when_helpful": "When stock-level fundamentals and technicals are rewarded and an investor wants returns that do not depend on the market's direction",
+    "comparison_tradeoff": "If the model's picks fail, losses can come from both books at once, and short-carry costs (about 1.94% net expense) are a steady drag",
+    "return_driver": "Quantitative stock selection on both long and short sides",
+    "implementation": "Active quant, sector-balanced long/short, direct short sales",
+    "owns_targets": "Long and short US common stocks and REITs of all market caps, mainly from the Russell 3000",
+    "why_it_belongs": "MKTN runs a sector-balanced, model-driven long/short US stock book that aims for zero beta, so its returns come from stock selection rather than market direction. Objective evidence: To seek to provide long-term capital appreciation while limiting exposure to general stock market risk.",
+    "distinctive_feature": "Unlike a long-only fund it is designed to make money even in a flat or falling market, and unlike FLSP it is a pure US single-stock long/short book with no bonds, commodities or currencies; unlike BTAL, its shorts are chosen by an alpha model, not simply by high beta.",
+    "combine_with": "Long-only equity core holdings and bonds",
+    "avoid_stacking_with": "Other quant market-neutral equity funds with similar US stock-selection models",
+    "fit_caveat": "It is a young fund (launched September 2025) that is net long in dollars and only roughly sector-balanced, so it is not fully insulated from the market, and its net cost of about 1.94% is high.",
+    "verification_notes": "Objective, strategy, zero-beta aim, sector balancing, direct short sales and fees confirmed from the February 28, 2026 summary prospectus: total 2.27% including 0.96% short-sale dividend expense and 0.15% acquired fund fees, 1.94% after a fee waiver (cap of 0.83% excluding short-sale costs, through at least March 1, 2027). Exposures and holdings count come from the June 30, 2026 semi-annual report; no stated net/gross range or rebalance frequency was found."
+  },
+  "BTAL": {
+    "ticker": "BTAL",
+    "name": "AGF U.S. Market Neutral Anti-Beta Fund",
+    "subsection": "Anti-Beta Factor Spread",
+    "selection_method": "RULES_BASED_INDEX",
+    "net_exposure": "About 0% in dollars (dollar-neutral within sectors, reset quarterly); net beta deliberately negative",
+    "gross_exposure": "About 200% (roughly 100% long, 100% short at 6/30/2026, including swaps)",
+    "short_implementation": "Mainly direct short sales of single US stocks (about 80% of assets), topped up with a total return swap short on the Dow Jones U.S. High Beta Total Return Index",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1479599/000199937125016130/btal_485bpos-102725.htm",
+    "secondary_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1479599/000199937126019517/agf-ncsr_063026.htm"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2011-09-12",
+    "expense_ratio": 0.014,
+    "holdings_count": "405 holdings in total (6/30/2026); index rules target about 20% of each sector long and 20% short from a 1,000-stock universe",
+    "rebalance": "Quarterly reconstitution, reset to dollar neutrality",
+    "weighting": "Equal-weighted within the long and short books, sector-neutral",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "BTAL is an actively managed ETF that generally follows the Dow Jones U.S. Thematic Market Neutral Low Beta Index: within each GICS sector of the 1,000 largest US stocks, it holds the roughly 20% with the lowest beta long and sells short the roughly 20% with the highest beta, in equal dollar amounts. It is designed to have negative market beta, so it tends to rise when the market falls and fall when it rallies. Stated objective: The Fund seeks to provide a consistent negative beta exposure to the U.S. equity market.",
+    "easy_objective": "Give a consistent negative exposure to the US stock market's moves.",
+    "easy_how_it_works": "Within each sector it buys the calmest, lowest-beta US stocks and shorts the most market-sensitive, highest-beta ones in equal dollar amounts, resetting every quarter.",
+    "easy_summary": "BTAL has a straightforward goal: provide a consistent negative beta exposure to the U.S. equity market. In simple terms, the fund buys the lowest-beta US large and mid-cap stocks in each sector and shorts the highest-beta ones in equal dollar amounts, so it usually gains when markets fall and loses when they rally.",
+    "easy_result_driver": "Low-beta stocks beating high-beta stocks, which usually happens in market sell-offs",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "There is no forecasting model: from the top 1,000 US stocks by market cap, each stock's beta is measured from weekly returns against the S&P 500 over the past 52 weeks, and within each of the 11 GICS sectors the lowest-beta ~20% go long and the highest-beta ~20% go short."
+      },
+      {
+        "label": "The long and short books",
+        "text": "Both books are equal-weighted and sector-neutral, and the portfolio is reset to equal dollar amounts long and short at each quarterly reconstitution (about 100% long and 100% short, gross about 200%). Shorts are mainly direct short sales of stocks, with swaps on low-beta and high-beta indexes used alongside; the manager may adjust holdings to neutralise momentum exposure or cut gross leverage for risk limits."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Because the low-beta longs move less than the high-beta shorts, the fund's beta is negative: it tends to make money when stocks fall and lose money, sometimes heavily, when they rally, especially in speculative, high-beta-led rallies."
+      }
+    ],
+    "comparison_core_exposure": "Dollar-neutral long low-beta / short high-beta US stock spread (negative market beta)",
+    "comparison_when_helpful": "When the stock market sells off and volatile, high-beta stocks fall hardest",
+    "comparison_tradeoff": "It loses heavily in strong rallies led by high-beta stocks, and carrying the shorts costs about 0.95% a year",
+    "return_driver": "Low-beta minus high-beta stock spread (negative market beta)",
+    "implementation": "Active but index-following, sector-neutral, equal-weight, quarterly reset",
+    "owns_targets": "Long low-beta and short high-beta US large and mid-cap stocks (top 1,000 by market cap), sector-matched",
+    "why_it_belongs": "BTAL is a pure factor spread: long low-beta, short high-beta stocks in equal dollars within each sector, which makes its market exposure negative rather than neutral. Objective evidence: The Fund seeks to provide a consistent negative beta exposure to the U.S. equity market.",
+    "distinctive_feature": "Unlike long-only funds it is built to go up when the market goes down, and unlike MKTN, which picks longs and shorts with an alpha model and aims for zero beta, BTAL sorts on one factor, beta, and deliberately carries negative beta as a hedge.",
+    "combine_with": "Long-only equity portfolios that need a crash hedge",
+    "avoid_stacking_with": "Inverse or short-equity ETFs and other low-volatility/defensive hedges",
+    "fit_caveat": "Despite the 'market neutral' name, BTAL is dollar-neutral but beta-negative, so it is a hedge that loses heavily in strong rallies rather than a return source independent of the market.",
+    "verification_notes": "Name, adviser (AGF Investments LLC; renamed from AGFiQ in January 2023, no 2026 change found), objective, sector-neutral dollar-neutral rules, quarterly reset and fees confirmed from the November 2025 prospectus (485BPOS filed 10/27/2025): total 1.65% including 0.95% short-position dividend/interest/brokerage costs, 1.40% after a contractual waiver through November 1, 2028. Holdings count, gross exposure and swap use come from the June 30, 2026 annual report; the next annual prospectus update (normally late October) was not yet filed."
+  },
+  "QUS": {
+    "ticker": "QUS",
+    "name": "State Street SPDR MSCI USA StrategicFactors ETF",
+    "subsection": "Multi-Factor Stock Selection (State Street comparison)",
+    "selection_method": "RULES_BASED_INDEX",
+    "net_exposure": "100% long (long-only)",
+    "gross_exposure": "About 100% (long-only, no leverage)",
+    "short_implementation": "None (long-only)",
+    "issuer_source": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525256806/d86660d497k.htm",
+    "secondary_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1064642/000119312526383231/d154968dncsr.htm"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2015-04-15",
+    "expense_ratio": 0.0015,
+    "holdings_count": "529 long, 0 short (6/30/2026)",
+    "rebalance": "Semi-annual (end of May and November)",
+    "weighting": "One-third each in value-weighted, quality and minimum-volatility MSCI indexes, combined and capped under MSCI 25/50 rules",
+    "long_short": "LONG_ONLY",
+    "what_etf_does": "QUS tracks the MSCI USA Factor Mix A-Series Capped Index, which combines three MSCI US large and mid-cap factor indexes, Value Weighted, Quality and Minimum Volatility, in equal one-third weights and rebalances semi-annually. It holds stocks long only, with no short book, using a sampling approach. Stated objective: Investment results that, before fees and expenses, correspond generally to the total return performance of an index based upon the U.S. equity market.",
+    "easy_objective": "Track a US large and mid-cap index that tilts toward cheap, high-quality and low-volatility stocks.",
+    "easy_how_it_works": "It holds an equal mix of three MSCI factor indexes, value, quality and minimum volatility, rebalanced twice a year, with no short positions.",
+    "easy_summary": "QUS has a straightforward goal: track the performance of the MSCI USA Factor Mix A-Series Capped Index. In simple terms, the fund holds US large and mid-cap stocks weighted by an equal blend of value, quality and minimum-volatility factor rules, and it never sells stocks short.",
+    "easy_result_driver": "The US stock market plus value, quality and low-volatility factor tilts",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "MSCI's rules build three US large and mid-cap indexes: Value Weighted (more weight to stocks with high sales, earnings, cash earnings and book value relative to price), Quality (high return on equity, stable earnings growth, low leverage) and Minimum Volatility (an optimised lowest-risk portfolio). QUS's index holds all their constituents, giving each of the three indexes one-third of the weight."
+      },
+      {
+        "label": "The long and short books",
+        "text": "There is no short book: QUS is 100% long about 529 US stocks (6/30/2026), weighted by the blend of the three factor indexes, capped under MSCI 25/50 rules and rebalanced semi-annually in May and November."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns are mostly the US stock market's, with the difference coming from tilts toward cheaper, higher-quality and calmer stocks, which tends to lag when expensive, high-momentum technology stocks lead and to hold up better in some sell-offs."
+      }
+    ],
+    "comparison_core_exposure": "Long-only US large/mid-cap multi-factor (value, quality, minimum volatility)",
+    "comparison_when_helpful": "When an investor wants systematic factor tilts at a very low fee and is happy to keep full stock-market exposure",
+    "comparison_tradeoff": "It carries the full market's downside and cannot profit from shorting weak stocks, so it is not a hedge like the long/short funds",
+    "return_driver": "US equity beta plus value, quality and low-volatility tilts",
+    "implementation": "Index-tracking, long-only three-factor blend, semi-annual rebalance",
+    "owns_targets": "Long-only US large and mid-cap stocks",
+    "why_it_belongs": "QUS is a long-only comparison: it uses systematic factor stock selection (value, quality, minimum volatility) without any short book, included because no State Street fund runs a short book. Objective evidence: Seeks to provide investment results that, before fees and expenses, correspond generally to the total return performance of an index based upon the U.S. equity market.",
+    "distinctive_feature": "Unlike the long/short funds, it expresses factor views only by overweighting and underweighting stocks it owns, never by shorting, so its net exposure is always 100% and its cost (0.15%) is far below theirs.",
+    "combine_with": "Market-neutral or anti-beta funds that offset its market exposure",
+    "avoid_stacking_with": "Other US low-volatility, quality or value factor ETFs",
+    "fit_caveat": "With no short book and 100% net long exposure, QUS behaves like a defensive tilt on the US market and offers none of the market-insulation that defines this theme.",
+    "verification_notes": "Index, three-factor construction, semi-annual rebalance, 0.15% total expense ratio (no waiver; no short-sale costs since it is long-only), inception and the October 31, 2025 name change (from SPDR MSCI USA StrategicFactors ETF) confirmed from the October 31, 2025 summary prospectus and June 30, 2026 annual report. Holdings count is as of 6/30/2026."
+  },
+  "ORR": {
+    "ticker": "ORR",
+    "name": "Militia Long/Short Equity ETF",
+    "subsection": "Discretionary Long/Short Equity",
+    "selection_method": "FUNDAMENTAL_DISCRETIONARY",
+    "net_exposure": "78.2% net long at 30 Jun 2026 (portfolio beta 0.64; average rolling beta since launch about 0.26); no stated net range",
+    "gross_exposure": "198.0% at 30 Jun 2026 (138.1% long, 59.9% short); long book capped at typically under 150% and shorts up to 100% of net assets",
+    "short_implementation": "Mix of index-ETF shorts (41% of short book), direct single-stock short sales (50%) and shorts of BDCs/yield vehicles (9%); may also short broad index futures (e.g. TOPIX), options-based and leveraged/inverse ETFs",
+    "issuer_source": "https://etfarchitect.com/wp-content/uploads/compliance/etf/summary_prospectus/ORR_Summary_Prospectus.pdf",
+    "secondary_sources": [
+      "https://etfarchitect.com/wp-content/uploads/compliance/etf/factsheets/ORR_Factsheet.pdf"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2025-01-14",
+    "expense_ratio": null,
+    "holdings_count": "156 long, 21 short (30 Jun 2026)",
+    "rebalance": "Discretionary; active trading (73% turnover in first fiscal period); long positions typically held more than one year",
+    "weighting": "Conviction-weighted by the manager; top long positions near 8-9% of net assets",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "ORR is an actively managed global long/short equity ETF in which sub-adviser Militia Investments (portfolio manager David Orr) buys companies it judges undervalued on a discounted-cash-flow basis, heavily in Japan and Mexico, and shorts US-listed stocks, index ETFs and yield vehicles it expects to fall. At 30 June 2026 it was about 138% long and 60% short, for roughly 78% net long. Stated objective: The Militia Long/Short Equity ETF seeks capital appreciation.",
+    "easy_objective": "Grow capital by owning undervalued global stocks and shorting securities expected to fall.",
+    "easy_how_it_works": "A single manager picks long stocks on expected future cash flows worldwide and hedges with index-ETF shorts plus selected single-stock and yield-product shorts.",
+    "easy_summary": "ORR has a straightforward goal: seek capital appreciation. In simple terms, the fund buys global stocks its manager values above their price, often in Japan and Mexico, and offsets part of the market risk by shorting US index ETFs, weak companies and high-payout yield products.",
+    "easy_result_driver": "Manager's global value stock picks, partly hedged by index and single-name shorts",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "There is no model: the manager values each company on the present value of its expected future cash flows (dividends, buybacks, growth) and buys those that look cheap, while shorting US-listed stocks, ETFs and closed-end funds whose cash flows or structures he expects to erode."
+      },
+      {
+        "label": "The long and short books",
+        "text": "The long book can exceed 100% of assets (typically capped below 150%) and the short book can reach 100%; at 30 June 2026 it was 138% long and 60% short, about 78% net and 198% gross, across 156 longs and 21 shorts."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Results come mainly from the long stock picks, which are concentrated in Japan, Mexico and a few large positions, minus the cost and outcome of the shorts, which lean heavily on broad index ETFs such as small-cap and dividend ETFs."
+      }
+    ],
+    "comparison_core_exposure": "Global value long book / US index-ETF and single-name short book",
+    "comparison_when_helpful": "When the manager's cheap non-US holdings, especially in Japan and Mexico, outperform the US small-cap and dividend indexes he shorts",
+    "comparison_tradeoff": "Very high carrying cost (10.91% total expenses including short-sale dividends and borrowing) and heavy country concentration can swamp stock-picking gains",
+    "return_driver": "Discretionary cash-flow-based stock selection, mostly outside the US",
+    "implementation": "Physical longs with direct short sales of ETFs and single stocks; optional index futures and currency forwards",
+    "owns_targets": "Long: global all-cap stocks, heavily Japan and Mexico, plus MLPs; short: US-listed index ETFs, single stocks, BDCs and yield ETFs",
+    "why_it_belongs": "Stocks are chosen by a single manager's fundamental cash-flow valuation, not a model, and the fund stays meaningfully net long (about 78% at mid-2026). Objective evidence: The Militia Long/Short Equity ETF seeks capital appreciation.",
+    "distinctive_feature": "Unlike the US-focused CBLS and FFLS or the macro-thematic HEFT, ORR is the only one with a heavily non-US long book (about 46% Japan, 22% Mexico) and a short book where index ETFs and income-product ETFs make up roughly half. That also sets it apart from long-only funds, since it is about 198% gross.",
+    "combine_with": "US-centric long-only core equity or a market-neutral sleeve",
+    "avoid_stacking_with": "Japan or Mexico country funds and other high-gross global long/short funds",
+    "fit_caveat": "Much of the hedge comes from shorting broad index ETFs rather than matched single-stock shorts, net exposure has swung widely (rolling beta from about -0.46 to 0.65), and the 10.91% total expense ratio is driven by short-sale costs.",
+    "verification_notes": "Objective, strategy, fees, adviser (EA Advisers) and sub-adviser (Militia Investments) confirmed from the summary prospectus dated 31 Mar 2026 (supplemented 21 Aug 2026; supplement content not reviewed); exposures, holdings counts and short-book mix are from the 30 Jun 2026 fact sheet. The 10.91% total includes 9.61% of dividend, borrowing and brokerage expense on short sales on top of a 1.30% management fee; no fee waiver is shown. The total fee is recorded in themes/systematic_long_short_equity_fees.json (above the research file's 5% unit guard)."
+  },
+  "CBLS": {
+    "ticker": "CBLS",
+    "name": "Clough Hedged Equity ETF",
+    "subsection": "Discretionary Long/Short Equity",
+    "selection_method": "FUNDAMENTAL_DISCRETIONARY",
+    "net_exposure": "56.4% net long at 31 Aug 2026 (94.6% long, 38.2% short); stated typical range 30-70% net long",
+    "gross_exposure": "132.8% at 31 Aug 2026 (excluding cash); no stated gross range",
+    "short_implementation": "Direct short sales of single stocks (35 single-name shorts at 31 Aug 2026), supplemented by options (buying puts / writing calls) and stock-index futures for hedging",
+    "issuer_source": "https://www.cloughcapital.com/wp-content/uploads/2025/08/CBLS-CBSE-Pro.pdf",
+    "secondary_sources": [
+      "https://www.cloughcapital.com/wp-content/uploads/2025/08/CBLS_Factsheet-Aug-2026-v3.pdf",
+      "https://cloughcapital.com/etfs/cbls/",
+      "https://stockanalysis.com/etf/cbls"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2020-11-13",
+    "expense_ratio": 0.0189,
+    "holdings_count": "38 long, 35 short (31 Aug 2026); stated range 30-50 long and 10-50 short",
+    "rebalance": "Discretionary with very high turnover (719% in fiscal year to 31 Oct 2025); monthly tax-loss monitoring",
+    "weighting": "Conviction-weighted using Alpha Theory position-sizing software; top longs about 2.5-3% each, shorts about 1-1.4% each",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "CBLS is an actively managed long/short equity ETF in which Clough Capital Partners (portfolio manager Vincent Lorusso) identifies global investment themes, then uses bottom-up company research to buy mainly US-listed stocks it expects to benefit and short stocks it expects to fall. It typically holds 30-50 longs and 10-50 shorts and keeps net long exposure between 30% and 70%. Stated objective: The Clough Hedged Equity ETF seeks long-term capital appreciation while minimizing volatility.",
+    "easy_objective": "Grow capital over the long term with less volatility than the stock market.",
+    "easy_how_it_works": "A manager picks theme-driven long stocks and shorts weaker or overvalued stocks, keeping the fund roughly 30-70% net long.",
+    "easy_summary": "CBLS has a straightforward goal: seek long-term capital appreciation while minimizing volatility. In simple terms, the fund buys stocks its manager expects to benefit from big economic and industry themes, shorts single stocks it expects to decline, and keeps net market exposure at roughly half of assets.",
+    "easy_result_driver": "Manager's thematic and fundamental stock picks on both the long and short side",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "There is no model: the manager first spots economic or industry trends others have missed (for example AI, energy or resource scarcity), then researches individual companies on competitive position, management quality, financial strength and valuation to choose longs and shorts."
+      },
+      {
+        "label": "The long and short books",
+        "text": "The fund holds 30-50 longs and 10-50 single-stock shorts, sized by conviction, and keeps net long exposure between 30% and 70%; at 31 August 2026 it was about 95% long and 38% short, or 56% net and 133% gross, with options and index futures used as extra hedges."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns depend on whether the chosen themes and stocks beat the market and the shorted stocks lag, plus roughly half of the stock market's moves through the net long exposure."
+      }
+    ],
+    "comparison_core_exposure": "Theme-driven long book / single-stock short book, about half net long",
+    "comparison_when_helpful": "When a few big themes the manager has identified, such as energy and AI hardware, drive the stocks he owns while the stocks he shorts lag",
+    "comparison_tradeoff": "Results lean on one manager's theme calls and sector bets, and very high turnover adds trading costs",
+    "return_driver": "Discretionary thematic and fundamental stock selection with moderate market beta",
+    "implementation": "Physical longs, direct single-stock short sales, plus listed options and index futures",
+    "owns_targets": "Long and short mainly US-listed large-cap stocks (with some ADRs and emerging-market names); sector bets driven by themes",
+    "why_it_belongs": "A manager chooses stocks through thematic and bottom-up fundamental research, not a model, and the fund targets a meaningful 30-70% net long position with single-stock shorts. Objective evidence: The Clough Hedged Equity ETF seeks long-term capital appreciation while minimizing volatility.",
+    "distinctive_feature": "Of the four discretionary funds, CBLS sits closest to a classic hedge-fund long/short book: a stated 30-70% net band, a mostly single-stock short book (unlike ORR's reliance on index-ETF shorts) and modest gross exposure of about 133%. Unlike FFLS and HEFT, which are built around a single megatrend or macro thesis, it rotates among several themes.",
+    "combine_with": "Broad long-only index core or a market-neutral sleeve",
+    "avoid_stacking_with": "Energy or AI-semiconductor thematic funds, which duplicate its largest long sector bets",
+    "fit_caveat": "The fund has a history of change: the adviser moved from Changebridge Capital to Clough Capital in August 2023 (same portfolio manager), it was reorganized into a new trust in January 2025, and its books are concentrated in a few themes such as energy and technology.",
+    "verification_notes": "Objective, strategy, 30-70% net range, position ranges, fees and adviser history (Changebridge Capital advised until 28 Aug 2023; reorganization from Listed Funds Trust on 17 Jan 2025) confirmed from the 27 Feb 2026 prospectus; exposures and counts are from the 31 Aug 2026 fact sheet, whose regional table shows slightly different totals (84.8% long, 37.3% short, 47.5% net). The 1.89% total includes 0.54% of dividend, interest and borrowing expense on short sales with no fee waiver; the former name 'Changebridge Capital Long/Short Equity ETF' comes only from secondary sources."
+  },
+  "FFLS": {
+    "ticker": "FFLS",
+    "name": "The Future Fund Long/Short ETF",
+    "subsection": "Discretionary Long/Short Equity",
+    "selection_method": "FUNDAMENTAL_DISCRETIONARY",
+    "net_exposure": "46.0% net long at 2 Oct 2026; no numeric range stated: managed with a net long bias, may exceed 100% net long and may go net short",
+    "gross_exposure": "109.1% at 2 Oct 2026 (77.5% long, 31.5% short); no stated gross range",
+    "short_implementation": "Direct short sales of individual stocks (19 single-name shorts at 2 Oct 2026); put options, swaps, futures and ETFs permitted for hedging and exposure adjustment",
+    "issuer_source": "https://www.futurefundetf.com/images/pdf/ffls-prospectus.pdf",
+    "secondary_sources": [
+      "https://www.futurefundetf.com/ffls"
+    ],
+    "source_tier": "ISSUER",
+    "inception_date": "2023-06-20",
+    "expense_ratio": 0.0124,
+    "holdings_count": "About 34 long, 19 short (2 Oct 2026)",
+    "rebalance": "Discretionary; stated long-term approach, though turnover was 283% in the latest fiscal year",
+    "weighting": "Conviction-weighted by the managers; top longs about 3-5% each, shorts about 1-2.6% each",
+    "long_short": "LONG_SHORT",
+    "what_etf_does": "FFLS is an actively managed long/short ETF in which The Future Fund (portfolio managers Gary Black and David Kalis) buys mainly mid- and large-cap US-listed 'thematic winners' that it expects to profit from multi-year technological, social and demographic trends at reasonable valuations, and shorts 'thematic losers' or overvalued companies with weakening fundamentals. Net exposure varies with the adviser's market view and stood at about 46% net long in October 2026. Stated objective: The investment objective of the Future Fund Long/Short ETF is to seek to provide capital appreciation.",
+    "easy_objective": "Grow capital by backing companies that win from long-term trends and betting against those that lose.",
+    "easy_how_it_works": "Managers buy growth companies riding secular themes and short single stocks they see as theme losers or overvalued, adjusting net exposure to market conditions.",
+    "easy_summary": "FFLS has a straightforward goal: seek to provide capital appreciation. In simple terms, the fund buys US-listed growth companies its managers see as winners from long-term trends like e-commerce, automation and medical technology, and shorts individual companies they expect to lose out or that look overvalued.",
+    "easy_result_driver": "Managers' megatrend growth picks versus their thematic-loser shorts, plus their timing of net exposure",
+    "plain_english_steps": [
+      {
+        "label": "The ranking model",
+        "text": "There is no model: the managers use their own research to find multi-year trends in technology, consumer habits, demographics and regulation, then buy the companies best placed to profit at reasonable prices and short companies hurt by those trends or with weakening fundamentals and stretched valuations."
+      },
+      {
+        "label": "The long and short books",
+        "text": "The fund keeps a net long bias but can run above 100% net long or even net short, and the managers enlarge the short book when they think markets are overvalued; at 2 October 2026 it held about 34 longs and 19 single-stock shorts, 77.5% long and 31.5% short (about 46% net, 109% gross), with the rest in cash."
+      },
+      {
+        "label": "What drives the result",
+        "text": "Returns depend on whether the chosen growth and technology winners beat the shorted losers, and on how well the managers time their net market exposure."
+      }
+    ],
+    "comparison_core_exposure": "Secular-growth long book / single-stock thematic-loser short book",
+    "comparison_when_helpful": "When growth leaders tied to long-term trends outperform and the managers' shorts in weaker or overpriced names lag",
+    "comparison_tradeoff": "The long book leans toward growth and technology, so a growth sell-off can hurt despite the shorts, and net exposure moves with the managers' market calls",
+    "return_driver": "Discretionary growth-theme stock selection plus tactical net exposure",
+    "implementation": "Physical longs and direct single-stock short sales; options, swaps, futures and ETFs allowed",
+    "owns_targets": "Long: mainly US-listed mid- and large-cap growth stocks and ADRs; short: US-listed single stocks seen as thematic losers or overvalued",
+    "why_it_belongs": "Two managers pick stocks through their own fundamental, theme-driven research rather than a model, and the fund runs a net long bias with single-stock shorts. Objective evidence: The investment objective of the Future Fund Long/Short ETF is to seek to provide capital appreciation.",
+    "distinctive_feature": "FFLS is the growth-tilted, megatrend-driven member of the group: unlike CBLS it has no fixed net-exposure band, unlike ORR it is US-focused and shorts single stocks rather than index ETFs, and unlike HEFT its themes are company-level secular growth trends rather than a macro generational thesis.",
+    "combine_with": "Value-tilted long-only equity or a market-neutral sleeve",
+    "avoid_stacking_with": "Concentrated growth, innovation or mega-cap technology funds",
+    "fit_caveat": "With no stated net range and a growth-heavy long book, its market sensitivity can drift with the managers' views, and the 1.24% net fee figure excludes short-sale borrowing costs that the expense cap does not cover.",
+    "verification_notes": "Objective, strategy, managers and fee table confirmed from the prospectus dated 28 Sep 2026; exposures and holdings are from the fund web page as of 2 Oct 2026. Gross expenses are 2.48% (including 0.81% interest/dividend expense on short sales), and an expense cap of 1.24% runs to 30 Sep 2027; that cap excludes short-sale borrowing costs, so actual net costs may be higher than 1.24%, and the web page still showed an older 2.05% gross figure."
+  }
+}

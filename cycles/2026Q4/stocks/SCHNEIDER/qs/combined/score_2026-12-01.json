@@ -1,0 +1,102 @@
+{
+  "part": "combined",
+  "ticker": "SCHNEIDER",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Capital goods / electrical equipment (power T&D)",
+  "mgs": 8,
+  "rss": 5,
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 6,
+  "qs_weighted": 6.8,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 6.8,
+  "na_dimensions": [
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): BOS, BRS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "Q2 order intake up >50% YoY on like-to-like basis with quarterly bookings of INR 1,265 crore; H1 inflows up 25%, indicating a materially stronger order book build",
+      "Quarterly sales recovered ~20% YoY to ~INR 780 crore, supporting conversion of demand into revenue",
+      "EBIT margin rebounded to 7.2% in Q2 from ~4% in Q1, signaling improving execution and operating leverage",
+      "Board-approved capacity expansion at KMVC and continued scale-up at Kolkata; MV components capacity lifted to 3.75 lakh units/year, evidencing investment ahead of demand",
+      "Commercial traction in higher-value segments (semiconductors, data centers, renewables) with executed project wins, plus export contribution already at ~12–13%",
+      "Launch and start of production of an advanced, fully digitalized breaker at Kolkata, enhancing product competitiveness and supporting premium positioning"
+    ],
+    "rss": [
+      "Sustained commodity inflation (copper, transformer oil, aluminum, steel) exceeding assumptions built into backlog/tenders; gross margins under strain",
+      "Structural exposure to firm-price/tender-based PSU contracts with limited variation clauses; only ~20–25% of project business protected, constraining pass-through",
+      "PAT declined to INR 30 crore from INR 52 crore (~43%) despite revenue growth, as material and operating costs outpaced price recovery",
+      "Other expenses elevated by inflation and FX; depreciation rising with partial capitalization of KMVC capex; finance costs higher as borrowing rate moved from 6.1% to 6.7%",
+      "Management mitigation (price increases on standard products, escalation clauses, contingency buffers) is only partially effective and still developing",
+      "Management guides to H2 operating leverage, but also flags timing-related lumpiness and residual macro/cost headwinds, keeping margin recovery uncertain"
+    ],
+    "bos": [
+      "no broker score for SCHNEIDER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for SCHNEIDER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Manufacturing expansion approved at the Kolkata facility (2026-10-29): vacuum interrupter capacity to rise from 250,000 to 375,000 units per annum and a new breaker capacity of 18,000 units per annum, indicating a material scale-up in core products",
+      "Rs 2.11 billion investment committed for the above capacity addition, a concrete, company-specific capex plan (two reports on the same underlying event cleared the +0.2 margin filter)",
+      "Contract award for POH replacement kits for Single Bottle VCB Type-22cb (2026-11-16): 7 items referencing SEIL part no. 55 10760, 30-month warranty, standard terms (5% quantity tolerance, PO value variation up to 8 lakhs), evidencing ongoing order flow"
+    ],
+    "nns": [
+      "September-quarter earnings pressure (2026-11-06): shares fell 9.1% as net profit declined 43% YoY; management faced commodity cost volatility and inability to pass through input costs on legacy orders, despite 19.8% revenue growth (articles cleared the −0.2 margin filter)",
+      "Tax demand and penalty received (2026-11-20): Rs 13.6 million tax demand plus Rs 1.4 million penalty, creating a cash outflow obligation (strongly negative tone)",
+      "Earlier tax demand (2026-09-09): Rs 38.7 million from the Chennai Tax Authority, adding to regulatory financial liabilities during the period",
+      "No reports of CBI/IT/SEBI/ED enforcement actions, fraud, or bankruptcy in this window; negatives are operational/financial and tax-related rather than enforcement-triggering"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 19,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 19,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SCHNEIDER/concall/Q2FY27/score_6af6869b513529a3b5f7fd57.json",
+      "anchor_date": "2026-11-12T14:21:27.000Z",
+      "age_days": 19,
+      "period": "Q2FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:56:48+00:00",
+      "source": {
+        "ann_id": "6af6869b513529a3b5f7fd57",
+        "run_name": "SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57"
+      }
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for SCHNEIDER in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SCHNEIDER/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}

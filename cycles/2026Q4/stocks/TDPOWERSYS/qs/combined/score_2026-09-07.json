@@ -1,0 +1,121 @@
+{
+  "part": "combined",
+  "ticker": "TDPOWERSYS",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods — power equipment (generators/motors)",
+  "mgs": 8,
+  "rss": 6,
+  "bos": 8,
+  "brs": 8,
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 8.0,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 6
+  },
+  "qs": 8.0,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "FY27 revenue guidance raised to INR 2,600 crores with management indicating a small chance of exceeding it",
+      "Delivered strong results this quarter: standalone total income up 74% YoY to INR 6.3 billion; consolidated sales up 71%; EBITDA margin improved to 19.34%",
+      "Quarterly order inflow jumped 87% QoQ to INR 7.34 billion; manufacturing order book at INR 22.08 billion, evidencing visibility",
+      "Export demand is driving momentum with 93% of inflows from direct/deemed exports; management expects ~INR 700 crore per quarter (~INR 2,800 crore for FY) order inflow",
+      "Debottlenecking capex of ~INR 100 crore underway (INR 50 crore in FY27) to lift revenue capacity to ~INR 32 billion in FY28; roadmap beyond INR 40 billion for FY29–FY30",
+      "Margin framework reinforced: price variation clauses implemented; EBITDA margin guidance sustained at 18%–19%",
+      "Management flagged a potential large generator opportunity expected to be announced in August, incremental to the existing below-100 MW business"
+    ],
+    "rss": [
+      "Domestic demand remains subdued at ~10%–12% with no near-term improvement expected, limiting home-market support",
+      "Working capital and receivables may rise as scale increases; customer payment terms are largely inflexible per management",
+      "Turkey facility has limited pipeline and is maintained mainly as an insurance/service backup, implying carrying costs without growth",
+      "Limited near-term benefit expected from AI/hyperscaler projects in India due to power/water constraints, reducing a potential growth lever",
+      "Mitigants exist but are partial: management expects WC to remain broadly in line; margins supported by price variation clauses and strong export-led demand; no legal/regulatory or governance issues were disclosed on the call"
+    ],
+    "bos": [
+      "Broker upgrades to BUY with a raised DCF TP of Rs1,751 (from Rs1,324), implying +18.5% upside at CMP Rs1,478",
+      "Specific execution-led catalyst: FY27 capex of ~Rs500m to lift capacity to ~Rs32bn annual run-rate by FY28; evaluating path to >Rs40bn revenues by FY29/30",
+      "Management upgraded FY27 guidance with order-inflow target >Rs28bn, anchoring a near-term throughput ramp",
+      "Demonstrated conversion catalyst: Q1FY27 order inflows +87% y/y to Rs7.34bn with exports 69.5% of order book, supporting higher throughput",
+      "Q1FY27 performance validates earnings power: revenue +71% y/y to Rs6.4bn, EBITDA Rs1,216.5m (19.0% margin), PAT +72% to Rs862.9m",
+      "Estimates raised with clear assumptions: FY27 revenue +9.7% to Rs25.8bn, FY27 PAT +11.4% to Rs3.7bn; margin assumptions ~19.9–20.7%",
+      "Medium-term optionality named: progress/commercialisation of the >100MW generator programme"
+    ],
+    "brs": [
+      "Most material risk flagged is execution/throughput risk on a heavily export-weighted order book (~70% of OB), contingent on global OEM schedules and consistent conversion",
+      "Working-capital stretch and cash-flow variability highlighted; FY27e OCF projected at Rs922m with WC movements governing FCF",
+      "Margin sustainability depends on maintaining order inflows/mix; failure to keep Q2–Q4 cadence near Q1 would necessitate estimate cuts",
+      "Valuation upside explicitly tied to projected OCF in DCF; shortfalls in cash generation or execution would erode the 18.5% TP upside",
+      "Explicit risk factors: commodity price volatility, execution delay, WC stretch, and delay in large-generator capex",
+      "No governance, regulatory, or accounting issues flagged; broker stance remains Buy post-upgrade, indicating risks are seen as manageable"
+    ],
+    "nps": [
+      "Q1 FY27 results (Aug 12, 2026): consolidated net profit ₹86.29 crore (+72% YoY), revenue ₹640.05 crore (+72% YoY), EBITDA ₹121.68 crore (+71.9% YoY) with ~19% margin — a strong, quantified company-specific beat",
+      "Order inflow up 87% to ₹734.10 crore; order book at ₹2,207.30 crore; FY27 revenue guidance upgraded to ₹2,600 crore with strong outlook for FY27–FY28 — concrete catalysts reinforcing growth trajectory",
+      "Market reaction: stock surged ~17.6–19% intraday to a record high, adding ~₹2,942 crore in market cap, indicating credibility of the positive developments",
+      "Strategic partnership with Siemens Energy (Aug 14, 2026): build-to-print manufacturing framework to supply 2‑pole generators to Siemens’ designs — a named, company-specific new business opportunity with a global OEM",
+      "Capital plans: intention to raise up to ₹6 billion via QIP (Aug 14, 2026) and prior board meeting notice to consider fund-raise (Aug 11, 2026), signaling funding for growth initiatives"
+    ],
+    "nns": [
+      "No articles met the NNS candidate threshold (margin ≤ −0.2); coverage skewed positive around results, guidance, partnership, and funding",
+      "No enforcement actions (CBI/IT/SEBI/ED), fraud/accounting allegations, or default/bankruptcy references in theme_name/theme_details — no auto-cap triggers",
+      "No company-specific negatives such as customer disputes, regulatory penalties, executive exits, or missed milestones were reported in the window",
+      "Fund-raising items were framed as growth-oriented (QIP up to ₹6 billion) and did not indicate distress; mixed-tone notices (board meeting to consider fund-raise) had margin ~0.0 and lacked adverse substance"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 20,
+      "broker": 26,
+      "news": 0
+    },
+    "max_age_days": 26,
+    "concall_minus_broker_days": 6
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TDPOWERSYS/concall/Q1FY27/score_6a8525978509acd766aba23e.json",
+      "anchor_date": "2026-08-18T13:09:29.000Z",
+      "age_days": 20,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a8525978509acd766aba23e",
+        "run_name": "TDPOWERSYS_Q1FY27_6a8525978509acd766aba23e"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TDPOWERSYS/broker/Q1FY27/score_9144bf87014bb0e73cc9e72a_n1.json",
+      "anchor_date": "2026-08-12",
+      "age_days": 26,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "9144bf87014bb0e73cc9e72a"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/TDPOWERSYS/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

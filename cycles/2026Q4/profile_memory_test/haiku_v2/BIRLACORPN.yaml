@@ -1,0 +1,104 @@
+ticker: BIRLACORPN
+status: draft_haiku
+built_on: 2026-12-10
+since_document_check: "web check skipped in pilot"
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/broker/Q2FY27/Main_BIRLACORPN_Q2FY27_d205ef3c594b71e7f67b22bc.json", kind: "broker_report (Axis Securities result update; used because there is no deck)", period: "Q2 FY27 (quarter ended 30-Sep-2026); FY26 actual, FY27E, FY28E", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/OverallSummary_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/Pos_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.json", kind: concall_summary_positives, period: "Q2 FY27 (folder Q2FY27)", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/Neg_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.json", kind: concall_summary_negatives, period: "Q2 FY27 (folder Q2FY27)", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/stocks/BIRLACORPN/concall/Q2FY27/Plan_BIRLACORPN_Q2FY27_6aef697b5fc8280d73ce2356.json", kind: concall_summary_plans, period: "Q2 FY27 (folder Q2FY27)", doc_date: "not stated in file"}
+  - {path: "cycles/2026Q4/profile_memory_test/memory_drafts.yaml (BIRLACORPN entry only)", kind: memory_draft, period: "written 2026-12-09 from memory", doc_date: "n/a"}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Cement is the core business (volumes, realisation, capacity in the broker report and concall). The Birla Jute division is a second business (broker p.3, profitable) with no revenue share in the documents read. Captive coal and renewable power are inputs, not segments. Memory draft said 'fits'."
+template_fit_source: "broker p.2, p.3, p.4; concall: Pos_BIRLACORPN item 'Stable Operations'"
+segments:
+  - {name: "Cement", what_it_does: "grey and premium cement (Perfect Plus, blended cement) sold mainly through trade (82% of sales volume); plants in Central India and beyond", share: "core; revenue share not stated in documents read", base: "Q2 FY27 volumes 4.54 mn t; H1 FY27 9.59 mn t", source: "broker p.2, p.4; concall: Pos_BIRLACORPN item 'Volume and Demand'"}
+  - {name: "Cement capacity and plants", what_it_does: "installed capacity 21.4 mn t across 10 plants in 8 locations including subsidiary RCCPL; named plants: Chanderia (Rajasthan), Mukutban (Maharashtra, RCCPL), Kundanganj (UP), Maihar (MP, clinker unit planned)", share: "21.4 mn t installed (broker p.2); 21.5 mtpa in broker p.1 (flag)", base: "installed capacity at Q2 FY27", source: "broker p.1, p.2, p.3"}
+  - {name: "Capacity expansion (new grinding units and clinker)", what_it_does: "new grinding units Prayagraj 1.4 mtpa, Gaya 2.8 mtpa, Aligarh 2.0 mtpa; clinker grinding 3.7 mtpa at Maihar; total to 27.5 mtpa by 2028-29; 6.2 mn t incremental by FY29", share: "planned; not in revenue", base: "plan", source: "broker p.1, p.2"}
+  - {name: "Birla Jute Mills (jute division)", what_it_does: "jute products; raw-jute shortage cut Q2 production 26% YoY; still profitable on higher realisation; modernisation and value-added product plan", share: "not_in_this_document", base: "n/a", source: "broker p.3; concall: Pos_BIRLACORPN item 'Stable Operations' and Plan_BIRLACORPN item on jute"}
+  - {name: "Captive coal (Bikram and Sial Ghogri blocks)", what_it_does: "captive coal mine Bikram (MP) in production; supply 180,000 t in H2 FY27; expected to meet about 50% of fuel eventually (broker) and about 15% this year (concall), at a 20-25% cost advantage", share: "captive coal 13% of Q2 fuel mix (broker p.2)", base: "fuel mix Q2 FY27", source: "broker p.2; concall: Pos_BIRLACORPN item 'Captive Coal Ramp-Up'; Plan_BIRLACORPN item on captive share"}
+  - {name: "Renewable power", what_it_does: "green power penetration over 32% of power; target about 45% within a year", share: "32% of power (broker p.2)", base: "power mix Q2 FY27", source: "broker p.2; concall: Pos_BIRLACORPN item 'Renewable Energy and Alternative Fuel Progress'"}
+  - {name: "RCCPL Pvt Ltd (subsidiary)", what_it_does: "subsidiary operating the Mukutban integrated plant; part of the 8-location capacity", share: "not_in_this_document", base: "n/a", source: "broker p.2, p.3"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated net sales Rs 2,415 cr (+9% YoY, -9% QoQ); EBITDA Rs 228 cr (9.4% margin, -25% YoY); PAT Rs 37 cr (-59% YoY); EBITDA missed the broker's estimate", period: "Q2 FY27", base: consolidated, source: "broker p.1, p.4"}
+  - {fact: "Cement volume 4.54 mn t in Q2 FY27 (+7% YoY); H1 FY27 9.59 mn t (+6.1%); capacity utilisation 85%", period: "Q2 and H1 FY27", base: "cement", source: "broker p.2; concall: Pos_BIRLACORPN item 'Volume Growth'"}
+  - {fact: "EBITDA per tonne Rs 502 (-26% QoQ, -30% YoY); cost per tonne Rs 4,819; blended realisation Rs 5,320 per tonne", period: "Q2 FY27", base: consolidated, source: "broker p.4"}
+  - {fact: "Cement realisation Rs 4,925 per tonne in Q2 FY27 (+1.7% YoY from Rs 4,845); price softened through July and August; modest trade price rises of Rs 5-10 per bag in October", period: "Q2 FY27", base: "cement", source: "concall: Pos_BIRLACORPN item 'Cement Realisation'"}
+  - {fact: "Fuel cost: petcoke prices +64% (international), power and fuel per tonne Rs 1,115 (+17% QoQ); about Rs 100 per tonne further fuel cost increase expected in Q3 FY27", period: "Q2 and Q3 FY27", base: "cost", source: "broker p.2, p.4; concall: Neg_BIRLACORPN item 'Rising Fuel and Input Cost Inflation'"}
+  - {fact: "Clinker bought from third parties after a maintenance shutdown carried over from Q1; clinker costs +13% YoY; no clinker sales in the quarter", period: "Q2 FY27", base: "standalone margin drag", source: "broker p.3; concall: Neg_BIRLACORPN item 'Margin and Profitability Pressure'"}
+  - {fact: "Consolidated net debt Rs 2,432 cr at 30-Sep-2026 (Rs 2,400 cr at Jun-26), up on petcoke inventory funding", period: "30-Sep-2026", base: consolidated, source: "broker p.3"}
+  - {fact: "Government incentives: Rs 30 cr accrued in Q2; receivable Rs 545 cr; West Bengal disputed incentive still pending in High Court; no cash received in the quarter", period: "Q2 FY27", base: "receivable", source: "broker p.3; concall: Neg_BIRLACORPN item 'Regulatory and Incentive Recovery Uncertainty'"}
+  - {fact: "Premium cement volume 2.38 mn t (+17% YoY); Perfect Plus +21%; blended cement 86% of volume; premium 64% of trade sales", period: "Q2 FY27", base: "cement", source: "broker p.2; concall: Pos_BIRLACORPN item 'Premiumization and Market Mix Improvement'"}
+  - {fact: "Broker: FY27 cement volume guidance of about 20 mn t reaffirmed; 6.2 mn t incremental capacity by FY29 unchanged (concall says 6.5 mn t, see flags)", period: "FY27 to FY29", base: "cement", source: "broker p.1, p.2"}
+  - {fact: "Demand visibility uncertain: drought in parts of Maharashtra and Rajasthan, flood effects easing, UP election disruption; management declined a firm volume forecast", period: "H2 FY27", base: "demand", source: "concall: OverallSummary_BIRLACORPN; Neg_BIRLACORPN item 'Demand Visibility Remains Uncertain'"}
+memory_draft_check:
+  - {claim: "Cement ~95%+ of revenue", verdict: not_in_document, note: "cement is the core, but no revenue split in the documents read", source: "broker p.2"}
+  - {claim: "MP Birla group", verdict: not_in_document, note: "promoter holding 62.9% (broker p.1); group name not stated", source: "broker p.1"}
+  - {claim: "Brands Perfect Plus, Unique, Samrat", verdict: confirmed, evidence_quote: "The company's flagship brand, Perfect Plus, delivered a 21% YoY volume expansion", note: "Perfect Plus confirmed; Unique and Samrat not named in the documents read", source: "broker p.2"}
+  - {claim: "Capacity ~20 MTPA", verdict: changed, evidence_quote: "The company operates an aggregate installed cement capacity of 21.4 Mn tons across 10 plants", same_base: yes, source: "broker p.2"}
+  - {claim: "Plant list: Satna, Maihar, Chanderia, Raebareli, Durgapur, Mukutban", verdict: not_in_document, note: "named in documents: Chanderia, Mukutban, Kundanganj (UP), Maihar (clinker unit). Satna, Raebareli, Durgapur not named", source: "broker p.1, p.2, p.3"}
+  - {claim: "Jute: Birla Jute Mills division, small", verdict: confirmed, evidence_quote: "In the Jute Division, raw jute shortages ... production volume ... higher realisations allowed the segment to remain profitable", note: "exists and profitable; size not stated", source: "broker p.3"}
+  - {claim: "Expansion: plan to ~25 MTPA by ~FY27 (new units in UP/MP)", verdict: not_comparable, evidence_quote: "Total capacity is expected to rise to 27.5 mtpa from 21.5 mtpa by 2028-29", note: "different target year (FY27 vs 2028-29) and size (25 vs 27.5 mtpa); cannot compare on the same period", source: "broker p.1"}
+  - {claim: "Captive coal blocks (Sial Ghogri, Bikram) reduce fuel cost", verdict: confirmed, evidence_quote: "Production has begun at the Bikram captive coal mine in Madhya Pradesh", note: "Bikram confirmed; Sial Ghogri not named in the documents read", source: "broker p.2; concall: Pos_BIRLACORPN"}
+  - {claim: "Markets: Central India main, then East", verdict: confirmed, evidence_quote: "a large presence in Central India ... trade-heavy", note: "East named as a market (realisations -3% in East, broker p.2)", source: "concall: Neg_BIRLACORPN; broker p.2"}
+kpis:
+  - {id: volume_growth, name_in_document: "Sales volume", unit: "% YoY", disclosed: yes, where: "broker p.2, p.4", kind: own, latest: {value: 7, period: "Q2 FY27 (H1: 6.1%)", base: "cement", source: "broker p.2"}}
+  - {id: volume, name_in_document: "Volume/mnt", unit: "mn t", disclosed: yes, where: "broker p.4; concall Pos", kind: own, latest: {value: 4.54, period: "Q2 FY27 (flag: broker p.1 says 5.54)", base: "cement", source: "broker p.4"}}
+  - {id: realisation_per_tonne, name_in_document: "Blended realisation / cement realisation", unit: "Rs/t", disclosed: yes, where: "broker p.4; concall Pos", kind: own, latest: {value: "5,320 blended; 4,925 cement", period: "Q2 FY27", base: "two definitions (flag)", source: "broker p.4; concall: Pos_BIRLACORPN item 'Cement Realisation'"}}
+  - {id: cost_per_tonne, name_in_document: "Cost/tonne", unit: "Rs/t", disclosed: yes, where: "broker p.4", kind: own, latest: {value: 4819, period: "Q2 FY27", base: consolidated, source: "broker p.4"}}
+  - {id: ebitda_per_tonne, name_in_document: "EBITDA/tonne", unit: "Rs/t", disclosed: yes, where: "broker p.4", kind: own, latest: {value: 502, period: "Q2 FY27", base: consolidated, source: "broker p.4"}}
+  - {id: power_fuel_per_tonne, name_in_document: "Power & Fuel/tonne", unit: "Rs/t", disclosed: yes, where: "broker p.4", kind: own, latest: {value: 1115, period: "Q2 FY27", base: consolidated, source: "broker p.4"}}
+  - {id: freight_per_tonne, name_in_document: "Freight/tonne", unit: "Rs/t", disclosed: yes, where: "broker p.4", kind: own, latest: {value: 1310, period: "Q2 FY27", base: consolidated, source: "broker p.4"}}
+  - {id: utilisation, name_in_document: "Capacity utilisation", unit: "%", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 85, period: "Q2 FY27", base: "cement", source: "broker p.2"}}
+  - {id: premium_share, name_in_document: "Premium products share", unit: "% of trade sales", disclosed: yes, where: "broker p.2", kind: own, latest: {value: 64, period: "Q2 FY27", base: trade, source: "broker p.2"}}
+  - {id: green_power_share, name_in_document: "Renewable power share", unit: "%", disclosed: yes, where: "broker p.2; concall Pos", kind: own, latest: {value: 32, period: "Q2 FY27 (target 45% within a year)", base: power, source: "broker p.2"}}
+  - {id: capacity_plan, name_in_document: "Capacity expansion", unit: "mtpa", disclosed: yes, where: "broker p.1, p.2", kind: own, latest: {value: 27.5, period: "by 2028-29 (broker p.1)", base: "installed plus planned", source: "broker p.1"}}
+  - {id: net_debt, name_in_document: "Consolidated net debt", unit: "Rs cr", disclosed: yes, where: "broker p.3", kind: own, latest: {value: 2432, period: "30-Sep-2026", base: consolidated, source: "broker p.3"}}
+guidance:
+  - {item: "FY27 cement volume", status: given, value: "about 20 mn t, reaffirmed per broker (concall overall summary says management declined a firm volume forecast: flag)", source: "broker p.1, p.2; concall: OverallSummary_BIRLACORPN"}
+  - {item: "Capacity additions", status: given, value: "6.2 mn t incremental by FY29; schedule unchanged (concall: 6.5 mn t in FY28/FY29)", source: "broker p.2; concall: Pos_BIRLACORPN item 'Stable Operations and Capacity Expansion Visibility'"}
+  - {item: "Renewable energy share", status: given, value: "from 32% to about 45% within a year", source: "broker p.2; concall: Plan_BIRLACORPN"}
+  - {item: "Captive coal share of fuel", status: given, value: "about 15% this year; about 50% over the longer term (broker)", source: "concall: Plan_BIRLACORPN; broker p.2"}
+  - {item: "Capex FY27-FY29", status: none_stated_by_company, value: "company said it is too early; clearer guidance likely near year-end (concall)", source: "concall: Plan_BIRLACORPN"}
+  - {item: "Price increase", status: given, value: "Rs 5-10 per bag possible; full pass-through depends on industry (concall)", source: "concall: Plan_BIRLACORPN"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Market cap Rs 6,168 cr at CMP Rs 801 (as of 2-Nov-2026); 7.70 cr shares (broker p.1). Shares: post-QIP or other fundraise not applicable (none in documents read)", source: "broker p.1 (d) 801 x 7.70 = 6,168"}
+  - {fact: "Consolidated net debt Rs 2,432 cr at 30-Sep-2026; Rs 2,400 cr at Jun-26", balance_sheet_date: "30-Sep-2026", base: consolidated, source: "broker p.3"}
+  - {fact: "FY26 consolidated balance sheet: borrowings Rs 3,151 cr, cash Rs 130 cr, equity Rs 7,442 cr (equity 77.01 + reserves 7,365)", balance_sheet_date: "31-Mar-2026", base: consolidated, source: "broker p.5"}
+  - {fact: "Broker estimates (not company guidance): FY27E and FY28E sales Rs 10,632 and 11,372 cr; EBITDA Rs 1,362 and 1,514 cr; PAT Rs 429 and 431 cr; capex Rs 1,063 and 1,592 cr", base: consolidated, source: "broker p.5, p.6"}
+  - {fact: "Broker target price Rs 1,075 (3-Nov-2026), previous Rs 1,240 (27-Jul-2026); CMP Rs 801 (2-Nov-2026)", date: "2026-11-03", source: "broker p.1, p.8"}
+  - {fact: "Incentive receivable Rs 545 cr (cumulative accrued subsidies from state governments); Rs 30 cr accrued in Q2 FY27", base: "receivable", source: "broker p.3"}
+  - {fact: "Installed capacity 21.4 mn t (10 plants) at Q2 FY27; H1 FY27 volume 9.59 mn t", base: "cement", source: "broker p.2"}
+  - {fact: "Gap: no company balance sheet or capex split in documents read; market cap uses 7.70 cr shares which conflicts with EPS-implied count (see flags)", base: "n/a", source: "gap"}
+break_signals:
+  - {signal: "EBITDA per tonne Rs 502 in Q2, -30% YoY (broker); EBITDA margin 9.4% vs 13.8% a year earlier", source: "broker p.4"}
+  - {signal: "Consolidated net debt up to Rs 2,432 cr (from Rs 2,400 cr in Jun-26); working capital for petcoke inventory", source: "broker p.3"}
+  - {signal: "Broker cut FY27E EBITDA by 6% and PAT by 8%; FY28E EBITDA by 8% and PAT by 12%", source: "broker p.1, p.4"}
+  - {signal: "Net debt in the company's own numbers vs the broker's FY26 leverage rows: broker net debt/EBITDA 3.9x is suspect (see flags)", source: "broker p.7"}
+  - {signal: "Incentive receivable Rs 545 cr with no cash received in the quarter; West Bengal dispute pending in High Court", source: "broker p.3; concall: Neg_BIRLACORPN"}
+  - {signal: "Jute production -26% YoY on raw-jute shortage (broker p.3)", source: "broker p.3"}
+  - {signal: "Fuel: management does not expect near-term relief; coal prices up in Q3; Rs 100 per tonne more fuel cost in Q3 (concall, broker)", source: "concall: Neg_BIRLACORPN; Plan_BIRLACORPN; broker p.2"}
+web_facts: []                             # web check skipped in pilot
+flags:
+  - {type: label_source, detail: "business_type label taken from the memory draft; config/business_types.yaml not opened (pilot: listed files only). Broker report used as the primary source because there is no deck (input_plan)."}
+  - {type: two_figures, detail: "Installed capacity: 21.5 mtpa (broker p.1 text and table) vs 21.4 mn t (broker p.2 concall highlights and p.2 'aggregate installed capacity')."}
+  - {type: two_figures, detail: "Volume: 'sales volumes ... 5.54 mntpa' (broker p.1) vs 4.54 mn t (broker p.2 and p.4). The p.4 table and p.2 are consistent with Rs 2,415 cr / Rs 5,320 per tonne = 4.54 mn t (d); p.1 looks like a typo."}
+  - {type: two_figures, detail: "Realisation Q2 FY27: Rs 5,320 per tonne blended (broker p.4) vs Rs 4,925 per tonne cement (concall Pos). Prior year: Rs 5,192 (broker p.4) vs Rs 4,845 (concall Pos). Definitions differ; both shown."}
+  - {type: two_figures, detail: "Cost per tonne change: broker p.1 says +4% YoY and +6% QoQ; broker p.4 table gives +8% YoY (4,819 vs 4,474) and +6% QoQ (4,819 vs 4,562). (d) 4,819/4,474 = +7.7%."}
+  - {type: table_header, detail: "Broker p.4 quarterly table column headed 'Q1FY26' is used as the QoQ base; the figure (Rs 2,646 cr net sales) is probably Q1 FY27. Label to confirm."}
+  - {type: two_figures, detail: "Capacity expansion: 6.2 mn t incremental by FY29 (broker p.2) vs 6.5 mn t in FY28/FY29 (concall Pos, 'FY28/FY29 plan for 6.5 million tons')."}
+  - {type: two_figures, detail: "Volume guidance: broker p.2 says management reaffirmed FY27 volume of about 20 mn t; concall overall summary says management declined to give a firm volume forecast."}
+  - {type: two_figures, detail: "Captive coal share: about 15% of fuel 'this year' (concall Plan and Pos) vs about 50% of total fuel eventually (broker p.2). Different horizons, not a conflict; both shown."}
+  - {type: two_figures, detail: "FY27E EV/EBITDA: broker p.2 says 6.5x; broker p.1 table and p.7 say 6.4x. FY28E EV/EBITDA: broker p.1 text says 7.5x; broker p.1 table and p.5/p.7 say 6.0x. Broker's own figures disagree; not used."}
+  - {type: two_figures, detail: "FY28E EV/tonne: broker p.2 quotes $44; broker p.7 table shows 0 (blank)."}
+  - {type: two_figures, detail: "FY26 PBT: Rs 782 cr (broker p.5) vs Rs 769 cr (broker p.6 cash flow). Both pages."}
+  - {type: suspect_ratio, detail: "Broker p.7: 'Net debt/EBITDA (x)' row is identical to 'Interest coverage ratio (x)' in every year (3.9, 3.5, 2.9). Recomputed from broker p.5: FY26 (borrowings 3,151 - cash 130) / EBITDA 1,454 = 2.1x (d). Company's Rs 2,432 cr at Sep-26 / 1,454 = 1.7x (d, different date). Net debt/equity 1.62 (p.7) vs (3,021) / 7,442 = 0.41 (d). Debt/equity 0.32 (p.7) vs 3,151 / 7,442 = 0.42 (d)."}
+  - {type: total_mismatch, detail: "Broker p.6 FY26 cash flow: investing cash flow shown +506 while capex is -469 and other items 0 (d: investing should be -469). Change in cash -330 does not equal operating 1,173 + investing 506 + financing -330 = 1,349 (d). Cash flow page does not add; FY26 operating cash flow 1,173 used only with this flag."}
+  - {type: share_count, detail: "Share count: 7.70 cr (broker p.1 'No. of shares'; equity capital Rs 77.01 cr at Rs 10 face value, p.5) vs EPS-implied 571 / 72.4 = 7.89 cr (broker p.1 and p.5). Market cap Rs 6,168 cr uses 7.70 cr. Which count is right is not settled by the documents."}
+  - {type: basis, detail: "Broker p.1 'Net debt' figure in the text is consolidated (Rs 2,432 cr at Sep-26). Broker FY26 ratio table uses a different net debt basis; see suspect-ratio flag."}
+  - {type: stale_or_past, detail: "Broker recommendation dated 3-Nov-2026 uses CMP of 2-Nov-2026; the price is not current at 10-Dec-2026."}
+  - {type: gap, detail: "No company deck; no company balance sheet; capex split for FY27-29 not given by the company (concall says too early). Full concall transcript not read (summaries only). Broker rating and thesis not copied into this profile."}
+  - {type: memory_conflict, detail: "Memory draft said 'fits' template and capacity ~20 MTPA; deck evidence says partly_fits and 21.4 mn t installed."}

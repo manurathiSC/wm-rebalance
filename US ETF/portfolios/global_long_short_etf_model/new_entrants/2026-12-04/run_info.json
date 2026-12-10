@@ -1,0 +1,16 @@
+{
+  "portfolio_query": "long short",
+  "theme_id": "systematic_long_short_equity",
+  "universe": "US_ETF_Universe_2026-11-27.xlsx",
+  "old_universe": "all_etf_category_scores.csv",
+  "n_old": 5210,
+  "n_new": 6244,
+  "n_new_entrants": 1034,
+  "n_hard_excluded": 304,
+  "n_hits": 57,
+  "n_open": 56,
+  "regex": "long[/ -]?short|market[- ]neutral|130/30|dollar[- ]neutral|beta[- ]neutral|anti[- ]beta|absolute return|style premi|risk premi|hedge[- ]fund|short (position|sale|selling|exposure|book)|sells? (securities )?short|net (long |short )?exposure|gross exposure|equity hedged|multi[- ]?strateg|multi[- ]?alternative|event[- ]driven",
+  "name_regex": "hedged|neutral|alternative|\\bquant|systematic|\\balpha\\b|long/short|absolute",
+  "shelf_regex": "Long/Short Equity|Market Neutral|Dedicated Short|Relative Value|Alternatives \\| Other|Multi-cap Alternative|nan Alternative",
+  "broker_file": "etfData_20261013.csv"
+}

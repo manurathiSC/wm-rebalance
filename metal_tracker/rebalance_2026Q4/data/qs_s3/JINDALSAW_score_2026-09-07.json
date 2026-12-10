@@ -1,0 +1,120 @@
+{
+  "part": "combined",
+  "ticker": "JINDALSAW",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Capital goods / steel & ductile iron pipes",
+  "mgs": 6,
+  "rss": 5,
+  "bos": 7,
+  "brs": 5,
+  "nps": 6,
+  "nns": 5,
+  "qs_weighted": 5.7,
+  "worst_dimension": {
+    "code": "rss",
+    "value": 5
+  },
+  "qs": 5.7,
+  "na_dimensions": [],
+  "caps_applied": [],
+  "rationales": {
+    "mgs": [
+      "Strong order book with a 600,000 MT Saudi work order providing multi-quarter execution visibility per management",
+      "API license for seamless pipes reinstated in mid-Jun 2026, allowing resumption of API-certified supplies and participation in O&G tenders",
+      "Middle East capacity build-out advancing: Abu Dhabi seamless project (~USD 300m, 300k TPA) has land secured and long-lead equipment procurement underway; Saudi JV (51:49) formed with land secured and LCs opened for equipment for 300k TPA LSAW and 300k TPA HSAW mills",
+      "Standalone total income up ~13% YoY to INR 3,756 cr; DI pipe volumes supported Q1 execution indicating backlog conversion",
+      "Export diversification beyond MENA initiated with non-MENA orders executed and Europe highlighted as a growing end market",
+      "Tempering factor: management guides FY27 volumes broadly flat vs FY26, with seamless quarterly volumes at 70–80 kt, reflecting limited near-term growth despite the order book"
+    ],
+    "rss": [
+      "Sharp profitability deterioration despite revenue growth: standalone EBITDA -40% YoY to INR 341 cr, PBT -53% to INR 145 cr, PAT -70% to INR 110 cr; consolidated EBITDA/PBT/PAT also fell materially",
+      "Export/Middle East execution constraints: outward shipments suspended since Mar 2026; road-based dispatches limited to ~10–12 kt/month; some Q1 shipments slipped into Q2 due to port congestion",
+      "Domestic water-infrastructure softness: JJM delays from slower fund releases, title scrutiny, pending state dues, and stretched timelines; JJM not contributing prominently",
+      "Operational disruption from API license suspension (Jan–mid-Jun 2026): seamless run-rate revised down to 70–80 kt/quarter (vs 80–90 kt earlier); Jindal Hunting posted its first quarterly loss (INR 5.3 cr loss on INR 5 cr revenue)",
+      "Abu Dhabi DI pipe facility impacted by conflict-related disruption: Q1 deliveries fell to ~34 kt vs 48 kt in Q4; constrained to nearby trucking-range sales",
+      "Margin pressure from low utilization and weak fixed-cost absorption across LSAW/HSAW; management expects pressure to persist for at least the next couple of months",
+      "Leverage set to rise significantly as projects proceed: term debt expected to increase from ~INR 500+ cr to ~INR 3,500 cr (plus working capital) by completion",
+      "Management tone cautious with volumes likely broadly flat vs FY26, signaling limited near-term recovery and persistent uncertainty",
+      "No legal/regulatory enforcement or governance issues acknowledged; ratings reaffirmed by CARE at A1+/AA(stable), indicating risks are operational/financial rather than compliance-related"
+    ],
+    "bos": [
+      "Broker rates Buy with TP Rs 302 (+18% vs CMP Rs 256) based on 7x FY28E EV/EBITDA, signaling identified upside if recovery plays out",
+      "Named, near-term catalyst: API license reinstatement enabling resumption of certified oil & gas orders and a 2HFY27 recovery inflection",
+      "Operational trigger with timing and scale: Nashik seamless unit utilisation improvement from October targeting 70,000–80,000 tonnes quarterly run-rate",
+      "Medium-term catalysts dated and quantified: MENA projects (Abu Dhabi seamless, Saudi SAW) commercial ops expected FY28–29 with 50–60% initial utilisation",
+      "Orderbook support provides execution visibility: company-level USD 1.2bn and Abu Dhabi DI USD 188mn (177kt), plus opportunities in hydrogen pipe certification"
+    ],
+    "brs": [
+      "Material execution/continuity risk: exports suspended since March 2026; broker warns if shipments/utilisation don’t recover by 2HFY27, estimates and TP would need cuts",
+      "MENA project ramp/commissioning risk explicitly flagged (Abu Dhabi seamless, Saudi SAW) with dependence on achieving 50–60% initial utilisation in FY28–29",
+      "Leverage risk as capex comes on stream; term debt estimated to peak around Rs 35bn, with downside if WC normalisation and ramp-ups lag",
+      "End-market and macro exposure: protracted weakness in DI pipe demand and potential geopolitical/logistical disruptions in MENA",
+      "Valuation sensitivity acknowledged: TP relies on outer-year (FY28E) EBITDA recovery; failure to recover EBITDA would materially reduce equity value"
+    ],
+    "nps": [
+      "2026-06-28 article lists Jindal SAW as involved in a contract award for CS seamless pipes (ASTM A106 Gr B 150 NB SCH 80 and 20 NB SCH 80), indicating a company-specific order win in its core product line",
+      "Order detail specifies 500 units, suggesting tangible but small-scale business addition rather than mere sector chatter",
+      "Strong positive sentiment (margin ≈ +0.7) and explicit company naming meet the NPS candidate filter",
+      "The development is incremental and not thesis-changing, fitting a mid-band positive score"
+    ],
+    "nns": [
+      "2026-07-14 Q1 coverage reports consolidated PAT of ₹1.04 billion, a 75% YoY decline — a material company-specific earnings deterioration",
+      "Expenses rose 15% YoY while revenue increased 9% to ₹44.52 billion, indicating margin compression as the driver of the profit fall",
+      "Shares fell about 3.6%–5% on the results, settling at ₹258.85, marking the biggest one-day drop since June 10 — confirming a negative market reaction",
+      "Multiple articles are duplicative accounts of the same Q1 miss; treated as a single underlying negative event with no enforcement/fraud elements, hence no auto-cap trigger"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 47,
+      "broker": 54,
+      "news": 0
+    },
+    "max_age_days": 54,
+    "concall_minus_broker_days": 7
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSAW/concall/Q1FY27/score_6a618d12da5345b8d9c1fd3b.json",
+      "anchor_date": "2026-07-22T11:21:51.000Z",
+      "age_days": 47,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a618d12da5345b8d9c1fd3b",
+        "run_name": "JINDALSAW_Q1FY27_6a618d12da5345b8d9c1fd3b"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSAW/broker/Q1FY27/score_36dc43198c5fefe346419706_n1.json",
+      "anchor_date": "2026-07-15",
+      "age_days": 54,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 1,
+        "doc_ids": [
+          "36dc43198c5fefe346419706"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSAW/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

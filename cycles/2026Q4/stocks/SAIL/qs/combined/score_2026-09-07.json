@@ -1,0 +1,105 @@
+{
+  "part": "combined",
+  "ticker": "SAIL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": 8,
+  "brs": 6,
+  "nps": 8,
+  "nns": 8,
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "brs",
+    "value": 6
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "mgs",
+    "rss"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for SAIL in Q1FY27 anchored at or before 2026-09-07 (1 had no usable anchor_date)"
+    ],
+    "rss": [
+      "no concall score for SAIL in Q1FY27 anchored at or before 2026-09-07 (1 had no usable anchor_date)"
+    ],
+    "bos": [
+      "Cross-broker corroboration of mining/cash-flow catalysts: both reports highlight ramping external iron-ore sales to ~8 MT in FY27 and auctioning ~3 MT from a ~32 MT sub‑grade inventory to unlock cash and earnings",
+      "Specific, dated project catalysts: commissioning of the Durgapur TMT bar mill planned for Sept–Dec 2027; IISCO expansion targeted to deliver ~Rs 4,000/t variable-cost savings; FY27 cost-efficiency targets of Rs 2,000–3,000/t",
+      "Operational trigger conditions tied to guidance: FY27 volume guidance ~22.5 mt and recovery in dispatches post Q1 maintenance as validation for revenue growth assumptions",
+      "Near-term margin drivers quantified: Q1FY27 Adj. EBITDA ~Rs 44.6b with EBITDA/t ~Rs 10,725/t and blended NSR ~Rs 57,150/t, underpinning the earnings upgrade narrative",
+      "Ratings/targets support upside case: Motilal Oswal Buy, TP Rs 195 (+18%); Axis Hold, TP Rs 180 (+8%), with both linking upside to successful ore monetisation, price/NSR sustainability, and execution of capex-led savings"
+    ],
+    "brs": [
+      "Most material risk flagged: reliance on sustained realizations vs rising input costs — management/brokers expect a seasonal NSR decline of ~Rs 1,000–2,000/t in 2QFY27 while blended coking coal consumption cost was elevated at ~Rs 21,300/t in Q1FY27, risking per‑ton margin compression",
+      "Execution and working-capital risk: failure to liquidate finished steel and monetise sub‑grade ore (planned ~3 MT auction from ~32 MT inventory) could strain cash flows and delay deleveraging",
+      "Capex/leverage sensitivity: large capex (FY27E ~Rs 15,000 Cr; FY28E ~Rs 18,000 Cr) with borrowings at Rs 21,729 Cr (D/E 0.36x) and MOFSL noting elevated net‑debt/EBITDA, making returns contingent on timely, on‑budget project delivery",
+      "Regulatory/operational specific risk cited: mine lease renewal uncertainty at Chiria and logistics constraints that could impede iron‑ore auction execution",
+      "Some sentiment divergence present: MOFSL maintains Buy (TP Rs 195) while Axis is Hold (TP Rs 180), reflecting that these macro and execution risks materially temper the thesis even as the medium‑term case remains intact"
+    ],
+    "nps": [
+      "Strategic JV with Indonesia's Krakatau Steel: $350 million investment to set up a 500,000 tpa stainless steel slab plant in Indonesia, operations targeted in 3–4 years; SAIL to utilize entire output at Salem, enhancing raw-material (nickel) security and enabling exports (2026-07-29/07-07)",
+      "August 2026 operational beat: sales 1.871 MT (+13% YoY) and crude steel production 1.68 MT (+8% YoY), signaling strong demand/execution (2026-09-04/05)",
+      "Bokaro Steel Plant record Q1FY27: EBITDA ~₹1,154 crore vs ~₹588 crore YoY and margin 19.62%, with multiple production records and efficiency gains (2026-08-02)",
+      "Policy tailwind: SAIL welcomes MMDR Amendment Act 2026, supporting captive mining viability and enabling additional domestic iron ore sales, improving long-term raw-material security (2026-08-20)",
+      "Brokerage upgrades and reaffirmed FY27 outlook: BOBCaps to 'buy', IDBI Capital to 'hold'; FY27 sales volume target 22 MT and capex outlook ₹150 billion reaffirmed; stock rose ~5.1% on the news (2026-07-29)"
+    ],
+    "nns": [
+      "LIC reduced stake below 5% to 4.625% by selling 8.26 crore shares via market trades between Apr 28 and Sep 1, 2026 (margin = −0.2 qualifies for NNS pool); a governance-neutral, investor-rotation negative rather than operational stress (2026-09-02)",
+      "Q1 FY27 article notes weaker volumes and potential Q2 headwinds from a ~20% rebar price correction and long-products exposure, but appears in a mixed-to-positive piece (margin +0.2) and thus is not primary NNS evidence per rubric (2026-07-27)",
+      "No enforcement actions (SEBI/CBI/ED/IT), fraud/accounting issues, or default/bankruptcy reported anywhere in the window — no auto-caps triggered",
+      "Overall, the only company-specific negative of note is the LIC stake cut, which is a minor, non-recurring shareholder action rather than an operational or regulatory setback"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": 40,
+      "news": 0
+    },
+    "max_age_days": 40,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for SAIL in Q1FY27 anchored at or before 2026-09-07 (1 had no usable anchor_date)"
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SAIL/broker/Q1FY27/score_433c05204c9746a11a9201e6_n2.json",
+      "anchor_date": "2026-07-29",
+      "age_days": 40,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "433c05204c9746a11a9201e6",
+          "06b40c965d1945d74ec41f2b"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/SAIL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T09:23:18+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

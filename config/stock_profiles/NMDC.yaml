@@ -1,0 +1,69 @@
+ticker: NMDC
+status: draft_haiku
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/NMDC/ppt/Q2FY27/PPT_NMDC_Q2FY27_ddd46c4d76d864d6e03fbe0a.json", kind: deck, period: "Q2 FY27 / H1 FY27 (pages 4-13 are Q2 vs Q2 CPLY, H1 vs H1, Q2 vs Q1)", doc_date: 2026-11-12}
+business_type: commodity_miner
+template_fit: fits
+template_fit_reason: "Iron ore miner selling lump and fines; pellets job work and subsidiary stakes are added segment lines, not a different business type."
+template_fit_source: "deck p.7, p.10, p.14"
+segments:
+  - {name: "Iron ore mining and sales (lump and fines)", what_it_does: "Mines iron ore at KDL, BCH, DIOM and KIOM and sells it domestically; realisation shown as Rs per tonne", share: "91.3% of H1 FY27 Revenue from Operations (d) 12,261 / 13,433", base: "H1 FY27 Revenue from Operations; consolidated or standalone not labelled on page", source: "deck p.7"}
+  - {name: "Other sales", what_it_does: "Not described in the deck", share: "8.7% of H1 FY27 Revenue from Operations (d) 1,172 / 13,433; 13.3% of Q2 FY27 (d) 884 / 6,638", base: "H1 FY27 and Q2 FY27 Revenue from Operations", source: "deck p.7, p.8"}
+  - {name: "Pellets (ore transferred for pellets)", what_it_does: "Ore transferred for pellet production, with job-work expenses; pellet revenue is not a separate line", share: "not_in_document", base: "n/a", source: "deck p.7, p.8"}
+  - {name: "JKMDC", what_it_does: "Not described in the deck; ownership 95.86%", share: "not_in_document", base: "n/a", source: "deck p.14 (investment marked derated, no amount shown)"}
+  - {name: "NCL", what_it_does: "Not described in the deck; ownership 51%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+  - {name: "BRPL", what_it_does: "Not described in the deck; ownership 52%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+  - {name: "NCF", what_it_does: "Not described in the deck; ownership 100%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+  - {name: "KVSL", what_it_does: "Not described in the deck; ownership 100%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+  - {name: "Krishnapatnam Rly Co. Ltd", what_it_does: "Not described in the deck; stake 6.40%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+  - {name: "ICVL", what_it_does: "Not described in the deck; stake 25.94%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+  - {name: "Legacy Iron Ore", what_it_does: "Not described in the deck; ownership 92.84%", share: "not_in_document", base: "n/a", source: "deck p.14"}
+company_leads_with:
+  - {fact: "H1 FY27 iron ore production 272.72 LT, +23% vs H1 FY26 222.02 LT", period: "H1 FY27", base: "not stated", source: "deck p.7"}
+  - {fact: "Q2 FY27 production 121.55 LT: +19% YoY (CPLY 102.08) but -20% QoQ (Q1 151.17)", period: "Q2 FY27", base: "not stated", source: "deck p.8, p.9"}
+  - {fact: "Q2 FY27 sales 104.83 LT: -2% YoY (CPLY 107.16) and -11% QoQ (Q1 117.30)", period: "Q2 FY27", base: "not stated", source: "deck p.8, p.9"}
+  - {fact: "Q2 FY27 average domestic realisation Rs 5,488/T: +10% YoY, -1% QoQ", period: "Q2 FY27", base: "not stated", source: "deck p.8, p.9"}
+  - {fact: "Q2 FY27 Revenue from Operations Rs 6,638 cr: +6% YoY, -2% QoQ; PAT Rs 1,667 cr: -2% YoY, -17% QoQ", period: "Q2 FY27", base: "not stated", source: "deck p.8, p.9"}
+  - {fact: "Q2 FY27 EBITDA Rs 2,436 cr, margin 37% vs 38% CPLY and 41% in Q1 FY27", period: "Q2 FY27", base: "not stated", source: "deck p.8, p.9"}
+  - {fact: "Q2 FY27 Royalty and Other Levies Rs 1,331 cr: +30% YoY; Operational Expenses Rs 1,948 cr: +48% YoY", period: "Q2 FY27", base: "not stated", source: "deck p.8"}
+  - {fact: "H1 FY27 production exceeded sales by 50.59 LT (d) 272.72 - 222.13; Q2 Stock Adjustment (336) cr credit vs +101 cr CPLY", period: "H1 FY27 / Q2 FY27", base: "not stated", source: "deck p.7, p.8"}
+kpis:
+  - {id: production_lt, name_in_document: "Production (LT)", unit: "LT", disclosed: yes, where: "deck p.4, p.7, p.8, p.10", kind: own, latest: {value: 121.55, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: sales_lt, name_in_document: "Sales (LT)", unit: "LT", disclosed: yes, where: "deck p.4, p.7, p.8, p.11", kind: own, latest: {value: 104.83, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: avg_domestic_realisation, name_in_document: "Average Domestic Realisation (Rs./T)", unit: "Rs/T", disclosed: yes, where: "deck p.5, p.7, p.8, p.12", kind: own, latest: {value: 5488, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: revenue_from_ops, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.7, p.8, p.9", kind: own, latest: {value: 6638, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.7, p.8, p.9", kind: own, latest: {value: 2436, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA & Margin (%)", unit: "%", disclosed: yes, where: "deck p.7, p.8, p.9", kind: own, latest: {value: 37, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: pat, name_in_document: "Profit After Tax", unit: "Rs cr", disclosed: yes, where: "deck p.5, p.7, p.8, p.9", kind: own, latest: {value: 1667, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: royalty_and_levies, name_in_document: "Royalty & Other Levies", unit: "Rs cr", disclosed: yes, where: "deck p.7, p.8, p.9", kind: own, latest: {value: 1331, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: ore_transferred_for_pellets, name_in_document: "Ore transferred for Pellets (LT)", unit: "LT", disclosed: yes, where: "deck p.7, p.8, p.9", kind: own, latest: {value: 11.47, period: "Q2 FY27", base: "not stated", source: "deck p.8"}}
+  - {id: govt_shareholding, name_in_document: "PRESIDENT OF INDIA holding", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 60.79, period: "as on 30-09-2026", base: "not stated", source: "deck p.13"}}
+guidance:
+  - {item: "Production volume", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
+  - {item: "Sales volume", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
+  - {item: "Realisation outlook", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
+  - {item: "Capex", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
+  - {item: "Royalty and levy outlook", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
+valuation: TO_BE_SET
+valuation_inputs:
+  - {fact: "Top 25 shareholders hold 6,608,947,177 shares = 75.14% of equity", share_count: "as on 30-09-2026; total shares not stated on the page", source: "deck p.13"}
+  - {fact: "Implied total shares about 8,792 mn: (d) 5,344,900,713 / 60.79% (rounding of 60.79% gives about +/-1 mn)", share_count: "as on 30-09-2026", source: "deck p.13 (d)"}
+  - {fact: "Investment in NCL (51%): Rs 402.99 cr", balance_sheet_date: "not stated", base: "not stated", source: "deck p.14"}
+  - {fact: "Investment in Legacy Iron Ore (92.84%): Rs 443.34 cr", balance_sheet_date: "not stated", base: "not stated", source: "deck p.14"}
+  - {fact: "Investment in ICVL (25.94%): Rs 378.86 cr", balance_sheet_date: "not stated", base: "not stated", source: "deck p.14"}
+  - {fact: "Investment in BRPL (52%): Rs 152.67 cr", balance_sheet_date: "not stated", base: "not stated", source: "deck p.14"}
+  - {fact: "Investment in Krishnapatnam Rly Co. Ltd (6.40%): Rs 40 cr; KVSL (100%): Rs 0.10 cr; NCF (100%): Rs 2 cr; co-operative society: Rs 0.02 cr; JKMDC (95.86%): derated, no amount", balance_sheet_date: "not stated", base: "not stated", source: "deck p.14"}
+  - {fact: "Total investments in subsidiaries, JVs and associates Rs 1,419.98 cr (sum of listed lines Rs 1,419.96 cr plus Rs 0.02 cr co-op)", balance_sheet_date: "not stated", base: "not stated", source: "deck p.14 (d)"}
+  - {fact: "Market cap, net debt, cash and balance sheet: not_in_this_document", balance_sheet_date: "n/a", base: "n/a", source: "deck (pages 1-15 read)"}
+break_signals:
+  - {signal: "Production ahead of sales: H1 FY27 272.72 LT vs sales 222.13 LT, gap 50.59 LT (d)", source: "deck p.7"}
+  - {signal: "Stock Adjustment Q2 FY27 (336) cr vs Q2 FY26 +101 cr; Q1 FY27 (1,094) cr", source: "deck p.8, p.9"}
+  - {signal: "EBITDA margin 37% in Q2 FY27 vs 41% in Q1 FY27", source: "deck p.9"}
+  - {signal: "Operational Expenses Q2 FY27 Rs 1,948 cr, +48% YoY vs revenue +6%", source: "deck p.8"}
+  - {signal: "Quarterly production fell from 162.72 LT (Q4 FY26) to 121.55 LT (Q2 FY27); KDL 64.71 to 40.95 LT and BCH 57.48 to 35.80 LT", source: "deck p.10"}
+  - {signal: "Quarterly sales fell from 152.99 LT (Q4 FY26) to 104.83 LT (Q2 FY27); KDL 36.57 LT and BCH 34.74 LT in Q2 FY27", source: "deck p.11"}
+web_facts: []
+flags:
+  - {type: ebitda_does_not_reconcile, detail: "Q2 FY27: Total Income 7,132 (p.8) - Total Expenses 4,872 (p.8) = 2,260 (d), which equals PBT on p.8; EBITDA stated 2,436 (p.5, p.8); gap 176 (d). No D&A or finance-cost line is shown. H1 FY27 (p.7): 14,274 - 9,321 = 4,953 (d) = PBT; EBITDA stated 5,253; gap 300 (d)."}
+  - {type: label_vs_figure, detail: "Additional Amount labelled '150% of Royalty' (p.7, p.8) but Q2 1,499 / 1,331 = 112.6% (d) (p.8); H1 3,349 / 2,976 = 112.5% (d) (p.7)."}

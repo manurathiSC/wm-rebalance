@@ -1,0 +1,119 @@
+{
+  "part": "combined",
+  "ticker": "JINDALSTEL",
+  "as_of": "2026-09-07",
+  "target_period": "Q1FY27",
+  "sector": "Steel / metals",
+  "mgs": 7,
+  "rss": 7,
+  "bos": 9,
+  "brs": 7,
+  "nps": "NA",
+  "nns": "NA",
+  "qs_weighted": 7.5,
+  "worst_dimension": {
+    "code": "mgs",
+    "value": 7
+  },
+  "qs": 7.5,
+  "na_dimensions": [
+    "nps",
+    "nns"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): NPS, NNS — qs_weighted averaged over 4 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "New Angul blast furnace commissioned in 28–30 months and already running at ~11,000 tpd vs 13,000 tpd design, with full utilization targeted by year-end",
+      "Value-added mix increased to 66% from 61% in Q1FY27, lifting resilience; EBITDA/ton rose to INR 11,937 and adjusted EBITDA was INR 2,667 crore despite a 15% QoQ volume drop",
+      "Slurry pipeline (18 mtpa) nearing commissioning with expected savings of ~INR 700/ton starting Sep/Q2, supporting structural cost reduction",
+      "Capacity-led growth backed by downstream: plate capacity expanding from ~2 mtpa to 2.5 mtpa; hot strip mill capable of 5–5.5 mtpa value-added HRC",
+      "FY27 production expected at ~11.0–11.5 mt as Angul furnaces ramp and Raigarh runs at 100% utilization; focus on maximizing 15.6 mt installed crude steel capacity",
+      "Balance sheet support for growth with net debt at INR 15,927 crore and leverage expected to fall below 1.5x by Q2FY27; capex running to plan"
+    ],
+    "rss": [
+      "No legal, regulatory, or governance issues acknowledged; negative_themes list is empty",
+      "Q1FY27 volume fell ~15% and revenue ~8% QoQ due to a maintenance shutdown (BOF refractory replacement), framed as a completed, non-recurring event",
+      "Coking coal costs expected to rise $12–$15/t; management plans blending, operating leverage and normalization of production in Q2 to offset",
+      "Monsoon-related demand softness pressured TMT/longs, but HRC pricing remained firm and management expects demand/pricing recovery post-monsoon",
+      "Cost de-risking underway: slurry pipeline savings of ~INR 700/t from Sep/Q2 and captive iron ore dependence rising from 16% to ~40% exit, supporting margin stability",
+      "Leverage manageable at 1.71x net debt/EBITDA with target <1.5x by Q2 and reiterated capital discipline (earn-and-invest), reducing financing risk"
+    ],
+    "bos": [
+      "Both brokers rate Buy with meaningful upside: PL Capital TP INR1,298 vs CMP INR1,040; Anand Rathi TP INR1,410 vs CMP INR1,035",
+      "Named, time-bound catalysts: 192km slurry pipeline commissioning targeted Aug'26 to deliver logistics savings; hot-metal ramp toward ~30k t/day by Dec-26",
+      "Company-specific mix/volume drivers: VASP share already 66% with further downstream commissioning; captive iron ore utilisation targeted ~40% by FY27-end",
+      "Cross-broker corroboration: both notes independently highlight pipeline commissioning, VAP mix shift, Angul BF/BOF ramp, and captive integration as the core thesis",
+      "Thesis anchored to quantified outer-year earnings and multiples: PL FY27E EBITDA INR123 bn; AR FY27e/28e EBITDA INR166.6/205.8 bn, valued at 7–7.5x FY28e EV/EBITDA",
+      "Execution tailwind cited by Anand Rathi: leadership appointments (MD/CFO/COO) with prior turnaround track record to drive delivery"
+    ],
+    "brs": [
+      "Governance/balance-sheet flag: PL highlights Mauritius subsidiary’s negative net worth with an auditor going-concern emphasis, indicating a non-trivial risk",
+      "Execution/commissioning risk: slight slippage to mid–end Aug-26 for the 192km slurry pipeline; delays in Angul BF/BOF and downstream ramp would defer margin recovery",
+      "Input-cost headwind explicitly quantified: expected coking coal cost increase of ~US$15/t in Q2FY27 could compress EBITDA/t",
+      "Market/price sensitivity: brokers flag risk from weaker steel prices/long-steel demand and lower VAP offtake",
+      "Valuation sensitivity: TPs rely on delivering outer-year EBITDA at 7–7.5x; failure for EBITDA/t to recover would force estimate/TP cuts",
+      "Despite these, broker sentiment is aligned on Buy with upside anchored to execution, suggesting risks are seen as manageable rather than thesis-breaking"
+    ],
+    "nps": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ],
+    "nns": [
+      "news_source has no usable content for this unit — scored NA without an LLM call"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": 38,
+      "broker": 42,
+      "news": 0
+    },
+    "max_age_days": 42,
+    "concall_minus_broker_days": 4
+  },
+  "sources": {
+    "concall": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSTEL/concall/Q1FY27/score_6a6d6a964e7abff3c6a565b6.json",
+      "anchor_date": "2026-07-31T11:58:03.000Z",
+      "age_days": 38,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:07:52+00:00",
+      "source": {
+        "ann_id": "6a6d6a964e7abff3c6a565b6",
+        "run_name": "JINDALSTEL_Q1FY27_6a6d6a964e7abff3c6a565b6"
+      }
+    },
+    "broker": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSTEL/broker/Q1FY27/score_86c57bd1b06b43ac8b7f1c41_n2.json",
+      "anchor_date": "2026-07-27",
+      "age_days": 42,
+      "period": "Q1FY27",
+      "model": "gpt-5",
+      "scored_at": "2026-09-08T08:09:08+00:00",
+      "source": {
+        "report_count": 2,
+        "doc_ids": [
+          "86c57bd1b06b43ac8b7f1c41",
+          "c8fdb3ee4ab680906e7f5dcd"
+        ]
+      }
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/JINDALSTEL/news/score_2026-09-07.json",
+      "anchor_date": "2026-09-07",
+      "age_days": 0,
+      "period": null,
+      "model": "none",
+      "scored_at": "2026-09-08T08:35:12+00:00",
+      "source": {
+        "as_of": "2026-09-07",
+        "date_from": "2026-06-09"
+      }
+    }
+  }
+}

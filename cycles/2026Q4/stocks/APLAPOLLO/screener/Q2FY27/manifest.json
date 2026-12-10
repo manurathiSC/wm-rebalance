@@ -1,0 +1,22 @@
+{
+  "ticker": "APLAPOLLO",
+  "results_quarter": "Q2FY27",
+  "screener_page": "https://www.screener.in/company/APLAPOLLO/consolidated/",
+  "entry": {
+    "period": "Oct 2026",
+    "period_dt": "2026-10-01",
+    "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0f09ca21-190f-43b3-a3e7-80459c4d5a4b.pdf"
+  },
+  "documents": {
+    "ppt": {
+      "file": "ppt_Oct_2026.pdf",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0f09ca21-190f-43b3-a3e7-80459c4d5a4b.pdf",
+      "source": "screener.in (BSE filing 26 Oct 2026): Earnings Presentation Q2 FY27"
+    }
+  },
+  "pulled_on": "2026-12-10",
+  "why": "one-off replacement/fill, manager request 2026-12-10: results deck for Q2 FY27 (S3 deck wrong or missing)",
+  "s3_deck_not_used": "transaction deck (APL Apollo x Tata Steel Sampoorna, 23 Nov 2026), not the Q2 FY27 results presentation",
+  "rule": "screener/REIT-site fill; screener deck takes priority in profile_pack over the S3 deck; text checked for Q2 FY27 / 30 Sep 2026",
+  "replaced_manifest": null
+}

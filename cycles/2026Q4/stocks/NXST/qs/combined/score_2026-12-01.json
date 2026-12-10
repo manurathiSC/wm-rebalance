@@ -1,0 +1,86 @@
+{
+  "part": "combined",
+  "ticker": "NXST",
+  "as_of": "2026-12-01",
+  "target_period": "Q2FY27",
+  "sector": "Unknown",
+  "mgs": "NA",
+  "rss": "NA",
+  "bos": "NA",
+  "brs": "NA",
+  "nps": 8,
+  "nns": 10,
+  "qs_weighted": 9.0,
+  "worst_dimension": {
+    "code": "nps",
+    "value": 8
+  },
+  "qs": 9.0,
+  "na_dimensions": [
+    "mgs",
+    "rss",
+    "bos",
+    "brs"
+  ],
+  "caps_applied": [
+    "Excluded from composite (NA — source absent): MGS, RSS, BOS, BRS — qs_weighted averaged over 2 of 6 dimensions"
+  ],
+  "rationales": {
+    "mgs": [
+      "no concall score for NXST in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "rss": [
+      "no concall score for NXST in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "bos": [
+      "no broker score for NXST in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "brs": [
+      "no broker score for NXST in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    ],
+    "nps": [
+      "Anchor item: Acquisition of the under-construction Galaxy Complex in Guwahati (~Rs 1,600 crore) adding a 0.5 msf Nexus Galaxy Mall and a 164-key Hyatt Regency Hotel, marking entry into Northeast India and positioned as accretive to NOI/DPU with a plan to nearly double leasable area to 18–20 msf by FY30 (items dated 2026-09-09 and 2026-09-11)",
+      "Strategic Kolkata expansion via acquisition of Diamond Plaza Mall for Rs 355 crore, a fully tenanted Grade-A asset in a low-vacancy (1.3% in H1 2026) market with expected 10–20% rent appreciation over 3–5 years, taking the portfolio to 20 malls across 15 cities (items dated 2026-11-24)",
+      "Strong operating and distribution outlook: Q1FY27 total NOI up 11% YoY to Rs 510 crore, retail NOI Rs 460 crore, consumption +17% YoY, 96% occupancy; FY27 NOI guidance Rs 2,050–2,070 crore and DPU of Rs 9.8–10 (+9% vs FY26) (item dated 2026-09-11)",
+      "Successful financing: accepted bids for Rs 6 billion floating-rate bonds at 162 bps over 3M OIS/Mibor with AAA ratings from ICRA and Crisil and Deutsche Bank anchoring Rs 1.8 billion, supporting growth initiatives (items dated 2026-11-23 and 2026-11-30)"
+    ],
+    "nns": [
+      "No articles in the window report enforcement actions (SEBI/ED/CBI/IT), fraud/accounting issues, defaults, or bankruptcy involving Nexus Select Trust",
+      "No company-specific adverse events such as customer disputes, accidents, missed guidance, or executive exits are reported; the leadership news is an MD & CEO designate appointment (neutral-to-positive) dated 2026-10-12",
+      "A broker commentary noting potential risks (reliance on top malls, macro consumption slowdown) is analytical and not a realized negative event; it also does not meet the negative-margin threshold (item dated 2026-09-11)",
+      "Overall coverage is dominated by accretive acquisitions and successful funding, with neutral quarterly disclosures and no negative developments specific to the company in this period"
+    ]
+  },
+  "vintage": {
+    "age_days": {
+      "concall": null,
+      "broker": null,
+      "news": 0
+    },
+    "max_age_days": 0,
+    "concall_minus_broker_days": null
+  },
+  "sources": {
+    "concall": {
+      "found": false,
+      "reason": "no concall score for NXST in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "broker": {
+      "found": false,
+      "reason": "no broker score for NXST in Q2FY27 anchored at or before 2026-12-01 (1 in another quarter)"
+    },
+    "news": {
+      "found": true,
+      "location": "s3://wm-sagemaker-data/aiQSPanel_output/NXST/news/score_2026-12-01.json",
+      "anchor_date": "2026-12-01",
+      "age_days": 0,
+      "period": null,
+      "model": "gpt-5",
+      "scored_at": "2026-12-02T11:58:18+00:00",
+      "source": {
+        "as_of": "2026-12-01",
+        "date_from": "2026-09-02"
+      }
+    }
+  }
+}
