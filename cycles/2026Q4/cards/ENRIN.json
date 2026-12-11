@@ -1,0 +1,302 @@
+{
+ "ticker": "ENRIN",
+ "name": "Siemens Energy India Limited",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 checks pass; liquidity % days 100 vs >=90; Rs10L/avg value 0.0602 vs <20; vs least-traded day 0.1855 vs <50; MF 3.5616 vs >=2.5; SDP 0.0293 vs <0.2; pledge n/a vs <39.4469 / <17.1442. Soft fails (context): value_score 0.3466 vs 0.49325; net_income_3y_cagr nan vs -9.78537 (listed June 2025)",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "A",
+   "number": "FY26 Rs 145.8 bn, +11.2%; Q4 FY26 Rs 45.1 bn",
+   "guidance_or_trend": "py 131.1 (FY25); Q4 py 23.5 (+92.1%); pq Rs 33.8 bn (Q3 SY26, PL calculated) so Q4 +33.4% QoQ (d). Mixed: Q4 on two large 765 kV wins, full year slower than revenue +30.9%, PG inflow down. FY26 book-to-bill 1.42x (d)",
+   "source": "PPT p.20, p.31; PL 07-Aug-2026 p.2"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 203.6 bn, +25.6% YoY; cover 1.99x FY26 revenue (d)",
+   "guidance_or_trend": "py 162.1 (FY25); pq 193.3 (Jun-2026, PL p.2) so +5.3% QoQ (d). CEO: 'to have such a backlog that is more or less two years of revenue' (CALL p.4)",
+   "source": "PPT p.20, p.22; CALL p.4"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "n/d",
+   "number": "row empty (not_disclosed)",
+   "guidance_or_trend": "Sibling rows revenue and code_sales are G: Q4 revenue Rs 34.5 bn vs 26.5 (+30.4%); screener Sep-2026 sales 3,453 cr vs py 2,646 (+30.5%, d), pq 2,486 (+38.9%, d). Row looks wrong: deck p.31 prints Q4 columns",
+   "source": "B revenue_growth (empty); PPT p.31; quarterly.csv 09-Dec-2026"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "n/d",
+   "number": "row empty (not_disclosed)",
+   "guidance_or_trend": "Sibling margin rows are G: Q4 profit from operations margin 22.6% vs 16.9% a year ago (deck over screener OPM 24%). No guided band. Row looks wrong",
+   "source": "B ebitda_margin (empty); PPT p.31"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "G",
+   "number": "Ujjain new transformer factory Rs 20.6 bn; Kalwa and CSN expansions Rs 7.4 bn, each capacity 2x",
+   "guidance_or_trend": "Guidance given: operations start next year (CALL p.4); Ujjain ready around 2031 (CALL p.11). py/pq not disclosed. On plan, nothing commissioned yet; PL had Kalwa by Q2 CY2027",
+   "source": "PPT p.14; CALL p.4, p.11; PL p.1"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; deck and call silent",
+   "source": "B row empty"
+  },
+  {
+   "kpi": "Order backlog",
+   "kpi_id": "order_backlog",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 203.6 bn",
+   "guidance_or_trend": "as order_book",
+   "source": "PPT p.20"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 Rs 102.4 bn",
+   "guidance_or_trend": "py 78.3 (FY25), +30.8% (d); Q4 Rs 34.5 bn +30.4%",
+   "source": "PPT p.20, p.31"
+  },
+  {
+   "kpi": "Profit from operations margin, reported",
+   "kpi_id": "profit_from_operations_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 21.7%; Q4 22.6%",
+   "guidance_or_trend": "py 18.0% (FY25), +370 bps; Q4 py 16.9%. Includes FX/commodity gains and one-time items",
+   "source": "PPT p.20, p.31"
+  },
+  {
+   "kpi": "Profit from operations margin, underlying",
+   "kpi_id": "profit_from_operations_margin_underlying",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 20.2%",
+   "guidance_or_trend": "py 16.7% (FY25), +3.5 pts (d)",
+   "source": "PPT p.20"
+  },
+  {
+   "kpi": "Profit from operations",
+   "kpi_id": "profit_from_operations",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 Rs 22.2 bn",
+   "guidance_or_trend": "py 14.1, +57.3%; Q4 Rs 7.8 bn vs 4.5",
+   "source": "PPT p.20, p.31"
+  },
+  {
+   "kpi": "PT reported margin",
+   "kpi_id": "pt_reported_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 21.4%",
+   "guidance_or_trend": "py 19.2% (FY25), +220 bps",
+   "source": "PPT p.22"
+  },
+  {
+   "kpi": "PG reported margin",
+   "kpi_id": "pg_reported_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 22.0%",
+   "guidance_or_trend": "py 16.7% (FY25), +530 bps",
+   "source": "PPT p.22"
+  },
+  {
+   "kpi": "PG order inflow",
+   "kpi_id": "order_inflow_pg",
+   "shared": false,
+   "mark": "A",
+   "number": "FY26 Rs 45.5 bn",
+   "guidance_or_trend": "py 46.8 (FY25), -2.8% (d); PG backlog +3.4% to Rs 57.5 bn",
+   "source": "PPT p.22"
+  },
+  {
+   "kpi": "PT share of revenue",
+   "kpi_id": "pt_revenue_share",
+   "shared": false,
+   "mark": "G",
+   "number": "58.7%",
+   "guidance_or_trend": "py 53.5% (FY25)",
+   "source": "PPT p.21"
+  },
+  {
+   "kpi": "Export share of revenue",
+   "kpi_id": "export_share",
+   "shared": false,
+   "mark": "G",
+   "number": "30.0%",
+   "guidance_or_trend": "py 23.0% (FY25); no export guidance (CALL p.8)",
+   "source": "PPT p.21; CALL p.6, p.8"
+  },
+  {
+   "kpi": "Employees",
+   "kpi_id": "employees",
+   "shared": false,
+   "mark": "G",
+   "number": "5,091 at 30-Sep-2026",
+   "guidance_or_trend": "+12% on the deck and CEO (context)",
+   "source": "PPT p.10; CALL p.4"
+  },
+  {
+   "kpi": "Capex committed",
+   "kpi_id": "capex_committed",
+   "shared": false,
+   "mark": "n/d",
+   "number": "about Rs 30 bn, not dated",
+   "guidance_or_trend": "no guidance, py not disclosed: no basis. Deck lines 7.4 + 20.6 = 28.0 (d)",
+   "source": "PPT p.10, p.14"
+  },
+  {
+   "kpi": "Balance sheet: net cash",
+   "kpi_id": "code_net_debt",
+   "shared": false,
+   "mark": "G",
+   "number": "Net cash Rs 4,458.9 cr at 30-Sep-2026 (d: 4,734.9 - 276.0)",
+   "guidance_or_trend": "Gross debt FY24 124, FY25 148, FY26 276 cr; prior-year cash not in pack",
+   "source": "code_total_debt, code_cash_st_investments (DB freeze 04-Dec-2026); pack s.1"
+  },
+  {
+   "kpi": "Cash flow: operating cash flow FY26",
+   "kpi_id": "cfo_fy26",
+   "shared": false,
+   "mark": "A",
+   "number": "CFO Rs 1,420 cr; FCF Rs 1,150 cr",
+   "guidance_or_trend": "py CFO 3,670, FCF 3,454: CFO -61.3% (d) while net income +61.9%; CFO/net income 80% (d) vs 334% (d) in FY25",
+   "source": "workbook, pack s.1, 02-Dec-2026"
+  },
+  {
+   "kpi": "Profit (low weight)",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "FY26 Rs 17.8 bn; Q4 Rs 6.5 bn",
+   "guidance_or_trend": "py 11.0 (+61.9%); Q4 py 3.6 (+81.5%)",
+   "source": "PPT p.31"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 13.1,
+  "vs_benchmark_pp": 6.4,
+  "stock_specific_pp": 11.1,
+  "cause": "no dated cause confirmed: FY26 results board meeting 25-Nov-2026 and call 27-Nov-2026 fall in the window with strong numbers, but the pack has no price series or reaction-day move. Sub-sector -4.7 pp."
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm, order_book_cover (cross-check pe_ltm)",
+  "numbers": "EV/EBITDA TTM 48.25x (EV Rs 114,204.0 cr, mcap 02-Dec-2026, net cash Rs 4,458.9 cr at 30-Sep-2026, EBITDA Rs 2,367.0 cr Dec-2025 to Sep-2026 screener); on deck profit from operations Rs 2,220 cr: 51.4x (d); P/E LTM 66.63x; fwd P/E 1y 55.0x, 2y 45.1x; P/B 19.87x; order book cover 1.99x (d)",
+  "reading": "Context only: street FY1 revenue growth estimate 22.6% vs +30.9% delivered in FY26; does inflow (+11.2% in FY26) keep the backlog near two years of revenue, and does margin hold near 20% (FY25 underlying 16.7%)? Method awaiting manager approval."
+ },
+ "gaps": [
+  "revenue_growth and ebitda_margin rows empty (not_disclosed) though deck p.31 prints Q4 columns: rows look wrong, marked n/d, sibling rows G; re-fetch suggested",
+  "working_capital_days not disclosed; capex_committed no basis",
+  "code_pledged_pct not_found",
+  "deck rows have empty pq; backlog and inflow pq from PL (Apr-Jun 2026, inflow calculated by PL)",
+  "prior-year cash not in pack; cause of FY26 CFO fall not in pack",
+  "basis differs: quarterly.csv standalone, deck basis not stated, PL consolidated; FY26 operating profit 2,166 (workbook) / 2,220 (deck, used) / 2,367 (screener TTM)",
+  "workbook P/B note dates equity 31-Mar-26 though year ends 30-Sep",
+  "pe_on_5y_avg_eps and ltm_vs_5y_avg_eps not_found",
+  "concall and deck from screener.in (S3 empty); no Q2FY27 broker report; QS all NA; no news; no manager comments; no previous card or thesis"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 3.0,
+   "subsector": "heavy_electrical",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "As a pure play energy technology our portfolio provides critical technologies across the value chain",
+    "source": "PPT p.9 (27-Nov-2026); PT 58.7% + PG 41.3% of FY26 revenue, PPT p.21; products 35.9% + solutions 41.7% = 77.6% (d)"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "HOLD: no core KPI R (three of six core rows n/d), all hard checks pass, no governance event, no guidance cut (none given), theme fit holds",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Backlog about 2.0x revenue, revenue +30.9%, underlying margin 20.2% vs 16.7%, capacity doubling on the stated plan.",
+   "worry": "FY26 order inflow +11.2% vs revenue +30.9% with PG inflow down, and operating cash flow down 61.3% (d) with no working-capital disclosure.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Order backlog below the 30-Sep-2026 level at the quarter ended 31-Dec-2026 (threshold proposed)",
+     "kpi": "Order book",
+     "kpi_id": "order_book",
+     "kpi_shared": true,
+     "threshold": "< Rs 203.6 bn",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Profit from operations margin below FY26 underlying level (threshold proposed)",
+     "kpi": "Profit from operations margin, reported",
+     "kpi_id": "profit_from_operations_margin",
+     "kpi_shared": false,
+     "threshold": "< 20.2%",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "PG order backlog below FY26 level, or segment backlog and inflow no longer printed (threshold proposed)",
+     "kpi": "PG order inflow",
+     "kpi_id": "order_inflow_pg",
+     "kpi_shared": false,
+     "threshold": "PG backlog < Rs 57.5 bn",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Transmission-led power equipment maker turning a Rs 203.6 bn backlog (about 2.0x revenue) into revenue at about 20% underlying margin while doubling transformer and switchgear capacity.",
+    "drivers": [
+     "backlog converts to revenue (order_book, revenue)",
+     "inflow keeps pace with revenue (order_inflow, order_inflow_pg)",
+     "underlying margin holds near 20% (profit_from_operations_margin_underlying)",
+     "capacity doubling on schedule (capacity_expansion)"
+    ],
+    "kill_criteria": [
+     "two or more core KPIs R",
+     "backlog cover below 1.5x trailing revenue with inflow down YoY (proposed)",
+     "underlying margin back at or below FY25's 16.7%",
+     "Kalwa and Chhatrapati Sambhajinagar doubled capacity not operating by 31-Dec-2027"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

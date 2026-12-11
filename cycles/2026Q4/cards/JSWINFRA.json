@@ -1,0 +1,267 @@
+{
+ "ticker": "JSWINFRA",
+ "name": "JSW Infrastructure Limited",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass (workbook 2026-12-02): liquidity days 96.6102 (>=90), 0.0908 (<20), 0.4016 (<50); MF 8.0392 (>=2.5); SDP 0.0532 (<0.2); pledge n/a; fail comment empty",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Cargo volume",
+   "kpi_id": "cargo_volume",
+   "shared": true,
+   "mark": "A",
+   "number": "29.4 MT Q2 FY27 (group); India operations +8% YoY",
+   "guidance_or_trend": "py 28.9 (Q2 FY26) +1.7% (d); Q1 FY27 total +6.1% (d), so slowing; H2 domestic guide 8-10%",
+   "source": "ppt_Nov_2026.txt p.21, p.35, 2026-11-13; Plan summary"
+  },
+  {
+   "kpi": "Capacity additions",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "row not_disclosed; 186 mtpa operating, 300 by FY28E, 400 by FY30E (context)",
+   "source": "ppt_Nov_2026.txt p.7, p.13"
+  },
+  {
+   "kpi": "EBITDA margin / per tonne (ports margin)",
+   "kpi_id": "ebitda_margin_per_tonne",
+   "shared": true,
+   "mark": "R",
+   "number": "ports operating EBITDA margin 49.4% (Rs 594 cr / Rs 1,202 cr)",
+   "guidance_or_trend": "py 53.1% (Q2 FY26) -3.7 pp (d); Q1 FY27 49.8% vs Q1 FY26 51.7% (d, H1 less Q2): worse YoY two quarters running; FY27 guide implies 50.0%, H2 needs 50.3% (d)",
+   "source": "ppt_Nov_2026.txt p.23, p.15, 2026-11-13"
+  },
+  {
+   "kpi": "Leverage (net debt / EBITDA)",
+   "kpi_id": "net_debt_to_ebitda",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed for Q2 FY27",
+   "guidance_or_trend": "row not_disclosed; net cash Rs 1,693 cr at 30-Sep-26 (context)",
+   "source": "ppt_Nov_2026.txt p.29, p.21"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue_cr",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,481 cr",
+   "guidance_or_trend": "py 1,266 +17.0% (d); pq 1,445 +2.5% (d); FY27 guide Rs 6,600 cr: H1 2,926 = 44.3% (d), H2 needs +27.9% (d) on H2 FY26; back-ended",
+   "source": "ppt_Nov_2026.txt p.21, p.26, p.15; quarterly.csv 2026-12-09"
+  },
+  {
+   "kpi": "Operating EBITDA",
+   "kpi_id": "operating_ebitda_cr",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 674 cr",
+   "guidance_or_trend": "py 610 +10.5% (d); pq 674 flat; FY27 guide Rs 3,000 cr: H1 1,348 = 44.9% (d), H2 needs +16.9% (d) on H2 FY26; back-ended",
+   "source": "ppt_Nov_2026.txt p.21, p.26, p.15; quarterly.csv 2026-12-09"
+  },
+  {
+   "kpi": "Net cash",
+   "kpi_id": "net_cash_cr",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,693 cr at 30-Sep-26",
+   "guidance_or_trend": "pq Rs 2,769 cr (Q1 FY27 summary, pack s.4), -1,076 (d); py, pye not disclosed; still net cash vs net debt Rs 4,406 cr at 31-Mar-26 (pack C)",
+   "source": "ppt_Nov_2026.txt p.21, 2026-11-13; Q1 summary"
+  },
+  {
+   "kpi": "RoCE (TTM)",
+   "kpi_id": "roce_pct",
+   "shared": false,
+   "mark": "A",
+   "number": "12% H1 FY27 TTM",
+   "guidance_or_trend": "pye 14% (31-Mar-2026), -2 pp; py not disclosed",
+   "source": "ppt_Nov_2026.txt p.28, 2026-11-13"
+  },
+  {
+   "kpi": "Port cargo",
+   "kpi_id": "port_cargo_mt",
+   "shared": false,
+   "mark": "A",
+   "number": "29.4 MT",
+   "guidance_or_trend": "py 28.9 (Q2 FY26) +1.7% (d)",
+   "source": "ppt_Nov_2026.txt p.21, p.35"
+  },
+  {
+   "kpi": "India cargo growth",
+   "kpi_id": "india_cargo_growth_pct",
+   "shared": false,
+   "mark": "A",
+   "number": "+8% YoY Q2 FY27",
+   "guidance_or_trend": "H1 +10%; Q1 FY27 +11.2% (d); H2 guide 8-10%: low end",
+   "source": "ppt_Nov_2026.txt p.21, p.22, p.35"
+  },
+  {
+   "kpi": "Third-party cargo",
+   "kpi_id": "third_party_cargo_mt",
+   "shared": false,
+   "mark": "A",
+   "number": "13.3 MT",
+   "guidance_or_trend": "py 13.2 (Q2 FY26) +0.8% (d): flat",
+   "source": "ppt_Nov_2026.txt p.22"
+  },
+  {
+   "kpi": "JSW Group share of cargo",
+   "kpi_id": "jsw_group_cargo_share_pct",
+   "shared": false,
+   "mark": "A",
+   "number": "55%",
+   "guidance_or_trend": "py 54% (Q2 FY26): slightly more captive",
+   "source": "ppt_Nov_2026.txt p.22"
+  },
+  {
+   "kpi": "Logistics revenue",
+   "kpi_id": "logistics_revenue_cr",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 279 cr",
+   "guidance_or_trend": "py 163 +71.2% (d); FY27 guide Rs 1,400 cr: H1 517 = 36.9% (d), H2 needs +70.8% (d); summary says turnover guide reduced, no figure",
+   "source": "ppt_Nov_2026.txt p.25, p.15; Overall/Plan summary"
+  },
+  {
+   "kpi": "Logistics EBITDA margin",
+   "kpi_id": "logistics_ebitda_margin_pct",
+   "shared": false,
+   "mark": "G",
+   "number": "28.9% (Rs 81 cr)",
+   "guidance_or_trend": "py 15.2% (Q2 FY26); FY27 margin guide raised to 28% from 24%; above it; partly accounting (haulage netted)",
+   "source": "ppt_Nov_2026.txt p.25"
+  },
+  {
+   "kpi": "Rake fleet",
+   "kpi_id": "rake_fleet",
+   "shared": false,
+   "mark": "G",
+   "number": "78 at Sep-26",
+   "guidance_or_trend": "pq 42 (30-Jun-26); target 110 by Mar-27, 32 to add (d)",
+   "source": "ppt_Nov_2026.txt p.8; Overall summary"
+  },
+  {
+   "kpi": "Logistics network",
+   "kpi_id": "network_locations",
+   "shared": false,
+   "mark": "G",
+   "number": "8 terminals (Oct-26)",
+   "guidance_or_trend": "py not disclosed; 3 locations at Oct-2024 (deck p.8), two-year trend",
+   "source": "ppt_Nov_2026.txt p.8"
+  },
+  {
+   "kpi": "PAT (low weight)",
+   "kpi_id": "pat_cr",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 328 cr",
+   "guidance_or_trend": "py 369 -11.1% (d); pq 358 -8.4% (d); Q1 FY27 358 vs Q1 FY26 390 -8.2% (d): worse YoY two quarters running; H1 686 vs 758 -9.5% (d)",
+   "source": "ppt_Nov_2026.txt p.21, p.26; quarterly.csv 2026-12-09"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 7.6,
+  "vs_benchmark_pp": 0.9,
+  "stock_specific_pp": -0.8,
+  "cause": "no cause found; sub-sector +1.7 pp; dated events in window (22-Sep +5.14% day move, 27-Oct Q2 results PAT -11.1% (d)) not tested as cause"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm (cross-check ev_per_tonne not computed, pe_on_5y_avg_eps)",
+  "numbers": "mcap Rs 82,926 cr (2026-12-02); EV/EBITDA TTM 31.63x with FY-end net debt Rs 4,406 cr; 29.4x with net cash Rs 1,693 cr at 30-Sep-26 (deck p.21); P/E LTM 57.51; P/E on 5y avg EPS 66.93; P/B 7.62; dividend yield 0.26%",
+  "reading": "price assumes the FY28 step to Rs 5,000 cr EBITDA (27.1x FY27E and 16.2x FY28E guide on EV Rs 81,233 cr, d) while port margin and RoCE (12% vs 14%) fall; context only"
+ },
+ "gaps": [
+  "capacity_additions and net_debt_to_ebitda not_disclosed (n/d)",
+  "code_pledged_pct not_found (blank = none reported)",
+  "py / pq / pye empty in B for several rows (see card); net cash trend from Q1 summary (no page)",
+  "finance cost not in deck; concall Rs 108 cr vs screener interest Rs 257 cr unreconciled (Rs 149 cr gap, d)",
+  "Fujairah restart, Oman bids, Keni clearance: no later facts in pack",
+  "monthly cargo prints, Q2 cash flow, receivable days, guidance history: not in pack",
+  "ev_per_tonne not computed; sotp capex-per-project missing",
+  "insurance claim not quantified",
+  "PL Capital previous TP 384 vs Q1 list 361 unreconciled; news mislabels Q2 as FY24"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 6.93,
+   "subsector": "ports",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "ports 81.2% of Q2 FY27 revenue (d 1,202/1,481), deck p.23, p.21; logistics 18.8% (d 279/1,481), deck p.25; sector file has no written ports inclusion_test"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R: ebitda_margin_per_tonne (ports margin worse YoY in Q1 and Q2 FY27, 49.4% vs 53.1%)",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "revenue and logistics grow and the balance sheet is net cash, but port margin and profit are falling while FY27 guides need a heavy H2",
+   "worry": "port margin (49.4%) keeps falling while H2 needs 50.3% and PAT is down two quarters running",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 ports operating EBITDA margin below 49.4% (H2 guide needs 50.3%), or FY27 ports EBITDA guide Rs 2,600 cr cut; if margin R again and ports guide cut, rule gives EXIT",
+     "kpi": "EBITDA margin / per tonne (ports)",
+     "kpi_id": "ebitda_margin_per_tonne",
+     "kpi_shared": true,
+     "threshold": "below 49.4%, or ports guide cut",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Logistics H2 ramp: Q3 FY27 logistics EBITDA below Rs 124 cr (247/2, d) or rake fleet below 110 at 31-Mar-2027",
+     "kpi": "Logistics EBITDA margin / rake fleet",
+     "kpi_id": "logistics_ebitda_margin_pct",
+     "kpi_shared": false,
+     "threshold": "Q3 logistics EBITDA < Rs 124 cr; rake fleet < 110",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 India cargo growth below 8% YoY (H2 guide 8-10%) or third-party cargo still flat",
+     "kpi": "India cargo growth",
+     "kpi_id": "india_cargo_growth_pct",
+     "kpi_shared": false,
+     "threshold": "below 8% YoY",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Volume-led port owner (186 mtpa operating, 300 mtpa by FY28) with a fast-growing rail logistics arm and net cash, guided to Rs 3,000 cr FY27 and Rs 5,000 cr FY28 operating EBITDA",
+    "drivers": [
+     "India cargo growth within 8-10% guide (india_cargo_growth_pct, cargo_volume)",
+     "port margin back toward 50% implied by the guide (ebitda_margin_per_tonne)",
+     "logistics ramp to Rs 400 cr EBITDA with 110 rakes (logistics_ebitda_margin_pct, rake_fleet)",
+     "capacity on schedule to 300 mtpa by FY28 with net cash kept (capacity_additions, net_cash_cr)"
+    ],
+    "kill_criteria": [
+     "port margin R again with ports guide cut",
+     "FY27 EBITDA guide Rs 3,000 cr cut",
+     "two core KPIs R",
+     "net cash turning to net debt while capacity timetable slips",
+     "governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

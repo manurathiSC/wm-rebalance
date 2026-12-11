@@ -1,0 +1,301 @@
+{
+ "ticker": "APARINDS",
+ "name": "APAR Industries",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass; liquidity % days 93.2203 vs >=90; MF holding 20.9773 vs >=2.5; SDP 0.0379 vs <0.2; pledge n/a (none reported). Soft (context): change_1m -0.107 vs -0.03469; change_3m -0.1953 vs -0.17797",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "C&W volume growth",
+   "kpi_id": "sales_volume",
+   "shared": true,
+   "mark": "R",
+   "number": "-9.2% YoY (conductor volume 57,137 MT)",
+   "guidance_or_trend": "py 62,937 MT (Q2 FY26); pq 53,279 MT (Q1 FY27); Q1 FY27 YoY -6.7% (d: 120,069-62,937=57,132; 53,279/57,132-1); down YoY two quarters; guidance: volumes bottom out next quarter, Q3 and Q4 stronger",
+   "source": "B sales_volume Q2 FY27; PPT p.3; 29-Oct-2026"
+  },
+  {
+   "kpi": "Mix: export share",
+   "kpi_id": "mix_institutional_b2c_export",
+   "shared": true,
+   "mark": "A",
+   "number": "27.6%",
+   "guidance_or_trend": "py 34.7% (Q2 FY26); pq 27.5% (Q1 FY27); down 7.1 pp YoY (d), flat QoQ; ~Rs 800 cr DDP goods in transit (CALL p.2); institutional vs B2C not printed",
+   "source": "B Q2 FY27; PPT p.2; CALL p.2"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "11.4%",
+   "guidance_or_trend": "py 8.7%; pq 12.4%; up 2.7 pp YoY, down 1.0 pp QoQ; oil is 38.0% (d) of Q2 EBITDA, not a new normal per management; no group band",
+   "source": "B Q2 FY27; PPT p.2, p.4; CALL p.17"
+  },
+  {
+   "kpi": "Capacity and capex",
+   "kpi_id": "capacity_capex",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed in B",
+   "guidance_or_trend": "status not_disclosed; no basis; transcript utilisation (CALL p.15-16) noted under gaps",
+   "source": "B row empty; 29-Oct-2026"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed in B",
+   "guidance_or_trend": "status not_disclosed; amounts only (PPT p.9): inventories 5,055 vs 4,153 (Mar-26), payables 5,655 vs 6,856",
+   "source": "B row empty; PPT p.9"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue_consolidated",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 6,931 cr, +21.3% YoY",
+   "guidance_or_trend": "py 5,715; pq 6,591 (+5.2% QoQ); price-led, conductor revenue per MT +33.4% (d)",
+   "source": "B Q2 FY27; PPT p.2, p.3"
+  },
+  {
+   "kpi": "Revenue H1",
+   "kpi_id": "revenue_consolidated_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 13,522 cr, +25.0%",
+   "guidance_or_trend": "py 10,820 (H1 FY26)",
+   "source": "B H1 FY27; PPT p.2"
+  },
+  {
+   "kpi": "EBITDA post forex",
+   "kpi_id": "ebitda_post_forex",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 787 cr",
+   "guidance_or_trend": "py 499; pq 814; +57.8% YoY, -3.3% QoQ; oil +194 cr (d) of +288 cr (d) YoY rise",
+   "source": "B Q2 FY27; PPT p.2, p.4"
+  },
+  {
+   "kpi": "Pending order book",
+   "kpi_id": "order_book",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 12,025 cr",
+   "guidance_or_trend": "deck: +67.2% vs H1 FY26; Q1 FY27 about Rs 10,190 cr (pack s.4) so +18.0% QoQ (d); B py/pq not disclosed",
+   "source": "B 30-Sep-26; PPT p.3; pack s.4"
+  },
+  {
+   "kpi": "New orders",
+   "kpi_id": "new_orders_q2",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 4,775 cr",
+   "guidance_or_trend": "deck: +123.1% vs Q2 FY26; B py/pq not disclosed",
+   "source": "B Q2 FY27; PPT p.3"
+  },
+  {
+   "kpi": "Conductor volume",
+   "kpi_id": "conductor_volume",
+   "shared": false,
+   "mark": "R",
+   "number": "57,137 MT",
+   "guidance_or_trend": "py 62,937 (-9.2%); pq 53,279 (+7.2% QoQ); H1 -8.0%; same fact as sales_volume",
+   "source": "B Q2 FY27; PPT p.3"
+  },
+  {
+   "kpi": "Oil volume",
+   "kpi_id": "oil_volume",
+   "shared": false,
+   "mark": "R",
+   "number": "128,590 KL",
+   "guidance_or_trend": "py 160,651 (-20.0%); pq 129,085 (-0.4%); Q1 FY27 YoY -13.7% (d); deliberate sales restraint",
+   "source": "B Q2 FY27; PPT p.4; CALL p.17"
+  },
+  {
+   "kpi": "Oil EBITDA per KL",
+   "kpi_id": "oil_ebitda_per_kl",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 23,262 per KL",
+   "guidance_or_trend": "py 6,517; pq 25,482 (-8.7% QoQ (d)); some inventory gain per management (CALL p.17)",
+   "source": "B Q2 FY27; PPT p.4"
+  },
+  {
+   "kpi": "Export mix",
+   "kpi_id": "export_mix",
+   "shared": false,
+   "mark": "A",
+   "number": "27.6%",
+   "guidance_or_trend": "py 34.7%; pq 27.5%; pye not disclosed",
+   "source": "B Q2 FY27; PPT p.2"
+  },
+  {
+   "kpi": "Premium mix, conductor",
+   "kpi_id": "premium_mix_conductor",
+   "shared": false,
+   "mark": "A",
+   "number": "39.4%",
+   "guidance_or_trend": "py 45.3%; pq not in B (Q1 FY27 50.3%, pack s.4); H1 44.1%; one-quarter YoY basis only",
+   "source": "B Q2 FY27; PPT p.3; pack s.4"
+  },
+  {
+   "kpi": "Cable pending orders",
+   "kpi_id": "cable_pending_orders",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,012 cr",
+   "guidance_or_trend": "py 1,653 (+82.2% (d)); guidance order book toward Rs 3,000 cr: met",
+   "source": "B 30-Sep-26; PPT p.5; Plan summary"
+  },
+  {
+   "kpi": "Cable EBITDA margin",
+   "kpi_id": "cable_ebitda_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "11.0%",
+   "guidance_or_trend": "py 10.2%; pq 10.6%; guidance 11-12% (and 10-12%): low end / inside",
+   "source": "B Q2 FY27; PPT p.5; guidance_cable_ebitda_margin"
+  },
+  {
+   "kpi": "Operating cash flow H1",
+   "kpi_id": "cfo_h1",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs -863 cr",
+   "guidance_or_trend": "py +169 (H1 FY26); swing -1,032 cr (d); receivables -447, inventories -901, payables -771",
+   "source": "B H1 FY27; PPT p.10"
+  },
+  {
+   "kpi": "Capex H1",
+   "kpi_id": "capex_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs -505 cr",
+   "guidance_or_trend": "py -407 (+24.1% (d)); guidance about Rs 1,500 cr over 12-15 months, about Rs 500 cr spent, may slip a quarter",
+   "source": "B H1 FY27; PPT p.10; guidance_domestic_capex"
+  },
+  {
+   "kpi": "Net profit (low weight)",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 447 cr",
+   "guidance_or_trend": "py 252; pq 467; +77.8% YoY, -4.3% QoQ; other income 61 cr = 10.2% (d) of PBT",
+   "source": "B Q2 FY27; PPT p.2, p.7"
+  },
+  {
+   "kpi": "DC orders (ai_dc KPI, not marked in infra lens)",
+   "kpi_id": "dc_ehv_cable_demand",
+   "shared": true,
+   "mark": "n/d",
+   "number": "Rs 1,000 cr",
+   "guidance_or_trend": "no py or pq in B; no basis",
+   "source": "B Q2 FY27; Pos summary 04-Nov-2026"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": -8.2,
+  "vs_benchmark_pp": -14.9,
+  "stock_specific_pp": 7.1,
+  "cause": "partly found, not sized: results day 29-Oct-2026 share price +2.6% (news theme); PL Capital target raised to Rs 16,674 from Rs 14,720 on 30-Oct-2026. Sub-sector part -22.0 pp not explained here"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm (cross-check: pe_on_5y_avg_eps, ex_metal_volume_growth)",
+  "numbers": "mcap Rs 58,629 cr (02-Dec-2026); net debt Rs 87.4 cr (31-Mar-2026); TTM EBITDA Rs 2,427 cr; EV Rs 58,717 cr; EV/EBITDA 24.19x; with deck net cash Rs 658 cr (30-Sep-26) 23.9x (d); P/E LTM 42.6x; P/E on 5y avg EPS 77.69x; P/B 10.87x; dividend yield 0.38%",
+  "reading": "Last two quarters are 60.9% (d) of TTM EBITDA and carry a record oil margin management calls not a new normal; open question is what multiple the price puts on EBITDA if oil returns to year-ago per-KL levels. Context only."
+ },
+ "gaps": [
+  "code_pledged_pct not_found (blank = none reported)",
+  "capacity_capex not_disclosed in B; transcript gives utilisation (cable >90%, conductor about 80%, CALL p.15-16); row left as is, marked n/d",
+  "working_capital_days not_disclosed; amounts from PPT p.9 used; payable days only in an analyst question (CALL p.11)",
+  "sales_volume py/pq not in B; mark rests on conductor_volume; cable volume not printed",
+  "order_book, new_orders_q2, premium_mix pq not disclosed in B; trend from deck growth lines and Q1 FY27 summary",
+  "profile break_signals says payables partly offset the build; deck p.10 shows payables -771 (outflow); wording only",
+  "no full-year FY27 guidance; no prior guidance record, misses in last 4 quarters not countable; setup quarter, no register or previous card",
+  "valuation needs_input open: ex-metal volume growth not computed, oil-division margin mix awaits manager, code net debt is FY-end",
+  "Nuvama Q1 FY27 note date not in pack; supplier acceptances about Rs 3,500 cr (CALL p.11) location in balance sheet not shown"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 9.5,
+   "subsector": "cables_wires",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "seed include member in config/sectors/infra.yaml; conductors + cables 75.6% (d) of Q2 FY27 division revenue (PPT p.3-p.5); oil 24.4%"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R: sales_volume down YoY two quarters running (-9.2% Q2, about -6.7% (d) Q1)",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "Value, profit, order book and cable lines are strong, but the core volume KPI is R for a second quarter and H1 operating cash flow is -863 cr, so look before the Q3 print tests the bottom-out guidance.",
+   "worry": "Profit jump rests on a record oil margin management says is not a new normal while conductor volume falls and cash conversion is negative.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 conductor volume below 57,137 MT or still down YoY -> REVIEW; down YoY a third quarter AND H2-stronger volume guidance cut or withdrawn -> EXIT",
+     "kpi": "C&W volume / conductor volume",
+     "kpi_id": "sales_volume",
+     "kpi_shared": true,
+     "threshold": "< 57,137 MT or negative YoY",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Export mix at or below 27.6% in Q3 FY27 despite ~Rs 800 cr DDP goods and >Rs 440 cr cables due to be booked (timing explanation fails)",
+     "kpi": "Export mix",
+     "kpi_id": "export_mix",
+     "kpi_shared": true,
+     "threshold": "<= 27.6%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 operating cash flow still negative, or inventories above Rs 5,055 cr at the year-end balance sheet",
+     "kpi": "Operating cash flow",
+     "kpi_id": "cfo_h1",
+     "kpi_shared": false,
+     "threshold": "CFO < 0 or inventories > Rs 5,055 cr",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Metal-converter group whose record order book (Rs 12,025 cr) should turn into volume and margin as transmission, reconductoring and data-centre cable orders are delivered; Q2 profit leans on an oil margin management calls not a new normal",
+    "drivers": [
+     "conductor volume recovers in H2 (conductor_volume, sales_volume)",
+     "order book converts to revenue (order_book, new_orders_q2)",
+     "cable growth about 25% at 10-12% margin (cable_pending_orders, cable_ebitda_margin)",
+     "working capital turns back to cash (cfo_h1)"
+    ],
+    "kill_criteria": [
+     "conductor volume down YoY a third quarter with H2-recovery guidance cut or withdrawn",
+     "EBITDA margin back to about 8.7% (year-ago) without volume making up",
+     "FY27 operating cash flow still negative with receivables rising"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

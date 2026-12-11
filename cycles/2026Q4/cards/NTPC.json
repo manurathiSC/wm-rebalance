@@ -1,0 +1,348 @@
+{
+ "ticker": "NTPC",
+ "name": "NTPC Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass; liquidity % days 98.3051 (>=90), Rs 10 lakh as % of avg daily value 0.0352 (<20), least-traded day 0.0643 (<50), MF holding 16.952% (>=2.5), SDP 0.0592 (<0.2), pledge n/a; soft flags only: in_psu, fy2_eps_growth_smart_est -5.78502 vs 2.37227, quality_score 0.8541 vs 0.98185",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Capacity commissioned and pipeline",
+   "kpi_id": "capacity_gw",
+   "shared": true,
+   "mark": "R",
+   "number": "91,506 MW group installed at 30-Sep-26 (Q2 add 602 MW)",
+   "guidance_or_trend": "FY27 group addition guide cut from 9.5 GW to about 8 GW; py 83,893 +9.1% (d); pq 90,904 +0.7% (d); pye 89,108; H1 add 2,398 MW = 30.0% of 8,000 MW (d)",
+   "source": "B row capacity_gw, ppt_Nov_2026.txt p.4, p.20; guidance_fy27_group_capacity_addition, Plan file, 2026-11-06"
+  },
+  {
+   "kpi": "Plant availability / PLF",
+   "kpi_id": "plant_availability_plf",
+   "shared": true,
+   "mark": "A",
+   "number": "Coal PLF 73.53% Q2 FY27",
+   "guidance_or_trend": "py 66.01 (+7.52 pp d); pq 76.71 (-3.18 pp d): better YoY, lower QoQ",
+   "source": "B row plant_availability_plf, ppt_Nov_2026.txt p.8"
+  },
+  {
+   "kpi": "Regulated equity / RoE base",
+   "kpi_id": "regulated_equity",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 92,926 cr (30-Sep-26, standalone)",
+   "guidance_or_trend": "py 94,454 (30-Sep-25) -1.6% (d); pq, pye not disclosed; guidance qualitative: profit growth to significantly exceed regulated equity growth; one comparator so not R",
+   "source": "B row regulated_equity, ppt_Nov_2026.txt p.17 (column order inferred)"
+  },
+  {
+   "kpi": "Fuel and cost pass-through",
+   "kpi_id": "fuel_cost_passthrough",
+   "shared": true,
+   "mark": "n/d",
+   "number": "Ratnagiri LNG estimated fuel cost Rs 26 per kWh",
+   "guidance_or_trend": "py, pq, pye not disclosed; no guidance; no basis",
+   "source": "B row fuel_cost_passthrough, Neg file, 2026-11-06"
+  },
+  {
+   "kpi": "Receivables",
+   "kpi_id": "receivable_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed",
+   "source": "B row receivable_days"
+  },
+  {
+   "kpi": "Profit, standalone adjusted PAT (low weight)",
+   "kpi_id": "pat",
+   "shared": true,
+   "mark": "R",
+   "number": "Rs 4,519 cr Q2 FY27",
+   "guidance_or_trend": "py 5,341 -15.4% (d); pq 4,413 +2.4% (d); Q1 FY27 vs Q1 FY26 5,128 (d) -13.9%: worse YoY two quarters",
+   "source": "B row pat, ppt_Nov_2026.txt p.11"
+  },
+  {
+   "kpi": "Capacity added H1",
+   "kpi_id": "capacity_added_h1",
+   "shared": false,
+   "mark": "R",
+   "number": "2,398 MW H1 FY27 (group)",
+   "guidance_or_trend": "py 3,963 -39.5% (d); FY27 guide cut to about 8 GW (same event as capacity_gw)",
+   "source": "B row capacity_added_h1, ppt_Nov_2026.txt p.4, p.5"
+  },
+  {
+   "kpi": "Renewable connectivity",
+   "kpi_id": "renewable_connectivity_pct",
+   "shared": false,
+   "mark": "R",
+   "number": "44% of planned FY27 capacity",
+   "guidance_or_trend": "no py/pq/pye; full connectivity moved from Oct-2026 to Nov-2027; about 6.35 GW erected vs 8,061 MW target",
+   "source": "B row; guidance_khavda_transmission_and_connectivity; Neg and Plan files, 2026-11-06"
+  },
+  {
+   "kpi": "Capacity under construction",
+   "kpi_id": "capacity_under_construction",
+   "shared": false,
+   "mark": "A",
+   "number": "36,899 MW at 30-Sep-26",
+   "guidance_or_trend": "py, pq, pye empty; Q1 FY27 summary says a 37 GW pipeline: about flat on a rounded figure",
+   "source": "B row, ppt_Nov_2026.txt p.20; pack s.4 previous summary"
+  },
+  {
+   "kpi": "Group generation",
+   "kpi_id": "group_generation_bu",
+   "shared": false,
+   "mark": "G",
+   "number": "236 BU H1 FY27",
+   "guidance_or_trend": "py 214 +10.3% (d)",
+   "source": "B row, Pos file, 2026-11-06"
+  },
+  {
+   "kpi": "Coal PLF H1",
+   "kpi_id": "coal_plf",
+   "shared": false,
+   "mark": "G",
+   "number": "75.11% H1 FY27",
+   "guidance_or_trend": "py 70.52 +4.59 pp (d)",
+   "source": "B row, ppt_Nov_2026.txt p.8"
+  },
+  {
+   "kpi": "Dispatch from captive mines",
+   "kpi_id": "captive_dispatch_growth",
+   "shared": false,
+   "mark": "n/d",
+   "number": "+21% YoY H1 FY27",
+   "guidance_or_trend": "py, pq not disclosed; no basis",
+   "source": "B row, ppt_Nov_2026.txt p.9"
+  },
+  {
+   "kpi": "Coal stock",
+   "kpi_id": "coal_stock",
+   "shared": false,
+   "mark": "n/d",
+   "number": "5.2 MMT (about 7 days)",
+   "guidance_or_trend": "py, pq, pye not disclosed",
+   "source": "B row, Neg file, 2026-11-06"
+  },
+  {
+   "kpi": "Disincentive",
+   "kpi_id": "disincentive",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 333 cr Q2 FY27",
+   "guidance_or_trend": "py 625 -46.7% (d); pq not disclosed",
+   "source": "B row, ppt_Nov_2026.txt p.12"
+  },
+  {
+   "kpi": "Group capex H1",
+   "kpi_id": "group_capex_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 23,932 cr H1 FY27",
+   "guidance_or_trend": "py 23,115 +3.5% (d) while additions -39.5% (d); no full-year guide",
+   "source": "B row, ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "Gross group fixed assets",
+   "kpi_id": "gross_fixed_assets_group",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 4,85,444 cr at 30-Sep-26",
+   "guidance_or_trend": "py 4,37,142 +11.1% (d)",
+   "source": "B row, ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "Weighted average interest rate",
+   "kpi_id": "weighted_avg_interest_rate",
+   "shared": false,
+   "mark": "G",
+   "number": "5.72% H1 FY27",
+   "guidance_or_trend": "pye 5.98% (FY26) -0.26 pp (d)",
+   "source": "B row, Pos file, 2026-11-06"
+  },
+  {
+   "kpi": "First interim dividend",
+   "kpi_id": "interim_dividend_per_share",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 3.00 per share FY27",
+   "guidance_or_trend": "no py/pq/pye; no dividend guidance",
+   "source": "B row, ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "Standalone EBITDA",
+   "kpi_id": "standalone_ebitda",
+   "shared": false,
+   "mark": "R",
+   "number": "H1 Rs 22,586 cr; Q2 Rs 11,542 cr",
+   "guidance_or_trend": "H1 py 25,290 -10.7% (d); Q2 py 11,980 -3.7% (d); Q1 11,044 vs 13,309 -17.0% (d) (deck p.11 text layer)",
+   "source": "B row, ppt_Nov_2026.txt p.11"
+  },
+  {
+   "kpi": "Standalone PAT",
+   "kpi_id": "standalone_pat",
+   "shared": false,
+   "mark": "R",
+   "number": "H1 Rs 9,428 cr; Q2 Rs 4,653 cr",
+   "guidance_or_trend": "H1 py 10,662 -11.6% (d); Q2 py 5,320 -12.5% (d); Q1 4,775 vs 5,342 -10.6% (d)",
+   "source": "B row, ppt_Nov_2026.txt p.11, p.14"
+  },
+  {
+   "kpi": "Standalone adjusted PAT",
+   "kpi_id": "standalone_adj_pat",
+   "shared": false,
+   "mark": "R",
+   "number": "H1 Rs 8,932 cr",
+   "guidance_or_trend": "py 10,469 -14.7% (d); same series as pat",
+   "source": "B row, ppt_Nov_2026.txt p.11"
+  },
+  {
+   "kpi": "Standalone revenue",
+   "kpi_id": "standalone_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 Rs 81,736 cr",
+   "guidance_or_trend": "py 89,584 -8.8% (d); H1 only; direction conflicts with consolidated sales",
+   "source": "B row, ppt_Nov_2026.txt p.11"
+  },
+  {
+   "kpi": "Consolidated adjusted PAT",
+   "kpi_id": "consolidated_adj_pat",
+   "shared": false,
+   "mark": "n/d",
+   "number": "H1 Rs 13,917 cr",
+   "guidance_or_trend": "py, pq not disclosed in the row",
+   "source": "B row, concall OverallSummary, 2026-11-06"
+  },
+  {
+   "kpi": "Consolidated sales (screener)",
+   "kpi_id": "code_sales",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 54,270 cr",
+   "guidance_or_trend": "py 44,784 +21.2% (d); pq 50,741 +7.0% (d)",
+   "source": "B row code_sales, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "Consolidated operating profit (screener)",
+   "kpi_id": "code_operating_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 15,627 cr, OPM 29%",
+   "guidance_or_trend": "py 12,814 +22.0% (d); pq 16,231 -3.7% (d); OPM py 29, pq 32",
+   "source": "B rows code_operating_profit, code_opm_pct, 2026-12-09"
+  },
+  {
+   "kpi": "Consolidated net profit (screener, low weight)",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 7,351 cr",
+   "guidance_or_trend": "py 5,225 +40.7% (d); pq 6,896 +6.6% (d)",
+   "source": "B row code_net_profit, quarterly.csv, 2026-12-09"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": -0.8,
+  "vs_benchmark_pp": -7.5,
+  "stock_specific_pp": 6.0,
+  "cause": "no cause found; dated events in window (52-week low 2026-10-22, Q2 results and Rs 3 interim dividend 2026-10-31, stock +3.7% 2026-11-02, accident 2026-11-18 shares -1.1%) but no link to the 6.0 pp is claimed"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pb_vs_regulated_roe (cross-check: pe_on_5y_avg_eps, dividend_yield, ev_ebitda_ttm)",
+  "numbers": "mcap Rs 325,178 cr (2026-12-02); P/B 1.60; P/E LTM 10.94; P/E on 5y avg EPS 15.43; fwd P/E 1y/2y 12.2/11.6; dividend yield 2.77%; EV/EBITDA TTM 10.35 (FY-end net debt Rs 243,120 cr at 31-Mar-26)",
+  "reading": "Context only. Allowed RoE and regulated equity are not in the pack so only P/B is computed. LTM EPS includes the Mar-2026 quarter (net profit 10,615 vs PBT 1,553, cause not in pack); street FY1/FY2 EPS growth -10.7%/-5.8%."
+ },
+ "gaps": [
+  "receivable_days not_disclosed",
+  "fuel_cost_passthrough, coal_stock, captive_dispatch_growth, interim_dividend_per_share: no py/pq/pye, n/d",
+  "consolidated_adj_pat: no py or pq in row, n/d",
+  "regulated_equity: column order inferred on deck p.17; pq and pye not disclosed",
+  "standalone quarterly EBITDA/PAT splits read from deck p.11 text layer (reconcile to H1 rows, not B rows); quarterly revenue split does not reconcile",
+  "deck other-income line, cash flow statement, allowed RoE, revenue share by business, share count, subsidiary ownership %: not in pack",
+  "three consolidated Q2 profit figures (screener 7,351; concall adjusted 7,152; news 7,029.56) and news standalone +14.3% vs deck: shown, not resolved",
+  "battery commissioning by April (concall) vs from June 2027 (deck p.21); 'no thermal addition' vs 820 MW thermal in H1 (deck p.5): shown, not resolved",
+  "earlier quarters' guidance and previous thesis not in pack (setup quarter)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 7.0,
+   "subsector": "power_generation",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "config/sectors/infra.yaml (power_generation core ring, held NTPC); workbook GICS Independent Power Producers & Energy Traders; revenue share by business not in pack"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R: capacity_gw (FY27 group addition guide cut from 9.5 GW to about 8 GW)",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "capacity guide cut on late renewable connectivity and standalone EBITDA and PAT down two quarters, while consolidated profit, generation and funding cost improved",
+   "worry": "H2 needs 5,602 MW (d) of additions against 44% renewable connectivity and Khavda full connectivity pushed to November 2027",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "FY27 group capacity-addition guide cut below about 8 GW again at Q3 FY27 results with capacity_gw R a second quarter running",
+     "kpi": "Capacity commissioned and pipeline",
+     "kpi_id": "capacity_gw",
+     "kpi_shared": true,
+     "threshold": "guide below about 8 GW and capacity_gw R again",
+     "date": "14-Feb-2027",
+     "action": "EXIT"
+    },
+    {
+     "text": "Standalone adjusted PAT Q3 FY27 below Q3 FY26 (Q1 -13.9% d, Q2 -15.4% d so far), or consolidated net profit growth at or below zero (now +40.7% d)",
+     "kpi": "Profit, standalone adjusted PAT",
+     "kpi_id": "pat",
+     "kpi_shared": true,
+     "threshold": "Q3 FY27 below Q3 FY26; consolidated net profit YoY <= 0",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "NGEL connectivity and curtailment constraints not largely resolved by mid-July 2027",
+     "kpi": "Renewable connectivity",
+     "kpi_id": "renewable_connectivity_pct",
+     "kpi_shared": false,
+     "threshold": "not largely resolved; now 44% of planned FY27 capacity, full connectivity guided to Nov-2027",
+     "date": "15-Jul-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Regulated coal, gas and hydro generator adding earnings through subsidiaries, captive coal and a 36,899 MW build pipeline, with profit meant to grow faster than regulated equity",
+    "drivers": [
+     "pipeline conversion to capacity (capacity_gw, capacity_under_construction)",
+     "availability and fixed-cost recovery (plant_availability_plf, disincentive)",
+     "profit growing faster than regulated equity (regulated_equity, pat, consolidated profit)",
+     "cheaper funding (weighted_avg_interest_rate)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "capacity guide cut again with capacity_gw R a second quarter running",
+     "regulated equity and standalone profit both falling again in Q3",
+     "theme fit lost",
+     "governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

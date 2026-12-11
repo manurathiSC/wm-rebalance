@@ -1,0 +1,311 @@
+{
+ "ticker": "BLUESTARCO",
+ "name": "Blue Star Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "trading 1 vs 1; PTT 1 vs 1; ASM 1 vs 1; GSM 1 vs 1; liquidity pct days 100 vs >=90, Rs 10 lakh as pct of avg daily value 0.1077 vs <20, as pct of least-traded day 0.5894 vs <50; pledge n/a vs <39.4469 and <17.1442; MF 21.6501 vs >=2.5; SDP 0.0295 vs <0.2. Soft (context): value_score 0.4099 vs 0.49325",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "DC / commercial cooling orders",
+   "kpi_id": "dc_cooling_orders",
+   "shared": true,
+   "mark": "A",
+   "number": "about Rs 2,000 cr of DC orders by H1 FY27",
+   "guidance_or_trend": "Guidance FY27 DC booking Rs 4,000 cr (Q2 call p.9), raised from about Rs 3,000 cr (Q1 call p.4); 50% booked in H1 (d); pq about Rs 1,500 cr in Q1 so Q2 added about Rs 500 cr (d); py not disclosed",
+   "source": "B dc_cooling_orders Q2 FY27; Q2 call p.9-10; Q1 call p.4; PL Capital p.2, 30-Oct-2026"
+  },
+  {
+   "kpi": "Segment growth and margin",
+   "kpi_id": "segment_growth_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "EMP/CACS revenue +16.3%, EBIT margin 6.9%",
+   "guidance_or_trend": "Growth improving (Q1 +15.1%); margin worse YoY two quarters running (6.9% vs 8.8%; Q1 6.8% vs 7.9%); growth G, margin R, net mixed",
+   "source": "B segment_growth_margin, emp_revenue, emp_ebit_margin; deck p.12; Q1 call p.5"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; no basis",
+   "source": "B row empty"
+  },
+  {
+   "kpi": "Revenue from operations",
+   "kpi_id": "revenue_from_operations",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,930.95 cr, +21.0% YoY",
+   "guidance_or_trend": "py 2,422.37 (Q2 FY26); growth rate improved from +13.3% in Q1 (Q1 call p.5); pq not disclosed in deck",
+   "source": "B; deck p.10, 30-Oct-2026"
+  },
+  {
+   "kpi": "H1 revenue",
+   "kpi_id": "h1_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 6,308.87 cr, +16.7% (d)",
+   "guidance_or_trend": "py 5,404.62; FY27 guide 25% (Q2 p.6, perimeter unclear) needs H2 +31.4% (d)",
+   "source": "B; deck p.16; workbook FY26 revenue 12,402"
+  },
+  {
+   "kpi": "EBITDA excl. other income",
+   "kpi_id": "ebitda_excl_oi",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 202.58 cr, +10.5%; margin 6.9% (d)",
+   "guidance_or_trend": "py 183.41 (margin 7.6% (d)); H1 377.53 vs 383.41, -1.5%",
+   "source": "B; deck p.10, p.16"
+  },
+  {
+   "kpi": "Carried-forward order book",
+   "kpi_id": "order_book",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 7,229.22 cr at 30-Sep-2026",
+   "guidance_or_trend": "py 7,120 (30-Sep-2025) +1.5%; 31-Mar-2026 6,923; pq 7,764 (30-Jun-2026) so -6.9% (d)",
+   "source": "B; Q2 call p.4; Q1 call p.5; deck p.10"
+  },
+  {
+   "kpi": "EMP/CACS revenue",
+   "kpi_id": "emp_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,935.99 cr, +16.3%",
+   "guidance_or_trend": "py 1,664.21; pq 1,625 (Q1 call p.5); guide: pick-up from Q3, untested",
+   "source": "B; deck p.12; Q2 call p.3-4"
+  },
+  {
+   "kpi": "EMP/CACS EBIT margin",
+   "kpi_id": "emp_ebit_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "6.9%",
+   "guidance_or_trend": "py 8.8%; pq 6.8% (Q1 call p.5; py 7.9%): worse YoY two quarters running; H1 6.9% vs 8.4% (d); band 7-7.5% (Q2 p.11) vs 6.5-7% (Q1 p.3)",
+   "source": "B; deck p.12; Q2 call p.11-12; Q1 call p.3, p.5"
+  },
+  {
+   "kpi": "Unitary products revenue",
+   "kpi_id": "unitary_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 897.66 cr, +29.4%",
+   "guidance_or_trend": "py 693.81; pq 1,689.3 (+12.8%, Q1 call p.6); growth accelerated",
+   "source": "B; deck p.13; Q1 call p.6"
+  },
+  {
+   "kpi": "Unitary EBIT margin",
+   "kpi_id": "unitary_ebit_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "2.3%",
+   "guidance_or_trend": "py 6.2%; pq 2.9% (Q1 call p.6; py 5.8%): worse YoY two quarters running; guide at least 6.5% for FY27 (Q2 p.7); H1 2.7% (d)",
+   "source": "B; deck p.13; Q2 call p.5, p.7; Q1 call p.6"
+  },
+  {
+   "kpi": "Professional equipment EBIT margin",
+   "kpi_id": "professional_ebit_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "23.7%",
+   "guidance_or_trend": "py 9.6%; pq 15.1% (Q1 call p.6); lifted by warranty write-back after MedTech sale",
+   "source": "B; deck p.14; Q2 call p.5"
+  },
+  {
+   "kpi": "Room AC primary growth",
+   "kpi_id": "rac_primary_growth",
+   "shared": false,
+   "mark": "G",
+   "number": "about 42% in Q2",
+   "guidance_or_trend": "guide RAC revenue growth as high as 25% for FY27 (Q2 p.3); H1 about 28-29% (Q2 p.2); py, pq not disclosed",
+   "source": "B; Q2 call p.2-3"
+  },
+  {
+   "kpi": "RAC cumulative price vs cost",
+   "kpi_id": "rac_cumulative_price",
+   "shared": false,
+   "mark": "A",
+   "number": "price about 13% vs cost about 18%",
+   "guidance_or_trend": "gap about 5%; at Q1 only about 5% of planned 13% was passed through; October hike inside the 13% or not differs by source (B note vs Emkay p.1)",
+   "source": "B; Emkay p.1; PL p.2"
+  },
+  {
+   "kpi": "Outsourced product mix",
+   "kpi_id": "outsourced_product_mix",
+   "shared": false,
+   "mark": "n/d",
+   "number": "about 15%",
+   "guidance_or_trend": "guidance up to 30% has no date; py, pq, pye not disclosed; no basis",
+   "source": "B; Q2 call p.17"
+  },
+  {
+   "kpi": "Net cash",
+   "kpi_id": "net_cash",
+   "shared": false,
+   "mark": "A",
+   "number": "net cash Rs 289.43 cr at 30-Sep-2026",
+   "guidance_or_trend": "py net borrowings 417.06; 31-Mar-2026 net cash 89.7; pq net cash 900 at 30-Jun-2026 (Q1 call p.5), down 610.57 (d)",
+   "source": "B; deck p.17; Q2 call p.4; Q1 call p.5"
+  },
+  {
+   "kpi": "Net debt / equity",
+   "kpi_id": "net_debt_equity",
+   "shared": false,
+   "mark": "G",
+   "number": "-0.08x",
+   "guidance_or_trend": "py 0.13x; pq, pye not printed",
+   "source": "B; deck p.17"
+  },
+  {
+   "kpi": "Net worth",
+   "kpi_id": "net_worth",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,486.70 cr",
+   "guidance_or_trend": "py 3,110.96, +12.1% (d)",
+   "source": "B; deck p.17"
+  },
+  {
+   "kpi": "Capital turns",
+   "kpi_id": "capital_turns",
+   "shared": false,
+   "mark": "A",
+   "number": "4.0x",
+   "guidance_or_trend": "py 4.0x, flat",
+   "source": "B; deck p.17"
+  },
+  {
+   "kpi": "Operating cash flow (FY, workbook)",
+   "kpi_id": "cfo_fy26",
+   "shared": false,
+   "mark": "A",
+   "number": "FY26 CFO Rs 154 cr",
+   "guidance_or_trend": "FY25 688, -77.6% (d); FY26 FCF -175 vs 316; no H1 FY27 cash-flow row in pack",
+   "source": "workbook stock_master.csv 02-Dec-2026"
+  },
+  {
+   "kpi": "Net profit (low weight)",
+   "kpi_id": "net_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 123.91 cr, +25.4% incl. Rs 23.02 cr gain",
+   "guidance_or_trend": "py 98.78; ex-gain 100.89, +2.1% (d); PBT before exceptionals +1.6%; H1 -12.1%",
+   "source": "B; deck p.10, p.16"
+  },
+  {
+   "kpi": "EPS, not annualised",
+   "kpi_id": "eps_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 6.03",
+   "guidance_or_trend": "py 4.80 (deck over screener 4.82); includes one-off gain",
+   "source": "B; deck p.10"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 13.3,
+  "vs_benchmark_pp": 7.1,
+  "stock_specific_pp": 22.3,
+  "cause": "Partial: 09-Oct-2026 UBS initiation Buy (+2.8%), 30-Oct-2026 weak unitary margin (-4.9%), 19-Nov-2026 lower copper (+5%); about +2.9 pp (d) of dated moves; remaining about 19 pp: no cause found. Sub-sector -15.2 pp (pack s.3)"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "order_book_cover; pe_on_5y_avg_eps (cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps)",
+  "numbers": "P/E on 5y avg EPS 87.43x; LTM EPS 1.309x the 5y mean; P/E LTM 67.59x; fwd P/E 1y 63.8x, 2y 47.1x; P/B 10.52x; EV/EBITDA TTM 38.97x (FY-end net cash 89.7) or 38.76x (d, later net cash 289.43 at 30-Sep-2026, deck p.17); mcap Rs 36,102.1 cr (02-Dec-2026); order book / TTM revenue 0.54x (d)",
+  "reading": "At 87x the 5-year average EPS the price needs FY28 EPS growth near 40% (PL FY28E +40.2%), which depends on unitary margin recovery and DC conversion, while H1 PBT before exceptionals fell 12.1%. Context only."
+ },
+ "gaps": [
+  "capacity_additions not_disclosed (n/d)",
+  "code_pledged_pct not_found",
+  "investor presentation not on S3; filled from screener.in PDF text",
+  "deck pq cells not disclosed for most lines; Q1 values taken from the Q1 call and cited",
+  "order-book comparator date: deck p.10 label 30 Sep 2026 vs transcript Q2 p.4 30-Sep-2025 (same Rs 7,120 cr)",
+  "DC revenue basis (Rs 2,000 cr revenue vs order book) not settled; FY27 DC revenue Rs 1,350-1,400 cr at Q1 vs Rs 2,000 cr at Q2; Rs 4,000 cr DC revenue horizon FY29 at Q1 vs FY30 at Q2",
+  "FY27 25% revenue growth guide: perimeter (group vs room AC vs industry) unclear in transcript",
+  "no H1 FY27 cash flow, Sep-2026 gross debt or working-capital days in pack; reason for Q2 net cash fall (900 to 289.43) not explained",
+  "segment EBIT for valuation sum-of-parts not in profile",
+  "profile line 'no broker report in the pack' is out of date (two Q2 reports in pack s.6)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 6.0,
+   "subsector": "cooling (review group inside_dc)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "D",
+     "broker": "A",
+     "news": "B"
+    },
+    "quote": "We have indicated that we are already close to Rs. 2,000 cr worth of orders we have, and we will do another Rs. 2,000 cr, the order booking may be Rs. 4,000 cr.",
+    "source": "concall Q2FY27 Main_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c42454500.json page 9 of 17 (call 30-Oct-2026, speaker B. Thiagarajan); broker PL Capital 30-Oct-2026 page 2: 'Management expects Data centre EMP order booking to reach INR 40bn in FY27, with nearly INR 20bn already secured in H1FY27 and another INR 20bn expected in H2FY27.'; news id 109204 29-Oct-2026 'Blue Star expects revenue growth momentum to continue in the second half, supported by a healthy data-centre project pipeline'; PPT: no DC passage (deck p.12)"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R (dc_cooling_orders A, segment_growth_margin A, capacity_additions n/d); hard checks all pass; tier medium with dated DC orders; no listed governance event",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "DC orders are quantified and the FY27 booking target was raised from about Rs 3,000 cr to Rs 4,000 cr, with 50% booked in H1 (d).",
+   "worry": "Margins: unitary 2.3% against a 6.5% full-year target and EMP/CACS 6.9% against a 7-7.5% band (two red marks); Q2 DC bookings slowed to about Rs 500 cr (d) from about Rs 1,500 cr in Q1.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 unitary EBIT margin at or below 2.3%, or the at-least-6.5% FY27 target cut or withdrawn",
+     "kpi": "Unitary EBIT margin",
+     "kpi_id": "unitary_ebit_margin",
+     "kpi_shared": false,
+     "threshold": "<= 2.3% or target cut (proposed)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Cumulative FY27 DC order booking below Rs 3,000 cr, or no new dated DC order in Q3 (a second quarter with none, by 30-May-2027, puts the theme-fit EXIT rule in play)",
+     "kpi": "DC / commercial cooling orders",
+     "kpi_id": "dc_cooling_orders",
+     "kpi_shared": true,
+     "threshold": "< Rs 3,000 cr cumulative (proposed)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 EMP/CACS revenue growth below 16.3% against the guide to pick up from Q3, or segment EBIT margin below 7% at management's Q4 indication",
+     "kpi": "EMP/CACS revenue",
+     "kpi_id": "emp_revenue",
+     "kpi_shared": false,
+     "threshold": "growth < 16.3%; margin < 7% (proposed)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Blue Star holds its AI & DC seat as the cooling and MEP contractor with a quantified, growing DC order flow, carried by a room-AC and refrigeration business whose margin is the weak point.",
+    "drivers": [
+     "DC orders track the FY27 booking target (dc_cooling_orders)",
+     "EMP/CACS billing picks up from Q3 and margin reaches 7-7.5% (segment_growth_margin, emp_ebit_margin)",
+     "Order book stops falling from Rs 7,229.22 cr (order_book)",
+     "Unitary margin recovers toward 6.5% so group earnings carry the DC build (unitary_ebit_margin)"
+    ],
+    "kill_criteria": [
+     "FY27 DC order booking below Rs 3,000 cr, or no dated DC order for two quarters",
+     "EMP/CACS FY27 margin below 6.5% with order book below Rs 6,923 cr (31-Mar-2026)",
+     "two core KPIs R"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

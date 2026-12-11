@@ -1,0 +1,256 @@
+{
+ "ticker": "BBOX",
+ "name": "Black Box Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "All seven hard checks pass (liquidity % days 100 vs >= 90; MF 3.3184% vs >= 2.5; SDP 0.1062 vs < 0.2; pledge n/a, blank = none reported). Soft: value_score 0.3969 vs cut-off 0.49325 (context only).",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "AI systems / GPU revenue",
+   "kpi_id": "ai_gpu_revenue",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "Row status not_disclosed; DC share used as proxy; no basis, no grade",
+   "source": "Q2 FY27, pack s.B / s.10"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "USD 1,044 mn at 30-Sep-2026",
+   "guidance_or_trend": "pq 949 (Jun-26) +10.0% (d); pye 792 (31-Mar-2026) +31.8% (d); deck 'up 88% YoY'; exit guide USD 1,300-1,400 mn needs +24.5% to +34.1% (d)",
+   "source": "Q2 FY27, deck p.6, p.16, 13-Nov-2026"
+  },
+  {
+   "kpi": "Gross / EBITDA margin",
+   "kpi_id": "gross_ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "Gross margin 29.6%; EBITDA margin 9.0%",
+   "guidance_or_trend": "py 30.2%, pq 30.5% (gross down 0.6 / 0.9 pp, d); Q1 FY26 30.9% (d) vs Q1 FY27 30.5% so gross is lower YoY two quarters; EBITDA margin flat YoY 9.0% and H1 +50 bps, so mixed (A is a judgement: gross line alone would be R); FY27 EBITDA margin guide 9.3-9.4%",
+   "source": "Q2 FY27, deck p.9, p.16, 13-Nov-2026"
+  },
+  {
+   "kpi": "Receivables and concentration",
+   "kpi_id": "receivable_days_concentration",
+   "shared": true,
+   "mark": "A",
+   "number": "Trade receivables Rs 908 cr at 30-Sep-2026; top 10 clients 48% of revenue",
+   "guidance_or_trend": "pye Rs 1,153 cr (31-Mar-2026) -21.2% (d); days on annualised quarterly sales 42.8 vs 62.2 at Mar-26 vs 33.5 at Mar-25 (d); contract assets Rs 280 cr to Rs 562 cr; collections 90-105 days vs 60-day terms (concall Neg, summary); concentration has no prior value",
+   "source": "Q2 FY27, deck p.10, p.8, p.25; concall Neg file"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue_cr",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,936 cr",
+   "guidance_or_trend": "py 1,585 +22.1% (d); pq 1,719 +12.6% (d); FY27 guide Rs 7,800-8,000 cr: H2 needs Rs 4,145-4,345 cr (53.1-54.3% of year, d) vs H2 FY26 share 53.0% (d)",
+   "source": "Q2 FY27, deck p.9, p.16"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 9.2% (Q2 9.0%)",
+   "guidance_or_trend": "py H1 FY26 8.7%; Q2 flat YoY 9.0%, pq 9.3%; guide 9.3-9.4%: H2 needs about 9.4-9.6% (d); 10% target Q4 FY27; back-ended",
+   "source": "H1 FY27, deck p.9, p.5, p.16"
+  },
+  {
+   "kpi": "PAT",
+   "kpi_id": "pat_cr",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 Rs 129 cr (Q2 Rs 73 cr)",
+   "guidance_or_trend": "py H1 FY26 Rs 103 cr +25% (deck); Q2 py 56, pq 56; guide Rs 300-325 cr: H1 is 43.0% / 39.7% (d), H2 needs Rs 171-196 cr (d), +33% to +52% over H1 (d); back-ended",
+   "source": "H1 FY27, deck p.9, p.16"
+  },
+  {
+   "kpi": "DC revenue share",
+   "kpi_id": "dc_revenue_share",
+   "shared": false,
+   "mark": "A",
+   "number": "20% of Q2 FY27 revenue (about Rs 387 cr, d)",
+   "guidance_or_trend": "py / pq not disclosed; FY26 17%; guide about 30% of FY27 revenue = Rs 2,340-2,400 cr (d); step depends on H2 hyperscaler revenue; Q1 share not disclosed",
+   "source": "Q2 FY27, deck p.5"
+  },
+  {
+   "kpi": "Order backlog",
+   "kpi_id": "order_backlog_usd_mn",
+   "shared": false,
+   "mark": "G",
+   "number": "USD 1,044 mn",
+   "guidance_or_trend": "Same row as order_book",
+   "source": "Sep-26, deck p.6"
+  },
+  {
+   "kpi": "Order bookings",
+   "kpi_id": "order_bookings_usd_mn",
+   "shared": false,
+   "mark": "A",
+   "number": "USD 298 mn Q2; H1 USD 637 mn",
+   "guidance_or_trend": "py / pq not disclosed in B; FY26 USD 1,003 mn; Q1 FY27 USD 339 mn (d 637-298), Q2 -12% QoQ (d); guide USD 1,325-1,450 mn: H2 needs USD 688-813 mn (d), +8% to +28% over H1 (d)",
+   "source": "Q2 FY27, deck p.5, p.16"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "operating_cf_cr",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 Rs 115 cr",
+   "guidance_or_trend": "py H1 FY26 Rs 97 cr +18.6% (d) vs H1 EBITDA +29.3% (d); working-capital outflow Rs -200 cr vs Rs -135 cr; FY26 Rs 84 cr, FY25 Rs -88 cr",
+   "source": "H1 FY27, deck p.11, p.26"
+  },
+  {
+   "kpi": "Cash conversion (operating cash / EBITDA)",
+   "kpi_id": "cash_conversion",
+   "shared": false,
+   "mark": "A",
+   "number": "34.3% (d 115/335); concall 35-36% (small gap)",
+   "guidance_or_trend": "py H1 FY26 37.5% (d 97/259); FY26 14.7% (d 84/570); management expects it to rise substantially by Q4 exit (Plan file, paraphrase, no number)",
+   "source": "H1 FY27, deck p.9, p.11, p.16, p.26; concall Neg / Plan"
+  },
+  {
+   "kpi": "Headcount",
+   "kpi_id": "headcount",
+   "shared": false,
+   "mark": "n/d",
+   "number": "About 4,000 at Mar-26 (only count printed)",
+   "guidance_or_trend": "No later count; plan of about 300 hired plus about 700 more is not a result",
+   "source": "Mar-26, deck p.34, p.5"
+  },
+  {
+   "kpi": "Balance sheet: net debt",
+   "kpi_id": "code_total_debt / code_cash_st_investments",
+   "shared": false,
+   "mark": "A",
+   "number": "Net debt incl. leases Rs 285 cr at 30-Sep-2026 (d)",
+   "guidance_or_trend": "Mar-26 Rs 70 cr, up Rs 215 cr (d); ex-leases net cash Rs 256 cr to Rs 55 cr (d); borrowings Rs 827 cr to Rs 1,211 cr +46.4% (d); goodwill +Rs 582 cr (d)",
+   "source": "Sep-26, deck p.10; DB freeze 04-Dec-2026"
+  },
+  {
+   "kpi": "Cash flow",
+   "kpi_id": "operating_cf_cr (cash flow summary)",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 operating Rs 115 cr; investing Rs -276 cr; financing Rs +229 cr",
+   "guidance_or_trend": "py H1 FY26 operating 97, investing -18, financing -18; acquisition funded by debt",
+   "source": "H1 FY27, deck p.11"
+  },
+  {
+   "kpi": "Profit (low weight): net profit",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 73 cr",
+   "guidance_or_trend": "py 56 (Q2 FY26), pq 56 (Q1 FY27); EPS Rs 4.09 vs 3.27 py",
+   "source": "Q2 FY27, quarterly.csv 09-Dec-2026; deck p.9"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 23.7,
+  "vs_benchmark_pp": 17.6,
+  "stock_specific_pp": 28.1,
+  "cause": "No single proven cause. Dated events: 14-Oct-2026 news on USD 131 mn hyperscaler order (already in the 20-Aug-2026 Q1 call summary, so not new); 13-Nov-2026 Q2 results (record revenue, PAT +31%); 23-Nov-2026 RBI penalty Rs 12.6 mn. No price-reaction data in the pack; sub-sector -10.6 pp"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pe_on_5y_avg_eps, order_book_cover (cross-check ev_ebitda_ttm, receivable_days, roce)",
+  "numbers": "mcap Rs 15,607.4 cr; P/E LTM 64.22x; P/E on 5y avg EPS 88.45x (mean EPS FY22-26 9.936); EV/EBITDA TTM 24.69x (25.03x with Sep-26 deck net debt Rs 285 cr incl. leases, d); P/B 12.13x; fwd P/E 50.5x (1y) / 29.1x (2y); backlog Rs 9,975 cr = 1.25x top of FY27 revenue guide (d); all 02-Dec-2026",
+  "reading": "1y forward P/E implies PAT about Rs 309 cr (d), inside the Rs 300-325 cr guide; 2y implies about Rs 536 cr (d), 2.5x FY26 PAT, while H1 PAT margin is 3.5% vs 6-6.5% net margin goal; context only"
+ },
+ "gaps": [
+  "ai_gpu_revenue not_disclosed; DC share used as proxy",
+  "No Q2 FY27 broker report (BOS/BRS NA); no target prices",
+  "Deck not in S3 (screener PPT text used); concall files are S3 summaries with no page numbers; call date 19-Nov (pack) vs 14-Nov (Exec file), results 13-Nov-2026",
+  "py/pq not disclosed in B for dc_revenue_share, order_bookings, cash_conversion, headcount, backlog py; Q1 FY27 DC share not disclosed",
+  "Conflicts shown: H1 PAT growth deck +25% vs concall +16% (deck used); H2 bookings 'close to $1 billion' vs FY guide implying about USD 673-863 mn; cash conversion 34.3% (d) vs 35-36% (small); Q1 EBITDA deck 160 vs screener 149; other income deck 3 vs screener -9 (deck used); workbook FY26 EPS 15.97 vs deck 12.78",
+  "Not in pack: nature of exceptional item (Q2 Rs -13 cr; FY25/FY26 about Rs -66/-63 cr), RBI penalty cause, Brazil price and date, Q2 split of Brazil revenue, hyperscaler identity",
+  "Capacity and dividend not_disclosed; pledge not_found (blank = none reported)",
+  "No thesis register, previous card or decision log (setup quarter); thesis proposed"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 7.49,
+   "subsector": "compute_it",
+   "theme_fit": {
+    "passes": true,
+    "tier": "high (proposed; 20% of Q2 FY27 revenue at the edge of the 20-50% band, DC largest named growth driver with dated orders; 17% in FY26 would be medium)",
+    "grades": {
+     "concall": "A",
+     "ppt": "A",
+     "broker": "D",
+     "news": "A"
+    },
+    "quote": "Q2 data center revenue contribution touched 20%; 17% in FY26",
+    "source": "deck p.5, Q2 FY27, 13-Nov-2026; concall Pos file Q2 FY27 (no page); news_themes id 105328, 14-Oct-2026"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "none: no core KPI R, all hard checks pass, tier not below medium, no listed governance event",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Record USD 1,044 mn backlog, DC share rising towards the 30% target and FY27 guide kept.",
+   "worry": "Guide is back-ended (H2 PAT Rs 171-196 cr vs H1 Rs 129 cr, d) while cash conversion is 34.3% and borrowings are up 46.4%.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Backlog at 31-Dec-2026 below USD 1,044 mn, or FY27 bookings guide (USD 1,325-1,450 mn) cut; if the FY27 revenue guide is also cut the rule gives EXIT",
+     "kpi": "Order book",
+     "kpi_id": "order_book",
+     "kpi_shared": true,
+     "threshold": "< USD 1,044 mn or bookings guide cut",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 EBITDA margin below the Q2 level while about 1,000 hires are added ahead of revenue",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": false,
+     "threshold": "< 9.0%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 operating cash / EBITDA below the H1 level, or contract assets rising above Rs 562 cr without matching collections",
+     "kpi": "Cash conversion",
+     "kpi_id": "cash_conversion",
+     "kpi_shared": false,
+     "threshold": "< 34.3%",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "India-origin systems integrator turning into a hyperscaler data-centre services provider: DC 20% of Q2 FY27 revenue, about 30% guided for FY27, USD 1,044 mn backlog",
+    "drivers": [
+     "DC revenue share and DC bookings towards about 30% of FY27 revenue (dc_revenue_share, order_bookings_usd_mn)",
+     "Backlog to USD 1,300-1,400 mn by Mar-27 (order_book)",
+     "EBITDA margin from 9.0% to 9.3-9.4% for FY27 and 10% in Q4 (ebitda_margin, gross_ebitda_margin)",
+     "Cash conversion and working capital improving (cash_conversion, receivable_days_concentration)"
+    ],
+    "kill_criteria": [
+     "FY27 revenue guide cut below Rs 7,800 cr together with backlog below USD 1,044 mn at 31-Dec-2026",
+     "DC share below 20% in Q3 or Q4 FY27",
+     "FY27 operating cash / EBITDA below 34.3% with contract assets still rising",
+     "PAT guide cut below Rs 300 cr"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

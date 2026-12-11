@@ -1,0 +1,284 @@
+{
+ "ticker": "POLYCAB",
+ "name": "Polycab India Limited",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass (workbook 2026-12-02): liquidity days 100 (>=90), 0.0271 (<20), 0.0895 (<50); MF 5.2062 (>=2.5); SDP 0.0165 (<0.2); pledge n/a; soft flag only: momentum_score 0.6136 vs cut-off 0.70165; F&O exclusion effective 30-Dec-2026 (news 2026-10-13)",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "C&W volume growth",
+   "kpi_id": "sales_volume",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed (words only: mid- to high-single digit)",
+   "guidance_or_trend": "no guidance number, no py / pq / pye in B; no basis",
+   "source": "B row sales_volume not_disclosed, concall 2026-10-19"
+  },
+  {
+   "kpi": "Mix: exports share",
+   "kpi_id": "mix_institutional_b2c_export",
+   "shared": true,
+   "mark": "A",
+   "number": "5.0% exports share",
+   "guidance_or_trend": "py 6.5% (Q2 FY26) -1.5 pp (d); pq 3.3% (Q1 FY27) +1.7 pp (d); exports revenue 4,931 vs 4,202 mn +17.3% (d)",
+   "source": "ppt_Oct_2026.txt p.17, 2026-10"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "14.4%",
+   "guidance_or_trend": "py 15.8% (-1.4 pp d); pq 13.8% (+0.6 pp d); H1 14.1% vs 15.2%; W&C guided band 11-13% longer term (segment); lower YoY two quarters running vs above guided band: mixed",
+   "source": "ppt_Oct_2026.txt p.15, 2026-10; guidance_w_c_margin concall 2026-10-19"
+  },
+  {
+   "kpi": "Capacity and capex",
+   "kpi_id": "capacity_capex",
+   "shared": true,
+   "mark": "A",
+   "number": "Q2 capex Rs 2,924 mn",
+   "guidance_or_trend": "py 3,347 -12.6% (d); pq 3,166 -7.6% (d); capacity added not printed; EHV plant FY28",
+   "source": "ppt_Oct_2026.txt p.17, 2026-10; guidance_ehv_plant_commissioning"
+  },
+  {
+   "kpi": "Working capital: debtor and inventory days",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "A",
+   "number": "receivable days 33",
+   "guidance_or_trend": "pq 35, pye 40 (FY26) improving; inventory days 86 vs pq 83, FY26 78 rising",
+   "source": "ppt_Oct_2026.txt p.18, 2026-10"
+  },
+  {
+   "kpi": "Revenue, quarter",
+   "kpi_id": "revenue_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 98,989 mn",
+   "guidance_or_trend": "py 64,772 +52.8% (d); pq 82,097 +20.6% (d); not copper-adjusted; no revenue guidance",
+   "source": "ppt p.15"
+  },
+  {
+   "kpi": "Revenue, H1",
+   "kpi_id": "revenue_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 181,086 mn",
+   "guidance_or_trend": "py 123,832 +46.2% (d)",
+   "source": "ppt p.15"
+  },
+  {
+   "kpi": "EBITDA margin, H1",
+   "kpi_id": "ebitda_margin_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "14.1%",
+   "guidance_or_trend": "py 15.2% -1.1 pp (d)",
+   "source": "ppt p.15"
+  },
+  {
+   "kpi": "W&C revenue growth",
+   "kpi_id": "wc_revenue_growth",
+   "shared": false,
+   "mark": "A",
+   "number": "+47% YoY",
+   "guidance_or_trend": "py, pq not disclosed; benchmark 1.5x market ~12-13% judged on 10-12 months; value far above, volume (words) below",
+   "source": "ppt p.7; guidance_wires_and_cables_growth"
+  },
+  {
+   "kpi": "FMEG revenue",
+   "kpi_id": "fmeg_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 9,931 mn",
+   "guidance_or_trend": "py, pq not in B; deck: revenue more than doubling YoY; Q1 FMEG +71% YoY (pack s.4)",
+   "source": "ppt p.9"
+  },
+  {
+   "kpi": "FMEG EBIT margin",
+   "kpi_id": "fmeg_ebit_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "10.1% (record)",
+   "guidance_or_trend": "guidance FMEG EBITDA 8-10% by FY30; EBIT already 10.1%; py, pq not printed",
+   "source": "ppt p.9"
+  },
+  {
+   "kpi": "Exports share",
+   "kpi_id": "exports_share",
+   "shared": false,
+   "mark": "A",
+   "number": "5.0%",
+   "guidance_or_trend": "py 6.5%, pq 3.3%",
+   "source": "ppt p.17"
+  },
+  {
+   "kpi": "Net cash",
+   "kpi_id": "net_cash",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 45,199 mn at 30-Sep-26",
+   "guidance_or_trend": "py 29,416 +53.7% (d); pq 39,900 +13.3% (d); includes investments 40,131",
+   "source": "ppt p.17, p.16"
+  },
+  {
+   "kpi": "Net working capital, closing",
+   "kpi_id": "working_capital_days_closing",
+   "shared": false,
+   "mark": "A",
+   "number": "11 days",
+   "guidance_or_trend": "pq 15, pye 25 (FY26); guided back to 45-50 days; payable days 108 vs 93 FY26",
+   "source": "ppt p.18"
+  },
+  {
+   "kpi": "Net working capital, average",
+   "kpi_id": "working_capital_days_average",
+   "shared": false,
+   "mark": "A",
+   "number": "-2 days",
+   "guidance_or_trend": "pq 3, pye 12 (FY26)",
+   "source": "ppt p.18"
+  },
+  {
+   "kpi": "Capex, H1",
+   "kpi_id": "capex_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 6,090 mn",
+   "guidance_or_trend": "py 7,486 -18.6% (d)",
+   "source": "ppt p.17"
+  },
+  {
+   "kpi": "Operating cash flow, quarter",
+   "kpi_id": "operating_cash_flow_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 8,522 mn",
+   "guidance_or_trend": "py 7,217 +18.1% (d); pq 8,186 +4.1% (d); H1 OCF 16,708 vs 17,905 -6.7% (d)",
+   "source": "ppt p.17"
+  },
+  {
+   "kpi": "PAT",
+   "kpi_id": "pat_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 9,900 mn",
+   "guidance_or_trend": "py 6,930 +42.9% (d); pq 7,967 +24.3% (d)",
+   "source": "ppt p.15"
+  },
+  {
+   "kpi": "PAT margin",
+   "kpi_id": "pat_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "10.0%",
+   "guidance_or_trend": "py 10.7% -0.7 pp (d); pq 9.7% +0.3 pp (d)",
+   "source": "ppt p.15"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": -8.3,
+  "vs_benchmark_pp": -15.0,
+  "stock_specific_pp": 7.0,
+  "cause": "no cause found; sub-sector -22.0 pp; dated events in window not tested for a link: F&O exclusion news 2026-10-13, Q2 results 2026-10-15"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm (cross-check: pe_on_5y_avg_eps, ex_metal_volume_growth not computed)",
+  "numbers": "EV/EBITDA TTM 24.41x (FY-end net debt, 2026-12-02); 23.46x (d) with deck net cash Rs 45,199 mn at 30-Sep-26; P/E LTM 36.25; fwd P/E 1y/2y 32.4/28.5; P/E on 5y avg EPS 66.59; P/B 9.53; mcap Rs 114,404 cr",
+  "reading": "Does 24x TTM EBITDA need margin to stay near 14% while copper-led revenue growth fades, and FY2 EPS growth of 26.9% after 11.7% in FY1 (workbook)?"
+ },
+ "gaps": [
+  "sales_volume not_disclosed (words only)",
+  "py/pq not disclosed for wc_revenue_growth, fmeg_revenue, fmeg_ebit_margin",
+  "institutional vs B2C split, capacity added, utilisation, total FY27 capex, EHV capex and earlier EHV date not in pack",
+  "W&C segment revenue/EBITDA, EPC share, FMEG EBITDA not in documents",
+  "ex_metal_volume_growth not computed; share count not in pack",
+  "pledge not_found (blank = none reported)",
+  "net cash: deck (incl. investments) vs DB FY-end differ, not reconciled",
+  "guidance history for last 4 quarters not in pack; setup quarter, no previous card",
+  "dc_ehv_cable_demand not_disclosed (AI & DC KPI, not marked here)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 6.46,
+   "subsector": "cables_wires",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "W&C 84% of revenue (news 2026-10-16, pack s.8); FMEG 10.0% (d, deck p.9/p.4); no written inclusion_test in config/sectors/infra.yaml"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R, no hard check fails, no listed governance event",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Revenue and PAT at records, no guidance cut, FMEG EBIT margin 10.1% above its FY30 EBITDA aspiration, net cash up Rs 15,783 mn YoY (d).",
+   "worry": "Margin lower YoY two quarters while growth is copper-led, working capital resting on letters of credit, F&O exclusion due 30-Dec-2026.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 consolidated EBITDA margin below 13.8% (Q1 FY27 level)",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "< 13.8%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Inventory days above 86 and acceptances above Rs 65,560 mn at 31-Dec-2026",
+     "kpi": "Working capital: debtor and inventory days",
+     "kpi_id": "working_capital_days",
+     "kpi_shared": true,
+     "threshold": "inventory days > 86 and acceptances > 65,560 mn",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "NCLAT lifts stay / CIRP restarts, or liquidity hard check fails after F&O exclusion takes effect",
+     "kpi": "event (Asier Metals / IBC, F&O exclusion)",
+     "kpi_id": "",
+     "kpi_shared": false,
+     "threshold": "stay lifted or liquidity check fail at next workbook run",
+     "date": "30-Dec-2026",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Largest organised cables and wires maker whose volume growth, margin above its 11-13% band, FMEG turnaround and net cash carry earnings; watch copper-led revenue, LC-funded working capital and the Asier Metals matter.",
+    "drivers": [
+     "W&C volume growth at or above 1.5x market over 10-12 months (sales_volume, wc_revenue_growth)",
+     "margin at or above the 11-13% band (ebitda_margin)",
+     "FMEG EBIT margin stays double-digit as it scales (fmeg_ebit_margin)",
+     "cash conversion and working capital stay healthy (operating_cash_flow_quarter, working_capital_days)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "a core KPI R a second quarter running with margin guidance cut",
+     "W&C no longer the majority of revenue",
+     "CIRP restarted against the company or another governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "ticker": "GVT&D",
+ "name": "GE Vernova T&D India",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "All 7 hard checks pass. Liquidity % days 96.6102 vs >=90; Rs 10 lakh % of avg daily value 0.0299 vs <20; % of least-traded day 0.1102 vs <50; MF holding 16.2633 vs >=2.5; SDP 0.016 vs <0.2; pledge n/a. Soft flags only: fwd_pe_2y_smart_est 54.6427 vs 52.8981; value_score 0.3165 vs 0.49325",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 24,381 mn (Q2 FY27)",
+   "guidance_or_trend": "py 16,060 (Q2 FY26) +51.8% (d); pq 11,370 (Q1 FY27) +114.4% (d); Q1 FY27 was -29.8% YoY (d), so not two weak quarters running",
+   "source": "B Q2 FY27, deck p.8, p.6, 30-Oct-2026"
+  },
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 24,381 mn",
+   "guidance_or_trend": "same comparators; base annual order target Rs 70-80 bn kept (concall p.19)",
+   "source": "B Q2 FY27, deck p.8; guidance_base_annual_order_target"
+  },
+  {
+   "kpi": "Order intake, quarter",
+   "kpi_id": "order_intake_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 24,381 mn",
+   "guidance_or_trend": "same row as order_inflow",
+   "source": "B, deck p.8"
+  },
+  {
+   "kpi": "Order intake, H1",
+   "kpi_id": "order_intake_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 35,751 mn (H1 FY27)",
+   "guidance_or_trend": "py 32,259 (H1 FY26) +10.8% (d); pq not printed; pro rata of Rs 70-80 bn is 35,000-40,000 (d): bottom of range",
+   "source": "B H1 FY27, deck p.8, p.6"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 214,432 mn (Sep-26)",
+   "guidance_or_trend": "pq 209.3 bn (Jun'26) +2.5% (d); pye 214.6 bn (31-Mar-2026) -0.1% (d); py not disclosed; H1 book-to-bill 0.93x (d); excludes Barmer HVDC",
+   "source": "B Sep-26, deck p.8, p.4"
+  },
+  {
+   "kpi": "Order backlog",
+   "kpi_id": "order_backlog",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 214,432 mn",
+   "guidance_or_trend": "same row as order_book",
+   "source": "B, deck p.8"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+32% YoY",
+   "guidance_or_trend": "py 15,385 +31.8% (d); pq 18,361 +10.4% (d); guidance more than 30% average over three years; growth decelerating on screener series (39, 58, 42, 38, 32)",
+   "source": "B, deck p.4, p.7; pack s.2"
+  },
+  {
+   "kpi": "Revenue, quarter",
+   "kpi_id": "revenue_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 20,270 mn",
+   "guidance_or_trend": "as revenue_growth",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "Revenue, H1",
+   "kpi_id": "revenue_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 38,631 mn",
+   "guidance_or_trend": "py 28,686 (H1 FY26) +34.7% (d); above the more-than-30% guide",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "27.1%",
+   "guidance_or_trend": "py 25.8 (+1.3 pp (d)); pq 25.1 (+2.0 pp (d)); guidance full-year mid-20s kept",
+   "source": "B Q2 FY27, deck p.7; guidance_full_year_ebitda_margin"
+  },
+  {
+   "kpi": "EBITDA margin, quarter",
+   "kpi_id": "ebitda_margin_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "27.1%",
+   "guidance_or_trend": "same row as ebitda_margin",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "EBITDA margin, H1",
+   "kpi_id": "ebitda_margin_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "26.2%",
+   "guidance_or_trend": "py 27.3 (H1 FY26) -1.1 pp (d); above mid-20s guide but lower YoY",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "Gross margin",
+   "kpi_id": "gross_margin_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "44.5%",
+   "guidance_or_trend": "py 43.6; pq 41.3; no gross-margin guidance (concall p.13)",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "A",
+   "number": "Programme about Rs 10 bn, about 20% incurred",
+   "guidance_or_trend": "py/pq not disclosed; guidance 'progressing'; no dates or units; Rs 10 bn vs Rs 1,100 cr differs by source",
+   "source": "B, concall Pos 05-Nov-2026"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; no basis",
+   "source": "B row empty, 30-Oct-2026"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; no basis",
+   "source": "B row empty, 30-Oct-2026"
+  },
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed as value or inflow share; backlog share under 2% (concall p.13)",
+   "guidance_or_trend": "status not_disclosed; Q1 call p.7 and Q2 call p.9 both say DC ordering not significant",
+   "source": "B row empty; concall Main Q2 p.13, p.9; Q1 p.7"
+  },
+  {
+   "kpi": "Export share of revenue",
+   "kpi_id": "export_share_revenue",
+   "shared": false,
+   "mark": "n/d",
+   "number": "32% (d 31.8%)",
+   "guidance_or_trend": "py and pq not disclosed; no guidance; no basis",
+   "source": "B, deck p.8"
+  },
+  {
+   "kpi": "Export share of intake",
+   "kpi_id": "export_share_intake",
+   "shared": false,
+   "mark": "n/d",
+   "number": "21% (d 21.0%)",
+   "guidance_or_trend": "py and pq not disclosed; no basis",
+   "source": "B, deck p.8"
+  },
+  {
+   "kpi": "Cash generation H1",
+   "kpi_id": "cash_generation_h1",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 10.1 bn (before Rs 2,560 mn dividend)",
+   "guidance_or_trend": "py not disclosed; pq empty; no guidance; no basis",
+   "source": "B, deck p.4"
+  },
+  {
+   "kpi": "Cash and equivalents",
+   "kpi_id": "cash_and_equivalents",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 32.5 bn (Sep-26), includes cash-pool lending",
+   "guidance_or_trend": "py, pq, pye not disclosed; no basis",
+   "source": "B, deck p.4"
+  },
+  {
+   "kpi": "Finance cost",
+   "kpi_id": "finance_cost_quarter",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 78 mn",
+   "guidance_or_trend": "py 22; pq 34; worse but 1.4% of EBITDA (d)",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "Profit after tax (low weight)",
+   "kpi_id": "pat_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 4,314 mn",
+   "guidance_or_trend": "py 2,995 +44.0% (d); pq 3,630 +18.8% (d)",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "PAT margin (low weight)",
+   "kpi_id": "pat_margin_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "21.3%",
+   "guidance_or_trend": "py 19.5%; pq 19.8%",
+   "source": "B, deck p.7"
+  },
+  {
+   "kpi": "EPS (low weight)",
+   "kpi_id": "code_eps_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 16.85",
+   "guidance_or_trend": "py 11.7 (Q2 FY26); pq 14.18 (Q1 FY27)",
+   "source": "B code row, screener.in 09-Dec-2026"
+  },
+  {
+   "kpi": "Balance sheet: debt",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 24 cr gross debt at 31-Mar-2026; net cash Rs 1,526.4 cr",
+   "guidance_or_trend": "FY24 42, FY25 35, FY26 24 (pack s.1)",
+   "source": "B, DB freeze 04-Dec-2026; pack s.1, s.C"
+  },
+  {
+   "kpi": "Balance sheet: cash and ST investments",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,463.4 cr at 30-Sep-2026",
+   "guidance_or_trend": "31-Mar-2026 Rs 1,550 cr (pack s.1): +913.4 cr, +58.9% (d); deck Rs 32.5 bn includes cash-pool lending (differs by Rs 7.9 bn (d))",
+   "source": "B, DB freeze 04-Dec-2026; deck p.4"
+  },
+  {
+   "kpi": "Cash flow: CFO FY26",
+   "kpi_id": "workbook_cfo_fy26",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,710 cr; FCF Rs 1,521 cr",
+   "guidance_or_trend": "FY25 CFO 904, FCF 816; CFO / net income 1.39x (d)",
+   "source": "pack s.1 (workbook)"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 0.4,
+  "vs_benchmark_pp": -5.7,
+  "stock_specific_pp": 1.7,
+  "cause": "partial only: Q2 results 30-Oct-2026, shares up to 5% on 02-Nov-2026 (news); date of the Barmer L1 rally not in pack; remainder no cause found. Infra lens (other portfolio): +1.7% 16-Sep to 03-Dec-2026, -5.0 pp vs benchmark"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pe_on_5y_avg_eps, order_book_cover (cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps)",
+  "numbers": "P/E on 5y avg EPS 288.74x (mean EPS FY22-26 15.3458); LTM EPS 58.607 = 3.819x mean; P/E LTM 78.95x; fwd P/E 1y 69.8x, 2y 54.6x; P/B 42.17x; EV/EBITDA TTM 58.57x (EV Rs 111,927.8 cr = mcap 113,454.2 + FY-end net debt -1,526.4 at 31-Mar-2026; TTM EBITDA 1,911.0 cr); order cover 2.8 years of annualised H1 revenue (d); price Rs 4,431.00 on 02-Dec-2026",
+  "reading": "Context only: at 288.7x the 5-year average EPS, how long must revenue grow above 30% and margin stay near mid-20s, and how much of that depends on data centres, which are under 2% of backlog?"
+ },
+ "gaps": [
+  "B rows working_capital_days, dc_orders, capacity_additions not_disclosed",
+  "py/pq/pye not disclosed: export_share_revenue, export_share_intake, cash_generation_h1, cash_and_equivalents; py not disclosed for order_backlog / order_book",
+  "code_pledged_pct not_found (blank = none reported)",
+  "Not in pack: cash-pool lending amount, Trench consideration and perimeter, Sep-26 gross debt, share count, any DC order value / MW / inflow share",
+  "Conflicts shown not resolved: cash Rs 32.5 bn (deck, incl cash pool) vs Rs 2,463.4 cr (DB) vs ~Rs 29.3 bn net cash (QS news); capex Rs 10 bn vs Rs 1,100 cr; US DC order Rs 1,300 cr vs Rs 1,400-1,500 cr (analyst) vs US$151 mn (~INR13bn, PL)",
+  "Profile label: tax rate 7.3% is tax as a share of revenue; effective rate 25.6% (d)",
+  "Only Q1 and Q2 FY27 concalls in pack for the guidance-miss count"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 6.0,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "A",
+     "ppt": "B",
+     "broker": "A",
+     "news": "D"
+    },
+    "quote": "Less than 2% in fact.",
+    "source": "concall Q2 FY27, Main_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json, transcript page 13, speaker Sushil Kumar, call 05-Nov-2026 (answering analyst Vijay Bhasin on DC mix in backlog); PPT deck p.6 'Grid Automation packages ... data center projects'; Motilal Oswal 31-Oct-2026 p.2 and PL Capital 31-Oct-2026 p.3 restate under 2% of backlog"
+   },
+   "mechanical_call": "EXIT",
+   "rule_fired": "AI & DC tier below medium with no dated DC order in the last 2 quarters (tier low: under 2% of backlog; US DC order unbooked; DC-project grid-automation orders unvalued)",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "Rule is DRAFT awaiting manager confirmation, and the quarter-dated DC-project grid-automation orders (deck p.6) may count as a dated DC order; manager to rule. Same approach as CGPOWER card.",
+   "why": "Every core mark is G or A with no R, and the US data-centre order (approval valid to 15-May-2027) is a dated path to a first valued DC order.",
+   "worry": "Data centres are under 2% of backlog, so the AI & DC reason for holding rests on one order that has already slipped from its Q1 FY27 timing.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "No DC order with a stated value booked and DC share of backlog still under 2% in Q3 FY27 results (threshold proposed)",
+     "kpi": "DC orders",
+     "kpi_id": "dc_orders",
+     "kpi_shared": true,
+     "threshold": "DC share of backlog under 2% and no valued DC order booked",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "US data-centre related-party approval (USD 151 mn, valid to 15-May-2027, deck p.9) lapses without a booked order",
+     "kpi": "DC orders",
+     "kpi_id": "dc_orders",
+     "kpi_shared": true,
+     "threshold": "no booking by approval expiry",
+     "date": "15-May-2027",
+     "action": "EXIT"
+    },
+    {
+     "text": "Backlog at Dec-26 below the Sep-26 level (H1 book-to-bill 0.93x) (threshold proposed)",
+     "kpi": "Order book",
+     "kpi_id": "order_book",
+     "kpi_shared": true,
+     "threshold": "below Rs 214,432 mn",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Grid-equipment maker converting a Rs 214,432 mn backlog at a mid-20s EBITDA margin, with data-centre exposure small today (under 2% of backlog) and resting on one pending US related-party transformer order",
+    "drivers": [
+     "DC orders and DC share of backlog (dc_orders)",
+     "Order inflow and book convert to revenue (order_inflow_book, revenue_growth)",
+     "EBITDA margin holds near the mid-20s guide (ebitda_margin)",
+     "Capacity additions on schedule (capacity_additions, not disclosed)"
+    ],
+    "kill_criteria": [
+     "US data-centre approval lapses 15-May-2027 with DC still under 2% of backlog",
+     "Two core KPIs R",
+     "Theme tier still low at Q4 FY27 results (by 30-May-2027, regulatory deadline)"
+    ],
+    "status": "proposed",
+    "proposed_new": "None needed for the business; manager to decide whether it belongs in AI & DC or only in Infra"
+   }
+  }
+ ]
+}

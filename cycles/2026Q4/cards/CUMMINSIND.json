@@ -1,0 +1,282 @@
+{
+ "ticker": "CUMMINSIND",
+ "name": "Cummins India Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 checks pass; liquidity % days 100 vs >=90; Rs10L/avg value 0.034 vs <20; vs least-traded day 0.1221 vs <50; MF 14.3326 vs >=2.5; SDP 0.0105 vs <0.2; pledge n/a vs <39.4469 / <17.1442. Soft fails (context): change_1m -0.0379 vs -0.03469; change_6m -0.2475 vs -0.21094; stg_score 0.7707 vs 1.1653; value_score 0.3851 vs 0.49325; momentum_score 0.6007 vs 0.70165",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "15.3% (operating profit Rs 506 cr)",
+   "guidance_or_trend": "py 21.9% (Q2 FY26); pq 18.0% (Q1 FY27); -6.6 pp YoY (d); Q1 FY27 18.0% vs 21.5% a year ago (d, pack s.2), so worse YoY two quarters running; no company margin guidance ('I can't provide any forward-looking statements in terms of where margins will go')",
+   "source": "broker Q2FY27 (Mirae, 2026-11-17) p.2; concall Q2FY27 transcript (2026-11-16) p.4"
+  },
+  {
+   "kpi": "Operating margin (OPM)",
+   "kpi_id": "operating_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "15.3%",
+   "guidance_or_trend": "same line as ebitda_margin; py 21.9%; pq 18.0%",
+   "source": "broker Q2FY27 (Mirae, 2026-11-17) p.2"
+  },
+  {
+   "kpi": "Gross margin",
+   "kpi_id": "gross_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "32.1%",
+   "guidance_or_trend": "py 36.5% (Q2 FY26); pq 33.5% (Q1 FY27); Q1 FY27 down 350 bps YoY (manager note, pack s.9): worse YoY two quarters running",
+   "source": "broker Q2FY27 (Mirae, 2026-11-17) p.2; pack s.9"
+  },
+  {
+   "kpi": "Power-gen segment growth",
+   "kpi_id": "powergen_segment_growth",
+   "shared": true,
+   "mark": "A",
+   "number": "domestic power-gen Rs 1,308 cr, -2% YoY",
+   "guidance_or_trend": "pq -8% QoQ; py Rs 1,340 cr, pq Rs 1,424 cr (PL p.3, d); Q1 FY27 +34.8% YoY (d); H1 FY27 +14.0% (PL p.3); first YoY fall in the trend shown; no guidance",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.3; PL Capital 2026-11-16 p.3"
+  },
+  {
+   "kpi": "DC share of power-gen sales",
+   "kpi_id": "dc_share_powergen_orders",
+   "shared": true,
+   "mark": "A",
+   "number": "between 30% and 40% of power-gen sales = Rs 392-523 cr (d)",
+   "guidance_or_trend": "py/pq not disclosed in B; Q1 FY27 40% = Rs 570 cr (d, manager note), so Q2 DC revenue lower than Q1 at every point of the range (-8% to -31%, d); no guidance",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.8, p.11, p.14; PL p.1, p.3; pack s.9"
+  },
+  {
+   "kpi": "Data-centre share of power-gen",
+   "kpi_id": "data_centre_share_of_power_gen",
+   "shared": false,
+   "mark": "A",
+   "number": "between 30% and 40%",
+   "guidance_or_trend": "same statement as dc_share_powergen_orders; no py/pq in B",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.8"
+  },
+  {
+   "kpi": "Total sales",
+   "kpi_id": "total_sales",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 3,301 cr",
+   "guidance_or_trend": "py 3,170 (+4.1%, d); pq 3,426 (-3.6%, d); H1 FY27 +10.7% (d)",
+   "source": "broker Q2FY27 (Mirae, 2026-11-17) p.2; pack s.2"
+  },
+  {
+   "kpi": "Distribution sales",
+   "kpi_id": "distribution_sales",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 900 cr, +13% YoY, +2% QoQ",
+   "guidance_or_trend": "py Rs 796 cr (PL p.3); Q1 call summary (paraphrase) expected about 20% growth; below that pace",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.3-4; PL p.3; pack s.4"
+  },
+  {
+   "kpi": "Industrial domestic sales",
+   "kpi_id": "industrial_domestic_sales",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 406 cr, +5% YoY, -11% QoQ",
+   "guidance_or_trend": "py Rs 387 cr (PL p.3); H1 +7.3%; rail/marine/compressor timing per management",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.4; PL p.3"
+  },
+  {
+   "kpi": "Exports",
+   "kpi_id": "exports_sales",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 555 cr, +2% YoY, +6% QoQ",
+   "guidance_or_trend": "HHP exports -4% YoY, -10% QoQ; LHP +3% YoY, +25% QoQ; 'we still expect a solid export performance going forward' (qualitative); H1 +0.7% (PL p.3)",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.3-4, p.8; PL p.3"
+  },
+  {
+   "kpi": "Profit before tax",
+   "kpi_id": "pbt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 641 cr",
+   "guidance_or_trend": "py 824 (-22.2%); pq 787 (-18.5%); before exceptional Rs 55 cr: 586 vs py 766 and pq 697 (d)",
+   "source": "broker Q2FY27 (Mirae, 2026-11-17) p.2"
+  },
+  {
+   "kpi": "Adjusted PAT",
+   "kpi_id": "adjusted_pat",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 453 cr",
+   "guidance_or_trend": "py 564 (-19.8%); pq 519 (-12.9%)",
+   "source": "broker Q2FY27 (Mirae, 2026-11-17) p.2"
+  },
+  {
+   "kpi": "Profit, reported",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 507 cr; EPS 18.3",
+   "guidance_or_trend": "py 622, EPS 22.45 (-18.5%, d); pq 609, EPS 21.98 (-16.7%, d)",
+   "source": "kpi_values.csv code rows, screener.in 2026-12-09"
+  },
+  {
+   "kpi": "Export mix by region",
+   "kpi_id": "export_geography_mix",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Europe 29%, LAU 28%, APAC 22%, Middle East 15%",
+   "guidance_or_trend": "py/pq/pye not disclosed; no guidance: no basis",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.9"
+  },
+  {
+   "kpi": "Industrial split",
+   "kpi_id": "industrial_split",
+   "shared": false,
+   "mark": "n/d",
+   "number": "construction 131, rail 117, compressor 54, mining 49, marine 27 (Rs cr)",
+   "guidance_or_trend": "py/pq not disclosed; no guidance: no basis",
+   "source": "concall Q2FY27 transcript (2026-11-16) p.10"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed (infra KPI listed in pack s.10)",
+   "source": "kpi_values.csv row empty"
+  },
+  {
+   "kpi": "Power / infra share of revenue",
+   "kpi_id": "power_infra_share",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed (infra KPI listed in pack s.10)",
+   "source": "kpi_values.csv row empty"
+  },
+  {
+   "kpi": "Balance sheet: net cash",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "A",
+   "number": "net cash Rs 3,937 cr at 2026-03-31; cash and ST investments Rs 3,838.45 cr at 2026-09-30",
+   "guidance_or_trend": "cash down Rs 136 cr (3.4%, d) from FY-end Rs 3,974 cr; debt Rs 36.51 cr at FY-end; Sep-26 debt not in pack",
+   "source": "DB freeze 2026-12-04; pack s.1"
+  },
+  {
+   "kpi": "Cash flow: operating cash flow",
+   "kpi_id": "ocf",
+   "shared": false,
+   "mark": "n/d",
+   "number": "news: OCF about Rs 1,020 cr (+37%), FCF about Rs 930 cr (+48%), period not stated",
+   "guidance_or_trend": "no B row and no company document: no basis; context only",
+   "source": "DB news 2026-11-18"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -13.4,
+  "vs_benchmark_pp": -19.5,
+  "stock_specific_pp": -0.8,
+  "cause": "stock-specific part -0.8 pp: no cause found. Main fall dated 2026-11-05 (stock down 14.7% after Q2 results of 2026-11-04, plus AI data-centre selloff; news), counted in the sub-sector part (-18.7 pp); power_backup has one held name"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pe_on_5y_avg_eps + end_market_sales_growth",
+  "numbers": "P/E on 5y avg EPS 72.37x (mean EPS FY22-26 59.19); LTM EPS 1.43x that mean; P/E LTM 52.73x; EV/EBITDA TTM 47.88x (EV Rs 114,809.6 cr, FY-end net cash Rs 3,937.3 cr at 2026-03-31, TTM EBITDA Rs 2,398 cr); Q2 EBITDA x4 gives 56.7x (d); P/B 14.01x; dividend yield 1.53%; workbook 2026-12-02",
+  "reading": "Q2 EBITDA -27% YoY and OPM 15.3%: the broker FY27E (revenue Rs 14,153 cr, OPM 18.0%) needs H2 revenue +22.4% (d) at about 19.2% OPM (d). Power-gen ex-DC growth cannot be computed from company numbers (year-ago DC share not disclosed). Context only."
+ },
+ "gaps": [
+  "Q2 FY27 investor presentation not posted; concall from screener.in transcript (not in S3)",
+  "order_inflow_book and power_infra_share not_disclosed; no DC order value, MW, customer or order book; no FY27 sales or margin guidance; lead time and QSK60 capacity not shared",
+  "py/pq not in B for segment lines, DC share, export mix, industrial split; segment py/pq from PL p.3 and Q1 DC figures from manager note (pack s.9), not company documents",
+  "powergen_segment_growth row prints '2%' without sign; call says decrease",
+  "nature and tax effect of Rs 55 cr exceptional item not in pack; size of CFO's management cross-charge one-off not quantified",
+  "Q1 PBT before exceptionals: manager note Rs 721 cr vs B-derived 697 (787-90); shown, not resolved",
+  "news theme says company anticipates high-teen powergen growth and ~20% margins; call transcript has no such statement; speaker not identified",
+  "no Sep-26 debt, no cash-flow statement, no working-capital days; news OCF/FCF has no stated period; code_pledged_pct not_found"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 7.3,
+   "subsector": "power_backup",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "D",
+     "broker": "A",
+     "news": "A"
+    },
+    "quote": "our data center continues to be about between 30% and 40% of our power gen sales",
+    "source": "concall Q2FY27 transcript_Nov_2026.txt p.8 (MD Gbile Adewunmi, call 2026-11-16); PL Capital 2026-11-16 p.1; DB news 2026-11-18. Tier derived: Rs 392-523 cr = 12.1%-16.1% of Rs 3,247 cr company sales (d)"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R: ebitda_margin R (worse YoY two quarters running); powergen_segment_growth A and dc_share_powergen_orders A, so not two core R; no company margin guidance to cut, so the second-quarter-R-plus-guidance-cut EXIT line is not met",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "DC is still 30-40% of power-gen sales with demand described as robust, but margin has fallen two quarters running with no company outlook and the price hikes have not yet shown in the numbers.",
+   "worry": "OPM 15.3% (-658 bps YoY) while DC revenue is below Q1 at every point of the stated range (Rs 392-523 cr vs about Rs 570 cr, d).",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 OPM below 15.3% despite price hikes (gross margin below 32.1% is the early sign)",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "OPM < 15.3%",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Domestic power-gen sales down YoY again in Q3 FY27 (second core KPI R)",
+     "kpi": "Power-gen segment growth",
+     "kpi_id": "powergen_segment_growth",
+     "kpi_shared": true,
+     "threshold": "YoY < 0%",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "EXIT"
+    },
+    {
+     "text": "DC share of power-gen below the floor of the stated range, or no share given at Q3",
+     "kpi": "DC share of power-gen sales",
+     "kpi_id": "dc_share_powergen_orders",
+     "kpi_shared": true,
+     "threshold": "DC share < 30%",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Cummins India is a genset and engine maker with data centres at 30-40% of domestic power-gen sales; the AI & DC seat holds if DC genset demand stays strong while price hikes win back a margin that fell to 15.3%.",
+    "drivers": [
+     "DC share holds at 30% or more of power-gen sales (dc_share_powergen_orders)",
+     "power-gen sales return to YoY growth (powergen_segment_growth)",
+     "price hikes lift margin from 15.3% OPM and 32.1% GPM (ebitda_margin, gross_margin)",
+     "QSK60 supply eases (qualitative, guidance_capacity_qsk60_suppliers)"
+    ],
+    "kill_criteria": [
+     "ebitda_margin below 15.3% and power-gen sales down YoY in the same quarter (two core KPIs R)",
+     "DC share below 30% with no named or dated DC order for two quarters (tier to low)",
+     "explicit withdrawal of the FY27 double-digit revenue outlook"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

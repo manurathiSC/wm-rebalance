@@ -1,0 +1,348 @@
+{
+ "ticker": "ADANIPORTS",
+ "name": "Adani Ports and Special Economic Zone Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass (workbook 2026-12-02): liquidity days 91.5254 (>=90), Rs 10 lakh as % of avg daily value 0.0194 (<20), as % of least-traded day 0.0638 (<50), MF holding 4.9466 (>=2.5), SDP 0.0319 (<0.2), pledge n/a (blank = none reported); PTT, ASM, GSM clear",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Cargo volume",
+   "kpi_id": "cargo_volume",
+   "shared": true,
+   "mark": "n/d",
+   "number": "No Q2 FY27 MMT figure (row status not_disclosed)",
+   "guidance_or_trend": "No guidance and no py / pq / pye in B. Context only, not a mark: concall summary says domestic volume growth 'was running in double digits by October 28'; news items give monthly cargo (Oct-26 51 MMT, +27% YoY; Nov-26 50 MMT, +22%; 8M FY27 381 MMT, +17%; pack s.8, 2026-11-02 and 2026-12-02)",
+   "source": "B row cargo_volume (not_disclosed, 2026-11-02); pack s.4; pack s.8"
+  },
+  {
+   "kpi": "Capacity additions",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "A",
+   "number": "18 million metric tonnes (Paradip expansion completed), Q2 FY27",
+   "guidance_or_trend": "Guidance: 1 bn tonnes per year by FY31, 'potentially slightly ahead of 2031 if execution remains on track' (guidance_port_capacity). py / pq not disclosed. Delivered: Paradip 18 MT. Pending: CT5 Mundra 'in the coming weeks' (not started at 2-Nov-2026). Current total capacity and the FY27 addition target are not in the pack, so progress to 1 bn cannot be sized: in line, not beating",
+   "source": "B row capacity_additions, Pos 6aea, 2026-11-02; guidance_port_capacity"
+  },
+  {
+   "kpi": "EBITDA margin / per tonne (domestic ports margin)",
+   "kpi_id": "ebitda_margin_per_tonne",
+   "shared": true,
+   "mark": "A",
+   "number": "Domestic ports EBITDA margin 72.5% Q2 FY27 (no per-tonne figure printed)",
+   "guidance_or_trend": "pq 74% (Q1 FY27 'industry-leading 74% EBITDA margin', Q1 summary, pack s.4) so -1.5 pp (d 72.5 - 74); py not disclosed. Consolidated OPM 60% vs py 58% and pq 58% (code_opm_pct) is better. Margin guidance is 'assumption-based rather than formulaic'",
+   "source": "B row ebitda_margin_per_tonne, Pos 6aea, 2026-11-02; pack s.4 Q1 summary; B row code_opm_pct"
+  },
+  {
+   "kpi": "Leverage, net debt / EBITDA",
+   "kpi_id": "net_debt_to_ebitda",
+   "shared": true,
+   "mark": "G",
+   "number": "1.8x (reported, pre-Evos; Q2 FY27 per concall bullet and web fact 2026-10-28)",
+   "guidance_or_trend": "pq 1.9x (Q1 FY27, Q1 summary, pack s.4); pye 2.0x (31-Mar-2026, broker p.5); ceiling 2.5x (profile guidance, guidance_evos_leverage). Improving and well under the ceiling. Forward view is separate: pro forma 2.76x at Evos closing (row below)",
+   "source": "B row net_debt_to_ebitda, Pos 6aea, 2026-11-02; pye broker p.5; pack s.4 Q1 summary"
+  },
+  {
+   "kpi": "Consolidated revenue (also code_sales)",
+   "kpi_id": "consolidated_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 11,340 cr Q2 FY27 (up 24% per concall)",
+   "guidance_or_trend": "py 9,167 (Q2 FY26) +23.7% (d); pq 10,821 (Q1 FY27) +4.8% (d). FY27 guide Rs 44,000-46,000 cr (raised by Rs 1,000 cr). H1 Rs 22,161 cr (d 10,821 + 11,340) = 48.2-50.4% of the guide (d)",
+   "source": "B rows consolidated_revenue (OverallSummary 6aea, 2026-11-02) and code_sales (quarterly.csv, 2026-12-09)"
+  },
+  {
+   "kpi": "Consolidated EBITDA (also code_operating_profit)",
+   "kpi_id": "consolidated_ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 6,807 cr Q2 FY27, margin 60.0% (d 6,807 / 11,340)",
+   "guidance_or_trend": "Concall says up 23% YoY; code row py 5,340 (Q2 FY26) gives +27.5% (d): both shown, see Data gaps. pq 6,253 (Q1 FY27, screener) +8.9% (d); Q1 summary prints 6,541 for Q1 (+4.1% (d)). FY27 guide Rs 26,000-26,500 cr (raised by Rs 1,000 cr). H1 Rs 13,060 cr (d, screener) = 49.3-50.2% of the guide; Rs 13,348 cr (d, Q1 summary figure) = 50.4-51.3%",
+   "source": "B rows consolidated_ebitda (2026-11-02), code_operating_profit (quarterly.csv, 2026-12-09); pack s.4 Q1 summary"
+  },
+  {
+   "kpi": "Consolidated EBITDA margin",
+   "kpi_id": "code_opm_pct",
+   "shared": false,
+   "mark": "G",
+   "number": "60% Q2 FY27",
+   "guidance_or_trend": "py 58% (Q2 FY26); pq 58% (Q1 FY27)",
+   "source": "B row code_opm_pct, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "International ports revenue",
+   "kpi_id": "international_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,839 cr Q2 FY27, 16.2% of consolidated revenue (d 1,839 / 11,340)",
+   "guidance_or_trend": "Up 71% YoY per concall (py and pq values not printed; the printed growth is the trend basis). Colombo-led; capacity doubling 1.6 to 3.2 mn TEU is guided",
+   "source": "B row international_revenue, Pos 6aea, 2026-11-02"
+  },
+  {
+   "kpi": "International ports EBITDA",
+   "kpi_id": "international_ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 878 cr Q2 FY27, margin 47.7% (d 878 / 1,839), 12.9% of consolidated EBITDA (d 878 / 6,807)",
+   "guidance_or_trend": "Year-ago margin 24.2% (concall), 'more than tripled' EBITDA. Guide: no entity-by-entity margin view for 1-2 more quarters; Australia 1-2% band; Haifa a drag",
+   "source": "B row international_ebitda, Pos 6aea, 2026-11-02"
+  },
+  {
+   "kpi": "Domestic ports EBITDA margin",
+   "kpi_id": "domestic_ebitda_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "72.5% Q2 FY27",
+   "guidance_or_trend": "pq 74% (Q1 summary, pack s.4) so -1.5 pp (d); py not disclosed. Summary says margins 'held'; the Q1 figure says it slipped a little",
+   "source": "B row domestic_ebitda_margin, Pos 6aea, 2026-11-02; pack s.4 Q1 summary"
+  },
+  {
+   "kpi": "Domestic ports revenue growth",
+   "kpi_id": "domestic_revenue_growth",
+   "shared": false,
+   "mark": "A",
+   "number": "+13% YoY Q2 FY27",
+   "guidance_or_trend": "Slowest segment (consolidated +24%, logistics +21%, marine +57%, international +71%). Prior growth not printed, so the direction of growth is not testable. News (pack s.8, 2026-12-08) says domestic market-share gains slowed; context only",
+   "source": "B row domestic_revenue_growth, Pos 6aea, 2026-11-02"
+  },
+  {
+   "kpi": "Logistics revenue growth",
+   "kpi_id": "logistics_revenue_growth",
+   "shared": false,
+   "mark": "G",
+   "number": "+21% YoY Q2 FY27",
+   "guidance_or_trend": "Container volumes 'rebounded 15% sequentially' (concall Delivered list); margin guide 'around current levels'. Prior growth not printed",
+   "source": "B row logistics_revenue_growth, Pos 6aea, 2026-11-02; pack s.4 Delivered"
+  },
+  {
+   "kpi": "Marine revenue growth",
+   "kpi_id": "marine_revenue_growth",
+   "shared": false,
+   "mark": "A",
+   "number": "+57% YoY revenue; EBITDA +32% YoY (Q2 FY27)",
+   "guidance_or_trend": "EBITDA grew 25 pp less than revenue (d 57 - 32): margin diluted. Concall: 'Marine EBITDA margins deteriorated in July and August because vessels could not transit the Strait of Hormuz'; improving from September. Prior growth not printed",
+   "source": "B row marine_revenue_growth, Pos 6aea and Neg 6aea, 2026-11-02"
+  },
+  {
+   "kpi": "Fleet",
+   "kpi_id": "fleet_vessels",
+   "shared": false,
+   "mark": "n/d",
+   "number": "138 vessels (Q2 FY27, as stated)",
+   "guidance_or_trend": "py, pq, pye all 'not disclosed' in B; no guidance. No basis, no grade",
+   "source": "B row fleet_vessels, Pos 6aea, 2026-11-02"
+  },
+  {
+   "kpi": "Pro forma net debt / EBITDA after Evos",
+   "kpi_id": "pro_forma_net_debt_to_ebitda_evos",
+   "shared": false,
+   "mark": "A",
+   "number": "2.76x pro forma at closing (not yet closed)",
+   "guidance_or_trend": "Guide: back to the 2.5x target by end-FY27 (Plan 6aef); another bullet says 'next year' (profile flag). Above target at closing, recovery back-ended. py / pq not applicable",
+   "source": "B row pro_forma_net_debt_to_ebitda_evos, OverallSummary 6aef, 2026-11-02; guidance_evos_leverage"
+  },
+  {
+   "kpi": "Port capacity target",
+   "kpi_id": "capacity_target_mntpa",
+   "shared": false,
+   "mark": "n/d",
+   "number": "1 bn tonnes per year by FY31 (target)",
+   "guidance_or_trend": "Forward target, no result to mark; progress is read through capacity_additions",
+   "source": "B row capacity_target_mntpa, Pos 6aea, 2026-11-02"
+  },
+  {
+   "kpi": "Total debt (FY-end)",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 63,399 cr at 31-Mar-2026",
+   "guidance_or_trend": "FY25 51,454 (pack s.1) so +23.2% (d). Later dated company figure: gross debt Rs 57,717 cr at 30-Sep-2026 (web fact, freepressjournal.in 2026-10-28, context only, not a KPI value) is lower than FY-end",
+   "source": "B row code_total_debt (DB freeze 2026-12-04); pack s.1"
+  },
+  {
+   "kpi": "Cash and ST investments",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 10,927.5 cr at 30-Sep-2026",
+   "guidance_or_trend": "31-Mar-2026 Rs 11,904 cr (pack s.1) so -8.2% (d)",
+   "source": "B row code_cash_st_investments (DB freeze 2026-12-04); pack s.1"
+  },
+  {
+   "kpi": "Operating cash flow FY26 (workbook)",
+   "kpi_id": "workbook_cfo_fy26",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 20,429 cr FY26",
+   "guidance_or_trend": "FY25 18,533 so +10.2% (d); 1.6x FY26 net income 12,806 (d)",
+   "source": "workbook (pack s.1), 2026-12-02"
+  },
+  {
+   "kpi": "Free cash flow FY26 (workbook)",
+   "kpi_id": "workbook_fcf_fy26",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 5,109 cr FY26",
+   "guidance_or_trend": "FY25 10,484 so -51.3% (d): capex step-up (broker: FY26 capex 15,320 cr, FY27E 17,843 cr, broker p.5)",
+   "source": "workbook (pack s.1), 2026-12-02; broker p.5"
+  },
+  {
+   "kpi": "Net profit (low weight)",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,682 cr Q2 FY27",
+   "guidance_or_trend": "py 3,120 +18.0% (d); pq 3,650 +0.9% (d)",
+   "source": "B row code_net_profit, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "Profit before tax",
+   "kpi_id": "code_pbt",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 4,466 cr",
+   "guidance_or_trend": "py 3,690 +21.0% (d); pq 4,307 +3.7% (d)",
+   "source": "B row code_pbt, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "EPS, quarter",
+   "kpi_id": "code_eps_quarter",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 15.72",
+   "guidance_or_trend": "py 14.39 +9.2% (d); pq 15.71 +0.1% (d). EPS growth is half of net profit growth (+18.0% (d)); the screener EPS series does not reconcile with net profit (see Data gaps)",
+   "source": "B row code_eps_quarter, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "Other income",
+   "kpi_id": "code_other_income",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 378 cr",
+   "guidance_or_trend": "py 837 -54.8% (d); pq 853 -55.7% (d). Share of PBT 8.5% (d 378 / 4,466) vs 22.7% a year ago (d 837 / 3,690). Screener figure (no deck posted)",
+   "source": "B row code_other_income, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "Depreciation",
+   "kpi_id": "code_depreciation",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,713 cr",
+   "guidance_or_trend": "py 1,264 +35.5% (d), faster than revenue +23.7% (d); pq 1,711 +0.1% (d). New assets (Colombo, NQXT) entering the base",
+   "source": "B row code_depreciation, quarterly.csv, 2026-12-09"
+  },
+  {
+   "kpi": "Interest",
+   "kpi_id": "code_interest",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,006 cr",
+   "guidance_or_trend": "py 1,223 -17.7% (d); pq 1,087 -7.5% (d)",
+   "source": "B row code_interest, quarterly.csv, 2026-12-09"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 10.9,
+  "vs_benchmark_pp": 4.2,
+  "stock_specific_pp": 4.2,
+  "cause": "no single dated cause isolated; Q2 results 2026-10-28 with raised FY27 guide, all-time high Rs 1,921 on 2026-11-04 and Evos BV deal announced 2026-11-05 fall in the window; link to the +4.2 pp not tested (sub-sector 0.0 pp)"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm (cross-check ev_per_tonne, pe_on_5y_avg_eps)",
+  "numbers": "mcap Rs 427,154 cr (2026-12-02); net debt Rs 51,495.5 cr (31-Mar-2026); EV Rs 478,649.5 cr (d); TTM EBITDA Rs 24,866 cr (Dec-25..Sep-26); EV/EBITDA TTM 19.25x; P/E LTM 31.35x; P/E on 5y avg EPS 45.27x (LTM EPS 1.489x the 5y mean); P/B 4.44x; dividend yield 0.39% (2026-12-09); Evos excluded (not closed)",
+  "reading": "ev_per_tonne not computed (capacity not in pack); question is whether 19.25x TTM (about 19.0x (d) on 30-Sep-26 net debt of web-sourced Rs 45,215 cr) needs the FY27 guide beaten, CT5/Colombo/Vizhinjam on time and Evos deleveraging to 2.5x"
+ },
+ "gaps": [
+  "PPT for Q2FY27 not posted: no deck segment tables, no deck check on other income / depreciation / tax",
+  "cargo_volume not_disclosed (no Q2 MMT in concall summary or broker): core KPI marked n/d",
+  "py / pq not disclosed for most extract rows (consolidated and segment lines, domestic margin, capacity, fleet): trend rests on printed YoY growth or the Q1 summary",
+  "Q2 FY27 consolidated EBITDA growth: concall +23% vs +27.5% (d) from screener py 5,340; Q1 FY27 EBITDA 6,541 (Q1 summary) vs 6,253 (screener)",
+  "FY27 EBITDA guide upper end: Rs 26,500 cr (concall summary, profile) vs Rs 27,000 cr (QS BOS, news 2026-12-08); concall figure used",
+  "FY26 net debt: DB Rs 51,495.5 cr (63,399 debt) vs broker Rs 46,620 cr (d, 466,195 mn; debt 55,103 cr): not resolved, DB used per pack C",
+  "workbook FY26 operating profit 17,143 cr vs screener four-quarter sum 22,641 cr (d) vs broker EBITDA 22,851 cr: workbook op-profit series not used",
+  "code_pledged_pct not_found (blank = none reported)",
+  "Evos closing date, acquisition debt and absolute FY27 capex guide not in pack; domestic / logistics / marine segment levels not in documents; receivable and working-capital days not in pack",
+  "no net-debt / EBITDA py or pq in B; Q1 1.9x from the Q1 summary; Evos 2.76x timing differs between bullets (end-FY27 vs next year)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 6.61,
+   "subsector": "ports (review group ports_airports)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "International ports are 16.2% of Q2 FY27 consolidated revenue (d 1,839 / 11,340); domestic port revenue level is not in the documents; ADANIPORTS is on the ports include list and GICS is Marine Ports & Services",
+    "source": "profile segments (Pos 6aea); config/sectors/infra.yaml ports.include; pack s.1"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R (cargo_volume n/d, capacity_additions A, ebitda_margin_per_tonne A, net_debt_to_ebitda G), no hard check fails, no governance event of the listed kinds",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "FY27 guide raised on a broad-based quarter, leverage down to 1.8x and no core KPI is R",
+   "worry": "Evos takes leverage to 2.76x pro forma while the domestic margin slips and the stock carries group-level governance noise (QS news dimension capped at 3)",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Evos closes and leverage is reported above the 2.76x pro forma, or the path back to 2.5x by end-FY27 is dropped or moved to a later year",
+     "kpi": "Net debt / EBITDA",
+     "kpi_id": "net_debt_to_ebitda",
+     "kpi_shared": true,
+     "threshold": "above 2.76x, or no path to 2.5x by 31-Mar-2027",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 domestic ports EBITDA margin below 72.5% again, or the FY27 revenue guide (Rs 44,000-46,000 cr) or EBITDA guide (Rs 26,000-26,500 cr) cut",
+     "kpi": "EBITDA margin / per tonne",
+     "kpi_id": "ebitda_margin_per_tonne",
+     "kpi_shared": true,
+     "threshold": "domestic margin < 72.5% or any FY27 guide cut",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Marine EBITDA growth again 25 pp or more below marine revenue growth in Q3 FY27 (Q2: +32% vs +57%), after the Hormuz disruption",
+     "kpi": "Marine revenue growth",
+     "kpi_id": "marine_revenue_growth",
+     "kpi_shared": false,
+     "threshold": "EBITDA growth lags revenue growth by >= 25 pp",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Largest Indian port platform: volume x tariff domestic ports at a 72.5% margin fund capacity toward 1 bn tonnes by FY31, with Colombo and Evos adding earnings, on a balance sheet that stays under 2.5x",
+    "drivers": [
+     "domestic port margin and capacity delivery: CT5, Vizhinjam, Paradip (ebitda_margin_per_tonne, capacity_additions)",
+     "international ports earnings: Colombo ramp (international_ebitda)",
+     "leverage path through Evos (net_debt_to_ebitda, pro_forma_net_debt_to_ebitda_evos)",
+     "FY27 guide delivery (consolidated_revenue, consolidated_ebitda)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "a core KPI R for a second quarter with the related guide cut or withdrawn",
+     "leverage above 2.76x with no dated path to 2.5x",
+     "governance event: auditor resignation, regulator order on accounts, promoter fraud, pledge invoked"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

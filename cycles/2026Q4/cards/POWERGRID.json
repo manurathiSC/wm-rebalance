@@ -24,9 +24,9 @@
    "kpi": "Project wins (TBCB)",
    "kpi_id": "project_wins_tbcb",
    "shared": true,
-   "mark": "G",
+   "mark": "n/d",
    "number": "H1 FY27 annual tariff Rs 8,107 cr (definition_changed: H1 to 31-Oct-26)",
-   "guidance_or_trend": "py not disclosed; Q1 won 6 of 19; pipeline Rs 67,233 cr",
+   "guidance_or_trend": "no basis: no guidance; py not disclosed; pq, pye empty. Level: bidding pipeline Rs 67,233 cr (31-Oct-26); Q1 FY27 summary 6 of 19 bid projects won (count, not like-for-like). definition_changed (H1 to 31-Oct-26)",
    "source": "ppt_Nov_2026.txt p.12, p.14, 2026-11-03"
   },
   {
@@ -132,18 +132,18 @@
    "kpi": "Works in hand",
    "kpi_id": "works_in_hand",
    "shared": false,
-   "mark": "G",
+   "mark": "n/d",
    "number": "Rs 2.20 lakh cr at 30-Sep-26",
-   "guidance_or_trend": "py, pq not in B; broker says +45% YoY (QS BOS, 2026-12-01)",
+   "guidance_or_trend": "no basis: py, pq, pye not disclosed; no guidance. Broker (QS BOS 2026-12-01) says up 45% YoY: broker view, not graded",
    "source": "ppt_Nov_2026.txt p.13"
   },
   {
    "kpi": "Bidding pipeline",
    "kpi_id": "bidding_pipeline",
    "shared": false,
-   "mark": "A",
+   "mark": "n/d",
    "number": "Rs 67,233 cr at 31-Oct-26",
-   "guidance_or_trend": "py, pq not disclosed; level only",
+   "guidance_or_trend": "no basis: py, pq, pye not disclosed; no guidance. Level only",
    "source": "ppt_Nov_2026.txt p.14"
   },
   {
@@ -186,9 +186,9 @@
    "kpi": "CRISIL ESG",
    "kpi_id": "esg_crisil",
    "shared": false,
-   "mark": "n/d",
+   "mark": "G",
    "number": "66 (Sep-26)",
-   "guidance_or_trend": "py, pq not disclosed",
+   "guidance_or_trend": "pye 58 (2025-26, deck p.23), +8 points (d); py, pq not disclosed",
    "source": "ppt_Nov_2026.txt p.23"
   },
   {
@@ -235,7 +235,8 @@
  },
  "gaps": [
   "dpu and leverage not disclosed",
-  "py/pq not disclosed for commissioned_ckm, commissioned_mva, works_in_hand, bidding_pipeline, tripping_per_line, project_wins_tbcb",
+  "no basis, so n/d: project_wins_tbcb, works_in_hand, bidding_pipeline (no guidance; py, pq, pye not disclosed or empty)",
+  "py/pq not disclosed, other trend used: commissioned_ckm, commissioned_mva (pq derived as H1 less Q2), tripping_per_line (py value not printed; deck says unchanged), esg_crisil (pye 58)",
   "pledge not_found (blank = none)",
   "allowed RoE, dividend plan, tariff outlook, net debt plan not in documents",
   "guidance history to count misses not in pack",
@@ -261,10 +262,10 @@
     "source": "ppt_Nov_2026.txt p.16; profile template_fit"
    },
    "mechanical_call": "HOLD",
-   "rule_fired": "no core KPI R, no hard check fails, no governance event",
+   "rule_fired": "no core KPI R (capex_capitalisation A, availability G; project_wins_tbcb, dpu, leverage n/d), no hard check fails, no governance event",
    "call": "HOLD",
    "deviation_reason": "",
-   "why": "every core mark is G or A; collections and availability strong; order book and capex guide moved up",
+   "why": "every graded core mark is G or A; collections and availability strong; capex guide raised (orderbook trend not gradable: no prior value in pack)",
    "worry": "capitalisation back-ended (H1 Rs 9,300 cr of Rs 25,000-30,000 cr guide) with land-compensation cost risk",
    "vs_weakest": "",
    "triggers": [
@@ -300,7 +301,7 @@
     "line": "Regulated transmission compounder: works in hand and pipeline convert into capitalisation and regulated base, protected by high availability and fast collections",
     "drivers": [
      "capitalisation converting works in hand (capex_capitalisation)",
-     "order wins refilling the pipeline (project_wins_tbcb, bidding_pipeline)",
+     "order wins refilling the pipeline (project_wins_tbcb, bidding_pipeline; ungraded this quarter, no comparator)",
      "availability above incentive level (availability)",
      "collections and profit growth (receivable_days, pat)"
     ],

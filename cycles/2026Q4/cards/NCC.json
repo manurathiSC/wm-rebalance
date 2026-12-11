@@ -1,0 +1,408 @@
+{
+ "ticker": "NCC",
+ "name": "NCC Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 hard checks pass (workbook 2026-12-02): liquidity days 96.6102 vs >=90; 10 lakh % of avg traded value 0.2728 vs <20; % of least-traded day 1.0128 vs <50; promoter pledge 3.7779 vs <39.4469; total pledged 0.876 vs <17.1442; MF 14.3771 vs >=2.5; SDP 0.0599 vs <0.2. Soft items (context): rs1yr score 0.6276 vs 0.7344, momentum 0.5877 vs 0.70165",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 4,838 cr (Q2 FY27)",
+   "guidance_or_trend": "py 6,223 (-22.3% d); pq 3,889 (+24.4% d); H1 8,727 vs H1 FY26 9,881 (d 3,658+6,223, deck p.15) -11.7% d; FY27 guide Rs 22,000-25,000 cr retained, H1 = 39.7% of low end (d), YTD incl Oct 11,108 = 50.5% (d); deck: inflow typically H2-weighted; FY26 inflow 31,884",
+   "source": "Q2 FY27, deck p.15, p.32, p.6; concall Pos"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 80,167 cr at 30-Sep-26",
+   "guidance_or_trend": "+11% YoY (deck p.9, p.10); pq 81,214 (Q1 call summary) -1.3% d; FY26 83,004 (deck p.17) -3.4% d; book/TTM revenue 3.50x (d 80,167/22,928); Q2 book-to-bill 0.82 (d 4,838/5,885)",
+   "source": "30-Sep-26, deck p.10, p.17, p.26; pack s.4"
+  },
+  {
+   "kpi": "Revenue growth vs guidance",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+32% YoY consolidated (Q2 FY27)",
+   "guidance_or_trend": "FY27 guide 8-10% retained; H1 +21% (deck p.12); revenue 6,042 vs py 4,585 (+31.8% d), pq 5,842 (+3.4% d)",
+   "source": "Q2 FY27, deck p.12, p.32"
+  },
+  {
+   "kpi": "EBITDA margin vs guidance",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "8.79% consolidated",
+   "guidance_or_trend": "guide 8.5-9% retained, Q2 inside band; py 8.66%, pq 9.38% (-59 bps d); H1 9.08% above band top",
+   "source": "Q2 FY27, deck p.12"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "nwc_pct_revenue",
+   "shared": true,
+   "mark": "A",
+   "number": "28% of turnover, standalone (Rs 5,532 cr)",
+   "guidance_or_trend": "pq 27%, pye 28% (FY26); absolute 4,887 -> 5,532 (+645 d); guide: return to Mar-26 level by end FY27 (open, back-ended)",
+   "source": "Q2 FY27, deck p.22; concall Plan"
+  },
+  {
+   "kpi": "Net debt (standalone)",
+   "kpi_id": "net_debt",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 2,293 cr at 30-Sep-26",
+   "guidance_or_trend": "py 1,958 (+17.1% d); pq 2,008 (+14.2% d); pye not printed; one YoY point only; guide back to Mar-26 level by end FY27 open; closest core KPI to R",
+   "source": "30-Sep-26, deck p.22, p.9"
+  },
+  {
+   "kpi": "Revenue, total income",
+   "kpi_id": "revenue_total",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 6,042 cr",
+   "guidance_or_trend": "py 4,585 (+31.8% d), pq 5,842 (+3.4% d)",
+   "source": "Q2 FY27, deck p.12"
+  },
+  {
+   "kpi": "Revenue from operations",
+   "kpi_id": "revenue_from_ops",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 6,015 cr",
+   "guidance_or_trend": "pq 5,812 (+3.5% d); py not printed in deck (screener 4,543, +32.4% d)",
+   "source": "Q2 FY27, deck p.13; pack s.2"
+  },
+  {
+   "kpi": "EBITDA",
+   "kpi_id": "ebitda_consol",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 528 cr",
+   "guidance_or_trend": "py 393 (+34.4% d), pq 545 (-3.1% d)",
+   "source": "Q2 FY27, deck p.12"
+  },
+  {
+   "kpi": "EBITDA margin consolidated",
+   "kpi_id": "ebitda_margin_consol",
+   "shared": false,
+   "mark": "A",
+   "number": "8.79%",
+   "guidance_or_trend": "duplicate of ebitda_margin row",
+   "source": "Q2 FY27, deck p.12"
+  },
+  {
+   "kpi": "PAT attributable (low weight)",
+   "kpi_id": "pat_consol",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 184 cr",
+   "guidance_or_trend": "py 155 (+18.7% d), pq 216 (-14.8% d)",
+   "source": "Q2 FY27, deck p.12"
+  },
+  {
+   "kpi": "PAT standalone (low weight)",
+   "kpi_id": "pat_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 163 cr",
+   "guidance_or_trend": "py 102 (+59.8% d), pq 187 (-12.8% d)",
+   "source": "Q2 FY27, deck p.11"
+  },
+  {
+   "kpi": "EPS (low weight)",
+   "kpi_id": "eps",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 2.60 standalone",
+   "guidance_or_trend": "py 1.62 (+60.5% d); pq not printed; consolidated 2.93 (deck p.10), screener 2.94 vs pq 3.45",
+   "source": "Q2 FY27, deck p.9, p.10; pack s.2"
+  },
+  {
+   "kpi": "Order inflow Q2",
+   "kpi_id": "order_inflow_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 4,838 cr",
+   "guidance_or_trend": "duplicate of order_inflow row",
+   "source": "Q2 FY27, deck p.15"
+  },
+  {
+   "kpi": "Order inflow H1",
+   "kpi_id": "order_inflow_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 8,727 cr",
+   "guidance_or_trend": "guide 22,000-25,000: 39.7% of low end (d); H1 FY26 9,881 (d from deck p.15)",
+   "source": "H1 FY27, deck p.32"
+  },
+  {
+   "kpi": "Net debt consolidated",
+   "kpi_id": "net_debt_consol",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 3,887 cr",
+   "guidance_or_trend": "py 2,711 (+43.4% d), pq 3,513 (+10.6% d), pye 2,815 (+38.1% d); guide to Mar-26 level by end FY27 open",
+   "source": "30-Sep-26, deck p.20, p.22"
+  },
+  {
+   "kpi": "Net debt standalone",
+   "kpi_id": "net_debt_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 2,293 cr",
+   "guidance_or_trend": "duplicate of net_debt row",
+   "source": "30-Sep-26, deck p.9, p.22"
+  },
+  {
+   "kpi": "Gross debt consolidated",
+   "kpi_id": "gross_debt_consol",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 4,110 cr",
+   "guidance_or_trend": "py 2,923 (+40.6% d), pq 4,020 (+2.2% d), pye 3,457 (+18.9% d)",
+   "source": "30-Sep-26, deck p.20, p.22"
+  },
+  {
+   "kpi": "Debt-equity standalone",
+   "kpi_id": "de_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "0.32x",
+   "guidance_or_trend": "py 0.28x, pq 0.31x, pye 0.30x",
+   "source": "30-Sep-26, deck p.19, p.22"
+  },
+  {
+   "kpi": "Trade receivables",
+   "kpi_id": "trade_receivables",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,697 cr",
+   "guidance_or_trend": "pq 3,055 (-11.7% d), pye 3,336 (-19.2% d); py not printed",
+   "source": "30-Sep-26, deck p.23"
+  },
+  {
+   "kpi": "Receivable days",
+   "kpi_id": "receivable_days",
+   "shared": false,
+   "mark": "G",
+   "number": "53 days",
+   "guidance_or_trend": "pq 68, pye 73; py not printed",
+   "source": "Q2 FY27, deck p.22"
+  },
+  {
+   "kpi": "Unbilled revenue",
+   "kpi_id": "unbilled_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 7,175 cr",
+   "guidance_or_trend": "pq 7,414 (-3.2% d), pye 6,675 (+7.5% d); concall year-ago 6,663 (+7.7% d)",
+   "source": "30-Sep-26, deck p.23; concall Exec"
+  },
+  {
+   "kpi": "Retention money",
+   "kpi_id": "retention_money",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 2,547 cr",
+   "guidance_or_trend": "pq 2,396 (+151, +6.3% d), pye 2,253 (+294, +13.0% d); 13.3% of revenue vs about 8.5% 1.5 years ago (concall Neg); guide: decline over time, no date; non-core",
+   "source": "30-Sep-26, deck p.23; pack s.4"
+  },
+  {
+   "kpi": "Mobilisation advances",
+   "kpi_id": "mobilisation_advances",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 2,925 cr",
+   "guidance_or_trend": "pq 3,163 (-7.5% d), pye 3,386 (-13.6% d); no guide",
+   "source": "30-Sep-26, deck p.23"
+  },
+  {
+   "kpi": "Working capital % of turnover",
+   "kpi_id": "wc_pct_turnover",
+   "shared": false,
+   "mark": "A",
+   "number": "28%",
+   "guidance_or_trend": "duplicate of nwc_pct_revenue row",
+   "source": "Q2 FY27, deck p.22"
+  },
+  {
+   "kpi": "Operating cash flow H1 standalone",
+   "kpi_id": "cfo_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 138 cr",
+   "guidance_or_trend": "py (379); CFO/PAT 0.39 (d 138/350)",
+   "source": "H1 FY27, deck p.21, p.24"
+  },
+  {
+   "kpi": "Operating cash flow H1 consolidated",
+   "kpi_id": "cfo_h1_consol",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs (100) cr",
+   "guidance_or_trend": "py (1,343); FY26 (458); H1 PAT attributable 401",
+   "source": "H1 FY27, deck p.21, p.12"
+  },
+  {
+   "kpi": "Cash and equivalents standalone",
+   "kpi_id": "cash_equivalents",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 178 cr",
+   "guidance_or_trend": "pq 402 (-55.7% d), pye 585 (-69.6% d)",
+   "source": "30-Sep-26, deck p.23"
+  },
+  {
+   "kpi": "Smart-meter revenue",
+   "kpi_id": "smart_meter_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 253 cr",
+   "guidance_or_trend": "pq 264 (-4.2% d); py not printed",
+   "source": "Q2 FY27, deck p.13"
+  },
+  {
+   "kpi": "Pachhwara revenue",
+   "kpi_id": "pachhwara_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 843 cr",
+   "guidance_or_trend": "pq 715 (+17.9% d); H1 1,558 vs 1,311 (+18.8% d)",
+   "source": "Q2 FY27, deck p.27"
+  },
+  {
+   "kpi": "Order book mix",
+   "kpi_id": "order_book_mix",
+   "shared": false,
+   "mark": "A",
+   "number": "Buildings 28%, Transportation 20%",
+   "guidance_or_trend": "pq 28% / 20% flat; no guide",
+   "source": "30-Sep-26, deck p.26"
+  },
+  {
+   "kpi": "Meters installed share",
+   "kpi_id": "meters_installed_share",
+   "shared": false,
+   "mark": "G",
+   "number": "about 54%",
+   "guidance_or_trend": "pq about 45%, pye about 38%; deck p.29/p.33 say 50% (conflict shown)",
+   "source": "30-Sep-26, deck p.30, p.29, p.33"
+  },
+  {
+   "kpi": "Screener profit lines (code rows)",
+   "kpi_id": "code_sales;code_other_income;code_interest;code_depreciation;code_pbt;code_net_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Interest Rs 211 cr, depreciation Rs 75 cr, PBT Rs 270 cr",
+   "guidance_or_trend": "interest py 172 (+22.7% d), pq 198; depreciation py 57 (+31.6% d), pq 69; PBT py 209 (+29.2% d), pq 312 (-13.5% d); other income deck 27 (d 6,042-6,015)",
+   "source": "Q2 FY27, quarterly.csv (screener.in 09-Dec-2026); deck p.12, p.13"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": -7.0,
+  "vs_benchmark_pp": -13.7,
+  "stock_specific_pp": -4.8,
+  "cause": "no cause found; dated news in the window (orders 28-Sep, 08-Oct, 02-Nov-2026; results 05-Nov-2026) was positive; benchmark +6.7 pp (d), sub-sector -8.9 pp"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "order_book_cover; pe_on_5y_avg_eps (cross-check ev_ebitda_ttm, working_capital_days)",
+  "numbers": "mcap Rs 8,064.7 cr (02-Dec-2026); P/E LTM 11.06x; P/E on 5y avg EPS 12.8x; P/B 1.02x; order-book cover 3.50x (d 80,167/22,928); EV/EBITDA TTM 4.19x on FY-end net debt 557.5 (31-Mar-2026) and 5.80x on deck net debt 3,887 (30-Sep-2026, d (8,064.7+3,887)/2,059); dividend yield 1.78%",
+  "reading": "price assumes earnings stay near LTM EPS 11.62 (12.8x the 5y average EPS); ICICI Direct 11x FY28E implies EPS about 13.6 (d); profit is not yet matched by operating cash flow, so the question is whether the multiple only rises if CFO catches up; the net-debt gap (558 vs 3,887) comes from the definition of cash and is not explained in the pack"
+ },
+ "gaps": [
+  "Order book: pq and pye are 'not disclosed' in row B; Rs 81,214 cr (Q1 call summary) and Rs 83,004 cr (deck p.17) used; government and slow-moving share of the book not in pack",
+  "py not printed for revenue_from_ops, trade_receivables, receivable_days, unbilled_revenue, retention_money, mobilisation_advances, cash_equivalents, smart_meter_revenue, pachhwara Q2 FY26, order_book_mix, meters_installed_share, order_inflow_h1; marked on pq and pye. Q1 FY26 net debt not in pack (no second YoY point)",
+  "Conflicts shown, deck used: H1 capex 388 (deck p.33) vs 253 (concall); meters installed 54% (p.30) vs 50% (p.29, p.33); H1 PAT 401 vs 428 (deck p.12, profile settles 401); H1 margin 9.08% (p.12) vs 8.7% (p.32); mobilisation advance interest-bearing share 0% (deck p.23) vs 53% (concall); margin money 598 (deck) vs 740 (concall, scope may differ)",
+  "Finance-cost guide (about Rs 166 cr a quarter, 9.21% of sales) does not tie to any cost line in the pack; base not stated",
+  "Net debt in pack C is FY-end 31-Mar-2026 (DB basis, 557.5); deck 30-Sep-2026 figure 3,887 used; both multiples shown",
+  "No dividend guidance or smart-meter installation target (not_disclosed); share count not stated; no register, previous card or decision log (setup quarter)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 6.54,
+   "subsector": "epc",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "construction about 82% of Q2 FY27 consolidated revenue from operations (d 4,917/6,015), deck p.13; no written inclusion_test for epc in config/sectors/infra.yaml, judged on the sub-sector definition"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "none of the HOLD-REVIEW / EXIT lines fire: core marks G 1, A 5, R 0; no hard check fails; no governance event; theme fit holds",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "revenue and margin at or above guidance, guidance kept, collections improved in Q2",
+   "worry": "profit is not turning into cash (consolidated H1 CFO Rs (100) cr) while consolidated net debt is up 38.1% since March (d), cash is Rs 178 cr, retention money is 13.3% of revenue and the order book shrank two quarters running; net debt is the core KPI closest to R",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Net debt and cash worsen again at Q3 FY27 (detail: gross_debt_consol, cash_equivalents)",
+     "kpi": "Net debt (standalone)",
+     "kpi_id": "net_debt",
+     "kpi_shared": true,
+     "threshold": "standalone net debt above Rs 2,293 cr, or standalone cash below Rs 178 cr, or consolidated gross debt above Rs 4,110 cr",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Year-end debt and working-capital guide missed (return to Mar-26 level by end FY27)",
+     "kpi": "Net debt and working capital",
+     "kpi_id": "net_debt",
+     "kpi_shared": true,
+     "threshold": "consolidated net debt at 31-Mar-2027 above Rs 2,815 cr while nwc_pct_revenue above 28% (second core KPI R)",
+     "date": "30-May-2027 (regulatory deadline)",
+     "action": "EXIT"
+    },
+    {
+     "text": "Cash conversion and retention money (nwc_pct_revenue shared; retention and CFO not shared)",
+     "kpi": "Operating cash flow and retention money",
+     "kpi_id": "cfo_h1_consol",
+     "kpi_shared": false,
+     "threshold": "FY27 consolidated CFO still negative or standalone CFO below standalone PAT; retention money above Rs 2,547 cr / 13.3% of revenue at Q3",
+     "date": "14-Feb-2027 (retention at Q3); 30-May-2027 (cash flow, regulatory deadlines)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Diversified order-book EPC contractor: Rs 80,167 cr book (3.5x TTM revenue) converts to revenue ahead of the 8-10% guide at 8.5-9% margin, but cash conversion, retention money and net debt decide whether it holds",
+    "drivers": [
+     "order inflow and book vs FY27 inflow guide Rs 22,000-25,000 cr (order_inflow, order_book)",
+     "revenue and margin at or above 8-10% growth and 8.5-9% margin guides (revenue_growth, ebitda_margin)",
+     "working capital and debt back to Mar-26 level by end FY27 with CFO above PAT (nwc_pct_revenue, net_debt, cfo_h1_consol)",
+     "Pachhwara and smart meters add earnings without absorbing cash (pachhwara_revenue, smart_meter_revenue)"
+    ],
+    "kill_criteria": [
+     "FY27 order-inflow guide cut or FY27 inflow below Rs 22,000 cr",
+     "EBITDA margin below 8.5% for two quarters",
+     "net debt above Rs 2,815 cr at 31-Mar-2027 with NWC above 28%",
+     "CFO below PAT again in FY27",
+     "a non-construction object of the new MoA becoming a material revenue line without passing the theme test"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

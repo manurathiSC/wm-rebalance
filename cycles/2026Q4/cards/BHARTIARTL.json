@@ -1,0 +1,299 @@
+{
+ "ticker": "BHARTIARTL",
+ "name": "Bharti Airtel Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 checks pass; liquidity % days 93.2203 vs >=90; Rs10L/avg value 0.0067 vs <20; vs least-traded day 0.0187 vs <50; MF 12.294 vs >=2.5; SDP 0.0291 vs <0.2; pledge n/a vs <39.4469 / <17.1442; PSU 1 (context)",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "DC / enterprise revenue: Nxtra capacity",
+   "kpi_id": "dc_enterprise_revenue",
+   "shared": true,
+   "mark": "A",
+   "number": "200-250 MW, 12% market share (Nxtra revenue not printed)",
+   "guidance_or_trend": "Guidance 1 GW over the next few years, no year (guidance_nxtra_capacity); today 20-25% of 1 GW (d); py/pq not disclosed; long-dated guidance, no interim number",
+   "source": "broker ICICI Direct 2026-11-09 p.2; concall Plan 2026-11-12"
+  },
+  {
+   "kpi": "Order book (equipment makers)",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed: operator, no order book; no basis",
+   "source": "kpi_values.csv row empty 2026-11-09"
+  },
+  {
+   "kpi": "Margin: consolidated EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "57.4%",
+   "guidance_or_trend": "py 56.7% (Q2 FY26, +0.7 pp (d)); pq 56.9% (Q1 FY27, +0.5 pp (d)); operating profit 34,946 vs py 29,561 (+18.2% (d)), pq 33,303 (+4.9% (d))",
+   "source": "broker ICICI Direct 2026-11-09 p.4 Exhibit 1; screener 2026-12-09"
+  },
+  {
+   "kpi": "ARPU, India wireless",
+   "kpi_id": "arpu_india",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 270.8",
+   "guidance_or_trend": "pq 264 (Q1 FY27, +2.6% (d)); py 255.7 (Q2 FY26, +5.9% (d)); aided by one extra day and base plan Rs 299 to Rs 349",
+   "source": "broker ICICI Direct 2026-11-09 p.4 Exhibit 1, p.2"
+  },
+  {
+   "kpi": "Wireless subscribers",
+   "kpi_id": "wireless_subscribers",
+   "shared": false,
+   "mark": "A",
+   "number": "377.2 mn",
+   "guidance_or_trend": "pq 376.5 (+0.7 mn (d)); py 364.2 (+13.0 mn (d)); adds modest (broker p.2); Q1 net adds 3.3 mn (news 2026-11-09)",
+   "source": "broker ICICI Direct 2026-11-09 p.4 Exhibit 1, p.2"
+  },
+  {
+   "kpi": "India wireless EBITDA margin",
+   "kpi_id": "wireless_ebitda_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "61% (18,874/30,943 = 61.0% (d))",
+   "guidance_or_trend": "py/pq cells empty in B; trend from broker text: +23 bps QoQ; no YoY",
+   "source": "broker ICICI Direct 2026-11-09 p.1, p.2"
+  },
+  {
+   "kpi": "Postpaid net adds",
+   "kpi_id": "postpaid_net_adds",
+   "shared": false,
+   "mark": "G",
+   "number": "1.2 mn; base 3.12 crore",
+   "guidance_or_trend": "py/pq cells empty in B; broker: highest ever in a quarter; base +13.5% YoY",
+   "source": "broker ICICI Direct 2026-11-09 p.1, p.2"
+  },
+  {
+   "kpi": "4G/5G net adds",
+   "kpi_id": "g4_5g_net_adds",
+   "shared": false,
+   "mark": "n/d",
+   "number": "2.9 mn (data base 304.6 mn)",
+   "guidance_or_trend": "no guidance; py/pq not disclosed; no basis",
+   "source": "broker ICICI Direct 2026-11-09 p.1"
+  },
+  {
+   "kpi": "Data usage per customer",
+   "kpi_id": "data_usage_per_customer",
+   "shared": false,
+   "mark": "G",
+   "number": "36.5 GB per month",
+   "guidance_or_trend": "py/pq cells empty in B; broker +6.2% QoQ (implied pq 34.4 GB (d))",
+   "source": "broker ICICI Direct 2026-11-09 p.2"
+  },
+  {
+   "kpi": "Blended churn",
+   "kpi_id": "blended_churn",
+   "shared": false,
+   "mark": "A",
+   "number": "2.9%",
+   "guidance_or_trend": "pq 2.6% (Q1 FY27), worse by 0.3 pp (d); py not disclosed; management expects normalisation; R test (worse YoY two quarters) cannot be run",
+   "source": "broker ICICI Direct 2026-11-09 p.2; concall Neg 2026-11-12"
+  },
+  {
+   "kpi": "Consolidated revenue",
+   "kpi_id": "consolidated_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 60,878 cr",
+   "guidance_or_trend": "py 52,145 (+16.7% (d)); pq 58,539 (+4.0% (d))",
+   "source": "broker ICICI Direct 2026-11-09 p.4 Exhibit 1"
+  },
+  {
+   "kpi": "Africa revenue",
+   "kpi_id": "africa_revenue_inr",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 18,817 cr (US$ 1.97 bn)",
+   "guidance_or_trend": "py/pq cells empty in B; broker: Rs +7.1% QoQ, US$ +6.3% QoQ, +25.7% YoY; constant currency +6.7% QoQ",
+   "source": "broker ICICI Direct 2026-11-09 p.3, p.1"
+  },
+  {
+   "kpi": "Africa EBITDAaL margin",
+   "kpi_id": "africa_ebitdaal_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "39.8%",
+   "guidance_or_trend": "py/pq cells empty in B; broker: -50 bps QoQ, +160 bps YoY (mixed)",
+   "source": "broker ICICI Direct 2026-11-09 p.3"
+  },
+  {
+   "kpi": "Airtel Business revenue",
+   "kpi_id": "enterprise_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 5,878 cr",
+   "guidance_or_trend": "py/pq cells empty in B; broker: +3.8% QoQ, +11.4% YoY; segment margin 43%, -102 bps QoQ",
+   "source": "broker ICICI Direct 2026-11-09 p.2"
+  },
+  {
+   "kpi": "DTH subscribers",
+   "kpi_id": "dth_subscribers",
+   "shared": false,
+   "mark": "A",
+   "number": "1.56 crore",
+   "guidance_or_trend": "pq/py/pye not disclosed; broker: -2.8% QoQ; over 4 lakh digital TV customers lost; only a QoQ comparator",
+   "source": "broker ICICI Direct 2026-11-09 p.2; concall Neg"
+  },
+  {
+   "kpi": "Broadband subscribers",
+   "kpi_id": "broadband_subscribers",
+   "shared": false,
+   "mark": "G",
+   "number": "1.54 crore",
+   "guidance_or_trend": "py/pq/pye not disclosed; broker: +4.6% QoQ, +28.9% YoY; ARPU Rs 509, -2.6% QoQ",
+   "source": "broker ICICI Direct 2026-11-09 p.2"
+  },
+  {
+   "kpi": "Capex for the quarter",
+   "kpi_id": "capex_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 12,467 cr (India 9,908)",
+   "guidance_or_trend": "pq 13,396 (-6.9% (d)); py not printed; core capex aligned with existing guidance (no number); DC capex lumpy 12-18 months",
+   "source": "broker ICICI Direct 2026-11-09 p.3; concall Plan"
+  },
+  {
+   "kpi": "Net debt excluding leases",
+   "kpi_id": "net_debt_ex_leases",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 88,277 cr at 2026-09-30",
+   "guidance_or_trend": "up Rs 6,425 cr QoQ on dividends; implied pq 81,852 (d); py/pye not disclosed",
+   "source": "broker ICICI Direct 2026-11-09 p.3"
+  },
+  {
+   "kpi": "Net debt to EBITDAaL",
+   "kpi_id": "leverage_net_debt_ebitdaal",
+   "shared": false,
+   "mark": "G",
+   "number": "0.70x consolidated; India ex passive 0.96x",
+   "guidance_or_trend": "B comparators not disclosed; concall summary says improved; check 88,277/(31,500x4)=0.70 (d)",
+   "source": "concall OverallSummary 2026-11-12"
+  },
+  {
+   "kpi": "Operating free cash flow",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "G",
+   "number": "over Rs 19,000 cr (31,500 - 12,467 = 19,033 (d))",
+   "guidance_or_trend": "no prior value in B; India ex passive about Rs 13,000 cr",
+   "source": "concall Pos 2026-11-12; pack s.4"
+  },
+  {
+   "kpi": "Profit (low weight): net profit",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 10,710 cr; EPS 14.24",
+   "guidance_or_trend": "py 8,651 (+23.8% (d)); pq 10,012 (+7.0% (d)); EPS py 11.91, pq 13.09",
+   "source": "screener.in 2026-12-09"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 11.6,
+  "vs_benchmark_pp": 5.4,
+  "stock_specific_pp": 24.0,
+  "cause": "Q2 results 2026-11-05 (shares up over 3% on the print, about 3 of 24.0 pp (d, rough)); positive Buy notes 2026-11-19 and 2026-11-27; no cause found for the rest. Sub-sector -18.5 pp is the other term of the split."
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "sum_of_parts, ev_ebitda_ttm (profile); P/E on 5-year average EPS and P/B not used",
+  "numbers": "EV/EBITDA TTM 11.23x (EV Rs 1,466,044.1 cr = mcap 1,339,136.2 + FY-end net debt 126,907.9; TTM EBITDA 130,524; price date 2026-12-02); 10.94x (d) with 2026-09-30 net debt ex leases 88,277 (different basis); SOTP and Nxtra EV per MW not computed (inputs missing); dividend yield 1.17%",
+  "reading": "Question for the manager: how much of the EV sits in India wireless vs Nxtra (Nxtra revenue not reported), and does the price count the 10% tariff hike the broker assumes for H1 FY28 (broker assumption, not company)."
+ },
+ "gaps": [
+  "Q2 FY27 investor deck not posted (pack gap ppt); broker and concall stand in",
+  "py/pq/pye empty in B for wireless_ebitda_margin, postpaid_net_adds, data_usage_per_customer, africa_revenue_inr, africa_ebitdaal_margin, enterprise_revenue, dth_subscribers, broadband_subscribers, net_debt_ex_leases, leverage_net_debt_ebitdaal: marked on broker-text trend only",
+  "g4_5g_net_adds: no basis (n/d); order_book: not_disclosed",
+  "Nxtra revenue, EBITDA, contracted MW and customers not printed; stakes in Airtel Africa, Airtel Money Africa, Indus Towers, Hexacom not in pack; SOTP and EV per MW not computable",
+  "Conflicts shown: CFO statement 'Nothing is external capacity' (p.9) unclear vs new contract wins (p.3); Assam investment Rs 12 bn (2026-11-25) vs Rs 7.05 bn (2026-11-26); cash 30,722 (broker) vs 68,504 (DB) at FY26; FII 21.6% (broker) vs 25.45% (workbook); call date 2026-11-06 (transcript) vs 2026-11-12 (pack header); active subscriber base 489.09 mn (news) vs 377.2 mn (broker)",
+  "code_pledged_pct not_found (flag shows 1)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 10.0,
+   "subsector": "connectivity (review group inside_dc)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium (proposed; manager to confirm the MW basis)",
+    "grades": {
+     "concall": "A",
+     "ppt": "D",
+     "broker": "A",
+     "news": "A"
+    },
+    "quote": "the land that we have acquired gives us the optionality of over time putting in at least a 400–500-megawatt plant (Gopal Vittal, Executive Vice Chairman); broker: \"The ₹2,900 crore land purchase in Q2 offers potential to develop 400–500MW.\"; news 2026-11-26: \"Upon completion of all three facilities, Bharti Airtel's total data center capacity in Assam will reach 40MW, with a cumulative first-phase investment of Rs7.05bn.\"",
+    "source": "concall Main_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json p.8; broker Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json p.2 (2026-11-09); DB news theme 2026-11-26; PPT not posted"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R (Nxtra capacity A, EBITDA margin G, order book n/d); all hard checks pass; tier medium with A-grade evidence; no governance event; no guidance cut",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Nxtra is quantified (200-250 MW, land for 400-500 MW, Assam 40 MW dated 2026-11-26) and the cash engine behind it is stronger than a year ago (margin 57.4%, leverage 0.70x).",
+   "worry": "The DC contribution cannot be sized because Nxtra revenue and EBITDA are not reported, while churn (2.9%) and an uncommitted tariff hike drive the stock. If tiered on revenue share and Nxtra is under 5%, tier is low and the rule reads EXIT (S2: HOLD-REVIEW).",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 deck or call gives no Nxtra MW, revenue or contracted capacity update, leaving the tier unevidenced",
+     "kpi": "DC / enterprise revenue (Nxtra)",
+     "kpi_id": "dc_enterprise_revenue",
+     "kpi_shared": true,
+     "threshold": "no Nxtra MW or revenue update",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Blended churn above the Q2 level at Q3 FY27 results (regulatory deadline)",
+     "kpi": "Blended churn",
+     "kpi_id": "blended_churn",
+     "kpi_shared": false,
+     "threshold": "above 2.9% (proposed)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Net debt excluding leases above Q2 level together with consolidated net debt to EBITDAaL above the Q2 level (regulatory deadline)",
+     "kpi": "Net debt excluding leases",
+     "kpi_id": "net_debt_ex_leases",
+     "kpi_shared": false,
+     "threshold": "above Rs 88,277 cr at 31-Dec-2026 and net debt/EBITDAaL above 0.70x (proposed)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Telecom holding company whose AI & DC seat rests on Nxtra (200-250 MW, about 12% share, 1 GW ambition), funded by India wireless at 61% EBITDA margin and 0.70x leverage.",
+    "drivers": [
+     "Nxtra capacity builds toward 1 GW and becomes reportable (dc_enterprise_revenue)",
+     "India wireless cash engine keeps funding it (ebitda_margin, arpu_india)",
+     "churn normalises as management expects (blended_churn)",
+     "leverage stays low through the build (leverage_net_debt_ebitdaal)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "no Nxtra MW or revenue disclosure for a further quarter (tier falls to low with no dated DC customer order)",
+     "consolidated EBITDA margin below year-ago 56.7% with ARPU down QoQ",
+     "India ex passive leverage back above 1x (0.96x now)"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

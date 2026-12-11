@@ -1,0 +1,277 @@
+{
+ "ticker": "LT",
+ "name": "Larsen and Toubro Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass (workbook 2026-12-02): liquidity days 100 (>=90), one-mil 0.0136 (<20), max 0.0271 (<50), MF 19.3861 (>=2.5), SDP 0.0332 (<0.2), pledge n/a (blank = none; promoter 0.00%), PSU check 1; no soft flags",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow (also order_inflow_rs_bn)",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "Q2 FY27 Rs 1,477 bn; H1 Rs 2,557 bn",
+   "guidance_or_trend": "py 1,158 (Q2 FY26) +28% as printed; H1 py 2,102 +22%; FY27 guide 10-12%, H1 ahead; pq Q1 FY27 Rs 1,080 bn (Q1 summary, pack s.4), Q2 +36.8% on Q1 (d); ex Energy-Conventional inflow -10.6% (d)",
+   "source": "deck p.6, p.8, p.34 (screener/Q2FY27/ppt_Oct_2026.txt, 2026-10-27)"
+  },
+  {
+   "kpi": "Order book and cover (also order_book_rs_bn)",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 8,535 bn at 30-Sep-26; 2.84x trailing sales (d 853,514 / 300,904)",
+   "guidance_or_trend": "py 6,670 (30-Sep-25) +28%; py cover 2.46x (d 667,047 / 270,723); pq Q1 FY27 Rs 7.79 trn (Q1 summary) so +9.6% QoQ (d); slow-moving about 1%; govt share not printed",
+   "source": "deck p.6, p.34; quarterly.csv; pack s.4"
+  },
+  {
+   "kpi": "Revenue growth vs guidance (also revenue_rs_bn)",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "Q2 FY27 +16% (Rs 787.5 bn); H1 +11%",
+   "guidance_or_trend": "guide FY27 10-12% kept; py 679.8 (Q2 FY26); H1 py 1,316.6; Q1 FY27 growth 7% (Q1 summary)",
+   "source": "deck p.6, p.9; guidance_fy27_revenue_growth"
+  },
+  {
+   "kpi": "EBITDA margin vs guidance (also ebitda_margin_pct)",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "Q2 FY27 8.7% (before other income); EBITDA Rs 68.4 bn",
+   "guidance_or_trend": "py 10.0% (Q2 FY26) -1.3 pp (d); Q1 FY27 9.0% vs Q1 FY26 9.9% (d from deck H1 less Q2: 61.2/679.4; 63.1/636.8): worse YoY two quarters running; H1 8.8% vs 10.0%; EBITDA +1% on revenue +16%; no group margin guidance",
+   "source": "deck p.9"
+  },
+  {
+   "kpi": "Working capital (also nwc_pct)",
+   "kpi_id": "nwc_pct_revenue",
+   "shared": true,
+   "mark": "G",
+   "number": "1.7% of revenue at 30-Sep-26",
+   "guidance_or_trend": "py 10.2% (Sep-25); pye 4.1% (31-Mar-26, concall executed actions); guide full-year below 10%: met; Q2 WC inflow Rs 82.9 bn excl FS may not repeat",
+   "source": "deck p.6, p.30; pack s.4"
+  },
+  {
+   "kpi": "Net debt",
+   "kpi_id": "net_debt",
+   "shared": true,
+   "mark": "n/d",
+   "number": "amount not printed (row not_disclosed)",
+   "guidance_or_trend": "no py/pq/pye/guidance in row; context: net debt/equity 0.33 (Sep-26) vs 0.35 (Mar-26), gross 1.02 vs 0.95 (deck p.27)",
+   "source": "B row net_debt; deck p.27"
+  },
+  {
+   "kpi": "PPM EBITDA margin",
+   "kpi_id": "ppm_ebitda_margin_pct",
+   "shared": false,
+   "mark": "A",
+   "number": "Q2 FY27 7.0% (Rs 4,104 cr on Rs 58,391 cr)",
+   "guidance_or_trend": "target FY27 7.8% reaffirmed, Q2 0.8 pp below (back-ended); py 7.3% (Q2 FY26) -0.3 pp (d)",
+   "source": "deck p.31; guidance_ppm_ebitda_margin_target"
+  },
+  {
+   "kpi": "Reported PAT",
+   "kpi_id": "reported_pat_rs_bn",
+   "shared": false,
+   "mark": "A",
+   "number": "Q2 FY27 Rs 52.0 bn +33% as printed",
+   "guidance_or_trend": "py 39.3; H1 93.2 vs 75.4; PAT +12.7 (d) of which other income +9.3 and lower finance cost -2.9 = 96% (d); EBITDA +0.3",
+   "source": "deck p.10"
+  },
+  {
+   "kpi": "Cash from operations excl. Financial Services",
+   "kpi_id": "ops_cf_excl_fs_rs_bn",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 Rs 179.9 bn; Q2 Rs 128.4 bn",
+   "guidance_or_trend": "py H1 105.7 (+70%); Q2 py 47.6; includes WC release Rs 87.2 bn H1; before release 92.7 vs 96.2 (d) -3.6%",
+   "source": "deck p.30"
+  },
+  {
+   "kpi": "International share of order book",
+   "kpi_id": "intl_order_book_share_pct",
+   "shared": false,
+   "mark": "n/d",
+   "number": "54% at Sep-26",
+   "guidance_or_trend": "py, pq, pye not disclosed; no guidance",
+   "source": "deck p.8"
+  },
+  {
+   "kpi": "Financial Services book",
+   "kpi_id": "fs_book_rs_bn",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,366.4 bn at 30-Sep-26",
+   "guidance_or_trend": "py 1,071.0 (Q2 FY26) +27.6% (d); FS borrowings up Rs 134 bn to Rs 1,233 bn since Mar-26",
+   "source": "deck p.21, p.27"
+  },
+  {
+   "kpi": "Data-centre revenue",
+   "kpi_id": "dc_revenue",
+   "shared": false,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "row not_disclosed",
+   "source": "B row dc_revenue"
+  },
+  {
+   "kpi": "Execution margin, Infrastructure & Utilities (ai_dc list; shown as the weak segment; not an epc core KPI)",
+   "kpi_id": "execution_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "Q2 FY27 5.7% on Rs 25,133 cr",
+   "guidance_or_trend": "py 6.2% (Q2 FY26) -0.5 pp (d); H1 5.4% vs 5.9%, so Q1 also lower YoY",
+   "source": "deck p.16, p.31"
+  },
+  {
+   "kpi": "DC order inflow and book (ai_dc list)",
+   "kpi_id": "dc_order_inflow_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "row not_disclosed",
+   "source": "B row"
+  },
+  {
+   "kpi": "Own DC assets MW (ai_dc list)",
+   "kpi_id": "own_dc_assets_mw",
+   "shared": true,
+   "mark": "n/d",
+   "number": "30 MW Chennai per concall plan summary",
+   "guidance_or_trend": "row note build status unclear; no py/pq/pye; guide over 100 MW in 1.5-2 years, commissioning Jan 2027",
+   "source": "concall Plan file 2026-11-02"
+  },
+  {
+   "kpi": "Total debt (balance sheet)",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 125,497 cr at 31-Mar-26",
+   "guidance_or_trend": "FY25 132,409 -> FY26 125,497 -5.2% (d); but gross debt/equity 0.95 -> 1.02 on FS borrowings (deck p.27)",
+   "source": "DB freeze 2026-12-04; pack s.1; deck p.27"
+  },
+  {
+   "kpi": "Cash and short-term investments (balance sheet)",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 105,351 cr at 30-Sep-26",
+   "guidance_or_trend": "Rs 88,086 cr at 31-Mar-26 +19.6% (d); deck cash and current investments Rs 974 bn vs 804",
+   "source": "DB freeze 2026-12-04; deck p.28"
+  },
+  {
+   "kpi": "EPS in the quarter (profit, low weight)",
+   "kpi_id": "code_eps_quarter",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 37.81 (Q2 FY27)",
+   "guidance_or_trend": "py 28.54 +32.5% (d); pq 29.97 +26.2% (d); lifted by other income and lower finance cost",
+   "source": "quarterly.csv (screener, 2026-12-09)"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 8.2,
+  "vs_benchmark_pp": 1.5,
+  "stock_specific_pp": 11.4,
+  "cause": "Q2 results 27-Oct-2026: news 2026-10-28 reports a 6% jump in the share price; ICICI Securities upgrade to Buy TP 4,450 on 28-Oct-2026; order-win news 23-Nov to 2-Dec-2026. Broker CMP 3,665-3,670 on 28-Oct vs 3,818 start close, 4,111 on 30-Nov, so most of the rise followed the results. Split between causes not tested (benchmark +6.7 pp (d), sub-sector -10.0 pp)"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "order_book_cover, pe_on_5y_avg_eps (cross-check ev_ebitda_ttm, working_capital_days)",
+  "numbers": "mcap Rs 577,885 cr, price Rs 4,200 (2026-12-02); order cover 2.84x trailing sales (d) vs 2.46x a year ago (d); P/E LTM 32.3x; P/E on 5y avg EPS 46.4x (mean EPS FY22-26 Rs 90.51); fwd P/E 1y/2y 27.5x/23.1x; EV/EBITDA TTM 16.82x (EV Rs 615,296 cr = mcap + net debt Rs 37,411 cr at 31-Mar-26; group incl L&T Finance, cross-check only); P/B 5.29 (not used); dividend yield 0.9% (2026-12-09)",
+  "reading": "question: what margin does 27.5x forward earnings need when group margin fell 0.9 and 1.3 pp YoY in the last two quarters and revenue grows near 11%? Brokers' TP 4,450-4,700 = +6.0% to +11.9% (d). Workbook FY26 EPS 126.04 vs 116.9 implied by net income and share count: the 5y-average-EPS P/E may be overstated"
+ },
+ "gaps": [
+  "net_debt amount not disclosed (row not_disclosed); standalone net debt and Sep-26 total debt not in pack; later dated ratio net debt/equity 0.33 (deck p.27)",
+  "group EBITDA margin guidance not disclosed; group capacity guidance not disclosed",
+  "pq not printed in the deck for inflow, order book, revenue, margin, PPM margin, NWC (Q1 values from Q1 concall summary where marked); Q1 and H1 PPM margin and Q1 I&U margin not in pack",
+  "intl_order_book_share_pct has no py/pq/pye (n/d); dc_revenue, dc_order_inflow_book not disclosed; own_dc_assets_mw build status unclear (n/d)",
+  "government share of order book and book-to-bill not printed",
+  "pledge not_found (blank = none; promoter holding 0.00%)",
+  "SWC gain size, WET claim amounts, margin recovery path not in documents read",
+  "guidance history for a 4-quarter miss count not in pack; seen: Q1 FY27 revenue growth 7% below 10-12%, Hyderabad Metro close slipped 30-Sep to 31-Dec-2026",
+  "conflicts shown: news 2026-10-27 reverses margin direction (deck used); workbook FY26 EPS 126.04 vs Rs 116.9 implied (net income 16,084 cr / 137.6 cr shares; screener FY26 quarterly EPS sum 116.92), 5y-average-EPS P/E rests on workbook series; call date 2026-11-02 (summary) vs 27-Oct-2026 (transcript)",
+  "screener net profit includes minorities and differs from workbook on 8 of 8 quarters; deck PAT used; DB total debt is FY-end only"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 7.6,
+   "subsector": "epc",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "EPC-led Projects, Products & Manufacturing is 74.1% of Q2 FY27 segment revenue (d 58,391 / 78,750); three EPC segments 68.5% (d 53,911 / 78,750); epc inclusion_test text not yet written, revenue share applied",
+    "source": "deck p.31 (ppt_Oct_2026.txt); profile template_fit"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R: ebitda_margin worse YoY two quarters running (9.0% vs 9.9%, then 8.7% vs 10.0%); no second core R, no hard-check fail, no guidance cut, no governance event",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "orders, order cover, revenue growth and working capital meet or beat the company's own guide, but margin fell two quarters running and Q2 profit growth came from other income and lower finance cost",
+   "worry": "PPM margin 7.0% vs 7.8% target needs an H2 step-up while the Q2 working-capital release (Rs 82.9 bn) is unlikely to repeat",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 group EBITDA margin below 8.7%, or PPM margin below Q2's 7.0%",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "group < 8.7% or PPM < 7.0%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "PPM 7.8% FY27 margin target cut or withdrawn while ebitda_margin is still worse YoY",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "target cut or withdrawn",
+     "date": "14-Feb-2027",
+     "action": "EXIT"
+    },
+    {
+     "text": "NWC above its 31-Mar-26 level at 31-Dec-2026 (Q2 working-capital inflow may not repeat), or H2 operating cash flow excl FS turns negative on a reversal",
+     "kpi": "Working capital",
+     "kpi_id": "nwc_pct_revenue",
+     "kpi_shared": true,
+     "threshold": "NWC > 4.1% of revenue",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "India's largest diversified EPC order book (Rs 8,535 bn, 2.84x trailing sales) converts into 10-12% revenue growth while the PPM margin recovers toward 7.8% and working capital stays near zero; finance, IT and new-technology arms are extra",
+    "drivers": [
+     "order book converting at 10-12% revenue growth (order_book, revenue_growth)",
+     "PPM margin recovering from 7.0% to the 7.8% target as mega orders pass the recognition threshold (ppm_ebitda_margin_pct, ebitda_margin)",
+     "NWC staying far below the 10% guide (nwc_pct_revenue)",
+     "WET claims realised so the I&U margin stops falling (execution_margin)"
+    ],
+    "kill_criteria": [
+     "PPM 7.8% target cut or withdrawn with ebitda_margin still R",
+     "a second core KPI at R",
+     "NWC back above 10%",
+     "order inflow growth below the 10-12% guide with the book shrinking against trailing sales",
+     "governance event or loss of theme fit"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}
