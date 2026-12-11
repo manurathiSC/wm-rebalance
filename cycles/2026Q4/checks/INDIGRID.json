@@ -1,17 +1,38 @@
-{"ticker": "INDIGRID", "verdict": "fail", "checked_numbers": 34,
+{
+ "ticker": "INDIGRID",
+ "verdict": "fail",
+ "checked_numbers": 42,
  "issues": [
-  {"check": 1, "where": "Story, risk (c): \"NAV: Rs 138.5, sensitive to the risk-free rate (mgmt cites 6.8 to 7.2%)\"",
-   "problem": "The 6.8% to 7.2% risk-free range is attributed to management, but it comes from an analyst's question. Management only gave the split of the NAV fall (about 50% risk-free rate, 25-30% tax rate).",
-   "evidence": "transcript_Nov_2026.txt p.8: the analyst (Deep) says \"it is due to increase in the risk-free rate from 6.8% to 7.2%\" and cites it from the PPT; Harsh Shah replies only with the 50% and 25-30% split. Deck p.14 says only \"upward revision of the risk free rate\", with no numbers. The pack profile (section A, nav_per_unit fact) also says \"analyst cites\".",
-   "fix": "Write \"analyst cites 6.8 to 7.2% (call p.8; not confirmed by mgmt)\", or drop the range."},
-  {"check": 2, "where": "KPI table: `operational_revenue` G, `solar_cuf` G; `avg_cost_of_debt` A, `ebitda_to_interest` A, `units_outstanding` A",
-   "problem": "mark_rule_default gives G only for \"met or beat guidance, or improving YoY and QoQ\". Operational revenue and solar CUF are marked G on a year-ago comparison alone (+8.4%; 22% vs 20.9%), with no guidance and no prior-quarter value in the pack (card says \"Last quarter not in pack\"). The three A marks have no guidance, no comparator and no trend (card says \"No guidance or comparator in pack\"); `units_outstanding` is called a \"dilution flag, not a performance mark\" but still gets a mark. A mark with no basis should be n/d or marked on the evidence the rule asks for.",
-   "evidence": "config/sectors/infra.yaml mark_rule_default: G = guidance met or improving YoY and QoQ; A = in line or mixed; \"Marks are against the company's own guidance and trend\". Deck p.6 and p.11 give only Q2 FY26 vs Q2 FY27. Q1 FY27 operational revenue and CUF are not in B. This does not change the call: none of these are core KPIs.",
-   "fix": "Mark operational_revenue and solar_cuf A (or n/d for the missing QoQ), mark avg_cost_of_debt, ebitda_to_interest and units_outstanding n/d (no basis) or state the basis for the mark, and keep the stated gap."}
+  {
+   "check": 2,
+   "where": "KPI marks table, row 'Project wins, TBCB (project_wins_tbcb)', mark A",
+   "problem": "The mark rests on the active-bid pipeline (Rs 1,24,644 cr), which is not projects won in the quarter. The card itself calls it a 'judgement mark' and says wins are not stated. Where the company does not disclose the KPI the mark must be n/d, not A. The Shongtong and Luhri signings are EnerGrid acquisitions, not TBCB wins.",
+   "evidence": "Pack B row project_wins_tbcb: py and pq 'not disclosed', note 'active bids worth (pipeline), not projects won in the quarter'. Deck p.10 prints active bids only.",
+   "fix": "Mark n/d, keep the pipeline figure as context. Check that the rule result is unchanged (it is: no R)."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks table, rows operational_ebitda_margin (A), avg_cost_of_debt (A), ebitda_to_interest (A), units_outstanding (A)",
+   "problem": "Each is marked A with 'no guidance; py and pq not disclosed', so there is no guidance or trend to mark against. A is used as a default for no information. units_outstanding is described as a dilution flag, not a performance mark. These should be n/d, or the A should state the guidance or trend it rests on.",
+   "evidence": "Pack B: py and pq 'not disclosed' for operational_ebitda_margin, avg_cost_of_debt, ebitda_to_interest; the guidance rows list no target for them. Mark rule (config/sectors/infra.yaml mark_rule_default): A = 'in line or mixed', which needs a comparator.",
+   "fix": "Mark n/d where no comparator exists, or give the comparator (for example the 86% fixed-rate share) and why it is mixed. None of these is a core KPI, so the call stays HOLD."
+  }
  ],
  "flags": [
-  {"check": 10, "where": "What the price assumes: implied unit price Rs 195.9 (d 18,663 / 95.26) and the price/NAV and yield figures built on it",
-   "note": "The card's own derived figures are not in section C. They combine a market cap dated 2026-12-09 with a unit count at 30-Sep-26 and a NAV at 30-Sep-26. The card says the unit price is not in the pack and shows the dates. The arithmetic checks (1.41x, 8.4%). Section-C numbers themselves match: mcap 18,663, TTM EBITDA 3,336, P/E 31.2, P/B 2.78, dividend yield 6.85, EV/EBITDA and pe_median not_found. The method is printed as \"proposed\" (section C says PROPOSED). Valuation is not used as a mark or as the reason for the call."},
-  {"check": 10, "where": "Return since the last rebalance: \"the three sub-sector peers returned -2.5%\"",
-   "note": "This is a peer comparison on the card (cards do not compare with peers). It comes from pack s.3, so it is a number with a source, but it is peer context."}
- ]}
+  {
+   "check": 10,
+   "where": "What the price assumes, implied unit price Rs 195.9",
+   "note": "Derived as mcap 18,663 cr (screener, 2026-12-09, pack C) / 95.26 cr units (deck p.14, 30-Sep-26). The two dates differ and the unit price is not in the pack, so the price/NAV 1.41x and 8.4% yield are approximate. Marked (d) and not used as a mark or call reason. Pack C values (mcap, EBITDA TTM, P/E 31.2, P/B 2.78, dividend yield 6.85) match the card. Method printed as 'proposed' as required. No peer comparison."
+  },
+  {
+   "check": 1,
+   "where": "Story item 1, 'speaker not identified' (call p.12)",
+   "note": "The transcript names the speaker as Harsh Shah, who is management and answers the analyst. The quote is management's, so attribution is correct. Minor: the speaker can be named. Quote also on call p.12 as cited."
+  },
+  {
+   "check": 1,
+   "where": "Reported revenue row, 'Rs 443 cr ... 34% of total, deck p.13'",
+   "note": "The deck prints Rs 443 cr but not the 34%. It is 443 / 1,315 = 33.7% (d). Mark it (d)."
+  }
+ ]
+}

@@ -43,12 +43,16 @@ number needs a page. No web search: a macro row that is empty is "not available"
 3. **Shortlist** for wave-2 cards: at most **3 per review group and at most 2 per sub-sector**, from funnel names with status
    `eligible` or `override` (an override keeps its banner on every line you write about it). Start from the funnel's default shortlist;
    swap a name in or out only with a one-line reason tied to the peer table (e.g. clearly better on the shared KPIs, a sub-sector
-   with no holding). Blocked names are never shortlisted. For each: which holding it is measured against (`vs_weakest`).
+   with no holding). **A funnel default name may be kept only if it ranks in the top half on fundamentals in YOUR OWN ranking of its
+   sub-sector (rank <= half the ranked names, rounded up); otherwise swap it for the best-ranked eligible name not yet shortlisted, with
+   a one-line reason** (a name whose shared KPIs are mostly `not_disclosed` cannot rank in the top half on them). Show each kept name's
+   own fundamentals rank in its reason. Blocked names are never shortlisted. For each: which holding it is measured against (`vs_weakest`).
 4. **D-items** (the manager's decisions, from the D-item rule): `action_rules.yaml` is unchanged. For each holding card in the group,
    if its call, its mechanical rule result or an EXIT / HOLD-REVIEW trigger **rests on a KPI that you labelled sector-wide**,
    write a D-item: ticker, the KPI, the mark, the label with its evidence, the rule line that fired, and the question for the manager
-   ("same fall across the group: hold the call, or treat as the sector's cycle?"). Do not resolve it. If the label is `mixed` or
-   `cannot label`, still list it as a D-item with that label. A HOLD-REVIEW that rests only on a failed hard check is not a D-item.
+   ("same fall across the group: hold the call, or treat as the sector's cycle?"). Do not resolve it. **Only `sector-wide` labels make
+   D-items** (manager, S2, 11-Dec-2026): a `mixed` or `cannot label` case is not a D-item; write it as a one-line note in the view's
+   labels section instead. A HOLD-REVIEW that rests only on a failed hard check is not a D-item.
 5. Write `<group>_shortlist.json`:
 ```json
 {"portfolio": "", "group": "", "weakest": {"<subsector>": "<ticker or none>"},

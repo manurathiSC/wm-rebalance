@@ -2,9 +2,193 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**JSW Infrastructure Limited**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/JSWINFRA/`.
+**JSW Infrastructure Limited**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/JSWINFRA/`.
 
 - **infra** (SCTR_0005): held, start weight 6.93%; sub-sector **ports** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/JSWINFRA.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: JSWINFRA
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/JSWINFRA.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/JSWINFRA/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (FY21-FY26 history and FY27E/FY28E guidance inside)", doc_date: 2026-11-13}
+  - {path: "cycles/2026Q4/stocks/JSWINFRA/concall/Q2FY27/OverallSummary_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/JSWINFRA/concall/Q2FY27/Pos_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/JSWINFRA/concall/Q2FY27/Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/JSWINFRA/concall/Q2FY27/Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json", kind: concall_summary, period: "Q2 FY27 / FY27 / FY28 outlook", doc_date: 2026-10-30}
+business_type: volume_asset_owner
+template_fit: partly_fits
+template_fit_reason: "Ports are volume x tariff terminals (fits). About 19% of Q2 FY27 revenue is logistics (rail-linked ICD, CFS and GCT operations, Navkar Corp), a service business with a different economics. Overseas O&M contracts in UAE (Fujairah, Dibba) are fee-based operations, not owned assets."
+template_fit_source: "deck p.25, p.21, p.7; deck p.15 (FY26A split)"
+segments:
+  - {name: "Ports (India; overseas split not in pack)", what_it_does: "bulk, liquid, container and coal terminals on the west and east coasts: Jaigarh, Dharamtar, South West (Goa), Paradip (coal and iron ore), Ennore (coal and bulk), Mangalore (coal and container), JNPA liquid, V.O. Chidambaranar (Tuticorin, interim operations), Kolkata Container Terminal (interim operations)", share: "81.2% of Q2 FY27 revenue (d) 1,202 / 1,481; 86.7% of FY26 (d) 4,647 / 5,361", base: "Q2 FY27 consolidated revenue; FY26 for the second figure", source: "deck p.23, p.21, p.7, p.15, p.35"}
+  - {name: "Logistics (Navkar Corp; JSW Port Logistics; Arakkonam GCT; Kudathini ICD; NCR Rail Infrastructure acquired)", what_it_does: "ICD, CFS and GCT network (8 terminals, 5 states), rail rake fleet 78 (target 110 by Mar-27), domestic and EXIM container haulage", share: "18.8% of Q2 FY27 revenue (d) 279 / 1,481; 17.7% of H1 FY27 (d) 517 / 2,926; 13.3% of FY26 (d) 715 / 5,361", base: "consolidated revenue, Q2 FY27 / H1 FY27 / FY26", source: "deck p.25, p.8, p.15, p.21"}
+  - {name: "Navkar Corp (logistics subsidiary)", what_it_does: "domestic and EXIM container and CFS/ICD operations; Morbi ICD, Ajivali CFS, Somathane CFS", share: "Q2 FY27 revenue Rs 223 cr (+37% YoY) (d) 223 / 1,481 = 15.1% of group", base: "Q2 FY27 consolidated revenue", source: "deck p.24, p.14"}
+  - {name: "PNP Port (majority stake)", what_it_does: "port on the west coast, company owns a majority stake", share: "not_in_this_document", base: "n/a (cargo Q2 FY27 1.12 MT vs 1.33 MT Q2 FY26)", source: "deck p.7 note 2; deck p.35"}
+  - {name: "Fujairah Liquid Terminal (UAE, overseas O&M)", what_it_does: "liquid storage terminal in UAE; O&M contracts also at Dibba (17 mtpa) and Fujairah dry bulk (24 mtpa)", share: "not_in_this_document", base: "H1 FY27 EBITDA about nil; EBITDA loss about Rs 16 cr (concall)", source: "deck p.7, p.35; concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {name: "Growth projects under construction: Jatadhar (Odisha), Dharamtar and Jaigarh expansion, Jaigarh LPG, Tuticorin VOC berth, Kolkata Container Terminal", what_it_does: "brownfield and greenfield port capacity; Jatadhar Phase I 30 mtpa; Dharamtar and Jaigarh expansion to 36 mtpa; Jaigarh LPG 2 mtpa; Tuticorin 7 mtpa berth; Kolkata 6.3 mtpa", share: "not_in_this_document (under construction)", base: "n/a", source: "deck p.17, p.18, p.19"}
+  - {name: "Keni Port (Karnataka, greenfield)", what_it_does: "30 mtpa greenfield multi-cargo port; environmental clearance delayed; commercial operations expected FY2030", share: "not_in_this_document (pre-construction)", base: "n/a", source: "deck p.19; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {name: "Slurry pipeline (Odisha, 302 km, 30 mtpa)", what_it_does: "iron-ore slurry pipeline Nuagaon to Jagatsinghpur, long-term take-or-pay with JSW Steel", share: "not_in_this_document (under construction)", base: "n/a", source: "deck p.19"}
+  - {name: "Overseas port concessions: Oman (Ash Shiwaymiyyah, 27 mtpa), Murbe and Keni (India) in tender or land stage", what_it_does: "Oman tenders floated, bids due mid-Nov 2026; Murbe in land acquisition and tendering", share: "not_in_this_document", base: "n/a", source: "deck p.7, p.13; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+company_leads_with:
+  - {fact: "Logistics revenue Rs 279 cr in Q2 FY27 (+72% YoY), EBITDA margin 28.9%; H1 Rs 517 cr (+72%); rake fleet 42 to 78 in the quarter, target 110 by Mar-27", period: "Q2 FY27; H1 FY27", base: "logistics segment, consolidated", source: "deck p.25, p.21; concall: Pos_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {fact: "Consolidated revenue Rs 1,481 cr in Q2 FY27 (+17% YoY); H1 Rs 2,926 cr (+18%)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.21; deck p.26"}
+  - {fact: "Operating EBITDA Rs 674 cr in Q2 FY27 (+11% YoY); H1 Rs 1,348 cr (+13%), margin 46.1% vs 47.8%", period: "Q2 FY27; H1 FY27", base: "consolidated, excl. other income", source: "deck p.21; deck p.26"}
+  - {fact: "Profit after tax Rs 328 cr in Q2 FY27 vs Rs 369 cr a year earlier (-11%, per concall); H1 Rs 686 cr vs Rs 758 cr (-9.5%) (d)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.21; deck p.26; concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {fact: "Port cargo 29.4 MT in Q2 FY27 (+2% total; India operations +8%); H1 60.5 MT (India +10%); Fujairah cargo fell to nil in Q2", period: "Q2 FY27; H1 FY27", base: "company (MT)", source: "deck p.21, p.22, p.35"}
+  - {fact: "Port EBITDA margin 49.4% in Q2 FY27 vs 53.1% a year earlier; port operating EBITDA Rs 594 cr vs Rs 585 cr", period: "Q2 FY27", base: "ports segment", source: "deck p.23"}
+  - {fact: "Capacity roadmap: 186 mtpa operational, 300 mtpa by FY28, 400 mtpa by FY30; Kolkata Outer Container Terminal (13 mtpa) concession executed", period: "Sep-26 to FY30", base: "company (mtpa)", source: "deck p.13, p.21, p.33; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+kpis:
+  - {id: revenue_cr, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.21, p.26, p.15", kind: own, latest: {value: 1481, period: "Q2 FY27", base: consolidated, source: "deck p.21"}}
+  - {id: operating_ebitda_cr, name_in_document: "Operating EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.21, p.26, p.23", kind: own, latest: {value: 674, period: "Q2 FY27", base: "consolidated, excl. other income", source: "deck p.21"}}
+  - {id: pat_cr, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.21, p.26", kind: own, latest: {value: 328, period: "Q2 FY27", base: consolidated, source: "deck p.21 (H1 Rs 686 cr, deck p.26)"}}
+  - {id: port_cargo_mt, name_in_document: "Cargo handled (MT)", unit: "MT", disclosed: yes, where: "deck p.21, p.22, p.35", kind: own, latest: {value: 29.4, period: "Q2 FY27", base: "group incl. overseas", source: "deck p.21"}}
+  - {id: india_cargo_growth_pct, name_in_document: "Cargo volumes India operations YoY", unit: "%", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 8, period: "Q2 FY27", base: "India operations", source: "deck p.21"}}
+  - {id: third_party_cargo_mt, name_in_document: "Third Party Cargo (MT)", unit: "MT", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 13.3, period: "Q2 FY27", base: "India + overseas as shown", source: "deck p.22 (Q2 FY26 13.2 MT)"}}
+  - {id: jsw_group_cargo_share_pct, name_in_document: "JSW Group share of cargo", unit: "%", disclosed: yes, where: "deck p.22", kind: own, latest: {value: 55, period: "Q2 FY27", base: "cargo volume", source: "deck p.22"}}
+  - {id: logistics_revenue_cr, name_in_document: "Logistics revenue from operations", unit: "Rs cr", disclosed: yes, where: "deck p.25", kind: own, latest: {value: 279, period: "Q2 FY27", base: "logistics segment", source: "deck p.25"}}
+  - {id: logistics_ebitda_margin_pct, name_in_document: "Logistics operating EBITDA margin", unit: "%", disclosed: yes, where: "deck p.25; concall Plan", kind: own, latest: {value: 28.9, period: "Q2 FY27", base: "logistics segment", source: "deck p.25"}}
+  - {id: rake_fleet, name_in_document: "Rakes (fleet count)", unit: "count", disclosed: yes, where: "deck p.8, p.21", kind: own, latest: {value: 78, period: "Sep-26 quarter-end", base: company, source: "deck p.21"}}
+  - {id: network_locations, name_in_document: "Logistics network (ICD/CFS/GCT)", unit: "count", disclosed: yes, where: "deck p.8, p.21", kind: own, latest: {value: 8, period: "Oct-26", base: company, source: "deck p.8"}}
+  - {id: net_cash_cr, name_in_document: "Net cash", unit: "Rs cr", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 1693, period: "30-Sep-26", base: consolidated, source: "deck p.21 (cash and bank Rs 8,985 cr less gross debt Rs 7,292 cr, d)"}}
+  - {id: roce_pct, name_in_document: "RoCE (H1 FY27 on TTM)", unit: "%", disclosed: yes, where: "deck p.28", kind: own, latest: {value: 12, period: "H1 FY27 TTM", base: consolidated, source: "deck p.28 (chart values read in period order)"}}
+guidance:
+  - {item: "FY27 consolidated revenue (operating)", status: given, value: "Rs 6,600 cr", source: "deck p.15"}
+  - {item: "FY27 consolidated operating EBITDA", status: given, value: "Rs 3,000 cr", source: "deck p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "FY27 ports revenue and EBITDA", status: given, value: "Rs 5,200 cr revenue; Rs 2,600 cr EBITDA (deck)", source: "deck p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "FY27 logistics revenue and EBITDA", status: given, value: "Rs 1,400 cr revenue; Rs 400 cr EBITDA; margin 28% (raised from 24%); concall says turnover guidance was reduced (no figure in pack)", source: "deck p.15; concall: Overall_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.txt; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "FY28E consolidated revenue and EBITDA", status: given, value: "Rs 10,800 cr revenue; Rs 5,000 cr EBITDA (ports 8,000 / 4,300; logistics 2,800 / 700)", source: "deck p.15"}
+  - {item: "Logistics FY30 target", status: given, value: "revenue Rs 8,000 cr; EBITDA Rs 2,000 cr; capex FY25-30 Rs 9,000 cr (scope of this box is not labelled in the deck)", source: "deck p.14, p.33"}
+  - {item: "Port capacity", status: given, value: "186 mtpa now; 300 mtpa by FY28; 400 mtpa by FY30", source: "deck p.13, p.33; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "Rake fleet", status: given, value: "110 by Mar-27 (72 operational from Oct, 6 in Nov-Dec, 32 in H2); 140 container rakes medium term", source: "deck p.8, p.14; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "FY27 capex", status: given, value: "Rs 5,000-6,000 cr; H1 Rs 2,100 cr; cumulative committed since start about Rs 14,250 cr; original plan Rs 30,000 cr", source: "concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "Terminal EBITDA margin", status: given, value: "30-35%", source: "concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "H2 domestic cargo growth", status: given, value: "8-10% YoY; H2 volumes above H1; about 30-day shutdown at Tuticorin", source: "concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "Project completion dates", status: given, value: "Tuticorin Q4 FY27; Kolkata Container Q3 FY28; slurry pipeline Mar-27; Dharamtar Mar-27; Jaigarh Jun-27; Jatadhar berth Mar-27; Jaigarh LPG marine Mar-27; Keni FY2030", source: "deck p.17, p.18, p.19; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {item: "Capacity (non-port)", status: not_in_this_document, value: null, source: "deck (whole); concall Overall/Pos/Neg/Plan read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pb (book is historic cost; default)", "ev_ebitda_ttm alone as a level (large capex under construction earns nothing in TTM EBITDA)"]
+  reason: "A port owner earns on volume through long-life assets, so EV/EBITDA is the main measure; the logistics arm and the large capex pipeline need a separate look."
+  follows: "infra/ports note section 4"
+  sotp_parts:
+    - {part: "Logistics (Navkar, JSW Port Logistics and others)", method: "EV/EBITDA on segment EBITDA", input: "revenue share of group Q2 FY27 (deck p.21, segment data); segment EBITDA not_in_profile"}
+    - {part: "Projects under construction (Jatadhar, Keni, slurry pipeline, expansions)", method: "capital spent at cost until earning", input: "committed capex programme (concall: Plan_JSWINFRA_Q2FY27); spent-to-date split not_in_profile"}
+  needs_input: ["ev_per_tonne: capacity in valuation_inputs not found, metric not computed by code", "sotp_parts: logistics segment EBITDA, capex spent per project"]
+valuation_inputs:
+  - {fact: "Market capitalisation about USD 8.5 bn as of 12-Nov-26", share_count: "not_in_this_document", source: "deck p.6 footnote"}
+  - {fact: "Cash and bank Rs 8,985 cr; gross debt Rs 7,292 cr; net cash Rs 1,693 cr (d)", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.21"}
+  - {fact: "Net worth (excl. NCI and capital reserve) Rs 17,587 cr vs Rs 9,836 cr in the prior-year column (H1 FY26); the rise is not explained in the pack", balance_sheet_date: "30-Sep-26 (column labelled H1 FY27)", base: consolidated, source: "deck p.26"}
+  - {fact: "USD 400 mn 4.95% sustainability-linked senior secured notes due 2029 (issued Jan-2022)", base: consolidated, source: "deck p.29"}
+  - {fact: "Q2 FY27 revenue Rs 1,481 cr; H1 Rs 2,926 cr; FY26 Rs 5,361 cr; FY26 operating EBITDA Rs 2,604 cr; FY26 PBT and PAT not given in the pack (chart values unreadable)", period: "Q2 FY27; H1 FY27; FY26", base: consolidated, source: "deck p.21, p.26, p.15"}
+  - {fact: "Capex plans: Jatadhar Phase I Rs 3,050 cr; Keni Rs 4,119 cr; slurry pipeline Rs 4,000 cr; Dharamtar and Jaigarh expansion Rs 2,359 cr; Jaigarh LPG Rs 900 cr; Tuticorin VOC Rs 600 cr; Kolkata Container Terminal Rs 740 cr", base: "project capex estimates", source: "deck p.17, p.18, p.19"}
+  - {fact: "FY27 capex Rs 5,000-6,000 cr; original plan about Rs 30,000 cr; cumulative committed about Rs 14,250 cr", base: "company programme", source: "concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {fact: "Insurance claim on the disrupted storage stack not yet recognised; forensic review and war classification pending; company prioritises reconstruction capex recovery over loss-of-profit claim", base: "not quantified in pack", source: "concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+break_signals:
+  - {signal: "Net profit down: Q2 FY27 PAT Rs 328 cr vs Rs 369 cr; H1 Rs 686 cr vs Rs 758 cr (d) -9.5%", source: "deck p.21, p.26; concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "Depreciation Rs 175 cr vs Rs 149 cr; finance cost Rs 108 cr vs Rs 99 cr; PBT Rs 431 cr vs Rs 463 cr (Q2)", source: "concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "Port EBITDA margin down 370 bps to 49.4% in Q2 FY27 on a richer mix of lower-margin terminal volumes and lower Jaigarh volumes", source: "deck p.23; concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "Third-party cargo flat: 13.3 MT vs 13.2 MT (+1%) in Q2; JSW Group share 55%; growth said to depend on the Dolvi steel expansion", source: "deck p.22; concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "Fujairah: H1 EBITDA about nil with a loss of about Rs 16 cr; H1 cargo 0.17 MT vs 3.24 MT", source: "concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json; deck p.35"}
+  - {signal: "Paradip iron-ore volumes fell after an Aug-22 ship sinking near the port; about 8 lakh tonnes stock built up by end-Sep, traffic refused until conditions normalised", source: "concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "Keni Port delayed by environmental clearance; 3-4 more months before construction can start", source: "concall: Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "Logistics growth depends on rakes arriving in H2; FY27 logistics EBITDA Rs 400 cr needs H2 to run at a much higher rate (H1 Rs 153 cr, d)", source: "deck p.25, p.15; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
+  - {signal: "RoCE on TTM basis 12% at H1 FY27 vs 14% in FY26 (chart order)", source: "deck p.28"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for JSWINFRA (`cycles/2026Q4/data/kpi/kpi_values.csv`, 46 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 1481 | 1266 (Q2 FY26) | 1445 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 674 | 610 (Q2 FY26) | 674 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 46 | 48 (Q2 FY26) | 47 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 189 | 107 (Q2 FY26) | 57 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 257 | 105 (Q2 FY26) | 102 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 175 | 149 (Q2 FY26) | 166 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 431 | 463 (Q2 FY26) | 463 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 328 | 369 (Q2 FY26) | 358 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 1.36 | 1.72 (Q2 FY26) | 1.49 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 6.7154 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 6898.92 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 7672.71 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 1441.94 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 74.0577 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue_cr |  | Q2 FY27 | 1,481 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | H1 FY27 2,926 on p.26 (consolidated table); Q2 FY26 consolidated revenue not printed (deck p21 gives +17 percent YoY only; concall summary s |
+| operating_ebitda_cr |  | Q2 FY27 | 674 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | operating EBITDA, +11% YoY as printed; Q2 FY26 operating EBITDA not printed (deck p21 gives +11 percent YoY only); Q1 FY27 not printed; sear |
+| pat_cr |  | Q2 FY27 | 328 | 369 (Q2 FY26; concall/Q2FY27/Neg_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | profit after tax; py from concall summary text: PAT declined to INR328 crores from INR369 crores (no page markers); Q1 FY27 not printed; sea |
+| port_cargo_mt |  | Q2 FY27 | 29.4 | 28.9 (Q2 FY26; p.35) | not disclosed |  | MT | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | total cargo incl. overseas; p.35 shows overseas 0.00 in Q2 FY27; py is Total Cargo Handled row p35 (includes Fujairah); India-only Q2 FY26 i |
+| india_cargo_growth_pct |  | Q2 FY27 | 8% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | India operations cargo volumes YoY; Prior-year growth rate not printed; the 8 percent is YoY growth itself; searched deck and concall |
+| third_party_cargo_mt |  | Q2 FY27 | 13.3 | 13.2 (Q2 FY26; p.22) | not disclosed |  | MT | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.22 | 2026-11-13 | extract | ok | third party cargo chart; Q2 FY26 13.2; py from Third Party Cargo chart p22; Q1 FY27 not printed; searched deck and concall |
+| jsw_group_cargo_share_pct |  | Q2 FY27 | 55% | 54% (Q2 FY26; p.22) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.22 | 2026-11-13 | extract | ok | JSW Group share of cargo, Q2 pie; py from Q2 FY26 customer mix on p22 (JSW Group 54 percent); Q1 FY27 mix not printed; searched deck and con |
+| logistics_revenue_cr |  | Q2 FY27 | 279 | 163 (Q2 FY26; p.25) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.25 | 2026-11-13 | extract | ok | logistics segment revenue; p.25 title says FY2026 but columns are Q2 FY26 and Q2 FY27; py from logistics segment table p25 Q2 FY26 revenue f |
+| logistics_ebitda_margin_pct |  | Q2 FY27 | 28.9% | 15.2% (Q2 FY26; p.25) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.25 | 2026-11-13 | extract | ok | logistics operating EBITDA margin; py from logistics segment table p25 margin Q2 FY26; Q1 FY27 margin not printed; searched deck and concall |
+| rake_fleet |  | Sep-26 quarter-end | 78 | not disclosed | 42 (30-Jun-26; concall/Q2FY27/OverallSummary_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.txt) | not disclosed | count | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-11-13 | extract | ok | total rake fleet; container 25, GPWIS 19, LSFTO 34 (p.8); pq from concall summary: rake fleet climbed from 42 rakes at the start of the quar |
+| network_locations |  | Oct-26 | 8 | not disclosed | not disclosed | not disclosed | count | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-11-13 | extract | ok | total terminals; GCT 3, ICD 3, CFS 2 (p.8); Sep-25 or Jun-26 network count not printed (p8 shows Oct 2024 at 3 locations, not a year-ago fig |
+| net_cash_cr |  | 30-Sep-26 | 1,693 | not disclosed | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | printed as net cash; cash and bank 8,985 and gross debt 7,292 on same page; Net cash at 30-Sep-25 and 30-Jun-26 not printed; searched deck a |
+| roce_pct |  | H1 FY27 TTM | 12% | not disclosed |  | 14% (31-Mar-2026; p.28) | % | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.28 | 2026-11-13 | extract | ok | RoCE on trailing twelve months (p.28 note 2); H1 FY26 TTM RoCE not printed (p28 gives FY26 14 percent, a full-year figure, not the year-ago  |
+| cargo_volume | yes | Q2 FY27 | 29.4 | 28.9 (Q2 FY26; p.35) | not disclosed |  | MT | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.21 | 2026-11-13 | extract | ok | total cargo incl. overseas; India operations +8% YoY; py is Total Cargo Handled row p35; India-only Q2 FY26 is 27.2 on p22; Q1 FY27 not prin |
+| capacity_additions | yes | Q2 FY27 |  |  |  |  |  |  |  |  | extract | not_disclosed | searched deck and concall; no Q2 MTPA addition printed (operational 186 mtpa on p.7) |
+| ebitda_margin_per_tonne | yes | Q2 FY27 | 49.4% | 53.1% (Q2 FY26; p.23) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.23 | 2026-11-13 | extract | ok | ports operating EBITDA margin excl. other income; Rs 594 cr on revenue Rs 1,202 cr; no per-tonne figure printed; py is Ports operating EBITD |
+| net_debt_to_ebitda | yes | Q2 FY27 |  |  |  |  |  |  |  |  | extract | not_disclosed | searched deck and concall; leverage charts on p.29 end at FY26, no Q2 FY27 value |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_fy27_consolidated_revenue_operating | Operating revenue ₹ 6,600 Crore (consolidated, FY27E) | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-13 | ok | single figure in chart; ports 5,200 plus logistics 1,400 (p.15) |
+| guidance_fy27_consolidated_operating_ebitda | Operating EBITDA ₹ 3,000 Crore (consolidated, FY27E) | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-13 | ok | concall Plan says roughly INR2,950-3,000 crore; deck number used |
+| guidance_fy27_ports_revenue_and_ebitda | Ports revenue ₹ 5,200 Crore; Ports EBITDA ₹ 2,600 Crore (FY27E) | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-13 | ok | concall Plan says port EBITDA about INR2,550-2,560 crore; deck number used |
+| guidance_fy27_logistics_revenue_and_ebitda | Logistics revenue ₹ 1,400 Crore; Logistics EBITDA ₹ 400 Crore (FY27E) | FY27 | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-13 | ok | concall: logistics EBITDA margin guidance raised to 28% from 24%; turnover guidance reduced with no new figure; deck number used |
+| guidance_fy28e_consolidated_revenue_and_ebitda | Consolidated operating revenue ₹ 10,800 Crore; operating EBITDA ₹ 5,000 Crore (FY28E) | FY28E | screener/Q2FY27/ppt_Nov_2026.txt: p.15 | 2026-11-13 | ok | ports 8,000 and 4,300; logistics 2,800 and 700 (p.15) |
+| guidance_logistics_fy30_target | Revenue ₹ 8,000 Crore; EBITDA ₹ 2,000 Crore (FY30 targets) | FY30 | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11-13 | ok | logistics FY30 targets; p.33 also says topline Rs 8,000 crore by FY30; p.14 block also shows CAPEX FY25-30 Rs 9,000 Cr with segment not labe |
+| guidance_port_capacity | 300 mtpa by FY28E; 400 mtpa by FY30E (from 186 mtpa at Sep-26) | FY28E; FY30E | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11-13 | ok | concall Plan gives the same targets |
+| guidance_rake_fleet | Targeting 110 rakes by Mar-27 | Mar-27 | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-11-13 | ok | p.14: 110 specialised rakes and 140 container rakes medium term; concall Plan: base case about 267 rakes over two to three years |
+| guidance_fy27_capex | roughly INR5,000 crores to INR6,000 crores | FY27 | concall/Q2FY27/Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f | 2026-10-30 | ok | concall summary, no page; H1 capex INR2,100 crore; deck p.14 CAPEX FY25-30 Rs 9,000 Cr is a different period |
+| guidance_terminal_ebitda_margin | Terminal EBITDA margins are expected to remain in the 30% to 35% range | not stated | concall/Q2FY27/Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f | 2026-10-30 | ok | concall summary, no page; period not given in the summary |
+| guidance_h2_domestic_cargo_growth | Domestic cargo growth in H2 expected to remain broadly in the 8% to 10% range year over year | H2 FY27 | concall/Q2FY27/Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f | 2026-10-30 | ok | concall summary, no page; same file notes a roughly 30-day Tuticorin shutdown in H2 |
+| guidance_project_completion_dates | Tuticorin Bulk Terminal expected completion by Q4 FY27; Kolkata Container Terminal expected completion in Q3 FY28 | Q4 FY27; Q3 FY28 | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-13 | ok | p.18-19 also: Dharamtar expansion Mar 2027, Jaigarh expansion Jun 2027, slurry pipeline Mar 2027, Keni commercial operations FY2030; concall |
+| guidance_capacity_non_port | not given |  |  |  | not_disclosed | searched deck and concall; no non-port capacity guidance printed |
+
+**Profile may be stale** (fetch agent, 2026-11-13): Secured the LOA for Gati Shakti Multi-Modal Cargo Terminal at Kulipalaiyam, Tamil Nadu (source screener/Q2FY27/ppt_Nov_2026.txt). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['ev_ebitda_ttm']; cross-check: ['ev_per_tonne', 'pe_on_5y_avg_eps']; not used: ['pb (book is historic cost; default)', 'ev_ebitda_ttm alone as a level (large capex under construction earns nothing in TTM EBITDA)']
+- reason: A port owner earns on volume through long-life assets, so EV/EBITDA is the main measure; the logistics arm and the large capex pipeline need a separate look.; follows: infra/ports note section 4; needs input: ['ev_per_tonne: capacity in valuation_inputs not found, metric not computed by code', 'sotp_parts: logistics segment EBITDA, capex spent per project']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 82926.0 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 4406.0 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 7672.71 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 2761.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/JSWINFRA/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 87332.0 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 31.63 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 57.51 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 66.93 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 5.3263 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.261 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 5.3263 (DB freeze 2026-12-04) |
+| pb | 7.6236 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.26 | % | ok | screener | stocks/JSWINFRA/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -24,7 +208,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 1,442 cr; 1y / 3y TTM NI CAGR -9.029 / 8.066; quality comment: valid data
 - Net debt Rs 4,406 cr at 31-Mar-26 (total debt 6,899 - cash 2,493, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 7,673 cr at 30-Sep-26; gross debt FY21 4,194, FY22 4,740, FY23 4,568, FY24 4,758, FY25 5,042, FY26 6,899. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 7.62; P/E 57.5 vs GICS industry-group (Transportation) median 21.1: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 49.6 / 31.9
+- P/B 7.62; P/E 57.5; fwd P/E 1y / 2y 49.6 / 31.9
 - Estimates: FY1 revenue growth 19.509; FY1 / FY2 EPS growth 6.945 / 66.201
 - Price: close 356.50; change 1m / 3m / 6m / 1y 12.8% / 6.5% / 31.9% / 31.9%; distance from 52-week high -5.1%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 74.06% (-0.08 pp), MF 8.04% (-0.69 pp), FII 12.50% (1.26 pp), pledged n/a%
@@ -36,6 +220,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 96.6102 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0908 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.4016 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 8.0392 | >= 2.5 |
+| default probability (SDP) | 0.0532 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       .
 Liquidity: avg Rs 110.0722 cr/day; % days 96.6102; one-mil % 0.0908; max 0.4016.
@@ -58,7 +261,7 @@ Source: `stocks/JSWINFRA/quarterly.csv` <- https://www.screener.in/company/JSWIN
 
 ## 3. Return since the last rebalance
 
-- infra: 7.6% (2026-09-16 -> 2026-12-03); vs benchmark 0.9 pp; contribution 0.53 pp; peers (2) 8.4%; sub-sector 1.7 pp; stock-specific -0.8 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: 7.6% (2026-09-16 -> 2026-12-03); vs benchmark 0.9 pp; contribution 0.53 pp; sub-sector 1.7 pp; stock-specific -0.8 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/JSWINFRA/Q2FY27/`)
 
@@ -209,6 +412,8 @@ Not in S3. PPT text from screener.in: `stocks/JSWINFRA/screener/Q2FY27/ppt_Nov_2
 
 ## 8. News themes since the last rebalance (DB `news_themes`, `news_since_2026-09-17.json`)
 
+- 2026-12-09 [Joint Venture with Boskalis for Dredging and Reclamation; +0.8/-0.05]: JSW Infrastructure Ltd and Boskalis have formed a joint venture in India, with both parties infusing equal funds. The JV plans to acquire the trailing suction hopper dredger 'Beachway' for up to EUR 24.5 million. This JV will undertake dredging and reclamation work across India, expanding JSW Infra's operational capabilities and service offerings in maritime infrastructure and port development.
+- 2026-12-09 [Award of Ramayapatnam Port DBFOT Project Concession; +0.85/-0.05]: JSW Infrastructure Ltd received the Letter of Award (LoA) for the Ramayapatnam Port Design, Build, Finance, Operate, and Transfer (DBFOT) project. The project was awarded with a premium of 15 billion rupees for a 30-year concession period, which is extendable by an additional 20 years. During the concession period, the Andhra Pradesh Maritime Board will retain a 12% stake in the project. This awar
 - 2026-11-13 [Cargo Terminal Project Allotment; +0.95/-0.0]: JSW Infrastructure Ltd.'s unit has received a letter of allotment from DFCCIL (Dedicated Freight Corridor Corporation of India Limited) for a new cargo terminal project. This order is valued at approximately 600 million rupees, signifying new business and potential revenue for the company.
 - 2026-10-27 [Q2 FY24 Consolidated Net Profit; +0.9/-0.0]: JSW Infrastructure Ltd (JSWN.NS) reported a consolidated net profit of 3.18 billion rupees for the September quarter (Q2 FY24).
 - 2026-10-27 [Q3 Consolidated Net Profit; +0.6/-0.0]: JSW Infrastructure Ltd announced a consolidated net profit of 3.18 billion rupees for the September quarter.
@@ -219,12 +424,13 @@ Not in S3. PPT text from screener.in: `stocks/JSWINFRA/screener/Q2FY27/ppt_Nov_2
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Cargo volume** (infra / ports): MMT; YoY vs the FY guide; market share. Source: PPT, monthly updates
-- **Capacity additions** (infra / ports): MTPA added; acquisitions. Source: PPT
-- **EBITDA margin / per tonne** (infra / ports): port EBITDA margin; logistics and marine mix. Source: PPT
-- **Leverage** (infra / ports): net debt / EBITDA. Source: PPT
+- **Cargo volume** (`cargo_volume`, shared; infra / ports): MMT; YoY vs the FY guide; market share. row in B: 29.4 MT (Q2 FY27, ok)
+- **Capacity additions** (`capacity_additions`, shared; infra / ports): MTPA added; acquisitions. row in B:   (Q2 FY27, not_disclosed)
+- **EBITDA margin / per tonne** (`ebitda_margin_per_tonne`, shared; infra / ports): port EBITDA margin; logistics and marine mix. row in B: 49.4% % (Q2 FY27, ok)
+- **Leverage** (`net_debt_to_ebitda`, shared; infra / ports): net debt / EBITDA. row in B:   (Q2 FY27, not_disclosed)
+
 
 ## 11. Last cycle
 

@@ -1,55 +1,17 @@
-{
- "ticker": "NETWEB",
- "verdict": "fail",
- "checked_numbers": 46,
+{"ticker": "NETWEB", "verdict": "fail", "checked_numbers": 46,
  "issues": [
-  {
-   "check": 1,
-   "where": "KPI marks table row 'Net cash / (debt)' (Mar 2026 net cash Rs 317.9 cr); Guidance and earnings quality 'Net debt direction'; Data gaps last two net-cash bullets",
-   "problem": "The prior-period net cash comparator is the DB FY-end figure (Rs 317.9 cr, different basis), set against the deck's 30 Sep 2026 figure (Rs 13.6 cr, deck basis incl. leases). The card says the gap is 'shown, not resolved' and that definitions 'may differ', but the deck itself gives the same-basis prior value.",
-   "evidence": "Deck p.12 balance-sheet summary: Net Debt (1,621) Mar'25, (1,244) Mar'26, (136) Sep'26 Rs Mn; definition on p.22 note 5 (borrowings + lease liabilities - free cash). So net cash fell from Rs 1,244 Mn to Rs 136 Mn on one basis (d -89%), not 'Rs 317.9 cr to Rs 13.6 cr'. Deck number is the rule when sources disagree.",
-   "fix": "Use deck p.12 Mar'26 (1,244 Mn net cash) as the comparator in the row and the 'Net debt direction' bullet; drop the DB Rs 317.9 cr comparison from the marks (it stays in section C only); remove the 'definitions may differ' unresolved gap, since p.22 states the definition."
-  },
-  {
-   "check": 2,
-   "where": "KPI marks table rows 'ROCE annualised' (A) and 'ROE annualised' (A)",
-   "problem": "Both are marked A on the basis 'no prior value in B', but the deck prints prior values. A mark with no stated rule basis; trend marks need the trend.",
-   "evidence": "Deck p.12: ROCE 34.4% Mar'25, 37.5% Mar'26, 38.6% Sep'26 (improving); ROE 23.9% Mar'25, 32.9% Mar'26, 31.4% Sep'26 (down 1.5 pp from Mar'26, annualised, mixed).",
-   "fix": "Quote the p.12 prior values and re-mark on trend under the sector mark rule (ROCE looks improving; ROE mixed), or mark n/d with a stated reason. Update the Amber/Green totals."
-  },
-  {
-   "check": 6,
-   "where": "Lens ai_dc, 'Concall B' bullet",
-   "problem": "The grade-B concall 'quote' is the deck p.5 wording ('data centre operators, enterprises, and Neocloud providers'), attributed to the concall with 'repeated in the Plan file'. The concall file has different wording and no page, so the concall grade has no verbatim quote with file, quarter and page.",
-   "evidence": "concall/Q2FY27/Plan_NETWEB_Q2FY27_...json planned_actions: 'Global cloud providers, CSPs, data center operators, and enterprises are expected to continue expanding GPU-intensive infrastructure for AI training and inference...' (no page field). Deck p.5 and p.14 quotes themselves are verified as verbatim and about data centres.",
-   "fix": "Quote the Plan-file sentence verbatim as the concall evidence (file, Q2FY27, no page in source) and keep the deck quotes under 'PPT B'. The tier itself is unaffected (PPT B stands)."
-  }
+  {"check": 1, "where": "Card, The story, 1. Investment hypothesis: management quote \"reaffirmed a full-year revenue target of INR4,000 crores\" (Plan file, 29-Oct-2026)",
+   "problem": "Words inside quotation marks are not the source's words. The quote marks put the card's own word 'reaffirmed' into management's mouth.",
+   "evidence": "Plan_NETWEB_Q2FY27 json, bullet 10: \"Management reiterated a full-year revenue target of INR4,000 crores for the current financial year and said second-half performance should be assessed primarily through the order book...\". The word 'reaffirmed' appears only in OverallSummary (summary text, not a quote). Meaning and the INR4,000 crores number are correct.",
+   "fix": "Quote 'reiterated a full-year revenue target of INR4,000 crores' (Plan file), or drop the quote marks and paraphrase."},
+  {"check": 6, "where": "Lens ai_dc, Theme fit: PPT grade B (and the json theme_fit.source)",
+   "problem": "The PPT grade B has no DC quote. The card only paraphrases that deck p.10 'names data centre servers and HPS'. The concall quote has file and quarter but no page (the Plan json has no page numbers; the card says so).",
+   "evidence": "Deck p.10 label is 'Data centre server' (bundled with HPS solutions, software services, spares and others, about 5.0% of H1 revenue); deck p.5 commentary says 'global cloud service providers (CSPs), data centre operators, enterprises, and Neocloud providers are expanding GPU-intensive infrastructure'. Neither is quoted on the card. The concall passage is an industry-demand statement, not a named DC customer or order of Netweb; grade B for it is generous (C is arguable), but the PPT B keeps the tier off C/D-only evidence if it is properly quoted.",
+   "fix": "Add a verbatim PPT quote with deck page (for example the p.5 data-centre-operators sentence, or the p.10 'Data centre server' line) so that the B grade is supported; say the concall bullet is an industry statement, no page in the json."}
  ],
  "flags": [
-  {
-   "check": 10,
-   "where": "What the price assumes, P/E bullet; Story point 5 (bear case)",
-   "note": "Peer-group comparison on the card: 'P/E 68.69x vs GICS industry-group median 44.04x' and 'valuation sits well above the industry-group median'. Cards do not compare with peers. Flag only."
-  },
-  {
-   "check": 10,
-   "where": "Return since the last rebalance",
-   "note": "'peers (4) 2.1%' is a peer comparison (from pack s.3). Flag only."
-  },
-  {
-   "check": 10,
-   "where": "Order-book cover (0.71x)",
-   "note": "Derived on the card (2,629 / 3,722 cr); arithmetic checks out and sources match pack/deck, but the metric is not in section C (code has not computed it). Flag only."
-  },
-  {
-   "check": 10,
-   "where": "Valuation header and section-C numbers",
-   "note": "Method printed as 'proposed (awaiting manager approval)', matching PROPOSED in section C. Mcap, EV, EV/EBITDA, P/E, 5y-avg P/E, P/B, dividend yield all match section C. Valuation is not used as a mark or as the reason for the call. No problem."
-  },
-  {
-   "check": 1,
-   "where": "Marks 'Operating EBITDA margin' and 'Gross / EBITDA margin' (Q1 15%)",
-   "note": "Q1 FY27 margin is cited as 15% (screener, pack s.2); deck p.11 gives 14.7%. Gap is small; deck number preferred, no further work. Low priority, not an issue."
-  }
- ]
-}
+  {"check": 10, "where": "Card, Main worry (and json worry): 'on a stock at 68.7x LTM earnings'", "note": "Valuation (P/E 68.7x) is named inside the main worry line. The call is HOLD-REVIEW from the failed liquidity check, so valuation is not the reason for the call and no mark uses it. Flag only: keep valuation in the 'What the price assumes' section."},
+  {"check": 10, "where": "Card, What the price assumes", "note": "Method printed as 'proposed' (matches pack section C PROPOSED). Section-C numbers match: mcap 25,132.6 cr; P/E 68.69x; P/E on 5y avg EPS 254.03x (mean EPS 16.64); LTM/5y EPS 3.84x (pack 3.839); EV 24,814.8 cr; EV/EBITDA 48.37x; EBITDA TTM 513; net cash 317.9 cr (31-Mar-2026); P/B 34.75x; yield 0.07%. The card's later-net-cash EV (25,119.0 cr, 48.96x) is correct arithmetic. No peer comparison on the card."},
+  {"check": 11, "where": "Card, KPI table new_customers_onboarded and Data gaps: 'concall Pos file says 449: conflict, deck number used'", "note": "The profile (section A) settled this value at 49 (deck p.13); the card keeps it as an open conflict in the table and in Data gaps. Same for the net-cash line (deck Rs 136 Mn vs DB cash Rs 1,133.69 cr) listed as a gap. Flag only."},
+  {"check": 11, "where": "KPI fetch gap (not a card fault): roce_annualised n/d; also roe, net_cash_debt and receivable days comparators", "note": "Deck prints comparators that section B lacks: ROCE Mar'25 34.4%, Mar'26 37.5%, Sep'26 38.6% (p.12); ROE Mar'26 32.9% (p.12); net debt Mar'26 (1,244) Mn (p.12); receivable days Mar'26 86 (p.20). B rows give a Mar-26 value only for CCC, inventory days and borrowings (in notes). The deck has no Jun-26 or Sep-25 balance-sheet comparators, so py/pq for these rows are truly not printed."}
+ ]}

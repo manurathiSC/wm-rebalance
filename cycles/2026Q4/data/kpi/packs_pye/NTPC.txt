@@ -1,0 +1,1025 @@
+# KPI YEAR-END COMPARATOR FORM (pye): NTPC
+ticker: NTPC
+cycle: 2026Q4
+results_quarter: Q2FY27
+last_financial_year_end: 31-Mar-2026 (for a March year-end company 31-Mar-2026; if the document's last financial year ends on another date, use that date)
+output_file: cycles/2026Q4/data/kpi/extract_pye/NTPC.csv
+output_columns: ticker,kpi_id,pye_value,pye_period,pye_source_file,pye_page,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-22 (22 page markers)
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73ce642f.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (concall_summary) NO page markers: leave page empty
+
+## Rows to fill: the current value is already fetched. Find the SAME item, on the same basis, at the last financial year-end (pye), as printed.
+kpi_id | unit | current period | current value | basis | current page (file: page)
+coal_stock | MMT | Q2 FY27 | 5.2 | not stated | cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json: -
+capacity_under_construction | MW | as on 30 Sep 2026 | 36,899 | group | cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt: 20
+gross_fixed_assets_group | Rs cr | 30.09.2026 | 4,85,444 | group | cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt: 19
+weighted_avg_interest_rate | % | H1 FY27 | 5.72% | not stated | cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json: -
+renewable_connectivity_pct | % | FY27 | 44% | not stated | cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json: -
+capacity_gw | MW | Q2 FY27 | 91,506 | group | cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt: 4
+regulated_equity | Rs cr | Q2 FY27 | 92,926 | standalone | cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt: 17
+
+## END OF FORM. The source text starts below.
+
+# INPUT PACK: NTPC
+ticker: NTPC
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-11
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73ce642f.txt | concall_summary | Q2FY27 | 2026-11-06
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | concall_summary | Q2FY27 | 2026-11-06
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | concall_summary | Q2FY27 | 2026-11-06
+- cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | concall_summary | Q2FY27 | 2026-11-06
+
+===== FILE: cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+Operational & Financial 
+Snapshot
+   (Q2 & H1-FY27)
+
+--- page 2 ---
+PRESENTATION OUTLINE
+Capacity Addition Q2/H1-FY27 
+Operational  Performance Q2/H1-FY27
+Financial  Results Q2/H1-FY27 Standalone
+Financial  Results Q2/H1-FY27 Group
+Key Growth Pointers
+
+--- page 3 ---
+Capacity Addition Q2/H1-FY27
+
+--- page 4 ---
+CAPACITY ADDITION FY27 (As on 30.09.2026)
+STANDALONE
+60,992
+60,978
+Installed 
+Capacity
+Installed
+ Capacity
+As on 
+30.09.26
+GROUP
+As on 
+30.06.25
+60,796
+As on 
+31.03.26
+* after Considering decommissioning of Tanda Stage 1 (440 MW)
+60,992
+As on 
+30.06.26
+60,705
+As on 
+30.09.25
+91,506
+82,646
+As on 
+30.09.26
+As on 
+30.06.25
+89,108 
+As on 
+31.03.26
+90,904
+As on 
+30.06.26
+83,893
+As on 
+30.09.25
+59,413
+As on 
+31.03.25
+79,930
+As on 
+31.03.25
+-
+196
+196
+Cap Add Qtr.
+Cap Add H1.
+Cap Add Qtr.
+Cap Add H1.
+(273)*
+1,565
+1,292
+602 #
+1,796
+2,398
+1,247*
+2,716
+3,963
+# 204 MW declared under commercial operation in Oct 26
+
+--- page 5 ---
+INCREASE IN INSTALLED CAPACITY (MW) – FY27 (30.09.2026)
+820 
+1578 
+NTPC
+NGEL
+PVUNL
+THDC &
+Others
+Total
+Thermal Capacity
+Renewable Capacity
+Tehri PSP
+250
+Hydro (PSP)
+250
+Dadri II
+20
+PVUNL
+800
+Thermal
+820
+Capacity Added
+MW
+NREL-Solar
+300
+NREL-Wind
+191
+Ayana-Solar
+100
+THDC-Solar
+11
+RE Total
+602
+196
+2,398
+1,136
+800
+266*
+* Renewable capacity include Tehri PSP
+Q1-FY27
+Q2-FY27
+Capacity Added
+MW
+NTPC-RE
+176
+NSPCL-RE
+5
+NREL-Solar
+195
+Ayana-Solar
+350
+RE Total
+726
+
+--- page 6 ---
+Operational Performance Q2 /H1 FY27
+
+--- page 7 ---
+OPERATIONAL  PERFORMANCE Q2 FY27  & H1 FY27
+FY 27
+Comml. Generation (BU)
+ESO(BU)
+PAF- Coal (%)
+PLF-Coal (%)
+H1
+174.228
+FY 26
+NTPC PLF vs Rest of India
+NTPC STANDALONE
+1.80
+1.86
+2.88
+2.86
+H1 FY27
+H1 FY26
+Fixed Charges
+Variable Charges
+Others
+Average Tariff (₹/kWh)
+75.11
+70.52
+68.35
+63.81
+H1 FY 27
+H1 FY 26
+NTPC
+Rest of India
+FY 
+352.529
+327.448
+90.12
+72.04
+Q2
+Q1
+93.636
+86.945
+93.98
+76.71
+Q1
+91.069
+84.591
+93.48
+75.16
+161.688
+92.413
+85.799
+86.66
+73.53
+Q2
+83.159
+77.097
+84.39
+66.01
+88.87
+70.52
+H1
+186.049
+172.744
+90.30
+75.11
+
+--- page 8 ---
+PLF & PAF DATA (IN %)- STANDALONE
+Plant 
+Load 
+Factor (PLF)
+Q2 FY27
+Q2 FY26
+Change       
+(Q2 FY27-vs-
+Q2 FY26)
+Q1 
+FY27
+Change      
+(Q2 FY27-vs-
+Q1 FY27)
+H1 FY27
+H1 FY26
+Change          
+(H1 FY27-vs-H1 
+FY26)
+COAL
+73.53
+66.01
+7.52 
+76.71
+(3.18)
+75.11
+70.52
+4.59 
+GAS
+11.99
+6.81
+5.18 
+5.29
+6.70 
+8.66
+8.93
+(0.27)
+SOLAR
+24.77
+22.84
+1.93 
+31.06
+(6.29)
+27.78
+24.59
+3.19 
+HYDRO
+95.28
+104.60
+(9.32)
+30.92
+64.36 
+63.27
+82.17
+(18.90)
+90.30
+88.87
+86.66 
+84.39 
+93.98 
+HY 1 FY27 H1 FY 26
+Q2 FY27
+Q2 FY26
+Q1 FY27
+Plant Availability Factor (in %) - Coal
+92.55
+91.37
+93.76 
+93.40 
+91.24 
+HY 1 FY27 H1 FY 26
+Q2 FY27
+Q2 FY26
+Q1 FY27
+Plant Availability Factor (in %) - Gas
+106.57
+106.67
+109.80 
+109.45 
+103.30 
+HY 1 FY27 H1 FY 26
+Q2 FY27
+Q2 FY26
+Q1 FY27
+Plant Availability Factor (in %) -Hydro    
+
+--- page 9 ---
+FUEL (IN MMT)
+Dispatch from Captive mines increased 
+by 21% year-on-year basis.
+0.22
+0.61
+0.83
+0.15
+0.35
+0.50
+Group
+NTPC
+Total
+BIOMASS Consumption
+HY 1 FY27
+H1 FY 26
+During H1 FY27, Biomass Consumption for Group 
+thermal projects increased by 65% year-on-year
+Standalone
+19.86% 
+of 
+Total 
+Coal 
+requirement 
+met 
+from 
+Captive coal mines in H1 
+FY27
+22.88
+19.6
+92.32
+95.3
+HY 1 FY27
+H1 FY 26
+Coal Supply others
+Coal Supply from Captive mine
+115.2
+114.9
+24.29
+20.38
+26.13
+21.63
+H1 FY27
+H1 FY26
+Coal Production and Dispatch                     
+from Group Captive Coal Mines Under 
+Commercial Operation
+Coal Dispatch
+Coal Production
+
+--- page 10 ---
+Financial  Results Q2/H1- FY 27 
+Standalone
+
+--- page 11 ---
+FINANCIAL RESULTS Q2/H1- FY 27 (₹ Crore)
+Revenue-Operations 
+43,832
+42,573
+EBITDA
+PAT
+Adjusted PAT
+NTPC STANDALONE
+11,044
+4,775
+4,413
+1,65,494
+49,030
+23,162
+19,530
+Q1
+13,309
+5,342
+5,128
+Q1
+FY 
+FY 26
+H1
+45,752
+Q2
+11,980
+5,320
+5,341
+89,584
+25,290
+10,662
+10,469
+FY 27
+H1
+39,167
+Q2
+11,542
+4,653
+4,519
+81,736
+22,586
+9,428
+8,932
+
+--- page 12 ---
+FINANCIAL RESULTS Q2/H1- FY 27 (₹ Crore)
+NTPC STANDALONE
+Q1
+Q1
+FY 
+FY 26
+H1
+131
+Q2
+(187)
+30
+(315)
+375
+(333)
+50
+(552)
+FY 27
+H1
+91
+Q2
+(488)
+59
+(235)
+346
+(625)
+112
+(490)
+Incentive 
+Disincentive
+Surcharge
+Rebate
+244
+(146)
+20
+(237)
+255
+(137)
+54
+(255)
+658
+(466)
+395
+(1,038)
+
+--- page 13 ---
+Financial  Results Q2 & H1 FY27
+Group
+
+--- page 14 ---
+PROFIT BRIDGE - STANDALONE TO CONSOLIDATED (₹ CRORE) 
+10,662
+9,428
+5,320
+4,653
+5,342
+23,162
+3,194
+1,805
+1,990
+1,149
+1,204
+3,312
+1,253
+1,059
+625
+582
+628
+2,864
+(494)
+(470)
+(457)
+(433)
+(37)
+(826)
+(402)
+(801)
+(201)
+(726)
+(201)
+(1,438)
+55
+313
+20
+-
+35
+505
+(21)
+-
+54
+-
+(75)
+(33)
+14,247
+11,334
+7,351
+5,225
+6,896
+27,546
+FY26
+Q2
+FY27
+Q1
+FY27
+Standalone Profit
+Profit from Subsidiaries
+Consolidated Profit
+Share of Profit from JVs
+Dividend- Subsidiaries
+Dividend- JVs
+Impairment provision
+Other Adjustment
+H1
+FY26
+H1
+FY27
+Q2
+FY26
+
+--- page 15 ---
+PROFIT OF SUBSIDIARIES (₹ CRORE)
+THDC India Ltd.
+969
+598
+Capacity addition of Khurja 660 MW (Unit 2) and TEHRI PSP 750 
+MW (Unit 2,3 & 4).
+NTPC Green Energy Ltd.
+372
+273
+Capacity addition of 3651 MW in NGEL Group
+Bhartiya Rail Bijlee Company Ltd.
+331
+212
+Reduction in Finance cost due to refinancing of loans & migration to 
+New Tax Regime.
+NTPC Vidyut Vyapar Nigam Ltd.
+121
+116
+-
+North-Eastern Electric Power Corporation Ltd.
+488
+485
+-
+Ratnagiri Gas & Power Private Ltd.
+390
+120
+Increase in generation during Q2 FY27.
+Patratu Vidyut Urja Nigam Limited
+235
+-
+Capacity addition of 1600 MW
+NTPC Mining Ltd
+285
+1
+Transfer of coal mines from NTPC to NML
+Others
+3
+Total
+3,194
+1,805
+Reasons for Variation
+H1
+FY26
+H1
+FY27
+
+--- page 16 ---
+Hindustan Urvarak and Rasayan Ltd.
+533
+331
+Favorable forex fluctuations, higher Capacity Utilization and 
+reduction in finance cost due to refinancing of loans
+NTPC Tamil Nadu Energy Company Ltd. 
+90
+85
+-
+Bangladesh-India Friendship Power Co. Pvt. Ltd.
+166
+244
+Increase in interest cost due to higher working capital loans & 
+lower plant availability
+NTPC-SAIL Power Company Ltd. 
+109
+109
+Aravali Power Company Private Ltd. 
+160
+174
+Jhabua Power Ltd.
+46
+71
+Unit under overhauling in Q2 FY27
+Energy Efficiency Services Ltd.
+(50)
+(143)
+Increase in profit from the JV companies of EESL
+Meja Urja Nigam Private Ltd.
+245
+148
+Increase in tariff due to CERC order for FGD and CERC 2nd 
+Amendment regulations
+Sinnar Thermal Power ltd
+(119)
+Acquired under CIRP in Feb 26. Units under revival
+Others
+73
+40
+ONGPL (JV of NGEL) capacity addition during the period
+NTPC Share in Profit from JV
+1,253
+1,059
+Reasons for Variation
+SHARE OF PROFIT OF JOINT VENTURES (₹ CRORE)
+H1
+FY26
+H1
+FY27
+
+--- page 17 ---
+Regulated Equity
+92,926*
+94,454
+1,21,786
+1,16,022
+Gross Fixed Assets
+3,31,370
+3,31,381
+4,85,444
+4,37,142
+CWIP
+55,807
+45,737
+91,394
+88,605
+Investments in Subsidiaries & JVs
+40,197
+35,594
+24,691
+19,503
+Long-term debt (incl. current maturity)
+1,57,893
+1,68,450
+2,39,375
+2,31,025
+Short-term debt
+31,734
+17,616
+36,259
+21,172
+Total Equity
+1,82,037
+1,67,859
+2,21,847
+1,99,507
+Non-controlling interest in Total Equity
+8,376
+7,472
+Debt Equity Ratio
+1.04
+1.11
+1.29
+1.31
+Book Value per Share (₹/Share)
+187.73
+173.11
+220.15
+198.04
+OTHER KEY FINANCIAL INFORMATION (₹ CRORE, UNLESS STATED OTHERWISE)
+Standalone
+Consolidated
+H1
+FY26
+H1
+FY27
+H1
+FY26
+H1
+FY27
+* Transfer of Coal Mines from NTPC to wholly owned Subsidiary NTPC Mining Ltd
+
+--- page 18 ---
+Key Growth Pointers
+
+--- page 19 ---
+ROE EXPANSION WITH BALANCED PAYOUTS
+Balancing payouts with Growth (₹ Crore)
+Committed to deliver sustainable 
+value to shareholders
+Balancing payout with deployment 
+for growth plans
+First 
+Interim 
+Dividend 
+of       
+₹ 3.00/Share declared for the 
+FY 2026-27.
+35,719 
+35,204 
+35,385 
+44,636 
+49,068 
+FY22
+FY23
+FY24
+FY25
+FY26
+Amount in ₹ Crore
+(on Consolidated basis)
+3,08,125 
+3,38,436 
+3,73,696 
+4,04,210 
+4,70,618 
+FY22
+FY23
+FY24
+FY25
+FY26
+Growing Group Capex*
+CAGR
+11.17%
+Growing Gross Fixed Assets
+Gross Group Fixed Assets
+    30.09.2026 - ₹ 4,85,444 Crore      
+    30.09.2025 - ₹ 4,37,142 Crore 
+Group Capex* incurred during   
+H1 FY27 - ₹23,932 Crore 
+    H1 FY26 - ₹23,115 Crore 
+6788
+7030
+7515
+8097
+8727
+9494
+10167
+10564
+11553
+14435
+FY22
+FY23
+FY24
+FY25
+FY26
+Dividend
+Retained Earnings
+16,282
+17,197
+18,079
+19,650
+23,162
+* On cash basis
+
+--- page 20 ---
+CAPACITY UNDER CONSTRUCTION (IN MW) (AS ON 30 Sep 2026)
+Coal Project
+Capacity 
+Talcher Thermal
+1,320
+Singrauli
+1,600
+Lara-II
+1,600
+Darlipalli
+800
+Sipat
+800
+Nabinagar
+2,400
+Gadarwara
+1,600
+Telangana
+2,400
+Lara III (LNTP)
+1,600
+NTPC Standalone
+14,120
+Patratu, PVUNL (Subs.-74%)
+800
+Meja II
+2,400
+NTPC Group Coal Total
+17,320  
+Hydro Project
+Capacity 
+Tapovan Vishnugad
+520
+Rammam
+120
+Lata Tapovan
+171
+NTPC Standalone
+811
+THDC Hydro (Subsidiary)
+1,644
+NEEPCO Hydro (Subsidiary)
+1,126
+NTPC Group 
+3,581
+Renewable Projects
+Capacity 
+NTPC Standalone - Solar
+66
+NEEPCO – Solar
+300
+NGEL Group
+NREL - Solar (Subs.-100%)
+8,169
+NREL - Wind (Subs.-100%)
+4,781
+GVREL - Solar (Subs.-51%)
+310
+INGEL - Solar (JV-50%)
+800
+INGEL - Wind (JV-50%)
+871
+ONGPL - Solar (JV-50%)
+100
+ONGPL - Wind (JV-50%)
+601
+NGEL Group – Solar
+9,379
+NGEL Group - Wind
+6,253
+NGEL Group Total
+15,632
+NTPC Group RE Total 
+15,998
+Grand Total
+Capacity 
+Coal
+17,320
+Hydro
+3,581  
+Renewables
+15,998
+NTPC 
+Group 
+Total
+36,899  
+
+--- page 21 ---
+NEW FRONTIERS
+Nuclear
+
+Mahi Banswara Atomic Power Project 
+(MBRAPP) under ASHVINI (JV Company 
+with NPCIL) of 2,800 MW capacity (4 
+units of 700 MW each). 
+
+NIT issued in July 2026 for Nuclear 
+Island Mega EPC Package. 
+
+Excavation work in progress.
+
+NTPC Parmanu Urja Nigam Limited 
+(NPUNL) – Wholly owned Subsidiary
+
+Identified 
+30 
+potential 
+sites 
+in 
+multiple states. 
+
+Site selection studies have been 
+completed at 4 Locations.
+
+Studies are at an advanced stage at 6 
+other Locations
+Pumped Storage Project (PSP)
+
+NTPC 
+Group 
+is 
+strategically 
+positioned with 16 GW pumped 
+storage portfolio.
+
+Out of above 1 GW Tehri PSP 
+(THDC) 
+under 
+commercial 
+operation.
+
+Detailed Project Reports for other 
+projects in progress for 15 GW.
+BESS
+
+Work under progress for 5 GWh Battery Energy 
+Storage System (BESS) capacity, allocated to 
+NTPC under the Viability Gap Funding (VGF) 
+scheme of the Power System Development Fund 
+(PSDF). The allocated capacity is planned across 
+15 NTPC thermal power stations and 1(Group 
+company) 
+based 
+on 
+the 
+availability 
+of 
+Unrequisitioned 
+Surplus 
+(URS) 
+power. 
+Commissioning is expected to commence from 
+June 27 onwards.
+
+NGEL Group is executing 1620 MWh BESS 
+projects and additional 40 GWh projects under 
+tendering/planning.
+
+--- page 22 ---
+Thank You
+Disclaimer
+
+This document is issued by NTPC Limited (the “Company”) for general information purposes only and does not constitute any recommendation or form part of any offer or invitation or inducement to sell or issue, or any solicitation of any offer to purchase or subscribe for, any securities 
+of the Company, nor shall it or any part of it or the fact of its distribution form the basis of, or be relied on in connection with, any contract or commitment thereof. This document does not solicit any action based on the material contained herein. Nothing in this document is intended by 
+the Company to be construed as legal, accounting or tax advice
+
+This document has not been approved and will not be reviewed or approved by any statutory or regulatory authority in India or by any Stock Exchange in India. 
+
+This document may include statements which may constitute forward-looking statements relating to the business, financial performance, strategy and results of the Company and/or the industry in which it operates. Forward-looking statements are statements concerning future 
+circumstances and results, and any other statements that are not historical facts, sometimes identified by the words "believes", "expects", "predicts", "intends", "projects", "plans", "estimates", "aims", "foresees", "anticipates", "targets", and similar expressions. The forward-looking 
+statements, including those cited from third party sources, contained in this document are based on numerous assumptions and are uncertain and subject to risks. A multitude of factors including, but not limited to, changes in demand, competition and technology, can cause actual events, 
+performance or results to differ significantly from any anticipated development. Neither the Company nor its Directors, Promoter, affiliates or advisors or representatives nor any of its or their parent or subsidiary undertakings or any such person's officers or employees gives any 
+assurance that the assumptions underlying such forward-looking statements are free from errors nor do any of them accept any responsibility for the future accuracy of the forward-looking statements contained in this Presentation or the actual occurrence of the forecasted developments. 
+Forward-looking statements speak only as of the date of this document. The Company expressly disclaims any obligation or undertaking to release any update or revisions to any forward-looking statements in this document as a result of any change in expectations or any change in 
+events, conditions, assumptions or circumstances on which these forward-looking statements are based. 
+
+The information contained in this document has not been independently verified. None of the Company, its Directors, Promoter or affiliates, nor any of its or their respective employees, advisers or representatives or any other person accepts any responsibility or liability whatsoever, 
+whether arising in tort, contract or otherwise, for any errors, omissions or inaccuracies in such information or opinions or for any loss, cost or damage suffered or incurred howsoever arising, directly or indirectly, from any use of this document or its contents or otherwise in connection 
+with this document, and makes no representation or warranty, express or implied, for the contents of this document including its accuracy, fairness, completeness or verification or for any other statement made or purported to be made by or on behalf of any of them, and nothing in this 
+document may be relied upon as a promise or representation in any respect. Past performance is not a guide for future performance. The Company undertakes no obligation to update or revise any information in this document as a result of new information, future events or otherwise. 
+Any person or party intending to provide finance or to invest in the securities or businesses of the Company should do so after seeking their own professional advice and after carrying out their own due diligence and conducting their own analysis of the Company and its market position.
+
+This document may not be copied or disseminated, in whole or in part, and in any manner or for any purpose. No person is authorized to give any information or to make any representation not contained in or inconsistent with this document and if given or made, such information or 
+representation must not be relied upon as having been authorized by any person. Failure to comply with this restriction may constitute a violation of applicable securities laws. Neither this document nor any part or copy of it may be distributed, directly or indirectly, or published in the 
+United States. The distribution of this document in other jurisdictions may be restricted by law and persons in to whose possession this document comes should inform themselves about and observe any such restrictions. By reviewing this document, you agree to be bound by the foregoing 
+limitations. You further represent and agree that (i) you are located outside the United States and you are permitted under the laws of your jurisdiction to receive this document or (ii) you are located in the United States and are a “qualified institutional buyer” (as defined in Rule 144A 
+under the Securities Act of 1933, as amended (the “Securities Act”).
+
+This document is not an offer to sell or a solicitation of any offer to buy the securities of the Company in the United States or in any other jurisdiction where such offer or sale would be unlawful. Securities may not be offered, sold, resold, pledged, delivered, distributed or transferred, 
+directly or indirectly, into or within the United States absent registration under the Securities Act, except pursuant to an exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and in compliance with the applicable securities laws of any state 
+or other jurisdiction of the United States.
+
+===== FILE: cycles/2026Q4/stocks/NTPC/concall/Q2FY27/OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73ce642f.txt (concall_summary) =====
+Management described a period of strong demand growth and expanding earnings, while also acknowledging supply and execution constraints that are pushing some growth into later periods. In India, FY27 first-half generation and electricity demand rose sharply, with October trends even stronger, reinforcing the need for reliable baseload capacity. On the financial side, consolidated adjusted PAT reached INR 7,152 crore in Q2 and INR 13,917 crore in H1, while the renewable business delivered particularly strong momentum with operating EBITDA margins of 89%. At the same time, coal supply remained tight, with national plant load factors at 70.37% and NTPC holding 5.2 MMT of inventory, prompting tenders for 13 MMT of additional domestic coal. Management also lifted its thermal buildout, with 17.32 GW under construction, even as FY27 group capacity additions were cut to around 8 GW from 9.5 GW because renewable CODs have been delayed by transmission bottlenecks. Looking ahead, management expects thermal projects to contribute more in the next year, battery execution to gather pace over 17 to 18 months, and the business mix to broaden through nuclear and commercial-and-industrial opportunities.
+
+===== FILE: cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (concall_summary) =====
+- Robust Power Demand Growth Underpins a Strong Operating Backdrop: India’s electricity market is showing broad-based and accelerating strength, creating a favorable demand environment for NTPC. Generation and power demand both rose sharply in FY27 H1, with demand up about 15% year on year and generation up about 11%, while October demand increased 21% versus the prior year. Peak and non-peak consumption both strengthened materially, reflecting support from digital services, urban transport, industry, weather effects, and data centers. This demand momentum reinforces the need for reliable baseload power and supports NTPC’s conventional and renewable platforms over the medium term.
+- Strong Operational Momentum Across Core and Adjacent Businesses: NTPC delivered solid operating growth across its portfolio, indicating healthy execution in both legacy and newer businesses. Group generation rose to 236 billion units in H1 FY27 from 214 billion units a year earlier, while NTPC reached the 200-billion-unit milestone in just 156 days, its fastest ever. Coal stations ran above the national average PLF at 75.11% versus 68.35%, captive mine dispatches increased 21% year on year, and trading volumes also rose meaningfully. The renewable and adjacent businesses are scaling as well, with NGEL generation up 60%, traded volumes up 25%, and biomass co-firing rising 65%, showing that operational growth is becoming broader and more diversified.
+- Renewables, Storage, and Grid Infrastructure Create a Large Future Growth Runway: NTPC is positioning itself to benefit from India’s energy transition through renewables, storage, and supporting grid infrastructure. The company highlighted a large battery energy storage opportunity of roughly 47 GWh overall, including thermal co-location and other deployment routes, and is already moving ahead with commissioning and procurement actions. It has secured permission for direct battery procurement and is proceeding with a 40 GWh tender through international competitive bidding, which should improve sourcing flexibility and execution speed. Separately, government approval for Green Energy Corridor Phase 3 is a major positive for evacuation infrastructure, with the scheme designed to enable up to 135 GW of renewable evacuation and add 50 GWh of battery storage by FY32-33.
+- Thermal Expansion Pipeline Remains Large and Visible: NTPC has a substantial thermal growth pipeline that supports medium-term capacity expansion and earnings visibility. Thermal capacity under construction stands at 17.32 GW, and the company plans to tender nearly 4.8 GW more, including projects such as Jhabua Stage 2, Talcher Stage 4, Talcher Kaniha Stage 3, Bhilai, and BRBCL Stage 2. Management also outlined strong forward addition targets, with FY28 capacity additions of about 9.6 GW and FY29 additions of about 10.9 GW, supported by a mix of thermal, hydro, and renewables. This pipeline underscores the scale of future growth while maintaining a balanced portfolio approach.
+- Renewable and Storage Execution Should Improve as Transmission Bottlenecks Ease: Although transmission constraints have delayed some renewable commissioning, the underlying project pipeline remains intact and management expects a better conversion of capacity into generation once grid readiness improves. The company remains confident that transmission issues will be largely resolved next year and reiterated the ability to deliver roughly 8 GW annually across FY27-FY29, with more additions weighted toward the second half of the year. Delayed renewable projects are still moving forward, battery storage execution is on track with contractor issues being addressed, and all battery units are expected to be commissioned by April. This creates a constructive setup for a step-up in renewable execution once connectivity improves.
+- New Growth Platforms in Nuclear, C&I Supply, and Data Centers: NTPC is actively broadening its long-term growth base beyond traditional generation. In nuclear, land acquisition has begun and the project team has been expanded to more than 100 members, signaling tangible momentum. The company has also issued an expression of interest to offer 26% equity to commercial and industrial consumers under the group captive route, creating a potential new growth pillar, and it has decided to establish an initial 100 MW data center while exploring further opportunities. These initiatives suggest NTPC is building optionality in higher-growth adjacencies that can complement its core power business.
+- Renewable Subsidiary Growth Remains Exceptionally Strong: The renewable platform continues to scale rapidly and remains a major contributor to future value creation. NTPC Green Energy delivered H1 FY27 revenue growth of 58% and operating EBITDA growth of 60%, while maintaining an exceptionally high 89% EBITDA margin. Quarterly performance also improved sharply year on year, confirming that the business is expanding efficiently rather than just growing in size. This combination of rapid top-line growth, high profitability, and margin resilience makes the renewable subsidiary a key positive driver for the broader group.
+- Earnings Growth Is Outpacing Equity Growth on Better Efficiency: NTPC is demonstrating improving profitability that is being driven by operating efficiency rather than only by balance-sheet expansion. Consolidated adjusted PAT rose to INR 7,152 crore in Q2 and INR 13,917 crore in H1, well above the prior-year base, while management attributed the stronger trend to O&M gains and broader operational improvements. Fixed-cost under-recovery improved materially, with disincentives falling to INR 332 crore from INR 625 crore a year earlier, and management expects profit growth to continue exceeding regulated equity growth in coming quarters. This points to a durable margin and earnings improvement trend.
+- Lower Borrowing Costs and Stronger Financing Support Returns: The company has improved its funding profile through proactive refinancing and loan restructuring, which should support profitability and capital deployment. The weighted average interest rate declined to 5.72% in H1 FY27 from 5.98% in FY26, reflecting lower borrowing costs and better debt management. NTPC also executed a USD 750 million loan at GIFT City and used a concessional swap facility for part of the amount, showing access to efficient financing channels. These actions strengthen financial flexibility and help preserve returns as the company continues to invest heavily in growth.
+- Strategic Diversification and ESG Positioning Are Advancing: NTPC is making visible progress in adjacent businesses and sustainability-linked initiatives that can expand the earnings base over time. The company is pursuing opportunities in synthetic natural gas, methanol, dimethyl ether, and urea, while also advancing biomass co-firing and coal gasification-related efforts. It received a CRISIL ESG score of 62, categorized as Strong, which supports its environmental and governance profile. Together, these steps suggest the group is building a more diversified and transition-aligned platform for future growth.
+
+===== FILE: cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (concall_summary) =====
+- Transmission Bottlenecks Delaying Renewable Monetization: The company’s renewable expansion is being hampered by persistent grid evacuation and transmission constraints, which are delaying commercial operation dates and reducing near-term capacity additions. Management indicated that connectivity availability was only 44% of planned FY27 capacity, that the full renewable connectivity timeline has slipped from October 2026 to November 2027, and that transmission delays in the Khavda region have exceeded a year, causing repeated slippage between erected capacity and actual COD. These bottlenecks have also forced the company at times to slow project spending to avoid carrying construction interest, and they have directly contributed to missed renewable addition targets and a downward revision in expected near-term capacity buildout.
+- Weak Execution Pace in Renewable Additions: Renewable capacity growth has fallen short of expectations, with management repeatedly lowering near-term guidance because projects are not converting into COD on schedule. The FY27 group capacity addition target was cut from 9.5 GW to about 8 GW, and management said the revised plan is entirely renewable, underscoring that the shortfall is concentrated in this segment. Although projects remain under construction, a meaningful portion of capacity expected to be erected during the year is now likely to slip into later periods, with management pointing to about 6.35 GW erected on the ground versus an initial target of 8,061 MW. This indicates a slower-than-planned ramp-up in the renewable portfolio and delayed realization of growth benefits.
+- Tight Coal Inventory and Sector Supply Stress: Coal operations are facing supply pressure as higher plant utilization across the sector has lifted consumption above available supply, tightening inventories and requiring closer stock management. NTPC’s own coal stock stood at 5.2 MMT, equal to roughly seven days of requirement, which reflects a thin buffer amid elevated demand. The company has had to increase captive mine dispatches and tender for 13 MMT of alternative domestic coal in H2 FY27 to bridge the gap, highlighting ongoing dependence on external sourcing and the risk of operational disruption if supply conditions worsen.
+- Coal and Regulated Earnings Headwinds: Certain parts of the reported financial base have weakened, with regulated equity falling after the transfer of mines and other income declining due to lower dividend income from joint ventures and subsidiaries. Management also noted a 28% decline in late payment surcharge income, which improved collections but reduced reported other income. These developments do not indicate a broad operating collapse, but they do reflect pressure on the earnings base and on the regulatory equity platform that supports future returns.
+- Delayed Capacity Buildout and Lower FY27 Expansion Visibility: The company’s broader capacity expansion outlook has weakened in the near term, with FY27 group additions revised down from 9.5 GW to about 8 GW. Management also said some thermal projects under construction are expected to miss the FY32 commercial operation horizon, creating a mismatch between the large pipeline and the capacity expected to be online within the stated timeframe. This points to slower visible capacity conversion, more timing risk in the project pipeline, and reduced short-term contribution from both thermal and renewable additions.
+- Imported LNG Cost Volatility at Ratnagiri: Ratnagiri is currently reliant on imported LNG, exposing the plant to significant fuel-cost volatility and potentially weaker economics. Management indicated that LNG procurement costs fluctuate between $16 and $32 depending on spot and long-term sourcing, with an average purchase cost below $28–$29 and an estimated fuel cost of about INR 26 per kWh. This wide cost range suggests uncertain margin performance and continued sensitivity to global gas market conditions.
+
+===== FILE: cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (concall_summary) =====
+planned_actions:
+  - NTPC and NGEL are being positioned as complementary platforms to capture India’s rising power demand, with management combining conventional generation and renewables and pursuing disciplined, value-accretive investment to support long-term shareholder value.
+  - To address renewable curtailment and grid-balancing needs, NGEL plans to implement 40 gigawatt-hours of battery storage, while the broader group is also pursuing additional long-duration storage opportunities and battery energy storage at thermal stations.
+  - The government-approved Green Energy Corridor Phase 3 will strengthen intrastate transmission, enable evacuation of up to 135 GW of renewable power, and add 50 GWh of battery storage, with total project outlay of INR 1,86,405 crores, central support of INR 54,082 crores, and completion targeted by FY32-33.
+  - NTPC has issued tenders to procure 13 MMT of coal for H2 FY27 from alternative domestic sources and is in the process of awarding an additional 4 million metric tons through domestic procurement while coordinating with ministries, railways, and captive mine operations.
+  - The company has published draft rules under the SHANTI Act to enable wider participation in nuclear power projects and is advancing its nuclear strategy through the Mahi Banswara project, additional site identification, and technical and quality capability building.
+  - NTPC has issued an expression of interest to offer 26% equity to commercial and industrial consumers under the group captive route, creating a potential additional growth pillar, and is also seeking partners for C&I opportunities in both power generation and heat, with the EOI closing at the end of November before next steps are decided.
+  - The company decided to establish an initial 100-megawatt data center at a couple of locations and is exploring additional opportunities in that business.
+  - NTPC entered the Ministry of Coal’s coal gasification incentive scheme with a proposal to produce 5 lakh tonnes per annum of synthetic natural gas at Talaipalli and plans to participate in round 2 for methanol, dimethyl ether, and urea-related projects.
+  - Management said more than 37 GW of capacity is under construction, including 17 GW of coal-based projects, about 3.6 GW of hydro, and around 16 GW of renewables, and it is focused on timely execution and maximizing plant availability.
+  - Fuel security will continue to be strengthened through higher captive mine output, diversified coal sourcing, and closer coordination with suppliers and transport agencies.
+  - Energy storage will be scaled up as renewable capacity grows, with NTPC outlining an overall battery energy storage target of about 47 GWh, including 5 GWh from thermal co-location and roughly 41-42 GWh through standalone, co-located, night-time connectivity, non-solar connectivity, and grid-scale arrangements; NGEL is initially targeting 2,024 MWh on a standalone and co-located basis plus 39,240 MWh through other configurations, and management said these projects typically take 12 to 18 months, so visible progress should emerge over the next 17 to 18 months.
+  - After the relaxation of procurement restrictions, the company plans to launch a 40 GWh international competitive bidding tender for direct battery sourcing, including from Chinese and other eligible suppliers, to accelerate battery availability and bridge supply shortages more quickly.
+  - NTPC plans to tender about 4.8 GW of additional thermal capacity in Q1 and Q2 of the next year, including Jhabua Stage 2, Talcher Stage 4, Talcher Kaniha Stage 3, Bhilai, and BRBCL Stage 2, with the pipeline split evenly between standalone projects and JV subsidiaries, 2.4 GW from pithead and 2.4 GW from non-pithead stations, and estimated capex of INR 67,000 crore.
+  - Beyond the near-term thermal pipeline, management continues to explore another 3–4 GW of projects on a broad feasibility basis.
+  - The NTPC Group’s FY27 capacity-addition target has been revised down from 9.5 GW to about 8 GW because of changes in renewable dispensation, and management said the revised estimate is entirely renewable with no thermal addition.
+  - For FY28, NTPC Group is targeting 9,639 MW of additions, comprising 1,460 MW thermal, 444 MW hydro, and 7,735 MW renewable, with 726 MW from standalone operations and 8,913 MW from JV/subsidiary entities.
+  - For FY29, management expects 10,877 MW of additions, including 3,070 MW thermal and 7,807 MW renewable capacity, with 8,617 MW from JVs and subsidiaries and 2,260 MW from standalone thermal units.
+  - Management remains confident that transmission issues will be largely resolved next year and expects renewable capacity additions to run at about 8 GW annually in FY27-FY29, with FY27 connectivity only 44% of planned capacity and much of the buildout back-ended into the third and fourth quarters.
+  - The main reason for the renewable COD slippage is delayed transmission in the Khavda region, where full connectivity was moved from October 2026 to November 2027, and management expects the delayed projects to convert into operating capacity once transmission constraints ease.
+  - NTPC Green’s connectivity and curtailment constraints are expected to be largely resolved by mid-July next year, with temporary GNA used in the interim to optimize operations.
+  - The company said its renewable capacity-addition outlook has been reviewed from an initial estimate of about 8 GW, with around 1.3 GW commissioned by the end of October, another 3.5 GW expected, and total constructed capacity likely around 6.5 GW, although about 1.5 GW may still be deferred into next year because of transmission availability.
+  - Management expects profit growth to continue significantly exceeding regulated equity growth in coming quarters, supported by ongoing efficiency improvements and operational gains.
+  - Sinnar Thermal is targeted to turn around by December this year or January next year, and the company remains open to value-accretive acquisitions through NCLT or other routes.
+  - BRBCL is expected to show an improved trend versus last year, with refinancing-related finance cost savings likely to support better margins, although the first-half uplift may not be fully repeated in the second half.
+  - Management will provide the regulated equity breakup for THDC, NEEPCO, Meja, and Patratu at a later date as investors seek greater visibility into subsidiary-level growth contributions.
+  - The company expects further improvement as better seasonal conditions set in, implying additional room for operational performance to strengthen.
+  - Battery energy storage execution is progressing, with management saying all battery units are expected to be commissioned by April, while underperforming contractors are being replaced where necessary.
+  - Pumped storage development is advancing through DPR preparation, with the first Maharashtra DPR targeted for December and the Amba DPR for March, after which subsidiaries THDC and NEEPCO are expected to move toward award stage following TEC approval.

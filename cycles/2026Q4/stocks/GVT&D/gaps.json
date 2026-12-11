@@ -1,79 +1,37 @@
 [
  {
   "ticker": "GVT&D",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "GVT&D",
+  "field": "kpi:working_capital_days",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "GVT&D",
+  "field": "kpi:dc_orders",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "GVT&D",
+  "field": "kpi:capacity_additions",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "GVT&D",
   "field": "ppt_s3",
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Order inflow",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Order book and book-to-bill",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Revenue execution",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:EBITDA margin",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Capacity expansion",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Working capital",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:DC orders",
-  "why_needed": "electrical_infra mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Order inflow and book",
-  "why_needed": "electrical_infra mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:EBITDA margin",
-  "why_needed": "electrical_infra mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "GVT&D",
-  "field": "kpi:Capacity",
-  "why_needed": "electrical_infra mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

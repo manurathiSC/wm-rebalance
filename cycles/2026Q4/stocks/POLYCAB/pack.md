@@ -2,10 +2,194 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**Polycab India Limited**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/POLYCAB/`.
+**Polycab India Limited**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/POLYCAB/`.
 
 - **infra** (SCTR_0005): held, start weight 6.46%; sub-sector **cables_wires** (from universe.csv)
 - **ai_dc** (SCNM_0027): universe; sub-sector **cables** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/POLYCAB.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: POLYCAB
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/POLYCAB.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/POLYCAB/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (deck pages also show Q1 FY27, FY-end and Sep-25 columns)", doc_date: 2026-10-15}
+  - {path: "cycles/2026Q4/stocks/POLYCAB/concall/Q2FY27/OverallSummary_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-10-19}
+  - {path: "cycles/2026Q4/stocks/POLYCAB/concall/Q2FY27/Pos_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d.json", kind: concall_summary_pos, period: "Q2 FY27", doc_date: 2026-10-19}
+  - {path: "cycles/2026Q4/stocks/POLYCAB/concall/Q2FY27/Neg_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d.json", kind: concall_summary_neg, period: "Q2 FY27", doc_date: 2026-10-19}
+  - {path: "cycles/2026Q4/stocks/POLYCAB/concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d.json", kind: concall_summary_plan, period: "Q2 FY27 (outlook, multi-year targets)", doc_date: 2026-10-19}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Wires and cables (copper and aluminium converter, spread on input cost) fits. FMEG (fans, lighting, consumer electricals, solar products) and EPC (milestone-based project contracts, Bharat Net and RDSS) do not fit this label; their revenue shares are not in the documents."
+template_fit_source: "deck p.5, p.7, p.9, p.11; concall Plan (EPC, FMEG)"
+segments:
+  - {name: "Wires and cables (W&C)", what_it_does: "Cables and wires for government and private sectors, channel and institutional sales; the core growth engine", share: "not_in_document", base: "n/a", source: "deck p.7 (revenue growth 47% YoY Q2; EBIT margin 14.2% per concall Pos)"}
+  - {name: "FMEG (fast-moving electrical goods)", what_it_does: "Consumer and electrical goods, six categories, solar products the largest growth driver; first double-digit EBIT margin", share: "(d) 9,931 / 98,989 = 10.0% of Q2 FY27 consolidated revenue (FMEG revenue as stated; intra-group basis not stated)", base: "Q2 FY27 consolidated revenue", source: "deck p.9 (Rs 9,931 Mn); deck p.4 (total)"}
+  - {name: "EPC", what_it_does: "Milestone-based project contracts; depends on Bharat Net and RDSS projects; order book about Rs 9,000-10,000 cr", share: "not_in_document", base: "n/a", source: "deck p.11 (revenue +53% YoY Q2, +23% H1); concall Plan (order book, margin high single digit)"}
+  - {name: "International business (exports, cross-segment)", what_it_does: "Exports to US, Europe, LATAM, Asia, Middle East; 94 countries", share: "5.0% of Q2 FY27 revenue; 4.2% of H1 FY27", base: "consolidated revenue", source: "deck p.7 (5.0%), deck p.16 (Rs 4,931 Mn Q2; Rs 7,601 Mn H1)"}
+  - {name: "Data-centre products (in development)", what_it_does: "Products being developed for the data-centre segment; no revenue figure given", share: "not_in_document", base: "n/a", source: "concall: Pos_POLYCAB_Q2FY27 (Attractive Emerging Opportunities); Plan_POLYCAB_Q2FY27 (data center)"}
+  - {name: "EHV plant (under construction)", what_it_does: "New EHV plant, now expected to be commissioned in FY28 (start could slip April-May)", share: "not_in_document", base: "n/a", source: "concall: Plan_POLYCAB_Q2FY27 (EHV plant)"}
+company_leads_with:
+  - {fact: "Q2 FY27 revenue Rs 98,989 mn, +53% YoY, +21% QoQ; H1 FY27 Rs 1,81,086 mn, +46% YoY", period: "Q2 FY27 and H1 FY27", base: "consolidated", source: "deck p.4, p.19 (note 1 consolidated basis)"}
+  - {fact: "Q2 FY27 PAT Rs 9,900 mn, +43% YoY; PAT margin 10.0% (Q2 FY26 10.7%). H1 PAT Rs 17,867 mn, +38%", period: "Q2 FY27 and H1 FY27", base: "consolidated", source: "deck p.4, p.15"}
+  - {fact: "FMEG Q2 revenue Rs 9,931 mn (more than doubled YoY) at a record 10.1% EBIT margin, seventh consecutive profitable quarter", period: "Q2 FY27", base: "FMEG segment", source: "deck p.9; concall: OverallSummary_POLYCAB_Q2FY27 (FMEG turnaround)"}
+  - {fact: "W&C revenue +47% YoY in Q2; EBIT margin 14.2%, up about 90 bps QoQ", period: "Q2 FY27", base: "W&C segment", source: "deck p.7; concall: Pos_POLYCAB_Q2FY27 (Wires and Cables Growth)"}
+  - {fact: "Exports Rs 4,931 mn in Q2, +85% QoQ (Rs 2,671 mn in Q1); share of revenue 5.0%", period: "Q2 FY27", base: "consolidated", source: "deck p.16 (exports table), deck p.7; concall: OverallSummary_POLYCAB_Q2FY27"}
+  - {fact: "Q2 FY27 EBITDA Rs 14,225 mn, +39% YoY, margin 14.4%; EPC EBITDA -39% YoY on a one-off gain in Q2 FY26", period: "Q2 FY27", base: "consolidated (EPC segment for the one-off)", source: "deck p.15 (margin), deck p.11 (EPC one-off)"}
+  - {fact: "Project Spring on track; FY30 guidance kept (no change stated); management will not guide revenue growth", period: "FY30 horizon", base: "n/a", source: "concall: OverallSummary_POLYCAB_Q2FY27; Plan_POLYCAB_Q2FY27 (revenue growth not guided)"}
+kpis:
+  - {id: revenue_quarter, name_in_document: "Revenue from Operations", unit: "Rs mn", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 98989, period: "Q2 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: revenue_h1, name_in_document: "Revenue from Operations", unit: "Rs mn", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 181086, period: "H1 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 14.4, period: "Q2 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: ebitda_margin_h1, name_in_document: "EBITDA margin", unit: "%", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 14.1, period: "H1 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: pat_quarter, name_in_document: "PAT", unit: "Rs mn", disclosed: yes, where: "deck p.4, p.15", kind: own, latest: {value: 9900, period: "Q2 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: pat_margin, name_in_document: "PAT margin", unit: "%", disclosed: yes, where: "deck p.5, p.15", kind: own, latest: {value: 10.0, period: "Q2 FY27", base: consolidated, source: "deck p.15"}}
+  - {id: wc_revenue_growth, name_in_document: "W&C revenue growth", unit: "% YoY", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 47, period: "Q2 FY27", base: "W&C segment", source: "deck p.7"}}
+  - {id: fmeg_revenue, name_in_document: "FMEG revenue", unit: "Rs mn", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 9931, period: "Q2 FY27", base: "FMEG segment", source: "deck p.9"}}
+  - {id: fmeg_ebit_margin, name_in_document: "FMEG EBIT margin", unit: "%", disclosed: yes, where: "deck p.9", kind: own, latest: {value: 10.1, period: "Q2 FY27", base: "FMEG segment", source: "deck p.9"}}
+  - {id: exports_share, name_in_document: "Exports Contribution (%)", unit: "%", disclosed: yes, where: "deck p.16, p.7", kind: own, latest: {value: 5.0, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: net_cash, name_in_document: "Net Cash Position", unit: "Rs mn", disclosed: yes, where: "deck p.16; definition deck p.19 note 10", kind: own, latest: {value: 45199, period: "Sep-26", base: consolidated, source: "deck p.16"}}
+  - {id: working_capital_days_closing, name_in_document: "Net Working Capital (days, closing)", unit: "days", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 11, period: "Q2 FY27 closing", base: consolidated, source: "deck p.18 (d) receivable 33 + inventory 86 - payable 108 = 11"}}
+  - {id: working_capital_days_average, name_in_document: "Net Working Capital (days, average)", unit: "days", disclosed: yes, where: "deck p.18", kind: own, latest: {value: -2, period: "Q2 FY27 average", base: consolidated, source: "deck p.18 (d) 36 + 96 - 134 = -2"}}
+  - {id: capex_h1, name_in_document: "Capex Spends", unit: "Rs mn", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 6090, period: "H1 FY27", base: consolidated, source: "deck p.16"}}
+  - {id: operating_cash_flow_quarter, name_in_document: "Net Cash Flow from Operating Activities", unit: "Rs mn", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 8522, period: "Q2 FY27", base: consolidated, source: "deck p.16"}}
+guidance:
+  - {item: "Revenue growth", status: none_stated_by_company, value: null, source: "concall: Plan_POLYCAB_Q2FY27 (will not guide on revenue growth, copper-price effects)"}
+  - {item: "Wires and cables growth", status: given, value: "1.5x market growth, about 12-13% if market grows about 7.8%; judged over 10-12 months", source: "concall: Plan_POLYCAB_Q2FY27 (long-term benchmark)"}
+  - {item: "W&C margin", status: given, value: "normalise over the longer term in 11%-13%; near term above run rate; comfortable at higher end of long-term margin guidance", source: "concall: Plan_POLYCAB_Q2FY27"}
+  - {item: "FMEG growth and margin", status: given, value: "growth 1.5x-2x industry; EBITDA margin aspiration 8%-10% by FY30 (EBIT already 10.1%)", source: "concall: Plan_POLYCAB_Q2FY27 (FMEG; Project Spring)"}
+  - {item: "EPC margin", status: given, value: "high single digit, medium to long term; milestone-based", source: "deck p.11; concall: Plan_POLYCAB_Q2FY27 (EPC)"}
+  - {item: "Project Spring (FY30)", status: given, value: "CAGR-based framework through FY30; margins may move between high single digit and high double digit, within guided range", source: "concall: Plan_POLYCAB_Q2FY27 (Project Spring); OverallSummary (FY30 guidance intact)"}
+  - {item: "Working capital cycle", status: given, value: "trends back to long-term operating range of 45-50 days", source: "concall: Plan_POLYCAB_Q2FY27 (working capital)"}
+  - {item: "Market size", status: given, value: "broader market about Rs 40,000-50,000 cr over 2-3 years (management view)", source: "concall: Plan_POLYCAB_Q2FY27 (market)"}
+  - {item: "EHV plant commissioning", status: given, value: "FY28 (start could slip April-May of FY28)", source: "concall: Plan_POLYCAB_Q2FY27 (EHV plant)"}
+  - {item: "Total FY27 capex", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read; full transcript not in pack"}
+  - {item: "Asier Metals and IBC matters: timing of final order", status: none_stated_by_company, value: null, source: "concall: Plan_POLYCAB_Q2FY27 (no timing commitment)"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "ev_per_tonne (rarely disclosed for cables)"]
+  reason: "Wires and cables core is a converter spread valued on EV/EBITDA; FMEG (about 10% of revenue) and EPC are different businesses and are carried as separate parts."
+  follows: "infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; adds sotp parts for FMEG and EPC under rule 3 (note and business-type default give a single group multiple)"
+  sotp_parts:
+    - {part: "FMEG (fans, lighting, consumer electricals, solar)", method: "ev_ebitda_ttm on segment EBITDA", input: "FMEG revenue about 10% of Q2 FY27 revenue (profile segments); segment EBITDA not_in_profile"}
+    - {part: "EPC (Bharat Net, RDSS)", method: "order_book_cover", input: "order book about Rs 9,000-10,000 cr (concall Plan_POLYCAB_Q2FY27, approximate); revenue share not_in_profile"}
+  needs_input:
+    - "ex_metal_volume_growth: not in valuation_inputs, metric not computed by code"
+    - "FMEG segment EBITDA: not_in_profile"
+    - "EPC revenue share and margin: not_in_profile; order_book_cover not computed by code"
+    - "W&C segment revenue and EBITDA (the base for the converter part): share not in documents"
+    - "net cash definition includes investments (deck p.19 note 10); EV in code uses DB net debt, check the two agree"
+valuation_inputs:
+  - {fact: "Net cash Rs 45,199 mn at Sep-26 (cash 5,733 + investments 40,131 + non-current deposits 452 - borrowings 1,116 = 45,200 (d)); investments are included in this definition", balance_sheet_date: "Sep-26", base: consolidated, source: "deck p.16; definition deck p.19 note 10"}
+  - {fact: "Minority interest Rs 1,431 mn; total shareholders funds Rs 130,941 mn", balance_sheet_date: "Sep-26", base: consolidated, source: "deck p.16"}
+  - {fact: "Q2 FY27 other income Rs 884 mn, of which Rs 666 mn gain on redemption of investments (non-operating)", period: "Q2 FY27", base: consolidated, source: "deck p.18"}
+  - {fact: "Q2 FY27 finance cost Rs 936 mn; interest on LC, VBD and leases Rs 783 mn (Q2 FY26: Rs 302 mn)", period: "Q2 FY27", base: consolidated, source: "deck p.15, p.18"}
+  - {fact: "Share count and market cap: NOT IN PACK (deck has no share count; share capital Rs 1,507 mn only)", source: "gap: coordinator to fetch shares outstanding post Sep-26"}
+  - {fact: "EPC order book about Rs 9,000-10,000 cr", period: "Sep-26 call (approximate)", source: "concall: Plan_POLYCAB_Q2FY27 (EPC)"}
+  - {fact: "EHV plant capex amount: NOT IN PACK", source: "gap: plant has its own capex plan; amount not in documents"}
+  - {fact: "Copper import strategy: current sourcing expected to remain beneficial, may change", source: "concall: Plan_POLYCAB_Q2FY27 (copper import)"}
+break_signals:
+  - {signal: "Acceptances Rs 65,560 mn at Sep-26 vs Rs 51,408 mn at Jun-26 and Rs 29,779 mn at Sep-25 (about 2.2x YoY)", source: "deck p.16"}
+  - {signal: "Payable days 108 at Q2 FY27 vs 93 at FY26 and 81 at FY24; inventory days 86 vs 78 at FY26", source: "deck p.18"}
+  - {signal: "Q2 PAT margin 10.0% vs 10.7% in Q2 FY26 while revenue grew 53%", source: "deck p.15"}
+  - {signal: "Q2 other income Rs 884 mn includes Rs 666 mn investment redemption gains", source: "deck p.18"}
+  - {signal: "EPC EBITDA -39% YoY (one-off gain in Q2 FY26 is part of the base)", source: "deck p.11"}
+  - {signal: "Export shipping delays of 10-12 days; geopolitical and possible U.S. policy risk to export outlook", source: "concall: OverallSummary_POLYCAB_Q2FY27; Neg_POLYCAB_Q2FY27 (Geopolitical and Trade Policy Uncertainty)"}
+  - {signal: "RBI repo rate raised 25 bps to 5.5%; near-term cuts unlikely (concall)", source: "concall: Neg_POLYCAB_Q2FY27 (Tight Monetary Conditions)"}
+  - {signal: "Asier Metals and IBC legal matters pending; no timing for final order", source: "concall: Plan_POLYCAB_Q2FY27"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for POLYCAB (`cycles/2026Q4/data/kpi/kpi_values.csv`, 46 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 9899 | 6477 (Q2 FY26) | 8210 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 1422 | 1021 (Q2 FY26) | 1136 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 14 | 16 (Q2 FY26) | 14 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 88 | 45 (Q2 FY26) | 105 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 94 | 48 (Q2 FY26) | 80 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 111 | 97 (Q2 FY26) | 103 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 1306 | 921 (Q2 FY26) | 1058 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 990 | 693 (Q2 FY26) | 797 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 64.86 | 45.54 (Q2 FY26) | 52.07 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 209.91 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 4501.14 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 4851.73 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 3156.17 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 61.4366 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue_quarter |  | Q2 FY27 | 98,989 | 64,772 (Q2 FY26; p.15) | 82,097 (Q1 FY27; p.15) |  | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10 | extract | ok | Consolidated P&L, Revenue from Operations row |
+| revenue_h1 |  | H1 FY27 | 1,81,086 | 1,23,832 (H1 FY26; p.15) |  |  | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10 | extract | ok | H1 line: pq left empty |
+| ebitda_margin | yes | Q2 FY27 | 14.4% | 15.8% (Q2 FY26; p.15) | 13.8% (Q1 FY27; p.15) |  | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10 | extract | ok | Consolidated P&L, EBITDA row % |
+| ebitda_margin_h1 |  | H1 FY27 | 14.1% | 15.2% (H1 FY26; p.15) |  |  | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10 | extract | ok | H1 line: pq left empty |
+| pat_quarter |  | Q2 FY27 | 9,900 | 6,930 (Q2 FY26; p.15) | 7,967 (Q1 FY27; p.15) |  | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10 | extract | ok | Consolidated P&L, PAT row |
+| pat_margin |  | Q2 FY27 | 10.0% | 10.7% (Q2 FY26; p.15) | 9.7% (Q1 FY27; p.15) |  | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.15 | 2026-10 | extract | ok | Consolidated P&L, PAT row % |
+| wc_revenue_growth |  | Q2 FY27 | 47% | not disclosed | not disclosed |  | % YoY | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.7 | 2026-10 | extract | ok | W&C segment revenue growth, from page text; searched deck and concall; only the 47% YoY growth is printed |
+| fmeg_revenue |  | Q2 FY27 | 9,931 | not disclosed | not disclosed |  | Rs mn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10 | extract | ok | all-time high quarterly FMEG revenue; searched deck and concall; page says revenue more than doubled YoY without the year-ago number |
+| fmeg_ebit_margin |  | Q2 FY27 | 10.1% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10 | extract | ok | record FMEG EBIT margin; searched deck and concall; year-ago and quarter-ago FMEG margin not printed |
+| exports_share |  | Q2 FY27 | 5.0% | 6.5% (Q2 FY26; p.17) | 3.3% (Q1 FY27; p.17) | not disclosed | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.17 | 2026-10 | extract | ok | Other Key Data Points, Exports Contribution (%) row; searched deck and concall |
+| net_cash |  | 30-Sep-26 | 45,199 | 29,416 (Q2 FY26; p.17) | 39,900 (Q1 FY27; p.17) | not disclosed | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.17 | 2026-10 | extract | ok | definition on page 19, note 10; Net Cash Position row; period-end values; searched deck and concall |
+| working_capital_days_closing |  | Q2 FY27 closing | 11 | not disclosed | 15 (Q1 FY27; p.18) | 25 (FY26; p.18) | days | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.18 | 2026-10 | extract | ok | block order not labelled; first block read as closing (ties to receivable + inventory - payable days); concall Pos json says average about 1 |
+| working_capital_days_average |  | Q2 FY27 average | -2 | not disclosed | 3 (Q1 FY27; p.18) | 12 (FY26; p.18) | days | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.18 | 2026-10 | extract | ok | second block read as average; see closing row; Net Working Capital, average; Q2 FY26 not in the table; Net Working Capital, average row |
+| capex_h1 |  | H1 FY27 | 6,090 | 7,486 (H1 FY26; p.17) |  |  | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.17 | 2026-10 | extract | ok | H1 line: pq left empty |
+| operating_cash_flow_quarter |  | Q2 FY27 | 8,522 | 7,217 (Q2 FY26; p.17) | 8,186 (Q1 FY27; p.17) |  | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.17 | 2026-10 | extract | ok | Net Cash Flow from Operating Activities row |
+| sales_volume | yes | Q2 FY27 |  |  |  |  |  |  |  | 2026-10-19 | extract | not_disclosed | concall (Pos json) says volumes grew mid- to high-single digits; no number printed |
+| mix_institutional_b2c_export | yes | Q2 FY27 | 5.0% | 6.5% (Q2 FY26; p.17) | 3.3% (Q1 FY27; p.17) | not disclosed | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.17 | 2026-10 | extract | ok | export share as exports_share; institutional vs B2C split not printed; Current 5.0% is the Exports Contribution row; same row used; searched |
+| capacity_capex | yes | Q2 FY27 | 2,924 | 3,347 (Q2 FY26; p.17) | 3,166 (Q1 FY27; p.17) |  | Rs mn | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.17 | 2026-10 | extract | ok | Q2 capex spends; H1 FY27 6,090; capacity added not printed; Capex Spends row |
+| working_capital_days | yes | Q2 FY27 | 33 | not disclosed | 35 (Q1 FY27; p.18) | 40 (FY26; p.18) | days | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.18 | 2026-10 | extract | ok | receivable (debtor) days; inventory days 86 in same block; same block question as working_capital_days_closing; Current 33 is the Receivable |
+| dc_ehv_cable_demand | yes | Q2 FY27 |  |  |  |  |  |  |  | 2026-10-19 | extract | not_disclosed | concall: data centre products in development; no named DC orders or value printed |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_revenue_growth | not given |  | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | not_disclosed | company says it will not guide specifically on revenue growth (copper-price effects) |
+| guidance_wires_and_cables_growth | reiterated a long-term benchmark of growing wires and cables at 1.5x market growth | long-term | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | ok | summary says this implies about 12% to 13% if the market grows about 7.8% |
+| guidance_w_c_margin | expects cable and wire margins to normalize over the longer term within an 11% to 13% range | longer term | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | ok |  |
+| guidance_fmeg_growth_and_margin | expecting the segment to continue growing at 1.5x to 2x industry growth | not stated | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | ok | FMEG EBITDA margin aspiration of 8% to 10% by FY30 under Project Spring (Plan json) |
+| guidance_epc_margin | Annual sustainable operating margin expected to be in high single digit over mid-to-long term | mid-to-long term | screener/Q2FY27/ppt_Oct_2026.txt: p.11 | 2026-10 | ok | EPC order book about INR 9,000-10,000 crore (Plan json) |
+| guidance_project_spring_fy30 | keeping FY30 guidance intact despite near-term variability | FY30 | concall/Q2FY27/OverallSummary_POLYCAB_Q2FY27_6ad6e2937338a8c | 2026-10-19 | ok | Plan json: margins may move from high single digits to high double digits within the guided range |
+| guidance_working_capital_cycle | with the cycle trending back toward the long-term operating range of 45 to 50 days | over time | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | ok |  |
+| guidance_market_size | expects the broader market to expand to around INR 40,000 to INR 50,000 crore over the next 2 to 3 years | next 2 to 3 years | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | ok |  |
+| guidance_ehv_plant_commissioning | The EHV plant is now expected to be commissioned in FY28 | FY28 | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | ok | start could slip between April and May of that fiscal year |
+| guidance_total_fy27_capex | not given |  |  | 2026-10 | not_disclosed | searched deck and concall summaries; H1 FY27 capex 6,090 Rs mn (p.17) only, no full-year figure |
+| guidance_asier_metals_and_ibc_matters_timing_of_f | not given |  | concall/Q2FY27/Plan_POLYCAB_Q2FY27_6ad6e2937338a8ce7ddb117d. | 2026-10-19 | not_disclosed | company gives no timing commitment for the final order (Plan json) |
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['ev_ebitda_ttm']; cross-check: ['pe_on_5y_avg_eps', 'ex_metal_volume_growth']; not used: ['pe_ltm alone (flatters at a margin peak)', 'ev_per_tonne (rarely disclosed for cables)']
+- reason: Wires and cables core is a converter spread valued on EV/EBITDA; FMEG (about 10% of revenue) and EPC are different businesses and are carried as separate parts.; follows: infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; adds sotp parts for FMEG and EPC under rule 3 (note and business-type default give a single group multiple); needs input: ['ex_metal_volume_growth: not in valuation_inputs, metric not computed by code', 'FMEG segment EBITDA: not_in_profile', 'EPC revenue share and margin: not_in_profile; order_book_cover not computed by code', 'W&C segment revenue and EBITDA (the base for the converter part): share not in documents', 'net cash definition includes investments (deck p.19 note 10); EV in code uses DB net debt, check the two agree']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 114404.0 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | -49.4 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 4851.73 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 4685.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/POLYCAB/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 114354.6 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 24.41 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 36.2478 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 66.59 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 113.9888 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.841 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 113.9888 (DB freeze 2026-12-04) |
+| pb | 9.5269 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.61 | % | ok | screener | stocks/POLYCAB/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -25,7 +209,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 3,156 cr; 1y / 3y TTM NI CAGR 28.206 / 25.195; quality comment: valid data
 - Net cash Rs 49 cr at 31-Mar-26 (total debt 4,501 - cash 4,551, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 4,852 cr at 30-Sep-26; gross debt FY21 283, FY22 118, FY23 1,335, FY24 2,023, FY25 1,509, FY26 4,501. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 9.53; P/E 36.2 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 32.4 / 28.5
+- P/B 9.53; P/E 36.2; fwd P/E 1y / 2y 32.4 / 28.5
 - Estimates: FY1 revenue growth 31.160; FY1 / FY2 EPS growth 11.657 / 26.887
 - Price: close 7,591.00; change 1m / 3m / 6m / 1y -2.5% / -14.7% / -20.7% / 1.6%; distance from 52-week high -25.0%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 61.44% (-0.03 pp), MF 5.21% (0.44 pp), FII 18.06% (-0.94 pp), pledged n/a%
@@ -37,6 +221,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 100 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0271 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.0895 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 5.2062 | >= 2.5 |
+| default probability (SDP) | 0.0165 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       momentum_score [cutoff: 0.70165, got: 0.6136], .
 Liquidity: avg Rs 369.3153 cr/day; % days 100; one-mil % 0.0271; max 0.0895.
@@ -59,7 +262,7 @@ Source: `stocks/POLYCAB/quarterly.csv` <- https://www.screener.in/company/POLYCA
 
 ## 3. Return since the last rebalance
 
-- infra: -8.3% (2026-09-16 -> 2026-12-03); vs benchmark -15.0 pp; contribution -0.53 pp; peers (7) -15.3%; sub-sector -22.0 pp; stock-specific 7.0 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: -8.3% (2026-09-16 -> 2026-12-03); vs benchmark -15.0 pp; contribution -0.53 pp; sub-sector -22.0 pp; stock-specific 7.0 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 - ai_dc: -9.3% (2026-09-17 -> 2026-12-03); vs benchmark -15.5 pp  [source: ai_dc_theme\rebalance_2026Q4\data\universe_returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/POLYCAB/Q2FY27/`)
@@ -236,15 +439,16 @@ Not in S3. PPT text from screener.in: `stocks/POLYCAB/screener/Q2FY27/ppt_Oct_20
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **C&W volume growth** (infra / cables_wires): volume growth (not just value; copper inflates value). Source: PPT, concall
-- **Mix** (infra / cables_wires): institutional vs B2C; export share. Source: PPT
-- **EBITDA margin** (infra / cables_wires): vs guided band. Source: quarterly_pnl
-- **Capacity and capex** (infra / cables_wires): capacity added on schedule; utilisation. Source: PPT
-- **Working capital** (infra / cables_wires): debtor and inventory days. Source: balance sheet
-- **DC orders / EHV and specialty cable demand** (ai_dc / cables): named DC orders; EHV share. Source: concall
-- **C&W volume growth** (ai_dc / cables): as in Infra. Source: PPT
+- **C&W volume growth** (`sales_volume`, shared; infra / cables_wires): volume growth (not just value; copper inflates value). row in B:   (Q2 FY27, not_disclosed)
+- **Mix** (`mix_institutional_b2c_export`, shared; infra / cables_wires): institutional vs B2C; export share. row in B: 5.0% % (Q2 FY27, ok)
+- **EBITDA margin** (`ebitda_margin`, shared; infra / cables_wires): vs guided band. row in B: 14.4% % (Q2 FY27, ok)
+- **Capacity and capex** (`capacity_capex`, shared; infra / cables_wires): capacity added on schedule; utilisation. row in B: 2,924 Rs mn (Q2 FY27, ok)
+- **Working capital** (`working_capital_days`, shared; infra / cables_wires): debtor and inventory days. row in B: 33 days (Q2 FY27, ok)
+- **DC orders / EHV and specialty cable demand** (`dc_ehv_cable_demand`, shared; ai_dc / cables): named DC orders; EHV share. row in B:   (Q2 FY27, not_disclosed)
+- **C&W volume growth** (`sales_volume`, shared; ai_dc / cables): as in Infra. row in B:   (Q2 FY27, not_disclosed)
+
 
 ## 11. Last cycle
 

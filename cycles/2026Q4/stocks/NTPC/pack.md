@@ -2,9 +2,211 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**NTPC Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/NTPC/`.
+**NTPC Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/NTPC/`.
 
 - **infra** (SCTR_0005): held, start weight 7.00%; sub-sector **power_generation** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/NTPC.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: NTPC
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/NTPC.txt", kind: pack_header_and_sources, period: "Q2 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck_operational_financial_snapshot, period: "Q2 FY27 and H1 FY27 (standalone and group)", doc_date: unknown}
+  - {path: "cycles/2026Q4/stocks/NTPC/concall/Q2FY27/OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73ce642f.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json", kind: concall_summary_positives, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json", kind: concall_summary_negatives, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/NTPC/concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json", kind: concall_summary_plans, period: "Q2 FY27 / FY28-FY29 targets", doc_date: 2026-11-06}
+business_type: regulated_return
+template_fit: partly_fits
+template_fit_reason: "Standalone thermal and hydro earn regulated returns on regulated equity (CERC tariff), the core fit. NTPC Green Energy (renewables) is largely PPA-based, with 89% EBITDA margin. Coal mining (captive mines, NTPC Mining), trading (NVVN), nuclear, battery storage, data centres and synthetic gas / methanol are new or adjacent businesses with their own economics. Regulated equity is the key base; the pack does not give the share of revenue from each business."
+template_fit_source: "deck p.15-p.21; concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"
+holding_company: true
+holding_company_reason: "Subsidiaries (NGEL, THDC, NEEPCO, NTPC Mining, PVUNL and others) and JVs contribute profit on top of standalone: H1 FY27 subsidiaries Rs 1,805 cr and JVs Rs 1,059 cr, against standalone PAT Rs 9,428 cr (deck p.14-p.16)."
+segments:
+  - {name: "Standalone thermal generation (coal, gas)", what_it_does: "Coal-based and gas-based power stations sold under long-term PPAs and CERC regulated tariff", share: "not_in_this_document", base: "H1 FY27 standalone revenue Rs 81,736 cr in total (deck p.11); split not given", source: "deck p.7-p.8 (coal PLF 75.11% H1 FY27); deck p.11"}
+  - {name: "Standalone hydro and renewables (small)", what_it_does: "Hydro (Tehri PSP capacity, Dadri II and others) and small standalone solar", share: "not_in_this_document", base: "H1 FY27 capacity addition includes 250 MW Tehri PSP (hydro PSP)", source: "deck p.5, p.20"}
+  - {name: "NTPC Green Energy (NGEL, renewables subsidiary)", what_it_does: "Solar and wind generation; group under construction 15,632 MW; also BESS projects (1,620 MWh executing, 40 GWh more in tender or planning)", share: "not_in_this_document", base: "H1 FY27 revenue growth 58%, operating EBITDA growth 60%, EBITDA margin 89%; profit contribution Rs 273 cr (H1 FY27) vs Rs 372 cr (H1 FY26)", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; deck p.15; deck p.20; deck p.21"}
+  - {name: "THDC India (hydro subsidiary)", what_it_does: "Hydro generation incl. Tehri PSP (1 GW under commercial operation), Khurja, Tehri units under construction", share: "not_in_this_document", base: "profit contribution Rs 598 cr H1 FY27 vs Rs 969 cr H1 FY26", source: "deck p.15; deck p.21"}
+  - {name: "NEEPCO (north-east hydro and solar subsidiary)", what_it_does: "Hydro and solar in north-east India", share: "not_in_this_document", base: "profit contribution Rs 485 cr H1 FY27 vs Rs 488 cr H1 FY26", source: "deck p.15; deck p.20"}
+  - {name: "NTPC Mining (captive coal mines, subsidiary)", what_it_does: "Coal mines transferred from NTPC to NTPC Mining; captive dispatch up 21% YoY", share: "not_in_this_document", base: "profit contribution Rs 1 cr H1 FY27 vs Rs 285 cr H1 FY26 (mine transfer noted)", source: "deck p.9; deck p.12 footnote p.17; deck p.15; concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "NTPC Vidyut Vyapar Nigam (power trading)", what_it_does: "Power trading; trading volumes up meaningfully in the quarter", share: "not_in_this_document", base: "profit contribution Rs 116 cr H1 FY27 vs Rs 121 cr H1 FY26", source: "deck p.15; concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "Bhartiya Rail Bijlee (BRBCL, subsidiary)", what_it_does: "Thermal station; refinancing lowered finance cost; Stage 2 planned", share: "not_in_this_document", base: "profit contribution Rs 212 cr H1 FY27 vs Rs 331 cr H1 FY26", source: "deck p.15; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "Ratnagiri Gas and Power (gas, LNG-fired)", what_it_does: "Gas-based plant on imported LNG; fuel cost volatility flagged", share: "not_in_this_document", base: "profit contribution Rs 120 cr H1 FY27 vs Rs 390 cr H1 FY26", source: "deck p.15; concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "Patratu Vidyut Urja Nigam (PVUNL, 74% subsidiary)", what_it_does: "Thermal, 800 MW capacity under construction; 800 MW added in H1 FY27 per deck", share: "not_in_this_document", base: "H1 FY27 capacity addition 800 MW (thermal)", source: "deck p.5; deck p.15; deck p.20"}
+  - {name: "Joint ventures (Hindustan Urvarak, Meja Urja, NTPC-SAIL, Aravali, Jhabua, EESL, Sinnar and others)", what_it_does: "Equity-accounted JVs; Sinnar Thermal acquired under CIRP in Feb 2026, units under revival", share: "not_in_this_document", base: "NTPC share in JV profit Rs 1,059 cr H1 FY27 vs Rs 1,253 cr H1 FY26", source: "deck p.16; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (Sinnar turnaround)"}
+  - {name: "Nuclear (NTPC Parmanu Urja Nigam, MBRAPP JV with NPCIL)", what_it_does: "Mahi Banswara 2,800 MW (4 x 700 MW) under ASHVINI JV; NIT issued July 2026; site identification in progress", share: "not_in_this_document", base: "project capacity 2,800 MW; no revenue or capex figure in deck", source: "deck p.21; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "Pumped storage and battery storage (BESS)", what_it_does: "Tehri PSP operating (1 GW); 16 GW PSP portfolio; 5 GWh BESS under VGF; about 47 GWh total battery target", share: "not_in_this_document", base: "5 GWh VGF allocation (deck p.21); 47 GWh total (concall Plan)", source: "deck p.21; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "Data centres and C&I captive supply (new)", what_it_does: "Initial 100 MW data centre decided; EOI to offer 26% equity to C&I consumers under group captive route (EOI closed end-November per Plan)", share: "not_in_this_document", base: "100 MW initial data centre; no revenue", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {name: "Coal gasification, synthetic gas, methanol, DME, urea (new)", what_it_does: "Entered coal gasification incentive scheme with proposal for 5 lakh tonnes per year SNG at Talaipalli", share: "not_in_this_document", base: "proposal stage", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+company_leads_with:
+  - {fact: "Group capacity addition for FY27 cut from 9.5 GW to about 8 GW; revised plan entirely renewable, with no thermal addition", period: "FY27", base: "group", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "Renewable connectivity only 44% of planned FY27 capacity; full Khavda connectivity moved from October 2026 to November 2027; about 6.35 GW erected vs initial 8,061 MW target", period: "FY27", base: "renewables", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "H1 FY27 capacity added 2,398 MW: thermal 820 MW (PVUNL 800, Dadri II 20), Tehri PSP 250 MW (hydro PSP), renewables about 1,328 MW (d) 602 + 726 cumulative per deck layout", period: "H1 FY27", base: "standalone and group, deck layout", source: "deck p.5"}
+  - {fact: "Standalone PAT H1 FY27 Rs 9,428 cr vs Rs 10,662 cr H1 FY26 (-11.6%, d); standalone EBITDA Rs 22,586 cr vs Rs 25,290 cr (-10.7%, d)", period: "H1 FY27", base: "standalone", source: "deck p.11"}
+  - {fact: "Consolidated adjusted PAT Rs 7,152 cr in Q2 and Rs 13,917 cr in H1 FY27; management says profit growth will keep exceeding regulated equity growth", period: "Q2 FY27 and H1 FY27", base: "consolidated, adjusted", source: "concall: OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73ce642f.txt; concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "Thermal pipeline: 17.32 GW under construction; about 4.8 GW thermal to be tendered in Q1 and Q2 of next year, estimated capex Rs 67,000 cr; FY28 target 9,639 MW (1,460 thermal, 444 hydro, 7,735 RE); FY29 target 10,877 MW", period: "FY28-FY29", base: "group", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "NGEL H1 FY27 revenue +58%, operating EBITDA +60%, EBITDA margin 89%; NGEL generation +60%", period: "H1 FY27", base: "NGEL", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "Power demand H1 FY27 up about 15% YoY, generation up about 11%; group generation 236 BU vs 214 BU; coal PLF 75.11% vs 68.35% for rest of India", period: "H1 FY27", base: "India / group", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; deck p.7-p.8"}
+memory_draft_check: omitted (no draft for this run)
+kpis:
+  - {id: standalone_revenue, name_in_document: "Revenue-Operations", unit: "Rs cr", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 81736, period: "H1 FY27", base: standalone, source: "deck p.11"}}
+  - {id: standalone_ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 22586, period: "H1 FY27", base: standalone, source: "deck p.11"}}
+  - {id: standalone_pat, name_in_document: "PAT", unit: "Rs cr", disclosed: yes, where: "deck p.11, p.14", kind: own, latest: {value: 9428, period: "H1 FY27", base: standalone, source: "deck p.11"}}
+  - {id: standalone_adj_pat, name_in_document: "Adjusted PAT", unit: "Rs cr", disclosed: yes, where: "deck p.11", kind: own, latest: {value: 8932, period: "H1 FY27", base: standalone, source: "deck p.11"}}
+  - {id: consolidated_adj_pat, name_in_document: "Consolidated adjusted PAT", unit: "Rs cr", disclosed: yes, where: "concall: OverallSummary; Pos_ file", kind: own, latest: {value: 13917, period: "H1 FY27", base: consolidated, source: "concall: OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73ce642f.txt"}}
+  - {id: group_generation_bu, name_in_document: "Group generation", unit: "BU", disclosed: yes, where: "concall: Pos_ file", kind: own, latest: {value: 236, period: "H1 FY27", base: group, source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (vs 214 BU H1 FY26)"}}
+  - {id: coal_plf, name_in_document: "PLF Coal", unit: "%", disclosed: yes, where: "deck p.8; concall: Pos_ file", kind: own, latest: {value: 75.11, period: "H1 FY27", base: standalone, source: "deck p.8 (Q2 FY27 73.53%, Q2 FY26 66.01%)"}}
+  - {id: captive_dispatch_growth, name_in_document: "Dispatch from captive mines", unit: "% YoY", disclosed: yes, where: "deck p.9; concall: Pos_ file", kind: own, latest: {value: 21, period: "H1 FY27", base: "captive mines", source: "deck p.9"}}
+  - {id: coal_stock, name_in_document: "NTPC coal stock", unit: "MMT", disclosed: yes, where: "concall: Neg_ file", kind: own, latest: {value: 5.2, period: "Q2 FY27 (about 7 days of requirement)", base: standalone, source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}}
+  - {id: capacity_added_h1, name_in_document: "Capacity added (MW)", unit: "MW", disclosed: yes, where: "deck p.4, p.5", kind: own, latest: {value: 2398, period: "H1 FY27", base: "group, as on 30.09.26", source: "deck p.5"}}
+  - {id: capacity_under_construction, name_in_document: "Capacity under construction", unit: "MW", disclosed: yes, where: "deck p.20", kind: own, latest: {value: 36899, period: "as on 30 Sep 2026", base: group, source: "deck p.20 (coal 17,320; hydro 3,581; RE 15,998)"}}
+  - {id: group_capex_h1, name_in_document: "Group capex (cash basis)", unit: "Rs cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 23932, period: "H1 FY27", base: group, source: "deck p.19 (H1 FY26 Rs 23,115 cr)"}}
+  - {id: gross_fixed_assets_group, name_in_document: "Gross Group Fixed Assets", unit: "Rs cr", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 485444, period: "30.09.2026", base: group, source: "deck p.19 (30.09.2025 Rs 4,37,142 cr)"}}
+  - {id: weighted_avg_interest_rate, name_in_document: "Weighted average interest rate", unit: "%", disclosed: yes, where: "concall: Pos_ file", kind: own, latest: {value: 5.72, period: "H1 FY27", base: "not stated", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json (FY26 5.98%)"}}
+  - {id: renewable_connectivity_pct, name_in_document: "Connectivity as share of planned FY27 capacity", unit: "%", disclosed: yes, where: "concall: Neg_ and Plan_ files", kind: own, latest: {value: 44, period: "FY27", base: renewables, source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}}
+  - {id: interim_dividend_per_share, name_in_document: "First interim dividend", unit: "Rs per share", disclosed: yes, where: "deck p.19", kind: own, latest: {value: 3.00, period: "FY 2026-27", base: "per share", source: "deck p.19"}}
+  - {id: disincentive, name_in_document: "Disincentive (fixed-cost under-recovery)", unit: "Rs cr", disclosed: yes, where: "concall: Pos_ file; deck p.12", kind: own, latest: {value: 333, period: "Q2 FY27 (a year earlier Rs 625 cr)", base: standalone, source: "deck p.12"}}
+guidance:
+  - {item: "FY27 group capacity addition", status: given, value: "about 8 GW, cut from 9.5 GW; entirely renewable, no thermal", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "FY28 group capacity addition", status: given, value: "9,639 MW: 1,460 thermal, 444 hydro, 7,735 RE; 726 MW standalone, 8,913 MW JVs and subsidiaries", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "FY29 group capacity addition", status: given, value: "10,877 MW: 3,070 thermal, 7,807 RE; 8,617 MW JVs and subsidiaries, 2,260 MW standalone thermal", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "Renewable additions FY27-FY29", status: given, value: "about 8 GW a year, weighted to H2; FY27 about 6.5 GW constructed, about 1.5 GW may slip to next year", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "Khavda transmission and connectivity", status: given, value: "full connectivity now November 2027 (was October 2026); NGEL constraints largely resolved by mid-July next year (per Plan)", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "Battery storage", status: given, value: "all battery units commissioned by April; about 47 GWh target; 40 GWh tender planned", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; deck p.21 (commissioning from June 2027)"}
+  - {item: "Thermal tenders", status: given, value: "about 4.8 GW to be tendered in Q1 and Q2 of next year, capex about Rs 67,000 cr; further 3-4 GW under feasibility", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "Coal supply", status: given, value: "tender for 13 MMT of domestic coal for H2 FY27; about 4 MMT more being awarded", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {item: "Earnings vs regulated equity", status: given, value: "profit growth to keep significantly exceeding regulated equity growth (qualitative); no number", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json; concall: Pos_ file"}
+  - {item: "Dividend", status: not_in_this_document, value: null, source: "deck p.19 shows first interim Rs 3.00 for FY27 only; no policy in pack"}
+  - {item: "Capex for FY27 (standalone and group)", status: not_in_this_document, value: null, source: "deck and concall do not give a full-year capex figure; deck p.19 gives H1 only"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pb_vs_regulated_roe]
+  cross_check: [pe_on_5y_avg_eps, dividend_yield, ev_ebitda_ttm]
+  not_used: ["ev_ebitda_ttm as the main measure (regulated PSU; debt funds regulated assets)", "one group P/E or group multiple (holding company, valued in parts, design 7a)", "pe_ltm alone (Q2 PAT has three versions from regulatory deferrals)"]
+  reason: "Standalone thermal and hydro earn a regulated return on regulated equity, so P/B against that return is the main measure; subsidiaries, JVs and new businesses are valued as separate parts."
+  follows: "infra/power_generation note section 4 (holding company valued in parts)"
+  sotp_parts:
+    - {part: "Standalone thermal and hydro (regulated equity)", method: "P/B against regulated RoE", input: "not_in_profile (regulated equity not usable from deck p.17)"}
+    - {part: "NTPC Green Energy (NGEL)", method: "market value of stake with a holdco discount", input: "NGEL profit contribution H1 FY27 (deck p.15); ownership % and NGEL market price not_in_profile"}
+    - {part: "THDC, NEEPCO and other hydro or thermal subsidiaries", method: "P/B against regulated RoE on NTPC share of equity", input: "not_in_profile (subsidiary equity and ownership %)"}
+    - {part: "Joint ventures and associates", method: "book value of investment, or market value where listed", input: "JV share of profit H1 FY27 (deck p.16); investment book value not_in_profile"}
+    - {part: "NTPC Mining, NVVN trading, BRBCL and other non-regulated units", method: "earnings multiple or book value by unit", input: "not_in_profile (unit-level earnings)"}
+    - {part: "CWIP, nuclear, BESS, data centres, gasification (new businesses)", method: "capital spent at cost until earning", input: "group capex H1 FY27 and gross fixed assets (deck p.19); CWIP split not_in_profile"}
+  needs_input: ["pb_vs_regulated_roe: regulated equity and allowed RoE not in valuation_inputs; code computes P/B only", "sotp_parts: regulated equity, subsidiary ownership %, NGEL market price, JV book value, CWIP split, share count", "net debt for valuation not usable from deck p.17 (workbook net debt is FY-end)"]
+valuation_inputs:
+  - {fact: "Standalone PAT H1 FY27 Rs 9,428 cr; subsidiaries profit contribution Rs 1,805 cr; JV share Rs 1,059 cr; consolidated profit (deck bridge) Rs 11,334 cr H1 FY27", base: "standalone and group (deck bridge)", source: "deck p.14, p.15, p.16"}
+  - {fact: "NGEL profit contribution Rs 273 cr H1 FY27 (Rs 372 cr H1 FY26); NGEL group under construction 15,632 MW", base: "NGEL, NTPC share (ownership % not in pack)", source: "deck p.15; deck p.20"}
+  - {fact: "Thermal tender about 4.8 GW with estimated capex Rs 67,000 cr", base: "group thermal pipeline", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "Green Energy Corridor Phase 3: total outlay Rs 1,86,405 cr, central support Rs 54,082 cr, completion FY32-33", base: "government scheme, NTPC role in pack not detailed", source: "concall: Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {fact: "Group capex H1 FY27 Rs 23,932 cr; gross group fixed assets Rs 4,85,444 cr at 30.09.2026", base: "group, cash basis for capex", source: "deck p.19"}
+  - {fact: "Regulated equity and share count: not usable from deck p.17 (columns not mapped reliably); share count and market price not in pack", base: "not_in_this_document", source: "deck p.17; gap"}
+  - {fact: "Net debt for valuation not in pack in a usable form (debt rows on deck p.17 unmapped); weighted average interest rate 5.72% H1 FY27", balance_sheet_date: "30.09.2026 (deck p.17 label, unmapped)", base: "not stated", source: "deck p.17; concall: Pos_ file"}
+break_signals:
+  - {signal: "Standalone PAT H1 FY27 down 11.6% YoY (Rs 9,428 cr vs Rs 10,662 cr); standalone EBITDA down 10.7% (Rs 22,586 cr vs Rs 25,290 cr) (d)", source: "deck p.11"}
+  - {signal: "Disincentives on fixed-cost under-recovery Rs 332 cr in Q2 vs Rs 625 cr a year earlier (concall); reason not stated in the pack", source: "concall: Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {signal: "Late payment surcharge income down 28% (other income lower)", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {signal: "NGEL profit contribution down 27% (Rs 273 cr vs Rs 372 cr) despite EBITDA up 60%; NTPC Mining contribution down to Rs 1 cr from Rs 285 cr after mine transfer", source: "deck p.15; concall: Pos_ file"}
+  - {signal: "Renewable CODs slipping: about 6.35 GW erected vs 8,061 MW target; some thermal projects may miss FY32 COD", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {signal: "Coal stock 5.2 MMT, about 7 days of requirement; 13 MMT alternate coal tender", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {signal: "Ratnagiri LNG cost volatile: concall gives purchase range 16 to 32 (unit not stated in the pack) and average below 28-29; estimated fuel cost about Rs 26 per kWh", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+  - {signal: "Group capacity target cut from 9.5 GW to about 8 GW in FY27", source: "concall: Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for NTPC (`cycles/2026Q4/data/kpi/kpi_values.csv`, 50 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 54270 | 44784 (Q2 FY26) | 50741 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 15627 | 12814 (Q2 FY26) | 16231 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 29 | 29 (Q2 FY26) | 32 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 3007 | 2735 (Q2 FY26) | 1549 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 4086 | 3432 (Q2 FY26) | 3386 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 5330 | 4816 (Q2 FY26) | 5234 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 9218 | 7301 (Q2 FY26) | 9160 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 7351 | 5225 (Q2 FY26) | 6896 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 7.25 | 5.23 (Q2 FY26) | 6.93 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 30.65 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 271005 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 29833.1 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 29725.8 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 51.1036 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| standalone_revenue |  | H1 FY27 | 81,736 | 89,584 (H1 FY26; p.11) | not disclosed |  | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | H1 row: no previous-quarter comparator filled |
+| standalone_ebitda |  | H1 FY27 | 22,586 | 25,290 (H1 FY26; p.11) | not disclosed |  | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | H1 row: no previous-quarter comparator filled |
+| standalone_pat |  | H1 FY27 | 9,428 | 10,662 (H1 FY26; p.11) | not disclosed |  | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | same figure on p.14; H1 row: no previous-quarter comparator filled |
+| standalone_adj_pat |  | H1 FY27 | 8,932 | 10,469 (H1 FY26; p.11) | not disclosed |  | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | H1 row: no previous-quarter comparator filled |
+| consolidated_adj_pat |  | H1 FY27 | 13,917 | not disclosed | not disclosed |  | Rs cr | consolidated | concall/Q2FY27/OverallSummary_NTPC_Q2FY27_6aef69865fc8280d73 | 2026-11-06 | extract | ok | concall summary: Q2 FY27 consolidated adjusted PAT 7,152; Concall summary gives only the H1 FY27 figure; year-ago consolidated adjusted PAT  |
+| group_generation_bu |  | H1 FY27 | 236 | 214 (H1 FY26) | not disclosed |  | BU | not stated | concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | 2026-11-06 | extract | ok | concall summary: H1 FY26 214 BU; Concall summary text (no page markers): 214 billion units a year earlier; H1 row |
+| coal_plf |  | H1 FY27 | 75.11% | 70.52 (H1 FY26; p.8) | not disclosed |  | % | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-11 | extract | ok | Q2 FY27 coal PLF 73.53%; H1 row: no previous-quarter comparator filled |
+| captive_dispatch_growth |  | H1 FY27 | 21% | not disclosed | not disclosed |  | % YoY | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.9 | 2026-11 | extract | ok | Growth rate only; prior-year growth and prior quarter not printed |
+| coal_stock |  | Q2 FY27 | 5.2 | not disclosed | not disclosed | not disclosed | MMT | not stated | concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | 2026-11-06 | extract | ok | concall: about seven days of requirement; Year-ago and prior-quarter coal stock not printed in pack; searched deck and concall |
+| capacity_added_h1 |  | H1 FY27 | 2,398 | 3,963 (H1 FY26; p.4) | not disclosed |  | MW | group | screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-11 | extract | ok | as on 30.09.26; standalone H1 add 196 MW (p.4); H1 row: no previous-quarter comparator filled; group H1 FY26 cap add |
+| capacity_under_construction |  | as on 30 Sep 2026 | 36,899 | not disclosed | not disclosed | not disclosed | MW | group | screener/Q2FY27/ppt_Nov_2026.txt: p.20 | 2026-11 | extract | ok | grand total incl. coal 17,320, hydro 3,581, renewables 15,998; Year-ago and 30-Jun-26 under-construction MW not printed; searched deck and c |
+| group_capex_h1 |  | H1 FY27 | 23,932 | 23,115 (H1 FY26; p.19) | not disclosed |  | Rs cr | group | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11 | extract | ok | cash basis; H1 row: no previous-quarter comparator filled |
+| gross_fixed_assets_group |  | 30.09.2026 | 4,85,444 | 4,37,142 (30.09.2025; p.19) | not disclosed | not disclosed | Rs cr | group | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11 | extract | ok | 30.06.2026 gross fixed assets not printed; searched deck and concall; deck prints 30.09.2025 only |
+| weighted_avg_interest_rate |  | H1 FY27 | 5.72% | not disclosed | not disclosed | 5.98% (FY26) | % | not stated | concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | 2026-11-06 | extract | ok | concall: FY26 5.98%; Concall gives 5.98% for FY26 (full year), not H1 FY26; not used; concall text: rate in FY26 |
+| renewable_connectivity_pct |  | FY27 | 44% | not disclosed | not disclosed | not disclosed | % | not stated | concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | 2026-11-06 | extract | ok | connectivity as share of planned FY27 capacity; same in Plan json; Year-ago and prior-quarter connectivity % not printed; searched deck and  |
+| interim_dividend_per_share |  | FY 2026-27 | 3.00 | not disclosed | not disclosed |  | Rs per share | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.19 | 2026-11 | extract | ok | first interim dividend declared; Prior-year interim dividend not printed in pack |
+| disincentive |  | Q2 FY27 | 333 | 625 (Q2 FY26; concall/Q2FY27/Pos_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json) | not disclosed |  | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-11-06 | extract | ok | deck p.12 (deck number, manager's rule; matches approved profile); concall Pos says 332, a year earlier 625; Concall summary text (no page m |
+| capacity_gw | yes | Q2 FY27 | 91,506 | 83,893 (30.09.2025; p.4) | 90,904 (30.06.2026; p.4) | 89,108 (31.03.26; p.4) | MW | group | screener/Q2FY27/ppt_Nov_2026.txt: p.4 | 2026-11 | extract | ok | group installed as on 30.09.26; Q2 add 602 MW (p.4); under construction 36,899 MW (p.20); Group installed capacity MW; group capacity chart; |
+| plant_availability_plf | yes | Q2 FY27 | 73.53% | 66.01 (Q2 FY26; p.8) | 76.71 (Q1 FY27; p.8) |  | % | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-11 | extract | ok | coal PLF; coal PAF not mapped reliably on p.8; Current value 73.53 is the coal PLF line on p8 (label says plant availability); comparators f |
+| regulated_equity | yes | Q2 FY27 | 92,926 | 94,454 (30.09.2025; p.17) | not disclosed | not disclosed | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11 | extract | ok | H1 FY27 column read as 30.09.26; column order inferred from asterisk on mines transfer; consolidated 1,16,022; Standalone column order read  |
+| fuel_cost_passthrough | yes | Q2 FY27 | 26 | not disclosed | not disclosed |  | Rs per kWh | not stated | concall/Q2FY27/Neg_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json | 2026-11-06 | extract | ok | Ratnagiri imported LNG estimated fuel cost; LNG purchase cost $16 to $32 range; Ratnagiri fuel cost Rs 26 per kWh; no year-ago or prior-quar |
+| receivable_days | yes | Q2 FY27 |  |  |  |  |  |  |  | 2026-11-06 | extract | not_disclosed | searched deck and concall; 28% fall in LPS income is not receivable days |
+| pat | yes | Q2 FY27 | 4,519 | 5,341 (Q2 FY26; p.11) | 4,413 (Q1 FY27; p.11) |  | Rs cr | standalone | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | standalone adjusted PAT Q2 FY27; Q2 FY26 5,341; Current 4,519 is the Adjusted PAT line on p11, so comparators are Adjusted PAT. Reported PAT |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_fy27_group_capacity_addition | revised down from 9.5 GW to about 8 GW because of changes in renewable dispensation | FY27 | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok | entirely renewable, no thermal addition |
+| guidance_fy28_group_capacity_addition | NTPC Group is targeting 9,639 MW of additions, comprising 1,460 MW thermal, 444 MW hydro, and 7,735 MW renewable | FY28 | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok |  |
+| guidance_fy29_group_capacity_addition | management expects 10,877 MW of additions, including 3,070 MW thermal and 7,807 MW renewable capacity | FY29 | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok |  |
+| guidance_renewable_additions_fy27_fy29 | expects renewable capacity additions to run at about 8 GW annually in FY27-FY29 | FY27-FY29 | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok |  |
+| guidance_khavda_transmission_and_connectivity | NTPC Green's connectivity and curtailment constraints are expected to be largely resolved by mid-July next year | mid-July next year | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok | Khavda full connectivity moved from Oct 2026 to Nov 2027 |
+| guidance_battery_storage | all battery units are expected to be commissioned by April | by April | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok | deck p.21 says commissioning expected to commence from June 2027; timing conflict |
+| guidance_thermal_tenders | plans to tender about 4.8 GW of additional thermal capacity in Q1 and Q2 of the next year | Q1 and Q2 of the next year | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok |  |
+| guidance_coal_supply | issued tenders to procure 13 MMT of coal for H2 FY27 from alternative domestic sources | H2 FY27 | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok |  |
+| guidance_earnings_vs_regulated_equity | Management expects profit growth to continue significantly exceeding regulated equity growth in coming quarters | coming quarters | concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.jso | 2026-11-06 | ok |  |
+| guidance_dividend | not given |  |  | 2026-11 | not_disclosed | searched deck and concall; only the declared first interim Rs 3.00 (p.19), no forward dividend guidance |
+| guidance_capex_for_fy27_standalone_and_group | not given |  |  | 2026-11 | not_disclosed | searched deck and concall; H1 group capex 23,932 (p.19) only, no full-year figure |
+
+**Profile may be stale** (fetch agent, 2026-11-06): New business: EOI to offer 26% equity to C&I consumers under group captive route (source concall/Q2FY27/Plan_NTPC_Q2FY27_6aef69865fc8280d73ce642f.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['pb_vs_regulated_roe']; cross-check: ['pe_on_5y_avg_eps', 'dividend_yield', 'ev_ebitda_ttm']; not used: ['ev_ebitda_ttm as the main measure (regulated PSU; debt funds regulated assets)', 'one group P/E or group multiple (holding company, valued in parts, design 7a)', 'pe_ltm alone (Q2 PAT has three versions from regulatory deferrals)']
+- reason: Standalone thermal and hydro earn a regulated return on regulated equity, so P/B against that return is the main measure; subsidiaries, JVs and new businesses are valued as separate parts.; follows: infra/power_generation note section 4 (holding company valued in parts); needs input: ['pb_vs_regulated_roe: regulated equity and allowed RoE not in valuation_inputs; code computes P/B only', 'sotp_parts: regulated equity, subsidiary ownership %, NGEL market price, JV book value, CWIP split, share count', 'net debt for valuation not usable from deck p.17 (workbook net debt is FY-end)']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 325177.7 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 243120.1 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 29833.09 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 54933.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/NTPC/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 568297.8 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 10.35 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 10.9393 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 15.43 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 21.7384 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.41 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 21.7384 (DB freeze 2026-12-04) |
+| pb | 1.6005 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 2.77 | % | ok | screener | stocks/NTPC/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -24,7 +226,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 29,726 cr; 1y / 3y TTM NI CAGR 25.155 / 15.836; quality comment: valid data
 - Net debt Rs 243,120 cr at 31-Mar-26 (total debt 271,005 - cash 27,885, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 29,833 cr at 30-Sep-26; gross debt FY21 210,208, FY22 219,056, FY23 222,913, FY24 237,131, FY25 250,096, FY26 271,005. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 1.60; P/E 10.9 vs GICS industry-group (Utilities) median 18.3: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 12.2 / 11.6
+- P/B 1.60; P/E 10.9; fwd P/E 1y / 2y 12.2 / 11.6
 - Estimates: FY1 revenue growth 10.381; FY1 / FY2 EPS growth -10.656 / -5.785
 - Price: close 335.35; change 1m / 3m / 6m / 1y 6.0% / 2.4% / -8.6% / 2.7%; distance from 52-week high -19.1%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 51.10% (0.00 pp), MF 16.95% (-0.44 pp), FII 15.79% (-0.51 pp), pledged n/a%
@@ -36,6 +238,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 98.3051 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0352 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.0643 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 16.952 | >= 2.5 |
+| default probability (SDP) | 0.0592 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):     fy2_eps_growth_smart_est [cutoff: 2.37227, got: -5.78502],   in_psu, quality_score [cutoff: 0.98185, got: 0.8541], .
 Liquidity: avg Rs 284.212 cr/day; % days 98.3051; one-mil % 0.0352; max 0.0643.
@@ -58,7 +279,7 @@ Source: `stocks/NTPC/quarterly.csv` <- https://www.screener.in/company/NTPC/cons
 
 ## 3. Return since the last rebalance
 
-- infra: -0.8% (2026-09-16 -> 2026-12-03); vs benchmark -7.5 pp; contribution -0.06 pp; peers (10) -6.7%; sub-sector -13.5 pp; stock-specific 6.0 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: -0.8% (2026-09-16 -> 2026-12-03); vs benchmark -7.5 pp; contribution -0.06 pp; sub-sector -13.5 pp; stock-specific 6.0 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/NTPC/Q2FY27/`)
 
@@ -249,14 +470,15 @@ Not in S3. PPT text from screener.in: `stocks/NTPC/screener/Q2FY27/ppt_Nov_2026.
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Capacity commissioned and pipeline** (infra / power_generation): GW operational; additions in the quarter vs the FY target; under construction. Source: PPT, concall
-- **Plant availability / PLF** (infra / power_generation): PAF and PLF for thermal; above or below normative availability. Source: PPT
-- **Regulated equity / RoE base** (infra / power_generation): growth in regulated equity (for regulated utilities). Source: PPT, annual report
-- **Fuel and cost pass-through** (infra / power_generation): under-recoveries, fuel cost trend, merchant realisation. Source: concall
-- **Receivables** (infra / power_generation): discom dues and days; LPS scheme status. Source: PPT, concall
-- **Profit (low weight)** (infra / power_generation): adjusted PAT YoY. Source: quarterly_pnl
+- **Capacity commissioned and pipeline** (`capacity_gw`, shared; infra / power_generation): GW operational; additions in the quarter vs the FY target; under construction. row in B: 91,506 MW (Q2 FY27, ok)
+- **Plant availability / PLF** (`plant_availability_plf`, shared; infra / power_generation): PAF and PLF for thermal; above or below normative availability. row in B: 73.53% % (Q2 FY27, ok)
+- **Regulated equity / RoE base** (`regulated_equity`, shared; infra / power_generation): growth in regulated equity (for regulated utilities). row in B: 92,926 Rs cr (Q2 FY27, ok)
+- **Fuel and cost pass-through** (`fuel_cost_passthrough`, shared; infra / power_generation): under-recoveries, fuel cost trend, merchant realisation. row in B: 26 Rs per kWh (Q2 FY27, ok)
+- **Receivables** (`receivable_days`, shared; infra / power_generation): discom dues and days; LPS scheme status. row in B:   (Q2 FY27, not_disclosed)
+- **Profit (low weight)** (`pat`, shared; infra / power_generation): adjusted PAT YoY. row in B: 4,519 Rs cr (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

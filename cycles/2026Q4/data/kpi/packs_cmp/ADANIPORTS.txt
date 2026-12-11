@@ -1,0 +1,1630 @@
+# KPI COMPARATOR FORM: ADANIPORTS
+ticker: ADANIPORTS
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract_cmp/ADANIPORTS.csv
+output_columns: ticker,kpi_id,py_value,py_period,py_source_file,py_page,pq_value,pq_period,pq_source_file,pq_page,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/ADANIPORTS/broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json (broker) pages 1-9 (9 page markers)
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json (concall_summary) NO page markers: leave page empty
+
+## Rows to fill: the current value is already fetched. Find the SAME line a year ago (py) and in the previous quarter (pq).
+kpi_id | unit | current period | current value | basis | current page (file: page)
+consolidated_revenue | Rs cr | Q2 FY27 | 11,340 | consolidated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.txt: -
+consolidated_ebitda | Rs cr | Q2 FY27 | 6,807 | consolidated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.txt: -
+international_revenue | Rs cr | Q2 FY27 | 1,839 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+international_ebitda | Rs cr | Q2 FY27 | 878 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+domestic_ebitda_margin | % | Q2 FY27 | 72.5% | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+domestic_revenue_growth | % YoY | Q2 FY27 | 13% | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+logistics_revenue_growth | % YoY | Q2 FY27 | 21% | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+marine_revenue_growth | % YoY | Q2 FY27 | 57% | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+fleet_vessels | vessels | Q2 FY27 | 138 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+net_debt_to_ebitda | x | not stated | 1.8 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+pro_forma_net_debt_to_ebitda_evos | x | pro forma at closing | 2.76 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.txt: -
+capacity_target_mntpa | bn tonnes per year | by FY31 (slightly ahead of 2031 if on track) | 1 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+capacity_additions | million metric ton | Q2 FY27 | 18 | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+ebitda_margin_per_tonne | as printed | Q2 FY27 | 72.5% | not stated | cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json: -
+
+## END OF FORM. The source text starts below.
+
+# INPUT PACK: ADANIPORTS
+ticker: ADANIPORTS
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker+concall
+built_on: 2026-12-11
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/ADANIPORTS/broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json | broker | Q2FY27 | 2026-12-06; broker Emkay Global Financial Services Ltd.
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.txt | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.txt | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json | concall_summary | Q2FY27 | 2026-11-02
+- cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json | concall_summary | Q2FY27 | 2026-11-02
+NOTE: no deck for Q2FY27; the latest broker report is used instead (Emkay Global Financial Services Ltd., processed_at 2026-12-07T12:34:39.313896+00:00)
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json (broker) =====
+broker_name: Emkay Global Financial Services Ltd.
+report_date: 2026-12-06
+analysts: Anshul Agrawal, Vivek Sethia
+rating: Buy; target_price: 2300 INR; previous_target_price: 2200; current_market_price: 1917
+investment_hypothesis (machine-written): APSEZ's acquisition of Karanja Terminal (KTLPL) gives the company a strategic foothold adjacent to JNPT and expands its domestic footprint, adding the asset as the 17th domestic port in APSEZ's portfolio. The deal is expected to diversify revenue streams into dry bulk, multipurpose and offshore logistics and to be monetised through a planned modernization and capacity expansion to 10mntpa at KTLPL. Management plans to invest in the asset and the firm retains a BUY stance and has rolled forward its SOTP-based target price to factor in the acquisition. The thesis depends on successful commissioning and utilization of the acquired terminal in the near term to support forecasted margin and return improvement.
+risk_factors (machine-written):
+- Karanja terminal currently lacks rail connectivity, constraining hinterland linkages and throughput potential.
+- Concession extension is contingent on fulfilment of conditions (extension 15-40 years), creating regulatory/execution risk.
+- Near-term capex requirements for modernization and capacity doubling are elevated versus historical capex intensity, pressuring free cash flow if execution slips.
+- ROCE and valuation upside for KTLPL assume high utilization (assumption: 80% utilization); utilization shortfalls would depress returns.
+- Realization trajectory for KTLPL relies on a 5% realization CAGR assumption; weaker realizations would reduce revenue and EBITDA versus forecasts.
+- Valuation is dependent on SOTP multiples and EV/EBITDA assumptions for domestic ports; multiple compression would undermine the target price.
+catalysts (machine-written):
+- Completion of the Karanja (KTLPL) acquisition and its brownfield expansion plan (initial investment Rs6.82bn).
+- Commissioning and ramp-up of KTLPL to targeted capacity (planned doubling to 10mntpa) with commissioning expected within 12 months.
+- APSEZ's planned portfolio capacity expansion to 1bn tpa by FY31 via domestic and international port additions and efficiency gains.
+- Efficiency gains at existing ports and congestion at JNPT driving incremental volumes to adjoining ports like Karanja.
+- Execution of Ambition 2031 investments and internal accrual generation supporting capex and improving return ratios.
+- Progress on Vizhinjam (AVVPL) and other international port projects that feed into the SOTP valuation.
+
+--- page 1 ---
+Emkay Research is also available on www.emkayglobal.com and Bloomberg EMKAY<GO>.Please refer to the last page of the report on Restrictions 
+on Distribution. In Singapore, this research report or research analyses may only be distributed to Institutional Investors, Expert Investors or 
+Accredited Investors as defined in the Securities and Futures Act, Chapter 289 of Singapore. 
+Refer to Important Disclosures at the end of this report 
+ 
+ 
+BUY 
+Adani Ports 
+Karanja terminal acquisition - fortifying presence on west coast 
+Logistics & Ports    Company Update    December 06, 2026  
+CMP (Rs): 1,917 | TP (Rs): 2,300  
+Adani Ports (APSEZ) completed the acquisition of Karanja Terminal & Logistics 
+(KTLPL), following approval of its resolution plan by the NCLT Mumbai Bench
+under IBC, 2016. With an existing capacity of 671mntpa and a domestic cargo 
+market share of 27%, KTLPL Terminal will be the 17th domestic port in APSEZ's 
+portfolio. KTLPL gives the company a strategic foothold in the Mumbai harbor
+region, adjacent to Nhava Sheva port (~7 nautical miles from JNPT). The asset 
+strengthens APSEZ's reach into the north-western hinterland across Mumbai 
+and Maharashtra, positioning it to capture diversified revenue streams across 
+dry bulk (coal, iron ore, fertilizers, and industrial raw materials), and offshore 
+logistics services for oil and gas exploration operators in the Mumbai basin. 
+Establishing a direct presence alongside JNPT is particularly timely given 
+congestion at JNPT (Exhibit 8) and APSEZ’s focus on expanding its domestic 
+market share. The transaction also aligns with the management's stated M&A 
+playbook of prioritizing value over growth and targeting asset returns at or 
+above consolidated ROCE (Exhibit 5). We retain BUY and raise our Dec-27E TP 
+by ~5% to Rs2,300 from Rs2,200 (SOTP methodology), factoring in the 
+acquisition and roll-forward. 
+Deal contours – strategic port in a congested corridor 
+Under the approved Insolvency Resolution Process plan, APSEZ acquired a 100% stake 
+in KTLPL for an upfront cash consideration of ~Rs6.8bn, comprising an equity infusion 
+and settlements with financial creditors, operational creditors, and toward government 
+dues. Located at Karanja Creek in Maharashtra's Raigad district, the partially developed 
+multipurpose facility currently has a capacity of 5mntpa, backed by existing approvals to 
+develop 1,000 meters of waterfront and reclaim 200 acres of land. Over the next 10 
+years, APSEZ plans to invest Rs20bn+ to modernize the terminal and double its handling 
+capacity to 10mntpa. With commissioning expected within 12 months, the port’s current 
+concession expires in FY39 but is extendable by 15-40 years (on fulfilment of conditions) 
+providing long-term visibility. The port is ~7km from NH-348 and currently lacks rail 
+connectivity. The management expects the port to deliver margins/ROCE in line with its 
+overall portfolio once modernization and capacity expansion are completed. 
+Another positive step toward Ambition 2031; maintain BUY, raise TP to Rs2,300
+We view the Karanja acquisition positively given APSEZ's proven track record of turning 
+round acquired assets (Krishnapatnam, Karaikal). Further, APSEZ's integrated platform 
+(marine, logistics) should enable a swift ramp-up of the port, in addition to its favorable 
+location near congested JNPT. While capex investments (~Rs2.7bn/mntpa) appear 
+elevated (vs Rs1.7bn/mntpa as per the Ambition 2031 roadmap for domestic ports), the 
+long-term visibility and high-margin profile should support in-line ROCE profile (Exhibit
+6). Given its robust cash conversion (1HFY27 OCF/EBITDA of ~99%) and strong balance 
+sheet (net debt/FY27E EBITDA at ~2.5x, including Evos acquisition), APSEZ remains well 
+placed to deliver on its Ambition 2031 goals, in our view. 
+Target Price – 12M 
+ Dec-27 
+Change in TP (%) 
+ 4.5  
+Current Reco. 
+ BUY  
+Previous Reco. 
+ BUY  
+Upside/(Downside) (%) 
+ 20.0 
+Stock Data 
+ADSEZ IN 
+52-week High (Rs) 
+1,980 
+52-week Low (Rs) 
+1,292 
+Shares outstanding (mn) 
+2,304.0 
+Market-cap (Rs bn) 
+4,417 
+Market-cap (USD mn) 
+ 47,500 
+Net-debt, FY27E (Rs mn) 
+392,222.4 
+ADTV-3M (mn shares) 
+2.8 
+ADTV-3M (Rs mn) 
+5,702.7 
+ADTV-3M (USD mn) 
+61.3 
+Free float (%) 
+0.3 
+Nifty-50 
+25,698.9 
+INR/USD 
+93.0 
+Shareholding,Sep-26         
+ 
+Promoters (%) 
+66.0 
+FPIs/MFs (%) 
+ 15.9/13.3 
+Price Performance  
+(%) 
+1M 
+3M 
+12M 
+Absolute 
+0.4 
+12.3 
+27.3 
+Rel. to Nifty 
+ (6.4) 
+4.4 
+29.0 
+1-Year share price trend (Rs) 
+ 
+  
+  
+  
+  
+Anshul Agrawal  
+anshul.agrawal@emkayglobal.com 
++91-22-66121228 
+Vivek Sethia 
+vivek.sethia@emkayglobal.com 
++91-22 -66121306 
+Adani Ports: Financial Snapshot (Consolidated)    
+Y/E March (Rs mn)     
+FY25 
+FY26 
+FY27E 
+FY28E 
+FY29E 
+Revenue 
+ 304,753 
+ 387,358 
+ 452,159 
+ 535,510 
+ 631,802 
+EBITDA 
+ 184,213 
+ 228,514 
+ 269,025 
+ 309,900 
+ 365,173 
+Adj. PAT 
+ 113,765 
+ 138,352 
+ 154,458 
+ 177,712 
+ 207,606 
+Adj. EPS (Rs) 
+ 52.7 
+ 60.0 
+ 67.0 
+ 77.1 
+ 90.1 
+EBITDA margin (%) 
+ 60.4 
+ 59.0 
+ 59.5 
+ 57.9 
+ 57.8 
+EBITDA growth (%) 
+ 16.1 
+ 24.0 
+ 17.7 
+ 15.2 
+ 17.8 
+Adj. EPS growth (%) 
+ 23.7 
+ 14.0 
+ 11.6 
+ 15.1 
+ 16.8 
+RoE (%) 
+ 19.7 
+ 17.5 
+ 15.0 
+ 15.2 
+ 15.6 
+RoIC (%) 
+ 14.0 
+ 13.8 
+ 12.8 
+ 13.8 
+ 14.7 
+P/E (x) 
+ 37.3 
+ 34.5 
+ 29.0 
+ 24.9 
+ 21.3 
+EV/EBITDA (x) 
+ 24.6 
+ 21.4 
+ 18.2 
+ 15.8 
+ 13.4 
+P/B (x) 
+ 6.6 
+ 4.6 
+ 4.0 
+ 3.6 
+ 3.1 
+FCFF yield (%) 
+ 2.0 
+ 1.0 
+ 1.3 
+ 1.3 
+ 1.6 
+Source: Company, Emkay Research 
+-20
+-10
+0
+10
+20
+30
+40
+50
+1300
+1400
+1500
+1600
+1700
+1800
+1900
+Dec-25
+Mar-26
+Jun-26
+Sep-26
+%
+Rs
+ADSEZ IN Equity (LHS)
+ Rel to Nifty (RHS)
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/07/2026 10:29 AM
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/
+
+--- page 2 ---
+Emkay Research is also available on www.emkayglobal.com and Bloomberg EMKAY<GO>. Please refer to the last page of the report on Restrictions on Distribution. In Singapore, this research report or research 
+analyses may only be distributed to Institutional Investors, Expert Investors or Accredited Investors as defined in the Securities and Futures Act, Chapter 289 of Singapore. 
+December 06, 2026 | 2
+ 
+Adani Ports (ADSEZ IN) 
+India Equity Research |  Company Update 
+ 
+Exhibit 1: APSEZ plans to expand its domestic port capacity to 1bntpa by FY31 
+ 
+Source: Company, Emkay Research  
+ 
+Exhibit 2: Ports volumes are forecasted to deliver 13% CAGR over 
+FY26-29 led by 30% CAGR in international ports 
+ 
+Source: Company, Emkay Research  
+ 
+Exhibit 3: We expect revenues to witness 18% CAGR 
+ 
+ 
+Source: Company, Emkay Research 
+ 
+Exhibit 4: Margin to remain stable owing to higher growth of 
+relatively lower non-port margins 
+ 
+Source: Company, Emkay Research 
+ 
+Exhibit 5: We expect APSEZ to generate healthy return ratios 
+during FY26-29E, as internal accruals support expansion 
+ 
+Source: Company, Emkay Research 
+ 
+ 
+431 
+451 
+474 
+536 
+614 
+20 
+49 
+94 
+102 
+107 
+450 
+500 
+568 
+637 
+721 
+ -
+ 100
+ 200
+ 300
+ 400
+ 500
+ 600
+ 700
+ 800
+FY25
+FY26
+FY27E
+FY28E
+FY29E
+mntpa
+Domestic port volumes
+International port volumes
+304,753 
+387,358 
+452,159 
+535,510 
+631,802 
+ -
+ 140,000
+ 280,000
+ 420,000
+ 560,000
+ 700,000
+FY25
+FY26
+FY27E
+FY28E
+FY29E
+Revenue (Rs mn)
+181,405 
+228,425 
+270,489 
+309,900 
+365,173 
+60%
+59%
+60%
+58%
+58%
+57%
+57%
+58%
+58%
+59%
+59%
+60%
+60%
+ -
+ 100,000
+ 200,000
+ 300,000
+ 400,000
+FY25
+FY26
+FY27E
+FY28E
+FY29E
+EBITDA (Rs mn)
+EBITDA margin
+19%
+16%
+15%
+15%
+16%
+15%
+15%
+14%
+14%
+14%
+0%
+5%
+10%
+15%
+20%
+25%
+FY25
+FY26
+FY27E
+FY28E
+FY29E
+ROE
+ROCE
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/
+
+--- page 3 ---
+Emkay Research is also available on www.emkayglobal.com and Bloomberg EMKAY<GO>. Please refer to the last page of the report on Restrictions on Distribution. In Singapore, this research report or research 
+analyses may only be distributed to Institutional Investors, Expert Investors or Accredited Investors as defined in the Securities and Futures Act, Chapter 289 of Singapore. 
+December 06, 2026 | 3
+ 
+Adani Ports (ADSEZ IN) 
+India Equity Research |  Company Update 
+ 
+Exhibit 6: ROCE analysis for KTLPL acquisition 
+ 
+FY29 
+FY32 
+FY35 
+Assumptions 
+Capacity (mntpa) 
+5 
+10 
+10 
+ 
+Volume (mntpa) 
+4 
+7 
+8 
+Assuming 80% utilization 
+Realization (Rs/mnt) 
+600 
+700 
+825 
+Assuming 5% realization CAGR in line with domestic 
+portfolio (including marine and logistics) 
+Revenue (Rs mn) 
+2,400 
+4,900 
+6,600 
+ 
+EBITDA margin 
+60% 
+65% 
+70% 
+Assuming domestic port margins, with improvement 
+post-capacity addition 
+EBITDA (Rs mn) 
+1,440 
+3,185 
+4,620 
+ 
+Depreciation (Rs mn) 
+650 
+1,350 
+1,350 
+Assuming 20 years life of the asset 
+EBIT (Rs mn) 
+790 
+1,835 
+3,270 
+ 
+ 
+ 
+ 
+ 
+ 
+Capital employed  
+(Rs mn) 
+13,000 27,000 27,000 
+Initial investment: Rs6.82bn; brownfield expansion 
+plan in place (to double capacity), bringing total 
+capital employed to Rs270bn (to be deployed in 
+phases up to FY32) 
+ROCE 
+6% 
+7% 
+12% 
+ 
+Source: Company, Emkay Research 
+ 
+Exhibit 7: KTLPL - Asset description 
+Particulars 
+Details 
+Location 
+Raigad district, Mumbai (near JNPT) 
+Hinterland 
+Maharashtra 
+Initial capacity (mntpa) 
+5 
+Expandable capacity 
+(mntpa) 
+10 
+Nearest railway station 
+Uran Railway Station (3km) 
+Nearest Highway 
+NH-348 
+Nearby port 
+JNPT (~7NM) 
+Cargo mix 
+Dry cargo (coal, iron ore, fertilizers and other industrial raw materials), 
+containers 
+Berthing space 
+800m 
+Draft 
+6m 
+Vessel capacity at port 
+5000 DWT 
+Vessel capacity at 
+anchorage 
+60000 DWT 
+Source: Company, Emkay Research 
+ 
+Exhibit 8: Rising volumes and utilizations peaking at JNPT underpin congestion at the port 
+which will likely benefit adjoining ports (Karanja) 
+ 
+Source: MoPSW Annual Reports, Emkay Research 
+ 
+ 
+ 
+ 
+7.7 
+7.7 
+7.7 
+7.7 
+7.7 
+10.4 
+4.7 
+5.7 
+6.1 
+6.4 
+7.3 
+8.2 
+61%
+74%
+79%
+84%
+95%
+79%
+0%
+20%
+40%
+60%
+80%
+100%
+ -
+ 2.0
+ 4.0
+ 6.0
+ 8.0
+ 10.0
+ 12.0
+FY21
+FY22
+FY23
+FY24
+FY25
+FY26
+mn TEUs
+JNPA container capacity
+JNPA container volumes
+Utilization %
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/
+
+--- page 4 ---
+Emkay Research is also available on www.emkayglobal.com and Bloomberg EMKAY<GO>. Please refer to the last page of the report on Restrictions on Distribution. In Singapore, this research report or research 
+analyses may only be distributed to Institutional Investors, Expert Investors or Accredited Investors as defined in the Securities and Futures Act, Chapter 289 of Singapore. 
+December 06, 2026 | 4
+ 
+Adani Ports (ADSEZ IN) 
+India Equity Research |  Company Update 
+ 
+Exhibit 9: Change in estimates 
+Particulars  
+FY27E 
+FY28E 
+FY29E 
+  
+Old 
+New 
+% Change 
+Old 
+New 
+% Change 
+Old 
+New 
+% Change 
+Revenue 
+452,159 
+452,159 
+0.0% 
+535,510 
+535,510 
+0.0% 
+630,011 
+631,802 
+0.3% 
+EBITDA 
+270,489 
+270,489 
+0.0% 
+309,900 
+309,900 
+0.0% 
+364,107 
+365,173 
+0.3% 
+EBITDA Margin (%) 
+59.8 
+59.8 
+0 bps 
+57.9 
+57.9 
+0 bps 
+57.8 
+57.8 
+0 bps 
+PAT 
+153,668 
+153,502 
+-0.1% 
+178,169 
+177,712 
+-0.3% 
+207,361 
+207,606 
+0.1% 
+Source: Company, Emkay Research 
+ 
+Exhibit 10: We value APSEZ at Rs2,300/share 
+(Rs bn) 
+Dec-28E 
+EBITDA 
+EV/EBITDA 
+(x) 
+EV 
+Equity Value 
+Value 
+(Rs/sh) 
+Domestic Ports (ex AVVPL) 
+265 
+16 
+4,243 
+4,243 
+1,842 
+International Ports 
+36 
+12 
+438 
+438 
+190 
+Marine 
+25 
+15 
+362 
+362 
+157 
+Logistics 
+18 
+20 
+347 
+347 
+151 
+ 
+345 
+16 
+5,391 
+5,168 
+2,243 
+AVVPL (Vizhinjam) 
+5 
+ 
+271 
+271 
+118 
+Net Debt (FY28E) 
+ 
+ 
+ 
+(375) 
+(163) 
+Total (Consolidated) 
+351 
+16 
+5,661 
+5,287 
+2,300 
+Source: Company, Emkay Research 
+ 
+Exhibit 11: APSEZ currently trades in line with 1YF LTA EV/EBITDA 
+Source: Company, Bloomberg, Emkay Research 
+ 
+ 
+ 
+5
+9
+13
+17
+21
+Apr-18
+Oct-18
+Apr-19
+Oct-19
+Apr-20
+Oct-20
+Apr-21
+Oct-21
+Apr-22
+Oct-22
+Apr-23
+Oct-23
+Apr-24
+Oct-24
+Apr-25
+Oct-25
+Apr-26
+Oct-26
+(x)
+1Y forward EV/EBITDA
+Average EV/EBITDA
++1 SD
+-1 SD
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/
+
+--- page 5 ---
+Emkay Research is also available on www.emkayglobal.com and Bloomberg EMKAY<GO>. Please refer to the last page of the report on Restrictions on Distribution. In Singapore, this research report or research 
+analyses may only be distributed to Institutional Investors, Expert Investors or Accredited Investors as defined in the Securities and Futures Act, Chapter 289 of Singapore. 
+December 06, 2026 | 5
+ 
+Adani Ports (ADSEZ IN) 
+India Equity Research |  Company Update 
+ 
+Adani Ports: Consolidated Financials and Valuations 
+ 
+Profit & Loss 
+ 
+Y/E March (Rs mn)    
+FY25 
+FY26 
+FY27E 
+FY28E 
+FY29E 
+Revenue 
+ 304,753 
+ 387,358 
+ 452,159 
+ 535,510 
+ 631,802 
+Revenue growth (%) 
+ 14.1 
+ 27.1 
+ 16.7 
+ 18.4 
+ 18.0 
+EBITDA 
+ 184,213 
+ 228,514 
+ 269,025 
+ 309,900 
+ 365,173 
+EBITDA growth (%) 
+ 16.1 
+ 24.0 
+ 17.7 
+ 15.2 
+ 17.8 
+Depreciation & Amortization 
+ 43,789 
+ 55,174 
+ 69,681 
+ 80,012 
+ 102,582 
+EBIT 
+ 140,424 
+ 173,340 
+ 199,344 
+ 229,889 
+ 262,591 
+EBIT growth (%) 
+ 17.3 
+ 23.4 
+ 15.0 
+ 15.3 
+ 14.2 
+Other operating income 
+- 
+- 
+- 
+- 
+- 
+Other income 
+ 19,078 
+ 21,186 
+ 21,033 
+ 18,929 
+ 17,036 
+Financial expense 
+ 27,780 
+ 38,327 
+ 37,297 
+ 36,924 
+ 35,078 
+PBT 
+ 131,722 
+ 156,199 
+ 183,080 
+ 211,894 
+ 244,550 
+Extraordinary items 
+(2,841) 
+(10,290) 
+(2,419) 
+0 
+0 
+Taxes 
+ 19,684 
+ 20,665 
+ 27,419 
+ 32,844 
+ 35,460 
+Minority interest 
+ 311 
+ 242 
+(2,106) 
+(2,422) 
+(2,785) 
+Income from JV/Associates 
+ 1,416 
+ 2,576 
+ 903 
+ 1,084 
+ 1,300 
+Reported PAT 
+ 110,924 
+ 128,062 
+ 152,039 
+ 177,712 
+ 207,606 
+PAT growth (%) 
+ 36.9 
+ 15.5 
+ 18.7 
+ 16.9 
+ 16.8 
+Adjusted PAT 
+ 113,765 
+ 138,352 
+ 154,458 
+ 177,712 
+ 207,606 
+Diluted EPS (Rs) 
+ 52.7 
+ 60.0 
+ 67.0 
+ 77.1 
+ 90.1 
+Diluted EPS growth (%) 
+ 23.7 
+ 14.0 
+ 11.6 
+ 15.1 
+ 16.8 
+DPS (Rs) 
+ 6.2 
+ 6.7 
+ 10.0 
+ 11.6 
+ 13.5 
+Dividend payout (%) 
+ 12.0 
+ 12.0 
+ 15.1 
+ 15.0 
+ 15.0 
+EBITDA margin (%) 
+ 60.4 
+ 59.0 
+ 59.5 
+ 57.9 
+ 57.8 
+EBIT margin (%) 
+ 46.1 
+ 44.7 
+ 44.1 
+ 42.9 
+ 41.6 
+Effective tax rate (%) 
+ 14.9 
+ 13.2 
+ 15.0 
+ 15.5 
+ 14.5 
+NOPLAT (pre-IndAS) 
+ 119,440 
+ 150,407 
+ 169,489 
+ 194,256 
+ 224,516 
+Shares outstanding (mn) 
+ 2,160 
+ 2,304 
+ 2,304 
+ 2,304 
+ 2,304 
+Source: Company, Emkay Research 
+ 
+ 
+ 
+Cash flows 
+ 
+Y/E March (Rs mn)    
+FY25 
+FY26 
+FY27E 
+FY28E 
+FY29E 
+PBT (ex-other income) 
+ 130,296 
+ 148,486 
+ 183,028 
+ 212,978 
+ 245,851 
+Others (non-cash items) 
+- 
+- 
+- 
+- 
+- 
+Taxes paid 
+(14,650) 
+(15,143) 
+(21,935) 
+(26,275) 
+(28,368) 
+Change in NWC 
+(3,705) 
+(30,019) 
+(6,548) 
+(9,191) 
+(10,618) 
+Operating cash flow 
+ 172,263 
+ 203,563 
+ 240,490 
+ 275,518 
+ 327,488 
+Capital expenditure 
+(80,489) 
+(153,203) 
+(178,433) 
+(213,338) 
+(250,575) 
+Acquisition of business 
+(14,592) 
+(3,999) 
+0 
+0 
+0 
+Interest & dividend income 
+- 
+- 
+- 
+- 
+- 
+Investing cash flow 
+(97,873) (131,907) (157,401) (194,409) (233,539) 
+Equity raised/(repaid) 
+- 
+- 
+- 
+- 
+- 
+Debt raised/(repaid) 
+(28,606) 
+ 3,815 
+ 32,100 
+ 8,130 
+ 75,480 
+Payment of lease liabilities 
+- 
+- 
+- 
+- 
+- 
+Interest paid 
+(25,785) 
+(31,388) 
+(37,297) 
+(36,924) 
+(35,078) 
+Dividend paid (incl tax) 
+(13,363) 
+(15,354) 
+(23,025) 
+(26,657) 
+(31,141) 
+Others 
+(1,401) 
+(11,907) 
+ 51,205 
+0 
+ 81,510 
+Financing cash flow 
+(69,155) 
+(54,834) 
+ 22,983 
+(55,451) 
+ 90,771 
+Net chg in Cash 
+ 5,235 
+ 16,822 
+ 106,072 
+ 25,658 
+ 184,720 
+OCF 
+ 172,263 
+ 203,563 
+ 240,490 
+ 275,518 
+ 327,488 
+Adj. OCF (w/o NWC chg.) 
+ 175,967 
+ 233,581 
+ 247,038 
+ 284,709 
+ 338,106 
+FCFF 
+ 91,774 
+ 50,359 
+ 62,057 
+ 62,180 
+ 76,912 
+FCFE 
+ 63,994 
+ 12,032 
+ 24,760 
+ 25,256 
+ 41,834 
+OCF/EBITDA (%) 
+ 93.5 
+ 89.1 
+ 89.4 
+ 88.9 
+ 89.7 
+FCFE/PAT (%) 
+ 57.7 
+ 9.4 
+ 16.3 
+ 14.2 
+ 20.2 
+FCFF/NOPLAT (%) 
+ 76.8 
+ 33.5 
+ 36.6 
+ 32.0 
+ 34.3 
+Source: Company, Emkay Research 
+ 
+Balance Sheet 
+ 
+Y/E March (Rs mn)    
+FY25 
+FY26 
+FY27E 
+FY28E 
+FY29E 
+Share capital 
+ 4,320 
+ 4,608 
+ 4,608 
+ 4,608 
+ 4,608 
+Reserves & Surplus 
+ 620,034 
+ 956,645  1,087,122  1,238,178  1,414,643 
+Net worth 
+ 624,354 
+ 961,253 1,091,730 1,242,786 1,419,250 
+Minority interests 
+ 25,380 
+ 28,562 
+ 81,873 
+ 84,295 
+ 168,590 
+Non-current liab. & prov. 
+(17,447) 
+(21,164) 
+(21,164) 
+(21,164) 
+(21,164) 
+Total debt 
+ 458,100 
+ 551,030 
+ 583,130 
+ 591,260 
+ 666,740 
+Total liabilities & equity 
+1,216,861 1,711,725 1,927,613 2,089,220 2,425,460 
+Net tangible fixed assets 
+ 623,944 
+ 932,429 
+ 989,748  1,102,736  1,228,154 
+Net intangible assets 
+- 
+- 
+- 
+- 
+- 
+Net ROU assets 
+ 61,775 
+ 87,611 
+ 87,611 
+ 87,611 
+ 87,611 
+Capital WIP 
+ 115,922 
+ 126,721 
+ 178,155 
+ 198,492 
+ 221,068 
+Goodwill 
+ 70,936 
+ 97,358 
+ 97,358 
+ 97,358 
+ 97,358 
+Investments [JV/Associates] 
+ 14,592 
+ 18,590 
+ 18,590 
+ 18,590 
+ 18,590 
+Cash & equivalents 
+ 34,063 
+ 51,616 
+ 157,688 
+ 183,346 
+ 368,066 
+Current assets (ex-cash) 
+ 155,378 
+ 168,133 
+ 179,527 
+ 194,656 
+ 212,133 
+Current Liab. & Prov. 
+ 117,566 
+ 119,261 
+ 129,591 
+ 142,097 
+ 156,048 
+NWC (ex-cash) 
+ 37,812 
+ 48,872 
+ 49,936 
+ 52,559 
+ 56,085 
+Total assets 
+1,216,860 1,711,725 1,927,613 2,089,220 2,425,460 
+Net debt 
+ 392,041 
+ 466,195 
+ 392,222 
+ 374,694 
+ 265,454 
+Capital employed 
+ 1,216,861  1,711,725  1,927,613  2,089,220  2,425,460 
+Invested capital 
+ 889,574 1,292,774 1,351,157 1,466,768 1,595,712 
+BVPS (Rs) 
+ 289.0 
+ 417.2 
+ 473.9 
+ 539.4 
+ 616.0 
+Net Debt/Equity (x) 
+ 0.6 
+ 0.5 
+ 0.4 
+ 0.3 
+ 0.2 
+Net Debt/EBITDA (x) 
+ 2.1 
+ 2.0 
+ 1.5 
+ 1.2 
+ 0.7 
+Interest coverage (x) 
+ 5.7 
+ 5.1 
+ 5.9 
+ 6.7 
+ 8.0 
+RoCE (%) 
+ 15.1 
+ 14.7 
+ 13.4 
+ 13.5 
+ 13.4 
+Source: Company, Emkay Research 
+ 
+ 
+ 
+Valuations and key Ratios 
+ 
+Y/E March    
+FY25 
+FY26 
+FY27E 
+FY28E 
+FY29E 
+P/E (x) 
+ 37.3 
+ 34.5 
+ 29.0 
+ 24.9 
+ 21.3 
+EV/CE(x) 
+ 4.1 
+ 3.2 
+ 2.8 
+ 2.5 
+ 2.2 
+P/B (x) 
+ 6.6 
+ 4.6 
+ 4.0 
+ 3.6 
+ 3.1 
+EV/Sales (x) 
+ 14.9 
+ 12.6 
+ 10.8 
+ 9.1 
+ 7.7 
+EV/EBITDA (x) 
+ 24.6 
+ 21.4 
+ 18.2 
+ 15.8 
+ 13.4 
+EV/EBIT(x) 
+ 32.3 
+ 28.2 
+ 24.5 
+ 21.2 
+ 18.6 
+EV/IC (x) 
+ 5.1 
+ 3.8 
+ 3.6 
+ 3.3 
+ 3.1 
+FCFF yield (%) 
+ 2.0 
+ 1.0 
+ 1.3 
+ 1.3 
+ 1.6 
+FCFE yield (%) 
+ 1.4 
+ 0.3 
+ 0.6 
+ 0.6 
+ 0.9 
+Dividend yield (%) 
+ 0.3 
+ 0.3 
+ 0.5 
+ 0.6 
+ 0.7 
+DuPont-RoE split 
+ 
+ 
+ 
+ 
+ 
+Net profit margin (%) 
+ 37.3 
+ 35.7 
+ 34.2 
+ 33.2 
+ 32.9 
+Total asset turnover (x) 
+ 0.3 
+ 0.3 
+ 0.3 
+ 0.3 
+ 0.3 
+Assets/Equity (x) 
+ 1.9 
+ 1.8 
+ 1.7 
+ 1.6 
+ 1.6 
+RoE (%) 
+ 19.7 
+ 17.5 
+ 15.0 
+ 15.2 
+ 15.6 
+DuPont-RoIC 
+ 
+ 
+ 
+ 
+ 
+NOPLAT margin (%) 
+ 39.2 
+ 38.8 
+ 37.5 
+ 36.3 
+ 35.5 
+IC turnover (x) 
+ 0.4 
+ 0.4 
+ 0.3 
+ 0.4 
+ 0.4 
+RoIC (%) 
+ 14.0 
+ 13.8 
+ 12.8 
+ 13.8 
+ 14.7 
+Operating metrics 
+ 
+ 
+ 
+ 
+ 
+Core NWC days 
+ 45.3 
+ 46.1 
+ 40.3 
+ 35.8 
+ 32.4 
+Total NWC days 
+ 45.3 
+ 46.1 
+ 40.3 
+ 35.8 
+ 32.4 
+Fixed asset turnover 
+ 0.3 
+ 0.3 
+ 0.3 
+ 0.3 
+ 0.3 
+Opex-to-revenue (%) 
+ 13.1 
+ 12.0 
+ 11.8 
+ 11.3 
+ 10.9 
+Source: Company, Emkay Research 
+ 
+ 
+ 
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/
+
+--- page 6 ---
+Emkay Research is also available on www.emkayglobal.com and Bloomberg EMKAY<GO>. Please refer to the last page of the report on Restrictions on Distribution. In Singapore, this research report or research 
+analyses may only be distributed to Institutional Investors, Expert Investors or Accredited Investors as defined in the Securities and Futures Act, Chapter 289 of Singapore. 
+December 06, 2026 | 6
+ 
+Adani Ports (ADSEZ IN) 
+India Equity Research |  Company Update 
+ 
+ 
+ 
+ 
+  
+RECOMMENDATION HISTORY - DETAILS   
+   Date 
+ Closing 
+Price (Rs) 
+ TP (Rs) 
+Rating  Analyst 
+   29-Nov-26 
+   1,880 
+   2,200 
+Buy 
+Anshul Agrawal 
+   06-Nov-26 
+   1,937 
+   2,200 
+Buy 
+Anshul Agrawal 
+   28-Oct-26 
+   1,761 
+   2,200 
+Buy 
+Anshul Agrawal 
+   08-Oct-26 
+   1,708 
+   2,100 
+Buy 
+Anshul Agrawal 
+   20-Aug-26 
+   1,696 
+   2,000 
+Buy 
+Anshul Agrawal 
+   30-Jul-26 
+   1,664 
+   2,000 
+Buy 
+Anshul Agrawal 
+   08-Jul-26 
+   1,792 
+   2,000 
+Buy 
+Anshul Agrawal 
+   30-Jun-26 
+   1,810 
+   2,000 
+Buy 
+Anshul Agrawal 
+   29-Jun-26 
+   1,776 
+   1,900 
+Buy 
+Anshul Agrawal 
+   02-May-26 
+   1,657 
+   1,900 
+Buy 
+Anshul Agrawal 
+   27-Apr-26 
+   1,629 
+   1,900 
+Buy 
+Anshul Agrawal 
+   09-Apr-26 
+   1,447 
+   1,900 
+Buy 
+Anshul Agrawal 
+   24-Mar-26 
+   1,344 
+   1,900 
+Buy 
+Anshul Agrawal 
+   25-Feb-26 
+   1,529 
+   1,900 
+Buy 
+Anshul Agrawal 
+   04-Feb-26 
+   1,568 
+   1,900 
+Buy 
+Anshul Agrawal 
+   08-Jan-26 
+   1,465 
+   1,900 
+Buy 
+Anshul Agrawal 
+   21-Dec-25 
+   1,496 
+   1,900 
+Buy 
+Anshul Agrawal 
+   15-Dec-25 
+   1,513 
+   1,900 
+Buy 
+Anshul Agrawal 
+Source: Company, Emkay Research 
+ 
+RECOMMENDATION HISTORY - TREND 
+. 
+Source: Company, Bloomberg, Emkay Research 
+ 
+1050
+1280
+1510
+1740
+1970
+2200
+8-Dec-24
+7-Apr-25
+5-Aug-25
+3-Dec-25
+2-Apr-26
+31-Jul-26
+28-Nov-26
+BUY
+Hold
+Sell
+Reduce
+Add
+Price
+Target Price
+This report is intended for Mansoor  (mansoor@whitemarquesolutions.com) use and downloaded at 12/
+
+--- page 7 ---
+
+
+--- page 8 ---
+
+
+--- page 9 ---
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.txt (concall_summary) =====
+Management said the quarter marked broad-based momentum and led it to raise full-year outlooks, with consolidated revenue up 24% year on year to INR11,340 crore and EBITDA up 23% to INR6,807 crore. The stronger performance was described as spanning domestic ports, international ports, logistics and marine, while FY27 revenue guidance was lifted to INR44,000 crore–INR46,000 crore and EBITDA guidance to INR26,000 crore–INR26,500 crore. At the same time, capex guidance was increased by INR3,000 crore, mainly to accelerate investment in India at Mundra, Dhamra, Hazira and Vizhinjam, as management pointed to high utilization at Mundra and the need to frontload capacity for expected demand. International ports stood out, with revenue up 71% and EBITDA margin expanding to 47.7%, helped by Colombo and Australia, while Colombo handled 2 million TEUs in 18 months and is being doubled to 3.2 million TEUs. Management also said logistics recovered after Q1 disruptions and marine continued to expand, and it framed the near-term path as continued growth with disciplined overseas M&A screening and improving domestic volumes as new capacity comes online.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.txt (concall_summary) =====
+Management’s message was that the Evos acquisition gives APSEZ a strategically important, highly profitable European storage platform while keeping capital allocation disciplined. The company agreed to buy 100% of Evos BV for an enterprise value of EUR 2.56 billion, based on CY25 revenue of EUR 392 million and a 56% EBITDA margin, or 11.7x CY25 EV/EBITDA. Evos brings eight port-based terminals across five countries, strong links to major pipeline networks, and a contracted customer base with take-or-pay, CPI-linked agreements serving Tier-1 blue-chip clients, which management said supports stable cash flows. The growth case is centered less on new capacity and more on lifting utilisation, improving turnaround ratios, and expanding into higher-value services such as blending and distribution, with upside from transition fuels like SAF, biofuels, methanol and bioethanol. Management also pointed to a current ROCE of about 7% and said it could move into double digits over the next few years without incremental capex. Near term, the deal will push pro forma net debt/EBITDA to about 2.76x, before leverage trends back toward the 2.5x target over time.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json (concall_summary) =====
+- Broad-Based Earnings Growth and Upward Guidance Revisions: The company delivered a strong quarter with consolidated revenue up 24% year on year to INR11,340 crore and EBITDA up 23% to INR6,807 crore, supported by broad-based momentum across domestic ports, international ports, logistics and marine. Management increased FY27 revenue and EBITDA guidance by INR1,000 crore each and also lifted capex guidance, reflecting improved visibility and confidence that the growth trajectory is sustainable.
+- Domestic Port Network Expansion and High-Quality Asset Performance: Domestic ports continued to generate industry-leading performance, with revenue up 13% while EBITDA margins held at 72.5%. The network is being expanded toward 1 billion metric tons across key assets including Mundra, Vizhinjam, Dhamra, Kattupalli and Ennore, and the completed 18 million metric ton expansion at Paradip strengthens the East Coast franchise and improves access to mineral and industrial demand in Eastern and Central India.
+- International Ports Becoming a Major Earnings Driver: International ports posted their best-ever quarter, with revenue up 71% to INR1,839 crore and EBITDA more than tripling to INR878 crore, while margins expanded to 47.7% from 24.2% a year ago. The performance was led by Colombo, where the fully automated terminal delivered stronger-than-expected volumes and realizations, and further upside is expected as capacity is doubled from 1.6 million to 3.2 million TEUs and Phase 2 ramps up.
+- Logistics and Marine Businesses Scaling Rapidly: The logistics segment grew 21% year on year, with recovery in container volumes and strong traction in asset-light and asset-zero businesses such as trucking and integrated freight forwarding. Marine also delivered standout growth, with revenue up 57% and EBITDA up 32%, supported by fleet additions, geographic expansion and entry into subsea solutions, while the fleet expanded to 138 vessels, reinforcing scale and diversification.
+- Visible Second-Half Growth Catalysts Across New Assets and Projects: Management has clear visibility on multiple second-half contributors, including CT5, Colombo and Vizhinjam, with volumes, revenue and cost assumptions already largely in hand. Additional upside is expected from new businesses launched in September, EXIM yards moving into peak contribution, and the integration of the empty yard with warehouse operations, all of which should add incremental revenue and EBITDA.
+- Strong Balance Sheet and Disciplined Capital Deployment: The company is expanding aggressively while maintaining financial discipline, having deployed more than INR30,000 crore of capex over the past two years with net debt to EBITDA at 1.8x. Management emphasized a strong balance sheet, careful capital allocation and a long-term investment horizon, which supports continued investment in capacity and growth without sacrificing financial flexibility.
+- Constructive Logistics Platform with Sustainable Economics: Management views the logistics business as a durable growth pillar, with sustainable improvement expected as the integrated multimodal strategy is executed. The platform is scaling through trucking, international freight forwarding and ICD ramp-up, and its zero-capex, manpower-led structure supports margins that management says are better than competitors and likely to remain stable over time.
+- Strategic Capacity Investment Ahead of Demand: Capex is being accelerated primarily in India to prepare for visible demand potential at key assets such as Mundra, Dhamra, Hazira and Vizhinjam. Management sees this as a proactive move to relieve capacity constraints, capture anticipated trade growth and potentially reach the 1 billion capacity target slightly ahead of 2031 if execution remains on track.
+- Improving Asset Mix and Commercial Monetization Opportunities: The company is actively monetizing land and industrial opportunities within its port ecosystem, particularly at Mundra, Krishnapatnam and Dhamra, through warehousing and industrial-zone development. The empty-yard issue at Mundra was resolved constructively, and the new 120-acre facility is already full with plans for another 200 acres, creating a profitable end-to-end service offering that should improve productivity, turnaround time and cargo capture.
+- Positive Momentum in Commodity and Cargo Trends: Underlying cargo trends are improving, with container operations normalizing after temporary disruptions, domestic volumes running at double-digit growth and coking coal supported by customer contracts and higher steel consumption. Coastal coal is emerging as a key growth opportunity, and the company believes its presence at both loading and discharge ports gives it a structural advantage in capturing this demand.
+- Disciplined International Expansion and Long-Term Strategic Advantage: The company is actively evaluating international opportunities while applying strict return discipline, with any acquisition required to be accretive to both top-line and bottom-line growth. Management sees its long-term strategic horizon, automation capabilities and experience in building container terminals as a competitive advantage in developed markets, while liquid terminals are also viewed as attractive due to their role in the energy transition.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json (concall_summary) =====
+- Strategic Evos Acquisition with Attractive Valuation and Immediate Earnings Impact: APSEZ has agreed to acquire 100% of Evos BV in a large all-cash transaction with enterprise value of EUR 2.56 billion and equity value of EUR 1.18 billion, at 11.7x CY25 EV/EBITDA. Management described Evos as a highly profitable business with EUR 392 million of CY25 revenue and a 56% EBITDA margin, supporting the view that the deal is financially attractive and strategically accretive. The acquisition is expected to add immediately to APSEZ’s top line and bottom line without diluting the group’s EBITDA profile, while also expanding its international footprint and strengthening its position in a key European liquid storage market.
+- High-Quality Contracted Storage Platform with Strong Revenue Visibility: Evos brings a large liquid storage platform supported by mostly take-or-pay, CPI-linked, mid- to long-term contracts, many of which are with Tier-1 blue-chip customers. This structure provides strong revenue visibility, inflation protection, and a stable commercial base. The business also has significant pipeline connectivity and a strategic location in the ARA region, which management described as a highly important liquid storage hub, reinforcing the durability and predictability of cash flows.
+- Energy-Transition Growth Optionality and Higher-Value Product Mix: Management sees meaningful upside from the shift toward sustainable fuels and higher-value liquids such as methanol, bio-methanol, SAF, biofuels, and bioethanol. Evos is positioned as an early mover in transition-fuel storage and is expected to benefit from Europe’s evolving energy mix, export opportunities, and supply-demand imbalances that favor higher-value products. The company believes this transition can support higher revenue realization, margin expansion, and a more favorable commodity mix over time.
+- Operational Upside from Utilization, Efficiency, and Value-Added Services: Rather than relying on major new capacity additions, management expects returns to improve through better utilization of existing assets, improved tank turnaround, and operational efficiency gains from newer technology. The platform also offers value-added services such as blending and distribution, which can lift EBITDA beyond core storage economics. This supports a view of ongoing operating leverage and monetization upside from the current footprint.
+- Strong Return and Deleveraging Potential Over Time: The acquired asset is already generating a solid 7% ROCE, and management expects returns to move into double-digit territory over the next two to three years without incremental capex. Surplus cash generation is expected to support balance sheet reorganization, lower leverage, and improve PAT, with management also indicating that the asset’s profitability profile can move closer to APSEZ’s average over time. The financing structure, using local-currency debt at an approximate 4.5% cost of capital, is intended to support value creation while aligning funding with the hard-currency revenue base.
+- Strategic Platform Expansion and Long-Term Ecosystem Building: The acquisition meaningfully expands APSEZ’s liquids handling scale, with capacity rising from about 5.5 million cubic meters to roughly 11.5 million cubic meters, or around 37 million metric tons. Management sees the asset as a long-duration infrastructure platform that can evolve into a broader integrated transport utility over time, with room for future expansion supported by available land and existing infrastructure. The company also believes it can leverage Evos’s engineering, technology, and R&D capabilities to strengthen future opportunities in India and across its energy-transition ecosystem.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json (concall_summary) =====
+- Selective International M&A and Disciplined Capital Deployment: The company is highly selective on overseas acquisitions and has already walked away from a potential transaction because it did not meet its required return-on-capital and shareholder return thresholds. This indicates a constrained M&A posture rather than aggressive expansion, with management unwilling to deploy capital unless the asset is expected to deliver returns comparable to the current business profile. The negative angle is not operational weakness but the failure to find overseas opportunities that clear the company’s investment hurdles.
+- Temporary Container Throughput Disruption: Container volumes were negatively affected in the first quarter by manual storage operations used to support the maritime industry and congestion at Indian and overseas ports, which reduced productivity at Mundra and weighed on results. Management said the situation has since improved materially, with transshipment recovering and volumes rebounding above 800,000 in August, but the key downside theme is that network performance was vulnerable to operational bottlenecks and external congestion, creating a short-term hit to throughput and earnings.
+- Dry Bulk and Coastal Coal Structural Constraints: The dry bulk and coastal coal businesses face structural challenges rather than purely temporary weakness. Iron ore exports at Dhamra were hurt after a vessel-related incident led to an export ban, creating a lasting volume setback. In coastal coal, the company captures materially better share at loading ports than at discharge ports, reflecting a fundamental mismatch caused by the location of power plants outside the catchment area. This creates a persistent gap in value-chain capture, even though management is trying to improve it through a rail-sea-rail strategy.
+- Marine Margin Pressure from Strait of Hormuz Disruption: Marine EBITDA margins deteriorated in July and August because vessels could not transit the Strait of Hormuz, leaving multiple ships stranded and unable to reach contracted jobs while fixed costs and war insurance continued to be incurred. Around 7–8 vessels were affected, creating a direct hit to utilization and margins. Although conditions began to improve from September as transit resumed, the negative theme is the earnings sensitivity of the marine business to geopolitical route disruptions and the resulting inability to absorb fixed costs.
+- Persistent Haifa War-Related Operating Drag: Haifa remains constrained by war-related or broader disturbance-related conditions, and management does not expect meaningful improvement from current levels. The issue is not a new deterioration but an ongoing adverse operating environment that limits the asset’s margin potential and creates a persistent drag on the international portfolio. Management’s view suggests stability at a depressed level rather than recovery, leaving this geography as a continuing source of weakness.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json (concall_summary) =====
+- Higher Leverage from Debt-Financed Acquisition: The acquisition will be funded entirely with debt-backed cash, increasing financial leverage in the near term. On a pro forma basis, net debt to EBITDA is expected to rise to 2.76x after closing, above the company’s stated target of 2.5x, with only a gradual path back to target expected by the end of FY27. This creates a short- to medium-term balance sheet burden and reduces financial flexibility until deleveraging is achieved.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json (concall_summary) =====
+planned_actions:
+  - Management raised FY27 revenue and EBITDA guidance by INR1,000 crore each, now targeting revenue of INR44,000 crore to INR46,000 crore and EBITDA of INR26,000 crore to INR26,500 crore, and also increased FY27 capex guidance by INR3,000 crore.
+  - Management said the FY27 capex increase will be focused primarily on India, with accelerated spending at Mundra, Dhamra, Hazira and Vizhinjam to capture anticipated demand growth and add capacity, while excluding international capex and any inorganic acquisition spend.
+  - The company expects the CT5 terminal to start operations in the coming weeks, which should add needed capacity after periods of congestion and high utilization, and management said continued execution could help reach the 1 billion capacity target slightly ahead of 2031.
+  - Vizhinjam Phase 2 remains scheduled for delivery by December 2028, and management said the project is still on track with no change to the timeline.
+  - Management expects Colombo’s CWIT Phase 2 to lift Colombo’s share of aggregate revenue at a higher margin as volumes rise toward 3.2 million, with further margin upside possible as economies of scale increase.
+  - Management said the international portfolio should not be assessed on a single EBITDA margin template; it wants one to two more quarters, including after Colombo reaches 3.2 million, before giving a more precise entity-by-entity view, while Australia is expected to remain broadly stable within a 1%–2% margin band and Tanzania should stay broadly constant aside from temporary volume variability from the planned 100-meter berth extension.
+  - The second half of FY27 is expected to be supported by Colombo, CT5 and Vizhinjam, with management saying volume, revenue and cost visibility is already strong and that CT5 is starting with secured volume, revenue and cost assumptions.
+  - Management expects new businesses launched in September, including EXIM yards at peak utilization and the integration of the empty yard with the warehouse, to contribute incremental revenue and EBITDA in the second half.
+  - Management said logistics growth is expected to remain sustainable and improve as it executes its integrated multimodal strategy, using trucking and international freight forwarding to capture Indian trade growth and cargo from neighboring ICDs, including ramp-up at Virochan Nagar and Malur.
+  - Management said full-year EBITDA margin guidance is assumption-based rather than formulaic, warned against extrapolating quarterly results mechanically, and indicated it will maintain strict operating cost discipline while maximizing revenue opportunities.
+  - Capex is being stepped up at Mundra, Dhamra, Hazira and Vizhinjam because management sees clear domestic demand potential, wants to anticipate future growth, and expects the higher spending to be driven by accelerated Indian projects rather than international expansion or inorganic acquisitions.
+  - The company is evaluating more than 20 international acquisition opportunities and will proceed only if a target improves both top-line and bottom-line growth at or above APSEZ’s own growth rate while also clearing filters on geopolitics, macroeconomics, financing conditions and local leadership quality.
+  - Management said overseas expansion will be more selective than its India playbook, with a primary focus on developed markets and a commodity-first, value-driven framework.
+  - Container terminals remain the primary international focus because management expects global container trade to keep growing through commoditization and industrialization, and it believes its automation capabilities provide an edge in developed markets.
+  - Liquid terminals are also under consideration as management expects ports to become gateways to the global energy transition.
+  - The improved realization and cost efficiency at CWIT are expected to remain sustainable, with further upside as volumes scale toward 3.2 million and revenue mix becomes more favorable.
+  - SEZ and land monetization remain part of the strategy, with continued warehousing and development efforts at Mundra and industrial-zone opportunities being explored at Krishnapatnam and Dhamra to attract industries and generate more cargo.
+  - Management said the company is planning to continue capitalizing Mundra land through warehousing and related infrastructure, including an integrated warehouse to support devanning and end-to-end services for customers.
+  - Coastal coal is being positioned as a key future growth area and the company is working on a rail-sea-rail strategy to improve end-to-end capture across the logistics chain.
+  - The company expects market share to improve in Q3 and Q4, though management cautioned that some recent cargo flows linked to the Middle East crisis may not repeat.
+  - Mundra’s transshipment mix is expected to return to about 20% to 22% after CT5 starts, as the company prioritizes EXIM cargo for better realization in the interim.
+  - Management said the logistics business should continue to improve as the integrated multimodal strategy is executed, and it expects margins to remain around current levels because the business is manpower-led with no material machine or fuel costs.
+  - The company expects the GMB concession process to progress further soon, noting that a comfort letter has already been issued to Pipavav.
+  - CT5, Colombo and Vizhinjam are expected to be the main drivers of second-half performance, with Colombo and CT5 having visible revenue and volume profiles and Vizhinjam also expected to contribute.
+  - Mundra’s empty-container yard is already full on 120 acres, and the company plans to add another 200 acres while developing an integrated warehouse to improve safety, productivity, turnaround time and customer service.
+  - The company expects the logistics and international freight network to sustain similar margins over time, supported by a zero-capex, manpower-led operating model.
+
+===== FILE: cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json (concall_summary) =====
+planned_actions:
+  - APSEZ will begin regulatory approvals and works council consultation immediately for the 100% acquisition of Evos BV, and the transaction will be funded on an all-cash basis through debt; management expects pro forma net debt/EBITDA to rise to 2.76x initially and then move back to the 2.5x guidance by end-FY27.
+  - The company expects the Evos acquisition to be immediately accretive to top line and bottom line without diluting the group’s EBITDA profile, while targeting double-digit ROCE during the Ambition 2031 period through revenue growth, operating efficiency, and efficient capex deployment.
+  - Management plans to retain Evos’ leadership team after closing to preserve operational continuity and expertise, and says the deal fits APSEZ’s international M&A strategy and broader long-term capital allocation approach.
+  - APSEZ expects Evos to drive upside through higher price realization, export opportunities in liquids such as diesel, and a shift toward higher-value products including methanol, bio-methanol, and SAF, while expanding the company’s presence in energy transition markets across Europe and beyond.
+  - The acquisition is expected to add sizable euro-denominated hard-currency earnings from an A-rated sovereign-family counterparty, more than double APSEZ’s liquid business contribution from Mundra and Hazira, and improve the mix across container, liquid, dry, and other commodities.
+  - Management expects to leverage Evos’ technology, engineering talent, and innovation/R&D capabilities in India as the energy transition progresses, and sees the India-Europe FTA as a potential catalyst for incremental business opportunities.
+  - Future growth in the liquid terminal business is expected to be driven more by evolving liquid flows, energy transition dynamics, and the shift toward sustainable fuels than by pure volume growth, with Europe currently 80% conventional and 20% sustainable and expected to move toward roughly 50/50 over the next 15 to 20 years.
+  - Management expects export demand for conventional fluids, particularly into markets such as Africa where refinery capacity is limited, to increase over time, while profitable growth should increasingly come from sustainable fuels and higher-value product flows.
+  - Tank utilization and turnaround ratios are expected to be the primary earnings drivers, with operational efficiency and newer technology supporting higher output and profitability, while capacity expansion is secondary to better asset productivity.
+  - The terminals are expected to deliver very high operational efficiency through the latest global technology, and management plans to develop a detailed business plan with the leadership team while seeking EBITDA margin expansion as the mix shifts toward higher-value flows.
+  - The acquisition is planned to be funded with local-currency debt at an approximate 4.5% cost of capital, and management expects the hard-currency asset and revenue base, together with the higher sovereign rating, to lower financing costs and strengthen the balance sheet.
+  - Management expects the company’s leverage to rise to about 2.7x in the near term, then normalize around 2.5x next year and remain near that level over the mid- to long term, even as future acquisitions are considered, with this profile linked to an 18% to 19% CAGR target.
+  - The company does not expect near-term capex to expand capacity, preferring instead to drive returns through higher utilization, better product mix, and value creation from the existing asset base.
+  - APSEZ views the acquired business as a long-term infrastructure platform assessed over 10- to 30-year timeframes, with surplus cash expected to support balance sheet reorganization, lower leverage from a current level of about 6x, and improve PAT.
+  - Management expects PAT to trend into double-digit percentage terms as a share of revenue going forward, supported by operating cash generation, a lower cost of capital, and potential balance sheet restructuring.
+  - The company expects the asset to move toward double-digit ROCE without incremental capex, driven by revenue and EBITDA growth, with ROCE starting from a 7% base and the 11.7x CY25E EV/EBITDA multiple expected to decline materially over the next two to five years as value creation is realized.
+  - Detailed transaction information and the five-year business plan will be shared only after due diligence and closing, with management indicating that Europe’s diesel demand is expected to fall by 36% while biodiesel, equivalent fuels, and exports are expected to rise by more than 36%.
+  - APSEZ intends to maximize returns from the existing liquid storage and handling footprint, with expansion land available but not currently being actively evaluated; any future capacity additions will be selective and tied to value creation, exports, and value-added sustainable fuels.
+  - The company’s acquisition strategy remains selective and disciplined, prioritizing profitable growth, limited leverage, and a strong diversified balance sheet, while evaluating about 20 assets globally and focusing on container and liquid assets as the preferred segments for future expansion.
+  - Management expects any future acquisition to add capability and capacity in a value-accretive way, contribute to both revenue and earnings, be located in geopolitically stable markets, and be funded in the same currency as the target’s revenue to reduce currency mismatch risk.

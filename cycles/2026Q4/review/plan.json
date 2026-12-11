@@ -1,106 +1,9 @@
 {
  "cycle": "2026Q4",
  "results_quarter": "Q2FY27",
- "built_on": "2026-12-10",
+ "built_on": "2026-12-11",
  "root": "C:/Users/Sarthak Garg/wm-rebalance",
  "portfolios": {
-  "metal": {
-   "scid": "SCTR_0008",
-   "name": "Metal Tracker",
-   "folder": "metal_tracker",
-   "benchmark": "Nifty Metal",
-   "rules": "config/action_rules.yaml#metal",
-   "sector_config": "config/sectors/metal.yaml",
-   "groups": {
-    "all": {
-     "subsectors": [
-      "Aluminium",
-      "Iron and Steel",
-      "Manganese",
-      "Steel Tubes and Pipes"
-     ],
-     "holdings": [
-      "APLAPOLLO",
-      "HINDALCO",
-      "JINDALSTEL",
-      "JSL",
-      "JSWSTEEL",
-      "MOIL",
-      "NATIONALUM",
-      "NMDC",
-      "SAIL",
-      "SHYAMMETL",
-      "TATASTEEL",
-      "WELCORP"
-     ],
-     "universe": [
-      "APLAPOLLO",
-      "HINDALCO",
-      "JINDALSTEL",
-      "JSL",
-      "JSWSTEEL",
-      "MOIL",
-      "NATIONALUM",
-      "NMDC",
-      "SAIL",
-      "SHYAMMETL",
-      "TATASTEEL",
-      "WELCORP"
-     ]
-    }
-   },
-   "returns_md": "metal_tracker/rebalance_2026Q4/data/returns_SCTR_0008.md",
-   "funnel": "cycles/2026Q4/stage8/metal/funnel.csv",
-   "report_dir": "metal_tracker/rebalance_2026Q4/report"
-  },
-  "realty": {
-   "scid": "SCTR_0010",
-   "name": "Realty Tracker",
-   "folder": "realty_tracker",
-   "benchmark": "Nifty Realty",
-   "rules": "config/action_rules.yaml#realty",
-   "sector_config": "config/sectors/realty.yaml",
-   "groups": {
-    "all": {
-     "subsectors": [
-      "Office REITs",
-      "Real Estate",
-      "Retail REITs"
-     ],
-     "holdings": [
-      "BAGMANE",
-      "BIRET",
-      "BRIGADE",
-      "DLF",
-      "EMBASSY",
-      "GODREJPROP",
-      "KRT",
-      "MINDSPACE",
-      "NXST",
-      "PHOENIXLTD",
-      "PRESTIGE",
-      "SOBHA"
-     ],
-     "universe": [
-      "BAGMANE",
-      "BIRET",
-      "BRIGADE",
-      "DLF",
-      "EMBASSY",
-      "GODREJPROP",
-      "KRT",
-      "MINDSPACE",
-      "NXST",
-      "PHOENIXLTD",
-      "PRESTIGE",
-      "SOBHA"
-     ]
-    }
-   },
-   "returns_md": "realty_tracker/rebalance_2026Q4/data/returns_SCTR_0010.md",
-   "funnel": "cycles/2026Q4/stage8/realty/funnel.csv",
-   "report_dir": "realty_tracker/rebalance_2026Q4/report"
-  },
   "infra": {
    "scid": "SCTR_0005",
    "name": "Infra Tracker",
@@ -491,34 +394,6 @@
    "card_json": "cycles/2026Q4/cards/APARINDS.json"
   },
   {
-   "ticker": "APLAPOLLO",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Steel Tubes and Pipes",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/APLAPOLLO/pack.md",
-   "card_md": "cycles/2026Q4/cards/APLAPOLLO.md",
-   "card_json": "cycles/2026Q4/cards/APLAPOLLO.json"
-  },
-  {
-   "ticker": "BAGMANE",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Office REITs",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/BAGMANE/pack.md",
-   "card_md": "cycles/2026Q4/cards/BAGMANE.md",
-   "card_json": "cycles/2026Q4/cards/BAGMANE.json"
-  },
-  {
    "ticker": "BBOX",
    "lenses": [
     {
@@ -547,20 +422,6 @@
    "card_json": "cycles/2026Q4/cards/BHARTIARTL.json"
   },
   {
-   "ticker": "BIRET",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Office REITs",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/BIRET/pack.md",
-   "card_md": "cycles/2026Q4/cards/BIRET.md",
-   "card_json": "cycles/2026Q4/cards/BIRET.json"
-  },
-  {
    "ticker": "BLUESTARCO",
    "lenses": [
     {
@@ -573,20 +434,6 @@
    "pack": "cycles/2026Q4/stocks/BLUESTARCO/pack.md",
    "card_md": "cycles/2026Q4/cards/BLUESTARCO.md",
    "card_json": "cycles/2026Q4/cards/BLUESTARCO.json"
-  },
-  {
-   "ticker": "BRIGADE",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Real Estate",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/BRIGADE/pack.md",
-   "card_md": "cycles/2026Q4/cards/BRIGADE.md",
-   "card_json": "cycles/2026Q4/cards/BRIGADE.json"
   },
   {
    "ticker": "CGPOWER",
@@ -623,34 +470,6 @@
    "card_json": "cycles/2026Q4/cards/CUMMINSIND.json"
   },
   {
-   "ticker": "DLF",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Real Estate",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/DLF/pack.md",
-   "card_md": "cycles/2026Q4/cards/DLF.md",
-   "card_json": "cycles/2026Q4/cards/DLF.json"
-  },
-  {
-   "ticker": "EMBASSY",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Office REITs",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/EMBASSY/pack.md",
-   "card_md": "cycles/2026Q4/cards/EMBASSY.md",
-   "card_json": "cycles/2026Q4/cards/EMBASSY.json"
-  },
-  {
    "ticker": "ENRIN",
    "lenses": [
     {
@@ -663,20 +482,6 @@
    "pack": "cycles/2026Q4/stocks/ENRIN/pack.md",
    "card_md": "cycles/2026Q4/cards/ENRIN.md",
    "card_json": "cycles/2026Q4/cards/ENRIN.json"
-  },
-  {
-   "ticker": "GODREJPROP",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Real Estate",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/GODREJPROP/pack.md",
-   "card_md": "cycles/2026Q4/cards/GODREJPROP.md",
-   "card_json": "cycles/2026Q4/cards/GODREJPROP.json"
   },
   {
    "ticker": "GVT&D",
@@ -693,20 +498,6 @@
    "card_json": "cycles/2026Q4/cards/GVT&D.json"
   },
   {
-   "ticker": "HINDALCO",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Aluminium",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/HINDALCO/pack.md",
-   "card_md": "cycles/2026Q4/cards/HINDALCO.md",
-   "card_json": "cycles/2026Q4/cards/HINDALCO.json"
-  },
-  {
    "ticker": "INDIGRID",
    "lenses": [
     {
@@ -721,34 +512,6 @@
    "card_json": "cycles/2026Q4/cards/INDIGRID.json"
   },
   {
-   "ticker": "JINDALSTEL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/JINDALSTEL/pack.md",
-   "card_md": "cycles/2026Q4/cards/JINDALSTEL.md",
-   "card_json": "cycles/2026Q4/cards/JINDALSTEL.json"
-  },
-  {
-   "ticker": "JSL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/JSL/pack.md",
-   "card_md": "cycles/2026Q4/cards/JSL.md",
-   "card_json": "cycles/2026Q4/cards/JSL.json"
-  },
-  {
    "ticker": "JSWINFRA",
    "lenses": [
     {
@@ -761,20 +524,6 @@
    "pack": "cycles/2026Q4/stocks/JSWINFRA/pack.md",
    "card_md": "cycles/2026Q4/cards/JSWINFRA.md",
    "card_json": "cycles/2026Q4/cards/JSWINFRA.json"
-  },
-  {
-   "ticker": "JSWSTEEL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/JSWSTEEL/pack.md",
-   "card_md": "cycles/2026Q4/cards/JSWSTEEL.md",
-   "card_json": "cycles/2026Q4/cards/JSWSTEEL.json"
   },
   {
    "ticker": "KEI",
@@ -811,20 +560,6 @@
    "card_json": "cycles/2026Q4/cards/KRN.json"
   },
   {
-   "ticker": "KRT",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Office REITs",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/KRT/pack.md",
-   "card_md": "cycles/2026Q4/cards/KRT.md",
-   "card_json": "cycles/2026Q4/cards/KRT.json"
-  },
-  {
    "ticker": "LT",
    "lenses": [
     {
@@ -837,48 +572,6 @@
    "pack": "cycles/2026Q4/stocks/LT/pack.md",
    "card_md": "cycles/2026Q4/cards/LT.md",
    "card_json": "cycles/2026Q4/cards/LT.json"
-  },
-  {
-   "ticker": "MINDSPACE",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Office REITs",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/MINDSPACE/pack.md",
-   "card_md": "cycles/2026Q4/cards/MINDSPACE.md",
-   "card_json": "cycles/2026Q4/cards/MINDSPACE.json"
-  },
-  {
-   "ticker": "MOIL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Manganese",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/MOIL/pack.md",
-   "card_md": "cycles/2026Q4/cards/MOIL.md",
-   "card_json": "cycles/2026Q4/cards/MOIL.json"
-  },
-  {
-   "ticker": "NATIONALUM",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Aluminium",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/NATIONALUM/pack.md",
-   "card_md": "cycles/2026Q4/cards/NATIONALUM.md",
-   "card_json": "cycles/2026Q4/cards/NATIONALUM.json"
   },
   {
    "ticker": "NCC",
@@ -909,20 +602,6 @@
    "card_json": "cycles/2026Q4/cards/NETWEB.json"
   },
   {
-   "ticker": "NMDC",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/NMDC/pack.md",
-   "card_md": "cycles/2026Q4/cards/NMDC.md",
-   "card_json": "cycles/2026Q4/cards/NMDC.json"
-  },
-  {
    "ticker": "NTPC",
    "lenses": [
     {
@@ -935,34 +614,6 @@
    "pack": "cycles/2026Q4/stocks/NTPC/pack.md",
    "card_md": "cycles/2026Q4/cards/NTPC.md",
    "card_json": "cycles/2026Q4/cards/NTPC.json"
-  },
-  {
-   "ticker": "NXST",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Retail REITs",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/NXST/pack.md",
-   "card_md": "cycles/2026Q4/cards/NXST.md",
-   "card_json": "cycles/2026Q4/cards/NXST.json"
-  },
-  {
-   "ticker": "PHOENIXLTD",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Real Estate",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/PHOENIXLTD/pack.md",
-   "card_md": "cycles/2026Q4/cards/PHOENIXLTD.md",
-   "card_json": "cycles/2026Q4/cards/PHOENIXLTD.json"
   },
   {
    "ticker": "POLYCAB",
@@ -993,34 +644,6 @@
    "card_json": "cycles/2026Q4/cards/POWERGRID.json"
   },
   {
-   "ticker": "PRESTIGE",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Real Estate",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/PRESTIGE/pack.md",
-   "card_md": "cycles/2026Q4/cards/PRESTIGE.md",
-   "card_json": "cycles/2026Q4/cards/PRESTIGE.json"
-  },
-  {
-   "ticker": "SAIL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/SAIL/pack.md",
-   "card_md": "cycles/2026Q4/cards/SAIL.md",
-   "card_json": "cycles/2026Q4/cards/SAIL.json"
-  },
-  {
    "ticker": "SCHNEIDER",
    "lenses": [
     {
@@ -1033,20 +656,6 @@
    "pack": "cycles/2026Q4/stocks/SCHNEIDER/pack.md",
    "card_md": "cycles/2026Q4/cards/SCHNEIDER.md",
    "card_json": "cycles/2026Q4/cards/SCHNEIDER.json"
-  },
-  {
-   "ticker": "SHYAMMETL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/SHYAMMETL/pack.md",
-   "card_md": "cycles/2026Q4/cards/SHYAMMETL.md",
-   "card_json": "cycles/2026Q4/cards/SHYAMMETL.json"
   },
   {
    "ticker": "SIEMENS",
@@ -1067,34 +676,6 @@
    "pack": "cycles/2026Q4/stocks/SIEMENS/pack.md",
    "card_md": "cycles/2026Q4/cards/SIEMENS.md",
    "card_json": "cycles/2026Q4/cards/SIEMENS.json"
-  },
-  {
-   "ticker": "SOBHA",
-   "lenses": [
-    {
-     "portfolio": "realty",
-     "role": "held",
-     "subsector": "Real Estate",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/SOBHA/pack.md",
-   "card_md": "cycles/2026Q4/cards/SOBHA.md",
-   "card_json": "cycles/2026Q4/cards/SOBHA.json"
-  },
-  {
-   "ticker": "TATASTEEL",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Iron and Steel",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/TATASTEEL/pack.md",
-   "card_md": "cycles/2026Q4/cards/TATASTEEL.md",
-   "card_json": "cycles/2026Q4/cards/TATASTEEL.json"
   },
   {
    "ticker": "TDPOWERSYS",
@@ -1143,20 +724,6 @@
    "pack": "cycles/2026Q4/stocks/ULTRACEMCO/pack.md",
    "card_md": "cycles/2026Q4/cards/ULTRACEMCO.md",
    "card_json": "cycles/2026Q4/cards/ULTRACEMCO.json"
-  },
-  {
-   "ticker": "WELCORP",
-   "lenses": [
-    {
-     "portfolio": "metal",
-     "role": "held",
-     "subsector": "Steel Tubes and Pipes",
-     "review_group": "all"
-    }
-   ],
-   "pack": "cycles/2026Q4/stocks/WELCORP/pack.md",
-   "card_md": "cycles/2026Q4/cards/WELCORP.md",
-   "card_json": "cycles/2026Q4/cards/WELCORP.json"
   }
  ]
 }

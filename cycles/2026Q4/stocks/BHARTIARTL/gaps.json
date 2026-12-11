@@ -1,30 +1,23 @@
 [
  {
   "ticker": "BHARTIARTL",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "BHARTIARTL",
+  "field": "kpi:order_book",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "BHARTIARTL",
   "field": "ppt",
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "not posted"
- },
- {
-  "ticker": "BHARTIARTL",
-  "field": "kpi:DC / enterprise revenue",
-  "why_needed": "connectivity mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "BHARTIARTL",
-  "field": "kpi:Order book (equipment makers)",
-  "why_needed": "connectivity mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "BHARTIARTL",
-  "field": "kpi:Margin",
-  "why_needed": "connectivity mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

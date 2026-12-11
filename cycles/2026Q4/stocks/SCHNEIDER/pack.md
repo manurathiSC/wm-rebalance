@@ -2,10 +2,178 @@
 
 **Gaps this cycle:** broker (none this quarter); ppt_s3 (filled from screener.in PDF (raw text))
 
-**Schneider Electric Infrastructure Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/SCHNEIDER/`.
+**Schneider Electric Infrastructure Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/SCHNEIDER/`.
 
 - **infra** (SCTR_0005): universe; sub-sector **heavy_electrical** (from universe.csv)
 - **ai_dc** (SCNM_0027): held, start weight 7.18%; sub-sector **electrical_infra** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/SCHNEIDER.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: SCHNEIDER
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/SCHNEIDER.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-06}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/OverallSummary_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json", kind: concall_summary_pos, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json", kind: concall_summary_neg, period: "Q2 FY27", doc_date: 2026-11-12}
+  - {path: "cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json", kind: concall_summary_plan, period: "Q2 FY27 (outlook, multi-year targets)", doc_date: 2026-11-12}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Core is equipment (breakers, switchgear, transformers, automation panels), which fits. Part of the order book is tender-based, firm-priced project and ETO work (E-house, skid and AIS solutions), with weak price variation; the revenue share of that part is not in the documents."
+template_fit_source: "deck p.7, p.8, p.9; concall Neg (firm-price contracting)"
+segments:
+  - {name: "Medium-voltage switchgear, circuit breakers and vacuum interrupters", what_it_does: "MV panels, EvoPacT HVX 36kV breaker, vacuum-interrupter breakers; KMVC Kolkata plant", share: "not_in_document", base: "n/a", source: "deck p.12, p.13, p.16"}
+  - {name: "Transformers and integrated MV skid solutions", what_it_does: "Advanced transformers, integrated MV skid for data centres and semiconductors", share: "not_in_document", base: "n/a", source: "deck p.7, p.8"}
+  - {name: "Automation panels, E-house and compact substation solutions", what_it_does: "Automation panels for metro and thermal plants; largest E-house order; AIS panels for an aluminium refinery", share: "not_in_document", base: "n/a", source: "deck p.8, p.9"}
+  - {name: "Plant operations and lifecycle services", what_it_does: "Multi-year lifecycle service contracts (named as a wins category)", share: "not_in_document", base: "n/a", source: "deck p.8"}
+  - {name: "Exports (across products)", what_it_does: "Export business from the Kolkata MV components base and export-oriented capex", share: "12-13% of revenue", base: "revenue, period not stated in summary", source: "concall: Pos_SCHNEIDER_Q2FY27 (export share); Plan_SCHNEIDER_Q2FY27 (export mix 12%-13%)"}
+company_leads_with:
+  - {fact: "Q2 FY27 orders Rs 1,265 cr, +50.9% YoY; highest-ever quarterly order booking", period: "Q2 FY27", base: "not stated in deck", source: "deck p.16"}
+  - {fact: "Order backlog Rs 2,701 cr at quarter end, +49.6% YoY", period: "Sep-26 (end Q2 FY27)", base: "not stated in deck", source: "deck p.16"}
+  - {fact: "Q2 FY27 sales Rs 779 cr, +19.8% YoY; H1 sales Rs 1,430 cr, +12.5% YoY", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.16, p.17, p.18"}
+  - {fact: "Q2 FY27 PAT Rs 30 cr vs Rs 52 cr (-43.3% YoY); EBIT margin 7.2% vs 12.5% a year earlier; H1 EBIT margin 6.2% vs 11.6%", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.17, p.18"}
+  - {fact: "Commodity inflation (copper, transformer oil, steel, aluminium) with only about 20-25% of project business protectable by price-variation clauses", period: "Q2 FY27 (management commentary)", base: "n/a", source: "concall: Neg_SCHNEIDER_Q2FY27 (Commodity Inflation and Limited Cost Pass-Through; Exposure to Firm-Price Contracting)"}
+  - {fact: "Data centres: about 1.6 GW operating; about 2.5-3 GW at or past financial closure and under execution", period: "Q2 FY27 call (current)", base: "India market, not company revenue", source: "concall: Pos_SCHNEIDER_Q2FY27 (Large Data Center Opportunity); Plan_SCHNEIDER_Q2FY27 (data-center items)"}
+  - {fact: "KMVC capacity expansion: capex Rs 211 cr to raise vacuum-interrupter and breaker capacity", period: "Q2 FY27 (approved)", base: "not stated in deck", source: "deck p.16"}
+kpis:
+  - {id: orders_quarter, name_in_document: "Orders", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 1265, period: "Q2 FY27", base: "not stated in deck", source: "deck p.16"}}
+  - {id: orders_h1, name_in_document: "Orders", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 2180, period: "H1 FY27", base: "not stated in deck", source: "deck p.16"}}
+  - {id: order_backlog, name_in_document: "Order Backlog", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 2701, period: "Sep-26", base: "not stated in deck", source: "deck p.16"}}
+  - {id: sales_quarter, name_in_document: "Sales", unit: "Rs cr", disclosed: yes, where: "deck p.16, p.17", kind: own, latest: {value: 779, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: sales_h1, name_in_document: "Sales", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 1430, period: "H1 FY27", base: "not stated in deck", source: "deck p.18"}}
+  - {id: ebit_margin, name_in_document: "EBIT % to sales", unit: "%", disclosed: yes, where: "deck p.16, p.17, p.18", kind: own, latest: {value: 7.2, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: ebit_margin_h1, name_in_document: "EBIT % to sales", unit: "%", disclosed: yes, where: "deck p.16, p.18", kind: own, latest: {value: 6.2, period: "H1 FY27", base: "not stated in deck", source: "deck p.18"}}
+  - {id: material_cost_pct, name_in_document: "Material Costs % to sales", unit: "%", disclosed: yes, where: "deck p.17, p.18", kind: own, latest: {value: 65.3, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: pat_quarter, name_in_document: "Profit After Tax", unit: "Rs cr", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 30, period: "Q2 FY27", base: "not stated in deck", source: "deck p.17"}}
+  - {id: pat_h1, name_in_document: "Profit After Tax", unit: "Rs cr", disclosed: yes, where: "deck p.18", kind: own, latest: {value: 42, period: "H1 FY27", base: "not stated in deck", source: "deck p.18"}}
+  - {id: export_share, name_in_document: "Export share of revenue", unit: "%", disclosed: yes, where: "concall Pos, Plan", kind: own, latest: {value: "12-13", period: "not stated in summary", base: "revenue", source: "concall: Pos_SCHNEIDER_Q2FY27 (Export Capability)"}}
+  - {id: pass_through_protectable, name_in_document: "Share of project business protectable by price variation", unit: "%", disclosed: yes, where: "concall Neg", kind: own, latest: {value: "20-25", period: "Q2 FY27 call", base: "project business", source: "concall: Neg_SCHNEIDER_Q2FY27 (Exposure to Firm-Price Contracting)"}}
+  - {id: kmvc_capacity, name_in_document: "Kolkata MV components capacity", unit: "units per year", disclosed: yes, where: "concall Pos", kind: own, latest: {value: 375000, period: "planned (up to)", base: "n/a", source: "concall: Pos_SCHNEIDER_Q2FY27 (Export Capability and Capacity Expansion)"}}
+  - {id: data_centre_operating_gw, name_in_document: "Installed data-centre capacity (India market)", unit: "GW", disclosed: yes, where: "deck p.5; concall Pos, Plan", kind: market, latest: {value: 1.6, period: "current", base: "India market", source: "deck p.5 (~1.6)"}}
+guidance:
+  - {item: "H2 FY27 operating leverage from higher revenue", status: given, value: null, source: "concall: Plan_SCHNEIDER_Q2FY27 (H2 improve through operational leverage); no number stated"}
+  - {item: "EBIT margin level", status: none_stated_by_company, value: null, source: "deck p.16 and concall Pos/Plan give direction only (sequential improvement from Q1); no margin number stated"}
+  - {item: "KMVC and Kolkata capacity", status: given, value: "Rs 211 cr capex (KMVC); up to 3.75 lakh units per year (Kolkata)", source: "deck p.16; concall: Pos_SCHNEIDER_Q2FY27"}
+  - {item: "Export business", status: given, value: "export mix broadly stable around 12-13%; no target number", source: "concall: Plan_SCHNEIDER_Q2FY27 (export mix); deck (whole) has no export target"}
+  - {item: "Order inflow or revenue for FY27 (full year)", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read; full transcript not in pack"}
+  - {item: "Total capex plan beyond KMVC", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read"}
+  - {item: "Commodity cost recovery timing", status: none_stated_by_company, value: null, source: "concall: Neg_SCHNEIDER_Q2FY27 and Plan (escalation clauses sought; no timing stated)"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak; earnings are thin against the price)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Switchgear, breaker and transformer maker on a growing order book, so P/E on the 5-year average EPS read with order cover; thin current profit makes EV/EBITDA a needed cross-check."
+  follows: "infra/heavy_electrical note section 4"
+  needs_input: ["order_book_cover: backlog in valuation_inputs (deck p.16), metric not computed by code", "share of firm-priced tender and ETO work in the order book not in the documents (deck, concall)", "KMVC capex of Rs 211 cr: finance cost and depreciation are rising (deck p.17); check EBITDA trend before reading EV/EBITDA"]
+valuation_inputs:
+  - {fact: "Order backlog Rs 2,701 cr at Sep-26, +49.6% YoY", source: "deck p.16"}
+  - {fact: "H1 FY27 PAT Rs 42 cr; Q2 FY27 PAT Rs 30 cr; Q2 FY26 PAT Rs 52 cr", source: "deck p.17, p.18"}
+  - {fact: "Q2 FY27 finance cost Rs 15 cr (+36.7% YoY) and depreciation Rs 9 cr (+30.7% YoY), with KMVC partial capitalisation", base: "not stated in deck", source: "deck p.17; concall: Neg_SCHNEIDER_Q2FY27 (Profitability Decline)"}
+  - {fact: "KMVC capacity capex Rs 211 cr (vacuum interrupters and breakers)", source: "deck p.16"}
+  - {fact: "RDSS: about Rs 18,000 cr of the annual outlay expected to be consumed this year (sector figure, not company revenue)", source: "concall: Pos_SCHNEIDER_Q2FY27 (RDSS and Policy-Driven); Plan_SCHNEIDER_Q2FY27"}
+  - {fact: "Share count and market cap: NOT IN PACK", source: "gap: deck has no share count; coordinator to fetch"}
+  - {fact: "Net debt and balance sheet date: NOT IN PACK", source: "gap: deck p.17-18 show finance cost only; coordinator to fetch balance sheet"}
+break_signals:
+  - {signal: "Q2 FY27 PAT down 43.3% YoY (Rs 52 cr to Rs 30 cr) while sales rose 19.8%", source: "deck p.17"}
+  - {signal: "Q2 FY27 EBIT margin 7.2% vs 12.5% a year earlier; material costs 65.3% of sales vs 61.0%", source: "deck p.17"}
+  - {signal: "Management: only about 20-25% of project business can be protected from input costs; firm-price PSU contracts", source: "concall: Neg_SCHNEIDER_Q2FY27 (Exposure to Firm-Price Contracting)"}
+  - {signal: "Q2 FY27 orders Rs 1,265 cr against sales Rs 779 cr: (d) 1,265 / 779 = 1.62x book-to-bill for the quarter", source: "deck p.16, p.17"}
+  - {signal: "One recordable accident in Sep-26 (management called it minor)", source: "deck p.14; concall: Neg_SCHNEIDER_Q2FY27 (Residual Operational)"}
+  - {signal: "Finance cost up 36.7% YoY with no incremental borrowing (higher rate)", source: "deck p.17; concall: Neg_SCHNEIDER_Q2FY27"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for SCHNEIDER (`cycles/2026Q4/data/kpi/kpi_values.csv`, 46 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 779 | 650 (Q2 FY26) | 651 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 60 | 84 (Q2 FY26) | 34 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 8 | 13 (Q2 FY26) | 5 (Q1 FY27) |  | % | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 5 | 4 (Q2 FY26) | 7 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 15 | 11 (Q2 FY26) | 15 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 9 | 7 (Q2 FY26) | 9 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 41 | 70 (Q2 FY26) | 17 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 30 | 52 (Q2 FY26) | 12 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 1.24 | 2.19 (Q2 FY26) | 0.52 (Q1 FY27) |  | Rs | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 8.2 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 548.25 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 261.63 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 161.09 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 75 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| orders_quarter |  | Q2 FY27 | 1265 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | +50.9% YoY; Only YoY growth (50.9%) printed; no year-ago value |
+| orders_h1 |  | H1 FY27 | 2180 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | +24.7% YoY; Only YoY growth (24.7%) printed; no year-ago value |
+| order_backlog |  | Sep-26 | 2701 | not disclosed | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | order backlog, +49.6% YoY; Only YoY growth (49.6%) printed; no year-ago or 30-Jun-26 value; searched deck and concall |
+| sales_quarter |  | Q2 FY27 | 779 | 650 (Q2 FY26; p.17) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-06 | extract | ok | P&L sales, +19.8% YoY; Q1 FY27 sales not printed in pack |
+| sales_h1 |  | H1 FY27 | 1,430 | 1,272 (H1 FY26; p.18) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11-06 | extract | ok | +12.5% YoY; H1 row: no previous-quarter comparator filled |
+| ebit_margin |  | Q2 FY27 | 7.2% | 12.5% (Q2 FY26; p.17) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-06 | extract | ok | EBIT % to sales; Concall says about 4% in Q1 FY27 (approximate, not used) |
+| ebit_margin_h1 |  | H1 FY27 | 6.2% | 11.6% (H1 FY26; p.18) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11-06 | extract | ok | EBIT % to sales; H1 row: no previous-quarter comparator filled |
+| material_cost_pct |  | Q2 FY27 | 65.3% | 61.0% (Q2 FY26; p.17) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-06 | extract | ok | material costs % to sales; Q1 FY27 material cost % not printed in pack |
+| pat_quarter |  | Q2 FY27 | 30 | 52 (Q2 FY26; p.17) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-06 | extract | ok | PAT; Q2 FY26 was 52; Q1 FY27 PAT not printed in pack |
+| pat_h1 |  | H1 FY27 | 42 | 94 (H1 FY26; p.18) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.18 | 2026-11-06 | extract | ok | PAT; H1 FY26 was 94; H1 row: no previous-quarter comparator filled |
+| export_share |  | not stated in summary | 12% to 13% | not disclosed | not disclosed | not disclosed | % | not stated | concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57 | 2026-11-12 | extract | ok | export share of revenue, current per concall summary; period not stated; Concall gives 12% to 13% now and expects it to stay broadly stable; |
+| pass_through_protectable |  | Q2 FY27 call | 20% to 25% | not disclosed | not disclosed | not disclosed | % | project business | concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57 | 2026-11-12 | extract | ok | share of project business protectable by price variation; No year-ago or prior-quarter figure printed; searched deck and concall |
+| kmvc_capacity |  | planned (up to) | 3.75 lakh | not disclosed | not disclosed | not disclosed | units per year | not stated | concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57 | 2026-11-12 | extract | ok | Kolkata MV components capacity; Planned capacity only; no year-ago or prior-quarter figure; searched deck and concall |
+| data_centre_operating_gw |  | current | ~1.6 | not disclosed | not disclosed | not disclosed | GW | market | screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-11-06 | extract | ok | installed data-centre capacity, India; concall says 1.5-1.6 GW (Plan) and 1.6-1.7 GW (Pos); deck used; Market figure; 1.6 GW to 8 GW is a fo |
+| order_inflow | yes | Q2 FY27 | 50.9% | not disclosed | not disclosed |  | % YoY | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | Q2 orders Rs 1265 cr (K01); H1 orders +24.7% YoY; Only YoY growth (50.9%) printed; no year-ago value |
+| order_book | yes | Q2 FY27 | 2701 | not disclosed | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | copied from K03 (same item); backlog at Sep-26, +49.6% YoY; Only YoY growth (49.6%) printed; no year-ago or 30-Jun-26 value; searched deck a |
+| revenue_growth | yes | Q2 FY27 | 19.8% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-06 | extract | ok | sales growth YoY; Growth rate only; prior-year growth and Q1 FY27 growth not printed |
+| ebitda_margin | yes | Q2 FY27 | 8.4% | 13.6% (Q2 FY26; p.17) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-11-06 | extract | ok | EBITDA margin; EBIT margin 7.2% (K06); Q1 FY27 EBITDA margin not printed in pack |
+| capacity_expansion | yes | Q2 FY27 | 211 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | KMVC capex to raise vacuum interrupter and breaker capacity; Capex amount for the quarter only; no comparator printed |
+| working_capital_days | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-11-06 | extract | not_disclosed | searched deck and concall |
+| dc_orders | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-11-06 | extract | not_disclosed | searched deck and concall; data-centre wins named without value |
+| order_inflow_book | yes | Q2 FY27 | 1265 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | extract | ok | Q2 order inflow +50.9% YoY; backlog Rs 2701 cr (+49.6%); Only YoY growth (50.9%) printed; no year-ago value |
+| capacity_additions | yes | Q2 FY27 | 3.75 lakh | not disclosed | not disclosed |  | units per year | not stated | concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57 | 2026-11-12 | extract | ok | Kolkata MV components, up to 3.75 lakh units per year (planned); not in deck; Planned capacity only; no year-ago or prior-quarter figure |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_h2_fy27_operating_leverage_from_higher_r | Management expects H2 to improve through operational leverage and stronger revenue | H2 (FY27) | concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd5 | 2026-11-12 | ok | no margin number |
+| guidance_ebit_margin_level | not given |  |  | 2026-11-06 | not_disclosed | searched deck and concall; direction only: Margins are improving sequentially from Q1 FY27 (deck p.16) |
+| guidance_kmvc_and_kolkata_capacity | Capex Investment of INR 211 Crores to increase capacity of Vacuum Interrupter and Breakers | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11-06 | ok | Kolkata: up to 3.75 lakh units per year (concall summary) |
+| guidance_export_business | management expects it to remain broadly stable as both export and domestic markets expand | not stated | concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd5 | 2026-11-12 | ok | export mix about 12%-13% of revenue; no export target in deck |
+| guidance_order_inflow_or_revenue_for_fy27_full_ye | not given |  |  | 2026-11-06 | not_disclosed | searched deck and concall; summaries only, no FY27 order or revenue number |
+| guidance_total_capex_plan_beyond_kmvc | not given |  |  | 2026-11-06 | not_disclosed | searched deck and concall |
+| guidance_commodity_cost_recovery_timing | not given |  |  | 2026-11-12 | not_disclosed | searched concall; escalation clauses sought, no timing stated |
+
+**Profile may be stale** (fetch agent, 2026-11-06): Largest E-House order secured through differentiated solution (source screener/Q2FY27/ppt_Nov_2026.txt). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['pe_on_5y_avg_eps', 'order_book_cover']; cross-check: ['ev_ebitda_ttm', 'ltm_vs_5y_avg_eps']; not used: ['pe_ltm alone (flatters at a cycle peak; earnings are thin against the price)', 'pb (equipment maker; book value is not the earning base)']
+- reason: Switchgear, breaker and transformer maker on a growing order book, so P/E on the 5-year average EPS read with order cover; thin current profit makes EV/EBITDA a needed cross-check.; follows: infra/heavy_electrical note section 4; needs input: ['order_book_cover: backlog in valuation_inputs (deck p.16), metric not computed by code', 'share of firm-priced tender and ETO work in the order book not in the documents (deck, concall)', 'KMVC capex of Rs 211 cr: finance cost and depreciation are rising (deck p.17); check EBITDA trend before reading EV/EBITDA']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 26024.1 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 177.5 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 261.63 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 312.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/SCHNEIDER/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 26201.6 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 83.98 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 161.55 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 164.84 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 6.6027 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.242 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 6.6027 (DB freeze 2026-12-04) |
+| pb | 33.6046 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.0 | % | ok | screener | stocks/SCHNEIDER/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -25,7 +193,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 161 cr; 1y / 3y TTM NI CAGR -37.731 / -1.024; quality comment: valid data
 - Net debt Rs 178 cr at 31-Mar-26 (total debt 548 - cash 371, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 262 cr at 30-Sep-26; gross debt FY21 544, FY22 506, FY23 476, FY24 547, FY25 522, FY26 548. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 33.60; P/E 161.6 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 117.6 / 65.8
+- P/B 33.60; P/E 161.6; fwd P/E 1y / 2y 117.6 / 65.8
 - Estimates: FY1 revenue growth 23.015; FY1 / FY2 EPS growth 12.839 / 101.871
 - Price: close 1,088.40; change 1m / 3m / 6m / 1y -0.2% / -8.4% / -3.0% / 51.9%; distance from 52-week high -29.7%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 75.00% (0.00 pp), MF 3.83% (0.02 pp), FII 3.42% (-0.00 pp), pledged n/a%
@@ -37,6 +205,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 96.6102 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.3687 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 1.4354 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 3.8266 | >= 2.5 |
+| default probability (SDP) | 0.0831 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):     net_income_1y_cagr [cutoff: -28.9608, got: -37.731],  fwd_pe_1y [cutoff: 74.0258, got: 88.2725], fwd_pe_1y_smart_est [cutoff: 73.0106, got: 117.629], fwd_pe_2y_smart_est [cutoff: 52.8981, got: 65.7506], pe [cutoff: 92.6869, got: 161.55], pe_dist_median [cutoff: 2.80839, got: 5.21057],  stg_score [cutoff: 1.1653, got: 0.6119], value_score [cutoff: 0.49325, got: 0.3051], .
 Liquidity: avg Rs 27.1236 cr/day; % days 96.6102; one-mil % 0.3687; max 1.4354.
@@ -60,7 +247,7 @@ Source: `stocks/SCHNEIDER/quarterly.csv` <- https://www.screener.in/company/SCHN
 ## 3. Return since the last rebalance
 
 - infra: -6.0% (2026-09-16 -> 2026-12-03); vs benchmark -12.7 pp  [source: infra_tracker\rebalance_2026Q4\data\universe_returns_SCTR_0005.csv]
-- ai_dc: -6.2% (2026-09-17 -> 2026-12-03); vs benchmark -12.4 pp; contribution -0.45 pp; peers (8) -0.4%; sub-sector -6.6 pp; stock-specific -5.8 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
+- ai_dc: -6.2% (2026-09-17 -> 2026-12-03); vs benchmark -12.4 pp; contribution -0.45 pp; sub-sector -6.6 pp; stock-specific -5.8 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/SCHNEIDER/Q2FY27/`)
 
@@ -198,18 +385,19 @@ Not in S3. PPT text from screener.in: `stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Order inflow** (infra / heavy_electrical): YoY growth; large orders; export share. Source: PPT, concall
-- **Order book and book-to-bill** (infra / heavy_electrical): order book / TTM revenue; growth. Source: PPT
-- **Revenue execution** (infra / heavy_electrical): revenue growth vs the order book and guidance. Source: quarterly_pnl, PPT
-- **EBITDA margin** (infra / heavy_electrical): vs guided band and the previous year; mix and commodity effects. Source: quarterly_pnl
-- **Capacity expansion** (infra / heavy_electrical): new capacity on schedule (transformers, HVDC, etc.). Source: PPT, concall
-- **Working capital** (infra / heavy_electrical): net working capital days; advances. Source: annual/half-year balance sheet
-- **DC orders** (ai_dc / electrical_infra): DC share of order inflow or named DC orders. Source: concall, PPT
-- **Order inflow and book** (ai_dc / electrical_infra): total; YoY. Source: PPT
-- **EBITDA margin** (ai_dc / electrical_infra): vs guidance. Source: quarterly_pnl
-- **Capacity** (ai_dc / electrical_infra): transformer / switchgear capacity additions on schedule. Source: PPT
+- **Order inflow** (`order_inflow`, shared; infra / heavy_electrical): YoY growth; large orders; export share. row in B: 50.9% % YoY (Q2 FY27, ok)
+- **Order book and book-to-bill** (`order_book`, shared; infra / heavy_electrical): order book / TTM revenue; growth. row in B: 2701 Rs cr (Q2 FY27, ok)
+- **Revenue execution** (`revenue_growth`, shared; infra / heavy_electrical): revenue growth vs the order book and guidance. row in B: 19.8% % (Q2 FY27, ok)
+- **EBITDA margin** (`ebitda_margin`, shared; infra / heavy_electrical): vs guided band and the previous year; mix and commodity effects. row in B: 8.4% % (Q2 FY27, ok)
+- **Capacity expansion** (`capacity_expansion`, shared; infra / heavy_electrical): new capacity on schedule (transformers, HVDC, etc.). row in B: 211 Rs cr (Q2 FY27, ok)
+- **Working capital** (`working_capital_days`, shared; infra / heavy_electrical): net working capital days; advances. row in B:  as printed (Q2 FY27, not_disclosed)
+- **DC orders** (`dc_orders`, shared; ai_dc / electrical_infra): DC share of order inflow or named DC orders. row in B:  as printed (Q2 FY27, not_disclosed)
+- **Order inflow and book** (`order_inflow_book`, shared; ai_dc / electrical_infra): total; YoY. row in B: 1265 Rs cr (Q2 FY27, ok)
+- **EBITDA margin** (`ebitda_margin`, shared; ai_dc / electrical_infra): vs guidance. row in B: 8.4% % (Q2 FY27, ok)
+- **Capacity** (`capacity_additions`, shared; ai_dc / electrical_infra): transformer / switchgear capacity additions on schedule. row in B: 3.75 lakh units per year (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

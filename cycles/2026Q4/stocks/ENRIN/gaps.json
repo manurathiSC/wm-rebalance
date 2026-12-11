@@ -1,6 +1,34 @@
 [
  {
   "ticker": "ENRIN",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "ENRIN",
+  "field": "kpi:revenue_growth",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "ENRIN",
+  "field": "kpi:ebitda_margin",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "ENRIN",
+  "field": "kpi:working_capital_days",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "ENRIN",
   "field": "concall_s3",
   "why_needed": "management narrative",
   "tried": "S3; screener.in",
@@ -19,47 +47,5 @@
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "ENRIN",
-  "field": "kpi:Order inflow",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ENRIN",
-  "field": "kpi:Order book and book-to-bill",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ENRIN",
-  "field": "kpi:Revenue execution",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ENRIN",
-  "field": "kpi:EBITDA margin",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ENRIN",
-  "field": "kpi:Capacity expansion",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "ENRIN",
-  "field": "kpi:Working capital",
-  "why_needed": "heavy_electrical mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

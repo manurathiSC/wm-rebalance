@@ -1,0 +1,55 @@
+{
+ "ticker": "NETWEB",
+ "verdict": "fail",
+ "checked_numbers": 46,
+ "issues": [
+  {
+   "check": 1,
+   "where": "KPI marks table row 'Net cash / (debt)' (Mar 2026 net cash Rs 317.9 cr); Guidance and earnings quality 'Net debt direction'; Data gaps last two net-cash bullets",
+   "problem": "The prior-period net cash comparator is the DB FY-end figure (Rs 317.9 cr, different basis), set against the deck's 30 Sep 2026 figure (Rs 13.6 cr, deck basis incl. leases). The card says the gap is 'shown, not resolved' and that definitions 'may differ', but the deck itself gives the same-basis prior value.",
+   "evidence": "Deck p.12 balance-sheet summary: Net Debt (1,621) Mar'25, (1,244) Mar'26, (136) Sep'26 Rs Mn; definition on p.22 note 5 (borrowings + lease liabilities - free cash). So net cash fell from Rs 1,244 Mn to Rs 136 Mn on one basis (d -89%), not 'Rs 317.9 cr to Rs 13.6 cr'. Deck number is the rule when sources disagree.",
+   "fix": "Use deck p.12 Mar'26 (1,244 Mn net cash) as the comparator in the row and the 'Net debt direction' bullet; drop the DB Rs 317.9 cr comparison from the marks (it stays in section C only); remove the 'definitions may differ' unresolved gap, since p.22 states the definition."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks table rows 'ROCE annualised' (A) and 'ROE annualised' (A)",
+   "problem": "Both are marked A on the basis 'no prior value in B', but the deck prints prior values. A mark with no stated rule basis; trend marks need the trend.",
+   "evidence": "Deck p.12: ROCE 34.4% Mar'25, 37.5% Mar'26, 38.6% Sep'26 (improving); ROE 23.9% Mar'25, 32.9% Mar'26, 31.4% Sep'26 (down 1.5 pp from Mar'26, annualised, mixed).",
+   "fix": "Quote the p.12 prior values and re-mark on trend under the sector mark rule (ROCE looks improving; ROE mixed), or mark n/d with a stated reason. Update the Amber/Green totals."
+  },
+  {
+   "check": 6,
+   "where": "Lens ai_dc, 'Concall B' bullet",
+   "problem": "The grade-B concall 'quote' is the deck p.5 wording ('data centre operators, enterprises, and Neocloud providers'), attributed to the concall with 'repeated in the Plan file'. The concall file has different wording and no page, so the concall grade has no verbatim quote with file, quarter and page.",
+   "evidence": "concall/Q2FY27/Plan_NETWEB_Q2FY27_...json planned_actions: 'Global cloud providers, CSPs, data center operators, and enterprises are expected to continue expanding GPU-intensive infrastructure for AI training and inference...' (no page field). Deck p.5 and p.14 quotes themselves are verified as verbatim and about data centres.",
+   "fix": "Quote the Plan-file sentence verbatim as the concall evidence (file, Q2FY27, no page in source) and keep the deck quotes under 'PPT B'. The tier itself is unaffected (PPT B stands)."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, P/E bullet; Story point 5 (bear case)",
+   "note": "Peer-group comparison on the card: 'P/E 68.69x vs GICS industry-group median 44.04x' and 'valuation sits well above the industry-group median'. Cards do not compare with peers. Flag only."
+  },
+  {
+   "check": 10,
+   "where": "Return since the last rebalance",
+   "note": "'peers (4) 2.1%' is a peer comparison (from pack s.3). Flag only."
+  },
+  {
+   "check": 10,
+   "where": "Order-book cover (0.71x)",
+   "note": "Derived on the card (2,629 / 3,722 cr); arithmetic checks out and sources match pack/deck, but the metric is not in section C (code has not computed it). Flag only."
+  },
+  {
+   "check": 10,
+   "where": "Valuation header and section-C numbers",
+   "note": "Method printed as 'proposed (awaiting manager approval)', matching PROPOSED in section C. Mcap, EV, EV/EBITDA, P/E, 5y-avg P/E, P/B, dividend yield all match section C. Valuation is not used as a mark or as the reason for the call. No problem."
+  },
+  {
+   "check": 1,
+   "where": "Marks 'Operating EBITDA margin' and 'Gross / EBITDA margin' (Q1 15%)",
+   "note": "Q1 FY27 margin is cited as 15% (screener, pack s.2); deck p.11 gives 14.7%. Gap is small; deck number preferred, no further work. Low priority, not an issue."
+  }
+ ]
+}

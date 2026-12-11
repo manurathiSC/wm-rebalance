@@ -1,6 +1,6 @@
 # Sub-sector pack: Infra Tracker (SCTR_0005) / review group `cement`, Q2FY27 (cycle 2026Q4)
 
-Built 2026-12-10 by `rebal.py subsector-pack` from frozen files. Sub-sectors: cement. Holdings in this group: ULTRACEMCO. Universe names: 14.
+Built 2026-12-11 by `rebal.py subsector-pack` from frozen files. Sub-sectors: cement. Holdings in this group: ULTRACEMCO. Universe names: 14.
 
 Benchmark Nifty 500. Returns file for context: `infra_tracker/rebalance_2026Q4/data/returns_SCTR_0005.md` (not part of this pack).
 

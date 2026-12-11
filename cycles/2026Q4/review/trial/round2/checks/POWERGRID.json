@@ -1,0 +1,24 @@
+{"ticker": "POWERGRID", "verdict": "fail", "checked_numbers": 52,
+ "issues": [
+  {"check": 2, "where": "KPI marks table, row Project wins, TBCB (project_wins_tbcb) = G; json marks[project_wins_tbcb]; Quarter/why lines 'order book rising'",
+   "problem": "Core KPI marked G with no basis the mark rule allows. The row itself says 'py not disclosed ... no guidance figure ... no like-for-like py'. G needs 'met or beat the company's own guidance, or improving YoY and QoQ'; neither exists. The card treats the same situation (level only, no trend) as A for bidding_pipeline, so the two marks are inconsistent. 'Order book rising to Rs 2.20 lakh cr' has no company comparator in the pack either.",
+   "evidence": "Pack B row project_wins_tbcb: py 'not disclosed', pq empty, status definition_changed, note 'H1 FY26 TBCB wins not printed'. Deck p.12 prints only the H1 FY27 outcome (Rs 8,107 cr). Deck p.13 prints works in hand at 30-Sep-26 only. Card row bidding_pipeline: 'level only, no trend, so A'.",
+   "fix": "Mark A (level only, no trend) or n/d; drop 'rising' unless a company-printed earlier balance is cited. The call stays HOLD (no core R)."},
+  {"check": 2, "where": "KPI marks table, row Works in hand (works_in_hand) = G; json marks[works_in_hand]",
+   "problem": "G rests only on a broker's '+45% YoY' figure, which the card itself says is 'broker view, not a company number'. Pack B has py and pq 'not disclosed', so no company trend or guidance supports G. bidding_pipeline (same situation) is marked A.",
+   "evidence": "Pack B row works_in_hand: py 'not disclosed', pq 'not disclosed', note 'no earlier balance printed'. Broker figure is in pack s.5 BOS (QS panel, 2026-12-01).",
+   "fix": "Mark A (level only) or n/d, keep the broker figure as context only."},
+  {"check": 1, "where": "'Screener cross-check' paragraph and 'One-offs and quality' line: 'Consolidated other income Rs 333 cr vs py 712 (screener): lower, so consolidated profit growth is not other-income driven'",
+   "problem": "Conclusion drawn from a screener number that conflicts with the deck. Rule: when two sources disagree use the deck number; the gap (333 vs 239) is not small and the direction differs. The deck shows consolidated other income up 23%, not down.",
+   "evidence": "Deck p.16 (consolidated): Other income Q2 FY27 239, Q2 FY26 194, +23% (pq 200). Pack B code_other_income (screener quarterly.csv): 333 vs 712 (py), 202 (pq).",
+   "fix": "Use deck p.16 (239 vs 194, +23%, +Rs 45 cr (d)) and say it is small next to the Rs 326 cr (d 4,776 - 4,450) rise in PBT; or drop the screener other-income comparison."},
+  {"check": 2, "where": "KPI marks table, row CRISIL ESG (esg_crisil) = n/d, 'py / pq not disclosed'",
+   "problem": "n/d is for a KPI the company does not disclose. The company discloses the score and a prior comparator, so it is not n/d (low weight, non-core; does not change the call).",
+   "evidence": "Deck p.23: CRISIL ESG score 58 (2025-26) and 66 (2026-27, Sep-2026); concall summary also says CRISIL rose from 58 to 66.",
+   "fix": "Mark G (58 to 66, +8 points (d), annual score) or state why it is excluded from marking."}
+ ],
+ "flags": [],
+ "notes_not_issues": [
+  "Deck p.7 prints H1 FY27 capex 16,864, H1 capitalisation 9,300, and py capitalisation (Q2 FY26 2,205; H1 FY26 3,888; H1 FY26 capex 15,385). Card sources H1 figures to news items and says they are 'not in the deck extract'; the numbers match, but p.7 is the better source and gives capitalisation YoY (+82% Q2, +139% H1, d) that the card omits. Not a failure: the B row pq/py cells for capex_capitalisation are 'not disclosed' / filled for capex only.",
+  "Verified in detail and correct: transmission_charges, total_income, ebitda_gross_margin, pat, pat_h1, pat_standalone (all py/pq and (d) percentages), availability, receivable_days, realisation_rate, capex (9,099 vs 8,404, +8.3% d; H1 16,864 = 42.2-45.6% of guide), capitalisation (9,300 = 31.0-37.2% of guide; Q1 5,277 = 9,300 - 4,023), commissioned ckm/MVA Q1 derivations, net_worth, eps_h1, roe_h1, debt_equity_split, debt +11.2%, net debt 1,37,001 (+5,064, +3.8%), core share 92.8%, standalone other income 18% of EBITDA, FCF/CFO, return arithmetic, QS scores, trigger arithmetic (7,850) and dates (14-Feb-2027, 30-May-2027). Call HOLD equals the rule result; no weights; triggers carry thresholds and dates; valuation printed as proposed and section-C numbers match."
+ ]}

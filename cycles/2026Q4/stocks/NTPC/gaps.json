@@ -1,51 +1,23 @@
 [
  {
   "ticker": "NTPC",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "NTPC",
+  "field": "kpi:receivable_days",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "NTPC",
   "field": "ppt_s3",
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "NTPC",
-  "field": "kpi:Capacity commissioned and pipeline",
-  "why_needed": "power_generation mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "NTPC",
-  "field": "kpi:Plant availability / PLF",
-  "why_needed": "power_generation mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "NTPC",
-  "field": "kpi:Regulated equity / RoE base",
-  "why_needed": "power_generation mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "NTPC",
-  "field": "kpi:Fuel and cost pass-through",
-  "why_needed": "power_generation mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "NTPC",
-  "field": "kpi:Receivables",
-  "why_needed": "power_generation mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "NTPC",
-  "field": "kpi:Profit (low weight)",
-  "why_needed": "power_generation mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

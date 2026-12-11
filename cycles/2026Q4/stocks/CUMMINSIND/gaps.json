@@ -1,6 +1,27 @@
 [
  {
   "ticker": "CUMMINSIND",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "CUMMINSIND",
+  "field": "kpi:order_inflow_book",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "CUMMINSIND",
+  "field": "kpi:power_infra_share",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "CUMMINSIND",
   "field": "concall_s3",
   "why_needed": "management narrative",
   "tried": "S3; screener.in",
@@ -12,47 +33,5 @@
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "not posted"
- },
- {
-  "ticker": "CUMMINSIND",
-  "field": "kpi:Order inflow and book",
-  "why_needed": "capital_goods mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "CUMMINSIND",
-  "field": "kpi:Power-gen / infra share of revenue",
-  "why_needed": "capital_goods mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "CUMMINSIND",
-  "field": "kpi:EBITDA margin",
-  "why_needed": "capital_goods mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "CUMMINSIND",
-  "field": "kpi:DC share of power-gen orders",
-  "why_needed": "power_backup mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "CUMMINSIND",
-  "field": "kpi:Power-gen segment growth",
-  "why_needed": "power_backup mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "CUMMINSIND",
-  "field": "kpi:EBITDA margin",
-  "why_needed": "power_backup mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

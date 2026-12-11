@@ -64,3 +64,27 @@ The cement sub-sector agent used 94k. The trial in total used about 1.39M Sonnet
 6. **D-items from "mixed" or "cannot label":** list them for you, or only the sector-wide ones?
 
 No weights are suggested anywhere in the trial outputs.
+
+---
+
+# Round 2 (11-Dec-2026): after the fixes and the S2 decisions
+
+The fixes: year-ago (py) and prior-quarter (pq) comparators in the KPI table (225 code rows; 257 py and 121 pq extracted by 5 Haiku agents, page-checked); no peer figures in the card pack; hard-check thresholds in the pack; dated triggers; "rule: X" on the title line; checker on every card. Round-1 outputs are kept in `review/trial/round1/`.
+
+| Stock | Call | Rule | Round 1 check | Round 2 check |
+|---|---|---|---|---|
+| POWERGRID | HOLD | HOLD | fail, 5 issues | fail, 4: two weak G marks with no comparator (`project_wins_tbcb`, `works_in_hand`); other income from screener (333 vs 712) where deck p.16 prints 239 vs 194; ESG score marked n/d though deck p.23 prints it |
+| CGPOWER | infra HOLD; ai_dc HOLD-REVIEW, "rule: EXIT" shown | infra HOLD; ai_dc EXIT (S2 decision applied) | fail, 4 | fail, 1: a DC quote without its page (it is on transcript p.5). Unit conversions verified. |
+| ULTRACEMCO | **HOLD-REVIEW** (EBITDA/t R vs Q1 guide) | HOLD-REVIEW | fail, 3 (wrong call) | **pass** (1 minor: trigger year) |
+| INDIGRID | HOLD | HOLD | fail, 2 | fail, 2: bid pipeline marked as wins; 4 non-core KPIs marked A with no basis |
+| NETWEB | HOLD-REVIEW (liquidity) | HOLD-REVIEW | fail, 3 | fail, 2: a quote says "reaffirmed" where the source says "reiterated"; the PPT evidence grade lacks a verbatim quote |
+| ANANTRAJ | HOLD | HOLD | fail, 3 | **pass** (1 minor: a trigger without a number) |
+
+**Result: every call now equals the rule (or the S2 decision), and no number is wrong.** Issues fell from 20 to 11. The 4 remaining fails are about how minor KPIs are marked, a quote's wording and a page reference, not about calls. In the real run each of these would go through one fix round (the workflow's fix agent), which addresses exactly this kind of issue.
+
+**Two small gaps the re-test showed:**
+1. **Year-end comparator.** For balance-sheet items (ROCE, ROE, net debt, receivable days) companies print the last year-end (Mar-26), not the year-ago quarter or the previous quarter, so py/pq stay empty and the card marks n/d (NETWEB ROCE 37.5% at Mar-26 on deck p.12). Fix: one more comparator, `pye` (last year-end), filled the same way.
+2. **Brief lines:** mark a KPI n/d when it has neither guidance nor a comparator (don't grade it A or G); use the deck figure, not screener, when the deck prints the line; keep quotes verbatim with their page; don't reopen a conflict the profile settled (still happening in 3 cards).
+
+**Token cost, round 2:** mean card 109k, mean check 110k, about 220k per stock; total 1.31M (round 1: 1.39M incl. the cement agent).
+**Full wave 1 estimate** (25 holding cards, a check on every card, about 10 fix rounds, about 13 sub-sector agents): **about 7M Sonnet tokens.**

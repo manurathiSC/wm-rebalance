@@ -2,13 +2,14 @@
 
 **Gaps this cycle:** concall_s3 (filled from screener.in transcript (raw text, no S3 summary)); broker (none this quarter); ppt_s3 (filled from screener.in PDF (raw text))
 
-**IndiGrid Infrastructure Trust**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/INDIGRID/`.
+**IndiGrid Infrastructure Trust**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/INDIGRID/`.
 
 - **infra** (SCTR_0005): held, start weight 5.32%; sub-sector **transmission** (from universe.csv)
 
 ## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/INDIGRID.yaml`)
 
 Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
 
 ```yaml
 ticker: INDIGRID
@@ -105,41 +106,41 @@ flags: []
 
 ## B. KPI values for INDIGRID (`cycles/2026Q4/data/kpi/kpi_values.csv`, 41 rows; the fixed quarterly fetch)
 
-Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
 
-| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
-|---|---|---|---|---|---|---|---|---|---|---|
-| code_sales |  | Q2 FY27 | 1315 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
-| code_operating_profit |  | Q2 FY27 | 814 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
-| code_opm_pct |  | Q2 FY27 | 62 | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
-| code_other_income |  | Q2 FY27 | 70 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
-| code_interest |  | Q2 FY27 | 431 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
-| code_depreciation |  | Q2 FY27 | 306 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
-| code_pbt |  | Q2 FY27 | 146 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
-| code_net_profit |  | Q2 FY27 | 79 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
-| code_eps_quarter |  | Q2 FY27 | 0.79 | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
-| code_eps_ltm |  | LTM |  | Rs |  | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c |  | code | not_found | ticker not in DB freeze |
-| code_net_income_ltm |  | LTM |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | not_found | stock_master.csv net_income_ltm / 1e7 |
-| code_promoter_holding_pct |  | latest filing | 1.1133 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
-| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
-| dpu | yes | Q2 FY27 | 4.12 | Rs per unit | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
-| reported_revenue |  | Q2 FY27 | 1,315 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
-| operational_revenue |  | Q2 FY27 | 872 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok |  |
-| operational_ebitda_margin |  | Q2 FY27 | 85.4% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok |  |
-| ndcf_generated |  | Q2 FY27 | 380 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
-| net_debt_to_aum |  | 30-Sep-26 | 60.4% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok |  |
-| avg_cost_of_debt |  | 30-Sep-26 | 7.46% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11 | extract | ok |  |
-| ebitda_to_interest |  | Q2 FY27 | 1.99 | x | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11 | extract | ok |  |
-| nav_per_unit |  | 30-Sep-26 | 138.5 | Rs per unit | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11 | extract | ok |  |
-| units_outstanding |  | Q2 FY27 | 95.26 | crore units | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11 | extract | ok |  |
-| transmission_availability |  | Q2 FY27 | 99.37% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | p.6 prints 99.4% (rounded) |
-| solar_cuf |  | Q2 FY27 | 22% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | Q2 FY27 column on p.11; p.6 prints 20.9%, which is the Q2 FY26 column on p.11 |
-| bess_rte |  | Q2 FY27 | 88.56% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | p.6 prints 88.6% (rounded) |
-| collections_transmission |  | Q2 FY27 | 103% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok |  |
-| capex_capitalisation | yes | Q2 FY27 |  |  |  |  | 2026-11 | extract | not_disclosed | searched deck and concall |
-| project_wins_tbcb | yes | Q2 FY27 | 1,24,644 | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-11 | extract | ok | active bids worth (pipeline), not projects won in the quarter |
-| availability | yes | Q2 FY27 | 99.37% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | same figure as K11 (transmission revenue-basis availability) |
-| leverage | yes | Q2 FY27 | 60.4% | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok | Net Debt/AUM as printed; no net debt/EBITDA printed |
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 1315 | 827 (Q2 FY26) | 1087 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 814 | 714 (Q2 FY26) | 870 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 62 | 86 (Q2 FY26) | 80 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 70 | 37 (Q2 FY26) | 64 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 431 | 425 (Q2 FY26) | 396 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 306 | 291 (Q2 FY26) | 301 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 146 | 35 (Q2 FY26) | 238 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 79 | 39 (Q2 FY26) | 246 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 0.79 | 0.52 (Q2 FY26) | 2.55 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM |  |  |  |  | Rs |  | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c |  | code | not_found | ticker not in DB freeze |
+| code_net_income_ltm |  | LTM |  |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | not_found | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 1.1133 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| dpu | yes | Q2 FY27 | 4.12 | 4.00 (Q2 FY26; p.13) | not disclosed |  | Rs per unit | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok | Q1 FY27 DPU not printed in deck or concall |
+| reported_revenue |  | Q2 FY27 | 1,315 | 827 (Q2 FY26; p.13) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok | Q1 FY27 not printed |
+| operational_revenue |  | Q2 FY27 | 872 | 805 (Q2 FY26; p.13) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok | py from revenue bar label on chart; Q1 FY27 not printed |
+| operational_ebitda_margin |  | Q2 FY27 | 85.4% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok | Year-ago margin not printed |
+| ndcf_generated |  | Q2 FY27 | 380 | 363 (Q2 FY26; p.13) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok | Q1 FY27 not printed |
+| net_debt_to_aum |  | 30-Sep-26 | 60.4% | not disclosed | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok | Only 30-Sep-26 printed; searched deck and concall |
+| avg_cost_of_debt |  | 30-Sep-26 | 7.46% | not disclosed | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11 | extract | ok | Only 30-Sep-26 printed; searched deck and concall |
+| ebitda_to_interest |  | Q2 FY27 | 1.99 | not disclosed | not disclosed |  | x | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-11 | extract | ok | Only Q2 FY27 printed |
+| nav_per_unit |  | 30-Sep-26 | 138.5 | ~148.4 (Q2 FY26; p.14) | not disclosed | not disclosed | Rs per unit | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11 | extract | ok | Q1 FY27 NAV not printed; searched deck and concall |
+| units_outstanding |  | Q2 FY27 | 95.26 | 83.45 (Q2 FY26; p.14) | not disclosed | not disclosed | crore units | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-11 | extract | ok | Q1 FY27 not printed; searched deck and concall |
+| transmission_availability |  | Q2 FY27 | 99.37% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | p.6 prints 99.4% (rounded); Year-ago availability not printed |
+| solar_cuf |  | Q2 FY27 | 22% | 20.9% (Q2 FY26; p.11) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | Q2 FY27 column on p.11; p.6 prints 20.9%, which is the Q2 FY26 column on p.11; py from Key Indicators table (CUF/Plant Availability); Q1 FY2 |
+| bess_rte |  | Q2 FY27 | 88.56% | not disclosed | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | p.6 prints 88.6% (rounded); Only Q2 FY27 printed; searched deck and concall |
+| collections_transmission |  | Q2 FY27 | 103% | 108% (Q2 FY26; p.13) | 95% (Q1 FY27; p.13) |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | extract | ok | py from slide text; pq from collections chart label by position |
+| capex_capitalisation | yes | Q2 FY27 |  |  |  |  |  |  |  | 2026-11 | extract | not_disclosed | searched deck and concall |
+| project_wins_tbcb | yes | Q2 FY27 | 1,24,644 | not disclosed | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-11 | extract | ok | active bids worth (pipeline), not projects won in the quarter; Active bids shown for Q2 FY27 only; searched deck and concall |
+| availability | yes | Q2 FY27 | 99.37% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | extract | ok | same figure as K11 (transmission revenue-basis availability); Year-ago availability not printed |
+| leverage | yes | Q2 FY27 | 60.4% | not disclosed | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | extract | ok | Net Debt/AUM as printed; no net debt/EBITDA printed; Only 30-Sep-26 printed; searched deck and concall |
 
 **Company guidance rows** (the company's own targets; compare the numbers above with these)
 
@@ -175,9 +176,8 @@ Every number on the card must be one of these rows or a cited source. `code` row
 | ltm_vs_5y_avg_eps |  | x | not_found |  | stock_master.csv eps_fy22_26 |  | no rebal_data_bank row |
 | pb | 2.78 | x | ok | screener | stocks/INDIGRID/screener/page.html top ratios Current Price / Book Val | 2026-12-09 | screener basis, not the workbook |
 | dividend_yield | 6.85 | % | ok | screener | stocks/INDIGRID/screener/page.html top ratios Dividend Yield | 2026-12-09 | screener counts only the dividend part of REIT/InvIT distributions; may understate: check distribution per unit in the d |
-| pe_median |  | x | not_found |  | stock_master.csv pe_median |  | no GICS industry group in the workbook |
 
-Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -197,7 +197,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income ; 1y / 3y TTM NI CAGR  / ; quality comment: none
 - Net debt: blank: not in rebal_data_bank (trusts are not covered). Trust: IR numbers: use the IR databook's net debt / LTV with its date.
-- P/B ; P/E  vs GICS industry-group (group n/a) median : a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y  / 
+- P/B ; P/E ; fwd P/E 1y / 2y  / 
 - Estimates: FY1 revenue growth ; FY1 / FY2 EPS growth  / 
 - Price: close ; change 1m / 3m / 6m / 1y % / % / % / %; distance from 52-week high %
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 1.11% (0.00 pp), MF 4.27% (-0.23 pp), FII 23.92% (-2.69 pp), pledged n/a%
@@ -209,6 +209,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 98.3051 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.7713 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 1.9102 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 4.2723 | >= 2.5 |
+| default probability (SDP) | n/a | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment: sdp_gt100 [cutoff: 0.2, got: nan],     . All checks failing (incl. soft): sdp_gt100 [cutoff: 0.2, got: nan],  sdp_smlcap [cutoff: 0.2, got: nan],   roe [cutoff: 5.52644, got: nan], sdp [cutoff: 0.2, got: nan],  net_income_1y_cagr [cutoff: -28.9608, got: nan], net_income_3y_cagr [cutoff: -9.78537, got: nan], fy1_eps_growth_smart_est [cutoff: -10.857, got: nan], fy2_eps_growth_smart_est [cutoff: 2.37227, got: nan],  fwd_pe_1y [cutoff: 74.0258, got: nan], fwd_pe_1y_smart_est [cutoff: 73.0106, got: nan], fwd_pe_2y_smart_est [cutoff: 52.8981, got: nan], pe [cutoff: 92.6869, got: nan], pe_dist_median [cutoff: 2.80839, got: nan],  quality_score [cutoff: 0.98185, got: nan], stg_score [cutoff: 1.1653, got: nan], ltg_score [cutoff: 0.638753, got: nan], value_score [cutoff: 0.49325, got: nan], rs1yr_score [cutoff: 0.7344, got: nan], momentum_score [cutoff: 0.70165, got: nan], .
 Liquidity: avg Rs 12.965 cr/day; % days 98.3051; one-mil % 0.7713; max 1.9102.
@@ -231,7 +250,7 @@ Source: `stocks/INDIGRID/quarterly.csv` <- https://www.screener.in/company/INDIG
 
 ## 3. Return since the last rebalance
 
-- infra: -6.1% (2026-09-16 -> 2026-12-03); vs benchmark -12.8 pp; contribution -0.32 pp; peers (3) -2.5%; sub-sector -9.2 pp; stock-specific -3.6 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: -6.1% (2026-09-16 -> 2026-12-03); vs benchmark -12.8 pp; contribution -0.32 pp; sub-sector -9.2 pp; stock-specific -3.6 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/INDIGRID/Q2FY27/`)
 

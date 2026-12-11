@@ -1,45 +1,31 @@
 {
  "ticker": "ULTRACEMCO",
- "verdict": "fail",
- "checked_numbers": 46,
+ "verdict": "pass",
+ "checked_numbers": 58,
  "issues": [
   {
-   "check": 2,
-   "where": "KPI marks table, row 'EBITDA per tonne (ebitda_per_tonne)', mark A; Guidance and earnings quality, 'Misses in the last 4 quarters'",
-   "problem": "The card's own arithmetic shows Q2 EBITDA/t missed the company's own guidance, yet the mark is A. Mark rule (config/sectors/infra.yaml mark_rule_default): R = 'missed or cut guidance'; A = 'in line or mixed'. The card also says in 'Misses' that Q2 EBITDA/t 'overshot' the Q1 guide, so the mark contradicts the card.",
-   "evidence": "Pack s.4 Q1FY27 summary (call 2026-07, no page): Q1 EBITDA/t 'above INR1,200' and Q2 'sequential pressure of INR130 to INR140 per ton expected'. That implies about Rs 1,060 or more (d: 1,200 - 140). Deck p.3: Q2 Rs 974. Actual fall is at least Rs 226 (d: 1,200 - 974) against a guided 130-140. Card line 21 itself says 'Q2 landed at least Rs 86 below that'.",
-   "fix": "Re-mark ebitda_per_tonne R (missed the Q1 call's own sequential guide), or state a fact-based reason the Q1 guide does not count (for example, the Q1 call text shows the Rs 130-140 was not an EBITDA/t guide). If R, core tally becomes G 2, A 3, R 1."
-  },
-  {
-   "check": 3,
-   "where": "Lens: Rule result / Call: HOLD",
-   "problem": "If ebitda_per_tonne is R (check 2), the rule result is HOLD-REVIEW ('one core KPI R', config/action_rules.yaml infra.holdings), not HOLD. The card gives no deviation reason.",
-   "evidence": "action_rules.yaml: HOLD-REVIEW: 'one core KPI R'; HOLD only if 'none of the above'. Card says core marks G 2, A 4, R 0.",
-   "fix": "Recompute the call after the re-mark; if the call stays HOLD, give a factual deviation reason."
-  },
-  {
    "check": 8,
-   "where": "Next-quarter triggers 1 and 3",
-   "problem": "Triggers 1 and 3 have no date ('Q3FY27 results (date not in pack)'). Only trigger 2 has a date (31-Dec-26 / 31-Mar-27). Does not fail the card on its own.",
-   "evidence": "Card lines 112-114; pack has no Q3FY27 results date.",
-   "fix": "Give a window end date (for example, 'by the Q3FY27 results, expected by 2027-02-14 if the SEBI limit applies' only if sourced) or state 'date not known' once as the explicit gap; ideally anchor on a calendar date."
+   "where": "Next-quarter triggers, item 3 (net debt), date 30-May-2027 and threshold 'consolidated net debt at 31-Mar-2027'",
+   "problem": "The trigger fixes the guided 'below 1x by end of March' as March 2027, but the card's own text (KPI table net_debt row, line 23) and the pack guidance row say the year is not printed. The assumption is not labelled on the trigger. The date itself (30-May-2027) is a valid regulatory deadline.",
+   "evidence": "pack B guidance_net_debt_to_ebitda: 'fall below 1x by the end of March', note 'year not printed'; Plan concall bullet has no year.",
+   "fix": "Add 'assumed March 2027; year not printed in the guidance' to trigger 3."
   }
  ],
  "flags": [
   {
    "check": 10,
-   "where": "What the price assumes, table row 'GICS industry-group median P/E 19.67x'",
-   "note": "Peer-group median shown on the card. Cards do not compare with peers. The row is labelled as not the stock's own history, but it is still a peer comparison."
+   "where": "Data gaps, 'Conflicts shown, deck used' (line 83)",
+   "note": "Reopens conflicts the profile settled (consolidated vs grey volume growth 12.9% / 13.8%; grey capacity 210.1 vs 204.7 mtpa; section A: 'Values in this profile are the settled ones'). Deck number is used, so no number is wrong; the conflict text could be dropped. Deck EBITDA 3,721 vs screener 3,719 is shown as dropped, which is fine."
   },
   {
    "check": 10,
-   "where": "Return since the last rebalance: 'sub-sector -6.3 pp (the 13 peers returned 0.4%)'",
-   "note": "Peer return used in the attribution split. It comes from pack s.3 and is a return decomposition, not a KPI comparison; flagged only for the no-peer-comparison rule."
+   "where": "What the price assumes",
+   "note": "Method printed as 'proposed (awaiting manager approval)', matching pack C. All section-C numbers match (mcap 376,903; FY-end net debt 17,442; TTM EBITDA 18,244; EV/EBITDA 21.62x; P/E 5y avg 55.47x; mean EPS 231.06; P/E 42.82x; P/B 4.92; fwd P/E 40.4/32.6; div yield 1.96%). The deck-net-debt variant 21.95x is stated as (d) and arithmetic checks. Valuation is not used as a mark or as the reason for the call. No peer comparison on the card."
   },
   {
-   "check": 10,
-   "where": "What the price assumes, heading and method line",
-   "note": "Method printed as 'proposed (awaiting manager approval)', matching pack section C (PROPOSED). Section-C numbers (mcap 376,903; net debt 17,442; TTM EBITDA 18,244; EV/EBITDA 21.62x; P/E 42.8x; 5y-avg P/E 55.5x; 1.30x; P/B 4.92x; dividend yield 1.96%) match. The derived 21.95x (Sep-26 net debt) is arithmetic-correct. Valuation is not used as a mark or a call reason. Context only; no problem found."
+   "check": 1,
+   "where": "EBITDA per tonne row; Data gaps first bullet; Misses bullet",
+   "note": "Minor, not a fail. The Q1-call figures (Q1 'above INR 1,200', Q2 'pressure of INR 130-140 per ton') come from the pack s.4 Q1FY27 call summary, which gives no call date or page, so the R mark rests on a dated-by-quarter-only source. The card says it is a floor and the size of the miss is approximate."
   }
  ]
 }

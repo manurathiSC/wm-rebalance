@@ -3,11 +3,11 @@
  "name": "Anant Raj Ltd",
  "cycle": "2026Q4",
  "results_quarter": "Q2FY27",
- "built_on": "2026-12-10",
+ "built_on": "2026-12-11",
  "eligibility": {
   "all_pass": true,
   "failed": [],
-  "detail": "all hard checks pass; liquidity avg Rs 117.1 cr/day; soft screen fails (not hard): change_3m -0.2393 vs -0.17797, quality 0.9776 vs 0.98185, rs1yr 0.656 vs 0.7344, momentum 0.5387 vs 0.70165",
+  "detail": "all hard checks pass: liquidity % days 100 vs >=90; MF 3.0844% vs >=2.5; SDP 0.0594 vs <0.2; pledge n/a (none reported). Soft screens failing (not hard checks): change_3m -0.2393 vs -0.17797, quality 0.9776 vs 0.98185, rs1yr 0.656 vs 0.7344, momentum 0.5387 vs 0.70165",
   "banner": ""
  },
  "marks": [
@@ -16,35 +16,35 @@
    "kpi_id": "dc_capacity_mw",
    "shared": true,
    "mark": "A",
-   "number": "28 MW",
-   "guidance_or_trend": "Guide 63 MW by end FY27; ~28 MW for four quarters (pack s.9)",
-   "source": "deck p.10, 2026-10-28"
+   "number": "28 MW (Oct 2026)",
+   "guidance_or_trend": "guidance 63 MW by end FY27 (35 MW still to add, d); py/pq not disclosed",
+   "source": "deck p.10 (B row dc_capacity_mw)"
   },
   {
-   "kpi": "Contracted / pre-leased",
+   "kpi": "Contracted / pre-leased capacity",
    "kpi_id": "dc_contracted_mw",
    "shared": true,
    "mark": "n/d",
    "number": "not disclosed",
-   "guidance_or_trend": "none printed",
-   "source": "B row status not_disclosed"
+   "guidance_or_trend": "no py/pq",
+   "source": "B row dc_contracted_mw, not_disclosed"
   },
   {
    "kpi": "DC revenue / EBITDA",
    "kpi_id": "dc_revenue_ebitda",
    "shared": true,
-   "mark": "A",
-   "number": "Rs 115.41 cr DC revenue, no DC EBITDA",
-   "guidance_or_trend": "Q1 Rs 90 cr, Q2 FY26 Rs 35.47 cr (news 2026-09-25); FY target Rs 650 cr back-ended",
-   "source": "deck p.8, 2026-10-28"
+   "mark": "G",
+   "number": "Rs 115.41 cr (Q2 FY27); EBITDA not disclosed",
+   "guidance_or_trend": "pq 90.00 (d, 205.41-115.41), +28.2% QoQ; py 35.47 per news 25-Sep-2026",
+   "source": "deck p.8; news pack s.8"
   },
   {
    "kpi": "Capex and funding",
    "kpi_id": "dc_capex_funding",
    "shared": true,
    "mark": "A",
-   "number": "Rs 4,500 cr for 50 MW AP (Rs 90 cr/MW d)",
-   "guidance_or_trend": "funding split not printed; internal accruals per news 2026-09-25",
+   "number": "Rs 4,500 cr for 50 MW AP (Rs 90 cr/MW, d)",
+   "guidance_or_trend": "funding split not printed; no py/pq; cash Rs 2,150.39 cr at 30-Sep-2026",
    "source": "deck p.29"
   },
   {
@@ -52,18 +52,18 @@
    "kpi_id": "revenue_q2",
    "shared": false,
    "mark": "A",
-   "number": "Rs 661.53 cr, +4.87% YoY",
-   "guidance_or_trend": "Rs 631 cr Q1 and Sep-25; growth slowing 20% to 7% to 5%",
-   "source": "deck p.8; pack s.2"
+   "number": "Rs 661.53 cr",
+   "guidance_or_trend": "py 631, pq 631; +4.87% YoY; growth slowing 23,20,20,7,5%; no guidance",
+   "source": "deck p.8, p.5; quarterly.csv"
   },
   {
    "kpi": "EBITDA Q2",
    "kpi_id": "ebitda_q2",
    "shared": false,
    "mark": "G",
-   "number": "Rs 215.37 cr, +21.04% YoY",
-   "guidance_or_trend": "operating profit Rs 198 cr vs 168 cr YoY; incl other income",
-   "source": "deck p.8"
+   "number": "Rs 215.37 cr (incl. other income)",
+   "guidance_or_trend": "py 178; +21.04% YoY; operating profit 198 vs py 168, pq 183",
+   "source": "deck p.8, p.5; quarterly.csv"
   },
   {
    "kpi": "EBITDA margin",
@@ -71,26 +71,26 @@
    "shared": false,
    "mark": "G",
    "number": "31.72%",
-   "guidance_or_trend": "27.76% year ago",
+   "guidance_or_trend": "py 27.76%",
    "source": "deck p.8"
   },
   {
-   "kpi": "PBT",
+   "kpi": "PBT Q2",
    "kpi_id": "pbt_q2",
    "shared": false,
    "mark": "G",
-   "number": "Rs 187.78 cr, +14.20% YoY",
-   "guidance_or_trend": "Rs 164 cr Sep-25",
-   "source": "deck p.8"
+   "number": "Rs 187.78 cr",
+   "guidance_or_trend": "deck py not disclosed; code_pbt 188 vs py 164, pq 185",
+   "source": "deck p.8; quarterly.csv"
   },
   {
-   "kpi": "PAT",
+   "kpi": "PAT Q2",
    "kpi_id": "pat_q2",
    "shared": false,
    "mark": "G",
-   "number": "Rs 156.49 cr, +13.25% YoY",
-   "guidance_or_trend": "Rs 149 cr Q1",
-   "source": "deck p.8"
+   "number": "Rs 156.49 cr",
+   "guidance_or_trend": "py 138; +13.25% YoY; pq 149 (code)",
+   "source": "deck p.8, p.5; quarterly.csv"
   },
   {
    "kpi": "PAT margin",
@@ -98,25 +98,25 @@
    "shared": false,
    "mark": "G",
    "number": "23.05%",
-   "guidance_or_trend": "21.56% year ago",
+   "guidance_or_trend": "py 21.56%",
    "source": "deck p.8"
   },
   {
    "kpi": "DC revenue Q2",
    "kpi_id": "dc_revenue_q2",
    "shared": false,
-   "mark": "A",
-   "number": "Rs 115.41 cr",
-   "guidance_or_trend": "as dc_revenue_ebitda",
+   "mark": "G",
+   "number": "Rs 115.41 cr = 17.4% of revenue (d)",
+   "guidance_or_trend": "pq 90.00 (d); py not in deck",
    "source": "deck p.8"
   },
   {
    "kpi": "DC revenue H1",
    "kpi_id": "dc_revenue_h1",
    "shared": false,
-   "mark": "A",
+   "mark": "n/d",
    "number": "Rs 205.41 cr",
-   "guidance_or_trend": "as dc_revenue_ebitda",
+   "guidance_or_trend": "no py/pq printed",
    "source": "deck p.8"
   },
   {
@@ -125,26 +125,26 @@
    "shared": false,
    "mark": "A",
    "number": "Rs 1,293 cr",
-   "guidance_or_trend": "deck p.8 text prints 1,223.20 cr; conflict shown",
-   "source": "deck p.6 vs p.8"
+   "guidance_or_trend": "py 1,223; +5.7% (d); deck p.8 text garbled, chart used",
+   "source": "deck p.6, p.8"
   },
   {
    "kpi": "EBITDA H1",
    "kpi_id": "ebitda_h1",
    "shared": false,
    "mark": "G",
-   "number": "Rs 418.11 cr, +23.49% YoY",
-   "guidance_or_trend": "margin 31.44% vs 27.23%",
-   "source": "deck p.8"
+   "number": "Rs 418.11 cr",
+   "guidance_or_trend": "py 339; +23.3% (d)",
+   "source": "deck p.8, p.6"
   },
   {
    "kpi": "PAT H1",
    "kpi_id": "pat_h1",
    "shared": false,
    "mark": "G",
-   "number": "Rs 305.68 cr, +15.75% YoY",
-   "guidance_or_trend": "",
-   "source": "deck p.8"
+   "number": "Rs 305.68 cr",
+   "guidance_or_trend": "py 264; +15.8% (d)",
+   "source": "deck p.8, p.6"
   },
   {
    "kpi": "Operational DC capacity",
@@ -152,7 +152,7 @@
    "shared": false,
    "mark": "A",
    "number": "28 MW",
-   "guidance_or_trend": "as dc_capacity_mw",
+   "guidance_or_trend": "same as dc_capacity_mw",
    "source": "deck p.10"
   },
   {
@@ -161,7 +161,7 @@
    "shared": false,
    "mark": "A",
    "number": "63 MW target",
-   "guidance_or_trend": "35 MW to add by Mar-27",
+   "guidance_or_trend": "the guidance itself; back-ended, 35 MW to add",
    "source": "deck p.10, p.33"
   },
   {
@@ -169,17 +169,17 @@
    "kpi_id": "roe",
    "shared": false,
    "mark": "A",
-   "number": "9.6% FY26",
-   "guidance_or_trend": "10.2% FY25",
+   "number": "9.6% (FY26)",
+   "guidance_or_trend": "py 10.2% (FY25), lower",
    "source": "deck p.7"
   },
   {
    "kpi": "ROCE",
    "kpi_id": "roce",
    "shared": false,
-   "mark": "A",
-   "number": "9.3% FY26",
-   "guidance_or_trend": "rose per deck; prior not in pack",
+   "mark": "G",
+   "number": "9.3% (FY26)",
+   "guidance_or_trend": "py 8.8% (FY25), higher",
    "source": "deck p.7"
   },
   {
@@ -187,35 +187,35 @@
    "kpi_id": "net_debt",
    "shared": false,
    "mark": "G",
-   "number": "Rs 50 cr FY25 (deck); net cash Rs 1,545.7 cr at 2026-03-31",
-   "guidance_or_trend": "FY24 Rs 306 cr; cash Rs 2,150.39 cr at 2026-09-30",
-   "source": "deck p.7; pack C"
+   "number": "Rs 50 cr (FY25, stale)",
+   "guidance_or_trend": "py Rs 306 cr (FY24); later: net cash Rs 1,546 cr at 31-Mar-2026",
+   "source": "deck p.7; pack s.1"
   },
   {
    "kpi": "Dividend",
    "kpi_id": "dividend_pct_fv",
    "shared": false,
    "mark": "G",
-   "number": "50% of FV FY26",
-   "guidance_or_trend": "36.5% FY25",
+   "number": "50% of FV (FY26)",
+   "guidance_or_trend": "py 36.50% (FY25)",
    "source": "deck p.7"
   },
   {
    "kpi": "Land bank",
    "kpi_id": "land_bank",
    "shared": false,
-   "mark": "A",
-   "number": "~320 acres",
-   "guidance_or_trend": "no comparison in pack",
+   "mark": "n/d",
+   "number": "about 320 acres",
+   "guidance_or_trend": "no comparator printed",
    "source": "deck p.14"
   },
   {
    "kpi": "Completed area",
    "kpi_id": "completed_area",
    "shared": false,
-   "mark": "A",
+   "mark": "n/d",
    "number": "11.30 msf",
-   "guidance_or_trend": "no comparison in pack",
+   "guidance_or_trend": "no comparator printed",
    "source": "deck p.14"
   },
   {
@@ -223,17 +223,26 @@
    "kpi_id": "commercial_leasable_claim",
    "shared": false,
    "mark": "A",
-   "number": "1.92 msf fully leased",
-   "guidance_or_trend": "conflicts with deck p.23-24 (0.72 msf d)",
-   "source": "deck p.34 vs p.23"
+   "number": "1.92 msf 'fully leased'",
+   "guidance_or_trend": "conflict: p.23-24 listed areas sum 0.72 msf (d)",
+   "source": "deck p.34 vs p.23-24"
+  },
+  {
+   "kpi": "Balance sheet",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "G",
+   "number": "net cash Rs 1,546 cr (31-Mar-2026); cash Rs 2,150.39 cr (30-Sep-2026)",
+   "guidance_or_trend": "gross debt FY25 482 -> FY26 681",
+   "source": "pack s.1; DB freeze 04-Dec-2026"
   },
   {
    "kpi": "Cash flow",
-   "kpi_id": "cashflow_fy26",
+   "kpi_id": "workbook_cfo",
    "shared": false,
    "mark": "A",
-   "number": "FY26 CFO Rs -435 cr, FCF Rs -638 cr",
-   "guidance_or_trend": "FY25 CFO Rs 97 cr, FCF Rs 20 cr",
+   "number": "FY26 CFO -435 cr, FCF -638 cr",
+   "guidance_or_trend": "FY25 CFO 97, FCF 20; no H1 FY27 in pack",
    "source": "pack s.1 workbook"
   },
   {
@@ -241,9 +250,9 @@
    "kpi_id": "code_net_profit",
    "shared": false,
    "mark": "G",
-   "number": "Rs 156 cr, EPS 4.36",
-   "guidance_or_trend": "Rs 138 cr, EPS 4.02 year ago",
-   "source": "quarterly.csv 2026-12-09"
+   "number": "Rs 156 cr; EPS 4.36",
+   "guidance_or_trend": "py 138 / 4.02; pq 149 / 4.16",
+   "source": "quarterly.csv, screener.in, 09-Dec-2026"
   }
  ],
  "return": {
@@ -256,20 +265,21 @@
  },
  "valuation": {
   "status": "proposed",
-  "primary": "nav, presales_vs_guide (cross-check pb, implied_dc_value)",
-  "numbers": "mcap Rs 16,091.9 cr; P/B 2.78x; P/E 26.84x vs median 23.63x; P/E on 5y avg EPS 52.26x; EV/EBITDA TTM 20.26x (net cash at 2026-03-31); div yield 0.22% (workbook 2026-12-02)",
-  "reading": "NAV, pre-sales and implied DC value not computed. Motilal DC arm value Rs 12,300 cr (manager comment, Sep-26) is 76% of market cap (d); what DC EBITDA and contracted MW does that need?"
+  "primary": "NAV and pre-sales vs guide (cross-check: P/B, implied DC value); group P/E and EV/EBITDA not used",
+  "numbers": "mcap Rs 16,091.9 cr (02-Dec-2026); net cash Rs 1,545.7 cr (31-Mar-2026); EV Rs 14,546.2 cr; P/B 2.78; P/E 26.8; fwd P/E 22.2 / 17.3; EV/EBITDA TTM 20.26 (not the profile method); div yield 0.22%",
+  "reading": "market cap less Motilal's Rs 12,300 cr DC arm value (as relayed in mgr comment, Sep-2026) leaves 3,791.9 cr (d) for residential, land and net cash; does the price need 63 MW and a much higher DC revenue to hold?"
  },
  "gaps": [
-  "concall Q2FY27 not posted",
-  "no Q2FY27 broker report",
-  "dc_contracted_mw not disclosed; no DC EBITDA or rent per MW",
-  "net debt after Mar-2026; receivables and working capital",
-  "NAV, pre-sales vs guide, implied DC value not computed; demerger record date",
-  "code_pledged_pct not_found",
-  "H1 revenue deck p.6 1,293 vs p.8 1,223.20",
+  "Q2FY27 concall not posted",
+  "no Q2FY27 broker report (Motilal Q1FY27 Buy TP 710 only)",
+  "dc_contracted_mw not disclosed",
+  "DC EBITDA and rent per MW not printed",
+  "DC revenue py/pq not printed in deck (py from news; pq derived)",
+  "deck PBT py/pq not disclosed (code_pbt used)",
+  "net debt after FY25 not in deck; Sep-2026 debt not in pack",
+  "receivables and H1 FY27 cash flow not in pack",
   "leasable area conflict deck p.34 vs p.23-24",
-  "DC share of EBITDA 35% and capex Rs 3,000 cr from manager comment only"
+  "QS: MGS, RSS, BOS, BRS NA"
  ],
  "lenses": [
   {
@@ -286,58 +296,58 @@
      "broker": "D",
      "news": "A"
     },
-    "quote": "Operationalized data centre campuses (combined capacity) | 28 MW; Revenue from Data Center, Infrastructure and Allied services stood at Rs 115.41 Cr.",
-    "source": "Q2FY27 deck p.10, p.8; news 2026-09-25"
+    "quote": "Operationalized data centre campuses (combined capacity) | 28 MW | two data Centre campuses operationalized; Revenue from Data Center, Infrastructure and Allied services stood at ₹ 115.41 Cr. (DC share 17.4% of Q2 revenue, d)",
+    "source": "deck Q2FY27 p.10, p.8; news 25-Sep-2026"
    },
    "mechanical_call": "HOLD",
-   "rule_fired": "no core KPI R, hard checks pass, tier medium on A evidence, no prior tier",
+   "rule_fired": "HOLD: no core KPI R, no hard check fails, tier medium with A-grade evidence",
    "call": "HOLD",
    "deviation_reason": "",
-   "why": "DC revenue up 28.2% QoQ (d) to Rs 115.41 cr; margin and net cash support the build.",
-   "worry": "Live capacity still 28 MW against 63 MW due by March 2027; no contracted MW disclosed.",
+   "why": "DC is a medium-tier, growing share of revenue (Rs 90.00 cr to Rs 115.41 cr QoQ, d), profit marks green, 63 MW guidance kept.",
+   "worry": "28 MW still live with 35 MW to add by 31-Mar-2027; no concall, contracted MW or funding split.",
    "vs_weakest": "",
    "triggers": [
     {
-     "text": "Q3 FY27 deck still 28 MW, or below 63 MW by 31 Mar 2027",
+     "text": "Operational IT load still 28 MW or no dated plan for the 35 MW at Q3 FY27 results",
      "kpi": "DC capacity",
      "kpi_id": "dc_capacity_mw",
      "kpi_shared": true,
-     "threshold": "28 MW unchanged at Q3 deck; <63 MW at 31 Mar 2027",
-     "date": "2027-03-31",
+     "threshold": "operational MW above 28 or a dated delivery plan",
+     "date": "14-Feb-2027",
      "action": "REVIEW"
     },
     {
-     "text": "Q3 FY27 DC revenue below Q2",
-     "kpi": "DC revenue / EBITDA",
-     "kpi_id": "dc_revenue_ebitda",
+     "text": "Q4 FY27 operational IT load below 63 MW or the 63 MW target cut or deferred (EXIT if core DC KPI is R a second quarter running and target is cut)",
+     "kpi": "DC capacity target FY27",
+     "kpi_id": "dc_capacity_target_fy27",
      "kpi_shared": true,
-     "threshold": "< Rs 115.41 cr",
-     "date": "Q3 FY27 results",
+     "threshold": "63 MW by end FY27",
+     "date": "30-May-2027",
      "action": "REVIEW"
     },
     {
-     "text": "Group housing licence (guided Q3) not received or demerger NOCs pending",
-     "kpi": "event",
-     "kpi_id": "",
-     "kpi_shared": false,
-     "threshold": "licence not in Q3 deck",
-     "date": "Q3 FY27 results",
+     "text": "Equity raise (QIP), or cash and ST investments below Rs 2,074 cr at 31-Dec-2026 (a fall larger than the H1 fall of Rs 76 cr, d), or group housing licence not received by 31-Dec-2026",
+     "kpi": "Capex and funding",
+     "kpi_id": "dc_capex_funding",
+     "kpi_shared": true,
+     "threshold": "no QIP; cash >= Rs 2,074 cr (d: 2,150.39 - 76; proposed cut-off); licence received in Q3 (deck p.9)",
+     "date": "14-Feb-2027",
      "action": "REVIEW"
     }
    ],
    "thesis": {
-    "line": "Delhi-NCR developer whose DC and cloud arm is the theme asset; stays while DC revenue and live MW grow and residential cash can fund the build",
+    "line": "A Delhi-NCR developer whose data-centre and cloud arm (28 MW live, 63 MW targeted by end FY27, to be demerged into Ashok Cloud) is the DC-theme exposure, funded by the residential business.",
     "drivers": [
-     "live MW toward 63 MW (dc_capacity_mw)",
-     "DC revenue growth (dc_revenue_ebitda)",
-     "funding from residential cash and net cash (dc_capex_funding)",
-     "contracted MW disclosed (dc_contracted_mw)"
+     "DC capacity ramp to 63 MW (dc_capacity_mw)",
+     "DC revenue growth (dc_revenue_ebitda: 115.41 Q2, 90.00 Q1 d)",
+     "Capex funded from residential cash flow and cash on hand (dc_capex_funding)",
+     "Demerger into Ashok Cloud 1:1 (deck p.12)"
     ],
     "kill_criteria": [
-     "tier below medium with no dated DC order in two quarters",
-     "live MW unchanged through FY27 with target cut",
-     "equity raise to fund DC gap",
-     "governance event"
+     "63 MW target cut or missed with a second R on the capacity KPI",
+     "DC share of revenue below 5% or no dated DC capacity/order in two quarters",
+     "QIP that dilutes to plug the capex gap",
+     "post-demerger listed entity fails the tier test (re-run on Ashok Cloud)"
     ],
     "status": "proposed",
     "proposed_new": ""

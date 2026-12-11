@@ -1,0 +1,867 @@
+# KPI COMPARATOR FORM: SCHNEIDER
+ticker: SCHNEIDER
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract_cmp/SCHNEIDER.csv
+output_columns: ticker,kpi_id,py_value,py_period,py_source_file,py_page,pq_value,pq_period,pq_source_file,pq_page,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt (deck) pages 1-19 (19 page markers)
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/OverallSummary_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json (concall_summary) NO page markers: leave page empty
+
+## Rows to fill: the current value is already fetched. Find the SAME line a year ago (py) and in the previous quarter (pq).
+kpi_id | unit | current period | current value | basis | current page (file: page)
+orders_quarter | Rs cr | Q2 FY27 | 1265 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+orders_h1 | Rs cr | H1 FY27 | 2180 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+order_backlog | Rs cr | Sep-26 | 2701 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+sales_quarter | Rs cr | Q2 FY27 | 779 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 17
+sales_h1 | Rs cr | H1 FY27 | 1,430 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 18
+ebit_margin | % | Q2 FY27 | 7.2% | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 17
+ebit_margin_h1 | % | H1 FY27 | 6.2% | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 18
+material_cost_pct | % | Q2 FY27 | 65.3% | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 17
+pat_quarter | Rs cr | Q2 FY27 | 30 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 17
+pat_h1 | Rs cr | H1 FY27 | 42 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 18
+export_share | % | not stated in summary | 12% to 13% | not stated | cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json: -
+pass_through_protectable | % | Q2 FY27 call | 20% to 25% | project business | cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json: -
+kmvc_capacity | units per year | planned (up to) | 3.75 lakh | not stated | cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json: -
+data_centre_operating_gw | GW | current | ~1.6 | market | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 5
+order_inflow | % YoY | Q2 FY27 | 50.9% | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+order_book | Rs cr | Q2 FY27 | 2701 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+revenue_growth | % | Q2 FY27 | 19.8% | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 17
+ebitda_margin | % | Q2 FY27 | 8.4% | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 17
+capacity_expansion | Rs cr | Q2 FY27 | 211 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+order_inflow_book | Rs cr | Q2 FY27 | 1265 | not stated | cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt: 16
+capacity_additions | units per year | Q2 FY27 | 3.75 lakh | not stated | cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json: -
+
+## END OF FORM. The source text starts below.
+
+# INPUT PACK: SCHNEIDER
+ticker: SCHNEIDER
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: deck+concall
+built_on: 2026-12-11
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt | deck | Q2FY27 | 2026-11 (screener call month)
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/OverallSummary_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.txt | concall_summary | Q2FY27 | 2026-11-12
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json | concall_summary | Q2FY27 | 2026-11-12
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json | concall_summary | Q2FY27 | 2026-11-12
+- cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json | concall_summary | Q2FY27 | 2026-11-12
+
+===== FILE: cycles/2026Q4/stocks/SCHNEIDER/screener/Q2FY27/ppt_Nov_2026.txt (deck) =====
+--- page 1 ---
+schneider-infra.in 
+ 
+Schneider Electric Infrastructure Limited 
+Corporate Office: 15th Floor, DT-4, DLF Downtown, Phase 3, Sector 25A, Gurugram, Haryana – 122002  
+Tel. +91 9228078000 
+Registered Office: Milestone 87, Vadodara-Halol Highway, Village Kotambi, Post Office Jarod, 
+Vadodara-391510 Gujarat, India | Tel. +91 0266866200 
+CIN: L31900GJ2011PLC064420 
+ 
+ 
+ 
+SEIL/Sec./SE/2026-27/60 
+ 
+ 
+ 
+ 
+ 
+ 
+November 6, 2026 
+ 
+The Manager  
+ 
+ 
+ 
+ 
+ 
+The Secretary  
+ 
+ 
+Listing Department   
+ 
+ 
+ 
+ 
+BSE Limited  
+ 
+ 
+National Stock Exchange of India Ltd 
+ 
+ 
+Phiroze Jeejeebhoy Towers,  
+Exchange Plaza, Bandra Kurla Complex 
+ 
+ 
+Dalal Street 
+Bandra (East), MUMBAI  400 051 
+ 
+ 
+ 
+MUMBAI 400 001 
+ 
+ 
+Fax # 022-2659 8237/8238/8347/8348 
+ 
+ 
+Fax # 022-2272 3121/2037/2039 
+Symbol: SCHNEIDER  
+ 
+ 
+ 
+ 
+Scrip Code No. 534139 
+ 
+ 
+Sub: Investor Presentation on Unaudited Financial Results for 2nd quarter and half year ended on 
+September 30, 2026 
+ 
+Dear Sir(s)/ Madam, 
+ 
+In continuation of our letter no. SEIL/Sec./SE/2026-27/55 dated November 2, 2026, regarding schedule 
+of investor conference call, please find enclosed herewith the investor call presentation on the 
+Company’s Unaudited Financial Results for the 2nd quarter and half year ended on September 30, 2026, 
+approved by the Board of Directors at their meeting held on November 5, 2026.   
+ 
+This 
+presentation 
+will 
+be 
+made 
+available 
+on 
+the 
+Company’s 
+website 
+i.e. 
+https://infra-
+in.se.com/en/investor/annual-reports-financials/. 
+ 
+We request you to kindly take the above on record. 
+ 
+ 
+Thanking you. 
+ 
+Yours Sincerely, 
+ 
+For Schneider Electric Infrastructure Limited 
+ 
+ 
+ 
+(Sumit Goel) 
+Company Secretary & Compliance Officer 
+ 
+ 
+ 
+ 
+SUMIT 
+GOEL
+Digitally signed by 
+SUMIT GOEL 
+Date: 2026.11.06 
+11:40:40 +05'30'
+
+--- page 2 ---
+Schneider Electric Infrastructure Limited
+Q2 FY27
+6th Nov, 2026
+
+--- page 3 ---
+The Recognition that reflects our…
+Indian Chamber of Commerce
+ for Excellence in  Sustainability 
+manufacturing –corporate 
+CRISIL ESG Rating
+“STRONG” RATING
+Golden Peacock Award
+ for Corporate Governance - 2026
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 2
+
+--- page 4 ---
+…the                         Continues
+Won Two prestigious awards at the Bharat Electricity PowerGen India 
+Utility Week 2026 Awards
+Energy Technology 
+Partner of the year
+Digital Transformation Partner 
+of the Year - Distribution
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 3
+
+--- page 5 ---
+India’s Growth Story: Sustained Demand despite Volatility
+Near-term headwinds persist, but four structural mega trends underpin India’s long-term growth
+Energy Transition
+AI & Digitalization
+Urbanization
+Make in India
+Macro Snapshot
+Headwinds
+GDP Q1 FY27: 7.8% 
+2030(F): 6.8–7.2% YoY
+PRIVATE CAPEX: $1.05 Tn
+Manufacturing + Electricity Share: 74%
+PER CAPITA ELECTRICITY
+~1.5MWh → 2MWh (2030) 
+Fx Fluctuations
+Rupee ▼
+Commodity Inflation
+*Cu1    ▲
+*Al2     ▲
+*Steel  ▲ 
+Repo Rate
+▲
+▪
+Non fossil Fuel : 300 GW → 500 GW 
+▪
+BESS: ~9 GWh -> 208 GWh
+▪ Installed DC8 Capacity: ~1.6 GW → 8 GW
+▪ AI Contribution to GDP: $17.5Bn → $500 Bn
+▪ EV Penetration: ~8% → 30% 
+▪ Vande Bharat : 164 → 800  Trainsets 
+▪
+Manufacturing Sector’s contribution to 
+GDP:  15% → 25% 
+▪
+ Merchandise Exports: $450 Bn → $1 Tn 
+Renewables
+E-Mobility
+Data Centers
+Power T&D
+Transportation
+Semicon
+E&C
+MMM
+Strategic Pillars for Growth
+Supported by
+Supported by
+Supported by
+Supported by
+Mobile Phone Manufacturing Scheme | PLI11 
+schemes  |  ECMS12  |  ISM 13 2  |  Rare Earth 
+corridors  |  BHAVYA Rasayan Scheme
+Smart Cities  |  Railway capex  |  High-
+Speed Rail Corridors  | FAME10 1&2 |  PM 
+E-Drive
+DPDP9 Act  |  National Data Center 
+Policy (draft)  |  Tax holidays  | India 
+AI Mission 
+Pradhan Mantri Surya Sarovar Yojana  
+RDSS 3 | India Energy Stack | GEC4 –III Draft 
+NEP5’26  |  VGF6 for BESS  |  ISTS7 Waivers
+Power T&D
+1. Copper 2. Aluminium 3. Revamped Distribution Sector Scheme 4. Green Energy Corridors 5. National Electricity Plan 6. Viability Gap Funding 7. Inter state transmission 
+System 8. Data Centers 9. Digital Personal Data Protection Act 10. Faster adoption & Manufacturing of Hybrid & Electric Vehicles 11. Production Linked Incentives 12. 
+Electronics Components Manufacturing Scheme 13. India Semicon Mission
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 4
+
+--- page 6 ---
+Our Wins
+
+--- page 7 ---
+Capturing the Next Wave of Growth
+Transformers, Automation 
+panels and Circuit breakers 
+Renewables
+▪
+Winning in the Evolving Energy 
+Landscape through differentiated 
+solutions 
+MV switchgear panels & 
+Transformers
+▪
+Landmark Front-End Fab win, 
+driven by tailored solutions 
+Semiconductors
+Integrated MV skid solution & 
+Transformers
+▪
+Technology-led differentiation 
+driving strategic wins with leading 
+Data Center customers
+Data Centers
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 6
+
+--- page 8 ---
+Strengthening Manufacturing & Make in India 
+Battery
+Metals
+Materials
+Automotive
+Defence
+Plant Operations & 
+Lifecycle Services
+MV switchgear Panels
+E-house 
+Compact 
+Substation Solutions
+Advanced 
+Transformers
+▪
+Winning through 
+Compact solutions 
+for a strategic client
+▪
+Penetration of our 
+Innovative solutions 
+in defence segment
+▪
+Unlocking growth 
+through multi-year 
+lifecycle solutions
+▪
+Largest E-House order 
+secured through 
+differentiated solution
+▪
+Major order for AIS 
+panels from a leading 
+aluminium refinery
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 7
+
+--- page 9 ---
+Powering India’s Urban Transformation
+Circuit Breakers
+▪
+Penetration of our circuit breakers in 
+water segment
+MV switchgear panels &
+ Protection Solutions
+▪
+Advancing our presence in 
+Thermal Power generation through 
+innovative solutions
+Automation panels
+▪
+Enabling smarter metro operations 
+through our digital solutions
+Thermal Power Plant 
+Urban Transportation
+Water
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 8
+
+--- page 10 ---
+Our Brand, CSR & Sustainability…
+
+--- page 11 ---
+ Dominant presence in top exhibitions & Media Coverage 
+Driving Thought Leadership…
+SEIL as Energy Technology Partner at top industry events
+Bharat Electricity
+POWERGEN India
+SEMICON India, 
+Yashobhoomi
+CII 6th Power 
+Conclave
+Industry panel discussion at 
+EU Chambers
+SEIL Shaping Industry Conversations
+Press feature
+Schneider to create 
+an intelligent 
+energy ecosystem
+ET Energy World
+Schneider Electric, 
+BRPL deploy India’s 
+first SF6-free smart 
+RMU pilot
+Business Standard
+India’s transmission 
+grid beat back 
+summer surge, but 
+capacity risks remain
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 10
+
+--- page 12 ---
+140 +
+ Participants 
+Strong 
+leadership presence
+Unveiling of
+EvoPacT 𝗛𝗩𝗫 breaker
+Unveiling of EvoPacT HVX breaker 
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 11
+
+--- page 13 ---
+Native best-in-class sensing
+Embedded sensors for CB 
+health trend visibility
+CB health monitoring
+Monitor vacuum interrupters 
+and mechanism health
+Up to 40% less maintenance
+EcoCare's indexes help reduce 
+maintenance
+Longer service life
+Up to 2x more operations 
+for lasting performance
+Evolving from conventional circuit protection to intelligent, condition-based asset management
+EvoPacT 𝗛𝗩𝗫 36kV breaker
+Operate beyond the arc-flash zone 
+Nearby or remote operation helps 
+reduce risks
+More uptime
+Detect thermal 
+hotspots and 
+breaker 
+misalignment to 
+avoid downtime
+Sustainable 
+Switching 
+Latest vacuum 
+CB
+technology 
+without SF6 gas
+Solar 
+Data Centers 
+BESS 
+Semiconductors 
+Key Features 
+End-Users
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 12
+
+--- page 14 ---
+Advancing our journey towards Sustainability
++5 CSV’s
+Skill Development
+Youth trained on electrical 
+skills through 16 skill centres
+Community Center 
+Electrification
+Gender Diversity
+Workplace Safety
+CO2 Emissions
+100%
+19.6%
+Of workforce comprising of 
+women
+1
+Recordable accidents
+(Sep’26)
+Recognitions
+ICC Award- 
+Excellence in 
+Sustainability 2026
+Electricity sourced from Renewables
+Including On-site solar & RECs
+1908*
+319000+**
+Beneficiaries from electrification 
+of 32 community centres (CHC, 
+PHC, Anganwadi etc)
+*For Skill Development , the data is a cumulative figure for past 2 financial years
+**For Electrification, the data is a cumulative figure for past 3 financial years
+CRISIL ESG
+“STRONG”
+ Rating
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 13
+
+--- page 15 ---
+Financial Performance
+
+--- page 16 ---
+ORDERS
+H1 - ₹ 2180 Cr.
++24.7% YoY
+SALES
+H1 - ₹ 1430 Cr.
++12.5% YoY
+EBIT
+H1 – 6.2 % to sales 
+Highlights
+Record quarterly orders
+Highest-ever Order bookings in 
+a Quarter. Significant 
+contribution from emerging 
+sectors.
+KMVC Capacity Expansion
+Capex Investment of INR 211 
+Crores to increase capacity of 
+Vacuum Interrupter and Breakers
+Q2 - ₹ 1265 Cr.
++50.9% YoY
+Q2 - ₹ 779 Cr.
++19.8% YoY
+Q2 – 7.2 % to sales 
+All Values are in INR
+Robust Orders and Strong Sales Define SEIL's H1'FY27; 
+Investments in Capacity and Excellence in Sustainability Continue
+Backlog and Sales
+Order Backlog INR 2701 Cr. 
+(+49.6% YoY)
+Strong execution of orders. 
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 15
+
+--- page 17 ---
+All Values are in INR
+P&L Statement – Q2’FY27
+INR Cr.
+% to Sales
+INR Cr.
+% to Sales
+Sales
+779
+         
+650
+         
+19.8%
+Other Income
+5
+             
+0.6%
+4
+             
+0.7%
+11.7%
+Total Sales
+784
+         
+655
+         
+19.8%
+Material Costs
+509
+         
+65.3%
+397
+         
+61.0%
+28.3%
+Gross/ Material Margin
+275
+         
+35.3%
+258
+         
+39.7%
+6.6%
+Employee Costs 
+98
+           
+12.6%
+79
+           
+12.1%
+25.2%
+Other Expenses
+112
+         
+14.3%
+91
+           
+14.0%
+22.4%
+EBITDA
+65
+          
+8.4%
+88
+          
+13.6%
+-26.2%
+Depreciation
+9
+             
+1.2%
+7
+             
+1.1%
+30.7%
+EBIT
+56
+          
+7.2%
+81
+          
+12.5%
+-31.0%
+Finance Cost
+15
+           
+2.0%
+11
+           
+1.7%
+36.7%
+Profit before Exceptional Items and tax
+41
+          
+5.2%
+70
+          
+10.8%
+-42.1%
+Exceptional Items
+-
+          
+0.0%
+-
+          
+0.0%
+Profit Before Tax
+41
+          
+5.2%
+70
+          
+10.8%
+-42.1%
+Total Tax Expense
+11
+           
+1.4%
+18
+           
+2.7%
+-38.4%
+Profit After Tax 
+30
+          
+3.8%
+52
+          
+8.0%
+-43.3%
+Oth. Comprehensive Income/(Loss)
+2
+             
+0.3%
+2
+             
+0.3%
+8.3%
+Total Comprehensive Income
+32
+          
+4.1%
+54
+          
+8.3%
+YoY (%) 
+Particulars
+Q2'FY27
+Q2'FY26
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 16
+Sales:
+Order conversion into sales is 
+progressing well and project 
+execution has picked up.
+Profitability:
+Profitability impacted by 
+commodity price volatility and 
+the lag in passing on higher 
+input costs.
+Margins are improving 
+sequentially from Q1 FY27.
+
+--- page 18 ---
+All Values are in INR
+P&L Statement – H1’FY27
+INR Cr.
+% to Sales
+INR Cr.
+% to Sales
+Sales
+1,430
+      
+1,272
+      
+12.5%
+Other Income
+12
+           
+0.8%
+9
+             
+0.7%
+35.8%
+Total Sales
+1,442
+      
+1,281
+      
+12.5%
+Material Costs
+930
+         
+65.0%
+781
+         
+61.4%
+19.0%
+Gross/ Material Margin
+512
+         
+35.8%
+499
+         
+39.2%
+2.7%
+Employee Costs 
+198
+         
+13.8%
+165
+         
+13.0%
+19.8%
+Other Expenses
+209
+         
+14.6%
+172
+         
+13.5%
+21.2%
+EBITDA
+106
+         
+7.4%
+162
+         
+12.7%
+-34.5%
+Depreciation
+18
+           
+1.3%
+14
+           
+1.1%
+28.6%
+EBIT
+88
+          
+6.2%
+148
+         
+11.6%
+-40.4%
+Finance Cost
+31
+           
+2.1%
+22
+           
+1.7%
+38.7%
+Profit before Exceptional Items and tax
+58
+          
+4.0%
+126
+         
+9.9%
+-54.3%
+Exceptional Items
+-
+          
+0.0%
+-
+          
+0.0%
+Profit Before Tax
+58
+          
+4.0%
+126
+         
+9.9%
+-54.3%
+Total Tax Expense
+15
+           
+1.1%
+32
+           
+2.5%
+-52.3%
+Profit After Tax 
+42
+          
+2.9%
+94
+          
+7.4%
+-55.0%
+Oth. Comprehensive Income/(Loss)
+2
+             
+0.1%
+3
+             
+0.2%
+-36.5%
+Total Comprehensive Income
+44
+          
+3.1%
+96
+          
+7.6%
+Particulars
+H1'FY27
+H1'FY26
+YoY (%) 
+Schneider Electric Infrastructure Limited 
+Q2 FY27 | Page 17
+
+--- page 19 ---
+Advancing Energy Tech
+
+===== FILE: cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/OverallSummary_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.txt (concall_summary) =====
+Management’s message was one of clear demand recovery, tempered by ongoing cost pressure and a cautious view on margins. Order inflows accelerated sharply, with H1 inflows up 25% and Q2 intake rising more than 50% year on year on a like-to-like basis, while quarterly bookings of INR 1,265 crore reflected broad-based momentum rather than a single large order. Sales also improved, rising close to 20% in the quarter to about INR 780 crore, and EBIT margin rebounded to 7.2% from roughly 4% in Q1. At the same time, management said gross margins remain under strain from commodity inflation, especially copper, transformer oil and steel, and PAT fell to INR 30 crore from INR 52 crore because of input costs. They stressed limited protection from pass-through clauses, though they continue to seek escalation mechanisms where possible. Against a constructive India capex backdrop, management approved capacity expansion at KMVC and continued scaling Kolkata. For the near term, they expect higher revenue to provide some operating leverage in H2, even as inflationary pressure and timing-related lumpiness persist.
+
+===== FILE: cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Pos_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json (concall_summary) =====
+- External Recognition in Governance, Sustainability, and ESG: The company received multiple forms of external validation during the period, including recognition for excellence in corporate governance, sustainability manufacturing, and ESG performance. It was awarded the Golden Peacock Award for governance, recognized by the Indian Chamber of Commerce for sustainable manufacturing, and reassessed by CRISIL as a strong ESG player. Additional awards at major industry forums further reinforced the company’s credibility and visible standing with external stakeholders.
+- Strong India Demand Backdrop and Structural Capex Tailwinds: Management described the India environment as constructive, with sustained demand despite headwinds and support from recent GDP growth of 7.8% and expected growth of 6.5% to 7%. Private capex of about INR1 trillion was highlighted as especially favorable because roughly three-fourths is concentrated in manufacturing and electricity, which are core exposure areas for the company. Rising electricity consumption and broader infrastructure investment were presented as structural tailwinds that should support future orders and execution.
+- Multiple Long-Term Growth Themes Supporting Future Demand: The company sees several secular India growth drivers aligning in its favor, including energy transition, AI and digitalization, urbanization, and Make in India. Management pointed to expanding non-fossil capacity, government-backed storage and grid programs, and strong digital infrastructure buildout, including data centers expected to grow from about 1.5-1.6 GW to 7-8 GW over the next few years. It also cited urbanization, rail expansion, EV adoption, and manufacturing expansion as multi-year catalysts that should broaden demand across its portfolio.
+- Participation in High-Opportunity End Markets and Project Wins: The company is already converting strategic growth themes into execution through project wins in semiconductors, data centers, renewables, and industrial infrastructure. It supplied a full powertrain for a semiconductor application, delivered a skid-mounted station for a data center in West India, and contributed equipment for a renewables project, while also serving multiple industrial and infrastructure customers through India-made solutions. These wins indicate traction in emerging, higher-value segments and support the company’s positioning as a preferred technology and solutions partner.
+- Technology Leadership and Product Innovation: The company strengthened its product leadership with the launch and production start of one of its most advanced breakers at the Kolkata plant. Management described the product as fully digitalized and sensorized, with twice the life of comparable industry offerings, twice the number of operations, and 40% lower maintenance costs. This innovation should enhance competitiveness, support premium positioning, and potentially create a new market benchmark over time.
+- Renewable Operations and Social Progress: The company’s sustainability profile remains strong, with all sites already powered by 100% renewable energy. It also showed progress on inclusion, with gender diversity rising to nearly 20%, and continued investment in community and skill-development initiatives. These developments reinforce its responsible-business positioning and strengthen its ESG narrative with customers, investors, and other stakeholders.
+- Improving Order Momentum and Revenue Recovery: Quarterly operating momentum improved meaningfully, with H1 order inflows up 25% and Q2 orders rebounding strongly, including more than 50% year-on-year growth on a like-for-like basis. Revenue also recovered after a Q1 execution lag, rising nearly 20% year on year in the quarter and 12.5% in the first half. This indicates better conversion of demand into sales and supports a healthier growth trajectory heading into the second half.
+- Margin Recovery and H2 Operating Leverage Potential: Operating performance improved sequentially, with EBIT margin rising to 7.2% in Q2 from about 4% in Q1, signaling better execution and operating leverage. Management expects H2 to benefit from stronger revenue and leverage across the cost base, which should help absorb earlier commodity and inflationary pressure. While cost headwinds remain, the improved run-rate suggests a more favorable earnings setup ahead.
+- Large Data Center Opportunity with Visible Pipeline: Management remains highly constructive on India’s data center market, viewing it as a structurally strong long-term opportunity supported by rising data usage, limited current AI penetration, and policy support under the DPDP framework and MeitY guidelines. It cited a potential expansion from about 1.6-1.7 GW today to roughly 6.5-8 GW by 2030, with about 2.5-3 GW already at or beyond financial closure and under execution. This provides both near-term visibility and a substantial multi-year growth runway.
+- Export Capability and Capacity Expansion to Meet Demand: The company said its export-oriented infrastructure and capex programs are on track and that export business should come through as planned, with exports already contributing around 12% to 13% of revenue. It also kept expanding its Kolkata medium-voltage components facility in response to stronger-than-expected demand, increasing capacity multiple times up to 3.75 lakh units per year. This shows both a scalable manufacturing base and management’s willingness to invest ahead of demand, which should support future growth and operating leverage.
+- RDSS and Policy-Driven Power Infrastructure Opportunity: Management sees continued opportunity in the RDSS scheme and broader policy-backed power infrastructure spending, estimating that only about INR 18,000 crore of the annual RDSS outlay will be consumed this year. Combined with grid modernization and energy-storage initiatives, this suggests a sizeable addressable market remains ahead. The company appears well positioned to benefit as these programs move from policy support into actual execution and order conversion.
+
+===== FILE: cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Neg_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json (concall_summary) =====
+- Commodity Inflation and Limited Cost Pass-Through: A central negative theme is sustained margin pressure from rising input costs, especially copper, transformer oil, aluminum, and steel, with some commentary also citing silver as only a partial offset. Management repeatedly noted that commodity inflation has persisted quarter to quarter and even exceeded the assumptions built into backlog and tender pricing, creating a lag between booking and execution that can last several months. Although the company is trying to protect margins through customer price increases, contingency buffers, and escalation clauses, many project and PSU-linked contracts are firm-priced and do not allow full variation protection, leaving pass-through only partly effective and exposing profitability to further cost spikes.
+- Profitability Decline from Higher Operating and Financing Costs: Another negative theme is the deterioration in earnings despite revenue growth, driven by a combination of input-cost inflation, higher other expenses, rising depreciation, and increased finance costs. Profit after tax fell to INR 30 crore from INR 52 crore, a decline of about 43%, mainly because material and operating costs outpaced the company’s ability to recover them through pricing. Other expenses increased due to inflation, foreign exchange impacts, and temporary accounting provisions, while depreciation rose as the KMVC capacity expansion began partial capitalization and finance costs increased with a higher RBI-linked borrowing rate, even though there was no incremental borrowing.
+- Exposure to Firm-Price Contracting and Weak Pricing Flexibility: The company remains structurally exposed to pricing risk because a large share of its projects and ETO business is tender-based and often awarded on fixed-price terms, particularly in PSU and other large contracts. Management said only about 20% to 25% of the project business can be protected, which limits the ability to offset commodity volatility across the broader order book. The need to bid on rigid terms forces a trade-off between winning work and securing price variation protection, and management acknowledged that success in obtaining such clauses has been limited, leaving margins vulnerable whenever input costs rise after contract award.
+- Residual Operational and Cost Headwinds Despite Improvement in Business Momentum: Although orders and sales improved, the business still faces meaningful headwinds that could continue to weigh on performance. Management cited a weaker rupee, higher commodity prices, and a less favorable rate environment as ongoing pressures, while also noting that margin recovery is constrained by delayed cost pass-through and volatility in raw materials. A minor operational accident was also mentioned, suggesting an isolated safety incident, and the company continues to face inflation-related pressure in employee costs and other expenses. Overall, the outlook remains challenged by external cost and macro factors even as demand stays supportive.
+
+===== FILE: cycles/2026Q4/stocks/SCHNEIDER/concall/Q2FY27/Plan_SCHNEIDER_Q2FY27_6af6869b513529a3b5f7fd57.json (concall_summary) =====
+planned_actions:
+  - ["Management expects rising electricity consumption, from about 950 kilowatt hour in 2014 to roughly 1,460 now and approaching 2 megawatt hour per capita by 2030, to expand the market for power generation, transmission, and distribution investment."]
+  - ["India’s energy transition is expected to continue being supported by rising non-fossil fuel capacity and a push toward 90 GWh of energy storage, alongside policy measures including Pradhan Mantri Surya Sarovar Yojana, RDSS, Energy Stack, Green Energy Corridors, viability gap funding, and interstate transmission waivers, which should drive broader infrastructure and equipment demand.", "AI and digitalization are expected to become a major demand driver, with existing data-center capacity of about 1.5-1.6 GW and a planned expansion to 7-8 GW over the next three to four years, supported by DPDP-related regulation and tax incentives."]
+  - ["India’s push toward roughly 90 GWh of energy storage systems is expected to accelerate sector growth, supported by schemes including Pradhan Mantri Surya Sarovar Yojana, RDSS, the Energy Stack, Green Energy Corridors, viability gap funding, and interstate transmission waivers."]
+  - ["Existing data-center capacity of about 1.5-1.6 GW is already operating in India, and management expects the market to expand to roughly 7-8 GW over the next three to four years, supporting demand tied to AI and digitalization.", "The data-center opportunity is expected to be reinforced by regulatory and fiscal measures, including DPDP-related actions, a draft national data-center policy, and tax incentives or holidays for developers."]
+  - ["Urbanization and smart-city development are expected to increase demand for electricity-intensive products and infrastructure, including air conditioners, hotels, residences, offices, and other urban assets.", "Rail infrastructure investment is expected to drive growth, with Vande Bharat trains rising from 82 to 400 and creating additional infrastructure needs.", "EV penetration is expected to reach 30%, supported by FAME I, FAME II, and PM E-DRIVE schemes."]
+  - ["India’s manufacturing sector is expected to expand from roughly 15% of GDP to about 25% over the next four years, supported by government programs aimed at self-reliance and export growth.", "Cost competitiveness is expected to improve through greater localization, more activities done inside India, and a more efficient supply chain.", "Data centers, semiconductors, and renewables are being positioned as the next waves of growth and priority emerging segments for the business."]
+  - ["The company plans to leverage the Make in India initiative by supplying products manufactured in India to manufacturing plants and industrial setups across the country."]
+  - ["Management is seeking pilots with DISCOMs for SF6-free equipment, positioning it as a lower-emissions alternative with a smaller greenhouse-gas footprint."]
+  - ["Management expects H2 to improve through operational leverage and stronger revenue, which should help absorb the cost pressure seen in the first half.", "Management expects to leverage trading costs in H2 through higher revenue and operating benefits, implying some margin relief if execution improves."]
+  - ["Management sees sustained demand ahead, but also notes headwinds and uncertainties in the market."]
+  - ["Data-center demand in India is expected to trend upward, with management citing strong underlying data growth and limited current AI penetration as supportive factors, and believes the country needs additional data center capacity.", "Policy support is expected to reinforce the data-center opportunity, with the DPDP Act and MeitY guidelines requiring data to be stored in Indian sovereign land, which management believes could translate into meaningful additional demand over time.", "Management expects the India data-center market to grow from around 1.7 today to between 6.5 and 8 by 2030, describing the segment as offering a very solid upside despite uncertainty around the exact endpoint."]
+  - ["Management sees strong structural upside in India’s data-center market, driven by rising data consumption, limited current AI adoption, and regulatory support for keeping data on Indian soil under the DPDP framework and MeitY guidelines, with the market expected to expand materially by 2030 though the exact size remains uncertain."]
+  - ["Management remains hopeful of continuing the current growth trajectory in India, though it would not quantify the extent of improvement and described the outlook as dependent on time and market momentum.", "The data-center opportunity remains supportive, with about 1.6 GW already operational, estimated capacity potential of roughly 8 GW, and 2.5 GW to 3 GW of projects at or past financial closure with work underway."]
+  - ["Management said it has export plans and is building infrastructure and capex programs with exports in mind, expecting the export contribution to materialize as planned.", "The company said its export-related infrastructure and capex programs are on track, with planned export business expected to come through as intended.", "The company has plans for exports and is building infrastructure with exports in mind, while management said the associated capex programs remain on track and the export piece will materialize as planned."]
+  - ["The export mix is currently around 12%-13% of revenue, and management expects it to remain broadly stable as both export and domestic markets expand.", "The extended RDSS scheme still provides meaningful addressable opportunity, with management indicating that about INR 18,000 crore of the current-year outlay is expected to be consumed from the larger scheme pool, leaving room to bid for and win additional orders.", "Management said infrastructure and capex being built for exports are on track and the export piece will come in as planned.", "The RDSS scheme still offers significant near-term opportunity, with management estimating about INR 18,000 crore of the annual outlay will be consumed this year."]
+  - ["The company expects to shift the VI operation from the Salt Lake facility to the new site in coming quarters, but wants to time the move carefully to avoid disrupting customer commitments.", "The company wants to be future-ready, expecting global demand for the Kolkata-made elements to materialize by the time the facilities are operational.", "The VI capacity is expected to be shifted from the Salt Lake facility to the new Kolkata site in the coming quarters, with timing managed to avoid disruption to customer commitments.", "Management said the relocation will be executed at the right moment to preserve service continuity and avoid disrupting deliveries to customers.", "Kolkata still has available space for additional expansion, and management said further capacity additions can also be pursued elsewhere in the city if needed.", "The company indicated that Kolkata still has available space for additional expansion, and management said future growth can be accommodated either there or elsewhere in the city."]
+  - ["Current tender pricing uses the latest price index plus a contingency buffer, but execution costs can still rise further between booking and implementation, creating residual margin risk."]

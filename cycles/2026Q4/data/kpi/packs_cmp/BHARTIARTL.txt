@@ -1,0 +1,1235 @@
+# KPI COMPARATOR FORM: BHARTIARTL
+ticker: BHARTIARTL
+cycle: 2026Q4
+results_quarter: Q2FY27
+output_file: cycles/2026Q4/data/kpi/extract_cmp/BHARTIARTL.csv
+output_columns: ticker,kpi_id,py_value,py_period,py_source_file,py_page,pq_value,pq_period,pq_source_file,pq_page,note
+
+## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)
+- cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json (broker) pages 1-7 (7 page markers)
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (concall_summary) NO page markers: leave page empty
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (concall_summary) NO page markers: leave page empty
+
+## Rows to fill: the current value is already fetched. Find the SAME line a year ago (py) and in the previous quarter (pq).
+kpi_id | unit | current period | current value | basis | current page (file: page)
+arpu_india | Rs per user per month | Q2 FY27 | 270.8 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 4
+wireless_subscribers | mn | Q2 FY27 | 377.2 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 4
+wireless_ebitda_margin | % | Q2 FY27 | 61% | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 1
+postpaid_net_adds | mn | Q2 FY27 | 1.2 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+g4_5g_net_adds | mn | Q2 FY27 | 2.9 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 1
+data_usage_per_customer | GB per month | Q2 FY27 | 36.5 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+blended_churn | % | Q2 FY27 | 2.9% | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+consolidated_revenue | Rs cr | Q2 FY27 | 60,878 | consolidated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 4
+africa_revenue_inr | Rs cr | Q2 FY27 | 18817 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 3
+africa_ebitdaal_margin | % | Q2 FY27 | 39.8% | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 3
+enterprise_revenue | Rs cr | Q2 FY27 | 5,878 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+dth_subscribers | crore | Q2 FY27 | 1.56 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+broadband_subscribers | crore | Q2 FY27 | 1.54 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+net_debt_ex_leases | Rs cr | 30-Sep-26 (Q2 FY27) | 88,277 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 3
+leverage_net_debt_ebitdaal | x | Q2 FY27 | 0.70x | consolidated | cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt: -
+capex_q2 | Rs cr | Q2 FY27 | 12467 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 3
+dc_enterprise_revenue | MW | Q2 FY27 | 200-250 | not stated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 2
+ebitda_margin | % | Q2 FY27 | 57.4 | consolidated | cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json: 4
+
+## END OF FORM. The source text starts below.
+
+# INPUT PACK: BHARTIARTL
+ticker: BHARTIARTL
+cycle: 2026Q4
+results_quarter: Q2FY27
+input_plan: broker+concall
+built_on: 2026-12-11
+sources (path | kind | quarter folder | document date):
+- cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json | broker | Q2FY27 | 2026-11-09; broker ICICI Direct
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt | concall_summary | Q2FY27 | 2026-11-12
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json | concall_summary | Q2FY27 | 2026-11-12
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json | concall_summary | Q2FY27 | 2026-11-12
+- cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json | concall_summary | Q2FY27 | 2026-11-12
+NOTE: no deck for Q2FY27; the latest broker report is used instead (ICICI Direct, processed_at 2026-11-10T13:12:35.052634+00:00)
+
+===== FILE: cycles/2026Q4/stocks/BHARTIARTL/broker/Q2FY27/Main_BHARTIARTL_Q2FY27_cc86c3530e6b94c10d24a389.json (broker) =====
+broker_name: ICICI Direct
+report_date: 2026-11-09
+analysts: Bhupendra Tiwary, Anjini Sharma
+rating: Buy; target_price: 2400 INR; previous_target_price: ; current_market_price: 2055
+investment_hypothesis (machine-written): Airtel's India wireless momentum is the core investment thesis: rising ARPU supported by pricing actions and sustained subscriber additions underpin revenue growth and margin expansion. The company is also scaling enterprise and international franchises while converting strong operating cash flows (driven by healthy wireless margins) into balance-sheet strength, which supports the SOTP-based target of ₹2,400/share. The call is conditional on continued ARPU improvement, subscriber growth, and the company converting tariff and product initiatives into sustained FCF generation.
+risk_factors (machine-written):
+- Market share losses in wireless business
+- Delay in tariff hike
+catalysts (machine-written):
+- Tariff hikes / ARPU improvement
+- Further upgrades and postpaid adoption driving ARPU
+- Continued 4G/5G net additions and subscriber base growth
+- Airtel Money Africa listing and monetisation
+- Nxtra/data-centre expansion and GPU/AgentBridge monetisation
+
+--- page 1 ---
+x  
+ 
+ 
+ 
+ICICI Securities 
+– Retail Equity Research
+ 
+Bharti Airtel (BHAAIR) 
+CMP: ₹2055 
+Target ₹ 2400 (17%)  
+Target Period: 12 months  
+November 9, 2026 
+Sustaining the growth momentum! 
+About the stock
+: Bharti Airtel (Airtel) is India’s second largest telecom operator 
+with ~37.7 crore wireless customers in India and ~19.4 crore subscribers across 14 
+African countries. It enjoys industry leading ARPU in the wireless business in India.  
+Q2FY2 7 performance
+: Consolidated topline at ₹ 60878 crore, was up 4% QoQ and 
+up 16.7% YoY. India wireless revenues were up 3.4% QoQ (up 10.1% YoY) at ₹ 
+30943 crore, driven by Average Revenues per User (ARPU), which was at ₹ 271, 
+2.7% QoQ and up ~5.9% YoY.  It witnessed healthy 4G+5G Net adds of 2.9 mn 
+during the quarter, with 4G/5G data subbase at 304.6 mn. The post
+-paid 
+subscriber base also saw robust addition of ~1.2 mn subscribers (highest ever 
+in a quarter) at 31.2 mn.
+ Africa Revenues at ₹ 18817 crore, were up 7.1% QoQ 
+(constant currency growth of 6.7%). Consolidated EBITDA came in at ₹ 34946 
+crore, with margins of 57.4%, up 51 bps QoQ and 71 bps YoY, with India wireless 
+margins at 61%, up 23 bps QoQ, while Africa Margins at 50.5% was up 34 bps QoQ. 
+Adjusted PAT was at ₹ 9015 crore, up 11.9% QoQ and 32.7% YoY. 
+Investment Rationale:
+ 
+• 
+India Wireless business
+ remains healthy : The wireless business performance 
+of Airtel continues to be healthy. It continued to witness healthy key metrics 
+in Q 2 such industry leading ARPU growth of 2.7% QoQ,
+ robust addition of 
+2.9 million 4G
+/5G customers and 1.2 million postpaid customers
+, wireless 
+margins at 61%, up 23 bps QoQ, along with strong FCF
+ of ₹ 12,067 crore 
+• 
+Enterprise segment 
+growth sustains
+: Airtel business (enterprise) revenues 
+were up 3.8% QoQ/11.4% YoY to ₹5,878 crore; with strong deal wins across 
+core connectivity and digital services. The digital portfolio revenue grew 4% 
+QoQ across cloud, cybersecurity, IoT, digital platforms and CPaaS  
+• 
+We bake ~10% ARPU CA
+GR over FY26
+-28: Management stated that the Q2 
+prepaid pricing intervention had played out and future growth would rely on 
+upgrades, postpaid, international roaming and top-ups. It reiterated that long-
+term ARPU growth requires a more rational pricing structure to monetise rising 
+data consumption. Going ahead, Airtel’s ARPU is expected to witness ~10.4% 
+CAGR over FY26
+-28E to ₹ 312, as we bake in ~10% tariff hike in H1FY28 
+alongwith mix led improvement
+. We also highlight that 
+stepped -up tariff will 
+also drive India margins improvement 
+to 6 1.5 % in FY2 8 vs. ~59 .2%, currently.
+ 
+Rating and Target Price
+:  Airtel continues to maintain its relative strength among 
+peers in a consolidated industry with the industry leading ARPU, wireless margins 
+and cash flows. We maintain BUY rating
+, with target price of 
+₹2,40 0 on SoTP 
+basis . 
+BUY 
+ 
+Particulars 
+Particulars 
+₹ crore 
+Market Cap  
+      12,82,402  
+Total Debt (FY26)
+ 
+         1,95,412  
+Cash & Inv (FY26)
+ 
+            30,722  
+EV  
+      14,47,092  
+52 week H/L 
+ 2175/ 1726  
+Equity capital  
+               3,120  
+Face value (₹)
+ 
+                    5.0  
+Shareholding pattern 
+ 
+Dec -25 
+Mar-26 
+Jun -26 
+Sep -26 
+Promoters 
+48.9 
+48.9 
+50.1 
+50.1 
+FII 
+19.5 
+20.5 
+20.6 
+21.6 
+DIIs 
+28.8 
+27.8 
+26.5 
+25.4 
+Public 
+2.8 
+2.8 
+2.8 
+2.9 
+Price Chart 
+ 
+Key risks 
+• Market 
+share 
+losses 
+in 
+wireless 
+business 
+• Delay in Tariff hike 
+Research Analyst 
+Bhupendra Tiwary, CFA 
+bhupendra.tiwary@icicisecurities.com 
+CA Anjini Sharma 
+anjini.sharma@icicisecurities.com 
+Key Financial Summary 
+₹ crore  
+ FY24  
+ FY25  
+ FY26  
+ 5 yr CAGR (FY21
+-26)  
+ FY27E  
+ FY28E  
+ 2 yr CAGR (FY26
+-
+28E)  
+ Net Sales   
+1,49,982  
+ 1,72,985  
+ 2,10,973  
+16.0 
+ 2,44,819  
+ 2,71,547  
+ 13.5  
+ EBITDA   
+ 78,292  
+ 93,159  
+ 1,19,675  
+21.4 
+ 1,40,352  
+ 1,58,262  
+ 15.0  
+ Adj. PAT   
+ 11,305  
+ 17,552  
+ 26,904  
+LP 
+ 37,780  
+ 49,259  
+ 35.3  
+ EPS (₹)  
+ 13.0  
+ 57.9  
+ 43.8  
+ 
+ 60.2  
+ 78.9  
+ P/E (x)  
+ 157.5  
+ 35.4  
+ 46.8  
+ 
+ 34.0  
+ 26.0  
+ EV/EBITDA (x) 
+ 
+ 18.9  
+ 15.8  
+ 12.0  
+ 
+ 9.8  
+ 8.4  
+ RoCE (%)  
+ 11.9  
+ 12.7  
+ 17.1  
+ 
+ 21.4  
+ 24.0  
+ 
+ RoE (%)  
+ 13.8  
+ 15.4  
+ 18.0  
+ 
+ 22.3  
+ 24.8  
+ Source: Company, ICICI Direct Research  
+ 
+Result Update
+
+--- page 2 ---
+ICICI Securities | Retail Research 
+2 
+ 
+ 
+ICICI Direct Research 
+Result Update | Bharti Airtel 
+P erformance highlights
+ and outlook
+ 
+• 
+Overall, India Business highlights: Overall India revenue (ex-tower) at 
+₹42,594 crore, was up 2.7% QoQ and 9.3% YoY. Overall Indian margin (ex-
+tower) was up 9 bps QoQ, 69 bps YoY at 59.2%.  EBITDAaL (EBITDA after 
+lease payments) increased 4.3% QoQ/11.6% YoY to ₹23,778 crore; 
+EBITDAaL margin improved to 55.8% from 54.9% in Q1FY27. 
+• 
+India Wireless Business:  
+a) India mobile revenues 
+grew 3.4% QoQ/10.1% YoY to ₹30,943 
+crore. Subscriber addition at 0.7 mn during the quarter to 377.2 
+mn, was modest. ARPU rose 2.7% QoQ/5.9% YoY to ₹271; the 
+quarter included one additional day, while the
+ prepaid base
+-
+plan price was raised from ₹299 to ₹349
+, which aided 
+ARPU .  India mobile EBITDA was ₹18,874 crore, up 3.8% 
+QoQ/11.3% YoY, with margins at 6
+1%, up 23 bps QoQ 
+b) Airtel added 2.9 million 4G customers and 1.2 million postpaid 
+customers; postpaid base reached 3.12 crore, up 13.5% YoY.
+ 
+4G/5G customer base reached 304.6 crore, with 5G base of over 
+200 mn, as per the management. Data usage per customer rose 
+6.2% QoQ to 36.5GB/month. Blended churn increased to 2.9% 
+from 2.6% in Q1.  
+c) 
+Management stated that the Q2 prepaid pricing intervention had 
+played out and future growth would rely on upgrades, postpaid, 
+international roaming and top-ups. It reiterated that long-term 
+ARPU growth requires a more rational pricing structure to 
+monetise rising data consumption. Going ahead, 
+Airtel’s ARPU is 
+expected to witness ~
+10 .4% CAGR over FY26
+-28E to ₹ 3
+12, as 
+we bake in ~10% tariff hike in H
+1FY28 alongwith mix led 
+improvement
+. We also highlight that stepped-up tariff will also 
+drive India margins improvement to 62% in FY28. 
+• 
+Non-wireless India business:  
+a) In the broadband business, 
+subscribers increased 4.6% 
+QoQ/28.9% YoY to 1.54 crore, with net adds of 6.76 lakh. Revenue 
+rose 2.1% QoQ/25.3% YoY to ₹2,336 crore; EBITDA grew 22.1% 
+YoY to ₹1,140 crore. ARPU declined 2.6% QoQ to ₹509.  
+Management 
+is prioritising fibre homepass expansion and 
+quality customer cohorts in the top 1,000 
+cities. FWA expansion 
+has been scaled back and will be used mainly as an interim 
+option where fibre is not yet 
+available,
+ and unit economics are 
+attractive.
+ 
+b) DTH reported revenue was ₹771 crore, down 0.3% QoQ and up 
+2.4% YoY. DTH subscriber base declined 2.8% QoQ to 1.56 crore. 
+Management noted loss of over 4 lakh digital TV customers in the 
+quarter, led by DTH, while IPTV adoption remained strong. 
+c) 
+During the quarter, Airtel business (enterprise) revenues 
+were 
+up 3.8% QoQ/11.4% YoY to ₹5,878 crore; EBITDA was ₹2,526 
+crore, up 15.1% YoY with margins at 43%, was down 102 bps 
+QoQ, up 138 bps YoY. Digital portfolio revenue increased ~4% 
+QoQ. Deal wins spanned connectivity and digital services; 
+traditional connectivity and commodity messaging remain 
+slower-growth areas. 
+d) Airtel reiterated its ambition to scale Nxtra from 
+200 -250 MW 
+(12% market share)
+ to 1 GW over the next few years
+. The 
+₹2,900 crore land purchase in Q2 offers potential to develop 400–
+500MW.  Airtel has developed its AgentBridge platform and 
+added GPU capacity across data centres. Management is 
+evaluating GPU leasing, GPU
+-as -a-Service and a full AI stack 
+for enterprises, but near
+-term focus remains colocation and 
+internal AI
+ workloads.
+
+--- page 3 ---
+ICICI Securities | Retail Research 
+3 
+ 
+ 
+ICICI Direct Research 
+Result Update | Bharti Airtel 
+• 
+Africa Business highlights:  
+a)  Africa reported revenues were up 6.3% QoQ/25.7% YoY to 
+US$1.97bn; EBITDAaL rose 5.1% QoQ/31.1% YoY to US$784mn. 
+EBITDAaL margin was 39.8%, down 50 bps QoQ but up 160 bps 
+YoY. In rupee terms, Africa Revenues at ₹ 18817 crore, were up 
+7.1% QoQ 
+b) Data subs base was up 2.6% QoQ/11.6% YoY to 19.4 crore. Data 
+subscribers reached 9.0 crore (+15.0% YoY), while data usage per 
+subscriber increased 14.4% QoQ to 12.1GB/month. 
+c) 
+Airtel Money Africa was listed on the London Stock Exchange in 
+October, at a valuation of ~US$ 7bn. 
+• 
+Other Highlights:  
+a) Capex: Capex for the quarter was ₹ 12467 crore vs. ₹ 13396 crore 
+in Q1.  India Capex for the quarter was ₹ 
+9908 crore vs. ₹ 
+9698 
+crore in Q 1. The The net debt (excl. lease liabilities) at ₹ 88,277 
+crore was up by ₹6425 crore QoQ, given the dividend payouts 
+during the quarter
+. 
+The 
+management 
+indicated 
+that 
+radio/network rollout has been moderated within mobile business, 
+and incremental spend is now toward fibre to strengthen 
+transport, homes, sub-sea infrastructure and data centers. 
+b) AgentBridge and GPU capacity are being used to accelerate AI 
+deployment. Management cited network, customer-service and 
+internal productivity use cases, while stressing customer safety, 
+privacy and data sovereignty guardrails. 
+Bharti Airtel continues to maintain its relative strength among peers in 
+a consolidated industry. With a formidable digital ecosystem offering 
+and overall efforts through premiumisation and higher wallet share, the 
+industry leading ARPU, wireless margins and cas
+h flows are reflective 
+of the same
+. We remain constructive on Airtel and maintain
+ our BUY 
+rating on the stock with SOTP based target price of ₹ 
+240 0/share .
+
+--- page 4 ---
+ICICI Securities | Retail Research 
+4 
+ 
+ 
+ICICI Direct Research 
+Result Update | Bharti Airtel 
+Exhibit 1: Quarter performance 
+  
+Q2FY27 
+Q2FY26 
+Q1FY27 
+YoY (%) 
+QoQ (%) 
+  
+Comments 
+Revenue 
+60,878 
+52,145 
+58,539 
+16.7 
+4.0 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+Employee Expenses
+ 
+2,169 
+1,857 
+2,178 
+16.8 
+-0.4 
+  
+  
+Marketing Expenses
+ 
+6,626 
+5,463 
+6,488 
+21.3 
+2.1 
+  
+  
+Access Charges
+ 
+1,602 
+1,322 
+1,589 
+21.2 
+0.8 
+  
+  
+Network Operating
+ 
+11,214 
+10,118 
+10,810 
+10.8 
+3.7 
+  
+  
+License Fee 
+4,320 
+3,825 
+4,172 
+13.0 
+3.6 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+EBITDA 
+34,946 
+29,561 
+33,303 
+18.2 
+4.9 
+  
+  
+EBITDA Margin (%)
+ 
+57.4 
+56.7 
+56.9 
+71 bps 
+51 bps 
+  
+  
+Depreciation 
+14,617 
+13,182 
+14,235 
+10.9 
+2.7 
+  
+  
+Interest 
+5,707 
+4,866 
+5,956 
+17.3 
+-4.2 
+  
+  
+Exceptional Items
+ 
+180 
+0 
+353 
+NM 
+NM 
+  
+  
+Total Tax 
+4,718 
+3,672 
+3,761 
+28.5 
+25.4 
+  
+  
+PAT 
+8,887 
+6,791 
+8,167 
+30.9 
+8.8 
+  
+  
+Adjusted PAT
+ 
+9,015 
+6,791 
+8,057 
+32.7 
+11.9 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+Subscribers (Mn)
+ 
+377.2 
+364.2 
+376.5 
+3.6 
+0.2 
+  
+  
+ARPU 
+270.8 
+255.7 
+264 
+5.9 
+2.7 
+  
+  
+Source: Company, ICICI Direct Research 
+Exhibit 2: Segmental Projections 
+  
+FY22 
+FY23 
+FY24E 
+FY25E 
+FY26E 
+FY27E 
+FY28E 
+India 
+  
+  
+  
+  
+  
+  
+  
+Wireless Subs (Mn)
+ 
+326.0 
+335.4 
+352.3 
+361.6 
+373.2 
+381.8 
+389.5 
+ARPU 
+160 
+189 
+204 
+234 
+256 
+277 
+312 
+Total Minutes (Bn)
+ 
+4,104 
+4,348 
+4,667 
+4,882 
+5,036 
+5,135 
+5,262 
+MOU (mins) 
+1,056 
+1,096 
+1,131 
+1,140 
+1,142 
+1,134 
+1,137 
+Africa 
+  
+  
+  
+  
+  
+  
+  
+Subscriber base
+ 
+128.4 
+140.0 
+152.7 
+166.1 
+183.5 
+199.8 
+207.9 
+ARPU ($) 
+3.2 
+2.3 
+2.6 
+2.3 
+2.4 
+2.8 
+2.7 
+Total Minutes 
+378.7 
+439.1 
+504.4 
+570.2 
+600.7 
+646.2 
+700.7 
+MoU 
+256 
+273 
+287 
+298 
+286 
+281 
+287 
+Source: Company, ICICI Direct Research
+
+--- page 5 ---
+ICICI Securities | Retail Research 
+5 
+ 
+ 
+ICICI Direct Research 
+Result Update | Bharti Airtel 
+Financial summary
+ 
+Exhibit 3: Profit and loss statement 
+₹ crore 
+(Year -end March) 
+ FY26E  
+ FY27E  
+ FY28E  
+Total operating Income
+ 
+2,10,973 
+2,44,819 
+2,71,547 
+Growth (%) 
+22.0 
+16.0 
+10.9 
+Employee Expenses
+ 
+7,581 
+9,161 
+10,311 
+Marketing Expenses
+ 
+23,053 
+26,777 
+29,016 
+Access Charges
+ 
+5,542 
+6,392 
+6,668 
+Network Operating
+ 
+39,750 
+44,636 
+47,569 
+License Fee 
+15,373 
+17,502 
+19,719 
+Total Operating Expenditure
+ 
+91,298 
+1,04,468 
+1,13,284 
+EBITDA 
+1,19,675 
+1,40,352 
+1,58,262 
+Growth (%) 
+28.5 
+17.3 
+12.8 
+Depreciation 
+52,711 
+58,757 
+65,171 
+Interest 
+21,555 
+22,471 
+18,349 
+Other Income 
+2,817 
+3,184 
+3,000 
+Exceptional Items
+ 
+3,418 
+534 
+0 
+PBT 
+44,808 
+61,774 
+77,742 
+MI / Profit from associates
+ 
+6,763 
+5,829 
+5,160 
+Total Tax 
+11,350 
+18,374 
+23,323 
+PAT 
+26,695 
+37,571 
+49,259 
+Growth (%) 
+-20.4 
+40.7 
+31.1 
+EPS (₹) 
+46.0 
+60.2 
+78.9 
+Source: Company, ICICI Direct Research 
+ 
+Exhibit 4: Cash flow statement 
+₹ crore 
+(Year -end March) 
+ FY26E  
+ FY27E  
+ FY28E  
+Profit after Tax
+ 
+26,695 
+37,571 
+49,259 
+Add: Depreciation
+ 
+52,711 
+58,757 
+65,171 
+Add: Interest Paid
+ 
+21,555 
+22,471 
+18,349 
+(Inc)/dec in Current Assets
+ 
+3,078 
+-7,402 
+-8,224 
+Inc/(dec) in CL and Prov
+ 
+16,346 
+25,143 
+15,147 
+Others 
+0 
+0 
+0 
+CF from op activities
+ 
+1,20,386 
+1,36,540 
+1,39,702 
+(Inc)/dec in Investments
+ 
+-12,841 
+-25,000 
+-25,000 
+(Inc)/dec in Fixed Assets
+ 
+-60,447 
+-46,000 
+-46,000 
+Others 
+-2,345 
+-1,641 
+-1,628 
+CF from inv activities 
+ 
+-75,632 
+-72,641 
+-72,628 
+Issue/(Buy back) of Equity
+ 
+15,700 
+73 
+0 
+Inc/(dec) in loan funds
+ 
+-18,230 
+-30,000 
+-25,000 
+Dividend paid 
+ 
+-14,625 
+-17,473 
+-19,969 
+Interest Paid 
+-21,555 
+-22,471 
+-18,349 
+Others 
+7,614 
+0 
+0 
+CF from fin activities
+ 
+-31,096 
+-69,870 
+-63,319 
+Net Cash flow
+ 
+13,657 
+-5,971 
+3,756 
+Opening Cash
+ 
+16,720 
+30,377 
+24,406 
+Closing Cash
+ 
+30,377 
+24,406 
+28,162 
+Source: Company, ICICI Direct Research 
+ 
+Exhibit 5: Balance sheet 
+₹ crore 
+(Year -end March) 
+ FY26E  
+ FY27E  
+ FY28E  
+Liabilities 
+  
+  
+  
+Equity Capital
+ 
+3,047 
+3,120 
+3,120 
+Reserve and Surplus
+ 
+1,46,010 
+1,66,108 
+1,95,398 
+Total Shareholders funds
+ 
+1,49,057 
+1,69,228 
+1,98,518 
+Total Debt 
+1,95,412 
+1,65,412 
+1,40,412 
+Deferred Tax Liability
+ 
+6,779 
+6,779 
+6,779 
+Others 
+57,226 
+55,585 
+53,957 
+Total Liabilities
+ 
+4,08,473 
+3,97,004 
+3,99,666 
+  
+  
+  
+  
+Assets 
+  
+  
+  
+Net Block 
+2,82,326 
+2,69,570 
+2,50,398 
+CWIP 
+12,938 
+12,938 
+12,938 
+Goodwill 
+56,686 
+56,686 
+56,686 
+Right of Use 
+67,324 
+67,324 
+67,324 
+Investments 
+22,726 
+47,726 
+72,726 
+Debtors 
+7,978 
+9,257 
+12,647 
+Loans and Advances
+ 
+13,230 
+15,352 
+17,029 
+Other Current Assets
+ 
+24,930 
+28,930 
+32,088 
+Cash 
+30,377 
+24,406 
+28,162 
+Total Current Assets
+ 
+76,515 
+77,945 
+89,926 
+Creditors 
+45,015 
+54,330 
+59,517 
+Other Current Liabilities
+ 
+98,663 
+1,14,492 
+1,24,451 
+Total Current Liabilities
+ 
+1,43,678 
+1,68,822 
+1,83,969 
+Net Current Assets
+ 
+-67,164 
+-90,876 
+-94,043 
+Others Assets
+ 
+33,636 
+33,636 
+33,636 
+Application of Funds
+ 
+4,08,473 
+3,97,004 
+3,99,666 
+Source: Company, ICICI Direct Research 
+ 
+Exhibit 6: Key ratios 
+(Year -end March) 
+FY26E  
+ FY27E  
+ FY28E  
+Per share data (₹)
+ 
+  
+  
+  
+EPS 
+43.8 
+60.2 
+78.9 
+Cash EPS
+ 
+130.3 
+154.4 
+183.4 
+BV 
+244.6 
+271.2 
+318.1 
+  
+  
+  
+  
+Operating Ratios
+ 
+  
+  
+  
+EBITDA Margin (%)
+ 
+56.7 
+57.3 
+58.3 
+EBIT Margin (%)
+ 
+31.7 
+33.3 
+34.3 
+PAT Margin (%)
+ 
+12.8 
+15.4 
+18.1 
+Inventory days 
+0.0 
+0.0 
+0.0 
+Debtor days 
+13.8 
+13.8 
+17.0 
+Creditor days 
+77.9 
+81.0 
+80.0 
+Return Ratios (%)
+ 
+  
+  
+  
+RoE 
+18.0 
+22.3 
+24.8 
+RoCE 
+17.1 
+21.4 
+24.0 
+  
+  
+  
+  
+Valuation Ratios (x)
+ 
+  
+  
+  
+P/E 
+46.8 
+34.0 
+26.0 
+EV / EBITDA
+ 
+12.0 
+9.8 
+8.4 
+EV / Net Sales
+ 
+6.8 
+5.6 
+4.9 
+Market Cap / Sales
+ 
+6.1 
+5.2 
+4.7 
+Price to Book Value
+ 
+8.4 
+7.6 
+6.4 
+Solvency Ratios
+ 
+  
+  
+  
+Debt/EBITDA 
+1.6 
+1.2 
+0.9 
+Debt / Equity 
+1.3 
+1.0 
+0.7 
+Current Ratio 
+0.3 
+0.3 
+0.3 
+Quick Ratio 
+0.3 
+0.3 
+0.3 
+Source: Company, ICICI Direct Research
+
+--- page 6 ---
+
+
+--- page 7 ---
+
+===== FILE: cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt (concall_summary) =====
+Management described a quarter of broad-based sequential improvement, with revenue, EBITDAaL and operating cash flow all rising as execution discipline, cost efficiencies and healthy margin performance outweighed meaningful capex. India EBITDAaL increased 4% to over Rs.20,400 crores with margin up 40 bps to 52.7%, while consolidated leverage improved to 0.70x net debt to EBITDAaL and India excluding passive infrastructure fell below 1x at 0.96x, supported by strong cash generation. The company emphasized premiumization in mobile, with the 5G user base crossing 200 million and ARPU momentum still benefiting from upgrades, postpaid growth, international roaming and top-ups after the Q2 prepaid pricing intervention largely played out. Management also pointed to expansion in enterprise digital services, early scale-up in payments and lending, and continued investment in fiber, data centers and cloud, while acknowledging near-term pressure from fiber home-pass spending, lumpy data-center capex and slower Hexacom additions tied to weather and pricing. Near term, management expects tariff-related churn at Hexacom to normalize, Q3 to improve, and further ARPU upside to come from commercial execution and a broader pricing reset for heavier data users.
+
+===== FILE: cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Pos_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (concall_summary) =====
+- Broad-Based Revenue, Margin, and Cash Flow Strength: Bharti Airtel delivered a broadly strong quarter across India and Africa, with consolidated revenue rising to about Rs.60,900 crores, EBITDAaL increasing to about Rs.31,500 crores, and operating free cash flow remaining robust at over Rs.19,000 crores despite elevated capex. India excluding passive infrastructure also grew solidly, with EBITDAaL above Rs.20,400 crores and margin expanding to 52.7%, while Africa posted 6.7% constant-currency revenue growth. The combination of sequential growth, healthy profitability, and strong cash generation shows resilient operating momentum and effective execution across the portfolio.
+- India Core Business Premiumization and Subscriber Momentum: India’s mobile and fixed-line businesses continued to show healthy underlying momentum, supported by premiumization, convergence, and stronger customer mix. Mobile added 0.7 million revenue-earning customers and 2.9 million smartphone data customers, postpaid delivered record net additions of 1.2 million, and ARPU rose to Rs.271. Homes contributed 670,000 net additions, Airtel Business grew to about Rs.5,800 crores, and the digital portfolio kept expanding at a double-digit pace, indicating that the core India franchise is still gaining quality and breadth.
+- Strong Balance Sheet and Improving Capital Efficiency: Leverage continued to improve, with consolidated net debt to EBITDAaL falling to about 0.70x and India excluding passive infrastructure dropping below 1x to 0.96x. This improvement was supported by disciplined capital allocation, cost efficiencies, and robust cash generation even after meaningful quarterly investment. The balance sheet strength provides flexibility to keep funding growth initiatives while preserving financial resilience.
+- Financial Services Platform Gaining Early Scale: Airtel’s financial services business is emerging as a meaningful growth avenue, with lending services launched in Q2 already gaining traction and monthly loan disbursements running at about Rs.770 crores. Airtel Payments Bank also continued to scale well, with more than 125 million monthly transacting users, annualized revenue run rate above Rs.3,500 crores, and deposits above Rs.4,400 crores, all growing year on year. These trends suggest the platform is building usage, monetization, and reach in a large addressable market.
+- Data Center and Cloud Expansion Opportunity: The company is positioning itself for a major long-term expansion in data centers and cloud, supported by strategic land acquisition and rising customer demand. Nxtra delivered strong revenue growth from capacity additions and new contract wins, while Airtel Cloud is nearing full service availability, has added customer logos, and broadened its service portfolio. Management also signaled willingness to invest toward a much larger capacity target over time, reinforcing a sizable multi-year growth opportunity.
+- Digital, AI, and Network Innovation Driving Future Growth: Airtel is increasingly using digital platforms and AI to enhance customer experience, improve operating efficiency, and create new monetization opportunities. AI is already being used at scale for customer decisioning, spam protection, energy optimization, and internal automation, while the unified customer data platform and Converge Data Engine are enabling more personalized engagement. The company also sees meaningful upside from future ARPU growth, 5G monetization, and differentiated offerings such as Fast Lane and premium postpaid products.
+- Home, Fiber, and Convergence Strategy Creating Stickier Growth: The company is leaning into fiber-led home expansion and convergence as a long-term value-creation strategy. Management believes fiber offers the best customer experience and stickiest relationships, and is prioritizing aggressive fiberization while using FWA only selectively at the fringes. The One Airtel convergence plan is already improving portfolio quality, customer durability, and lifetime value, while rising smart TV adoption and in-home data usage are supporting higher broadband demand.
+- Enterprise and B2B Growth Trajectory Improving: The enterprise business is showing a healthier growth trajectory, with B2B growth improving to 11.5% from about 7% a couple of quarters earlier. Performance is being supported by stronger digital momentum in cloud, cybersecurity, IoT, and CPaaS, as well as better account management and large deal wins across core connectivity and the digital portfolio. Management expects this improving mix to continue supporting growth over the coming years.
+- Sustainability and Operational Excellence Supporting Long-Term Efficiency: Airtel is making visible progress on sustainability and operational efficiency, with about 50,000 sites now running on solar power and diesel consumption declining across the network. Group-wide initiatives are improving execution rigor and creating savings across capex and opex, while AI-led energy optimization is reducing fuel and power wastage. These actions support both cost reduction and a more future-ready operating model.
+- Bharti Hexacom Delivering Strong Growth and Profitability: Bharti Hexacom reported a strong quarter with revenue above Rs.2,580 crores, EBITDAaL above Rs.1,250 crores, and a 48.6% margin, while operating free cash flow remained healthy at about Rs.920 crores. The mobile base reached 29 million customers, smartphone additions remained strong, and homes, offices, and other businesses added 71,000 customers with about 3.7% sequential revenue growth. Low net debt excluding leases and continued investment in 5G and network modernization indicate a well-balanced growth and financial profile.
+- Improving Postpaid and ARPU Monetization Outlook: Management remains confident in future monetization from plan upgrades, postpaid growth, international roaming, and top-ups, with the recent prepaid pricing intervention largely having played out. Postpaid is being positioned as a premium, differentiated offering, and recent enhancements such as Fast Lane and added value for overseas travelers are helping deepen the value proposition. The company also sees substantial room to convert more customers into postpaid, which should support further ARPU expansion over time.
+
+===== FILE: cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Neg_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (concall_summary) =====
+- Digital TV Subscriber Losses: The digital TV business experienced a material customer decline, losing over 400,000 subscribers in the quarter. The weakness was driven primarily by the DTH segment, indicating continued pressure in the legacy pay-TV base even as IPTV adoption remained supportive of the broader convergence strategy. This suggests that the company is still facing structural erosion in parts of its video business, with growth in newer products not fully offsetting losses in the legacy platform.
+- Handset Affordability Is Slowing Upgrade Momentum: Customer handset upgrades have softened as entry-level smartphone prices rose sharply and shipment volumes slowed. The pressure is most visible in lower-end devices, where affordability is constraining replacement demand and making the upgrade cycle less robust in the near term. Although refurbished phones are helping offset some of the weakness, the broader theme remains that device pricing and weaker shipment trends are creating a headwind for customer upgrades.
+- Data Center GPU Leasing Carries Execution and Counterparty Risk: Management signaled caution around bare-metal GPU leasing because of froth in the market and elevated counterparty risk, especially with smaller customers. This indicates that the company sees the segment as vulnerable to commoditization and potentially unattractive on a pure capex-to-opex basis. While the company remains interested in higher-value AI-related offerings, the near-term risk is that aggressive expansion into GPU infrastructure could expose it to weak returns, customer quality issues, and lumpy capex before the business model is proven.
+- Home Broadband Investment Is Pressuring Profitability: The home broadband business is still in an investment-heavy growth phase, and heavy spending on fiber and customer premises equipment is softening EBIT in the near term. Profitability has also been pressured by prior acquisition-quality issues at low ARPUs, which management is now trying to correct. In addition, fiber availability remains constrained in some Northeast locations, which could limit rollout speed and delay the segment’s ability to scale efficiently.
+- Mobile Continuity Was Hurt by Tariff Changes and Severe Weather: Mobile customer continuity weakened after tariff intervention, and the quarter was further disrupted by severe weather in the Northeast, which materially hurt recharge behavior and retention. Management described the pricing impact as typically temporary, but the weather-related disruption was significant enough to make performance worse than peers and weigh on subscriber continuity more sharply than usual. The issue appears partly transitory, but it still reflects a meaningful near-term operating headwind for mobile additions and recharge activity.
+- Northeast Disruption Weakened Hexacom’s Relative Performance: Bharti Hexacom underperformed Airtel on ARPU, revenue growth, net additions, and recharge continuity, largely because adverse weather in the Northeast disrupted customer behavior. Management said some users could not recharge during the period, hurting both existing customer performance and new additions. The gap appears region-specific rather than structural, but it still shows that geography and weather-related disruption can materially impair growth and monetization in the short term.
+
+===== FILE: cycles/2026Q4/stocks/BHARTIARTL/concall/Q2FY27/Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json (concall_summary) =====
+planned_actions:
+  - Management plans to build a future-ready Airtel by deepening digital network capabilities, strengthening the core portfolio, and scaling digital growth engines.
+  - Airtel Finance is being built around customer-first journeys, global best practices, and a seamless digital lending experience, supported by digital platforms, advanced analytics, and a disciplined operating model; monthly loan disbursement is running at about Rs.770 crores as the business expands into newer geographies.
+  - Nxtra is moving toward one gigawatt of capacity over the next few years, with growth supported by capacity expansion, new contract wins, and broader cloud/data center momentum.
+  - Indus Towers in India is pursuing digital operations transformation through Airtel’s telco-grade platforms and energy optimization aimed at eliminating diesel from sites via solarization and battery-bank deployment, with further room to scale these efforts.
+  - A key ESG priority is increasing the share of energy from alternate and renewable sources, supported by solar-powered deployment and lower diesel consumption across network infrastructure.
+  - Demand is concentrated in the top 1,000 cities, and the company will sharpen acquisition efforts in these towns while targeting customer cohorts with stronger engagement and retention to build a higher-quality customer base.
+  - Fiber home-pass expansion will be accelerated, while FWA-led expansion will be reduced and used only as an interim solution until areas can be fiberized; the One Airtel convergence strategy is intended to deliver a unified customer experience and deepen customer relationships as adoption grows.
+  - Mobile strategy remains centered on ARPU growth through premiumization, with healthy customer acquisition supported by more precise personalization and customer insights, and management believes long-term ARPU improvement depends on a more rational industry pricing structure that better monetizes data usage growth.
+  - Long-term mobile ARPU growth is expected to rely on industry pricing becoming more rational so data consumption can be monetized more effectively.
+  - Execution on B2B is focused on strengthening the infrastructure backbone for enterprise customers through sustained investment in network quality, reliability, and resilience, while sharpening offerings around cloud, cybersecurity, and IoT and strengthening account management to deepen relationships and increase share of wallet.
+  - Delivery and service assurance will be strengthened through digital platforms and AI, with automated root-cause analysis and proactive fault resolution used to improve customer experience.
+  - AI is being scaled across customer, network, and internal operations, with management shifting from experimentation to use cases already generating measurable value and embedding AI into workflows to redesign operating models.
+  - The company is extending its efficiency efforts beyond operational savings into structural cost innovation, including initiatives in energy and virtualizing set-top boxes for IPTV.
+  - Capital and operational investments will continue to be directed toward future-proofing Airtel, indicating a sustained focus on strengthening the long-term business model.
+  - Future ARPU improvement is expected to come from plan upgrades, postpaid, international roaming, and top-ups, with management saying there is still significant room to expand ARPU on the base and that the Q2 prepaid pricing intervention has largely run its course.
+  - AI-related network traffic is currently very small but expected to increase, with Airtel building the capabilities and investment needed to support higher uplink demand; the near-term investment required is not expected to be substantial at present, though spending will be made as required if demand grows.
+  - The Rs 299 pack is characterized as an internal experiment on the company’s base to move ARPU higher, rather than a complete fix to pricing architecture, and management says a meaningful pricing-architecture correction requires the industry to move more decisively toward charging for data.
+  - Core business capex is expected to remain aligned with existing guidance, while the company plans to increase investment in cloud capabilities and data centers as it scales from a 200-250 megawatt setup toward a gigawatt.
+  - Incremental capital spending is being directed toward data centers and cloud capabilities rather than wireless or home broadband, and management links these investments to a broader build-out strategy.
+  - The company sees substantial headroom to upgrade customers into postpaid, citing a current base of 30–31 million postpaid customers and a market of postpaid look-alike users, and it intends to further accelerate conversion rates.
+  - The acquired data center land provides optionality for a future 400–500 MW plant in locations with strong demand, with additional land opportunities under review and some demand potentially shifting from the U.S. to India.
+  - Airtel is consolidating 56 edge data centers from about 100 MSCs into state-of-the-art facilities and is exploring larger land parcels at the edge to preserve future expansion flexibility.
+  - Management is working to compress data center construction timelines through strategic partnerships and modular units that can be replicated over time.
+  - Capex is expected to be lumpy over the next 12 to 18 months because of land buys and the Vishakhapatnam build-out, with cloud-related spending described as more graded thereafter.
+  - Airtel said recent equity proceeds of about $800 million are already in the bank, and future data center funding will include debt, with any later equity raise to be decided based on treasury considerations and debt pricing.
+  - The company has built an internal AI platform to optimize model costs for its own use cases and is evaluating how to extend a fuller AI stack to enterprise customers through its cloud offering, without committing to external chip purchases.
+  - Expansion toward a larger data center footprint will be financed with debt alongside prior equity proceeds, while any additional equity raise remains a later treasury decision.
+  - Management said it has been gaining share and will continue focusing on optimizing the market and expanding in order to keep taking share, indicating confidence in its competitive position.
+  - Home broadband is being managed as an acquisition and growth business, with management prioritizing expansion over near-term profitability and continuing to invest behind fiber and CPE to build the platform.
+  - Management does not see a meaningful constraint on future tariff participation or tariff growth and plans to keep building industry-leading ARPUs if the market requires it.
+  - 5G expansion will continue, while core capex will mainly track volume growth and data consumption, and transport capex will stay elevated because of ongoing fiberization.
+  - Incremental capital deployment will increasingly be directed toward growth bets, particularly data centers and cloud, alongside continued buyback activity in Airtel Africa and in Indus, with dividend payouts expected to rise over time.
+  - Higher data consumption per subscriber is being driven by a stronger network and customer upgrades to better plans, with the company reducing the peer gap from roughly 35-40% to about 20%; management says monetization will depend on a pricing-architecture change that makes heavy users pay more.
+  - Future monetization depends on a pricing-architecture change where higher consumers pay more for data, which management sees as essential to sustaining ARPU growth and a pivotal industry-wide change that could support growth for many years.
+  - The homes business remains focused on fiber-led growth, with net adds and acceleration identified as the key metrics to watch; management is expanding the fiber footprint, shifting go-to-market and marketing, and expects the improvement to take time.
+  - Bharti Hexacom will continue investing in 5G expansion, network modernization, and growth in the homes and IPTV businesses.
+  - The postpaid tariff increase of roughly Rs.50 is expected to broadly flow through to ARPU, with only modest deductions from customers who incur international roaming charges.
+  - Management sees significant improvement versus the prior quarter and early signs of recovery in continuity, while suggesting Q3 should be watched for further normalization; the unusual Northeast dip may create a tailwind into Q3 as recharge patterns normalize.
+  - The company is now focusing on fiber-led acquisition and expects the customer base to claw back over time, supported by higher-quality customers and potentially higher price points.

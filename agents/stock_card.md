@@ -13,8 +13,10 @@ compares the peers after all cards are done, and may label your R / A marks sect
    - **A. Stock profile** (how to judge this stock): business type, segments, `kpis`, `guidance`, `company_leads_with`,
      `valuation` (method), `valuation_inputs`, `break_signals`. A profile line is a pointer to a document page, never a number
      source for the card.
-   - **B. KPI values** (`kpi_values.csv` rows for this stock): the numbers you mark. Each row has period, value, unit, basis,
-     the company's guidance, source file + page, date, method (code | extract) and status.
+   - **B. KPI values** (`kpi_values.csv` rows for this stock): the numbers you mark. Each row has period, value, **py** (same period
+     a year ago), **pq** (previous quarter) and **pye** (last financial year-end, for balance-sheet and ratio lines) with their periods and pages, unit, basis, the company's guidance, source file + page,
+     date, method (code | extract) and status. Section A's header says the profile's values are the settled ones: do not reopen a
+     conflict the profile resolved.
    - **C. Valuation block** (computed by code; the profile's method). The method is `proposed` until the manager approves it.
    - Sections 1-9 and 11: workbook numbers and eligibility, quarterly P&L, return attribution, concall (summary, positives,
      negatives, plans, executed), QS, brokers, deck summary, news, manager comments, last cycle. Section 10: which KPIs to mark.
@@ -29,13 +31,21 @@ compares the peers after all cards are done, and may label your R / A marks sect
 4. Candidates only: the card of the weakest holding in the same sub-sector (named in your task). This is the only comparison you make.
 
 ## Rules
+- **Four lines that the checker enforces (read them first):**
+  1. **No basis, no grade.** A KPI with neither guidance nor a comparator (py, pq or pye) in section B is marked `n/d`. It is never graded A or G.
+  2. **Deck over screener.** When the deck prints a line (e.g. other income), use the deck figure, not the screener figure.
+  3. **Quotes are verbatim, with the page.** A quote in quotation marks is the source's exact words, with file and page. A paraphrase carries no quotation marks. An evidence grade (AI & DC: A/B/C/D) needs a verbatim quote with its page.
+  4. **Settled stays settled.** Do not reopen a conflict the profile resolved (profile section A is the settled record).
 - **Every number on the card is a row of section B (cite `kpi_id`, period, source page) or a cited source** (`pack s.4` /
   `PPT p.12` / `CALL (screener transcript) p.7` / `workbook`). "No source found" is a valid answer; a guess is not.
   Mark (d) on any number you derived and show the arithmetic (plain sums, differences and ratios of cited numbers only).
   The checker matches every number to a row or a source.
 - **Marks are G / A / R against the company's OWN guidance and trend** (`mark_rule_default`), never peers. Guidance comes from the
-  guidance columns / `guidance_*` rows of B and the profile's `guidance` list; trend is this period vs last quarter and the year-ago
-  quarter from the pack's P&L tables and the previous-quarter summary. Profit is low weight. Valuation, price, QS and brokers are
+  guidance columns / `guidance_*` rows of B and the profile's `guidance` list; **trend is the row's value against its py, pq and pye in section B**
+  (cite them: "py 11,476 (Q2 FY26)"; for a balance-sheet or ratio line the last year-end: "pye 37.5% (31-Mar-2026)"), then the pack's P&L tables and the previous-quarter summary for lines with no py / pq / pye.
+  **Never write "no prior value in pack" (or "not in pack") for a line whose py, pq or pye cell in B is filled.** Write it only where all three cells are empty,
+  and then say so under Data gaps. A py / pq / pye of `not disclosed` means the company does not print it. **No basis, no grade:** a KPI with no guidance and no filled
+  py, pq or pye in B (and no other cited trend source in the pack) is `n/d`, never G or A; say under Data gaps that there was no basis. Profit is low weight. Valuation, price, QS and brokers are
   context, never marks.
 - Mark every KPI listed in pack section 10 and every profile `kpis` entry that has a row in B. A KPI the company does not
   disclose (status `not_disclosed`) is `n/d`, not R. A row with status `definition_changed` is marked only with the change
@@ -45,8 +55,10 @@ compares the peers after all cards are done, and may label your R / A marks sect
 - **Valuation:** print the profile's valuation method and the section-C numbers under "What the price assumes", with the label
   **valuation method: proposed (awaiting manager approval)** whenever pack section C says PROPOSED. Valuation is context: never a
   mark, never the reason for a call. Net debt: use the section-B / C figure with its date, or the company's later dated figure (say which).
-  `pe_median` is the GICS industry-group median, not the stock's own history.
-- Hard checks: show all of them, every time, as value vs cut-off. A failed check gets the dedicated-review section
+- **No peer comparisons at all on the card.** No peer or industry-group medians (P/E or any other), no peer returns, no "cheaper / dearer
+  than peers", no "sector-wide". The pack carries none; if you see one in a source, leave it out. Peers belong to the sub-sector agent.
+  (Exception: a candidate's head-to-head against the weakest holding.)
+- Hard checks: show all of them, every time, as value vs cut-off (the pack's section 1 lists the thresholds beside the stock's values). A failed check gets the dedicated-review section
   (`config/review_triggers.yaml` dedicated_review_contents). **An overridden candidate prints its banner, unchanged, at the top of
   the card and in the lens** (from `stage1/<p>/candidate_status.csv`; it is also at the top of the pack). A HOLD-REVIEW banner
   on a holding is printed the same way.
@@ -59,9 +71,20 @@ compares the peers after all cards are done, and may label your R / A marks sect
 - AI & DC lens: grade the DC evidence (A/B/C/D) per source, quote the DC passage (file, quarter, page), give the theme-fit tier.
   "DC" meaning direct current does not count.
 - Check the document type before citing a deck as results (investor-day decks get tagged as results decks).
-- Conflicts between sources are shown, not resolved (both values, both sources). Where the deck and another source differ on a
-  number, use the deck number; if the gap is small, drop the flag.
-- Apply the mechanical rule first, then give the call. If they differ, one line on why.
+- Conflicts between sources are shown, not resolved (both values, both sources), except two cases. **Deck over screener:** where the deck prints the
+  line (other income, depreciation, tax and the like), use the deck figure and not the screener figure; if the gap is small, drop the flag. **Settled stays settled:**
+  a conflict that the profile (section A) already resolved is not shown again and not reopened.
+- Apply the mechanical rule first, then give the call. If they differ, one line on why, **and the title line (line 1) must show
+  `rule: <result>` next to that lens's call with the reason**, e.g. `# CG Power (CGPOWER): infra HOLD | ai_dc HOLD-REVIEW (rule: EXIT, DC order window not met)`.
+  When the call equals the rule result, the title shows the call only.
+- **Quotes are verbatim, with the page.** Text in quotation marks is the source's exact words (no changed verbs: "reiterated" is not "reaffirmed"), with file and page.
+  A paraphrase carries no quotation marks. An evidence grade (AI & DC) is given only with a verbatim quote and its page.
+- **Quotes: attribute to the speaker.** A management statement, an analyst's question, a broker's view and your own reading are different
+  things. A figure that an analyst put in a question (or a broker wrote) is not management's statement: say "analyst asked ..." or
+  "broker X says ...". When a transcript does not show who spoke, say "speaker not identified".
+- **Every trigger has a calendar date** (DD-Mon-YYYY). Use the date in the pack (results calendar, company schedule) when it gives one.
+  For the next results, if the pack gives no date, use the regulatory deadline: quarter end + 45 days (Q3 FY27, quarter ended 31-Dec-2026:
+  by 14-Feb-2027; Q4 / year-end FY27 results: by 30-May-2027; Q1 FY28: by 14-Aug-2027) and write "regulatory deadline". Never write "date not in pack".
 - **Triggers come from the profile's `break_signals`** (plus a failed hard check or a guidance miss you found). Each is a KPI or
   event, a threshold, a date and an action (REVIEW or EXIT). Say for each trigger which KPI id it rests on and whether that KPI is
   `shared` (so the portfolio stage can raise a D-item when an EXIT / HOLD-REVIEW trigger rests on a sector-wide KPI).
@@ -69,7 +92,7 @@ compares the peers after all cards are done, and may label your R / A marks sect
 ## Output 1: `cycles/<c>/cards/<T>.md` (this exact layout; the `## Lens: <portfolio>` headings are parsed by code)
 
 ```
-# <Name> (<T>): <call per lens, e.g. infra HOLD | ai_dc HOLD-REVIEW>
+# <Name> (<T>): <call per lens, e.g. infra HOLD | ai_dc HOLD-REVIEW (rule: EXIT, <one-line reason>)>   <- add "(rule: <result>, reason)" only to a lens whose call differs from the rule
 <banner line(s) if any: OVERRIDE / BLOCKED / HOLD-REVIEW from candidate_status.csv>
 
 **Thesis (one line):** ...
@@ -80,7 +103,7 @@ compares the peers after all cards are done, and may label your R / A marks sect
 <dedicated review if any check fails: which, value vs cut-off, new or repeat, temporary or structural, independent cross-check, suggested call>
 
 ### KPI marks (<sub-sector>; against the company's own guidance and trend)
-| KPI (kpi_id) | shared? | Mark | This quarter | Guidance / last quarter / year ago | Source (row period, file, page) |
+| KPI (kpi_id) | shared? | Mark | This quarter | Guidance / pq (last quarter) / py (year ago), from section B | Source (row period, file, page) |
 (one row per KPI; then Balance sheet, Cash flow, Profit (low weight). Fetched numbers only; no peer comparison.)
 
 ### Guidance and earnings quality
@@ -108,10 +131,10 @@ margin or return those numbers imply or need, stated as a question the numbers r
 **Theme fit:** Infra: passes the sub-sector inclusion test? (one line, revenue share relied on, source).
                AI & DC: tier <pure_play/high/medium/low>, grades concall/PPT/broker/news = A/B/C/D, quote + source.
 **Rule result:** <mechanical call> because <the rule line that fired>. **Call: <HOLD / HOLD-REVIEW / EXIT / ADD / WATCH / REJECT>**
-<if different from the rule: why, one line>
+<if different from the rule: why, one line (the title line also shows "rule: <result>")>
 **Why:** one line. **Main worry:** one line.
 **Candidates only, head-to-head vs <weakest holding>:** KPI by KPI (same kpi_id, both from the two cards): clearly better / similar / worse.
-**Next-quarter triggers (1-3, from break_signals):** each = KPI or event, KPI id, shared yes/no, threshold, date -> REVIEW or EXIT.
+**Next-quarter triggers (1-3, from break_signals):** each = KPI or event, KPI id, shared yes/no, threshold, **calendar date (DD-Mon-YYYY)** -> REVIEW or EXIT.
 **Thesis:** status intact / weakened / broken (first cycle: "proposed"); drivers (2-4, each tied to a KPI);
 kill criteria; if broken but the stock still fits the theme: a proposed new thesis for the manager.
 ```

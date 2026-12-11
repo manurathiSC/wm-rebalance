@@ -2,13 +2,14 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**UltraTech Cement Ltd**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ULTRACEMCO/`.
+**UltraTech Cement Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ULTRACEMCO/`.
 
 - **infra** (SCTR_0005): held, start weight 8.92%; sub-sector **cement** (from universe.csv)
 
 ## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/ULTRACEMCO.yaml`)
 
 Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
 
 ```yaml
 ticker: ULTRACEMCO
@@ -114,45 +115,45 @@ flags: []
 
 ## B. KPI values for ULTRACEMCO (`cycles/2026Q4/data/kpi/kpi_values.csv`, 51 rows; the fixed quarterly fetch)
 
-Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
 
-| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
-|---|---|---|---|---|---|---|---|---|---|---|
-| code_sales |  | Q2 FY27 | 23295 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
-| code_operating_profit |  | Q2 FY27 | 3719 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
-| code_opm_pct |  | Q2 FY27 | 16 | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
-| code_other_income |  | Q2 FY27 | 105 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
-| code_interest |  | Q2 FY27 | 552 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
-| code_depreciation |  | Q2 FY27 | 1213 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
-| code_pbt |  | Q2 FY27 | 2059 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
-| code_net_profit |  | Q2 FY27 | 1501 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
-| code_eps_quarter |  | Q2 FY27 | 50.69 | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
-| code_eps_ltm |  | LTM | 299.66 | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
-| code_total_debt |  | 2026-03-31 | 23755.1 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
-| code_cash_st_investments |  | 2026-09-30 | 5389.49 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
-| code_net_income_ltm |  | LTM | 8801.21 | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
-| code_promoter_holding_pct |  | latest filing | 58.6028 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
-| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
-| consolidated_volume |  | Q2FY27 | 38.22 | MnT | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10-19 | extract | ok | Consolidated sales volume; +12.9% YoY |
-| grey_domestic_volume |  | Q2FY27 | 35.94 | MnT | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10-19 | extract | ok | Grey cement domestic volume; +13.8% YoY |
-| capacity_utilisation | yes | Q2FY27 | 71% | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.3 | 2026-10-19 | extract | ok | Capacity utilisation; 66% a year earlier per call summary |
-| grey_realisation |  | Q2FY27 | 5,176 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.21 | 2026-10-19 | extract | ok | Grey domestic realisation; prior year restated to include ICL; +2% YoY |
-| op_ebitda_ebitda_per_t |  | Q2FY27 | 974 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.3 | 2026-10-19 | extract | ok | Op. EBITDA per tonne; +Rs 60 YoY (deck p.3) |
-| consolidated_operating_ebitda |  | Q2FY27 | 3,721 | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.31 | 2026-10-19 | extract | ok | Operating EBITDA, consolidated Q2FY27 (standalone 3,304) |
-| consolidated_pat |  | Q2FY27 | 1,501 | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.32 | 2026-10-19 | extract | ok | PAT, consolidated Q2FY27; +21.3% YoY |
-| grey_fuel_cost_per_t |  | Q2FY27 | 1,030 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.25 | 2026-10-19 | extract | ok | Grey domestic fuel cost; slide footnote says domestic operations incl. ICL; +14% YoY |
-| grey_power_cost_per_t |  | Q2FY27 | 337 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.26 | 2026-10-19 | extract | ok | Grey domestic power cost; slide footnote says domestic incl. ICL; prior year 382 |
-| grey_logistics_cost_per_t |  | Q2FY27 | 1,136 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.24 | 2026-10-19 | extract | ok | Grey domestic logistics cost; slide footnote says domestic incl. ICL; +0.1% YoY |
-| readymix_volume |  | Q2FY27 | 4.65 | Mn m3 | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-19 | extract | ok | RMC volume, RMC segment; 485 plants |
-| consolidated_net_debt |  | 30-Sep-26 | 23,536 | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.33 | 2026-10-19 | extract | ok | Net debt, consolidated, Sep-26 (standalone 21,305) |
-| h1_operating_cash_flow |  | H1FY27 | 6,181 | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.34 | 2026-10-19 | extract | ok | Operating cash flow H1 FY27 (H1 FY26 4,875); unaudited per deck |
-| green_power_mix |  | H1FY27 | 46.4% | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.36 | 2026-10-19 | extract | ok | Green power mix, unaudited; the ^ excluding-ICL footnote sits on the Climate and Energy heading; base not confirmed |
-| ubs_outlets |  | Q2FY27 | 6,289 | count | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-19 | extract | ok | UBS outlets; +24% YoY; call Plan file says about 6,500 stores (no page) |
-| sales_volume | yes | Q2FY27 | 12.9% | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10-19 | extract | ok | Consolidated volume growth YoY; grey domestic +13.8%; call summary gives industry growth about 10% (no page) |
-| ebitda_per_tonne | yes | Q2FY27 | 974 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.3 | 2026-10-19 | extract | ok | Copied from K05; +Rs 60 YoY; call reaffirms Rs 1,400 exit-March 2028 target (no page) |
-| realisation_cost_per_tonne | yes | Q2FY27 | 5,176 | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.21 | 2026-10-19 | extract | ok | Realisation, grey domestic; fuel 1,030 (p.25) and power 337 (p.26) Rs/t are the cost lines |
-| capacity_additions | yes | Q2FY27 | 4.6 | mtpa | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-19 | extract | ok | Grey capacity commissioned in Q2; total 210.1 mtpa (p.3); FY27 plan 16.3 mtpa (p.14) |
-| net_debt | yes | Q2FY27 | 23,536 | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.33 | 2026-10-19 | extract | ok | Net debt consolidated at 30 Sep 2026; Mar-26 consolidated 16,620; FY-end DB figure not in pack |
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 23295 | 19607 (Q2 FY26) | 24648 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 3719 | 3089 (Q2 FY26) | 5015 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 16 | 16 (Q2 FY26) | 20 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 105 | 174 (Q2 FY26) | 118 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 552 | 459 (Q2 FY26) | 453 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 1213 | 1148 (Q2 FY26) | 1201 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 2059 | 1656 (Q2 FY26) | 3480 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 1501 | 1238 (Q2 FY26) | 2604 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 50.69 | 41.79 (Q2 FY26) | 88.21 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 299.66 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 23755.1 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 5389.49 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 8801.21 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 58.6028 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| consolidated_volume |  | Q2FY27 | 38.22 | 33.9 (Q2 FY26; p.3) | not disclosed |  | MnT | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10-19 | extract | ok | Consolidated sales volume; +12.9% YoY; py from p3 Volume MnT 33.9 to 38.2 (Q2 FY26 to Q2 FY27); Q1 FY27 consolidated volume not printed; sea |
+| grey_domestic_volume |  | Q2FY27 | 35.94 | not disclosed | not disclosed |  | MnT | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10-19 | extract | ok | Grey cement domestic volume; +13.8% YoY; Q2 FY26 and Q1 FY27 grey domestic volume not printed (p10 gives 13.8 percent growth only); searched |
+| capacity_utilisation | yes | Q2FY27 | 71% | 66% (Q2 FY26; concall/Q2FY27/OverallSummary_ULTRACEMCO_Q2FY27_6ae16e9961c4c8ff4ba39529.txt) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.3 | 2026-10-19 | extract | ok | Capacity utilisation; 66% a year earlier per call summary; py from concall summary: utilization improved to 71 percent from 66 percent a yea |
+| grey_realisation |  | Q2FY27 | 5,176 | 5,076 (Q2 FY26; p.21) | 5,218 (Q1 FY27; p.21) |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.21 | 2026-10-19 | extract | ok | Grey domestic realisation; prior year restated to include ICL; +2% YoY; Chart labels Q2FY26 Q1FY27 Q2FY27 with values 5,076 5,218 5,176; las |
+| op_ebitda_ebitda_per_t |  | Q2FY27 | 974 | not disclosed | not disclosed |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.3 | 2026-10-19 | extract | ok | Op. EBITDA per tonne; +Rs 60 YoY (deck p.3); Year-ago and prior-quarter Op EBITDA per tonne not printed (p3 gives Rs 974 and plus Rs 60 chan |
+| consolidated_operating_ebitda |  | Q2FY27 | 3,721 | 3,094 (Q2 FY26; p.31) | not disclosed |  | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.31 | 2026-10-19 | extract | ok | Operating EBITDA, consolidated Q2FY27 (standalone 3,304); py from p31 consolidated Operating EBITDA column Q2FY26; Q1 FY27 operating EBITDA  |
+| consolidated_pat |  | Q2FY27 | 1,501 | 1,238 (Q2 FY26; p.32) | 2,604 (Q1 FY27; p.22) |  | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.32 | 2026-10-19 | extract | ok | PAT, consolidated Q2FY27; +21.3% YoY; py from p32 PAT row consolidated Q2FY26; pq from p22 PAT chart labelled Q1FY27 (values 1,238 2,604 1,5 |
+| grey_fuel_cost_per_t |  | Q2FY27 | 1,030 | 901 (Q2 FY26; p.25) | 918 (Q1 FY27; p.25) |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.25 | 2026-10-19 | extract | ok | Grey domestic fuel cost; slide footnote says domestic operations incl. ICL; +14% YoY; Chart labels Q2FY26 Q1FY27 Q2FY27 with values 901 918  |
+| grey_power_cost_per_t |  | Q2FY27 | 337 | 382 (Q2 FY26; p.26) | not disclosed |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.26 | 2026-10-19 | extract | ok | Grey domestic power cost; slide footnote says domestic incl. ICL; prior year 382; py from p26 Power cost Rs per t Q2FY26 382; power cost tab |
+| grey_logistics_cost_per_t |  | Q2FY27 | 1,136 | 1,134 (Q2 FY26; p.24) | 1,151 (Q1 FY27; p.24) |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.24 | 2026-10-19 | extract | ok | Grey domestic logistics cost; slide footnote says domestic incl. ICL; +0.1% YoY; Chart labels Q2FY26 Q1FY27 Q2FY27 with values 1,134 1,151 1 |
+| readymix_volume |  | Q2FY27 | 4.65 | not disclosed | not disclosed |  | Mn m3 | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-19 | extract | ok | RMC volume, RMC segment; 485 plants; Year-ago and prior-quarter RMC volume not printed (p12 gives percentage growth only); searched deck and |
+| consolidated_net_debt |  | 30-Sep-26 | 23,536 | not disclosed | not disclosed | 16,620 (March 2026; p.33) | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.33 | 2026-10-19 | extract | ok | Net debt, consolidated, Sep-26 (standalone 21,305); Sep 2025 and Jun 2026 net debt not printed; p33 gives 31-Mar-26 consolidated net debt 16 |
+| h1_operating_cash_flow |  | H1FY27 | 6,181 | 4,875 (H1 FY26; p.34) |  |  | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.34 | 2026-10-19 | extract | ok | Operating cash flow H1 FY27 (H1 FY26 4,875); unaudited per deck; py from p34 consolidated cash flow Operating cash flow H1FY26; pq not defin |
+| green_power_mix |  | H1FY27 | 46.4% | not disclosed |  | not disclosed | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.36 | 2026-10-19 | extract | ok | Green power mix, unaudited; the ^ excluding-ICL footnote sits on the Climate and Energy heading; base not confirmed; H1 FY26 green power mix |
+| ubs_outlets |  | Q2FY27 | 6,289 | not disclosed | not disclosed | not disclosed | count | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-19 | extract | ok | UBS outlets; +24% YoY; call Plan file says about 6,500 stores (no page); Year-ago and prior-quarter UBS outlet count not printed (p9 gives 2 |
+| sales_volume | yes | Q2FY27 | 12.9% | not disclosed | not disclosed |  | % | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10-19 | extract | ok | Consolidated volume growth YoY; grey domestic +13.8%; call summary gives industry growth about 10% (no page); Current value 12.9 percent is  |
+| ebitda_per_tonne | yes | Q2FY27 | 974 | not disclosed | not disclosed |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.3 | 2026-10-19 | extract | ok | Copied from K05; +Rs 60 YoY; call reaffirms Rs 1,400 exit-March 2028 target (no page); Year-ago and prior-quarter EBITDA per tonne not print |
+| realisation_cost_per_tonne | yes | Q2FY27 | 5,176 | 5,076 (Q2 FY26; p.21) | 5,218 (Q1 FY27; p.21) |  | Rs/t | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.21 | 2026-10-19 | extract | ok | Realisation, grey domestic; fuel 1,030 (p.25) and power 337 (p.26) Rs/t are the cost lines; Same grey realisation line on p21 (Q2FY26 5,076  |
+| capacity_additions | yes | Q2FY27 | 4.6 | not disclosed | not disclosed |  | mtpa | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-19 | extract | ok | Grey capacity commissioned in Q2; total 210.1 mtpa (p.3); FY27 plan 16.3 mtpa (p.14); Year-ago and prior-quarter capacity additions not prin |
+| net_debt | yes | Q2FY27 | 23,536 | not disclosed | not disclosed | 16,620 (March 2026; p.33) | Rs cr | consolidated | screener/Q2FY27/ppt_Oct_2026.txt: p.33 | 2026-10-19 | extract | ok | Net debt consolidated at 30 Sep 2026; Mar-26 consolidated 16,620; FY-end DB figure not in pack; Sep 2025 and Jun 2026 net debt not printed;  |
 
 **Company guidance rows** (the company's own targets; compare the numbers above with these)
 
@@ -195,9 +196,8 @@ Every number on the card must be one of these rows or a cited source. `code` row
 | ltm_vs_5y_avg_eps | 1.297 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 231.0622 (DB freeze 2026-12-04) |
 | pb | 4.9189 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
 | dividend_yield | 1.96 | % | ok | screener | stocks/ULTRACEMCO/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
-| pe_median | 19.6698 | x | ok | workbook | stock_master.csv pe_median | 2026-12-02 | GICS industry group: Materials |
 
-Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -217,7 +217,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 8,801 cr; 1y / 3y TTM NI CAGR 28.113 / 15.622; quality comment: valid data
 - Net debt Rs 17,442 cr at 31-Mar-26 (total debt 23,755 - cash 6,313, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 5,389 cr at 30-Sep-26; gross debt FY21 21,719, FY22 11,927, FY23 11,058, FY24 11,403, FY25 24,102, FY26 23,755. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 4.92; P/E 42.8 vs GICS industry-group (Materials) median 19.7: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 40.4 / 32.6
+- P/B 4.92; P/E 42.8; fwd P/E 1y / 2y 40.4 / 32.6
 - P/E on 5y avg EPS 55.5x vs trailing P/E 42.8x; LTM EPS / 5y avg 1.30 (EPS FY22-26 [248.89, 175.53, 244.71, 206.25, 279.93]; LTM 299.7; rebal_data_bank 04-Dec-26). Sub-sector opt-in metric; context, not a mark.
 - Estimates: FY1 revenue growth 15.784; FY1 / FY2 EPS growth 5.935 / 31.067
 - Price: close 12,817.00; change 1m / 3m / 6m / 1y 16.0% / 12.4% / 15.5% / 10.5%; distance from 52-week high -2.2%
@@ -230,6 +230,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 98.3051 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0316 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.0645 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 16.4352 | >= 2.5 |
+| default probability (SDP) | 0.0323 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       .
 Liquidity: avg Rs 316.7582 cr/day; % days 98.3051; one-mil % 0.0316; max 0.0645.
@@ -252,7 +271,7 @@ Source: `stocks/ULTRACEMCO/quarterly.csv` <- https://www.screener.in/company/ULT
 
 ## 3. Return since the last rebalance
 
-- infra: 13.4% (2026-09-16 -> 2026-12-03); vs benchmark 6.7 pp; contribution 1.19 pp; peers (13) 0.4%; sub-sector -6.3 pp; stock-specific 13.0 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: 13.4% (2026-09-16 -> 2026-12-03); vs benchmark 6.7 pp; contribution 1.19 pp; sub-sector -6.3 pp; stock-specific 13.0 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/ULTRACEMCO/Q2FY27/`)
 

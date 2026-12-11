@@ -1,0 +1,360 @@
+{
+ "ticker": "CGPOWER",
+ "name": "CG Power and Industrial Solutions Limited",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 checks pass; liquidity % days 94.9153 vs >=90; Rs10L/avg value 0.0399 vs <20; vs least-traded day 0.1171 vs <50; MF 9.437 vs >=2.5; SDP 0.0128 vs <0.2; pledge n/a vs <39.4469 / <17.1442. Soft fails (context): pe 93.4911 vs 92.6869; fwd_pe_1y 77.4053 vs 74.0258; value_score 0.2784 vs 0.49325",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "+78% YoY, Rs 85 bn",
+   "guidance_or_trend": "py Rs 47.7 bn (Q2 FY26, 47,720 INR m); pq Rs 52.1 bn (Q1 FY27); QoQ +62.8% (d)",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.1, p.7"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 236 bn, +58% YoY; 1.73x TTM sales (d)",
+   "guidance_or_trend": "py Rs 149.5 bn; pq Rs 189.7 bn; QoQ +24.7% (d)",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.1, p.7; pack s.2"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+30.1% YoY (Rs 38,015 m)",
+   "guidance_or_trend": "py +21.1%; pq +14.0%; QoQ +15.9% (d)",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "14.2%",
+   "guidance_or_trend": "py 12.9%; pq 12.1%; no guided band",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "G",
+   "number": "T3 +10,000 MVA to 75,000 MVA; Sehore commissioned Sep-26",
+   "guidance_or_trend": "py/pq not disclosed; guidance: supports plan over 1-2 years",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.2; concall Pos/Plan 2026-10-29"
+  },
+  {
+   "kpi": "Working capital days",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed",
+   "source": "kpi_values.csv row empty"
+  },
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; DC named only in order mix",
+   "source": "kpi_values.csv row empty"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 85 bn inflow; book Rs 236 bn",
+   "guidance_or_trend": "as order inflow / order book",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.1, p.7"
+  },
+  {
+   "kpi": "Capacity additions",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "G",
+   "number": "EHV breakers +3,600 units to 10,800 (6-9 months)",
+   "guidance_or_trend": "py/pq not disclosed",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.2"
+  },
+  {
+   "kpi": "Power systems EBIT margin",
+   "kpi_id": "power_systems_ebit_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "25.1%",
+   "guidance_or_trend": "py 20.7%; pq 23.2%; guidance sustain or improve",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4, p.5"
+  },
+  {
+   "kpi": "Power systems order book",
+   "kpi_id": "power_systems_order_book",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 190 bn",
+   "guidance_or_trend": "py/pq not in B; concall +81% YoY (Rs 18,964 cr)",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.1; concall Pos"
+  },
+  {
+   "kpi": "Industrial EBIT margin",
+   "kpi_id": "industrial_ebit_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "8.6%",
+   "guidance_or_trend": "py 8.9%; pq 7.6%; concall 9.4% (d) conflict shown",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4; concall Pos"
+  },
+  {
+   "kpi": "Semiconductor revenue",
+   "kpi_id": "semiconductor_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,616 m",
+   "guidance_or_trend": "py 1,279 m (+26.3% d); pq 940 m",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4"
+  },
+  {
+   "kpi": "Semiconductor EBIT",
+   "kpi_id": "semiconductor_ebit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs -342 m",
+   "guidance_or_trend": "py -217 m (wider); pq -500 m (narrower)",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4"
+  },
+  {
+   "kpi": "Consolidated PBT margin (concall)",
+   "kpi_id": "consolidated_pbt_margin_concall",
+   "shared": false,
+   "mark": "G",
+   "number": "14.7%",
+   "guidance_or_trend": "py 13.3% (concall s.4); pq not disclosed",
+   "source": "concall Pos 2026-10-29"
+  },
+  {
+   "kpi": "Standalone sales / PBT",
+   "kpi_id": "standalone_sales",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,505 cr (+32%); PBT Rs 602 cr (+47%), margin 17.2%",
+   "guidance_or_trend": "py margin 15.4% (concall)",
+   "source": "concall OverallSummary 2026-10-29"
+  },
+  {
+   "kpi": "Net cash (balance sheet)",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "G",
+   "number": "net cash Rs 3,101 cr at 2026-03-31; cash Rs 3,245.12 cr at 2026-09-30",
+   "guidance_or_trend": "FY-end basis; Sep-26 debt not in pack",
+   "source": "DB freeze 2026-12-04; pack s.1"
+  },
+  {
+   "kpi": "Operating cash flow H1",
+   "kpi_id": "ocf_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 3.1 bn, -30% YoY",
+   "guidance_or_trend": "OCF/PAT 3.1/7.25 = 43% (d); py not printed",
+   "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.1"
+  },
+  {
+   "kpi": "ROCE (company)",
+   "kpi_id": "roce_company",
+   "shared": false,
+   "mark": "A",
+   "number": "25% to 27% (basis not stated)",
+   "guidance_or_trend": "py/pq not disclosed; broker FY26 20.9%, FY27E 18.9% (conflict)",
+   "source": "concall Pos 2026-10-29; broker p.12"
+  },
+  {
+   "kpi": "Profit (low weight)",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 409 cr",
+   "guidance_or_trend": "py 284 cr (+44.0% d); pq 308 cr",
+   "source": "screener.in quarterly.csv 2026-12-09"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16 (infra) / 2026-09-17 (ai_dc)",
+  "to": "2026-12-03",
+  "return_pct": -3.5,
+  "vs_benchmark_pp": -10.2,
+  "stock_specific_pp": -6.6,
+  "cause": "Part: MPCB closure directive 2026-11-05, shares -4 to -4.3% that day (news). Remainder: no cause found. AI&DC lens: -6.3%, -12.5pp vs benchmark, stock-specific -5.9pp"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pe_on_5y_avg_eps, order_book_cover (cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps)",
+  "numbers": "P/E on 5y avg EPS 147.2x; LTM EPS is 1.577x 5y mean; P/E LTM 93.49x; fwd P/E 1y 77.6x, 2y 58.9x; P/B 16.11x; EV/EBITDA TTM 69.61x (EV Rs 125,301.5 cr, mcap 2026-12-02, net debt FY-end 2026-03-31 Rs -3,101 cr); order book cover 1.73x (d)",
+  "reading": "Context only: at 147x 5-year average EPS the price needs large earnings growth; broker FY27E FCF Rs -1,836 m. Method awaiting manager approval."
+ },
+ "gaps": [
+  "Q2 FY27 investor presentation not posted",
+  "working_capital_days and dc_orders not_disclosed",
+  "Sep-26 net debt not in pack",
+  "py/pq missing: power systems order book, standalone sales/PBT, capacity rows, ocf_h1 py, roce_company",
+  "code_pledged_pct not_found",
+  "conflicts shown: industrial sales/margin broker vs concall; inflow growth 78% vs 90% basis; RoCE concall vs broker; G2 qualification timing",
+  "MPCB closure: no update or plant revenue share in pack",
+  "DC quote page in broker (p.1) taken from profile pointer, not re-opened"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 5.65,
+   "subsector": "heavy_electrical",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "power systems Rs 17,668 m = 46.5% of segment total (d), EBIT margin 25.1%; broker p.4, 2026-10-25"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "HOLD: no core KPI R, all hard checks pass, no governance event, no guidance cut",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Orders +78%, sales +30.1% and EBITDA margin 14.2% (py 12.9%) all ahead of trend, capacity coming on stream.",
+   "worry": "MPCB plant closure order (2026-11-05) unquantified; H1 OCF only 43% of PAT (d).",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Power systems EBIT margin below Q1 FY27 level (threshold proposed)",
+     "kpi": "Power systems EBIT margin",
+     "kpi_id": "power_systems_ebit_margin",
+     "kpi_shared": false,
+     "threshold": "< 23.2%",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Kavach approval not received by quarter end; orders lapse and are retendered",
+     "kpi": "Kavach approval",
+     "kpi_id": "guidance_kavach_production_and_commissioning",
+     "kpi_shared": false,
+     "threshold": "approval by quarter end",
+     "date": "2026-12-31",
+     "action": "REVIEW"
+    },
+    {
+     "text": "MPCB closure order still in force or financial impact disclosed as material",
+     "kpi": "MPCB closure (event)",
+     "kpi_id": "",
+     "kpi_shared": false,
+     "threshold": "order in force or material impact at Q3 FY27 results",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "T&D equipment maker converting a record order book into revenue via new capacity at about 25% power-systems margin, carrying a pre-profit semiconductor venture.",
+    "drivers": [
+     "order book converts to revenue (order_book, revenue_growth)",
+     "power systems margin holds near 25% (power_systems_ebit_margin)",
+     "capacity on schedule (capacity_expansion)",
+     "semiconductor loss contained (semiconductor_ebit)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "power systems margin below 20.7% with order inflow down YoY",
+     "material revenue loss from MPCB closure"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  },
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 7.44,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "B",
+     "ppt": "D",
+     "broker": "B",
+     "news": "D"
+    },
+    "quote": "Concall Q2 FY27 Pos (2026-10-29): management described the order mix as diversified across utilities, domestic customers, exports, AI-related demand and data centers. Broker MOFSL Q2 FY27 p.1 (2026-10-25): order intake broad-based across utility customers, AI and data centers, domestic markets, and exports. No DC order value, MW or share.",
+    "source": "concall Pos_CGPOWER_Q2FY27 (summary, page not given); broker Main_CGPOWER_Q2FY27_1c5d (p.1 per profile pointer, not re-opened); PPT not posted"
+   },
+   "mechanical_call": "EXIT",
+   "rule_fired": "AI & DC tier below medium with no dated DC order in the last 2 quarters (config/action_rules.yaml)",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "Manager decision S2 (2026-12-11): rule EXIT on the DC order window becomes HOLD-REVIEW; manager decides at G2. Business itself intact (orders +78%, margin 14.2%).",
+   "why": "Fits the theme only through the order mix; evidence is grade B with no number.",
+   "worry": "DC exposure may be real but cannot be sized; same T&D orders already judged in infra.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Named or quantified DC order (value, MW or share of inflow) in Q3 FY27 results or concall; if none the EXIT rule stays",
+     "kpi": "DC orders",
+     "kpi_id": "dc_orders",
+     "kpi_shared": true,
+     "threshold": "a named or quantified DC order",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 consolidated operating cash flow below FY26 workbook CFO Rs 702 cr",
+     "kpi": "Operating cash flow",
+     "kpi_id": "ocf_h1",
+     "kpi_shared": false,
+     "threshold": "< Rs 702 cr",
+     "date": "2027-05-30 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Semiconductor EBIT loss wider than Q1 FY27 level",
+     "kpi": "Semiconductor EBIT",
+     "kpi_id": "semiconductor_ebit",
+     "kpi_shared": false,
+     "threshold": "loss wider than Rs -500 m",
+     "date": "2027-02-14 (regulatory deadline)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Electrical equipment maker whose AI/data-centre exposure is named in the order mix but not quantified.",
+    "drivers": [
+     "DC order or share quantified (dc_orders)",
+     "electrical inflow and book keep growing (order_inflow_book)",
+     "capacity additions land (capacity_additions)",
+     "margin holds (ebitda_margin)"
+    ],
+    "kill_criteria": [
+     "tier stays low with no dated DC order for a further quarter",
+     "EBITDA margin below year-ago 12.9% with inflow down YoY"
+    ],
+    "status": "proposed",
+    "proposed_new": "If the DC window stays unmet: keep in Infra only and treat the AI & DC seat as a theme-fit question for G2."
+   }
+  }
+ ]
+}

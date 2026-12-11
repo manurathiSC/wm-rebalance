@@ -2,10 +2,213 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**KEI Industries Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/KEI/`.
+**KEI Industries Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/KEI/`.
 
 - **infra** (SCTR_0005): held, start weight 5.99%; sub-sector **cables_wires** (from universe.csv)
 - **ai_dc** (SCNM_0027): held, start weight 8.12%; sub-sector **cables** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/KEI.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: KEI
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/KEI/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (standalone P&L; consolidated highlights on p.11)", doc_date: 2026-10-21}
+  - {path: "cycles/2026Q4/stocks/KEI/concall/Q2FY27/OverallSummary_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/KEI/concall/Q2FY27/Pos_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/KEI/concall/Q2FY27/Neg_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/KEI/concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json", kind: concall_summary, period: "Q2 FY27 / FY27 to FY29 guidance", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/profiles/packs/KEI.txt", kind: input_pack, period: "Q2FY27", doc_date: 2026-12-10}
+business_type: commodity_converter
+template_fit: fits
+template_fit_reason: "Wires and cables are about 96% of Q2 FY27 revenue (deck p.4). Copper and aluminium are the converted input, so it fits a cable converter. EPC (other than cable) is being phased out and is about 1% of revenue; SS wires and others are about 2%."
+template_fit_source: "deck p.4, p.6, p.7; concall Neg (EPC wind-down), Plan (EPC phase-out)"
+segments:
+  - {name: "Domestic wires and cables", what_it_does: "Wires and cables sold in India, sold through dealers and distributors (58.79% of W&C sale in Q2 FY27); includes EHV cables", share: "84% of Q2 FY27 revenue (d) 3,184 / 3,777", base: "Q2 FY27; revenue total is standalone (p.9)", source: "deck p.4, p.9"}
+  - {name: "Export wires and cables", what_it_does: "Wires and cables exported; export order book of Rs 991 Cr, about half from the US (concall)", share: "12% of Q2 FY27 revenue (d) 455 / 3,777", base: "Q2 FY27", source: "deck p.4; concall: Pos_KEI bullet 'Export Recovery'"}
+  - {name: "EHV cables (within wires and cables)", what_it_does: "Extra high-voltage cables; part of the W&C lines above, shown separately; grew 26% YoY in Q2", share: "5.7% of Q2 FY27 revenue (d) 217 / 3,777; H1 5.8% (d) 403 / 6,962", base: "Q2 and H1 FY27", source: "deck p.4, p.5"}
+  - {name: "SS wires", what_it_does: "SS wire sales; product not described in the deck; Q2 export of SS wire Rs 30 Cr", share: "1.6% of Q2 FY27 revenue (d) 61 / 3,777", base: "Q2 FY27", source: "deck p.6, p.7"}
+  - {name: "EPC (other than cable)", what_it_does: "Being phased out; small EBIT losses of Rs 5 to 7 Cr expected for the next one to two quarters (concall)", share: "1.2% of Q2 FY27 revenue (d) 46 / 3,777", base: "Q2 FY27", source: "deck p.6, p.7; concall: Neg_KEI bullet 'EPC Wind-Down'; Plan_KEI bullet 9"}
+  - {name: "Others", what_it_does: "not described in deck", share: "0.8% of Q2 FY27 revenue (d) 31 / 3,777; H1 figure conflicts", base: "Q2 FY27", source: "deck p.7"}
+  - {name: "Sanand plant (EHV and HT cable capacity, Phase 2)", what_it_does: "New manufacturing plant at Sanand; Phase 2 EHV and HT cable commercial production by end-Mar-27; billing about Rs 200 Cr per month last month; peak revenue FY28 to FY29", share: "not_in_this_document (no revenue split; billing run-rate only)", base: "n/a", source: "concall: Plan_KEI bullets 3, 14; Pos_KEI bullet 'Sanand Expansion'"}
+company_leads_with:
+  - {fact: "Q2 FY27 revenue Rs 3,777 Cr, +38.5% YoY (Rs 2,727 Cr), +18.6% QoQ; total wires and cables Rs 3,639 Cr, +39.5% YoY", period: "Q2 FY27", base: "standalone", source: "deck p.2, p.4, p.9"}
+  - {fact: "Domestic wires and cables Rs 3,184 Cr, +45.8% YoY; dealer and distributor channel 58.79% of W&C sale vs 54.12% a year earlier", period: "Q2 FY27", base: "standalone", source: "deck p.4"}
+  - {fact: "H1 FY27 revenue Rs 6,962 Cr, +30.9% YoY; PAT Rs 536 Cr, +34.4%; PAT margin 7.71% vs 7.51%", period: "H1 FY27", base: "standalone", source: "deck p.3, p.9"}
+  - {fact: "Q2 FY27 EBITDA Rs 401 Cr, +28.7% YoY, but margin 10.62% vs 13.04% in Q1 FY27 and 11.43% in Q2 FY26", period: "Q2 FY27", base: "standalone", source: "deck p.2, p.9"}
+  - {fact: "Sanand plant: Rs 402 Cr capex in H1 FY27 with about Rs 200 Cr expected in H2; monthly billing about Rs 200 Cr; Phase 2 EHV and HT commercial production by end-Mar-27; peak revenue FY28 to FY29", period: "H1 FY27 / FY28 to FY29", base: "project", source: "concall: OverallSummary_KEI; Plan_KEI bullets 3, 14; Pos_KEI bullet 'Sanand Expansion'"}
+  - {fact: "Q2 FY27 export sales Rs 493 Cr (d) 455 (W&C) + 8 (EPC) + 30 (SS wire); pending order book approx Rs 5,185 Cr; export order book Rs 991 Cr (concall)", period: "Q2 FY27 / 30-Sep-26", base: "standalone", source: "deck p.6, p.8; concall: Pos_KEI bullet 'Export Recovery'"}
+  - {fact: "Net cash Rs 413 Cr at 30-Sep-26 (gross debt Rs 285 Cr, cash Rs 698 Cr incl. unutilised QIP Rs 168.91 Cr); acceptances Rs 727 Cr", period: "30-Sep-26", base: "standalone", source: "deck p.8"}
+kpis:
+  - {id: revenue, name_in_document: "Revenue from Operations", unit: "Rs Cr", disclosed: yes, where: "deck p.2, p.9", kind: own, latest: {value: 3777, period: "Q2 FY27", base: standalone, source: "deck p.9"}}
+  - {id: revenue_h1, name_in_document: "Revenue from Operations (H1)", unit: "Rs Cr", disclosed: yes, where: "deck p.3, p.9", kind: own, latest: {value: 6962, period: "H1 FY27", base: standalone, source: "deck p.9"}}
+  - {id: wc_sale, name_in_document: "Total Wires and Cables Sale including export", unit: "Rs Cr", disclosed: yes, where: "deck p.4, p.5", kind: own, latest: {value: 3639, period: "Q2 FY27", base: "not stated (standalone)", source: "deck p.4"}}
+  - {id: wc_share_revenue, name_in_document: "W&C share of sale", unit: "%", disclosed: yes, where: "deck p.4, p.5", kind: own, latest: {value: 96.35, period: "Q2 FY27", base: "not stated", source: "deck p.4"}}
+  - {id: dealer_share, name_in_document: "W&C sale through dealers and distributors (share)", unit: "%", disclosed: yes, where: "deck p.4, p.5", kind: own, latest: {value: 58.79, period: "Q2 FY27", base: "W&C sale", source: "deck p.4"}}
+  - {id: active_dealers, name_in_document: "Total active working dealers", unit: "count", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 2146, period: "30-Sep-26", base: "company", source: "deck p.4"}}
+  - {id: export_wc_q2, name_in_document: "Export Wires & Cables Sale", unit: "Rs Cr", disclosed: yes, where: "deck p.4, p.5", kind: own, latest: {value: 455, period: "Q2 FY27", base: "not stated", source: "deck p.4"}}
+  - {id: ebitda_q2, name_in_document: "EBITDA", unit: "Rs Cr", disclosed: yes, where: "deck p.2, p.9", kind: own, latest: {value: 401, period: "Q2 FY27", base: standalone, source: "deck p.9"}}
+  - {id: ebitda_margin_q2, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.2, p.9", kind: own, latest: {value: 10.62, period: "Q2 FY27", base: standalone, source: "deck p.9"}}
+  - {id: ebitda_margin_h1, name_in_document: "EBITDA margin (H1)", unit: "%", disclosed: yes, where: "deck p.3, p.9", kind: own, latest: {value: 11.73, period: "H1 FY27", base: standalone, source: "deck p.3"}}
+  - {id: pat_q2, name_in_document: "PAT", unit: "Rs Cr", disclosed: yes, where: "deck p.2, p.9", kind: own, latest: {value: 262, period: "Q2 FY27", base: standalone, source: "deck p.9"}}
+  - {id: pat_margin_q2, name_in_document: "PAT / Net sales", unit: "%", disclosed: yes, where: "deck p.9, p.11", kind: own, latest: {value: 6.95, period: "Q2 FY27", base: standalone, source: "deck p.9"}}
+  - {id: finance_cost_h1, name_in_document: "Finance Cost", unit: "Rs Cr", disclosed: yes, where: "deck p.8, p.9", kind: own, latest: {value: 35, period: "H1 FY27", base: standalone, source: "deck p.9 (text p.8: 34.92)"}}
+  - {id: pending_orders, name_in_document: "Pending order", unit: "Rs Cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 5185, period: "as at deck date (Oct-26)", base: "not stated", source: "deck p.8"}}
+  - {id: export_order_book, name_in_document: "Export order book (concall only)", unit: "Rs Cr", disclosed: yes, where: "concall: Pos_KEI, Plan_KEI", kind: own, latest: {value: 991, period: "Oct-26", base: "export", source: "concall: Pos_KEI bullet 'Export Recovery'"}}
+  - {id: gross_debt, name_in_document: "Gross Debt (TL+WC 85; channel finance 200)", unit: "Rs Cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 285, period: "30-Sep-26", base: standalone, source: "deck p.8"}}
+  - {id: cash_bank, name_in_document: "Cash & Bank Balances", unit: "Rs Cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 698, period: "30-Sep-26", base: standalone, source: "deck p.8 (note: incl. unutilised QIP Rs 168.91 Cr)"}}
+  - {id: net_debt_cash, name_in_document: "Net Debt (negative = net cash)", unit: "Rs Cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: -413, period: "30-Sep-26", base: standalone, source: "deck p.8"}}
+  - {id: total_debt_cash, name_in_document: "Total Debt / (Cash) incl. acceptances", unit: "Rs Cr", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 314, period: "30-Sep-26", base: standalone, source: "deck p.8"}}
+  - {id: promoter_holding, name_in_document: "Promoters", unit: "%", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 35.00, period: "30-Sep-26", base: "company", source: "deck p.12"}}
+  - {id: sanand_capex_h1, name_in_document: "Sanand capex (concall)", unit: "Rs Cr", disclosed: yes, where: "concall: OverallSummary_KEI", kind: own, latest: {value: 402, period: "H1 FY27", base: "project", source: "concall: OverallSummary_KEI"}}
+  - {id: sanand_billing, name_in_document: "Sanand monthly billing", unit: "Rs Cr per month", disclosed: yes, where: "concall: Pos_KEI, Plan_KEI", kind: own, latest: {value: 200, period: "last month (Oct-26)", base: "project", source: "concall: Plan_KEI bullet 14"}}
+  - {id: metal_capacity, name_in_document: "Metal-consuming capacity (copper and aluminium)", unit: "MTPA", disclosed: yes, where: "concall: Plan_KEI bullet 4", kind: own, latest: {value: 183000, period: "not stated", base: "company", source: "concall: Plan_KEI bullet 4"}}
+guidance:
+  - {item: "Revenue growth FY27", status: given, value: "more than 25%", source: "concall: Plan_KEI bullet 5; Pos_KEI bullet 'Positive Long-Term'"}
+  - {item: "Revenue CAGR 3 to 4 years / longer term", status: given, value: "about 20%; volume growth 18% to 20% if copper stable", source: "concall: Plan_KEI bullets 4, 5; Pos_KEI bullet 'Positive Long-Term'"}
+  - {item: "EBITDA margin", status: given, value: "about 11% in FY27; gradual move to 11% to 12% over FY27 and FY28", source: "concall: Plan_KEI bullet 6; OverallSummary_KEI (margin guidance 11% to 12%)"}
+  - {item: "Capex", status: given, value: "about Rs 600 Cr a year for 3 to 4 years (maintenance Rs 100 to 150 Cr; infill and growth Rs 450 to 500 Cr over 4 to 5 years); about Rs 200 Cr in rest of FY27", source: "concall: Plan_KEI bullet 2"}
+  - {item: "Sanand Phase 2 commercial production", status: given, value: "by end-Mar-27; sales ramp from the Sep-27 quarter; peak FY28 to FY29; asset turns above 3x, below 4x", source: "concall: Plan_KEI bullets 3, 11; Pos_KEI bullet 'Sanand Expansion'"}
+  - {item: "Sanand incremental EHV capacity value", status: given, value: "Rs 1,500 to 1,700 Cr over the existing Rs 700 Cr base", source: "concall: Plan_KEI bullet 3; Pos_KEI bullet 'Sanand Expansion'"}
+  - {item: "Sanand monthly billing", status: given, value: "Rs 150 to 200 Cr per month this quarter; Rs 250 to 300 Cr per month in Q3 FY27", source: "concall: Plan_KEI bullet 14"}
+  - {item: "Inventory (balance sheet, days of COGS)", status: given, value: "about 90 days of COGS by Mar-27 (conflicts with Neg; see flags)", source: "concall: Plan_KEI bullet 8; Neg_KEI bullet 'Inventory Build-Up'"}
+  - {item: "Dealer and distributor share of sales", status: given, value: "55% to 60%; no plan to reduce retail mix", source: "concall: Plan_KEI bullet 10"}
+  - {item: "EPC EBIT losses", status: given, value: "Rs 5 to 7 Cr for one to two quarters, then closure", source: "concall: Plan_KEI bullet 9"}
+  - {item: "Return ratios", status: given, value: "ROE about 19% to 20%; ROCE about 23% to 24% once Sanand is contributing", source: "concall: Plan_KEI bullet 13; Pos_KEI bullet 'Positive Long-Term'"}
+  - {item: "Profit growth vs revenue", status: given, value: "operating profit 3% to 4% faster than revenue; PAT 24% to 25% if revenue grows 20%", source: "concall: Plan_KEI bullet 12"}
+  - {item: "Export growth", status: given, value: "to grow substantially in coming quarters; order book converts in about 3 to 4 months (no number)", source: "concall: Plan_KEI bullet 1"}
+  - {item: "Group (consolidated) figures", status: not_in_this_document, value: null, source: "deck p.11 has consolidated highlights only; no consolidated P&L or balance sheet in pack"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "ev_per_tonne (rarely disclosed for cables)"]
+  reason: "Wires and cables are about 96% of revenue and are a copper and aluminium converter spread; EV/EBITDA is the main measure with growth read beside it."
+  follows: "infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; no sotp, no segment other than W&C above 5% of revenue"
+  needs_input:
+    - "ex_metal_volume_growth: not in valuation_inputs, metric not computed by code"
+    - "Sanand EHV capacity ramp: revenue and EBITDA contribution not in profile (capex only)"
+valuation_inputs:
+  - {fact: "Q2 FY27 PAT Rs 262 Cr, H1 FY27 PAT Rs 536 Cr (standalone); FY26 PAT not in pack", period: "Q2 and H1 FY27", base: standalone, source: "deck p.9, p.11"}
+  - {fact: "Net cash Rs 413 Cr (gross debt Rs 285 Cr; cash Rs 698 Cr incl. unutilised QIP Rs 168.91 Cr); acceptances Rs 727 Cr; total debt / (cash) Rs 314 Cr", balance_sheet_date: "30-Sep-26", base: standalone, source: "deck p.8"}
+  - {fact: "Total equity Rs 3,164.89 Cr (H1 FY27, unaudited) vs Rs 2,799.15 Cr (FY26); total assets Rs 9,619.29 Cr vs Rs 8,955.98 Cr; line labels on deck p.10 are scrambled in extraction, so only totals are used", balance_sheet_date: "H1 FY27 (unaudited) / FY26", base: standalone, source: "deck p.10"}
+  - {fact: "Book value per share Rs 753 (from Rs 697); period and share count not stated; implied count (d) 3,164.89 / 753 = 4.20 Cr shares, unverified", balance_sheet_date: "not stated", base: "not stated", source: "concall: Pos_KEI bullet 'Strong Balance Sheet'"}
+  - {fact: "Market cap and share count: not in deck or pack", share_count: "not_in_this_document", source: "deck (whole)"}
+  - {fact: "Domestic W&C about 84% of Q2 revenue; export W&C about 12%; both above 5% of revenue", base: standalone, source: "deck p.4"}
+  - {fact: "Sanand: capex Rs 402 Cr in H1 FY27 and about Rs 200 Cr in H2; about Rs 600 Cr a year for 3 to 4 years; incremental EHV capacity value Rs 1,500 to 1,700 Cr over Rs 700 Cr base", source: "concall: Plan_KEI bullets 2, 3; OverallSummary_KEI"}
+  - {fact: "Pending order book approx Rs 5,185 Cr (deck, Oct-26); export order book Rs 991 Cr (concall)", source: "deck p.8; concall: Pos_KEI bullet 'Export Recovery'"}
+  - {fact: "Finance cost H1 FY27 Rs 35 Cr vs Rs 29 Cr (H1 FY26) (d) +21%; Q2 FY27 Rs 17 Cr (text on p.8 blank for Q2 figure)", base: standalone, source: "deck p.8, p.9"}
+break_signals:
+  - {signal: "Q2 FY27 EBITDA margin 10.62% vs 13.04% in Q1 FY27 (d) -2.4 pts QoQ and 11.43% in Q2 FY26 (d) -0.8 pts YoY", source: "deck p.9"}
+  - {signal: "Q2 FY27 PAT margin 6.95% vs 7.46% in Q2 FY26 (d) -0.5 pts", source: "deck p.9, p.11"}
+  - {signal: "Finance cost up: H1 FY27 Rs 35 Cr vs Rs 29 Cr (d) +21%, against management talk of lower interest costs", source: "deck p.9; concall: Plan_KEI bullet 12"}
+  - {signal: "Inventory build-up for Sanand and copper valuation; holding days expected to stay elevated (concall Neg) vs return to about 90 days by Mar-27 (concall Plan)", source: "concall: Neg_KEI bullet 'Inventory Build-Up'; Plan_KEI bullet 8"}
+  - {signal: "Exports: Q2 export W&C Rs 455 Cr, +7.3% YoY, H1 +0.9%; concall calls export weaker on war-related disruption", source: "deck p.4, p.5; concall: Neg_KEI bullet 'Export Disruption'"}
+  - {signal: "Dealer and distributor share up to 58.79% from 54.12% YoY (d) +4.7 pts; retail mix is rising", source: "deck p.4"}
+  - {signal: "Sanand ramp risk: billing run-rate about Rs 200 Cr per month must reach Rs 250 to 300 Cr in Q3 FY27 (management plan) for the FY27 growth target", source: "concall: Plan_KEI bullet 14"}
+web_facts: []
+flags:
+  - {type: guidance_conflict, detail: "Inventory days guidance: roughly 90 days of COGS by Mar-27 (concall Plan_KEI) vs elevated around current levels through Mar-27 (concall Neg_KEI)"}
+```
+
+## B. KPI values for KEI (`cycles/2026Q4/data/kpi/kpi_values.csv`, 58 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 3776 | 2726 (Q2 FY26) | 3185 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 377 | 269 (Q2 FY26) | 396 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 10 | 10 (Q2 FY26) | 12 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 25 | 42 (Q2 FY26) | 20 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 17 | 14 (Q2 FY26) | 18 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 31 | 20 (Q2 FY26) | 29 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 353 | 277 (Q2 FY26) | 369 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 262 | 204 (Q2 FY26) | 274 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 27.45 | 21.29 (Q2 FY26) | 28.68 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 110.37 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 253.024 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 717.885 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 1055.76 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 35.0008 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue |  | Q2 FY27 | 3,777 | 2,727 (Q2 FY26; p.9) | 3,185 (Q1 FY27; p.9) |  | Rs Cr | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | Revenue from operations Q2 FY27, +38.52% YoY; deck p.11 heading says Consolidated but its figures match the standalone P&L; Standalone P and |
+| revenue_h1 |  | H1 FY27 | 6,962 | 5,317 (H1 FY26; p.9) |  |  | Rs Cr | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | Revenue from operations H1 FY27, +30.94% YoY (deck p.3); Standalone P and L table p9 H1FY26; pq not defined for H1 line |
+| wc_sale |  | Q2 FY27 | 3,639 | 2,609 (Q2 FY26; p.4) | 3,092 (Q1 FY27; p.4) |  | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.4 | 2026-10-21 | extract | ok | Total wires and cables sale including export; Total Wires and Cables Sale including export row on p4 (labels Q-2 FY 27, Q-1 FY 27, Q-2 FY 26 |
+| wc_share_revenue |  | Q2 FY27 | 96.35% | 95.68% (Q2 FY26; p.4) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.4 | 2026-10-21 | extract | ok | W&C share of sale, Q2 FY27 (95.68% prior year); py from p4 text: 96.35 percent in Q2 FY27 as against 95.68 percent in Q2 FY26; Q1 FY27 share |
+| dealer_share |  | Q2 FY27 | 58.79% | 54.12% (Q2 FY26; p.4) | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.4 | 2026-10-21 | extract | ok | W&C sale through dealers and distributors; 54.12% prior year; py from p4 text: 58.79 percent of overall sale in Q2 FY27 as against 54.12 per |
+| active_dealers |  | 30-Sep-26 | 2146 | not disclosed | not disclosed | not disclosed | count | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.4 | 2026-10-21 | extract | ok | Total active working dealers as on 30.09.2026; Year-ago and prior-quarter active dealer count not printed (p4 gives 2146 at 30.09.2026 only) |
+| export_wc_q2 |  | Q2 FY27 | 455 | 425 (Q2 FY26; p.4) | 308 (Q1 FY27; p.4) |  | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.4 | 2026-10-21 | extract | ok | Export wires and cables sale; +7.27% YoY; Export Wires and Cables chart p4 labels Q2 FY26 Q1 FY27 Q2 FY27 with values 425 308 455 |
+| ebitda_q2 |  | Q2 FY27 | 401 | 312 (Q2 FY26; p.9) | 415 (Q1 FY27; p.9) |  | Rs Cr | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | EBITDA Q2 FY27, standalone P&L; Standalone P and L table p9 EBITDA row columns Q2FY26 and Q1FY27 |
+| ebitda_margin_q2 |  | Q2 FY27 | 10.62% | 11.43% (Q2 FY26; p.9) | 13.04% (Q1 FY27; p.9) |  | % | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | EBITDA margin Q2 FY27 (11.43% prior year); Standalone P and L table p9 EBITDA percent row |
+| ebitda_margin_h1 |  | H1 FY27 | 11.73% | 11.46% (H1 FY26; p.9) |  |  | % | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | EBITDA margin H1 FY27 (deck p.3 also); Standalone P and L table p9 H1FY26 EBITDA percent; pq not defined for H1 line |
+| pat_q2 |  | Q2 FY27 | 262 | 204 (Q2 FY26; p.9) | 274 (Q1 FY27; p.9) |  | Rs Cr | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | PAT Q2 FY27; +28.96% YoY; 262.45 on deck p.11; Standalone P and L table p9 PAT row columns Q2FY26 and Q1FY27 |
+| pat_margin_q2 |  | Q2 FY27 | 6.95% | 7.46% (Q2 FY26; p.9) | 8.61% (Q1 FY27; p.9) |  | % | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | PAT margin Q2 FY27 (7.46% prior year); Standalone P and L table p9 PAT percent row |
+| finance_cost_h1 |  | H1 FY27 | 34.92 | 28.66 (H1 FY26; p.8) |  |  | Rs Cr | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10-21 | extract | ok | Financial charges H1 FY27 on standalone basis (28.66 prior year); P&L p.9 finance cost row shows 35; py from p8 text: H1 FY27 34.92 Crore as |
+| pending_orders |  | Oct-26 | 5,185 | not disclosed | not disclosed | not disclosed | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10-21 | extract | ok | Pending order, approx. 5,185 Crore; Year-ago and prior-quarter pending order figure not printed (p8 gives approx 5,185 Crore only); searched |
+| export_order_book |  | Oct-26 | 991 | not disclosed | not disclosed | not disclosed | Rs Cr | not stated | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | extract | ok | Pending export order book; about half from the US (call, no page); Year-ago and prior-quarter export order book not printed (991 Crore as of |
+| gross_debt |  | 30-Sep-26 | 285 | not disclosed | not disclosed | 186 (31-Mar-2026; p.8) | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10-21 | extract | ok | Gross debt; TL+WC 85, channel finance 200; Gross debt at 30.09.2025 and 30.06.2026 not printed; p8 debt table gives 30.09.26 31.03.26 and 31 |
+| cash_bank |  | 30-Sep-26 | 698 | not disclosed | not disclosed | 1513 (31-Mar-2026; p.8) | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10-21 | extract | ok | Cash and bank balances; footnote says includes unutilised QIP proceeds; Cash and bank at 30.09.2025 and 30.06.2026 not printed; p8 gives 31. |
+| net_debt_cash |  | 30-Sep-26 | (413) | not disclosed | not disclosed | (1327) (31-Mar-2026; p.8) | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10-21 | extract | ok | Net debt as printed in brackets, meaning net cash; Net debt at 30.09.2025 and 30.06.2026 not printed; p8 gives 31.03.26 only as older column |
+| total_debt_cash |  | 30-Sep-26 | 314 | not disclosed | not disclosed | (592) (31-Mar-2026; p.8) | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10-21 | extract | ok | Total debt / (cash) including acceptances (acceptances 727); Total debt or cash at 30.09.2025 and 30.06.2026 not printed; p8 gives 31.03.26  |
+| promoter_holding |  | 30-Sep-26 | 35.00% | not disclosed | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.12 | 2026-10-21 | extract | ok | Promoter shareholding as on 30.09.2026; Promoter holding at 30.09.2025 and 30.06.2026 not printed (p12 gives 35.00 percent at 30.09.2026 onl |
+| sanand_capex_h1 |  | H1 FY27 | 402 | not disclosed |  |  | Rs Cr | not stated | concall/Q2FY27/OverallSummary_KEI_Q2FY27_6ae411a461c4c8ff4b3 | 2026-10-29 | extract | ok | Sanand capex spent in H1 (call); another 200 crore expected in H2; H1 FY26 Sanand capex not printed (concall summary gives 402 Crore spent i |
+| sanand_billing |  | Oct-26 | 200 | not disclosed | not disclosed |  | Rs Cr per month | not stated | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | extract | ok | Sanand monthly billing about INR 200 crore 'last month' as printed on call dated 2026-10-29; Year-ago and prior-quarter Sanand billing not p |
+| metal_capacity |  | not stated | 1,83,000 | not disclosed | not disclosed | not disclosed | MTPA | not stated | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | extract | ok | Metal-consuming capacity across copper and aluminium, metric tons per annum; Year-ago and prior-quarter metal consuming capacity not printed |
+| sales_volume | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-21 | extract | not_disclosed | searched deck and concall: only value growth printed (domestic W&C +45.76%, p.4); Q2 volume growth not stated; forward 18-20% if copper stab |
+| mix_institutional_b2c_export | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-21 | extract | not_disclosed | no institutional vs B2C or export share printed; dealer share 58.79% (p.4) is a different split; export sale 455 Rs Cr (p.4) |
+| ebitda_margin | yes | Q2 FY27 | 10.62% | 11.43% (Q2 FY26; p.9) | 13.04% (Q1 FY27; p.9) |  | % | standalone | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-21 | extract | ok | Copied from K09 (EBITDA margin Q2 FY27); call guides around 11% for the year; Same standalone EBITDA percent row as ebitda_margin_q2 on p9 |
+| capacity_capex | yes | H1 FY27 | 402 | not disclosed |  |  | Rs Cr | not stated | concall/Q2FY27/OverallSummary_KEI_Q2FY27_6ae411a461c4c8ff4b3 | 2026-10-29 | extract | definition_changed | Sanand capex, printed for H1 FY27 not Q2 FY27; Phase 2 commercial production by end-March 2027 (Plan file, no page); H1 FY26 capex not print |
+| working_capital_days | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-21 | extract | not_disclosed | searched deck and concall: no days printed; balance sheet p.10 gives inventories 285.07 and trade receivables 1,333.04 (H1 FY27); days not d |
+| dc_ehv_cable_demand | yes | Q2 FY27 | 217 | 172 (Q2 FY26; p.4) | not disclosed |  | Rs Cr | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.4 | 2026-10-21 | extract | ok | EHV cable sale Q2 FY27, +26.20% YoY; no named DC order value; py from p4 text: EHV cable sale increased to 217 crore in Q2 FY27 from 172 Cro |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_revenue_growth_fy27 | more than 25% growth in the current year | current year | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Reaffirmed on call summary too |
+| guidance_revenue_cagr_3_to_4_years_longer_term | about 20% CAGR over the next 3 to 4 years | next 3 to 4 years | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | 20% longer-term revenue CAGR also reaffirmed |
+| guidance_ebitda_margin | EBITDA margin guidance remains around 11% for the current financial year | current financial year | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Band of 11% to 12% intact over FY27 and FY28 on annualised basis |
+| guidance_capex | annual capex of about INR 600 crores | next 3 to 4 years | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Maintenance 100-150 cr; growth 450-500 cr; about 200 cr in rest of FY27 |
+| guidance_sanand_phase_2_commercial_production | Phase 2 commercial production for EHV and HT cable at Sanand is scheduled to commence by end-March 2027 | end-March 2027 | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Sales ramp from the September quarter of next year after stabilisation |
+| guidance_sanand_incremental_ehv_capacity_value | more than INR 1,500 crores to INR 1,700 crores of incremental EHV capacity value over the existing INR 700 crores base |  | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Sanand incremental EHV capacity value |
+| guidance_sanand_monthly_billing | INR 150 crores to INR 200 crores per month (current quarter); INR 250 crores to INR 300 crores per month (third quarter) | current quarter and third quar | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Monthly billing targets; billing about INR 200 crore last month |
+| guidance_inventory_balance_sheet_days_of_cogs | balance-sheet inventory is expected to return to roughly 90 days of COGS by March 2027 | by March 2027 | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Neg file: holding days expected to stay elevated through March 2027 |
+| guidance_dealer_and_distributor_share_of_sales | Dealer/distributor contribution is expected to remain in the 55% to 60% range |  | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | No plan to reduce retail mix; dealer network around 2,100 |
+| guidance_epc_ebit_losses | EBIT losses of roughly INR 5 crore to INR 7 crore | next one to two quarters | concall/Q2FY27/Neg_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | EPC exit; losses end after closure work |
+| guidance_return_ratios | ROE and ROCE are expected to return toward historical levels of about 19% to 20% and 23% to 24% | once Sanand is completed | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Return-ratio path as printed |
+| guidance_profit_growth_vs_revenue | operating profit is expected to grow at least 3% to 4% faster than revenue | next 4 to 5 years | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | For a 20% topline path; PAT projected to rise 24% to 25% if revenue grows 20% |
+| guidance_export_growth | Export sales are expected to grow substantially in coming quarters | coming quarters | concall/Q2FY27/Plan_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json | 2026-10-29 | ok | Export order book Rs 991 cr, about half from the US |
+| guidance_group_consolidated_figures | not given |  |  | 2026-10-21 | not_disclosed | searched deck and concall: no consolidated P&L or balance sheet; deck p.11 is headed Consolidated but carries standalone figures |
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['ev_ebitda_ttm']; cross-check: ['pe_on_5y_avg_eps', 'ex_metal_volume_growth']; not used: ['pe_ltm alone (flatters at a margin peak)', 'ev_per_tonne (rarely disclosed for cables)']
+- reason: Wires and cables are about 96% of revenue and are a copper and aluminium converter spread; EV/EBITDA is the main measure with growth read beside it.; follows: infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; no sotp, no segment other than W&C above 5% of revenue; needs input: ['ex_metal_volume_growth: not in valuation_inputs, metric not computed by code', 'Sanand EHV capacity ramp: revenue and EBITDA contribution not in profile (capex only)']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 36058.4 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | -1279.1 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 717.88 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 1475.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/KEI/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 34779.3 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 23.58 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 34.1539 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 57.22 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 65.8873 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.675 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 65.8873 (DB freeze 2026-12-04) |
+| pb | 5.4102 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.12 | % | ok | screener | stocks/KEI/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -25,7 +228,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 1,056 cr; 1y / 3y TTM NI CAGR 33.537 / 25.960; quality comment: valid data
 - Net cash Rs 1,279 cr at 31-Mar-26 (total debt 253 - cash 1,532, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 718 cr at 30-Sep-26; gross debt FY21 333, FY22 355, FY23 162, FY24 166, FY25 217, FY26 253. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 5.41; P/E 34.2 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 31.3 / 27.4
+- P/B 5.41; P/E 34.2; fwd P/E 1y / 2y 31.3 / 27.4
 - Estimates: FY1 revenue growth 24.450; FY1 / FY2 EPS growth 9.180 / 24.779
 - Price: close 3,770.00; change 1m / 3m / 6m / 1y 0.0% / -29.5% / -27.8% / -9.1%; distance from 52-week high -36.1%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 35.00% (0.00 pp), MF 23.00% (0.48 pp), FII 26.14% (-1.18 pp), pledged n/a%
@@ -37,6 +240,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 96.6102 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0413 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.1522 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 22.9952 | >= 2.5 |
+| default probability (SDP) | 0.0322 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       change_3m [cutoff: -0.17797, got: -0.2951], change_6m [cutoff: -0.21094, got: -0.2781], 52wk_dist [cutoff: -0.3603, got: -0.3609], momentum_score [cutoff: 0.70165, got: 0.5017], .
 Liquidity: avg Rs 241.9233 cr/day; % days 96.6102; one-mil % 0.0413; max 0.1522.
@@ -59,8 +281,8 @@ Source: `stocks/KEI/quarterly.csv` <- https://www.screener.in/company/KEI/consol
 
 ## 3. Return since the last rebalance
 
-- infra: -16.7% (2026-09-16 -> 2026-12-03); vs benchmark -23.4 pp; contribution -1.0 pp; peers (7) -14.1%; sub-sector -20.8 pp; stock-specific -2.6 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
-- ai_dc: -17.8% (2026-09-17 -> 2026-12-03); vs benchmark -24.0 pp; contribution -1.45 pp; peers (3) -8.1%; sub-sector -14.3 pp; stock-specific -9.7 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
+- infra: -16.7% (2026-09-16 -> 2026-12-03); vs benchmark -23.4 pp; contribution -1.0 pp; sub-sector -20.8 pp; stock-specific -2.6 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- ai_dc: -17.8% (2026-09-17 -> 2026-12-03); vs benchmark -24.0 pp; contribution -1.45 pp; sub-sector -14.3 pp; stock-specific -9.7 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/KEI/Q2FY27/`)
 
@@ -226,15 +448,16 @@ Not in S3. PPT text from screener.in: `stocks/KEI/screener/Q2FY27/ppt_Oct_2026.t
 
 KEI is running a funded, on-guidance capacity ramp into a market that just acquired a deep-pocketed new entrant, and the street is stepping back rather than leaning in. Q1 FY27 net sales rose 23% YoY to Rs 3,185 cr, EBITDA 39.5% to Rs 415 cr and PAT 40% to Rs 274 cr; operating margin at 12.43% let management raise the forward band to 11%-12% from sub-11%. Pending orders are Rs 4,292 cr (Rs 793 cr EHV, Rs 2,400 cr domestic cable, Rs 822 cr exports), Sanand Phase 1 is at 72% utilisation guided to Rs 1,500-2,000 cr this year and ~Rs 4,000 cr next against ~Rs 6,000 cr potential, full-year growth is guided above 25%, and the board cleared a Rs 700 cr Salarpur unit on 3 August alongside Rs 600-700 cr annual capex. The print itself was well received - up 7.8% to Rs 5,414 on 4 August on 4.3x average volume, the best day in six months. Against that: exports fell to Rs 341 cr from Rs 375 cr with volumes down 7%-8% on Iran war non-execution and US customs duty, EPC halved to Rs 43 cr from Rs 61 cr, and on 1 September UltraTech started commercial production at a Gujarat wires and cables plant, taking 6.1% off the stock that day. Management's risk framing - no legal or regulatory issues, debt-free with Rs 1,054 cr cash, recent reaction appears to reflect a reassessment of how quickly and aggressively it will compete. AA+/A1+ maintained - does not engage the competitive entry at all, and the 11%-12% guidance sits against a full-year operating margin stuck in a 9.3%-9.7% band every year since 2022. Motilal (Buy, TP Rs 6,630 at 45x FY28E), JM (Buy, TP Rs 5,800) and PL (Accumulate, TP Rs 6,001) hang the case on one dependency, Sanand and EHV commissioning by March 2027, and all three flag negative free cash flow until capex normalises. The coverage line circulating with the results - 24 analysts at buy, median target Rs 5,319 - is wrong both ways: consensus is 11 of 24 at buy against 12 holds and one sell, down from 54.5% buy three months ago, and Rs 5,319 was a Q4 FY26 Hold target. At 43.9x trailing against a 30.2x median and 37.8x forward, with the stock down 10.0% over a year and 9.7% YTD despite being up 10.9% in three months, the premium is being paid for a ramp not yet visible in margin or cash. Hold - add when a full quarter prints operating margin above 11% and free cash flow turns after two negative years.
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **C&W volume growth** (infra / cables_wires): volume growth (not just value; copper inflates value). Source: PPT, concall
-- **Mix** (infra / cables_wires): institutional vs B2C; export share. Source: PPT
-- **EBITDA margin** (infra / cables_wires): vs guided band. Source: quarterly_pnl
-- **Capacity and capex** (infra / cables_wires): capacity added on schedule; utilisation. Source: PPT
-- **Working capital** (infra / cables_wires): debtor and inventory days. Source: balance sheet
-- **DC orders / EHV and specialty cable demand** (ai_dc / cables): named DC orders; EHV share. Source: concall
-- **C&W volume growth** (ai_dc / cables): as in Infra. Source: PPT
+- **C&W volume growth** (`sales_volume`, shared; infra / cables_wires): volume growth (not just value; copper inflates value). row in B:  as printed (Q2 FY27, not_disclosed)
+- **Mix** (`mix_institutional_b2c_export`, shared; infra / cables_wires): institutional vs B2C; export share. row in B:  as printed (Q2 FY27, not_disclosed)
+- **EBITDA margin** (`ebitda_margin`, shared; infra / cables_wires): vs guided band. row in B: 10.62% % (Q2 FY27, ok)
+- **Capacity and capex** (`capacity_capex`, shared; infra / cables_wires): capacity added on schedule; utilisation. row in B: 402 Rs Cr (H1 FY27, definition_changed)
+- **Working capital** (`working_capital_days`, shared; infra / cables_wires): debtor and inventory days. row in B:  as printed (Q2 FY27, not_disclosed)
+- **DC orders / EHV and specialty cable demand** (`dc_ehv_cable_demand`, shared; ai_dc / cables): named DC orders; EHV share. row in B: 217 Rs Cr (Q2 FY27, ok)
+- **C&W volume growth** (`sales_volume`, shared; ai_dc / cables): as in Infra. row in B:  as printed (Q2 FY27, not_disclosed)
+
 
 ## 11. Last cycle
 

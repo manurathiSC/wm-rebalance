@@ -1,0 +1,31 @@
+{
+ "ticker": "ULTRACEMCO",
+ "verdict": "pass",
+ "checked_numbers": 58,
+ "issues": [
+  {
+   "check": 8,
+   "where": "Next-quarter triggers, item 3 (net debt), date 30-May-2027 and threshold 'consolidated net debt at 31-Mar-2027'",
+   "problem": "The trigger fixes the guided 'below 1x by end of March' as March 2027, but the card's own text (KPI table net_debt row, line 23) and the pack guidance row say the year is not printed. The assumption is not labelled on the trigger. The date itself (30-May-2027) is a valid regulatory deadline.",
+   "evidence": "pack B guidance_net_debt_to_ebitda: 'fall below 1x by the end of March', note 'year not printed'; Plan concall bullet has no year.",
+   "fix": "Add 'assumed March 2027; year not printed in the guidance' to trigger 3."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Data gaps, 'Conflicts shown, deck used' (line 83)",
+   "note": "Reopens conflicts the profile settled (consolidated vs grey volume growth 12.9% / 13.8%; grey capacity 210.1 vs 204.7 mtpa; section A: 'Values in this profile are the settled ones'). Deck number is used, so no number is wrong; the conflict text could be dropped. Deck EBITDA 3,721 vs screener 3,719 is shown as dropped, which is fine."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes",
+   "note": "Method printed as 'proposed (awaiting manager approval)', matching pack C. All section-C numbers match (mcap 376,903; FY-end net debt 17,442; TTM EBITDA 18,244; EV/EBITDA 21.62x; P/E 5y avg 55.47x; mean EPS 231.06; P/E 42.82x; P/B 4.92; fwd P/E 40.4/32.6; div yield 1.96%). The deck-net-debt variant 21.95x is stated as (d) and arithmetic checks. Valuation is not used as a mark or as the reason for the call. No peer comparison on the card."
+  },
+  {
+   "check": 1,
+   "where": "EBITDA per tonne row; Data gaps first bullet; Misses bullet",
+   "note": "Minor, not a fail. The Q1-call figures (Q1 'above INR 1,200', Q2 'pressure of INR 130-140 per ton') come from the pack s.4 Q1FY27 call summary, which gives no call date or page, so the R mark rests on a dated-by-quarter-only source. The card says it is a floor and the size of the miss is approximate."
+  }
+ ]
+}

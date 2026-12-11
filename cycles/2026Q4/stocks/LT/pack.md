@@ -2,10 +2,208 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**Larsen and Toubro Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/LT/`.
+**Larsen and Toubro Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/LT/`.
 
 - **infra** (SCTR_0005): held, start weight 7.60%; sub-sector **epc** (from universe.csv)
 - **ai_dc** (SCNM_0027): universe; sub-sector **construction_mep** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/LT.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: LT
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+review: "sonnet spot check 2026-12-10, fixes applied"
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/LT/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (FY22-FY26 history inside)", doc_date: 2026-10-27}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/OverallSummary_LT_Q2FY27_6aea2378bf0d3c9c423acfab.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/LT/concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json", kind: concall_summary, period: "Q2 FY27 / FY27 outlook", doc_date: 2026-11-02}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Projects, products and manufacturing (EPC-led) is 74% of Q2 FY27 segment revenue (d) 58,391 / 78,750. Inside it, Infrastructure & Utilities 32% and Energy Conventional 22% are EPC; Energy Green 15% is solar and wind EPC; Manufacturing & Products 6% is a product maker. The rest is Technology, Platforms & Services 19% (engineering services and semiconductor/data-centre platforms), Financial Services 7%, Realty 0.3%."
+template_fit_source: "deck p.31, p.12, p.20; deck p.5"
+segments:
+  - {name: "Infrastructure & Utilities", what_it_does: "transportation infra, heavy civil, buildings and factories, power T&D, metals and minerals, water and effluent treatment (WET)", share: "31.9% of Q2 FY27 net revenue (d) 25,133 / 78,750; EBITDA margin 5.7%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.16"}
+  - {name: "Energy - Conventional (Hydrocarbon; CarbonLite Solutions)", what_it_does: "hydrocarbon EPC (onshore and offshore), CarbonLite Solutions; includes Oman six-year PDO EPC framework (one of four contractors)", share: "22.0% of Q2 FY27 net revenue (d) 17,285 / 78,750; EBITDA margin 7.4%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.17; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Energy - Green (solar, onshore and offshore wind)", what_it_does: "solar EPC, onshore and offshore wind; offshore wind in first full year of execution", share: "14.6% of Q2 FY27 net revenue (d) 11,493 / 78,750; EBITDA margin 6.0%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.18; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Green Assets (green hydrogen / ammonia, electrolyser)", what_it_does: "shown under Energy on the segment composition chart (Hydrogen / Ammonia; Electrolyser Manufacturing); green-hydrogen projects proceed only with long-term take-or-pay", share: "not_in_this_document", base: "n/a", source: "deck p.12 (composition chart); concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json (green hydrogen and ammonia bullet)"}
+  - {name: "New business (bucket on the composition chart)", what_it_does: "named as a separate bucket on the segment composition chart; contents not described in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.12"}
+  - {name: "Manufacturing & Products (Heavy Engineering; Precision Engineering & Systems; Electronics and others)", what_it_does: "heavy wall vessels, precision engineering and systems, electronics, electrolyser manufacturing (listed under Others)", share: "5.7% of Q2 FY27 net revenue (d) 4,480 / 78,750; EBITDA margin 15.7%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.19, p.33; deck p.12"}
+  - {name: "Technology, Platforms & Services (LTM; LTTS; Others)", what_it_does: "LTM and LTTS engineering services; Others = semiconductor design, data centre, digital platforms (deck says Others mainly include these)", share: "18.8% of Q2 FY27 net revenue (d) 14,826 / 78,750; EBITDA margin 19.5%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.20"}
+  - {name: "Financial Services (L&T Finance; retail lending)", what_it_does: "retail lending; book Rs 1,366.4 bn; retail book 99%", share: "6.7% of Q2 FY27 net revenue (d) 5,307 / 78,750; EBITDA margin 26.2%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.21; deck p.28 (L&T Finance cash line)"}
+  - {name: "Realty (Lakshya L31 portfolio)", what_it_does: "residential and commercial development; 71 mn sq ft development portfolio under Lakshya L31", share: "0.3% of Q2 FY27 net revenue (d) 225 / 78,750; Q2 FY27 EBITDA margin 54.3%", base: "Q2 FY27 segment net revenue", source: "deck p.31; deck p.22; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Development Projects", what_it_does: "development projects (segment listed separately; no Q2 FY27 revenue shown)", share: "0% in Q2 FY27 (Rs 1,533 cr in Q2 FY26)", base: "Q2 FY27 segment net revenue", source: "deck p.31"}
+  - {name: "Data Center (AI data centre subsidiaries: Vyoma.AI Limited; LTN Compute Private Limited)", what_it_does: "colocation under Vyoma.AI Limited; AI compute under LTN Compute Private Limited, building an AI factory in Chennai (over 10,000 NVIDIA B300 GPUs, commissioning Jan 2027, deployment agreement with Together AI)", share: "not_in_this_document", base: "n/a", source: "concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json; deck p.20"}
+  - {name: "Semiconductor business", what_it_does: "40 products and platforms (power, compute, connectivity, analog), first 1,200-volt SiC MOSFET platform; moving to sell designs and chips", share: "not_in_this_document", base: "n/a", source: "concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Electronics Products and Systems (BESS; EV traction motors)", what_it_does: "battery energy storage (BESS) assembly at Kanchipuram; EV traction motors commercial production targeted Q3 FY27", share: "not_in_this_document", base: "n/a", source: "concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Hyderabad Metro (L&T Metro Rail Hyderabad) - stake", what_it_does: "metro stake; held for sale; not consolidated; divestment now expected to close by 31-Dec-2026", share: "not_in_this_document", base: "n/a", source: "deck p.12 (held for sale, # footnote); deck p.10 (non-consolidation sentence); concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {name: "Nabha Power - stake (divested)", what_it_does: "power business; divested with effect from 25-Jun-2026", share: "not_in_this_document", base: "n/a", source: "deck p.12 footnote *"}
+  - {name: "SWC business in LTTS - divested", what_it_does: "divested; one-time gain booked in Q2 FY27 other income", share: "not_in_this_document", base: "n/a", source: "deck p.10; deck p.20"}
+company_leads_with:
+  - {fact: "Q2 FY27 order inflow Rs 1,477 bn, +28% YoY, a record quarter; PPM inflow Rs 1.26 trn, a record; order book Rs 8,535 bn (+28% YoY); international 54% of order book", period: "Q2 FY27; Sep-26", base: "group (Rs bn)", source: "deck p.5, p.6, p.8; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Driver of the record: Energy - Conventional order inflow Rs 78,413 cr in Q2 FY27 vs Rs 38,349 cr (+104%), 73% international; Ultra Mega and Mega orders (hydrocarbon and CarbonLite); about 53% of the group's Rs 1,47,665 cr (d)", period: "Q2 FY27", base: "segment (Rs cr)", source: "deck p.34 (order inflow table); deck p.8 (record led by Ultra Mega and Mega orders in Energy-Conventional)"}
+  - {fact: "Q2 FY27 revenue Rs 787.5 bn, +16% YoY; H1 Rs 1,466.9 bn, +11% YoY; PP&M revenue +20% to Rs 584 bn", period: "Q2 FY27; H1 FY27", base: "group (Rs bn), consolidated", source: "deck p.6, p.9; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Group EBITDA (before other income) Rs 68.4 bn, flat YoY (+1%) on revenue +16%; margin 8.7% vs 10.0% (Q2 FY26); H1 margin 8.8% vs 10.0%. Bridge: segment EBITDA Rs 8,495 cr + Corporate Rs 656 cr = Rs 9,151 cr = Rs 68.4 bn EBITDA + Rs 23.1 bn other income (d)", period: "Q2 FY27; H1 FY27", base: "group (Rs bn), consolidated", source: "deck p.9; deck p.31 (EBITDA to PAT table); concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Reported PAT Rs 52.0 bn, +33% YoY (H1 Rs 93.2 bn, +24%); other income Rs 23.1 bn (+67%) incl. one-time gain on SWC divestment in LTTS", period: "Q2 FY27; H1 FY27", base: "group (Rs bn), consolidated", source: "deck p.10; deck p.5"}
+  - {fact: "Energy - Green revenue Rs 114.9 bn, +43% YoY; but Energy - Green order inflow down 45% to Rs 66 bn (Middle East solar deferrals)", period: "Q2 FY27", base: "segment (Rs bn)", source: "deck p.18, p.34; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Infrastructure & Utilities revenue +6% YoY but EBITDA margin 5.7% vs 6.2%, WET project overruns; segment is 32% of Q2 revenue", period: "Q2 FY27", base: "segment (Rs bn)", source: "deck p.16; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Net working capital 1.7% of revenue (record low) from 10.2% a year earlier; Q2 working-capital inflow Rs 82.9 bn excl. FS", period: "Sep-26; Q2 FY27", base: "group; excl. FS for the inflow", source: "deck p.5, p.6; deck p.30"}
+kpis:
+  - {id: order_inflow_rs_bn, name_in_document: "Order Inflow", unit: "Rs bn", disclosed: yes, where: "deck p.5, p.6, p.8", kind: own, latest: {value: 1477, period: "Q2 FY27", base: group, source: "deck p.6"}}
+  - {id: order_book_rs_bn, name_in_document: "Order Book", unit: "Rs bn", disclosed: yes, where: "deck p.5, p.6, p.14, p.34", kind: own, latest: {value: 8535, period: "30-Sep-26", base: group, source: "deck p.6"}}
+  - {id: revenue_rs_bn, name_in_document: "Revenue", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.9, p.15", kind: own, latest: {value: 787.5, period: "Q2 FY27", base: consolidated, source: "deck p.9"}}
+  - {id: ebitda_margin_pct, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.6, p.9", kind: own, latest: {value: 8.7, period: "Q2 FY27", base: "consolidated, before other income", source: "deck p.9"}}
+  - {id: ppm_ebitda_margin_pct, name_in_document: "Total (Projects, Products & Manufacturing) EBITDA %", unit: "%", disclosed: yes, where: "deck p.31, p.32", kind: own, latest: {value: 7.0, period: "Q2 FY27", base: "PPM segment", source: "deck p.31"}}
+  - {id: reported_pat_rs_bn, name_in_document: "Reported PAT", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.10", kind: own, latest: {value: 52.0, period: "Q2 FY27", base: consolidated, source: "deck p.10"}}
+  - {id: nwc_pct, name_in_document: "NWC % to Revenue", unit: "%", disclosed: yes, where: "deck p.5, p.6", kind: own, latest: {value: 1.7, period: "30-Sep-26", base: group, source: "deck p.6"}}
+  - {id: ops_cf_excl_fs_rs_bn, name_in_document: "Net Cash from Operations (A) excl. Financial Services", unit: "Rs bn", disclosed: yes, where: "deck p.6, p.30", kind: own, latest: {value: 179.9, period: "H1 FY27", base: "excl. FS (memorandum)", source: "deck p.30"}}
+  - {id: intl_order_book_share_pct, name_in_document: "International orders % of order book", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 54, period: "Sep-26", base: group, source: "deck p.8"}}
+  - {id: fs_book_rs_bn, name_in_document: "Financial Services Book", unit: "Rs bn", disclosed: yes, where: "deck p.21", kind: own, latest: {value: 1366.4, period: "30-Sep-26", base: "Financial Services", source: "deck p.21"}}
+  - {id: dc_revenue, name_in_document: "Data centre revenue", unit: "Rs bn", disclosed: no, where: "not_in_this_document", kind: own, latest: {value: null, period: "n/a", base: n/a, source: "deck (whole); concall Pos/Neg/Plan read"}}
+guidance:
+  - {item: "FY27 revenue growth", status: given, value: "10-12% (reaffirmed)", source: "concall: Overall_LT_Q2FY27_6aea2378bf0d3c9c423acfab.txt; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "FY27 order inflow growth", status: given, value: "10-12%; prospects pipeline about Rs 10 trn for the next six months", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "PPM EBITDA margin target", status: given, value: "7.8% for the PPM portfolio (Q2 FY27 PPM 7.0%)", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json; deck p.31"}
+  - {item: "Group EBITDA margin", status: not_in_this_document, value: null, source: "deck (whole); concall Overall/Pos/Neg/Plan read"}
+  - {item: "Net working capital", status: given, value: "full-year NWC below the earlier 10% guidance", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Data-centre build-out", status: given, value: "about USD 750 mn for 10,000 GPUs at 30 MW Chennai plus 50 MW nearby; AI capacity over 100 MW in 1.5-2 years; commissioning Jan 2027", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Semiconductor revenue", status: given, value: "revenue traction within one to two quarters", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Hyderabad Metro divestment", status: given, value: "expected close by 31-Dec-2026 (was 30-Sep-2026)", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Defence order conversion", status: given, value: "conversion to begin Q3 and most likely by year-end; AMCA bid expected imminently", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Solar ordering", status: given, value: "recovery expected in H2, especially Q3 and Q4", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Oman PDO framework", status: given, value: "estimated prospects USD 6-7 bn over 4-5 years; bidding competitive", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Green hydrogen and ammonia", status: given, value: "proceed only with long-term take-or-pay; no dilution to ROE", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {item: "Capacity (group)", status: not_in_this_document, value: null, source: "deck (whole); concall read"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [order_book_cover, pe_on_5y_avg_eps]
+  cross_check: [ev_ebitda_ttm, working_capital_days]
+  not_used: ["pb (asset-light contractor; default)", "one group multiple (listed finance and IT arms plus a new data-centre platform sit inside)"]
+  reason: "L&T is an order-book contractor with a listed finance arm, listed IT services arms and a data-centre build-out, so the core is valued on order cover and P/E and the rest as parts, with cash conversion beside the multiple."
+  follows: "differs from infra/epc note: group ev_ebitda_ttm includes L&T Finance, so it is a cross-check for the core only; also ai_dc/construction_mep note (DC platform valued separately)"
+  sotp_parts:
+    - {part: "Core projects and manufacturing (EPC)", method: "order_book_cover with P/E and EV/EBITDA excluding Financial Services", input: "segment revenue and margins Q2 FY27 (deck); order book not_in_profile"}
+    - {part: "L&T Finance", method: "market value of stake with a holdco discount", input: "financial services PAT attributable H1 FY27 (deck p.21); stake % and market price not_in_profile"}
+    - {part: "LTM and LTTS (listed IT services)", method: "market value of stake with a holdco discount", input: "technology segment 18.8% of Q2 FY27 revenue (deck); stake % and market price not_in_profile"}
+    - {part: "Data centre (Vyoma.AI, LTN Compute)", method: "EV per MW or DCF of contracted rent (dc_platforms method)", input: "plan of about USD 750 mn for 10,000 GPUs, planned not spent (concall: Plan_LT_Q2FY27); contracted MW not_in_profile"}
+    - {part: "Realty (Lakshya L31)", method: "NAV of the development portfolio", input: "71 mn sq ft portfolio (deck p.22); NAV not_in_profile"}
+    - {part: "Hyderabad Metro stake (held for sale)", method: "expected sale value", input: "not_in_profile (sale value not in pack)"}
+  needs_input: ["order_book_cover: order book not in valuation_inputs, metric not computed by code", "working_capital_days: not computed by code", "ev_ebitda_ttm for the core: needs EBITDA and net debt excluding Financial Services", "sotp_parts: stake percentages and market prices of L&T Finance, LTM and LTTS; DC contracted MW; Realty NAV; Metro sale value", "share count and market cap: not in pack"]
+valuation_inputs:
+  - {fact: "Equity and reserves Rs 1,130 bn; non-controlling interest Rs 202 bn; borrowings (Financial Services) Rs 1,233 bn; others Rs 130 bn; total sources Rs 2,695 bn", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.27"}
+  - {fact: "Cash and current investments Rs 974 bn: standalone 455, LTM and LTTS 187, L&T Finance 135, other subsidiaries 197 (d sum 974); Mar-26 Rs 804 bn", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.28"}
+  - {fact: "Company-reported net debt / equity 0.33 (Sep-26) vs 0.35 (Mar-26); gross debt / equity 1.02 vs 0.95 (definitions not in pack)", balance_sheet_date: "30-Sep-26", base: group, source: "deck p.27"}
+  - {fact: "Share count and market capitalisation: not in this pack", share_count: "not_in_this_document", source: "none in pack"}
+  - {fact: "Financial Services H1 FY27: income Rs 103.5 bn (+27%); PAT net of NCI attributable to group Rs 12.4 bn (+30%); Q2 RoA 2.60%; CRAR 18.67%", period: "H1 FY27", base: "Financial Services", source: "deck p.21"}
+  - {fact: "Financial Services Q2 FY27 EBITDA Rs 1,391 cr (Rs 13.9 bn), margin 26.2% on Rs 5,307 cr revenue", period: "Q2 FY27", base: "Financial Services", source: "deck p.31"}
+  - {fact: "Data-centre capital plan: about USD 750 mn for 10,000 GPUs at 30 MW Chennai plus 50 MW nearby (total AI capacity possibly over 100 MW in 1.5-2 years)", base: "planned, not yet spent", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Hyderabad Metro stake: held for sale; divestment expected by 31-Dec-2026; consolidated revenue and profit not in this pack", base: "stake", source: "deck p.12; concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {fact: "Nabha Power: divested with effect from 25-Jun-2026; revenue, profit and stake value not in this pack", base: "stake", source: "deck p.12 footnote *"}
+  - {fact: "Realty: 71 mn sq ft development portfolio (Lakshya L31); H1 FY27 Realty revenue Rs 12.3 bn (+45%), H1 EBITDA margin 40.0%", period: "H1 FY27", base: "Realty segment", source: "deck p.22; concall: Pos_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+break_signals:
+  - {signal: "Group EBITDA flat YoY in Q2 FY27 (Rs 68.1 bn to Rs 68.4 bn, +1%) while revenue rose 16%; margin 10.0% to 8.7%", source: "deck p.9"}
+  - {signal: "Energy - Green order inflow down 45% YoY to Rs 6,558 cr (Rs 66 bn), Middle East solar deferrals", source: "deck p.34; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {signal: "Infrastructure & Utilities margin 5.7% (Q2 FY27) vs 6.2%; WET projects with time and cost overruns; expected to persist until claims are realised", source: "deck p.16, p.31; concall: Neg_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
+  - {signal: "Cash conversion: consolidated net cash from operations (A) H1 FY27 Rs 57.5 bn after loans towards financing Rs (158.6) bn; excl. FS Rs 179.9 bn", source: "deck p.29; deck p.30"}
+  - {signal: "Q2 FY27 working-capital inflow Rs 82.9 bn excl. FS (vs Rs -1.6 bn Q2 FY26); may not repeat", source: "deck p.30"}
+  - {signal: "Other income Rs 23.1 bn in Q2 (+67%) includes a one-time gain on SWC divestment; PAT growth partly from treasury", source: "deck p.10"}
+  - {signal: "Financial Services borrowings up Rs 134 bn to Rs 1,233 bn (Mar-26 to Sep-26); gross debt / equity 0.95 to 1.02", source: "deck p.27"}
+  - {signal: "Realty Q2 FY27 revenue Rs 2.2 bn (-43%) and margin 54.3% (from 67.6%) on lower handovers", source: "deck p.22"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for LT (`cycles/2026Q4/data/kpi/kpi_values.csv`, 49 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 78750 | 67984 (Q2 FY26) | 67942 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 8814 | 8513 (Q2 FY26) | 8149 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 11 | 13 (Q2 FY26) | 12 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 2306 | 1384 (Q2 FY26) | 2377 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 2442 | 2470 (Q2 FY26) | 2571 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 1037 | 1092 (Q2 FY26) | 1032 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 7641 | 6336 (Q2 FY26) | 6922 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 5949 | 4678 (Q2 FY26) | 4988 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 37.81 | 28.54 (Q2 FY26) | 29.97 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 129.32 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 125497 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 105351 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 17865.7 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 0 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| order_inflow_rs_bn |  | Q2 FY27 | 1477 | 1158 (Q2 FY26; p.6) | not disclosed |  | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.6 | 2026-10 | extract | ok | Q1 FY27 order inflow not printed in deck |
+| order_book_rs_bn |  | 30-Sep-26 | 8535 | 6670 (30-Sep-25; p.6) | not disclosed | not disclosed | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.6 | 2026-10 | extract | ok | 30-Jun-26 order book not printed in deck; searched deck and concall |
+| revenue_rs_bn |  | Q2 FY27 | 787.5 | 679.8 (Q2 FY26; p.9) | not disclosed |  | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10 | extract | ok | page shows Group P&L; p.6 prints 787; Q1 FY27 revenue not printed in deck |
+| ebitda_margin_pct |  | Q2 FY27 | 8.7% | 10.0% (Q2 FY26; p.9) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10 | extract | ok | Q1 FY27 margin not printed in deck |
+| ppm_ebitda_margin_pct |  | Q2 FY27 | 7.0% | 7.3% (Q2 FY26; p.31) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.31 | 2026-10 | extract | ok | Q1 FY27 PPM margin not printed in deck |
+| reported_pat_rs_bn |  | Q2 FY27 | 52.0 | 39.3 (Q2 FY26; p.10) | not disclosed |  | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.10 | 2026-10 | extract | ok | Q1 FY27 PAT not printed in deck |
+| nwc_pct |  | 30-Sep-26 | 1.7% | 10.2% (As on Sep'25; p.6) | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.6 | 2026-10 | extract | ok | Jun-26 NWC not printed in deck; searched deck and concall |
+| ops_cf_excl_fs_rs_bn |  | H1 FY27 | 179.9 | 105.7 (H1 FY26; p.30) |  |  | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.30 | 2026-10 | extract | ok | p.6 prints 180; H1 line: pq left empty (previous half not printed) |
+| intl_order_book_share_pct |  | Sep-26 | 54% | not disclosed | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.8 | 2026-10 | extract | ok | Group international share for Sep-25 and Jun-26 not printed (segment splits only); searched deck and concall |
+| fs_book_rs_bn |  | 30-Sep-26 | 1366.4 | 1071.0 (Q2 FY26; p.21) | not disclosed | not disclosed | Rs bn | Financial Services | screener/Q2FY27/ppt_Oct_2026.txt: p.21 | 2026-10 | extract | ok | Balance printed under Q2 FY26 column; Q1 FY27 not printed; searched deck and concall |
+| dc_revenue |  | n/a |  |  |  |  |  |  |  | 2026-10 | extract | not_disclosed | searched deck and concall |
+| order_inflow | yes | Q2 FY27 | 1477 | 1158 (Q2 FY26; p.6) | not disclosed |  | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.6 | 2026-10 | extract | ok | same figure as K01; Q1 FY27 order inflow not printed in deck |
+| order_book | yes | Q2 FY27 | 8535 | 6670 (30-Sep-25; p.6) | not disclosed | not disclosed | Rs bn | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.6 | 2026-10 | extract | ok | same figure as K02; book-to-bill not printed, not derived; 30-Jun-26 order book not printed in deck; searched deck and concall |
+| revenue_growth | yes | Q2 FY27 | 16% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10 | extract | ok | Q2 YoY revenue growth; FY27 guide is on G01; Year-ago YoY growth not printed; Q1 FY27 growth not printed |
+| ebitda_margin | yes | Q2 FY27 | 8.7% | 10.0% (Q2 FY26; p.9) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10 | extract | ok | same figure as K04; Q1 FY27 margin not printed in deck |
+| nwc_pct_revenue | yes | 30-Sep-26 | 1.7% | 10.2% (As on Sep'25; p.6) | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.6 | 2026-10 | extract | ok | same figure as K07; Jun-26 NWC not printed in deck; searched deck and concall |
+| net_debt | yes | Q2 FY27 |  |  |  |  |  |  |  | 2026-10 | extract | not_disclosed | searched deck and concall; Net Debt/Equity 0.33 printed on p.27 but net debt amount not printed |
+| dc_order_inflow_book | yes | Q2 FY27 |  |  |  |  |  |  |  | 2026-10 | extract | not_disclosed | searched deck and concall; no DC order value printed |
+| own_dc_assets_mw | yes | Q2 FY27 | 30 MW | not disclosed | not disclosed | not disclosed | MW | not stated | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | extract | ok | concall plan summary: current 30 MW Chennai facility; deck silent; build status unclear; Prior-period MW not in deck or concall summaries; s |
+| execution_margin | yes | Q2 FY27 | 5.7% | 6.2% (Q2 FY26; p.31) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Oct_2026.txt: p.31 | 2026-10 | extract | ok | Infrastructure and Utilities segment EBITDA margin (Q2 FY26 6.2%); Infrastructure and Utilities segment; Q1 FY27 segment margin not printed |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_fy27_revenue_growth | reiterated confidence in FY27 revenue growth of 10% to 12% | FY27 | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_fy27_order_inflow_growth | supporting FY27 order inflow guidance of 10% to 12% | FY27 | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_ppm_ebitda_margin_target | its 7.8% EBITDA margin target for the PPM portfolio | not stated | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_group_ebitda_margin | not given |  |  | 2026-10 | not_disclosed | searched deck and concall |
+| guidance_net_working_capital | Management expects full-year net working capital to finish below the earlier 10% guidance | full-year | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_data_centre_build_out | total planned AI capacity potentially reaching more than 100 MW over the next 1.5 to 2 years | next 1.5 to 2 years | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok | commissioning targeted for January 2027 (Chennai AI facility) |
+| guidance_semiconductor_revenue | revenue traction anticipated within the next one to two quarters | next one to two quarters | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_hyderabad_metro_divestment | The divestment of L&T Metro Rail (Hyderabad) Limited is now expected to close by December 31, 2026 | December 31, 2026 | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok | previously communicated as September 30 |
+| guidance_defence_order_conversion | order inflow conversion expected to begin in the third quarter and most likely by year-end | third quarter; by year-end | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_solar_ordering | expects ordering momentum to recover in the second half, especially in quarters three and four | second half | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_oman_pdo_framework | estimated order prospects of USD 6 billion to USD 7 billion over the next four to five years | next four to five years | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_green_hydrogen_and_ammonia | Planned investments in green hydrogen and green ammonia will proceed only if backed by long-term take-or-pay arrangements | not stated | concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json | 2026-11-02 | ok |  |
+| guidance_capacity_group | not given |  |  | 2026-10 | not_disclosed | searched deck and concall; only the DC capacity (guidance_data_centre_build_out) is printed |
+
+**Profile may be stale** (fetch agent, 2026-11-02): Data centre business reorganised under Vyoma.AI Limited subsidiary; AI compute under LTN Compute Private Limited (Chennai) (source concall/Q2FY27/Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['order_book_cover', 'pe_on_5y_avg_eps']; cross-check: ['ev_ebitda_ttm', 'working_capital_days']; not used: ['pb (asset-light contractor; default)', 'one group multiple (listed finance and IT arms plus a new data-centre platform sit inside)']
+- reason: L&T is an order-book contractor with a listed finance arm, listed IT services arms and a data-centre build-out, so the core is valued on order cover and P/E and the rest as parts, with cash conversion beside the multiple.; follows: differs from infra/epc note: group ev_ebitda_ttm includes L&T Finance, so it is a cross-check for the core only; also ai_dc/construction_mep note (DC platform valued separately); needs input: ['order_book_cover: order book not in valuation_inputs, metric not computed by code', 'working_capital_days: not computed by code', 'ev_ebitda_ttm for the core: needs EBITDA and net debt excluding Financial Services', 'sotp_parts: stake percentages and market prices of L&T Finance, LTM and LTTS; DC contracted MW; Realty NAV; Metro sale value', 'share count and market cap: not in pack']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 577884.8 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 37410.8 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 105351.04 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 36572.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/LT/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 615295.5 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 16.82 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 32.3461 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 46.4 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 90.5115 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.429 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 90.5115 (DB freeze 2026-12-04) |
+| pb | 5.2876 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.9 | % | ok | screener | stocks/LT/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -25,7 +223,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 17,866 cr; 1y / 3y TTM NI CAGR 8.941 / 13.387; quality comment: valid data
 - Net debt Rs 37,411 cr at 31-Mar-26 (total debt 125,497 - cash 88,086, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 105,351 cr at 30-Sep-26; gross debt FY21 134,629, FY22 125,508, FY23 120,650, FY24 116,322, FY25 132,409, FY26 125,497. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 5.29; P/E 32.3 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 27.5 / 23.1
+- P/B 5.29; P/E 32.3; fwd P/E 1y / 2y 27.5 / 23.1
 - Estimates: FY1 revenue growth 11.749; FY1 / FY2 EPS growth 18.112 / 40.729
 - Price: close 4,200.00; change 1m / 3m / 6m / 1y 8.5% / 5.5% / 6.2% / 3.2%; distance from 52-week high -5.4%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 0.00% (0.00 pp), MF 19.39% (-0.71 pp), FII 19.21% (0.08 pp), pledged n/a%
@@ -37,6 +235,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 100 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0136 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.0271 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 19.3861 | >= 2.5 |
+| default probability (SDP) | 0.0332 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       .
 Liquidity: avg Rs 735.4228 cr/day; % days 100; one-mil % 0.0136; max 0.0271.
@@ -59,7 +276,7 @@ Source: `stocks/LT/quarterly.csv` <- https://www.screener.in/company/LT/consolid
 
 ## 3. Return since the last rebalance
 
-- infra: 8.2% (2026-09-16 -> 2026-12-03); vs benchmark 1.5 pp; contribution 0.62 pp; peers (14) -3.3%; sub-sector -10.0 pp; stock-specific 11.4 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: 8.2% (2026-09-16 -> 2026-12-03); vs benchmark 1.5 pp; contribution 0.62 pp; sub-sector -10.0 pp; stock-specific 11.4 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 - ai_dc: 7.1% (2026-09-17 -> 2026-12-03); vs benchmark 1.0 pp  [source: ai_dc_theme\rebalance_2026Q4\data\universe_returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/LT/Q2FY27/`)
@@ -228,8 +445,10 @@ Not in S3. PPT text from screener.in: `stocks/LT/screener/Q2FY27/ppt_Oct_2026.tx
 
 ## 8. News themes since the last rebalance (DB `news_themes`, `news_since_2026-09-17.json`)
 
-- 2026-12-02 [L&T Wins Major Bengaluru Airport Expansion Contract; +0.8/-0.05]: Larsen & Toubro Ltd has won a major engineering, procurement, and construction (EPC) contract from Bangalore International Airport Ltd (BIAL) for the Phase II expansion of Terminal 2 at Kempegowda International Airport, Bengaluru. The project aims to increase the terminal's passenger handling capacity to 45 million passengers per annum. L&T will undertake structural works, architectural finishes, 
+- 2026-12-08 [Residential Construction Orders in Mumbai Metropolitan Region; +0.85/-0.05]: Larsen and Toubro Ltd secured two significant orders for residential construction projects in the Mumbai Metropolitan Region, with the total order value estimated between 10 to 25 billion rupees. These orders reinforce L&T's strong position in the residential construction sector and contribute positively to its order book and revenue visibility.
+- 2026-12-08 [Joint Venture with Torrent Power for Green Hydrogen Projects; +0.9/-0.03]: Larsen and Toubro's energy arm, L&T Energy Green Tech Ltd, entered into a joint venture with Torrent Power to develop green hydrogen and ammonia projects in India. The JV aims to establish a 10,000 tonnes per annum green hydrogen facility at the Panipat refinery, incorporating electrolysis technology and renewable energy. Torrent Power will invest 1.30 billion rupees for a 49% equity stake, with L
 - 2026-12-02 [L&T Secures Major Navy Shipbuilding Order; +0.85/-0.05]: Larsen & Toubro Ltd has secured a significant order worth Rs.15,000 crore from Garden Reach Shipbuilders & Engineers Ltd (GRSE) for the construction of two next-generation corvettes (NGCs) for the Indian Navy. This subcontract is part of a larger Rs.53,867 crore contract awarded by the defence ministry to GRSE and Goa Shipyard Limited to build eight NGCs, supporting India's self-reliance initiativ
+- 2026-12-02 [L&T Wins Major Bengaluru Airport Expansion Contract; +0.8/-0.05]: Larsen & Toubro Ltd has won a major engineering, procurement, and construction (EPC) contract from Bangalore International Airport Ltd (BIAL) for the Phase II expansion of Terminal 2 at Kempegowda International Airport, Bengaluru. The project aims to increase the terminal's passenger handling capacity to 45 million passengers per annum. L&T will undertake structural works, architectural finishes, 
 - 2026-12-01 [Mega Order Win for Next-Generation Corvettes; +0.95/-0.0]: Larsen and Toubro Ltd has secured significant 'mega orders' from Garden Reach Shipbuilders & Engineers (GRSE) for the construction of two next-generation corvettes. The total value of these orders is estimated to be in the substantial range of 100 billion to 150 billion rupees, indicating a strong new project pipeline for the company.
 - 2026-11-30 [L&T Saudi Arabia Secures Major Steel Tower Supply Contract; +0.8/-0.0]: Larsen & Toubro Saudi Arabia LLC has secured a contract valued at 98,802,000 Saudi Riyals with Al Yamamah Steel Industries Co. The contract involves supplying steel towers for a 380 kV ultra-high voltage line project in the Western Region. This one-year contract is expected to begin impacting financials from the second quarter of 2027.
 - 2026-11-26 [L&T Secures Significant Battery Energy Storage System (BESS) Project in Gujarat; +0.9/-0.05]: Larsen & Toubro (L&T) and its subsidiary L&T Electronic Products & Systems (LTEPS) have secured a 'significant' contract, valued between INR 10 billion and INR 20 billion, to develop a 300-MW/900-MWh Battery Energy Storage System (BESS) in Khavda, Gujarat. This project aims to store surplus renewable energy and inject it into the grid during peak demand, enhancing grid stability and power supply f
@@ -241,35 +460,34 @@ Not in S3. PPT text from screener.in: `stocks/LT/screener/Q2FY27/ppt_Oct_2026.tx
 - 2026-11-05 [L&T's Strategic Diversification into High-Margin Manufacturing; +0.85/-0.1]: Larsen & Toubro (L&T) is undertaking a significant strategic initiative to expand its manufacturing portfolio beyond its core infrastructure projects. This diversification aims to reduce the company's heavy dependence on project execution, sustain a 12-15% growth rate, and enhance overall profitability by leveraging higher-margin manufacturing businesses (15%+ compared to 8-9% for infrastructure p
 - 2026-11-02 [New Orders for Residential and Commercial Developments; +0.95/-0.0]: Larsen & Toubro Ltd has secured multiple new orders for residential and commercial development projects across India. The total value of these orders is estimated to be between 10 billion and 25 billion Indian Rupees.
 - 2026-10-28 [Operational Efficiency and Prudent Financial Management; +0.8/-0.1]: Despite some margin pressure in the projects segment (specifically water and effluent treatment projects, which saw a 52 bps dip), L&T's product and manufacturing segment showed strong margin expansion of 226 bps to 15.8%. The company's overall PPM EBITDA margin narrowed slightly by 25 bps to 7.03%, but management maintained its FY27 margin guidance of 7.8%. L&T demonstrated strong financial disci
-- 2026-10-28 [Strong Q2 FY27 Financial Performance and Order Book Growth; +0.9/-0.0]: Larsen & Toubro reported robust Q2 FY27 results, with net profit surging 33% year-on-year to Rs. 5,202 crore and revenue growing 16% to Rs. 78,750 crore. The company secured record orders worth Rs. 1,47,665 crore, a 28% YoY increase, leading to its highest-ever order book of Rs. 8.5 lakh crore, which provides multi-year revenue visibility. This strong performance led to a 6% jump in L&T's share pr
 - 2026-10-28 [Strategic Expansion into New Technologies and Geographies; +0.8/-0.1]: L&T is strategically expanding its business into high-growth technology areas and diversifying its geographical footprint. The product and manufacturing segment is expected to boost profitability with upcoming semiconductor production and the start of commercial production for EV traction motors in Q3. The company also plans to significantly scale its AI data center capacity from 30 MW to 110 MW o
+- 2026-10-28 [Strong Q2 FY27 Financial Performance and Order Book Growth; +0.9/-0.0]: Larsen & Toubro reported robust Q2 FY27 results, with net profit surging 33% year-on-year to Rs. 5,202 crore and revenue growing 16% to Rs. 78,750 crore. The company secured record orders worth Rs. 1,47,665 crore, a 28% YoY increase, leading to its highest-ever order book of Rs. 8.5 lakh crore, which provides multi-year revenue visibility. This strong performance led to a 6% jump in L&T's share pr
 - 2026-10-27 [Operational Challenges & Geopolitical Headwinds; +0.3/-0.5]: L&T is navigating several operational challenges, including a slowdown in its water business (with orders worth approximately ₹40,000 crore) due to the weak financial health of Indian states, leading to intermittent project execution. Geopolitical headwinds, particularly the West Asia conflict, have caused delays in material shipments, extending project execution timelines and increasing costs. Ri
+- 2026-10-27 [Strategic Business Realignment & Divestments; +0.6/-0.1]: L&T has undertaken a strategic realignment of its portfolio effective April 1, 2026, under the Lakshya 2031 plan to enhance strategic focus and operational agility. This includes renaming segments (e.g., Infrastructure Projects to Infrastructure & Utilities, Energy Projects to Energy - Conventional), carving out new segments like Energy - Green, and reclassifying others. The company is also in the
+- 2026-10-27 [Q2 Financial Performance & Growth Drivers; +0.6/-0.3]: Larsen & Toubro reported a strong Q2 FY27 performance, with consolidated net profit attributable to shareholders rising 33% year-over-year to ₹52.02 billion. Consolidated revenue from operations climbed 16% year-over-year to ₹787.5 billion. Six-month consolidated net cash generated from operating activities jumped 51% year-over-year to ₹57.51 billion. The profit growth was primarily driven by heal
+- 2026-10-27 [Strong Order Inflows & Order Book; +0.95/-0.0]: L&T secured significant new orders in Q2 FY27, with order inflows rising 28% to ₹1.48 trillion ($15.56 billion). A substantial 63% of these new inflows came from international markets, contributing to a record consolidated order book of ₹8.5 trillion. Key contributions were noted from hydrocarbon (onshore and offshore), public spaces, airports, power transmission and distribution, and CarbonLite S
+- 2026-10-27 [Strategic Business Expansion & Divestments; +0.7/-0.0]: L&T is strategically expanding its defence technology business, which focuses on drones and unmanned systems, with an expectation for revenue to triple over the next five years, leveraging growing opportunities in India's defence sector. The company has also realigned its reporting segments (Infrastructure & Utilities, Energy - Conventional & Green, Manufacturing & Products, Technology, Platforms 
 - 2026-10-27 [Q2 Financial Performance & Outlook; +0.9/-0.05]: Larsen & Toubro (L&T) reported a strong Q2 FY27 with consolidated net profit attributable to shareholders rising 33% year-over-year to ₹52.02 billion (5202.10 Crore). Consolidated revenue from operations climbed 16% year-over-year to ₹787.50 billion (78749.94 Crore). Six-month consolidated net cash generated from operating activities jumped 51% to ₹57.51 billion. This robust performance was driven
 - 2026-10-27 [Major Order Wins - Dhaka Metro; +0.85/-0.05]: Larsen & Toubro (L&T) secured major design & build orders for two key system packages of the Dhaka Mass Rapid Transit Development Project (Line 1) in Bangladesh. These orders, valued between 50 billion to 100 billion rupees (or over 5,000 crore rupees), include track works, electrical systems, signaling, telecommunications, and Platform Screen Doors (PSDs) for Bangladesh's first underground metro 
 - 2026-10-27 [Business Challenges & Headwinds; +0.05/-0.8]: An L&T executive highlighted a slowdown in the company's water business as a major concern. Additionally, rising logistic costs, input costs, and wages due to international disruptions are identified as significant headwinds impacting the company's operations.
-- 2026-10-27 [Strategic Business Realignment & Divestments; +0.6/-0.1]: L&T has undertaken a strategic realignment of its portfolio effective April 1, 2026, under the Lakshya 2031 plan to enhance strategic focus and operational agility. This includes renaming segments (e.g., Infrastructure Projects to Infrastructure & Utilities, Energy Projects to Energy - Conventional), carving out new segments like Energy - Green, and reclassifying others. The company is also in the
-- 2026-10-27 [Q2 Financial Performance & Growth Drivers; +0.6/-0.3]: Larsen & Toubro reported a strong Q2 FY27 performance, with consolidated net profit attributable to shareholders rising 33% year-over-year to ₹52.02 billion. Consolidated revenue from operations climbed 16% year-over-year to ₹787.5 billion. Six-month consolidated net cash generated from operating activities jumped 51% year-over-year to ₹57.51 billion. The profit growth was primarily driven by heal
-- 2026-10-27 [Strategic Business Expansion & Divestments; +0.7/-0.0]: L&T is strategically expanding its defence technology business, which focuses on drones and unmanned systems, with an expectation for revenue to triple over the next five years, leveraging growing opportunities in India's defence sector. The company has also realigned its reporting segments (Infrastructure & Utilities, Energy - Conventional & Green, Manufacturing & Products, Technology, Platforms 
-- 2026-10-27 [Strong Order Inflows & Order Book; +0.95/-0.0]: L&T secured significant new orders in Q2 FY27, with order inflows rising 28% to ₹1.48 trillion ($15.56 billion). A substantial 63% of these new inflows came from international markets, contributing to a record consolidated order book of ₹8.5 trillion. Key contributions were noted from hydrocarbon (onshore and offshore), public spaces, airports, power transmission and distribution, and CarbonLite S
-- 2026-10-26 [L&T Stock Technical Analysis & Trading Recommendation; +0.8/-0.1]: Jigar Patel of Anand Rathi suggests a 'buy' strategy for Larsen & Toubro (L&T) shares. The stock is exhibiting signs of base formation around the Rs.3,600 level, which is identified as a strong support zone, reinforced by monthly Camarilla support and a previous demand zone. The Relative Strength Index (RSI) indicates that selling pressure is easing. A rebound towards a target price of Rs.3,900 is
-- 2026-10-22 [Stable Margins & Strategic Capital Allocation Amidst Cash Flow Fluctuations; +0.6/-0.1]: The company successfully expanded EBIT margins sequentially to 15.6% (LTM Ltd.) / 16.3% (LTTS) after absorbing wage hikes, and aims to maintain margins at similar levels to the previous year, with organic margins expected to hold and improve. Operating cash flow and free cash flow to PAT ratios declined in Q2 due to one-time gratuity provisions and advance payments, but are expected to normalize i
-- ... 22 older items in the file
+- ... 24 older items in the file
 
 ## 9. Manager comments (DB `company_comment`, read only)
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Order inflow** (infra / epc): YoY; vs the FY inflow guide. Source: PPT, concall
-- **Order book and book-to-bill** (infra / epc): order book / TTM revenue; share from government and from slow-moving projects. Source: PPT
-- **Revenue growth vs guidance** (infra / epc): execution vs the FY guide. Source: quarterly_pnl, PPT
-- **EBITDA margin vs guidance** (infra / epc): core EPC margin. Source: quarterly_pnl
-- **Working capital** (infra / epc): NWC % of revenue; government receivables; arbitration claims. Source: PPT, balance sheet
-- **Net debt** (infra / epc): standalone net debt trend. Source: PPT (half-year balance sheet); DB net debt at FY-end (same date)
-- **DC order inflow and book** (ai_dc / construction_mep): DC-related orders (MEP, EPC, pre-engineered buildings). Source: PPT, concall
-- **Own DC assets (Techno)** (ai_dc / construction_mep): MW built / operated in the DC platform. Source: PPT
-- **Execution and margin** (ai_dc / construction_mep): as for Infra EPC. Source: quarterly_pnl, PPT
+- **Order inflow** (`order_inflow`, shared; infra / epc): YoY; vs the FY inflow guide. row in B: 1477 Rs bn (Q2 FY27, ok)
+- **Order book and book-to-bill** (`order_book`, shared; infra / epc): order book / TTM revenue; share from government and from slow-moving projects. row in B: 8535 Rs bn (Q2 FY27, ok)
+- **Revenue growth vs guidance** (`revenue_growth`, shared; infra / epc): execution vs the FY guide. row in B: 16% % (Q2 FY27, ok)
+- **EBITDA margin vs guidance** (`ebitda_margin`, shared; infra / epc): core EPC margin. row in B: 8.7% % (Q2 FY27, ok)
+- **Working capital** (`nwc_pct_revenue`, shared; infra / epc): NWC % of revenue; government receivables; arbitration claims. row in B: 1.7% % (30-Sep-26, ok)
+- **Net debt** (`net_debt`, shared; infra / epc): standalone net debt trend. row in B:   (Q2 FY27, not_disclosed)
+- **DC order inflow and book** (`dc_order_inflow_book`, shared; ai_dc / construction_mep): DC-related orders (MEP, EPC, pre-engineered buildings). row in B:   (Q2 FY27, not_disclosed)
+- **Own DC assets (Techno)** (`own_dc_assets_mw`, shared; ai_dc / construction_mep): MW built / operated in the DC platform. row in B: 30 MW MW (Q2 FY27, ok)
+- **Execution and margin** (`execution_margin`, shared; ai_dc / construction_mep): as for Infra EPC. row in B: 5.7% % (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

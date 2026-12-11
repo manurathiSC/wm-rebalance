@@ -187,7 +187,7 @@ def kpi_rows(cycle, t):
 
 def valuation_rows(cycle, t):
     p = config.cycle_dir(cycle) / "data" / "valuation" / "valuation_metrics.csv"
-    return [r for r in _csv(p) if r["ticker"] == t]
+    return [r for r in _csv(p) if r["ticker"] == t and "median" not in r["metric_id"]]    # no peer / group medians on a card
 
 
 def _cell(x, n=140):
@@ -206,9 +206,26 @@ def profile_section(t):
          f"Profile status: **{d.get('status')}**" + (f" (approved {d.get('approved_on')})" if d.get("approved_on") else "")
          + f"; valuation section status: **{val.get('status', 'none')}**. Use `kpis` for what to mark, `guidance` for the company's own "
          "targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. "
-         "A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.", "",
+         "A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.",
+         "**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**", "",
          "```yaml", txt.rstrip(), "```", ""]
     return L, d
+
+
+def _cmp_cell(r, k):
+    """py / pq / pye of a kpi_values row -> 'value (period; p.N)' ; the file is named only when it is not the row's own."""
+    v = (r.get(f"{k}_value") or "").strip()
+    if not v:
+        return ""
+    if v == "not_disclosed":
+        return "not disclosed"
+    src = r.get(f"{k}_source_file") or ""
+    where = [r.get(f"{k}_period") or ""]
+    if r.get(f"{k}_page"):
+        where.append("p." + r[f"{k}_page"])
+    if src and src != r.get("source_file"):
+        where.append(_short(src))
+    return f"{_cell(v, 30)} ({'; '.join(w for w in where if w)})"
 
 
 def kpi_section(cycle, t, roles, rows):
@@ -217,7 +234,9 @@ def kpi_section(cycle, t, roles, rows):
     kp = [r for r in rows if not r["kpi_id"].startswith("val_")]
     L = [f"## B. KPI values for {t} (`cycles/{cycle}/data/kpi/kpi_values.csv`, {len(kp)} rows; the fixed quarterly fetch)", "",
          "Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were "
-         "read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | "
+         "read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end "
+         "(balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, "
+         "so say \"not in pack\" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | "
          "definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers "
          "(you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.", ""]
     if not kp:
@@ -225,9 +244,11 @@ def kpi_section(cycle, t, roles, rows):
     own = [r for r in kp if not r["kpi_id"].startswith("guidance_") and r["kpi_id"] != "profile_may_be_stale"]
     gd = [r for r in kp if r["kpi_id"].startswith("guidance_")]
     stale = [r for r in kp if r["kpi_id"] == "profile_may_be_stale"]
-    L += ["| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    L += ["| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in own:
-        L.append(f"| {r['kpi_id']} | {'yes' if r['kpi_id'] in sh else ''} | {_cell(r['period'], 30)} | {_cell(r['value'], 30)} | {_cell(r['unit'], 16)} | "
+        L.append(f"| {r['kpi_id']} | {'yes' if r['kpi_id'] in sh else ''} | {_cell(r['period'], 30)} | {_cell(r['value'], 30)} | "
+                 f"{_cmp_cell(r, 'py')} | {_cmp_cell(r, 'pq')} | {_cmp_cell(r, 'pye')} | {_cell(r['unit'], 16)} | "
                  f"{_cell(r['basis'], 30)} | {_cell(_short(r['source_file']), 60)}{': p.' + r['page'] if r.get('page') else ''} | {r['source_date']} | "
                  f"{r['method']} | {r['status']} | {_cell(r['note'])} |")
     if gd:
@@ -260,10 +281,43 @@ def valuation_section(cycle, t, prof, vrows):
         for r in vrows:
             L.append(f"| {r['metric_id']} | {_cell(r['value'], 20)} | {r['unit']} | {r['status']} | {_cell(r['basis'], 50)} | {_cell(r['source'], 70)} | {r['date']} | {_cell(r['note'], 120)} |")
         L += ["", "Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). "
-              "`pe_median` is the GICS industry-group median, not the stock's own history."]
+              "Cards do not compare with peers: no industry-group median is shown."]
     else:
         L.append("No computed rows for this stock.")
     L.append("")
+    return L
+
+
+def _cutoffs(wb):
+    """Run cut-offs printed in the workbook's fail-comment columns: {name: cutoff}. The percentile cut-offs (pledge) are
+    recomputed each run and appear only in the comments of stocks that fail, so they are read from any row."""
+    out = {}
+    for r in wb.values():
+        for col in ("liquidity_fail_comment", "promoter_pledge_fail_comment", "mf_sdp_all_cap_fail_comment"):
+            for n, v in re.findall(r"(\w+) \[cutoff: ([-\d.eE]+)", r.get(col) or ""):
+                out.setdefault(n, v)
+    return out
+
+
+def thresholds_block(row, wb):
+    """Hard-check thresholds (config/review_triggers.yaml + the run's cut-offs) next to this stock's values."""
+    c = _cutoffs(wb)
+    g = lambda k: row.get(k) if row.get(k) not in (None, "") else "n/a"
+    L = ["**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's "
+         "fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).", "",
+         "| check | this stock | threshold to pass |", "|---|---|---|",
+         f"| trading on the price date | {g(next((k for k in row if k.startswith('trading_on_')), ''))} | 1 |",
+         f"| PTT list | {g('ptt_fail')} | 1 = not on the list |", f"| ASM | {g('asm_flag')} | 1 = not under ASM |",
+         f"| GSM | {g('gsm_flag')} | 1 = not under GSM |",
+         f"| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | {g('liq_perc_days_rpt')} | >= {c.get('liq_perc_days', '90')} |",
+         f"| liquidity: Rs 10 lakh as % of average daily traded value | {g('liq_one_mil_perc_rpt')} | < {c.get('liq_one_mil', '20')} |",
+         f"| liquidity: Rs 10 lakh as % of the least-traded day | {g('liq_max_rpt')} | < {c.get('liq_max', '50')} |",
+         f"| liquidity overall (lookback {str(row.get('turnover_liq_check_lookback_start_date'))[:10]} to {str(row.get('turnover_liq_check_lookback_end_date'))[:10]}) | {g('liquidity_check_pass')} | 1 |",
+         f"| promoter pledge, % of promoter holding | {g('promoter_pledged_shareholding_pct_t')} | < {c.get('promoter_pledged', 'n/a')} (percentile cut-off, recomputed each run) |",
+         f"| total pledged, % of shares | {g('pledged_shareholding_pct_t')} | < {c.get('pledged_shareholding', 'n/a')} (same) |",
+         f"| MF holding, % | {g('mf_shareholding_pct_t')} | >= {c.get('mf_shareholding_top100', c.get('mf_shareholding_gt100', '2.5'))} |",
+         f"| default probability (SDP) | {g('raw_sdp')} | < {c.get('sdp_gt100', 'n/a')} (cut-off shown for the all-cap check) |", "",
+         "Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.", ""]
     return L
 
 
@@ -314,8 +368,7 @@ def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
               f"- TTM net income {_v(row.get('net_income_ttm_sum'))}; 1y / 3y TTM NI CAGR {_v(row.get('net_income_ttm_1_year_cagr'), 3)} / {_v(row.get('net_income_ttm_3_year_cagr'), 3)}; "
               f"quality comment: {row.get('prev_4_net_income_data_quality_comment') or 'none'}",
               _debt_line(row),
-              f"- P/B {_v(row.get('pb_derived'), 2)}; P/E {_v(row.get('pe'))} vs GICS industry-group ({row.get('gics_industry_group') or 'group n/a'}) "
-              f"median {_v(row.get('pe_median'))}: a peer-group median, NOT the stock's own history; "
+              f"- P/B {_v(row.get('pb_derived'), 2)}; P/E {_v(row.get('pe'))}; "
               f"fwd P/E 1y / 2y {_v(row.get('fwd_pe_1y_via_smart_estimate'))} / {_v(row.get('fwd_pe_2y_via_smart_estimate'))}",
               *_opt_in_lines(row, _valuation_metrics(roles)),
               f"- Estimates: FY1 revenue growth {_v(row.get('fy1_total_revenue_growth_estimate'), 3)}; FY1 / FY2 EPS growth {_v(row.get('fy1_eps_growth_estimate_via_smart_estimate'), 3)} / "
@@ -333,7 +386,8 @@ def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
               "| {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(*[row.get(k) for k in [next((c for c in row if c.startswith("trading_on_")), ""), "ptt_fail", "asm_flag",
                                                                          "gsm_flag", "liquidity_check_pass", "promoter_pledge_flag",
                                                                          "mf_sdp_check_all_cap", "summary_data_check_pass", "not_in_psu"]]),
-              "", f"Fail comment: {row.get('summary_data_check_fail_comment') or 'none'}. All checks failing (incl. soft): {row.get('fail_comment_merged') or 'none'}.",
+              "", *thresholds_block(row, wb),
+              f"Fail comment: {row.get('summary_data_check_fail_comment') or 'none'}. All checks failing (incl. soft): {row.get('fail_comment_merged') or 'none'}.",
               f"Liquidity: avg Rs {row.get('avg_liq_in_cr')} cr/day; % days {row.get('liq_perc_days_rpt')}; one-mil % {row.get('liq_one_mil_perc_rpt')}; max {row.get('liq_max_rpt')}.", ""]
 
     # ---- 2. quarterly P&L ----
@@ -359,7 +413,7 @@ def build_one(cycle, t, mem, wb, qchk, rets, scr_fill):
         rr = rets.get((r["portfolio"], t))
         if rr:
             L.append(f"- {r['portfolio']}: {rr.get('return_pct')}% ({rr.get('start_close_date')} -> {rr.get('end_close_date')}); vs benchmark {rr.get('vs_benchmark_pp')} pp"
-                     + (f"; contribution {rr['contribution_pp']} pp; peers ({rr['n_peers']}) {rr['peer_return_pct']}%; sub-sector {rr['attr_subsector_pp']} pp; "
+                     + (f"; contribution {rr['contribution_pp']} pp; sub-sector {rr['attr_subsector_pp']} pp; "
                         f"stock-specific {rr['attr_stock_specific_pp']} pp" if rr.get("contribution_pp") not in (None, "") else "")
                      + f"  [source: {rr['_file']}]")
     if not any(rets.get((r["portfolio"], t)) for r in roles):

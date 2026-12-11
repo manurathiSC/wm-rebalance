@@ -2,10 +2,199 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**GE Vernova T&D India Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/GVT&D/`.
+**GE Vernova T&D India Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/GVT&D/`.
 
 - **infra** (SCTR_0005): universe; sub-sector **heavy_electrical** (from universe.csv)
 - **ai_dc** (SCNM_0027): held, start weight 6.00%; sub-sector **electrical_infra** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/GVT&D.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: GVT&D
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/GVT&D.txt", kind: input_pack, period: "Q2 FY27 / H1 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/GVT&D/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (deck pages also show Q1 FY27 and FY26 comparatives)", doc_date: 2026-10-30}
+  - {path: "cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/OverallSummary_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json", kind: concall_summary_pos, period: "Q2 FY27", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Neg_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json", kind: concall_summary_neg, period: "Q2 FY27", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/GVT&D/concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json", kind: concall_summary_plan, period: "Q2 FY27 (outlook)", doc_date: 2026-11-05}
+business_type: equipment_upcycle
+template_fit: partly_fits
+template_fit_reason: "Core is grid equipment supply (power and generator transformers, GIS/AIS switchgear, shunt reactors, breakers), which fits the equipment label. Large transmission packages and HVDC/STATCOM projects are long, milestone-based and tender-driven (TBCB), with lead-time and award-timing risk that the label does not capture. Revenue split by product is not in the documents."
+template_fit_source: "deck p.5, p.6, p.8; concall Neg (TBCB timelines, long-lead components)"
+segments:
+  - {name: "Power and generator transformers", what_it_does: "400 kV and 765 kV transformers, 400 kV generator transformers for pumped-storage projects", share: "not_in_document", base: "n/a", source: "deck p.5, p.6"}
+  - {name: "Switchgear: GIS and AIS", what_it_does: "400 kV and 220 kV GIS bays, 420 kV and 800 kV GIS packages, 66 kV GIS bays", share: "not_in_document", base: "n/a", source: "deck p.5, p.6"}
+  - {name: "Reactors (shunt) and circuit breakers", what_it_does: "765 kV shunt reactors (80 and 110 MVAr), 400 kV reactors, 765 kV circuit breakers", share: "not_in_document", base: "n/a", source: "deck p.5, p.6"}
+  - {name: "Grid automation, services and software", what_it_does: "Grid automation packages for utilities, EPCs, transmission and data-centre projects; predictive maintenance and asset-performance software (growing)", share: "not_in_document", base: "n/a", source: "deck p.6; concall: Plan_GVT&D_Q2FY27 (services and software franchise)"}
+  - {name: "HVDC and STATCOM (pipeline, no meaningful revenue before FY28)", what_it_does: "HVDC projects (Barmer, Navadiya, HVDC L1 positioning) and STATCOM orders; valve localisation in progress", share: "not_in_document", base: "n/a", source: "concall: Pos_GVT&D_Q2FY27 (HVDC pipeline); Plan_GVT&D_Q2FY27 (revenue from FY28; Barmer 2-4 years)"}
+  - {name: "Exports (cross-segment)", what_it_does: "AIS/GIS equipment to North America, Europe, Middle East, Africa; export share of revenue", share: "Q2 FY27: 32% of revenue (d: 6,438 / 20,270 = 31.8%); 21% of order intake", base: "consolidated revenue (basis per deck; Domestic/Exports split mapped by sums)", source: "deck p.8 (Q2 revenue split 13,832 domestic / 6,438 exports; Q2 intake 19,272 / 5,109)"}
+  - {name: "Trench Group (acquisition, synergies)", what_it_does: "Acquisition viewed as a source of bushings and coils and HVDC/STATCOM supply security; ownership, price and perimeter not stated in pack", share: "not_in_document", base: "n/a", source: "concall: Pos_GVT&D_Q2FY27 (Strategic benefits from Trench-related synergies); Plan_GVT&D_Q2FY27 (Trench Group synergies)"}
+company_leads_with:
+  - {fact: "Q2 FY27 order intake Rs 24,381 mn, +52% YoY (Q2 FY26 Rs 16,060 mn); H1 intake Rs 35,751 mn, +11% YoY", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.6, p.8; concall: Pos_GVT&D_Q2FY27 (Strong order intake)"}
+  - {fact: "Q2 FY27 revenue Rs 20,270 mn, +32% YoY; H1 FY27 Rs 38,631 mn, +35% YoY", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.7"}
+  - {fact: "Order backlog Rs 214,432 mn at Sep-26 (flat on Mar-26 Rs 214.6 bn); 78% private, 20% central utilities and PSU, 2% state utilities", period: "Sep-26", base: "not stated in deck", source: "deck p.4, p.8"}
+  - {fact: "Q2 FY27 EBITDA Rs 5,497 mn, 27.1% margin; H1 26.2%; full-year mid-20s margin guidance reiterated", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.7; concall: Plan_GVT&D_Q2FY27 (margin guidance reaffirmed)"}
+  - {fact: "Q2 FY27 PAT Rs 4,314 mn (d: +44% vs Rs 2,995 mn), 21.3% margin; H1 PAT Rs 7,944 mn", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.7 (rounding: H1 PAT shown 7,944; line items give 7,943)"}
+  - {fact: "Related-party export approvals of Rs 31,000 mn (Rs 9,000 mn Grid Solutions Middle East FZE and Rs 22,000 mn Grid Solutions SAS) have lapsed; orders on hold at customer end", period: "as at deck date (Oct-26)", base: "related-party sales", source: "deck p.9; concall: Neg_GVT&D_Q2FY27 (Delayed or Lost Large Export and Related-Party Orders)"}
+  - {fact: "H1 FY27 cash generation Rs 10.1 bn before Rs 2,560 mn dividend; cash and equivalents Rs 32.5 bn incl. cash-pool lending to LM Wind Power Blades (India) Pvt Ltd", period: "H1 FY27 and Sep-26", base: "not stated in deck", source: "deck p.4 (footnotes * and **)"}
+kpis:
+  - {id: order_intake_quarter, name_in_document: "Order Intake", unit: "Rs mn", disclosed: yes, where: "deck p.6, p.8", kind: own, latest: {value: 24381, period: "Q2 FY27", base: "not stated in deck", source: "deck p.8"}}
+  - {id: order_intake_h1, name_in_document: "Order Intake", unit: "Rs mn", disclosed: yes, where: "deck p.6, p.8", kind: own, latest: {value: 35751, period: "H1 FY27", base: "not stated in deck", source: "deck p.8"}}
+  - {id: revenue_quarter, name_in_document: "Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.7, p.8", kind: own, latest: {value: 20270, period: "Q2 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: revenue_h1, name_in_document: "Revenue", unit: "Rs mn", disclosed: yes, where: "deck p.7, p.8", kind: own, latest: {value: 38631, period: "H1 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: order_backlog, name_in_document: "Order Backlog", unit: "Rs mn", disclosed: yes, where: "deck p.4, p.8", kind: own, latest: {value: 214432, period: "Sep-26", base: "not stated in deck", source: "deck p.8"}}
+  - {id: ebitda_margin_quarter, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 27.1, period: "Q2 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: ebitda_margin_h1, name_in_document: "EBITDA %", unit: "%", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 26.2, period: "H1 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: gross_margin_quarter, name_in_document: "Gross Profit %", unit: "%", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 44.5, period: "Q2 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: pat_quarter, name_in_document: "Profit after Tax", unit: "Rs mn", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 4314, period: "Q2 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: pat_margin_quarter, name_in_document: "Profit after Tax %", unit: "%", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 21.3, period: "Q2 FY27", base: "not stated in deck", source: "deck p.7"}}
+  - {id: export_share_revenue, name_in_document: "Exports (revenue split)", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 32, period: "Q2 FY27", base: "not stated in deck", source: "deck p.8 (6,438 of 20,270 (d) = 31.8%)"}}
+  - {id: export_share_intake, name_in_document: "Exports (order split)", unit: "%", disclosed: yes, where: "deck p.8", kind: own, latest: {value: 21, period: "Q2 FY27", base: "not stated in deck", source: "deck p.8 (5,109 of 24,381 (d) = 21.0%)"}}
+  - {id: cash_generation_h1, name_in_document: "Cash generation (before dividend)", unit: "Rs bn", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 10.1, period: "H1 FY27", base: "not stated in deck", source: "deck p.4"}}
+  - {id: cash_and_equivalents, name_in_document: "Available cash equivalents (incl. cash-pool lending)", unit: "Rs bn", disclosed: yes, where: "deck p.4; concall Overall, Pos", kind: own, latest: {value: 32.5, period: "Sep-26", base: "not stated in deck", source: "deck p.4 (includes lending to LM Wind Power Blades under cash pool)"}}
+  - {id: finance_cost_quarter, name_in_document: "Finance Cost", unit: "Rs mn", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 78, period: "Q2 FY27", base: "not stated in deck", source: "deck p.7"}}
+guidance:
+  - {item: "Full-year EBITDA margin", status: given, value: "mid-20s, reiterated; H1 at 26.2%", source: "concall: Plan_GVT&D_Q2FY27; OverallSummary_GVT&D_Q2FY27"}
+  - {item: "Base annual order target", status: given, value: "Rs 70-80 bn per year; unchanged", source: "concall: Plan_GVT&D_Q2FY27 (annual base order target)"}
+  - {item: "Revenue growth, medium term", status: given, value: "more than 30% average revenue growth over next three years (backed by Rs 214 bn backlog plus HVDC L1 positioning)", source: "concall: Plan_GVT&D_Q2FY27 (revenue growth)"}
+  - {item: "HVDC revenue timing", status: given, value: "no meaningful HVDC revenue in FY27 or FY28; significant contribution from FY28 onward", source: "concall: Plan_GVT&D_Q2FY27 (HVDC); OverallSummary_GVT&D_Q2FY27"}
+  - {item: "Barmer HVDC execution", status: given, value: "over next 2-4 financial years; no significant impact in current FY; company declared lowest bidder", source: "concall: Plan_GVT&D_Q2FY27 (Barmer)"}
+  - {item: "US related-party export order", status: given, value: "approval about USD 151 mn valid to 15 May 2027; order expected in H2 FY27", source: "deck p.9 (approval); concall: Plan_GVT&D_Q2FY27 (order expected H2)"}
+  - {item: "GE Vernova USD 900 mn program orders", status: given, value: "related-party approval of Rs 1,300 crore secured; finalisation in process", source: "concall: Plan_GVT&D_Q2FY27 (GE program)"}
+  - {item: "STATCOM orders", status: given, value: "sizeable portion expected to start in Q4 FY27", source: "concall: Plan_GVT&D_Q2FY27 (STATCOM)"}
+  - {item: "Capacity expansion capex", status: given, value: "about Rs 10 bn (concall Pos and Plan) or about Rs 1,100 cr (concall Overall and Plan); about 20% incurred; see flags", source: "concall: Pos_GVT&D_Q2FY27; OverallSummary_GVT&D_Q2FY27; Plan_GVT&D_Q2FY27"}
+  - {item: "Long-range guidance", status: none_stated_by_company, value: null, source: "concall: Plan_GVT&D_Q2FY27 (does not provide long-range guidance)"}
+  - {item: "Pricing and margin pass-through", status: none_stated_by_company, value: null, source: "concall: Neg_GVT&D_Q2FY27 (pricing under slight pressure; no number)"}
+  - {item: "Use of excess cash / shareholder returns", status: none_stated_by_company, value: null, source: "concall: Plan_GVT&D_Q2FY27 (evaluating uses of excess cash; no decision stated)"}
+  - {item: "Data-centre demand", status: given, value: "no current AI/DC demand pressure; stronger traction expected from Q4 or next year", source: "concall: Plan_GVT&D_Q2FY27 (data center)"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [pe_on_5y_avg_eps, order_book_cover]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Grid equipment maker on a long order book, so P/E on the 5-year average EPS read with order cover; EV/EBITDA and the LTM vs average EPS gap show how far earnings sit above the cycle."
+  follows: "infra/heavy_electrical note section 4"
+  needs_input: ["order_book_cover: backlog in valuation_inputs (deck p.8), metric not computed by code", "cash-pool lending to LM Wind Power Blades (India) amount not in pack; affects net cash (deck p.4)", "Trench acquisition perimeter and consideration not in pack", "related-party export approvals on hold (deck p.9): confirm order backlog is free of them"]
+valuation_inputs:
+  - {fact: "Order backlog Rs 214,432 mn at Sep-26; (d) 214,432 / (2 x H1 FY27 revenue 38,631 = 77,262) = 2.8 years of annualised H1 revenue", balance_sheet_date: "Sep-26", base: "not stated in deck", source: "deck p.8; (d) on deck p.7 figures"}
+  - {fact: "Cash and equivalents about Rs 32.5 bn at Sep-26, including cash-pool lending to LM Wind Power Blades (India) Pvt Ltd (amount lent NOT IN PACK)", balance_sheet_date: "Sep-26", base: "not stated in deck", source: "deck p.4 (footnote **); concall: OverallSummary_GVT&D_Q2FY27 (net zero debt)"}
+  - {fact: "Q2 FY27 other income Rs 503 mn = (d) 8.7% of Q2 PBT Rs 5,800 mn; H1 other income Rs 922 mn", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.7"}
+  - {fact: "Q2 FY27 PBT Rs 5,800 mn (28.6% of revenue); tax rate 7.3%; H1 PBT Rs 10,671 mn", period: "Q2 FY27 and H1 FY27", base: "not stated in deck", source: "deck p.7"}
+  - {fact: "Related-party export approvals: Grid Solutions Middle East FZE Rs 9,000 mn (on hold); Grid Solutions SAS Rs 22,000 mn (on hold); GE Grid Solutions LLC USD 151 mn (active, order under negotiation, valid 16 May 2026 to 15 May 2027)", source: "deck p.9"}
+  - {fact: "Transmission pipeline about Rs 1 lakh crore (TBCB); TBCB timelines 24-30 months; equipment award 3-5 months after developer win", source: "concall: Neg_GVT&D_Q2FY27 (Longer Project Cycles)"}
+  - {fact: "Trench acquisition: consideration, ownership and perimeter NOT IN PACK", source: "gap: coordinator to fetch"}
+  - {fact: "Share count and market cap: NOT IN PACK", source: "gap: deck has no share count; coordinator to fetch"}
+  - {fact: "Dividend paid in H1 FY27: Rs 2,560 mn", period: "H1 FY27", base: "not stated in deck", source: "deck p.4 (footnote *)"}
+break_signals:
+  - {signal: "H1 FY27 revenue Rs 38,631 mn above H1 intake Rs 35,751 mn: (d) book-to-bill 0.93x; backlog Rs 214.6 bn (Mar-26) to Rs 214.4 bn (Sep-26)", source: "deck p.4, p.7, p.8"}
+  - {signal: "Q1 FY27 intake Rs 11,370 mn vs revenue Rs 18,361 mn: (d) 0.62x; Q2 (d) 24,381 / 20,270 = 1.20x", source: "deck p.6, p.7"}
+  - {signal: "Rs 31,000 mn related-party export approvals lapsed or on hold at customer end", source: "deck p.9; concall: Neg_GVT&D_Q2FY27"}
+  - {signal: "765 kV bushing lead times 15-18 months; transformer delivery stretched by raw-material delays and factory loading", source: "concall: Neg_GVT&D_Q2FY27 (Execution Delays)"}
+  - {signal: "TBCB project timelines stretched from 18-21 months to 24-30 months", source: "concall: Neg_GVT&D_Q2FY27 (Longer Project Cycles)"}
+  - {signal: "Pricing under slight pressure; does not fully offset inflation; copper up sharply", source: "concall: Neg_GVT&D_Q2FY27 (Pressure on Pricing and Margin Protection)"}
+  - {signal: "No significant HVDC execution in current year; related-party HVDC project not booked after customer approval withdrawn", source: "concall: Neg_GVT&D_Q2FY27 (Near-Term HVDC Execution Slippage)"}
+  - {signal: "Cash balance includes cash-pool lending to a related party (LM Wind Power Blades)", source: "deck p.4 (footnote **)"}
+web_facts: []
+flags:
+  - {type: capex_figure_differs, detail: "Capacity expansion capex: about Rs 10 bn (concall Pos and Plan) vs about Rs 1,100 cr = Rs 11 bn (concall OverallSummary and Plan); no deck figure"}
+```
+
+## B. KPI values for GVT&D (`cycles/2026Q4/data/kpi/kpi_values.csv`, 53 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 2027 | 1538 (Q2 FY26) | 1836 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 550 | 396 (Q2 FY26) | 461 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 27 | 26 (Q2 FY26) | 25 (Q1 FY27) |  | % | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 50 | 19 (Q2 FY26) | 42 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 8 | 2 (Q2 FY26) | 3 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 12 | 12 (Q2 FY26) | 12 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 580 | 401 (Q2 FY26) | 487 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 431 | 299 (Q2 FY26) | 363 (Q1 FY27) |  | Rs cr | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 16.85 | 11.7 (Q2 FY26) | 14.18 (Q1 FY27) |  | Rs | standalone | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 58.607 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 24 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 2463.4 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 1436.95 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 51 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| order_intake_quarter |  | Q2 FY27 | 24,381 | 16,060 (Q2 FY26; p.6) | 11,370 (Q1 FY27; p.6) |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | Q1 FY27 11,370; Order intake chart labels; page 4 shows Q2'26 16.1 bn |
+| order_intake_h1 |  | H1 FY27 | 35,751 | 32,259 (H1 FY26; p.6) |  |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | H1 FY26 32,259 (p.6); H1 line: pq left empty (previous half not printed) |
+| revenue_quarter |  | Q2 FY27 | 20,270 | 15,385 (Q2 FY26; p.7) | 18,361 (Q1 FY27; p.7) |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | Q2 FY26 15,385; Financial performance table |
+| revenue_h1 |  | H1 FY27 | 38,631 | 28,686 (H1 FY26; p.7) |  |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | H1 FY26 28,686; H1 line: pq left empty (previous half not printed) |
+| order_backlog |  | Sep-26 | 214,432 | not disclosed | 209.3 (Jun'26; p.4) | 214.6 (31-Mar-2026; p.4) | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | SHARED; also 214.4 bn on p.4; pq printed in Rs bn on page 4 (not converted); year-ago backlog not printed; Mar-26 printed in Rs bn; form uni |
+| ebitda_margin_quarter |  | Q2 FY27 | 27.1 | 25.8 (Q2 FY26; p.7) | 25.1 (Q1 FY27; p.7) |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | Q2 FY26 25.8; EBITDA row of financial performance table (% column) |
+| ebitda_margin_h1 |  | H1 FY27 | 26.2 | 27.3 (H1 FY26; p.7) |  |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | H1 line: pq left empty (previous half not printed) |
+| gross_margin_quarter |  | Q2 FY27 | 44.5 | 43.6 (Q2 FY26; p.7) | 41.3 (Q1 FY27; p.7) |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | gross profit share of revenue; Gross Profit row (% column) |
+| pat_quarter |  | Q2 FY27 | 4,314 | 2,995 (Q2 FY26; p.7) | 3,630 (Q1 FY27; p.7) |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | Q2 FY26 2,995; Profit after Tax row |
+| pat_margin_quarter |  | Q2 FY27 | 21.3% | 19.5% (Q2 FY26; p.7) | 19.8% (Q1 FY27; p.7) |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | Profit after Tax row (% column) |
+| export_share_revenue |  | Q2 FY27 | 32% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | Q2 revenue split: domestic 68%; Quarterly export share for Q2 FY26 and Q1 FY27 not printed (H1 only) |
+| export_share_intake |  | Q2 FY27 | 21% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | Q2 order split: domestic 79%; Quarterly export share of intake for Q2 FY26 and Q1 FY27 not printed |
+| cash_generation_h1 |  | H1 FY27 | 10.1 | not disclosed |  |  | Rs bn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.4 | 2026-10-30 | extract | ok | before dividend payment of 2,560 mn; H1 line: H1 FY26 cash generation not printed; pq left empty |
+| cash_and_equivalents |  | Sep-26 | 32.5 | not disclosed | not disclosed | not disclosed | Rs bn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.4 | 2026-10-30 | extract | ok | includes cash-pool lending to LM Wind Power Blades; Sep-25 and Jun-26 cash not printed; searched deck and concall |
+| finance_cost_quarter |  | Q2 FY27 | 78 | 22 (Q2 FY26; p.7) | 34 (Q1 FY27; p.7) |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | Q1 FY27 34; Less: Finance Cost row |
+| order_inflow | yes | Q2 FY27 | 24,381 | 16,060 (Q2 FY26; p.6) | 11,370 (Q1 FY27; p.6) |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | SHARED; YoY +52% per concall overview file; Same printed line as order_intake_quarter |
+| order_book | yes | Q2 FY27 | 214,432 | not disclosed | 209.3 (Jun'26; p.4) | 214.6 (31-Mar-2026; p.4) | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | SHARED; copied from K05 (same item); pq printed in Rs bn on page 4 (not converted); year-ago backlog not printed; Mar-26 printed in Rs bn; f |
+| revenue_growth | yes | Q2 FY27 | +32% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.4 | 2026-10-30 | extract | ok | SHARED; Q2 revenue growth printed on p.4; Year-ago and Q1 FY27 YoY growth not printed |
+| ebitda_margin | yes | Q2 FY27 | 27.1 | 25.8 (Q2 FY26; p.7) | 25.1 (Q1 FY27; p.7) |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-10-30 | extract | ok | SHARED; same as K06; Same printed line as ebitda_margin_quarter |
+| capacity_expansion | yes | Q2 FY27 | 10 | not disclosed | not disclosed |  | Rs bn | not stated | concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.jso | 2026-11-05 | extract | ok | roughly INR10 billion programme, about 20% incurred; over 90% to existing plants; Rs 10 bn expansion programme has no prior-period figure in |
+| working_capital_days | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-30 | extract | not_disclosed | searched deck and concall |
+| dc_orders | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-30 | extract | not_disclosed | searched deck and concall; no data centre order value printed |
+| order_inflow_book | yes | Q2 FY27 | 24,381 | 16,060 (Q2 FY26; p.6) | 11,370 (Q1 FY27; p.6) |  | Rs mn | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.8 | 2026-10-30 | extract | ok | Q2 total order intake; backlog 214,432 at Sep-26 on same page; Same printed line as order_intake_quarter |
+| capacity_additions | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-30 | extract | not_disclosed | searched deck and concall; no capacity units printed; programme size is on S05 |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_full_year_ebitda_margin | full-year EBITDA margin guidance in the mid-20s | full-year | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok | reaffirmed; H1 margin 26.2% |
+| guidance_base_annual_order_target | kept its annual base order target at INR70 billion to INR80 billion | annual | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok |  |
+| guidance_revenue_growth_medium_term | expects to sustain more than 30% average revenue growth over the next three years | next three years | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok |  |
+| guidance_hvdc_revenue_timing | meaningful HVDC revenue contribution is not expected in the current financial year or the next one, with significant contribution expected only from FY28 onward | from FY28 | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok |  |
+| guidance_barmer_hvdc_execution | the Barmer Power Grid HVDC order to be executed over the next 2 to 4 financial years | next 2 to 4 financial years | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok | no significant execution impact in the current year |
+| guidance_us_related_party_export_order | management expects to conclude the order in H2 of the fiscal year | H2 of the fiscal year | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok | approval about $151 million valid to 15 May 2027 (deck p.9) |
+| guidance_ge_vernova_usd_900_mn_program_orders | Orders linked to GE Vernova’s broader $900 million program are expected to flow to the company |  | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok | related-party approval INR 1,300 crores secured; finalisation in process |
+| guidance_statcom_orders | a sizable portion of STATCOM orders in India to begin in Q4 | Q4 | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok |  |
+| guidance_capacity_expansion_capex | approximately INR10 billion capacity expansion program is progressing, with around 20% already incurred |  | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok | Plan file also cites about INR1,100 crores capex announced |
+| guidance_long_range_guidance | not given |  |  | 2026-11-05 | not_disclosed | company does not provide long-range guidance (Plan file) |
+| guidance_pricing_and_margin_pass_through | not given |  |  | 2026-11-05 | not_disclosed | pricing under slight pressure, no number (Neg file) |
+| guidance_use_of_excess_cash_shareholder_returns | not given |  |  | 2026-11-05 | not_disclosed | evaluating uses of excess cash; no decision stated (Plan file) |
+| guidance_data_centre_demand | expects stronger traction from Q4 or next year as projects move from planning to execution | Q4 or next year | concall/Q2FY27/Plan_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.js | 2026-11-05 | ok |  |
+
+**Profile may be stale** (fetch agent, 2026-11-05): Trench acquisition: bushings, coils and controls synergies for HVDC and STATCOM; not in profile lines (source concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['pe_on_5y_avg_eps', 'order_book_cover']; cross-check: ['ev_ebitda_ttm', 'ltm_vs_5y_avg_eps']; not used: ['pe_ltm alone (flatters at a cycle peak)', 'pb (equipment maker; book value is not the earning base)']
+- reason: Grid equipment maker on a long order book, so P/E on the 5-year average EPS read with order cover; EV/EBITDA and the LTM vs average EPS gap show how far earnings sit above the cycle.; follows: infra/heavy_electrical note section 4; needs input: ['order_book_cover: backlog in valuation_inputs (deck p.8), metric not computed by code', 'cash-pool lending to LM Wind Power Blades (India) amount not in pack; affects net cash (deck p.4)', 'Trench acquisition perimeter and consideration not in pack', 'related-party export approvals on hold (deck p.9): confirm order backlog is free of them']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 113454.2 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | -1526.4 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 2463.4 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 1911.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/GVT&D/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 111927.8 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 58.57 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 78.9549 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 288.74 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 15.3458 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 3.819 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 15.3458 (DB freeze 2026-12-04) |
+| pb | 42.1717 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.23 | % | ok | screener | stocks/GVT&D/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -25,7 +214,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 1,437 cr; 1y / 3y TTM NI CAGR 56.216 / 197.089; quality comment: valid data
 - Net cash Rs 1,526 cr at 31-Mar-26 (total debt 24 - cash 1,550, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 2,463 cr at 30-Sep-26; gross debt FY21 316, FY22 226, FY23 273, FY24 42, FY25 35, FY26 24. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 42.17; P/E 79.0 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 69.8 / 54.6
+- P/B 42.17; P/E 79.0; fwd P/E 1y / 2y 69.8 / 54.6
 - Estimates: FY1 revenue growth 32.449; FY1 / FY2 EPS growth 8.363 / 38.363
 - Price: close 4,431.00; change 1m / 3m / 6m / 1y 10.2% / 2.5% / -10.8% / 53.8%; distance from 52-week high -21.6%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 51.00% (0.00 pp), MF 16.26% (1.56 pp), FII 19.16% (-3.73 pp), pledged n/a%
@@ -37,6 +226,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 96.6102 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0299 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.1102 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 16.2633 | >= 2.5 |
+| default probability (SDP) | 0.016 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):      fwd_pe_2y_smart_est [cutoff: 52.8981, got: 54.6427],  value_score [cutoff: 0.49325, got: 0.3165], .
 Liquidity: avg Rs 334.8498 cr/day; % days 96.6102; one-mil % 0.0299; max 0.1102.
@@ -60,7 +268,7 @@ Source: `stocks/GVT&D/quarterly.csv` <- https://www.screener.in/company/GVT%26D/
 ## 3. Return since the last rebalance
 
 - infra: 1.7% (2026-09-16 -> 2026-12-03); vs benchmark -5.0 pp  [source: infra_tracker\rebalance_2026Q4\data\universe_returns_SCTR_0005.csv]
-- ai_dc: 0.4% (2026-09-17 -> 2026-12-03); vs benchmark -5.7 pp; contribution 0.03 pp; peers (8) -1.3%; sub-sector -7.4 pp; stock-specific 1.7 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
+- ai_dc: 0.4% (2026-09-17 -> 2026-12-03); vs benchmark -5.7 pp; contribution 0.03 pp; sub-sector -7.4 pp; stock-specific 1.7 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/GVT&D/Q2FY27/`)
 
@@ -223,18 +431,19 @@ Not in S3. PPT text from screener.in: `stocks/GVT&D/screener/Q2FY27/ppt_Nov_2026
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Order inflow** (infra / heavy_electrical): YoY growth; large orders; export share. Source: PPT, concall
-- **Order book and book-to-bill** (infra / heavy_electrical): order book / TTM revenue; growth. Source: PPT
-- **Revenue execution** (infra / heavy_electrical): revenue growth vs the order book and guidance. Source: quarterly_pnl, PPT
-- **EBITDA margin** (infra / heavy_electrical): vs guided band and the previous year; mix and commodity effects. Source: quarterly_pnl
-- **Capacity expansion** (infra / heavy_electrical): new capacity on schedule (transformers, HVDC, etc.). Source: PPT, concall
-- **Working capital** (infra / heavy_electrical): net working capital days; advances. Source: annual/half-year balance sheet
-- **DC orders** (ai_dc / electrical_infra): DC share of order inflow or named DC orders. Source: concall, PPT
-- **Order inflow and book** (ai_dc / electrical_infra): total; YoY. Source: PPT
-- **EBITDA margin** (ai_dc / electrical_infra): vs guidance. Source: quarterly_pnl
-- **Capacity** (ai_dc / electrical_infra): transformer / switchgear capacity additions on schedule. Source: PPT
+- **Order inflow** (`order_inflow`, shared; infra / heavy_electrical): YoY growth; large orders; export share. row in B: 24,381 Rs mn (Q2 FY27, ok)
+- **Order book and book-to-bill** (`order_book`, shared; infra / heavy_electrical): order book / TTM revenue; growth. row in B: 214,432 Rs mn (Q2 FY27, ok)
+- **Revenue execution** (`revenue_growth`, shared; infra / heavy_electrical): revenue growth vs the order book and guidance. row in B: +32% % (Q2 FY27, ok)
+- **EBITDA margin** (`ebitda_margin`, shared; infra / heavy_electrical): vs guided band and the previous year; mix and commodity effects. row in B: 27.1 % (Q2 FY27, ok)
+- **Capacity expansion** (`capacity_expansion`, shared; infra / heavy_electrical): new capacity on schedule (transformers, HVDC, etc.). row in B: 10 Rs bn (Q2 FY27, ok)
+- **Working capital** (`working_capital_days`, shared; infra / heavy_electrical): net working capital days; advances. row in B:  as printed (Q2 FY27, not_disclosed)
+- **DC orders** (`dc_orders`, shared; ai_dc / electrical_infra): DC share of order inflow or named DC orders. row in B:  as printed (Q2 FY27, not_disclosed)
+- **Order inflow and book** (`order_inflow_book`, shared; ai_dc / electrical_infra): total; YoY. row in B: 24,381 Rs mn (Q2 FY27, ok)
+- **EBITDA margin** (`ebitda_margin`, shared; ai_dc / electrical_infra): vs guidance. row in B: 27.1 % (Q2 FY27, ok)
+- **Capacity** (`capacity_additions`, shared; ai_dc / electrical_infra): transformer / switchgear capacity additions on schedule. row in B:  as printed (Q2 FY27, not_disclosed)
+
 
 ## 11. Last cycle
 

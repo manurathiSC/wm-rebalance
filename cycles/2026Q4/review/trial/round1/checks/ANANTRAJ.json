@@ -1,0 +1,51 @@
+{
+ "ticker": "ANANTRAJ",
+ "verdict": "fail",
+ "checked_numbers": 26,
+ "issues": [
+  {
+   "check": 4,
+   "where": "Eligibility section, 'Liquidity: average Rs 117.1 cr/day, 100% of days (pack s.1; the hard-check cut-off is not printed in the pack)'; pledge line",
+   "problem": "Hard checks are shown as 1/0 only. The liquidity line gives values but no cut-offs and says the cut-off is unavailable. The pledge check shows no value (pledged % not_found).",
+   "evidence": "config/review_triggers.yaml liquidity tests: liq_perc_days_rpt >= 90, liq_one_mil_perc_rpt < 20, liq_max_rpt < 50. Pack s.1: 100 % of days, one-mil 0.0854, max 0.3658, all pass.",
+   "fix": "Print each liquidity value against its cut-off (100 vs >=90; 0.0854 vs <20; 0.3658 vs <50) and keep the pledge note as is. Calls are unaffected."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks table, ROCE row ('A', 'prior-year value not in pack')",
+   "problem": "The card says the prior-year ROCE is not in the pack, so no comparison. The deck p.7 chart prints FY25 8.8%. ROCE 9.3% FY26 is up on it, which is an improving trend, yet it is marked A. The statement 'prior-year value not in pack' is wrong.",
+   "evidence": "PPT_ANANTRAJ_Q2FY27 p.7, Return on Capital Employed chart: FY24 6.6%, FY25 8.8%, FY26 9.3%.",
+   "fix": "Show 8.8% FY25 as the comparison and re-mark on trend (G or A with a reason). This is a non-core KPI, so the call HOLD does not change."
+  },
+  {
+   "check": 8,
+   "where": "Next-quarter triggers 2 and 3",
+   "problem": "The date field is 'Q3 FY27 results', not a date. Trigger 3 joins two events (licence, demerger NOCs) with one threshold.",
+   "evidence": "Card .json triggers[1].date and triggers[2].date = 'Q3 FY27 results'.",
+   "fix": "Give an expected date (for example the Q3 FY27 deck, Jan-Feb 2027, as in trigger 1) and split or narrow trigger 3. Listed only; does not fail on its own."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, line 'P/E 26.84x vs GICS median 23.63x'",
+   "note": "Peer-group comparison on the card (an industry-group median). The numbers match pack section C. The card says it is not own history."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes, P/E, P/E on 5y EPS and EV/EBITDA printed",
+   "note": "Pack section C and the profile list pe_ltm, pe_on_5y_avg_eps and group ev_ebitda as 'not used' for this stock. They are printed as context only (values match section C: 16,091.9; 2.78x; 26.84x; 52.26x; 20.26x; 0.22%). Not used as a mark or reason for the call."
+  },
+  {
+   "check": 10,
+   "where": "Return section, 'sub-sector (peers, 3) -3.4 pp'",
+   "note": "Peer comparison inside return attribution. It comes from pack s.3 (peers 2.7%; sub-sector -3.4 pp). The card labels the -3.4 pp as the peers figure; the pack gives peers +2.7% and a sub-sector effect of -3.4 pp."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes, Motilal Rs 12,300 cr DC arm = 76% of market cap",
+   "note": "Arithmetic is right (12,300 / 16,091.9 = 76.4%). The 12,300 comes from a manager comment, not from section C. The valuation method is printed as 'proposed' while pack section C says PROPOSED: matches. Valuation is not a mark or the reason for the call."
+  }
+ ],
+ "notes": "Numbers checked in detail (26): dc_capacity_mw 28 (deck p.10, p.29 21+7); 63 target and 35 MW (p.10, p.33); dc_revenue_q2 115.41 and H1 205.41 (p.8) with (d) 90 and +28.2% QoQ; Rs 650 cr target less 205.41 = 444.59; 4,500 / 50 = 90 per MW (p.29); revenue 661.53 / +4.87%; QoQ +4.9%; EBITDA 215.37 / +21.04%; margin 31.72% vs 27.76%; PBT 187.78 / +14.20%; PAT 156.49 / +13.25%; PAT margin 23.05% vs 21.56%; H1 EBITDA 418.11 / 31.44% vs 27.23%; PAT H1 305.68 / +15.75%; revenue H1 1,293 (p.6, 631+662); ROE 9.6 / 10.2; net debt 50 / FY24 306; dividend 50% / 36.5%; land 320 acres, 11.30 msf; leasable 1.92 vs 0.12+0.44+0.07+0.09 = 0.72 msf (p.23, p.24, p.34); screener rows (198, 168, 183, OPM, other income 17/10, PBT 164, PAT 149/138, EPS 4.36/4.02); net cash 1,545.7 and cash 2,150.39; section-C numbers; return -24.7 / -30.9 / -27.4. All match B or cited pages. No wrong period, unit or not_disclosed row shown as a number. dc_contracted_mw correctly n/d. No weights found (the 6.41% start weight is a current figure, not a suggestion). Mechanical call HOLD agrees with the marks (no core KPI R, all hard checks pass, tier medium on A evidence). Theme-fit quotes (deck p.10, p.8) are about data centres; note the p.8 line covers 'Data Center, Infrastructure and Allied services', as the card quotes it. DC revenue marked A against a trend the card calls G because of the news-derived Rs 650 cr FY target: arguable, not raised as an issue. Trial note: the card is HOLD and would not normally trigger a check."
+}

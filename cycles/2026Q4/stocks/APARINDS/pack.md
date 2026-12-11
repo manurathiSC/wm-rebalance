@@ -2,10 +2,198 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**APAR Industries Limited**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/APARINDS/`.
+**APAR Industries Limited**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/APARINDS/`.
 
 - **infra** (SCTR_0005): held, start weight 9.50%; sub-sector **cables_wires** (from universe.csv)
 - **ai_dc** (SCNM_0027): universe; sub-sector **cables** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/APARINDS.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: APARINDS
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/profiles/packs/APARINDS.txt", kind: pack_header_and_sources, period: "Q2 FY27", doc_date: 2026-12-10}
+  - {path: "cycles/2026Q4/stocks/APARINDS/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck_earnings_call_update_with_cover_letter, period: "Q2 FY27 and H1 FY27 (consolidated and divisions); balance sheet and cash flow H1 FY27", doc_date: 2026-10-29}
+  - {path: "cycles/2026Q4/stocks/APARINDS/concall/Q2FY27/OverallSummary_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/APARINDS/concall/Q2FY27/Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json", kind: concall_summary_positives, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/APARINDS/concall/Q2FY27/Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json", kind: concall_summary_negatives, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-04}
+  - {path: "cycles/2026Q4/stocks/APARINDS/concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json", kind: concall_summary_plans, period: "Q2 FY27 / Q3 FY27 / FY28 outlook", doc_date: 2026-11-04}
+business_type: commodity_converter
+template_fit: partly_fits
+template_fit_reason: "Conductors and cables are metal converters (aluminium, copper) with metal pass-through, the core fit. The oil division is a base-oil blending spread and also fits. Transmission conductor and TBCB-type projects are order-book contracts with delay penalties and a finite execution window, which is not the template. Data-centre cables and US export work are growth lines with their own margins."
+template_fit_source: "deck p.3-p.5; concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json (TBCB penalties); concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json (data-centre cables)"
+segments:
+  - {name: "Conductor division", what_it_does: "Overhead conductors (incl. HTLS and reconductoring for transmission), transmission-line supply, EPC-type transmission orders; Z-shaped and OPGW products mentioned", share: "50.4% (d) 3,753 / 7,447 of Q2 division revenue sum (not consolidated: inter-segment not eliminated in pack)", base: "Q2 FY27 revenue Rs 3,753 cr (+21.1% YoY, +12.4% QoQ); H1 FY27 Rs 7,092 cr (+20.5%); volume 57,137 MT (-9.2% YoY)", source: "deck p.3"}
+  - {name: "Oil division", what_it_does: "Transformer oil, lubricants and other oil products; base-oil input, spot and contract sales", share: "24.4% (d) 1,819 / 7,447 of Q2 division revenue sum", base: "Q2 FY27 revenue Rs 1,819 cr (+35.6% YoY); EBITDA Rs 299 cr, margin 16.4%; H1 FY27 revenue Rs 3,525 cr, EBITDA Rs 628 cr", source: "deck p.4"}
+  - {name: "Cable division", what_it_does: "Power and elastomeric cables, data-centre cables (Google and Amazon-linked orders), exports to US", share: "25.2% (d) 1,875 / 7,447 of Q2 division revenue sum", base: "Q2 FY27 revenue Rs 1,875 cr (+22.1% YoY); EBITDA Rs 207 cr, margin 11.0%; H1 FY27 revenue Rs 3,713 cr, margin 10.8%; pending order book Rs 3,012 cr", source: "deck p.5"}
+  - {name: "Others (corporate and other)", what_it_does: "Not described in pack; shown as a line in EBITDA-to-PAT bridge", share: "not_in_this_document", base: "H1 FY27 EBITDA Rs 13 cr", source: "deck p.6"}
+  - {name: "HTLS and CTC products (inside conductor and transformer-related lines)", what_it_does: "HTLS: leading global position per management; CTC: transformer application, early export traction", share: "not_in_this_document", base: "not split in pack", source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {name: "Data-centre cable orders (inside cable division)", what_it_does: "Cables for US and India data centres; nearly Rs 1,000 cr of orders tied to Google and Amazon projects; Google order above Rs 500 cr", share: "not_in_this_document", base: "order value Rs 1,000 cr (concall), not revenue", source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json; concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {name: "Singapore subsidiary (PSPL)", what_it_does: "Vehicle for overseas expansion; board enabling resolution for up to USD 100 mn investment", share: "not_in_this_document", base: "investment proposed, not yet made per Plan", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+company_leads_with:
+  - {fact: "Consolidated revenue Rs 6,931 cr, +21.3% YoY and +5.2% QoQ; H1 FY27 Rs 13,522 cr, +25.0%, highest-ever half-year revenue per management", period: "Q2 FY27 and H1 FY27", base: consolidated, source: "deck p.2; concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {fact: "EBITDA post open-period forex Rs 787 cr, +57.8% YoY, margin 11.4% (Q2 FY26 8.7%); PAT Rs 447 cr, +77.8%, margin 6.5%", period: "Q2 FY27", base: consolidated, source: "deck p.2"}
+  - {fact: "Pending order book Rs 12,025 cr, +67.2% vs H1 FY26; about 25% to execute over 2-3 months and large portion over 18 months", period: "30-Sep-26", base: "group", source: "deck p.3; concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {fact: "Rs 2,500 cr QIP completed; net proceeds Rs 2,472 cr in H1 FY27 cash flow; credit rating raised one notch from AA negative to AA", period: "H1 FY27", base: consolidated, source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json; deck p.10 (net proceeds 2,472)"}
+  - {fact: "About Rs 800 cr of DDP shipments (conductor and cable) in transit at quarter-end, expected to be recognised in Q3; more than Rs 440 cr of cables in transit to be booked in Q3", period: "Q2 FY27 to Q3 FY27", base: "conductor and cable", source: "concall: OverallSummary_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.txt; concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {fact: "Oil division Q2 EBITDA Rs 299 cr vs Rs 105 cr (+185.7%); margin 16.4% vs 7.8%; management says this is not a stable new normal", period: "Q2 FY27", base: "oil division", source: "deck p.4; concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {fact: "Data-centre cable orders about Rs 1,000 cr (Google and Amazon-linked); cable business guided to about 25% YoY growth", period: "Q2 FY27 outlook", base: "cable division", source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json; concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {fact: "Domestic consolidated revenue +34.3% YoY (Q2) and +35.5% (H1); exports -3.3% YoY in Q2, export mix 27.6%", period: "Q2 FY27 and H1 FY27", base: consolidated, source: "deck p.2"}
+memory_draft_check: omitted (no draft for this run)
+kpis:
+  - {id: revenue_consolidated, name_in_document: "Revenue from Operations", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.7, p.8", kind: own, latest: {value: 6931, period: "Q2 FY27", base: consolidated, source: "deck p.2"}}
+  - {id: revenue_consolidated_h1, name_in_document: "Revenue from Operations (H1)", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.8", kind: own, latest: {value: 13522, period: "H1 FY27", base: consolidated, source: "deck p.2"}}
+  - {id: ebitda_post_forex, name_in_document: "EBITDA (post open period forex)", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.6", kind: own, latest: {value: 787, period: "Q2 FY27", base: consolidated, source: "deck p.2 (H1 1,602, deck p.6)"}}
+  - {id: ebitda_margin, name_in_document: "EBITDA Margin", unit: "%", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 11.4, period: "Q2 FY27", base: consolidated, source: "deck p.2 (H1 11.8%)"}}
+  - {id: pat, name_in_document: "Net Profit", unit: "Rs cr", disclosed: yes, where: "deck p.2, p.7, p.8", kind: own, latest: {value: 447, period: "Q2 FY27", base: consolidated, source: "deck p.2 (H1 915, deck p.8)"}}
+  - {id: order_book, name_in_document: "Pending order book", unit: "Rs cr", disclosed: yes, where: "deck p.3; concall: OverallSummary", kind: own, latest: {value: 12025, period: "30-Sep-26", base: group, source: "deck p.3"}}
+  - {id: new_orders_q2, name_in_document: "New orders received", unit: "Rs cr", disclosed: yes, where: "deck p.3; concall: OverallSummary and Pos_ file", kind: own, latest: {value: 4775, period: "Q2 FY27", base: group, source: "deck p.3 (concall says 4,725)"}}
+  - {id: conductor_volume, name_in_document: "Volume (MT), conductor", unit: "MT", disclosed: yes, where: "deck p.3", kind: own, latest: {value: 57137, period: "Q2 FY27", base: conductor, source: "deck p.3 (H1 110,416 MT, -8.0% YoY)"}}
+  - {id: oil_volume, name_in_document: "Volume (KL), oil", unit: "KL", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 128590, period: "Q2 FY27", base: oil, source: "deck p.4 (H1 257,676 KL, -16.9% YoY)"}}
+  - {id: oil_ebitda_per_kl, name_in_document: "EBITDA per KL, oil", unit: "Rs per KL", disclosed: yes, where: "deck p.4", kind: own, latest: {value: 23262, period: "Q2 FY27", base: oil, source: "deck p.4 (Q2 FY26 6,517)"}}
+  - {id: export_mix, name_in_document: "Export mix", unit: "%", disclosed: yes, where: "deck p.2", kind: own, latest: {value: 27.6, period: "Q2 FY27", base: consolidated, source: "deck p.2 (Q2 FY26 34.7%)"}}
+  - {id: premium_mix_conductor, name_in_document: "Premium product mix", unit: "%", disclosed: yes, where: "deck p.3", kind: own, latest: {value: 39.4, period: "Q2 FY27", base: conductor, source: "deck p.3 (Q2 FY26 45.3%; H1 44.1%)"}}
+  - {id: cable_pending_orders, name_in_document: "Pending order book, cable", unit: "Rs cr", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 3012, period: "30-Sep-26", base: cable, source: "deck p.5 (year-ago 1,653)"}}
+  - {id: cable_ebitda_margin, name_in_document: "EBITDA Margin, cable", unit: "%", disclosed: yes, where: "deck p.5", kind: own, latest: {value: 11.0, period: "Q2 FY27", base: cable, source: "deck p.5 (H1 10.8%)"}}
+  - {id: cfo_h1, name_in_document: "Net cash from operating activities", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: -863, period: "H1 FY27", base: consolidated, source: "deck p.10 (H1 FY26 +169)"}}
+  - {id: capex_h1, name_in_document: "Acquisition of PPE", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: -505, period: "H1 FY27", base: consolidated, source: "deck p.10 (H1 FY26 -407)"}}
+guidance:
+  - {item: "Cable segment growth", status: given, value: "about 25% YoY; order book toward Rs 3,000 cr (from Rs 1,600-1,900 cr historical range)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Cable EBITDA margin", status: given, value: "11-12% (Plan, one sentence) and 10-12% (Plan, later sentence); both quoted", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Oil segment growth", status: given, value: "5-7% for the segment (transformer oil 5-7%, other oil and lubricants 2-3%)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Conductor industry growth", status: given, value: "about 10% reported, about 15% at constant metal prices (management view on industry, not company)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Conductor volumes", status: given, value: "bottom out in the next quarter; Q3 and Q4 stronger than Q1 and Q2; second half better than first", source: "concall: OverallSummary_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.txt; concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Domestic capex", status: given, value: "about Rs 1,500 cr over 12-15 months, about Rs 500 cr spent; timing may slip a quarter; annual capex about Rs 300-400 cr after expansion phase", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Overseas investment", status: given, value: "up to USD 100 mn in PSPL (Singapore) as enabling resolution; not a committed amount", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Google-related US data-centre order", status: given, value: "above Rs 500 cr, to be executed by around March; Amazon award phased through March", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Higher-voltage cables (132kV, 220kV)", status: given, value: "not material in FY27; more relevant in FY28", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {item: "Full-year FY27 revenue or EBITDA", status: not_in_this_document, value: null, source: "deck and concall do not give a full-year figure"}
+  - {item: "Margin level", status: given, value: "management says current margin is not a new normal; target 10-12% EBITDA margin for cable with stable metals (Plan)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]
+  not_used: ["pe_ltm alone (flatters at a margin peak)", "ev_per_tonne (rarely disclosed for cables)"]
+  reason: "Metal converter spread (conductors, cables, base-oil blending) valued on EV/EBITDA; oil division is about half of H1 EBITDA, so the group multiple blends two margin profiles."
+  follows: "infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure"
+  needs_input:
+    - "ex_metal_volume_growth: conductor and cable tonnes or ex-metal growth not in valuation_inputs, metric not computed by code"
+    - "oil_division_margin_mix: oil division is a large part of EBITDA (deck p.4) at a different margin; manager to confirm one group EV/EBITDA or a split"
+    - "net debt is post-QIP at 30-Sep-26 (deck p.9); code uses FY-end 31-Mar-26, so EV may overstate debt"
+valuation_inputs:
+  - {fact: "Conductor division Q2 FY27 revenue Rs 3,753 cr and EBITDA Rs 276 cr (post forex); H1 FY27 revenue Rs 7,092 cr, EBITDA Rs 560 cr (H1 margin 7.9%)", base: "conductor division, perimeter as reported", source: "deck p.3"}
+  - {fact: "Oil division H1 FY27 revenue Rs 3,525 cr, EBITDA Rs 628 cr (H1 margin 17.8%), Q2 EBITDA Rs 299 cr", base: "oil division", source: "deck p.4"}
+  - {fact: "Cable division H1 FY27 revenue Rs 3,713 cr, EBITDA Rs 401 cr (H1 margin 10.8%); pending order book Rs 3,012 cr", base: "cable division", source: "deck p.5"}
+  - {fact: "Consolidated H1 FY27 PBT Rs 1,219 cr, tax Rs 305 cr, PAT Rs 915 cr; depreciation Rs 93 cr; finance cost Rs 261 cr", base: consolidated, source: "deck p.8"}
+  - {fact: "Balance sheet H1 FY27 (column assumed 30-Sep-26, checked: total equity 8,520 + total liabilities 7,768 = total assets 16,289, rounding 1): total equity Rs 8,520 cr incl. equity capital Rs 42 cr; borrowings Rs 615 cr non-current + Rs 273 cr current = Rs 888 cr (d); lease liabilities Rs 125 cr (d)", balance_sheet_date: "30-Sep-26 (assumed)", base: consolidated, source: "deck p.9"}
+  - {fact: "Cash and cash equivalents Rs 1,171 cr, bank balances Rs 100 cr, current investments Rs 275 cr: total Rs 1,546 cr; net cash excluding leases about Rs 658 cr (d) 1,546 - 888", balance_sheet_date: "30-Sep-26 (assumed)", base: consolidated, source: "deck p.9"}
+  - {fact: "QIP Rs 2,500 cr; net proceeds Rs 2,472 cr received in H1 FY27. Balance sheet is post-QIP. Share count and market price are not in pack", balance_sheet_date: "30-Sep-26", base: consolidated, source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json; deck p.10"}
+  - {fact: "Working capital at 30-Sep-26: inventories Rs 5,055 cr (Mar-26 Rs 4,153 cr); trade receivables Rs 5,245 cr (Mar-26 Rs 5,334 cr); trade payables Rs 5,655 cr (d) 78 + 5,577 (Mar-26 Rs 6,856 cr (d) 67 + 6,789)", balance_sheet_date: "30-Sep-26 and 31-Mar-26", base: consolidated, source: "deck p.9"}
+  - {fact: "Capex plan: domestic about Rs 1,500 cr over 12-15 months (about Rs 500 cr spent); Rs 300-400 cr a year after; PSPL up to USD 100 mn proposed", base: consolidated, source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {fact: "Credit rating AA (upgraded from AA negative after QIP)", source: "concall: Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+break_signals:
+  - {signal: "Operating cash flow H1 FY27 negative Rs -863 cr vs +Rs 169 cr H1 FY26; inventory build Rs -901 cr and receivables Rs -447 cr, partly offset by payables", source: "deck p.10"}
+  - {signal: "Inventories up about 22% since 31-Mar-26 (Rs 5,055 cr vs Rs 4,153 cr) (d)", source: "deck p.9"}
+  - {signal: "Trade payables down about 18% since 31-Mar-26 (d) 5,655 vs 6,856", source: "deck p.9"}
+  - {signal: "Conductor volume -9.2% YoY in Q2 and -8.0% H1; premium mix down to 39.4% from 45.3%", source: "deck p.3"}
+  - {signal: "Oil volume -20.0% YoY in Q2 (-16.9% H1); management restricting sales to weaker payers", source: "deck p.4; concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {signal: "Cable exports down 45.2% YoY in Q2; cable export mix 19.0% vs 42.3%; cable US revenue down 53.8% YoY", source: "deck p.5"}
+  - {signal: "Consolidated US revenue down 29.7% YoY in Q2; flat QoQ, down 21.5% H1", source: "deck p.2"}
+  - {signal: "Finance cost (as reported) up 28.1% YoY in Q2 (Rs 138 cr vs Rs 108 cr) and 34.6% in H1 (Rs 261 cr vs Rs 194 cr)", source: "deck p.7, p.8"}
+  - {signal: "Input cost inflation (copper, aluminium, steel, base oils, freight); Chinese exporters with cost advantage; oil volatility", source: "concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+  - {signal: "TBCB projects: finite 36-month execution window and strict delay penalties; Silvassa rains cut CTC capacity about 20 days in Q2", source: "concall: Neg_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for APARINDS (`cycles/2026Q4/data/kpi/kpi_values.csv`, 47 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 6931 | 5715 (Q2 FY26) | 6591 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 721 | 465 (Q2 FY26) | 758 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 10 | 8 (Q2 FY26) | 11 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 61 | 23 (Q2 FY26) | 34 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 138 | 108 (Q2 FY26) | 123 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 47 | 40 (Q2 FY26) | 46 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 597 | 341 (Q2 FY26) | 623 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 447 | 252 (Q2 FY26) | 467 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 106.83 | 62.66 (Q2 FY26) | 116.36 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 348.76 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 955.51 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 1665.08 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 1377.1 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 55.4168 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue_consolidated |  | Q2 FY27 | 6,931 | 5,715 (Q2 FY26; p.2) | 6,591 (Q1 FY27; p.2) |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | Consolidated highlights table |
+| revenue_consolidated_h1 |  | H1 FY27 | 13,522 | 10,820 (H1 FY26; p.2) |  |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | H1 line: pq left empty (previous half not printed) |
+| ebitda_post_forex |  | Q2 FY27 | 787 | 499 (Q2 FY26; p.2) | 814 (Q1 FY27; p.2) |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | EBITDA after open period forex; EBITDA row of consolidated highlights (adjusted for post open period forex) |
+| ebitda_margin | yes | Q2 FY27 | 11.4% | 8.7% (Q2 FY26; p.2) | 12.4% (Q1 FY27; p.2) |  | % | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | SHARED; Q2 FY26 8.7%; EBITDA Margin row of consolidated highlights |
+| pat |  | Q2 FY27 | 447 | 252 (Q2 FY26; p.2) | 467 (Q1 FY27; p.2) |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | net profit; Net Profit row of consolidated highlights |
+| order_book |  | 30-Sep-26 | 12,025 | not disclosed | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.3 | 2026-10-29 | extract | ok | pending order book, group; Year-ago and Jun-26 order book levels not printed (growth % only); 31-Mar-2026 order book not printed; searched d |
+| new_orders_q2 |  | Q2 FY27 | 4,775 | not disclosed | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.3 | 2026-10-29 | extract | ok | Q2 FY26 new order level not printed (growth % only); Q1 FY27 not printed |
+| conductor_volume |  | Q2 FY27 | 57,137 | 62,937 (Q2 FY26; p.3) | 53,279 (Q1 FY27; p.3) |  | MT | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.3 | 2026-10-29 | extract | ok | conductor division; Conductor division volume row |
+| oil_volume |  | Q2 FY27 | 1,28,590 | 1,60,651 (Q2 FY26; p.4) | 1,29,085 (Q1 FY27; p.4) |  | KL | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.4 | 2026-10-29 | extract | ok | oil division; Oil division volume row (KL) |
+| oil_ebitda_per_kl |  | Q2 FY27 | 23,262 | 6,517 (Q2 FY26; p.4) | 25,482 (Q1 FY27; p.4) |  | Rs per KL | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.4 | 2026-10-29 | extract | ok | oil division; EBITDA adjusted for post open period forex; EBITDA per KL row of oil division table |
+| export_mix |  | Q2 FY27 | 27.6% | 34.7% (Q2 FY26; p.2) | 27.5% (Q1 FY27; p.2) | not disclosed | % | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | From highlights text on page 2; FY26 export mix not printed; searched deck and concall |
+| premium_mix_conductor |  | Q2 FY27 | 39.4% | 45.3% (Q2 FY26; p.3) | not disclosed | not disclosed | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.3 | 2026-10-29 | extract | ok | conductor division premium product mix; Q1 FY27 premium mix not printed; FY26 premium mix not printed; searched deck and concall |
+| cable_pending_orders |  | 30-Sep-26 | 3,012 | 1,653 (year ago; p.5) | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-10-29 | extract | ok | cable division; Period printed only as year ago; Jun-26 pending order not printed; 31-Mar-2026 cable pending orders not printed; searched de |
+| cable_ebitda_margin |  | Q2 FY27 | 11.0% | 10.2% (Q2 FY26; p.5) | 10.6% (Q1 FY27; p.5) |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-10-29 | extract | ok | cable division; Cable division EBITDA margin row |
+| cfo_h1 |  | H1 FY27 | -863 | 169 (H1 FY26; p.10) |  |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-29 | extract | ok | net cash used in operating activities (negative); H1 line: pq left empty (previous half not printed) |
+| capex_h1 |  | H1 FY27 | -505 | -407 (H1 FY26; p.10) |  |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-29 | extract | ok | acquisition of PPE, cash outflow shown negative; H1 line: pq left empty; acquisition of PPE row |
+| sales_volume | yes | Q2 FY27 | -9.2% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.3 | 2026-10-29 | extract | ok | conductor (C&W) volume YoY; cable volume not printed; Year-ago and Q1 FY27 YoY volume change not printed |
+| mix_institutional_b2c_export | yes | Q2 FY27 | 27.6% | 34.7% (Q2 FY26; p.2) | 27.5% (Q1 FY27; p.2) | not disclosed | % | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.2 | 2026-10-29 | extract | ok | export share only; institutional vs B2C split not printed; Same printed export mix line as export_mix; FY26 export mix not printed; searched |
+| capacity_capex | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-29 | extract | not_disclosed | searched deck and concall; no Q2 capacity or utilisation figure; H1 capex is on K16 |
+| working_capital_days | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-29 | extract | not_disclosed | searched deck and concall; balance sheet gives amounts, not days |
+| dc_ehv_cable_demand | yes | Q2 FY27 | 1,000 | not disclosed | not disclosed |  | Rs cr | not stated | concall/Q2FY27/Pos_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f. | 2026-11-04 | extract | ok | printed as nearly INR 1,000 crores of Google and Amazon-related orders; Concall summary gives Q2 FY27 only; no year-ago or prior-quarter fig |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_cable_segment_growth | expects the cable business to grow about 25% year-on-year |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok |  |
+| guidance_cable_ebitda_margin | continues to guide cable EBITDA margins toward 11% to 12% |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok |  |
+| guidance_oil_segment_growth | overall 5% to 7% growth guidance for the segment |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok | transformer oil 5% to 7%; other oil and lubricants 2% to 3% |
+| guidance_conductor_industry_growth | expects the conductor industry to grow about 10% on a reported basis, or around 15% on a constant metal price basis |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok |  |
+| guidance_conductor_volumes | conductor volumes should bottom out next quarter before improving in Q3 and Q4 | Q3 and Q4 | concall/Q2FY27/OverallSummary_APARINDS_Q2FY27_6aecc67cbf0d3c | 2026-11-04 | ok |  |
+| guidance_domestic_capex | domestic capex of about INR1,500 crores over 12 to 15 months | 12 to 15 months | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok | about INR500 crores already spent; timing may slip by a quarter |
+| guidance_overseas_investment | The proposed up to $100 million investment in PSPL is an enabling resolution to fund the Singapore subsidiary |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok |  |
+| guidance_google_related_us_data_centre_order | The Google-related U.S. data center order, over INR500 crore, is expected to be fully executed by around March | by around March | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok |  |
+| guidance_higher_voltage_cables_132kv_220kv | Higher-voltage cable business is not expected to contribute meaningfully in FY2027 and is more likely to become relevant in FY2028 | FY2027 and FY2028 | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok | voltage capability from 66kV to 132kV, eventually 220kV |
+| guidance_full_year_fy27_revenue_or_ebitda | not given |  |  | 2026-11-04 | not_disclosed | searched deck and concall |
+| guidance_margin_level | reiterated a target of 10% to 12% EBITDA margin |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok | alongside 25% growth and stable metal prices |
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['ev_ebitda_ttm']; cross-check: ['pe_on_5y_avg_eps', 'ex_metal_volume_growth']; not used: ['pe_ltm alone (flatters at a margin peak)', 'ev_per_tonne (rarely disclosed for cables)']
+- reason: Metal converter spread (conductors, cables, base-oil blending) valued on EV/EBITDA; oil division is about half of H1 EBITDA, so the group multiple blends two margin profiles.; follows: infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; needs input: ['ex_metal_volume_growth: conductor and cable tonnes or ex-metal growth not in valuation_inputs, metric not computed by code', 'oil_division_margin_mix: oil division is a large part of EBITDA (deck p.4) at a different margin; manager to confirm one group EV/EBITDA or a split', 'net debt is post-QIP at 30-Sep-26 (deck p.9); code uses FY-end 31-Mar-26, so EV may overstate debt']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 58629.3 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 87.4 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 1665.08 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 2427.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/APARINDS/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 58716.7 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 24.19 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 42.5744 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 77.69 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 180.2107 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.935 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 180.2107 (DB freeze 2026-12-04) |
+| pb | 10.8706 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.38 | % | ok | screener | stocks/APARINDS/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -25,7 +213,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 1,377 cr; 1y / 3y TTM NI CAGR 46.580 / 20.659; quality comment: valid data
 - Net debt Rs 87 cr at 31-Mar-26 (total debt 956 - cash 868, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 1,665 cr at 30-Sep-26; gross debt FY21 325, FY22 320, FY23 376, FY24 476, FY25 585, FY26 956. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 10.87; P/E 42.6 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 33.8 / 34.1
+- P/B 10.87; P/E 42.6; fwd P/E 1y / 2y 33.8 / 34.1
 - Estimates: FY1 revenue growth 27.059; FY1 / FY2 EPS growth 18.826 / 17.576
 - Price: close 14,001.00; change 1m / 3m / 6m / 1y -10.7% / -19.5% / 3.4% / 52.9%; distance from 52-week high -27.3%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 55.42% (-2.34 pp), MF 20.98% (-0.39 pp), FII 12.55% (1.80 pp), pledged n/a%
@@ -37,6 +225,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 93.2203 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0423 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.1292 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 20.9773 | >= 2.5 |
+| default probability (SDP) | 0.0379 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       change_1m [cutoff: -0.03469, got: -0.107], change_3m [cutoff: -0.17797, got: -0.1953], .
 Liquidity: avg Rs 236.5572 cr/day; % days 93.2203; one-mil % 0.0423; max 0.1292.
@@ -59,7 +266,7 @@ Source: `stocks/APARINDS/quarterly.csv` <- https://www.screener.in/company/APARI
 
 ## 3. Return since the last rebalance
 
-- infra: -8.2% (2026-09-16 -> 2026-12-03); vs benchmark -14.9 pp; contribution -0.78 pp; peers (7) -15.3%; sub-sector -22.0 pp; stock-specific 7.1 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: -8.2% (2026-09-16 -> 2026-12-03); vs benchmark -14.9 pp; contribution -0.78 pp; sub-sector -22.0 pp; stock-specific 7.1 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 - ai_dc: -11.8% (2026-09-17 -> 2026-12-03); vs benchmark -17.9 pp  [source: ai_dc_theme\rebalance_2026Q4\data\universe_returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/APARINDS/Q2FY27/`)
@@ -218,15 +425,16 @@ Not in S3. PPT text from screener.in: `stocks/APARINDS/screener/Q2FY27/ppt_Nov_2
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **C&W volume growth** (infra / cables_wires): volume growth (not just value; copper inflates value). Source: PPT, concall
-- **Mix** (infra / cables_wires): institutional vs B2C; export share. Source: PPT
-- **EBITDA margin** (infra / cables_wires): vs guided band. Source: quarterly_pnl
-- **Capacity and capex** (infra / cables_wires): capacity added on schedule; utilisation. Source: PPT
-- **Working capital** (infra / cables_wires): debtor and inventory days. Source: balance sheet
-- **DC orders / EHV and specialty cable demand** (ai_dc / cables): named DC orders; EHV share. Source: concall
-- **C&W volume growth** (ai_dc / cables): as in Infra. Source: PPT
+- **C&W volume growth** (`sales_volume`, shared; infra / cables_wires): volume growth (not just value; copper inflates value). row in B: -9.2% % (Q2 FY27, ok)
+- **Mix** (`mix_institutional_b2c_export`, shared; infra / cables_wires): institutional vs B2C; export share. row in B: 27.6% % (Q2 FY27, ok)
+- **EBITDA margin** (`ebitda_margin`, shared; infra / cables_wires): vs guided band. row in B: 11.4% % (Q2 FY27, ok)
+- **Capacity and capex** (`capacity_capex`, shared; infra / cables_wires): capacity added on schedule; utilisation. row in B:  as printed (Q2 FY27, not_disclosed)
+- **Working capital** (`working_capital_days`, shared; infra / cables_wires): debtor and inventory days. row in B:  as printed (Q2 FY27, not_disclosed)
+- **DC orders / EHV and specialty cable demand** (`dc_ehv_cable_demand`, shared; ai_dc / cables): named DC orders; EHV share. row in B: 1,000 Rs cr (Q2 FY27, ok)
+- **C&W volume growth** (`sales_volume`, shared; ai_dc / cables): as in Infra. row in B: -9.2% % (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

@@ -1,37 +1,30 @@
 [
  {
   "ticker": "JSWINFRA",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "JSWINFRA",
+  "field": "kpi:capacity_additions",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "JSWINFRA",
+  "field": "kpi:net_debt_to_ebitda",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "JSWINFRA",
   "field": "ppt_s3",
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "JSWINFRA",
-  "field": "kpi:Cargo volume",
-  "why_needed": "ports mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "JSWINFRA",
-  "field": "kpi:Capacity additions",
-  "why_needed": "ports mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "JSWINFRA",
-  "field": "kpi:EBITDA margin / per tonne",
-  "why_needed": "ports mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "JSWINFRA",
-  "field": "kpi:Leverage",
-  "why_needed": "ports mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

@@ -1,0 +1,28 @@
+{"ticker": "POWERGRID", "verdict": "fail", "checked_numbers": 48,
+ "issues": [
+  {"check": 2, "where": "KPI marks table, row Net worth (net_worth) = G; json marks[net_worth]; Data gaps line 'No comparator for pat_standalone, bidding_pipeline, net_worth'",
+   "problem": "net_worth is marked G while the card itself says 'No prior in pack; context only'. A G needs a guidance or trend basis (mark rule: met guidance, or improving YoY and QoQ); the card gives n/d to bidding_pipeline for the same reason. The 'no prior' claim is also wrong: the deck gives the year-ago figure.",
+   "evidence": "ppt_Nov_2026.txt p.19 (pdf page 19): Net Worth consolidated Rs 1,06,748 cr as on 30.09.26 vs Rs 98,932 cr as on 30.09.25 (+7.9% (d)); BVPS 114.78 vs 106.37.",
+   "fix": "Either mark net_worth n/d, or mark it against the p.19 year-ago figure (98,932 -> 1,06,748, +7.9% d) and show that. Correct the Data gaps line."},
+  {"check": 2, "where": "KPI marks table, row PAT standalone (pat_standalone) = n/d 'No standalone comparator in pack'; json marks[pat_standalone]; Data gaps",
+   "problem": "The deck prints standalone comparators, so n/d (company does not disclose) is not right; the same page that gives 3,819 gives the year-ago and last-quarter figures.",
+   "evidence": "ppt_Nov_2026.txt p.18: standalone PAT Q2 FY27 3,819 vs Q2 FY26 3,555 (+7%) and Q1 FY27 3,411 (+12%). H1 FY27 7,230 vs 7,208 (flat). Profit is low weight, so a G or A either way.",
+   "fix": "Mark pat_standalone against p.18 (3,555 YoY, 3,411 QoQ; H1 flat) and remove it from the 'no comparator' gap."},
+  {"check": 1, "where": "Guidance and earnings quality, Capitalisation bullet ('both brokers say capitalisation guidance was \"revised (lower)\" (QS BRS, pack s.5; PL Capital 2026-11-03)'); The story item 4 ('brokers flag a lower capitalisation guide')",
+   "problem": "Source misstated. The word 'lower' comes only from the QS BRS summary of broker risks. The PL Capital note (pack s.6) says only that 'management revised FY27 capitalisation guidance'; ICICI Securities says commissioning guidance was 'widened' and does not say lower. The company (concall Plan, deck p.7) says the Rs 25,000-30,000 cr guide is intact. The card builds the 'conflict in sources' and part of the amber capitalisation mark on this.",
+   "evidence": "pack s.5 BRS: 'revised (lower) FY27 capitalisation guidance' (QS wording, not attributed to both brokers); pack s.6 PL Capital catalysts: 'management revised FY27 capitalisation guidance'; ICICI thesis: 'commissioning guidance was widened while capex guidance was raised'.",
+   "fix": "Say that the QS risk summary reports a revised (lower) capitalisation guide, PL Capital says 'revised' without direction, ICICI says commissioning guidance 'widened', and the company says intact. The amber mark can stay on the back-ended H2 point (d, deck p.7)."},
+  {"check": 1, "where": "Story item 5, 'Ratings: international BBB / Baa3 (deck p.4)'; also profile source for the same fact",
+   "problem": "Page reference off by one against the page file convention used everywhere else on the card (p.7 capex, p.16 P&L, p.19 balance sheet are pdf page numbers). The credit profile is on pdf page 5; 'p.4' is the printed slide number. Numbers themselves are right (S&P BBB, Moody's Baa3).",
+   "evidence": "ppt_Nov_2026.txt '--- page 5 ---' block holds the Credit Profile (CRISIL/ICRA/CareEdge AAA, S&P BBB, Fitch BBB-, Moody's Baa3); the printed slide number at its foot is 4.",
+   "fix": "Cite deck p.5 (pdf page)."},
+  {"check": 8, "where": "Next-quarter triggers 1-3, date field",
+   "problem": "Each date reads 'Q3 FY27 results (date not in pack)': an event, not a date. Trigger 1 'not materially above H1 Rs 9,300 cr' has no number; trigger 3 joins two KPIs and a debt-vs-profit test into one trigger.",
+   "evidence": "card json lenses[0].triggers[*].date; no Q3 FY27 results date in pack or review_triggers.yaml.",
+   "fix": "Give a dated checkpoint (for example the Q3 FY27 results quarter-end 2026-12-31, results expected by mid-Feb 2027, stated as expected) and a number for trigger 1 (for example 9M capitalisation below Rs 15,000 cr)."}
+ ],
+ "flags": [
+  {"check": 10, "where": "What the price assumes: 'P/E LTM 16.06x vs GICS Utilities group median 18.34x'", "note": "Peer-group comparison on the card (the card labels it a peer-group median, not own history). Cards do not compare with peers. Numbers match pack section C (pe_ltm 16.0649, pe_median 18.3366)."},
+  {"check": 10, "where": "The story item 5, 'the market may already price delivery'", "note": "Price reaction used as part of the bear case. Not a mark and not the reason for the call (call rests on marks), so context only; wording borders on valuation as a reason."},
+  {"check": 10, "where": "Valuation block vs pack section C", "note": "Method printed as 'proposed (awaiting manager approval)', matching PROPOSED in C. mcap 260,184 cr, P/B 2.59x, P/E on 5y avg EPS 17.01x (mean EPS 16.4474), dividend yield 3.32%, EV/EBITDA 11.19x, EV 392,122 cr, net debt 131,937 cr (2026-03-31) all match section C. Card's own net debt of 137,001 cr (d 151,207 - 14,206) is arithmetic and shown as mixed-source. No valuation mark."}
+ ]}

@@ -1,0 +1,46 @@
+{
+ "ticker": "CGPOWER",
+ "verdict": "fail",
+ "checked_numbers": 42,
+ "issues": [
+  {
+   "check": 6,
+   "where": "Lens ai_dc, Theme fit, Concall bullet (grade B)",
+   "problem": "The concall B grade has a DC quote with file and quarter but no page ('page not given, summary file'). Check 6 needs file, quarter and page for every A/B grade. The card also quotes the summary text, not management's own words, though a transcript page exists.",
+   "evidence": "Concall Main_CGPOWER_Q2FY27_6ae4...json holds the transcript passage, parsed page 5 (PDF header 'Page 6 of 15'), Amar Kaul: 'it's right from utility companies to your AI to your data centers'. Same wording is in Pos summary, no page.",
+   "fix": "Cite the Main transcript quote with file, Q2 FY27 and page 5 (Amar Kaul, 23-Oct-2026 call), or give a page for the summary line. Keep grade B (named, not sized)."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Eligibility paragraph vs 'What the price assumes'",
+   "note": "Two different 1-year forward P/E values appear without labels: 77.4053 (fwd_pe_1y, workbook fail comment) and 77.6 (pack s.1 line, smart-estimate 77.6258). Label them or print one."
+  },
+  {
+   "check": 10,
+   "where": "Story 5, Bear case",
+   "note": "'valuation at 147x 5-year average EPS leaves little room' is valuation in the bear-case text. Not a mark and not the reason for either call, so context only; keep it out of the Why lines."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes",
+   "note": "Method printed as 'proposed' (matches pack C PROPOSED). Section-C figures match: mcap 128,402.5; EV 125,301.5; EV/EBITDA 69.61 (TTM EBITDA 397+466+397+540=1,800); P/E LTM 93.49; P/E 5y 147.2; LTM/5y 1.577; P/B 16.11. No peer comparison on the card."
+  },
+  {
+   "check": 11,
+   "where": "KPI marks, RoCE and industrial margin rows; Data gaps",
+   "note": "Profile settled roce_company on the concall figure (flag basis_conflict) and industrial margin on broker p.4 (8.6%); the card reopens both conflicts (RoCE 25-27% vs 20.9%/18.9%; concall 9.4% vs 8.6%). Flag only; both rows are marked A or G on the settled value."
+  },
+  {
+   "check": 3,
+   "where": "Title line, ai_dc",
+   "note": "Title shows 'ai_dc HOLD-REVIEW (rule: EXIT, ...)'. Rule result recomputed: tier low, no dated DC order in last 2 quarters -> EXIT (action_rules theme-fit line). Departure is allowed by the S2 decision (11-Dec-2026) and is shown on line 1. Infra HOLD equals the rule result (no core R, all hard checks pass)."
+  },
+  {
+   "check": 1,
+   "where": "Order inflow and book rows (unit conversion)",
+   "note": "Conversions verified: 47,720 / 52,110 / 84,850 INR m = Rs 47.7 / 52.1 / 84.9 bn; 1,49,530 / 1,89,650 / 2,36,460 = Rs 149.5 / 189.7 / 236.5 bn. QoQ +62.8%, YoY +77.8%, book QoQ +24.7%, YoY +58.1%, book-to-bill 23,646/13,700 = 1.73x all recompute. No conversion error."
+  }
+ ]
+}

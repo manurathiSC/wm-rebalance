@@ -12,6 +12,19 @@
                 that fails again after the agent re-wrote it -> `not_found` (state: data/kpi/check_state.csv).
              -> cycles/<c>/data/kpi/kpi_values.csv (columns COLS below), kpi_fetch entry in status.yaml.
 
+Comparators (added after the first 14 columns): py_* = same period a year ago, pq_* = previous quarter, each with value,
+period, source_file, page. Code rows take them from screener quarterly.csv. Extract rows: the agents fill them, either in the
+main extract CSV or (cheaper, values already fetched) in `kpi-pack --mode comparators` -> packs_cmp/<T>.txt, answered in
+extract_cmp/<T>.csv (columns CMP_COLS); fetch overlays that file on the extract rows. The page check applies to py and pq too;
+a failing comparator is blanked with a note and never fails or rechecks the main value. A value `not_disclosed` is allowed and
+not page-checked. Old extract CSVs without the columns load with comparators empty.
+
+Third comparator pye_* = the last financial year-end value as printed (31-Mar-2026 for a March year-end company; ENRIN, September
+year-end: 30-Sep-2025), for balance-sheet / ratio lines only (never a quarterly flow line; see pye_eligible). Columns pye_value,
+pye_period, pye_source_file, pye_page follow the pq_* columns. Code rows leave it empty. Filled in the main extract CSV, in the
+comparator-fill CSV (at the end of its columns), or in `kpi-pack --mode pye` -> packs_pye/<T>.txt, answered in extract_pye/<T>.csv
+(columns PYE_OUT_COLS); fetch overlays extract_cmp then extract_pye before the page check, which treats pye like py and pq.
+
 Scopes: holdings_infra_aidc (status `held` in stage1/infra + stage1/ai_dc candidate_status.csv), holdings (every
 profile with status: approved), can_add (coverage.csv group can_add, profile approved or draft_haiku; see OK_STATUS).
 kpi-fetch replaces only the rows of the stocks in the run; other stocks' rows in kpi_values.csv are kept.
@@ -28,6 +41,15 @@ from . import config
 
 COLS = ["ticker", "kpi_id", "period", "value", "unit", "basis", "guidance_value", "guidance_period",
         "source_file", "page", "source_date", "method", "status", "note"]
+CMP_FIELDS = ["value", "period", "source_file", "page"]
+CMP_COLS_NEW = [f"{p}_{f}" for p in ("py", "pq") for f in CMP_FIELDS]
+PYE_COLS = [f"pye_{f}" for f in CMP_FIELDS]                         # last financial year-end, after the pq_* columns
+COLS = COLS + CMP_COLS_NEW + PYE_COLS
+CMP_OUT_COLS = ["ticker", "kpi_id"] + CMP_COLS_NEW + ["note"] + PYE_COLS   # answer file of the comparator-fill mode (pye last: old files stay valid)
+PYE_OUT_COLS = ["ticker", "kpi_id"] + PYE_COLS + ["note"]          # answer file of `kpi-pack --mode pye`
+CMP_KEYS = ("py", "pq", "pye")
+FY_END_HINT = {"ENRIN": "30-Sep-2025"}                              # default 31-Mar-2026; others: as the document prints it
+NOT_DISCLOSED = "not_disclosed"
 STATUSES = {"ok", "not_disclosed", "not_found", "definition_changed", "recheck"}
 SCOPES = ("holdings_infra_aidc", "holdings", "can_add")
 FILE_RE = re.compile(r"^===== FILE: (.+?) \((\w+)\) =====\s*$", re.M)
@@ -219,10 +241,95 @@ def split_pack(text):
     return out
 
 
-def build_packs(cycle, tickers):
+# ---- which extract rows can have a last-year-end value (pye): point-in-time and ratio lines, never quarterly flows ----
+# Judged from the kpi_id (ids are free text; this is a filter, not a rule of the data). Order:
+# (1) period flows and quarterly operating ratios -> no; (2) balance-sheet / return / stock lines -> yes;
+# (3) period-suffixed ids and P&L / volume lines -> no; (4) anything else -> yes (an agent writes not_disclosed or nothing, which is cheap).
+_PYE_FLOW_STRONG = re.compile(
+    r"inflow|intake|booking|new_orders|orders_(q|h1|total|added|secured)|growth|yoy|margin|_per_t($|onne)|_pmt$|_pt$|"
+    r"additions|added|capex|expansion|commissioned|deliver|collections|dividend|dpu|utili[sz]ation|plf|cuf|availability|(^|_)paf($|_)")
+_PYE_POINT = re.compile(
+    r"net_debt|net_cash|debt|borrowing|leverage|dscr|gearing|cash_(and|bank|balance|equiv|invest|consol)|(^|_)cash$|net_de$|"
+    r"roce|(^|_)roe($|_)|ronw|receivable|payable|debtor|inventor|days|nwc|working_capital|net_worth|equity|current_ratio|"
+    r"interest_rate|cost_of_debt|cost_debt|wacd|order_book|backlog|pending|unexecuted|order_balance|capacity|cwip|gross_fixed|"
+    r"asset_base|aum|loan_book|lending_book|fs_book|nav|units_outstanding|employees|headcount|attrition|customers|subscribers|"
+    r"stores|land_bank|credit_rating|promoter|govt_holding|pledg|retention_money|mobilisation|unbilled|installed|portfolio|fleet|"
+    r"network|towers|tenanc|dealers|clients")
+_PYE_FLOW_WEAK = re.compile(
+    r"(^|_)(h1|ytd|q|q2|quarter|half)($|_)|fy\d\d|revenue|sales|turnover|ebitda|ebit|(^|_)pat|pbt|pbdit|pbidt|pbit|income|profit|eps|"
+    r"orders|execution|volume|generation|cfo|cash_flow|operating_cash|ocf|fcf|realisation|realization|nsr|nsp|cost|production|"
+    r"output|traffic|cargo|depreciation|finance_cost|exceptional|forex|disincentive|reimbursement|charges|billing")
+
+
+def pye_eligible(kpi_id, unit="", period=""):
+    """True when the extract row can have a last-year-end value: a point-in-time or ratio line, not a quarterly flow line."""
+    k = str(kpi_id).lower()
+    if "yoy" in str(unit).lower() or _PYE_FLOW_STRONG.search(k):
+        return False
+    if _PYE_POINT.search(k):
+        return True
+    return not _PYE_FLOW_WEAK.search(k)
+
+
+def _extract_todo(t, kv_rows):
+    return [r for r in kv_rows if r["ticker"] == t and r["method"] == "extract" and r["status"] in ("ok", "definition_changed")
+            and r["value"].strip() and r["kpi_id"] != "profile_may_be_stale" and not r["kpi_id"].startswith("guidance_")]
+
+
+def _fy_end(t):
+    return FY_END_HINT.get(t, "31-Mar-2026")
+
+
+def pye_form(t, cycle, q, kv_rows, files):
+    """Short form of `kpi-pack --mode pye`: only the extract rows that are point-in-time or ratio lines with a current value."""
+    todo = [r for r in _extract_todo(t, kv_rows) if pye_eligible(r["kpi_id"], r["unit"], r["period"])]
+    L = [f"# KPI YEAR-END COMPARATOR FORM (pye): {t}", f"ticker: {t}", f"cycle: {cycle}", f"results_quarter: {q}",
+         f"last_financial_year_end: {_fy_end(t)} (for a March year-end company 31-Mar-2026; if the document's last financial year ends on another date, use that date)",
+         f"output_file: cycles/{cycle}/data/kpi/extract_pye/{t}.csv", f"output_columns: {','.join(PYE_OUT_COLS)}", "",
+         "## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)"]
+    for p, kind, pages in files:
+        L.append(f"- {p} ({kind}) " + (f"pages {pages[0]}-{pages[-1]} ({len(pages)} page markers)" if pages
+                                         else "NO page markers: leave page empty"))
+    L += ["", "## Rows to fill: the current value is already fetched. Find the SAME item, on the same basis, at the last financial year-end (pye), as printed.",
+          "kpi_id | unit | current period | current value | basis | current page (file: page)"]
+    for r in todo:
+        L.append(f"{r['kpi_id']} | {r['unit']} | {r['period']} | {r['value']} | {r['basis'] or 'n/a'} | "
+                 f"{r['source_file']}: {r['page'] or '-'}")
+    L += ["", "## END OF FORM. The source text starts below.", ""]
+    return "\n".join(L), len(todo)
+
+
+def comparator_form(t, cycle, q, kv_rows, files):
+    """Short form of the comparator-fill mode: only the extract rows that already have a value. Each row also says whether
+    it needs a last-year-end value (pye): `ask` for point-in-time / ratio lines, `no` for quarterly flow lines."""
+    todo = _extract_todo(t, kv_rows)
+    L = [f"# KPI COMPARATOR FORM: {t}", f"ticker: {t}", f"cycle: {cycle}", f"results_quarter: {q}",
+         f"last_financial_year_end: {_fy_end(t)} (pye column: the item at that date, only on rows marked `pye: ask`)",
+         f"output_file: cycles/{cycle}/data/kpi/extract_cmp/{t}.csv", f"output_columns: {','.join(CMP_OUT_COLS)}", "",
+         "## Files in this pack (copy source_file exactly as written; page = the number in `--- page N ---`)"]
+    for p, kind, pages in files:
+        L.append(f"- {p} ({kind}) " + (f"pages {pages[0]}-{pages[-1]} ({len(pages)} page markers)" if pages
+                                         else "NO page markers: leave page empty"))
+    L += ["", "## Rows to fill: the current value is already fetched. Find the SAME line a year ago (py) and in the previous quarter (pq); "
+          "on rows marked `pye: ask` also the last financial year-end (pye). Rows marked `pye: no` are quarterly flow lines: write nothing in pye.",
+          "kpi_id | unit | current period | current value | basis | current page (file: page) | pye"]
+    for r in todo:
+        L.append(f"{r['kpi_id']} | {r['unit']} | {r['period']} | {r['value']} | {r['basis'] or 'n/a'} | "
+                 f"{r['source_file']}: {r['page'] or '-'} | {'pye: ask' if pye_eligible(r['kpi_id'], r['unit'], r['period']) else 'pye: no'}")
+    L += ["", "## END OF FORM. The source text starts below.", ""]
+    return "\n".join(L), len(todo)
+
+
+def build_packs(cycle, tickers, mode="values"):
     from . import profile_pack
     q = config.load_inputs(cycle)["results_quarter"]
-    d = kpi_dir(cycle) / "packs"
+    if mode not in ("values", "comparators", "pye"):
+        raise SystemExit("--mode must be values, comparators or pye")
+    d = kpi_dir(cycle) / {"comparators": "packs_cmp", "pye": "packs_pye"}.get(mode, "packs")
+    kvp = kpi_dir(cycle) / "kpi_values.csv"
+    kvr = _read_csv(kvp) if (mode != "values" and kvp.exists()) else []
+    if mode != "values" and not kvr:
+        raise SystemExit(f"{mode} mode needs data/kpi/kpi_values.csv (run kpi-fetch first)")
     d.mkdir(parents=True, exist_ok=True)
     res = []
     for t in tickers:
@@ -230,6 +337,14 @@ def build_packs(cycle, tickers):
         plan, body, missing = profile_pack.build_one(cycle, t, q)
         files = [(p, kind, sorted(pg) if has else []) for p, (kind, pg, has) in split_pack(body).items()]
         rows = form_rows(prof, q, t)
+        if mode in ("comparators", "pye"):
+            head, n_todo = (comparator_form if mode == "comparators" else pye_form)(t, cycle, q, kvr, files)
+            text = head + "\n" + body
+            (d / f"{t}.txt").write_text(text, encoding="utf-8", newline="\n")
+            res.append({"ticker": t, "input_plan": plan, "lines": n_todo, "kpi_lines": n_todo, "shared_lines": 0, "guidance_lines": 0,
+                        "chars": len(text), "est_tokens": len(text) // 4,
+                        "missing": " ; ".join(m.replace("MISSING: ", "") for m in missing)})
+            continue
         text = form_header(t, cycle, q, rows, files) + body
         (d / f"{t}.txt").write_text(text, encoding="utf-8", newline="\n")
         fd = config.cycle_dir(cycle) / "stocks" / t
@@ -239,7 +354,7 @@ def build_packs(cycle, tickers):
                     "kpi_lines": sum(r["kind"] == "kpi" for r in rows), "shared_lines": sum(r["kind"] == "shared" for r in rows), "guidance_lines": sum(r["kind"] == "guidance" for r in rows),
                     "chars": len(text), "est_tokens": len(text) // 4,
                     "missing": " ; ".join(m.replace("MISSING: ", "") for m in missing)})
-    with open(kpi_dir(cycle) / "packs_summary.csv", "w", newline="", encoding="utf-8") as fh:
+    with open(kpi_dir(cycle) / {"comparators": "packs_cmp_summary.csv", "pye": "packs_pye_summary.csv"}.get(mode, "packs_summary.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(res[0]) if res else ["ticker"]); w.writeheader(); w.writerows(res)
     return res, d
 
@@ -248,7 +363,8 @@ def build_packs(cycle, tickers):
 def _row(t, kid, period, value, unit, basis, src, date, status="ok", note="", page=""):
     return {"ticker": t, "kpi_id": kid, "period": period, "value": value, "unit": unit, "basis": basis,
             "guidance_value": "", "guidance_period": "", "source_file": src, "page": page, "source_date": date,
-            "method": "code", "status": status, "note": note}
+            "method": "code", "status": status, "note": note,
+            **{c: "" for c in CMP_COLS_NEW + PYE_COLS}}
 
 
 _MONTH = {1: "Jun", 2: "Sep", 3: "Dec", 4: "Mar"}
@@ -261,8 +377,18 @@ SCREENER_FIELDS = [("Sales", "code_sales", "Rs cr"), ("Operating Profit", "code_
 
 def _screener_label(q):
     n, fy = config.parse_quarter(q)
+    return _screener_label_nf(n, fy)
+
+
+def _screener_label_nf(n, fy):
     yr = 2000 + fy - 1 if n <= 3 else 2000 + fy
     return f"{_MONTH[n]} {yr}"
+
+
+def _comparator_quarters(q):
+    """-> {"py": (n, fy), "pq": (n, fy)} for results quarter q (Q2FY27 -> py Q2 FY26, pq Q1 FY27)."""
+    n, fy = config.parse_quarter(q)
+    return {"py": (n, fy - 1), "pq": (n - 1, fy) if n > 1 else (4, fy - 1)}
 
 
 def _f(x):
@@ -285,18 +411,29 @@ def code_rows(cycle, t, q, db, wb, val):
     src = _rel(qp)
     label = _screener_label(q)
     srow = None
+    cmp_rows = {}
     if qp.exists():
         rows = _read_csv(qp)
         srow = next((r for r in rows if r["period"] == label), None)
         latest = rows[-1]["period"] if rows else "none"
+        for k, (cn, cfy) in _comparator_quarters(q).items():
+            lab = _screener_label_nf(cn, cfy)
+            cr = next((r for r in rows if r["period"] == lab), None)
+            if cr is not None:
+                cmp_rows[k] = (f"Q{cn} FY{cfy:02d}", cr)
     for field, kid, unit in SCREENER_FIELDS:
         if srow is None:
             out.append(_row(t, kid, period, "", unit, "", src, "", "not_found",
                             f"screener quarterly has no {label} row (latest: {latest if qp.exists() else 'file missing'}); field {field}"))
         else:
             v = _f(srow.get(field))
-            out.append(_row(t, kid, period, "" if v is None else _fmt(v), unit, srow["basis"], src, srow["pulled_on"],
-                            "ok" if v is not None else "not_found", f"screener.in column '{field}', Rs crore"))
+            row = _row(t, kid, period, "" if v is None else _fmt(v), unit, srow["basis"], src, srow["pulled_on"],
+                       "ok" if v is not None else "not_found", f"screener.in column '{field}', Rs crore")
+            for k, (cper, cr) in cmp_rows.items():
+                cv = _f(cr.get(field))
+                if cv is not None and cr.get("basis") == srow["basis"]:
+                    row.update({f"{k}_value": _fmt(cv), f"{k}_period": cper, f"{k}_source_file": src})
+            out.append(row)
     # (b) DB freeze
     d = db.get(t)
     dsrc = _rel(db["_file"])
@@ -467,12 +604,49 @@ def _load_state(cycle):
     return {(r["ticker"], r["kpi_id"], r["period"]): r for r in _read_csv(p)} if p.exists() else {}
 
 
+def check_comparators(r, pack, counts=None):
+    """Page-check py, pq and pye of an extract row. A failing comparator is blanked (all four fields) with a note; the main
+    value is never touched. `not_disclosed` is kept as is (no page check)."""
+    for k in CMP_KEYS:
+        v = r.get(f"{k}_value", "")
+        if not v:
+            for f in CMP_FIELDS[1:]:        # a stray period / source without a value: drop it
+                r[f"{k}_{f}"] = ""
+            continue
+        if v.strip().lower() == NOT_DISCLOSED:
+            r[f"{k}_value"] = NOT_DISCLOSED
+            continue
+        why = check_row({"value": v, "source_file": r.get(f"{k}_source_file", ""), "page": r.get(f"{k}_page", "")}, pack)
+        if why:
+            note = f"{k} comparator blanked, page check failed ({why}); extracted {v!r}"
+            r["note"] = (r["note"] + "; " + note).strip("; ")
+            for f in CMP_FIELDS:
+                r[f"{k}_{f}"] = ""
+            if counts is not None:
+                counts["comparator_blanked"] += 1
+
+
+def _load_cmp(cycle, t, folder="extract_cmp", cols=None):
+    """comparator-fill answers: {kpi_id: row} from extract_cmp/<T>.csv, or extract_pye/<T>.csv (empty when the file is absent;
+    columns missing in an older file read as empty)."""
+    f = kpi_dir(cycle) / folder / f"{t}.csv"
+    if not f.exists():
+        return {}
+    out = {}
+    for r in _read_csv(f):
+        if (r.get("ticker") or "").strip() == t and (r.get("kpi_id") or "").strip():
+            out[r["kpi_id"].strip()] = {c: (r.get(c) or "").strip() for c in (cols or CMP_OUT_COLS)}
+    return out
+
+
 def extract_rows(cycle, t, form, pack, state, new_state, recheck, counts):
     f = kpi_dir(cycle) / "extract" / f"{t}.csv"
     if not f.exists():
         counts["no_extract_file"].append(t)
         return []
     raw = [r for r in _read_csv(f)]
+    cmp_ans = _load_cmp(cycle, t)
+    pye_ans = _load_cmp(cycle, t, "extract_pye", PYE_OUT_COLS)
     by_id, out, ids = {}, [], {r["kpi_id"]: r for r in form}
     for r in raw:
         r = {c: (r.get(c) or "").strip() for c in COLS}
@@ -480,6 +654,29 @@ def extract_rows(cycle, t, form, pack, state, new_state, recheck, counts):
             counts["wrong_ticker"] += 1
             continue
         by_id[r["kpi_id"]] = r      # last row wins
+    for kid, c in cmp_ans.items():  # overlay comparator-fill answers where the main row has none
+        r = by_id.get(kid)
+        if r is None:
+            continue
+        for k in CMP_COLS_NEW:
+            if c.get(k) and not r.get(k):
+                r[k] = c[k]
+        for k in PYE_COLS:
+            if c.get(k) and not r.get(k):
+                r[k] = c[k]
+        if c.get("note"):
+            r["note"] = (r["note"] + "; " + c["note"]).strip("; ") if "comparator" not in r["note"] else r["note"]
+    for kid, c in pye_ans.items():  # overlay the year-end answers (extract_pye) where the row has no pye
+        r = by_id.get(kid)
+        if r is None:
+            continue
+        added = False
+        for k in PYE_COLS:
+            if c.get(k) and not r.get(k):
+                r[k] = c[k]
+                added = True
+        if added and c.get("note") and c["note"] not in r["note"]:
+            r["note"] = (r["note"] + "; " + c["note"]).strip("; ")
     order = [x["kpi_id"] for x in form] + [k for k in by_id if k not in ids]
     for kid in order:
         fl = ids.get(kid)
@@ -521,6 +718,7 @@ def extract_rows(cycle, t, form, pack, state, new_state, recheck, counts):
             r["value"] = r["guidance_value"] = ""
             r["status"] = "recheck" if rnd == 1 else "not_found"
             counts["recheck" if rnd == 1 else "not_found_after_recheck"] += 1
+        check_comparators(r, pack, counts)
         out.append(r)
     return out
 
@@ -530,7 +728,7 @@ def fetch(cycle, scope="holdings_infra_aidc", tickers=None):
     ts, skipped = scope_tickers(cycle, scope, tickers)
     db, wb, val = load_code_sources(cycle)
     state, new_state, recheck = _load_state(cycle), {}, []
-    counts = {"recheck": 0, "not_found_after_recheck": 0, "wrong_ticker": 0, "no_extract_file": []}
+    counts = {"comparator_blanked": 0, "recheck": 0, "not_found_after_recheck": 0, "wrong_ticker": 0, "no_extract_file": []}
     allrows = []
     for t in ts:
         allrows += code_rows(cycle, t, q, db, wb, val)
@@ -564,6 +762,6 @@ def fetch(cycle, scope="holdings_infra_aidc", tickers=None):
     summary = {"scope": scope if not tickers else "tickers", "tickers": len(ts), "rows": len(allrows),
                "by_method_status": {f"{m}/{s}": n for (m, s), n in sorted(sc.items())},
                "recheck": counts["recheck"], "not_found_after_recheck": counts["not_found_after_recheck"],
-               "no_extract_file": len(counts["no_extract_file"]), "skipped_no_profile": [t for t, _ in skipped]}
+               "no_extract_file": len(counts["no_extract_file"]), "comparator_blanked": counts["comparator_blanked"], "skipped_no_profile": [t for t, _ in skipped]}
     config.record_stage(cycle, "kpi_fetch", outputs="data/kpi/kpi_values.csv, recheck.csv", **summary)
     return summary, counts, recheck, d / "kpi_values.csv"

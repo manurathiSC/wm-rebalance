@@ -2,9 +2,210 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**Blue Star Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/BLUESTARCO/`.
+**Blue Star Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/BLUESTARCO/`.
 
 - **ai_dc** (SCNM_0027): held, start weight 6.00%; sub-sector **cooling** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/BLUESTARCO.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: BLUESTARCO
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/BLUESTARCO/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2FY27 and H1FY27 (quarter and half ended 30-Sep-26), consolidated per deck p.2", doc_date: 2026-10-30, note: "Pack file is named Nov 2026; the cover letter is dated 30-Oct-26 and encloses a revised deck correcting a typo on the original p.9 (divider slide in this version)"}
+  - {path: "cycles/2026Q4/stocks/BLUESTARCO/concall/Q2FY27/OverallSummary_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c42454500.txt", kind: concall_summary, period: "Q2FY27 with FY27 outlook", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/BLUESTARCO/concall/Q2FY27/Pos_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c42454500.json", kind: concall_summary, period: "Q2FY27 with FY27 outlook", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/BLUESTARCO/concall/Q2FY27/Neg_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c42454500.json", kind: concall_summary, period: "Q2FY27 with FY27 outlook", doc_date: 2026-11-05}
+  - {path: "cycles/2026Q4/stocks/BLUESTARCO/concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c42454500.json", kind: concall_summary, period: "FY27 full year, FY30 outlook", doc_date: 2026-11-05}
+business_type: order_book_contractor
+template_fit: partly_fits
+template_fit_reason: "Nearest label is order_book_contractor because the largest segment (about 66% of Q2 revenue) is electro-mechanical projects and commercial AC systems (MEP/EPC, data centres, factories). What does not fit: Unitary products (about 31% of revenue: room ACs, commercial refrigeration) are sold through channel as equipment, not on an order book; the professional and industrial solutions line (about 3%) is small; and the US heat pump business is a product line with no revenue figure."
+template_fit_source: "deck p.12, p.13, p.14 (segment revenues, sum to deck p.10 revenue of Rs 2,930.95 cr, (d) exact)"
+segments:
+  - {name: "Electro-mechanical projects and commercial air conditioning systems (EMP/CACS)", what_it_does: "MEP and EPC projects, commercial air-conditioning systems; data centres and factories are the growth focus; infrastructure work is being de-emphasised", share: "~66.1% of Q2FY27 revenue, (d) 1,935.99 / 2,930.95", base: "Q2FY27 consolidated", source: "deck p.12, p.10"}
+  - {name: "Data-centre MEP, EPC and chiller business (inside EMP/CACS)", what_it_does: "Data-centre projects; standalone margin about 10% to 12% per management; company can compete mainly in chillers, not yet in liquid cooling", share: "not_in_this_document as a share; management cites current data-centre revenue of about Rs 2,000 cr (basis unclear)", base: "unclear", source: "concall: Pos_BLUESTARCO bullet 'Large Data Center Opportunity'; concall: Plan_BLUESTARCO bullets on data centres and margins"}
+  - {name: "Infrastructure projects (inside EMP/CACS)", what_it_does: "Infrastructure contracts; billing shrinking as no major orders are booked; cost overruns and delivery issues reported", share: "not_in_this_document", base: "n/a", source: "concall: Neg_BLUESTARCO bullet 'Shrinking Infrastructure Contribution'; concall: Plan_BLUESTARCO bullet 'Infrastructure projects are being defocused'"}
+  - {name: "Unitary products (room ACs, commercial refrigeration, US heat pump supply)", what_it_does: "Room air conditioners (extended summer, early festival stocking), commercial refrigeration (deep freezers, bottled water dispensers, storage water coolers) in degrowth, and heat pumps for the US", share: "~30.6% of Q2FY27 revenue, (d) 897.66 / 2,930.95", base: "Q2FY27 consolidated", source: "deck p.13, p.10"}
+  - {name: "Room air conditioners (inside Unitary)", what_it_does: "Room ACs; primary growth about 42% in Q2 vs industry 35% to 40%; cumulative price increases about 13% vs about 18% cost inflation", share: "not_in_this_document as a separate revenue figure", base: "n/a", source: "concall: Pos_BLUESTARCO bullet 'Robust Room AC Demand'; concall: OverallSummary_BLUESTARCO; concall: Neg_BLUESTARCO bullet 'Margin Compression'"}
+  - {name: "Commercial refrigeration (inside Unitary)", what_it_does: "Deep freezers, bottled water dispensers, storage water coolers; in degrowth; management expects about 10% H2 growth and single-digit FY growth", share: "not_in_this_document", base: "n/a", source: "deck p.13; concall: Neg_BLUESTARCO bullet 'Commercial Refrigeration Underperformance'; concall: Plan_BLUESTARCO bullet 'Commercial refrigeration remains weak'"}
+  - {name: "US heat pump supply (inside Unitary)", what_it_does: "Approved heat pump products gaining traction with a couple of US customers; supply limited; management reiterated potential of about USD 100 million of additional revenue", share: "not_in_this_document", base: "n/a", source: "deck p.12 (US heat pump supplies); concall: Pos_BLUESTARCO bullet 'U.S. Heat Pump'; concall: Plan_BLUESTARCO bullet 'U.S. heat pump supply'"}
+  - {name: "Professional equipment and industrial solutions", what_it_does: "Industrial solutions (manufacturing and testing sectors); MedTech business sold on 31-Aug-26; warranty provision write-back lifted margin", share: "~3.3% of Q2FY27 revenue, (d) 97.30 / 2,930.95", base: "Q2FY27 consolidated", source: "deck p.14, p.10"}
+  - {name: "MedTech business (sold)", what_it_does: "Sold on 31 August 2026; exceptional gain Rs 23.02 cr in Q2; consideration not in the documents read", share: "n/a (divested)", base: "n/a", source: "deck p.10 footnote, p.14"}
+  - {name: "Wholly owned subsidiary in North America and Europe", what_it_does: "Overseas subsidiary set up for North America and Europe (name and year not clear from the slide); not described further in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.5 (timeline)"}
+  - {name: "Arab Malaysian joint venture (South-East Asia)", what_it_does: "Entry into South-East Asia through a joint venture (year not clear from the slide); no figures in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.5 (timeline)"}
+  - {name: "Middle East markets", what_it_does: "Forayed into Middle East markets (timeline only); no figures in the documents read", share: "not_in_this_document", base: "n/a", source: "deck p.5 (timeline)"}
+company_leads_with:
+  - {fact: "Q2FY27 revenue from operations Rs 2,930.95 cr, +21.0% YoY (Rs 2,422.37 cr); EBITDA excl. other income Rs 202.58 cr, +10.5%; PBT before exceptionals Rs 134.28 cr, +1.6%", period: "Q2FY27", base: consolidated, source: "deck p.10"}
+  - {fact: "Net profit Rs 123.91 cr, +25.4% YoY, but includes an exceptional gain of Rs 23.02 cr on the MedTech sale. Excluding it (d) 123.91 - 23.02 = 100.89 vs 98.78, about +2.1%", period: "Q2FY27", base: consolidated, source: "deck p.10 footnote #; (d) arithmetic"}
+  - {fact: "Room AC primary growth about 42% in Q2 vs industry 35% to 40%; management says full-year room AC revenue growth could reach 25%", period: "Q2FY27 and FY27 outlook", base: "primary sales (industry basis)", source: "concall: OverallSummary_BLUESTARCO; concall: Pos_BLUESTARCO bullet 'Robust Room AC Demand'; concall: Plan_BLUESTARCO bullet 'Room air conditioner revenue growth'"}
+  - {fact: "Unitary products revenue Rs 897.66 cr, +29.4% YoY, but segment EBIT margin 2.3%, down 390 bps; RAC pricing is about 5% below cost even after the October hike", period: "Q2FY27", base: segment, source: "deck p.13; concall: Plan_BLUESTARCO bullet 'pricing remaining about 5% below costs'; concall: Neg_BLUESTARCO bullet 'Margin Compression'"}
+  - {fact: "Data centres are the main growth engine: management puts current data-centre revenue at about Rs 2,000 cr, a path to Rs 4,000 cr in three years, and standalone data-centre margins of 10% to 12%. Basis of the Rs 2,000 cr is conflicting in the concall", period: "FY27 and three-year path", base: "not stated", source: "concall: Pos_BLUESTARCO bullet 'Large Data Center Opportunity'; concall: Plan_BLUESTARCO bullets on data centres"}
+  - {fact: "Electro-mechanical projects revenue Rs 1,935.99 cr, +16.3%; EBIT margin 6.9%, down 190 bps; segment result down 9.5% on execution delays; order inflows strong", period: "Q2FY27", base: segment, source: "deck p.12"}
+  - {fact: "Net cash Rs 289.43 cr at H1FY27 against net borrowings of Rs 417.06 cr a year earlier; net worth Rs 3,486.70 cr (H1FY26 Rs 3,110.96 cr)", period: "H1FY27 vs H1FY26", base: "consolidated (deck p.2 header; p.17 not labelled)", source: "deck p.17"}
+memory_draft_check: []
+kpis:
+  - {id: revenue_from_operations, name_in_document: "Revenue from operations (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.16", kind: own, latest: {value: 2930.95, period: "Q2FY27", base: consolidated, source: "deck p.10 (Q2FY26 2,422.37)"}}
+  - {id: h1_revenue, name_in_document: "Revenue from operations, H1 (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.16", kind: own, latest: {value: 6308.87, period: "H1FY27", base: consolidated, source: "deck p.16 (H1FY26 5,404.62)"}}
+  - {id: ebitda_excl_oi, name_in_document: "EBITDA (excl. other income) (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.16", kind: own, latest: {value: 202.58, period: "Q2FY27", base: consolidated, source: "deck p.10 (Q2FY26 183.41); H1FY27 377.53 on deck p.16"}}
+  - {id: net_profit, name_in_document: "Net profit (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 123.91, period: "Q2FY27", base: consolidated, source: "deck p.10 (includes Rs 23.02 cr exceptional gain; Q2FY26 98.78)"}}
+  - {id: eps_q2, name_in_document: "EPS, not annualised (Rs)", unit: "Rs", disclosed: yes, where: "deck p.10", kind: own, latest: {value: 6.03, period: "Q2FY27", base: consolidated, source: "deck p.10 (Q2FY26 4.80)"}}
+  - {id: order_book, name_in_document: "Carried-forward order book (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.10, p.16", kind: own, latest: {value: 7229.22, period: "date not stated", base: "not stated", source: "deck p.10 (comparison shown as 30 Sep 2026: Rs 7,120.44 cr)"}}
+  - {id: emp_revenue, name_in_document: "EMP/CACS segment revenue (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 1935.99, period: "Q2FY27", base: segment, source: "deck p.12 (Q2FY26 1,664.21)"}}
+  - {id: emp_ebit_margin, name_in_document: "EMP/CACS EBIT margin (%)", unit: "%", disclosed: yes, where: "deck p.12", kind: own, latest: {value: 6.9, period: "Q2FY27", base: segment, source: "deck p.12 (Q2FY26 8.8%)"}}
+  - {id: unitary_revenue, name_in_document: "Unitary products revenue (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 897.66, period: "Q2FY27", base: segment, source: "deck p.13 (Q2FY26 693.81)"}}
+  - {id: unitary_ebit_margin, name_in_document: "Unitary EBIT margin (%)", unit: "%", disclosed: yes, where: "deck p.13", kind: own, latest: {value: 2.3, period: "Q2FY27", base: segment, source: "deck p.13 (Q2FY26 6.2%); company target at least 6.5% for FY27 (concall)"}}
+  - {id: professional_ebit_margin, name_in_document: "Professional equipment and industrial solutions EBIT margin (%)", unit: "%", disclosed: yes, where: "deck p.14", kind: own, latest: {value: 23.7, period: "Q2FY27", base: segment, source: "deck p.14 (includes warranty write-back; Q2FY26 9.6%)"}}
+  - {id: net_cash, name_in_document: "Net borrowings / (cash) (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.17", kind: own, latest: {value: -289.43, period: "H1FY27", base: "not labelled; deck p.2 says consolidated", source: "deck p.17 (H1FY26 417.06)"}}
+  - {id: net_debt_equity, name_in_document: "Net debt / equity (x)", unit: "x", disclosed: yes, where: "deck p.17", kind: own, latest: {value: -0.08, period: "H1FY27", base: "not labelled", source: "deck p.17 (H1FY26 0.13)"}}
+  - {id: net_worth, name_in_document: "Net worth (Rs cr)", unit: "Rs cr", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 3486.70, period: "H1FY27", base: "not labelled", source: "deck p.17 (H1FY26 3,110.96)"}}
+  - {id: capital_turns, name_in_document: "Capital turns (x)", unit: "x", disclosed: yes, where: "deck p.17", kind: own, latest: {value: 4.0, period: "H1FY27", base: "not labelled", source: "deck p.17 (H1FY26 4.0x)"}}
+  - {id: rac_primary_growth, name_in_document: "Room AC primary growth (YoY)", unit: "%", disclosed: yes, where: "concall Pos, OverallSummary", kind: own, latest: {value: 42, period: "Q2FY27", base: "primary sales; industry 35% to 40%", source: "concall: Pos_BLUESTARCO bullet 'Robust Room AC Demand'"}}
+  - {id: rac_cumulative_price, name_in_document: "Cumulative RAC price increases vs cost inflation (%)", unit: "%", disclosed: yes, where: "concall Neg, Plan", kind: own, latest: {value: "13 vs 18", period: "cumulative to date", base: "RAC", source: "concall: Neg_BLUESTARCO bullet 'Margin Compression'"}}
+  - {id: outsourced_product_mix, name_in_document: "Outsourced product mix (%)", unit: "%", disclosed: yes, where: "concall Plan", kind: own, latest: {value: 15, period: "current (rising to as high as 30)", base: "not stated", source: "concall: Plan_BLUESTARCO bullet 'outsourced product mix'"}}
+guidance:
+  - {item: "Unitary products EBIT margin FY27", status: given, value: "at least 6.5%, described by management as difficult but achievable; RAC margin to improve in Q3 and reach at least 6.5% in Q4 if pre-summer sales are robust", source: "concall: Plan_BLUESTARCO bullets 'Management reiterated confidence' and 'Management said the 6.5% unitary products margin target'; concall: OverallSummary_BLUESTARCO"}
+  - {item: "FY27 revenue growth", status: given, value: "about 25%: about 5% from price and about 20% from volume; upside to 25% to 30% volume growth if summer starts earlier", source: "concall: Plan_BLUESTARCO bullet 'For the full year, management believes 25% revenue growth'"}
+  - {item: "RAC revenue growth FY27", status: given, value: "up to 25% for the full year", source: "concall: Plan_BLUESTARCO bullet 'Room air conditioner revenue growth'; concall: Pos_BLUESTARCO bullet 'Robust Room AC Demand'"}
+  - {item: "Commercial refrigeration", status: given, value: "about 10% growth in H2 described as satisfactory; single-digit growth for the year; growth from Q3", source: "concall: Plan_BLUESTARCO bullet 'Commercial refrigeration remains weak'"}
+  - {item: "Electro-mechanical projects revenue", status: given, value: "growth to pick up from Q3, led by data centres and factories", source: "concall: Plan_BLUESTARCO bullet 'Electromechanical projects order booking'"}
+  - {item: "Data-centre revenue", status: given, value: "from about Rs 2,000 cr (basis unclear) to Rs 4,000 cr over three years; FY30 total revenue about Rs 20,000 cr, with about Rs 4,000 cr from data centres and Rs 6,000 to 7,000 cr from broader EMP", source: "concall: Pos_BLUESTARCO bullet 'Large Data Center Opportunity'; concall: Plan_BLUESTARCO bullet 'Data center revenue is expected to rise'"}
+  - {item: "Data-centre orders", status: given, value: "Rs 10,000 to 12,500 cr of orders may be finalised this year; order book about Rs 2,000 cr plus about Rs 2,000 cr expected; total data-centre order booking Rs 8,000 cr by 2030 (conflict)", source: "concall: Plan_BLUESTARCO bullets 'Data centers are now the main growth driver' and 'The company said its current data center order book'"}
+  - {item: "Margins by segment", status: given, value: "data-centre projects 10% to 12% standalone; broader segment guided at 7% to 7.5%; could move toward 8.5% with heavier data-centre mix", source: "concall: Plan_BLUESTARCO bullet 'Data center projects could generate 10% to 12% margins'"}
+  - {item: "Capex FY27", status: given, value: "around Rs 300 cr at the maximum, including product R&D and digital", source: "concall: Plan_BLUESTARCO bullet 'Full-year capex is guided'"}
+  - {item: "Outsourced product mix", status: given, value: "from roughly 15% now to as high as 30%", source: "concall: Plan_BLUESTARCO bullet 'The company expects the outsourced product mix'"}
+  - {item: "US heat pump revenue", status: given, value: "potential of about USD 100 million of additional revenue; no date given", source: "concall: Plan_BLUESTARCO bullet 'U.S. heat pump supply remains limited'"}
+  - {item: "Further RAC price action", status: given, value: "5% price hike from 1 October flowing into November; management says further price action may be needed if costs keep rising", source: "concall: Plan_BLUESTARCO bullets 'A September price increase' and 'Management said the October price increase'"}
+  - {item: "Dividend, buyback, net cash deployment", status: not_in_this_document, value: null, source: "deck (whole); concall Pos, Neg, Plan read for it"}
+  - {item: "Price and sale proceeds of the MedTech business", status: not_in_this_document, value: null, source: "deck p.10, p.14 (sale completed 31-Aug-26; consideration not given)"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [order_book_cover, pe_on_5y_avg_eps]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (asset-light, book value is not the earning base)"]
+  reason: "Two-thirds of revenue is projects (MEP, EPC, data-centre chillers) valued on order book and earnings against the 5-year average; the unitary product business (about 31%) is channel equipment and is carried as its own part."
+  follows: "differs from ai_dc/cooling note: note reads Blue Star on the projects segment only; here projects stay the main read (order_book_cover) but unitary products are a separate sotp part because they are over 5% of revenue and a different business type"
+  sotp_parts:
+    - {part: "Electro-mechanical projects and commercial AC systems (EMP/CACS)", method: "order_book_cover with P/E on projects EBIT", input: "segment revenue Rs 1,935.99 cr Q2 FY27 (deck p.12-14); carried-forward order book Rs 7,229.22 cr, date not stated (deck p.10, p.16)"}
+    - {part: "Unitary products (room ACs, commercial refrigeration)", method: "pe_on_5y_avg_eps on segment earnings", input: "segment revenue Rs 897.66 cr Q2 FY27 (deck p.13); segment EBIT not_in_profile"}
+  needs_input:
+    - "order_book_cover: order book in valuation_inputs but its date is not stated; metric not computed by code"
+    - "segment EBIT for projects and unitary: not_in_profile; strip warranty write-back and one-offs before using segment margin (cooling note)"
+    - "data-centre revenue vs order book of about Rs 2,000 cr: basis not settled in documents"
+    - "professional equipment (about 3%) and MedTech sale gain (Rs 23.02 cr) are one-offs; consideration not in documents"
+valuation_inputs:
+  - {fact: "Segment revenue Q2FY27: EMP/CACS Rs 1,935.99 cr (66.1%), Unitary Rs 897.66 cr (30.6%), Professional Rs 97.30 cr (3.3%); sum equals revenue Rs 2,930.95 cr exactly (d)", perimeter: "consolidated", period: "Q2FY27", source: "deck p.12, p.13, p.14, p.10"}
+  - {fact: "Net cash Rs 289.43 cr against net borrowings Rs 417.06 cr a year earlier; net worth Rs 3,486.70 cr", balance_sheet_date: "H1FY27 (30-Sep-26 implied; not labelled)", base: "consolidated per deck p.2 header; p.17 not labelled", source: "deck p.17"}
+  - {fact: "Q2FY27 exceptional gain Rs 23.02 cr on MedTech sale (H1: Rs 32.19 cr including Rs 9.17 cr property sale); MedTech sale completed 31-Aug-26; consideration not in the documents read", perimeter: "MedTech", period: "Q2FY27 and H1FY27", source: "deck p.10 footnote, p.14, p.16 footnote"}
+  - {fact: "Implied share count (d) Q2 net profit Rs 123.91 cr / EPS Rs 6.03 = about 20.55 cr shares; no fundraise in the documents read. Market cap: not in the documents read", share_count: "about 20.55 cr (d), not stated by the company", source: "deck p.10 (EPS not annualised)"}
+  - {fact: "Carried-forward order book Rs 7,229.22 cr; date of this figure not stated", perimeter: "EMP/CACS and related", source: "deck p.10, p.16"}
+  - {fact: "Data-centre current revenue about Rs 2,000 cr (concall Pos) or order book about Rs 2,000 cr (concall Plan); basis not settled in the documents", source: "concall: Pos_BLUESTARCO bullet 'Large Data Center Opportunity'; concall: Plan_BLUESTARCO bullet 'The company said its current data center order book'"}
+  - {fact: "FY30 revenue framework: about Rs 20,000 cr total; about Rs 4,000 cr data centres; Rs 6,000 to 7,000 cr broader EMP", perimeter: "management framework, FY30", source: "concall: Plan_BLUESTARCO bullet 'Blue Star indicated FY30 revenue'"}
+  - {fact: "Broker target price: no broker report in the pack", source: "not in pack"}
+break_signals:
+  - {signal: "Unitary EBIT margin 2.3% in Q2FY27, down 390 bps YoY, and segment result down 51.4% despite revenue +29.4%", source: "deck p.13"}
+  - {signal: "EMP/CACS EBIT margin 6.9%, down 190 bps YoY (8.8%); segment result down 9.5% while revenue rose 16.3%; execution delays on project billing", source: "deck p.12; concall: Neg_BLUESTARCO bullet 'Execution Delays'"}
+  - {signal: "H1FY27 EBITDA excl. other income down 1.5% YoY (Rs 377.53 cr vs Rs 383.41 cr); PBT before exceptionals down 12.1% (Rs 259.70 cr vs Rs 295.40 cr)", source: "deck p.16"}
+  - {signal: "RAC cumulative price increases about 13% vs about 18% cost inflation; earlier price increases did not stick and forced customer offers and a temporary margin crash", source: "concall: Neg_BLUESTARCO bullet 'Margin Compression and Cost Inflation Pressure'"}
+  - {signal: "Industry capacity well above demand; management does not expect competitors to show pricing discipline", source: "concall: Neg_BLUESTARCO bullet 'Competitive Pricing Pressure'; concall: Plan_BLUESTARCO bullet 'does not expect pricing discipline from competitors'"}
+  - {signal: "Commercial refrigeration in degrowth; India-made products costlier than prior Chinese imports, needing bigger price rises", source: "concall: Neg_BLUESTARCO bullet 'Commercial Refrigeration Underperformance'"}
+  - {signal: "Strong Q2 run-rate may not continue; weaker monsoon could hit Tier 3 to 5 demand; rising rates and tighter consumer finance flagged", source: "concall: Neg_BLUESTARCO bullet 'Demand Risks and Potential Growth Moderation'"}
+  - {signal: "No US data-centre participation yet: EPC not viewed as viable there and no liquid-cooling technology; CDU tie-up talks not finalised", source: "concall: Neg_BLUESTARCO bullet 'Geographic and Technology Gaps'; concall: Plan_BLUESTARCO bullet 'multiple discussions on future data center technology'"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for BLUESTARCO (`cycles/2026Q4/data/kpi/kpi_values.csv`, 51 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 2931 | 2422 (Q2 FY26) | 3378 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 203 | 182 (Q2 FY26) | 175 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 7 | 8 (Q2 FY26) | 5 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 39 | 10 (Q2 FY26) | 30 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 17 | 17 (Q2 FY26) | 13 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 68 | 43 (Q2 FY26) | 57 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 157 | 132 (Q2 FY26) | 135 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 124 | 99 (Q2 FY26) | 103 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 6.03 | 4.82 (Q2 FY26) | 4.99 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 26.3 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 809.99 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 835.14 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 534.13 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 36.5036 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue_from_operations |  | Q2FY27 | 2,930.95 | 2,422.37 (Q2FY26; p.10) | not disclosed |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-30 | extract | ok | deck p.2 titles the results consolidated; +21.0% YoY as printed; Q1 FY27 revenue not printed in deck or concall |
+| h1_revenue |  | H1FY27 | 6,308.87 | 5,404.62 (H1FY26; p.16) |  |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.16 | 2026-10-30 | extract | ok | deck p.2 titles the results consolidated; pq empty: half-year line and previous half not printed |
+| ebitda_excl_oi |  | Q2FY27 | 202.58 | 183.41 (Q2FY26; p.10) | not disclosed |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-30 | extract | ok | EBITDA excluding other income as printed; Q1 FY27 EBITDA not printed in deck or concall |
+| net_profit |  | Q2FY27 | 123.91 | 98.78 (Q2FY26; p.10) | not disclosed |  | Rs cr | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-30 | extract | ok | net profit includes exceptional gain of Rs 23.02 cr on MedTech sale (p.10 footnote); Q1 FY27 net profit not printed in deck or concall; Q2 F |
+| eps_q2 |  | Q2FY27 | 6.03 | 4.80 (Q2FY26; p.10) | not disclosed |  | Rs | consolidated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-30 | extract | ok | EPS not annualised, as printed; Q1 FY27 EPS not printed in deck or concall |
+| order_book |  | date not stated | 7,229.22 | not disclosed | not disclosed | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-10-30 | extract | ok | date of this figure not printed; deck compares it with 30 Sep 2026 figure of Rs 7,120.44 cr (p.10, also p.16); Card value 7,229.22 is undate |
+| emp_revenue |  | Q2FY27 | 1,935.99 | 1,664.21 (Q2FY26; p.12) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-10-30 | extract | ok | Electro-Mechanical Projects and Commercial Air Conditioning Systems segment revenue; Q1 FY27 segment revenue not printed in deck or concall |
+| emp_ebit_margin |  | Q2FY27 | 6.9% | 8.8% (Q2FY26; p.12) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-10-30 | extract | ok | EMP/CACS segment EBIT margin; Q2FY26 8.8% on same page; Q1 FY27 segment EBIT margin not printed in deck or concall |
+| unitary_revenue |  | Q2FY27 | 897.66 | 693.81 (Q2FY26; p.13) | not disclosed |  | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-10-30 | extract | ok | Unitary Products segment revenue; Q1 FY27 segment revenue not printed in deck or concall |
+| unitary_ebit_margin |  | Q2FY27 | 2.3% | 6.2% (Q2FY26; p.13) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-10-30 | extract | ok | Unitary Products segment EBIT margin; Q2FY26 6.2% on same page; Q1 FY27 segment EBIT margin not printed in deck or concall |
+| professional_ebit_margin |  | Q2FY27 | 23.7% | 9.6% (Q2FY26; p.14) | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.14 | 2026-10-30 | extract | ok | Professional Equipment and Industrial Solutions segment; margin helped by warranty provision write-back after MedTech sale (p.14); Q1 FY27 s |
+| net_cash |  | H1FY27 | -289.43 | 417.06 (H1FY26; p.17) |  | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-10-30 | extract | ok | net borrowings/(cash) as printed with minus sign (net cash); deck page not labelled for basis; Printed as Net Borrowings/(Cash Position) 417 |
+| net_debt_equity |  | H1FY27 | -0.08 | 0.13 (H1FY26; p.17) |  | not disclosed | x | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-10-30 | extract | ok | net debt to equity as printed; pq empty: half-year line and previous half not printed; searched deck and concall |
+| net_worth |  | H1FY27 | 3486.70 | 3110.96 (H1FY26; p.17) |  | not disclosed | Rs cr | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-10-30 | extract | ok | net worth as printed; pq empty: half-year line and previous half not printed; searched deck and concall |
+| capital_turns |  | H1FY27 | 4.0 | 4.0x (H1FY26; p.17) |  | not disclosed | x | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.17 | 2026-10-30 | extract | ok | capital turns printed as 4.0x; pq empty: half-year line and previous half not printed; searched deck and concall |
+| rac_primary_growth |  | Q2FY27 | 42% | not disclosed | not disclosed |  | % | not stated | concall/Q2FY27/OverallSummary_BLUESTARCO_Q2FY27_6aecc67dbf0d | 2026-11-05 | extract | ok | concall summary, no page; primary growth of about 42% vs industry estimate 35% to 40%; Concall gives about 42 percent primary growth for Q2  |
+| rac_cumulative_price |  | cumulative to date | 13% | not disclosed | not disclosed | not disclosed | % | not stated | concall/Q2FY27/Neg_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c4245450 | 2026-11-05 | extract | ok | concall summary, no page; cost inflation about 18% in same file; the October hike is not in the 13%; Concall gives cumulative price action o |
+| outsourced_product_mix |  | current (rising to as high as  | 15% | not disclosed | not disclosed | not disclosed | % | not stated | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | extract | ok | concall summary, no page; outsourced product mix roughly 15% now, as high as 30% expected; Concall gives 15 percent current share; no year-a |
+| dc_cooling_orders | yes | Q2 FY27 | 2,000 | not disclosed | not disclosed |  | Rs cr | not stated | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | extract | ok | concall summary, no page; current data centre order book about Rs 2,000 cr with another Rs 2,000 cr expected; Rs 10,000-12,500 cr may be fin |
+| segment_growth_margin | yes | Q2 FY27 | 16.3% | not disclosed | not disclosed |  | % | not stated | screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-10-30 | extract | ok | EMP/CACS segment revenue growth YoY; EBIT margin 6.9% on same page; commercial refrigeration not reported separately; 16.3 percent is the Q2 |
+| capacity_additions | yes | Q2 FY27 |  |  |  |  |  |  |  |  | extract | not_disclosed | searched deck and concall; no Q2 chiller or heat exchanger capacity figure printed |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_unitary_products_ebit_margin_fy27 | at least 6.5% margin for the year | FY27 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; Neg file calls the target difficult but achievable |
+| guidance_fy27_revenue_growth | 25% revenue growth is achievable for the full year, including about 5% from price increases and roughly 20% from volume | FY27 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; upside to 25% to 30% volume growth if summer starts earlier |
+| guidance_rac_revenue_growth_fy27 | as high as 25% for the full year | FY27 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; Pos file: room AC revenue growth could reach 25% for the full year |
+| guidance_commercial_refrigeration | would be pleased with about 10% growth in H2 despite current weakness | H2 FY27 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; growth from Q3 onward; still expects only single-digit growth for the year |
+| guidance_electro_mechanical_projects_revenue | revenue growth is expected to pick up from Q3 | from Q3 FY27 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; led mainly by data centres and factories; infrastructure de-emphasised |
+| guidance_data_centre_revenue | data centre revenue expected to rise from about Rs. 2,000 crore in FY27 to Rs. 4,000 crore over three years | FY27 and over three years | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; same file: FY30 total revenue around Rs. 20,000 crore, of which about Rs. 4,000 crore data centres |
+| guidance_data_centre_orders | roughly Rs. 10,000 crore to Rs. 12,500 crore of orders may be finalized this year | this year | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; data centre order book about Rs. 2,000 crore now; total data centre order booking Rs. 8,000 crore by 2030 |
+| guidance_margins_by_segment | data centre projects could generate 10% to 12% margins on a standalone basis; broader segment guided at 7% to 7.5% | not stated | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; heavier data centre mix could lift segment toward 8.5%; period not given |
+| guidance_capex_fy27 | around Rs. 300 crore at the maximum, including product R&D and digital initiatives | FY27 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page |
+| guidance_outsourced_product_mix | increase from roughly 15% currently to as high as 30% | not stated | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; period not given |
+| guidance_us_heat_pump_revenue | potential for an additional USD 100 million of revenue | not stated | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; US heat pump supply remains limited |
+| guidance_further_rac_price_action | a 5% price hike from 1 October is expected to flow through later in the month and into November | from 1 Oct 2026 | concall/Q2FY27/Plan_BLUESTARCO_Q2FY27_6aecc67dbf0d3c9c424545 | 2026-11-05 | ok | concall summary, no page; pricing still about 5% below costs after the hike, further action may be needed |
+| guidance_dividend_buyback_net_cash_deployment | not given |  |  |  | not_disclosed | searched deck and concall (Overall, Pos, Neg, Plan); no dividend, buyback or cash deployment guidance |
+| guidance_price_and_sale_proceeds_of_the_medtech_b | not given |  |  |  | not_disclosed | searched deck; MedTech sale completed 31 Aug 2026 (p.14) but consideration not printed; p.10 gives only the exceptional gain of Rs 23.02 cr |
+
+**Profile may be stale** (fetch agent, 2026-10-30): Sale of the MedTech business completed on August 31, 2026 (source screener/Q2FY27/ppt_Nov_2026.txt). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['order_book_cover', 'pe_on_5y_avg_eps']; cross-check: ['ev_ebitda_ttm', 'ltm_vs_5y_avg_eps']; not used: ['pe_ltm alone (flatters at a cycle peak)', 'pb (asset-light, book value is not the earning base)']
+- reason: Two-thirds of revenue is projects (MEP, EPC, data-centre chillers) valued on order book and earnings against the 5-year average; the unitary product business (about 31%) is channel equipment and is carried as its own part.; follows: differs from ai_dc/cooling note: note reads Blue Star on the projects segment only; here projects stay the main read (order_book_cover) but unitary products are a separate sotp part because they are over 5% of revenue and a different business type; needs input: ['order_book_cover: order book in valuation_inputs but its date is not stated; metric not computed by code', 'segment EBIT for projects and unitary: not_in_profile; strip warranty write-back and one-offs before using segment margin (cooling note)', 'data-centre revenue vs order book of about Rs 2,000 cr: basis not settled in documents', 'professional equipment (about 3%) and MedTech sale gain (Rs 23.02 cr) are one-offs; consideration not in documents']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 36102.1 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | -89.7 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 835.14 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 924.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/BLUESTARCO/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 36012.5 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 38.97 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 67.5905 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 87.43 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 20.0857 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.309 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 20.0857 (DB freeze 2026-12-04) |
+| pb | 10.5211 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.47 | % | ok | screener | stocks/BLUESTARCO/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -24,7 +225,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 534 cr; 1y / 3y TTM NI CAGR -2.206 / 6.864; quality comment: valid data
 - Net cash Rs 90 cr at 31-Mar-26 (total debt 810 - cash 900, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 835 cr at 30-Sep-26; gross debt FY21 510, FY22 554, FY23 662, FY24 243, FY25 381, FY26 810. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 10.52; P/E 67.6 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 63.8 / 47.1
+- P/B 10.52; P/E 67.6; fwd P/E 1y / 2y 63.8 / 47.1
 - Estimates: FY1 revenue growth 16.617; FY1 / FY2 EPS growth 4.726 / 41.842
 - Price: close 1,756.00; change 1m / 3m / 6m / 1y 7.9% / 17.8% / 11.1% / -0.5%; distance from 52-week high -13.5%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 36.50% (0.00 pp), MF 21.65% (0.03 pp), FII 12.29% (-0.46 pp), pledged n/a%
@@ -36,6 +237,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 100 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.1077 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.5894 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 21.6501 | >= 2.5 |
+| default probability (SDP) | 0.0295 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       value_score [cutoff: 0.49325, got: 0.4099], .
 Liquidity: avg Rs 92.8561 cr/day; % days 100; one-mil % 0.1077; max 0.5894.
@@ -58,7 +278,7 @@ Source: `stocks/BLUESTARCO/quarterly.csv` <- https://www.screener.in/company/BLU
 
 ## 3. Return since the last rebalance
 
-- ai_dc: 13.3% (2026-09-17 -> 2026-12-03); vs benchmark 7.1 pp; contribution 0.8 pp; peers (2) -9.1%; sub-sector -15.2 pp; stock-specific 22.3 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
+- ai_dc: 13.3% (2026-09-17 -> 2026-12-03); vs benchmark 7.1 pp; contribution 0.8 pp; sub-sector -15.2 pp; stock-specific 22.3 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/BLUESTARCO/Q2FY27/`)
 
@@ -222,11 +442,12 @@ Not in S3. PPT text from screener.in: `stocks/BLUESTARCO/screener/Q2FY27/ppt_Nov
 
 Blue Star pairs a genuinely accelerating data-centre order book with a core appliance business whose margin has halved, and the multiple is paying for the first while the second still does the earning. Q1 FY27 revenue rose 13.3% to Rs 3,378 cr but PBT before exceptional items fell 23.7% and PAT was Rs 103 cr, with Unitary Products EBIT margin down 290 bps to 2.9% as only ~5% of a targeted 13% price increase passed through against commodity inflation and a weaker rupee; commercial refrigeration degrew 13-15% and room AC market share ended the quarter ~30 bps lower on defensive pricing and higher promotional spend. The carried-forward order book is Rs 7,764 cr, up 13.5% YoY, with E&M Projects and Commercial AC inflow of Rs 2,435 cr, up 24%, led by data centres - ~Rs 1,500 cr of MEP already booked in FY27 against a ~Rs 3,000 cr full-year inflow target, guided to Rs 1,350-1,400 cr of revenue this year and ~Rs 2,100 cr next on shorter cycles and escalation protection - while net cash improved to Rs 900 cr from Rs 371 cr and FY26 exports ran $80-85m against $55-60m two years prior, with US shipments underway and a +$100m FY28 target. PL Capital downgraded to Accumulate on 8 August and cut its target to Rs 1,653 from Rs 1,873, resting the residual upside on that same MEP conversion and a Unitary Products margin recovery past 6.5%, while naming order-to-revenue conversion on large data-centre projects as the risk that would force a valuation and rating revision, alongside inconsistent operating cash flow and an FY27E RoCE of 20.0%; management itself guides only marginal Q2 improvement with recovery weighted to Q3/Q4, against industry capacity running near double demand. The stock trades at 62.9x trailing versus a 30.2x median and 53.6x forward on a 21.6% ROE, down 14.0% YTD but up 22.6% over three months. Avoid at this multiple; revisit if Unitary Products EBIT margin turns back above 6.5% and data-centre MEP inflow tracks the Rs 3,000 cr target.
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **DC / commercial cooling orders** (ai_dc / cooling): named DC projects; commercial projects order book. Source: concall, PPT
-- **Segment growth and margin** (ai_dc / cooling): projects / commercial refrigeration segment. Source: PPT
-- **Capacity** (ai_dc / cooling): heat exchanger / chiller capacity additions (KRN). Source: PPT
+- **DC / commercial cooling orders** (`dc_cooling_orders`, shared; ai_dc / cooling): named DC projects; commercial projects order book. row in B: 2,000 Rs cr (Q2 FY27, ok)
+- **Segment growth and margin** (`segment_growth_margin`, shared; ai_dc / cooling): projects / commercial refrigeration segment. row in B: 16.3% % (Q2 FY27, ok)
+- **Capacity** (`capacity_additions`, shared; ai_dc / cooling): heat exchanger / chiller capacity additions (KRN). row in B:   (Q2 FY27, not_disclosed)
+
 
 ## 11. Last cycle
 

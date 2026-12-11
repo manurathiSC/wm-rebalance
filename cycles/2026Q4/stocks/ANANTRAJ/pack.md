@@ -2,13 +2,14 @@
 
 **Gaps this cycle:** concall (not posted); broker (none this quarter)
 
-**Anant Raj Ltd**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ANANTRAJ/`.
+**Anant Raj Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ANANTRAJ/`.
 
 - **ai_dc** (SCNM_0027): held, start weight 6.41%; sub-sector **dc_platforms** (from universe.csv)
 
 ## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/ANANTRAJ.yaml`)
 
 Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
 
 ```yaml
 ticker: ANANTRAJ
@@ -107,49 +108,49 @@ flags:
 
 ## B. KPI values for ANANTRAJ (`cycles/2026Q4/data/kpi/kpi_values.csv`, 49 rows; the fixed quarterly fetch)
 
-Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
 
-| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
-|---|---|---|---|---|---|---|---|---|---|---|
-| code_sales |  | Q2 FY27 | 662 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
-| code_operating_profit |  | Q2 FY27 | 198 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
-| code_opm_pct |  | Q2 FY27 | 30 | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
-| code_other_income |  | Q2 FY27 | 17 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
-| code_interest |  | Q2 FY27 | 1 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
-| code_depreciation |  | Q2 FY27 | 26 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
-| code_pbt |  | Q2 FY27 | 188 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
-| code_net_profit |  | Q2 FY27 | 156 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
-| code_eps_quarter |  | Q2 FY27 | 4.36 | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
-| code_eps_ltm |  | LTM | 16.7938 | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
-| code_total_debt |  | 2026-03-31 | 680.547 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
-| code_cash_st_investments |  | 2026-09-30 | 2150.39 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
-| code_net_income_ltm |  | LTM | 599.538 | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
-| code_promoter_holding_pct |  | latest filing | 57.4246 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
-| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
-| revenue_q2 |  | Q2 FY27 | 661.53 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | revenue from operations incl. data centre income; chart p.5 shows 662 |
-| ebitda_q2 |  | Q2 FY27 | 215.37 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | EBITDA includes other income (deck note) |
-| ebitda_margin_q2 |  | Q2 FY27 | 31.72% | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | EBITDA margin as printed by company |
-| pbt_q2 |  | Q2 FY27 | 187.78 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok |  |
-| pat_q2 |  | Q2 FY27 | 156.49 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | chart p.5 shows 156 |
-| pat_margin_q2 |  | Q2 FY27 | 23.05% | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | PAT margin as printed by company |
-| dc_revenue_q2 |  | Q2 FY27 | 115.41 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | Data Center, Infrastructure and Allied services revenue |
-| dc_revenue_h1 |  | H1 FY27 | 205.41 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | Data Center, Infrastructure and Allied services revenue, H1 table |
-| revenue_h1 |  | H1 FY27 | 1,293 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.6 | 2026-10-28 | extract | ok | value from H1 chart p.6; p.8 H1 text prints 1,223.20 with garbled YoY 1,292.93 % (1,223 is the H1 FY26 chart value); chart used as it agrees |
-| ebitda_h1 |  | H1 FY27 | 418.11 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | EBITDA includes other income (deck note); chart p.6 shows 418 |
-| pat_h1 |  | H1 FY27 | 305.68 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | chart p.6 shows 306 |
-| operational_dc_capacity |  | Oct 2026 | 28 | MW IT load | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.10 | 2026-10-28 | extract | ok | two campuses operationalised; p.29 splits it as 21 MW and 7 MW |
-| dc_capacity_target_fy27 |  | FY27 target | 63 | MW IT load | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.10 | 2026-10-28 | extract | ok | expected aggregate IT load by end FY 2026-27; p.33 cites 35 MW incremental |
-| roe |  | FY26 | 9.6% | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | Return on Equity chart, FY26 bar |
-| roce |  | FY26 | 9.3% | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | Return on Capital Employed chart, FY26 bar |
-| net_debt |  | FY25 | 50 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | net debt chart; deck prints FY25 as its last bar |
-| dividend_pct_fv |  | FY26 | 50% | % of face value | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | dividend as % of face value (deck footnote) |
-| land_bank |  | Oct 2026 | ~320 | acres |  | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.14 | 2026-10-28 | extract | ok | prime debt-free land in Delhi-NCR |
-| completed_area |  | Oct 2026 | 11.30 | msf |  | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.14 | 2026-10-28 | extract | ok | completed residential and commercial projects |
-| commercial_leasable_claim |  | not stated | 1.92 | msf | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.34 | 2026-10-28 | extract | ok | deck states 1.92 million sq ft commercial leasable area, fully leased under long-term agreements |
-| dc_capacity_mw | yes | Q2 FY27 | 28 | MW | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.10 | 2026-10-28 | extract | ok | operational IT load 28 MW; 63 MW expected by end FY27 and 357 MW by FY2031-32 (p.10) |
-| dc_contracted_mw | yes | Q2 FY27 |  |  |  |  |  | extract | not_disclosed | searched deck (concall not in pack); no contracted or pre-leased MW printed |
-| dc_revenue_ebitda | yes | Q2 FY27 | 115.41 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | DC revenue Q2 FY27 (H1 205.41 Rs cr); no DC EBITDA or rent per MW printed |
-| dc_capex_funding | yes | Q2 FY27 | 4,500 | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.29 | 2026-10-28 | extract | ok | approx. direct investment for the 50 MW Andhra Pradesh DC (2 phases); funding split not printed |
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 662 | 631 (Q2 FY26) | 631 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 198 | 168 (Q2 FY26) | 183 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 30 | 27 (Q2 FY26) | 29 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 17 | 10 (Q2 FY26) | 19 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 1 | 3 (Q2 FY26) | 1 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 26 | 11 (Q2 FY26) | 16 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 188 | 164 (Q2 FY26) | 185 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 156 | 138 (Q2 FY26) | 149 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 4.36 | 4.02 (Q2 FY26) | 4.16 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 16.7938 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 680.547 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 2150.39 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 599.538 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 57.4246 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| revenue_q2 |  | Q2 FY27 | 661.53 | 631 (Q2 FY26; p.5) | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | revenue from operations incl. data centre income; chart p.5 shows 662; py from Q2FY26 bar label on p5 (rounded as printed, includes Data Cen |
+| ebitda_q2 |  | Q2 FY27 | 215.37 | 178 (Q2 FY26; p.5) | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | EBITDA includes other income (deck note); py from Q2FY26 bar label on p5; EBITDA includes other income per footnote; Q1 FY27 not printed; se |
+| ebitda_margin_q2 |  | Q2 FY27 | 31.72% | 27.76% (Q2 FY26; p.8) | not disclosed |  | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | EBITDA margin as printed by company; py from p8 text: up 395.65 bps YoY from 27.76 percent; Q1 FY27 margin not printed; searched deck only |
+| pbt_q2 |  | Q2 FY27 | 187.78 | not disclosed | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | Q2 FY26 PBT value not printed (p8 gives only 14.20 percent YoY growth); Q1 FY27 not printed; searched deck only |
+| pat_q2 |  | Q2 FY27 | 156.49 | 138 (Q2 FY26; p.5) | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | chart p.5 shows 156; py from Q2FY26 bar label on p5; Q1 FY27 not printed; searched deck only |
+| pat_margin_q2 |  | Q2 FY27 | 23.05% | 21.56% (Q2 FY26; p.8) | not disclosed |  | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | PAT margin as printed by company; py from p8 text: up 148.82 bps YoY from 21.56 percent; Q1 FY27 not printed; searched deck only |
+| dc_revenue_q2 |  | Q2 FY27 | 115.41 | not disclosed | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | Data Center, Infrastructure and Allied services revenue; Q2 FY26 Data Center revenue not printed; Q1 FY27 not printed; searched deck only |
+| dc_revenue_h1 |  | H1 FY27 | 205.41 | not disclosed |  |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | Data Center, Infrastructure and Allied services revenue, H1 table; H1 FY26 Data Center revenue not printed; pq not defined for H1 line; sear |
+| revenue_h1 |  | H1 FY27 | 1,293 | 1,223 (H1 FY26; p.6) |  |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.6 | 2026-10-28 | extract | ok | value from H1 chart p.6; p.8 H1 text prints 1,223.20 with garbled YoY 1,292.93 % (1,223 is the H1 FY26 chart value); chart used as it agrees |
+| ebitda_h1 |  | H1 FY27 | 418.11 | 339 (H1 FY26; p.6) |  |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | EBITDA includes other income (deck note); chart p.6 shows 418; py from H1FY26 bar label on p6; EBITDA includes other income; pq not defined  |
+| pat_h1 |  | H1 FY27 | 305.68 | 264 (H1 FY26; p.6) |  |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | chart p.6 shows 306; py from H1FY26 bar label on p6; pq not defined for H1 line |
+| operational_dc_capacity |  | Oct 2026 | 28 | not disclosed | not disclosed | not disclosed | MW IT load | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.10 | 2026-10-28 | extract | ok | two campuses operationalised; p.29 splits it as 21 MW and 7 MW; Year-ago or prior-quarter operational MW not printed as a same-period line ( |
+| dc_capacity_target_fy27 |  | FY27 target | 63 | not disclosed | not disclosed | not disclosed | MW IT load | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.10 | 2026-10-28 | extract | ok | expected aggregate IT load by end FY 2026-27; p.33 cites 35 MW incremental; FY27 target has no prior-period figure printed; searched deck on |
+| roe |  | FY26 | 9.6% | 10.2% (FY25; p.7) |  | 9.6% (FY26; p.7) | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | Return on Equity chart, FY26 bar; py from ROE chart FY25=10.2% on p7; pq not defined for FY line |
+| roce |  | FY26 | 9.3% | 8.8% (FY25; p.7) |  | 9.3% (FY26; p.7) | % | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | Return on Capital Employed chart, FY26 bar; py from ROCE chart FY25=8.8% on p7; pq not defined for FY line |
+| net_debt |  | FY25 | 50 | 306 (FY24; p.7) |  | not disclosed | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | net debt chart; deck prints FY25 as its last bar; py from Net Debt chart FY24=306 on p7; pq not defined for FY line; FY26 net debt not in de |
+| dividend_pct_fv |  | FY26 | 50% | 36.50% (FY25; p.7) |  |  | % of face value | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.7 | 2026-10-28 | extract | ok | dividend as % of face value (deck footnote); py from Dividend chart FY25=36.50% on p7 (percent of face value); pq not defined for FY line |
+| land_bank |  | Oct 2026 | ~320 | not disclosed | not disclosed | not disclosed | acres |  | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.14 | 2026-10-28 | extract | ok | prime debt-free land in Delhi-NCR; No year-ago or prior-quarter land bank figure printed (p14 gives ~320 acres only); searched deck only; ye |
+| completed_area |  | Oct 2026 | 11.30 | not disclosed | not disclosed | not disclosed | msf |  | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.14 | 2026-10-28 | extract | ok | completed residential and commercial projects; No year-ago or prior-quarter completed area printed (p14 gives 11.30 msf only); searched deck |
+| commercial_leasable_claim |  | not stated | 1.92 | not disclosed | not disclosed | not disclosed | msf | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.34 | 2026-10-28 | extract | ok | deck states 1.92 million sq ft commercial leasable area, fully leased under long-term agreements; Period not stated on the line and no prior |
+| dc_capacity_mw | yes | Q2 FY27 | 28 | not disclosed | not disclosed | not disclosed | MW | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.10 | 2026-10-28 | extract | ok | operational IT load 28 MW; 63 MW expected by end FY27 and 357 MW by FY2031-32 (p.10); Year-ago or prior-quarter operational DC MW not printe |
+| dc_contracted_mw | yes | Q2 FY27 |  |  |  |  |  |  |  |  | extract | not_disclosed | searched deck (concall not in pack); no contracted or pre-leased MW printed |
+| dc_revenue_ebitda | yes | Q2 FY27 | 115.41 | not disclosed | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.8 | 2026-10-28 | extract | ok | DC revenue Q2 FY27 (H1 205.41 Rs cr); no DC EBITDA or rent per MW printed; Current value copied as printed is Data Center revenue (115.41);  |
+| dc_capex_funding | yes | Q2 FY27 | 4,500 | not disclosed | not disclosed |  | Rs cr | not stated | ppt/Q2FY27/PPT_ANANTRAJ_Q2FY27_7320cc6d8ce24af6d2d73ae6.json: p.29 | 2026-10-28 | extract | ok | approx. direct investment for the 50 MW Andhra Pradesh DC (2 phases); funding split not printed; Value is the planned 4,500 Cr investment fo |
 
 **Company guidance rows** (the company's own targets; compare the numbers above with these)
 
@@ -186,9 +187,8 @@ Every number on the card must be one of these rows or a cited source. `code` row
 | ltm_vs_5y_avg_eps | 1.963 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 8.5568 (DB freeze 2026-12-04) |
 | pb | 2.7799 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
 | dividend_yield | 0.22 | % | ok | screener | stocks/ANANTRAJ/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
-| pe_median | 23.6302 | x | ok | workbook | stock_master.csv pe_median | 2026-12-02 | GICS industry group: Real Estate Management & Development |
 
-Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -208,7 +208,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 600 cr; 1y / 3y TTM NI CAGR 21.551 / 43.318; quality comment: valid data
 - Net cash Rs 1,546 cr at 31-Mar-26 (total debt 681 - cash 2,226, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 2,150 cr at 30-Sep-26; gross debt FY21 1,663, FY22 1,283, FY23 1,104, FY24 627, FY25 482, FY26 681. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 2.78; P/E 26.8 vs GICS industry-group (Real Estate Management & Development) median 23.6: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 22.2 / 17.3
+- P/B 2.78; P/E 26.8; fwd P/E 1y / 2y 22.2 / 17.3
 - Estimates: FY1 revenue growth 27.277; FY1 / FY2 EPS growth 19.687 / 53.628
 - Price: close 447.15; change 1m / 3m / 6m / 1y -0.0% / -23.9% / -18.4% / -22.4%; distance from 52-week high -31.1%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 57.42% (0.00 pp), MF 3.08% (0.05 pp), FII 10.96% (0.22 pp), pledged n/a%
@@ -220,6 +220,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 100 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0854 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.3658 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 3.0844 | >= 2.5 |
+| default probability (SDP) | 0.0594 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       change_3m [cutoff: -0.17797, got: -0.2393], quality_score [cutoff: 0.98185, got: 0.9776], rs1yr_score [cutoff: 0.7344, got: 0.656], momentum_score [cutoff: 0.70165, got: 0.5387], .
 Liquidity: avg Rs 117.1134 cr/day; % days 100; one-mil % 0.0854; max 0.3658.
@@ -242,7 +261,7 @@ Source: `stocks/ANANTRAJ/quarterly.csv` <- https://www.screener.in/company/ANANT
 
 ## 3. Return since the last rebalance
 
-- ai_dc: -24.7% (2026-09-17 -> 2026-12-03); vs benchmark -30.9 pp; contribution -1.58 pp; peers (3) 2.7%; sub-sector -3.4 pp; stock-specific -27.4 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
+- ai_dc: -24.7% (2026-09-17 -> 2026-12-03); vs benchmark -30.9 pp; contribution -1.58 pp; sub-sector -3.4 pp; stock-specific -27.4 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/ANANTRAJ/Q2FY27/`)
 

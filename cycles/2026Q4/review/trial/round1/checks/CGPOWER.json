@@ -1,0 +1,57 @@
+{
+ "ticker": "CGPOWER",
+ "verdict": "fail",
+ "checked_numbers": 40,
+ "issues": [
+  {
+   "check": 2,
+   "where": "KPI marks, own-KPI table: Semiconductor revenue (A, 'no prior quarter in pack') and Industrial EBIT margin ('Year-ago not in pack')",
+   "problem": "The card says the comparators are not in the pack, but they are on broker p.4, the page the card cites for these rows. Semiconductor revenue was marked A with no trend. Industrial margin omits that it fell YoY.",
+   "evidence": "Broker p.4 segment table (Motilal Oswal, 2026-10-25), columns 1Q FY26..2Q FY27. Semiconductor revenue 1,085 / 1,279 / 1,108 / 1,556 / 940 / 1,616 Rs m, so +26% YoY and +72% QoQ. Semiconductor EBIT -87 / -217 / -400 / -374 / -500 / -342, so worse YoY, better QoQ. Industrial EBIT margin 10.2 / 8.9 / 9.0 / 9.0 / 7.6 / 8.6, so year-ago 8.9% (-30bp YoY), +100bp QoQ. Sector mark_rule_default: G = improving YoY and QoQ. Semiconductor revenue meets the G test; the card's A has no stated basis.",
+   "fix": "Replace 'no prior quarter / year-ago not in pack' with the broker p.4 values. Re-mark semiconductor revenue on that trend (G on revenue, A on EBIT is defensible). Keep Industrial margin A but say it is -30bp YoY and +100bp QoQ."
+  },
+  {
+   "check": 3,
+   "where": "ai_dc lens: Rule result / Call / Deviation (card and JSON deviation_reason), and the card title line",
+   "problem": "The card's own facts make the mechanical rule EXIT, and the call is HOLD-REVIEW. The departure is procedurally allowed because action_rules.yaml says a differing call 'must say why in one line'. The stated reason is not a fact that removes a rule condition. 'Just outside the window' and 'real' are judgments about a rule the card has already applied correctly. HOLD-REVIEW is not among the rule file's HOLD-REVIEW triggers: no tier fall of two tiers is shown, and the tier does not rest on C/D evidence, because broker A and concall B exist. The 'real and quantified' order is a single-source broker number that the card itself says no deck or concall confirms.",
+   "evidence": "action_rules.yaml infra/ai_dc holdings EXIT: 'AI & DC tier below medium with no dated DC order in the last 2 quarters'. ai_dc.yaml theme_fit.rule: 'A low-tier name can be held only with a dated DC order in the last 2 quarters'. Last 2 quarters before Q2FY27 results = Q1 and Q2 FY27 (Apr-Sep 2026). The only dated DC order is Jan-26 (YES Securities p.1, 2026-10-24), which is Q4 FY26. Q1 and Q2 FY27 sources (concall Q1/Q2, Motilal) only name data centres as end-markets with no order or value. The title line prints 'ai_dc HOLD-REVIEW' and the EXIT reading appears only inside the ai_dc lens. action_rules.yaml marks infra and ai_dc rules as DRAFT 2026-12-09, manager to confirm; the card does not say so.",
+   "fix": "Either (a) set the ai_dc call to EXIT as the rule reads, with one line for the manager on the Jan-26 order and the window; or (b) keep HOLD-REVIEW but state the departure as fact and make it visible. Put 'mechanical rule: EXIT; card call: HOLD-REVIEW' on the title line. Give the reason as 'only dated DC order Jan-26 (Q4 FY26), outside the Q1-Q2 FY27 window; single-source (YES Sec p.1); rule is DRAFT'. Drop 'just outside' and 'real'. The decision on the window stays with the manager."
+  },
+  {
+   "check": 1,
+   "where": "KPI marks table, Order inflow row: 'Broker p.1 has a stray INR78b line'",
+   "problem": "The card describes the broker p.1 conflict wrongly and cites broker p.1 as source for +78% YoY / Rs 85 bn. Broker p.1 says the reverse, so the broker page does not support the card's figures. The concall does support them.",
+   "evidence": "Motilal Oswal p.1: 'consolidated order inflows were up 85% YoY at INR78b for the quarter'. Concall Q2FY27 Exec/Pos: consolidated order intake +78% YoY to INR 8,485 crores. Pack B row order_inflow cites broker p.1 for 78%.",
+   "fix": "Cite the concall (Pos / Exec, 2026-10-29) for +78% and Rs 8,485 cr (= Rs 85 bn). Say broker p.1 prints '85% YoY at INR78b', apparently with the two figures swapped. The conflict stays shown, not resolved."
+  },
+  {
+   "check": 8,
+   "where": "ai_dc trigger 1 and kill criteria ('second quarter running' / 'for another quarter'); Main worry",
+   "problem": "The trigger and worry do not match the card's own reading. The tier is already low, so it is not that it 'may fall below' medium. Q1 FY27 and Q2 FY27 both had no dated DC order, so Q3 FY27 would be the third quarter running, not the second. Under the strict window the EXIT condition already holds today.",
+   "evidence": "Card ai_dc 'Rule result' and 'Tier basis' (tier low; only dated order Jan-26). Trigger 1 text: 'no named DC order ... a second quarter running -> EXIT'.",
+   "fix": "Reword the worry as 'tier is low now'. Reword trigger 1 so the window is explicit, for example 'no dated, valued DC order in Q3 FY27 call or deck (Q2-Q3 FY27 window) -> EXIT', with the threshold and date kept."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes: 'P/E LTM 93.49x vs GICS Capital Goods median 26.01x'",
+   "note": "A peer-group median comparison appears on the card. It is labelled as an industry-group median, not own history, but cards do not compare with peers."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes: 'fwd P/E 1y / 2y 77.6x / 58.9x'",
+   "note": "Pack s.1 prints 77.6 / 58.9, but 77.6 is the fwd_pe_1y_smart_est value and the eligibility line shows fwd_pe_1y 77.41. The label is ambiguous; it is not a section-C number. Section C has no forward P/E."
+  },
+  {
+   "check": 10,
+   "where": "Valuation method line and section-C numbers",
+   "note": "The method is printed as 'proposed (awaiting manager approval)', matching pack section C PROPOSED. Section-C numbers match: P/E on 5y avg EPS 147.2x, LTM/5y 1.577x, PE 93.49x, EV/EBITDA 69.61x (mcap 128,402.5 cr, net cash 3,101 cr at 2026-03-31, EBITDA 1,800 cr), PB 16.11x, order-book cover 5.4x (d)."
+  },
+  {
+   "check": 10,
+   "where": "Story point 5 and valuation 'reading' ('valuation already prices a large step-up')",
+   "note": "Valuation sits in the bear case as context. It is not a mark and not the reason for either call, so it is acceptable; noted only so the coordinator can see it was looked at."
+  }
+ ]
+}

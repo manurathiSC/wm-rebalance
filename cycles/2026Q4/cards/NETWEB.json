@@ -1,306 +1,40 @@
-{
- "ticker": "NETWEB",
- "name": "Netweb Technologies India Ltd",
- "cycle": "2026Q4",
- "results_quarter": "Q2FY27",
- "built_on": "2026-12-10",
- "eligibility": {
-  "all_pass": false,
-  "failed": [
-   "liquidity_check_pass"
-  ],
-  "detail": "liq_perc_days 88.1356 vs cut-off 90; one-mil % 0.0168 (cut-off <20) and max 0.045 (cut-off <50) pass",
-  "banner": "HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90)"
- },
+{"ticker": "NETWEB", "name": "Netweb Technologies India Ltd", "cycle": "2026Q4", "results_quarter": "Q2FY27", "built_on": "2026-12-11",
+ "eligibility": {"all_pass": false, "failed": ["liquidity_check_pass"], "detail": "liq_perc_days 88.1356 vs cut-off >= 90 (1.86 pp short); size tests pass (0.0168 vs <20; 0.045 vs <50); repeat fail (May-26 per ai_dc.yaml coverage note); DB cross-check not in pack", "banner": "HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90)"},
  "marks": [
-  {
-   "kpi": "AI systems / GPU revenue",
-   "kpi_id": "ai_gpu_revenue",
-   "shared": true,
-   "mark": "G",
-   "number": "Rs 7,731 Mn (58.4% of revenue)",
-   "guidance_or_trend": "Q1 Rs 5,105.70 Mn (d +51.4% QoQ); +1,068.1% YoY",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.5, 2026-10-24"
-  },
-  {
-   "kpi": "AI Systems revenue",
-   "kpi_id": "ai_systems_revenue",
-   "shared": false,
-   "mark": "G",
-   "number": "Rs 7,731 Mn; H1 Rs 12,836 Mn",
-   "guidance_or_trend": "same row; H1 59.9% of revenue",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.5, p.10"
-  },
-  {
-   "kpi": "Order book",
-   "kpi_id": "order_book",
-   "shared": true,
-   "mark": "G",
-   "number": "Rs 26,290 Mn at 30 Sep 2026",
-   "guidance_or_trend": "Q1 Rs 25,069.35 Mn (d +4.9% QoQ)",
-   "source": "30 Sep 2026, ppt_Oct_2026.txt p.15"
-  },
-  {
-   "kpi": "Gross / EBITDA margin",
-   "kpi_id": "gross_ebitda_margin",
-   "shared": true,
-   "mark": "G",
-   "number": "operating EBITDA margin 14.9%",
-   "guidance_or_trend": "guided range 13-14%; OPM 15% Q1 FY27 and 15% Sep 2025",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.7"
-  },
-  {
-   "kpi": "Receivables and concentration",
-   "kpi_id": "receivable_days_concentration",
-   "shared": true,
-   "mark": "A",
-   "number": "receivable days 62; top 5 76.5% of H1 revenue",
-   "guidance_or_trend": "receivable days improved; top 5 FY26 62.2%",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.20, p.13"
-  },
-  {
-   "kpi": "Revenue from operations",
-   "kpi_id": "revenue_from_operations",
-   "shared": false,
-   "mark": "G",
-   "number": "Rs 13,233 Mn",
-   "guidance_or_trend": "FY27 target Rs 4,000 cr; H1 (d) 53.6% of target; +61.4% QoQ; +335.7% YoY",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.7; concall summary 2026-10-29"
-  },
-  {
-   "kpi": "Operating EBITDA margin",
-   "kpi_id": "op_ebitda_margin",
-   "shared": false,
-   "mark": "G",
-   "number": "14.9%; H1 15.1%",
-   "guidance_or_trend": "Q1 15%; year-ago 15%; guided 13-14%",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.7"
-  },
-  {
-   "kpi": "PAT",
-   "kpi_id": "pat",
-   "shared": false,
-   "mark": "G",
-   "number": "Rs 1,367 Mn; H1 Rs 2,220 Mn",
-   "guidance_or_trend": "FY26 PAT Rs 2,058 Mn; Q1 Rs 85 cr; year-ago Rs 31 cr",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.7"
-  },
-  {
-   "kpi": "PAT margin",
-   "kpi_id": "pat_margin",
-   "shared": false,
-   "mark": "A",
-   "number": "10.2% on total income",
-   "guidance_or_trend": "H1 10.3%; flat, not improving",
-   "source": "Q2 FY27, ppt_Oct_2026.txt p.7"
-  },
-  {
-   "kpi": "L1 position",
-   "kpi_id": "l1_position",
-   "shared": false,
-   "mark": "A",
-   "number": "Rs 6,525 Mn",
-   "guidance_or_trend": "Q1 Rs 8,480.47 Mn (d -23.1% QoQ)",
-   "source": "30 Sep 2026, ppt_Oct_2026.txt p.15"
-  },
-  {
-   "kpi": "Pipeline",
-   "kpi_id": "pipeline",
-   "shared": false,
-   "mark": "G",
-   "number": "Rs 111,518 Mn",
-   "guidance_or_trend": "Q1 Rs 104,100 Mn (d +7.1% QoQ); conversion guided ~60%",
-   "source": "30 Sep 2026, ppt_Oct_2026.txt p.15"
-  },
-  {
-   "kpi": "Net cash / (debt)",
-   "kpi_id": "net_cash_debt",
-   "shared": false,
-   "mark": "A",
-   "number": "net cash Rs 136 Mn",
-   "guidance_or_trend": "Mar 2026 net cash Rs 317.9 cr (DB, different basis)",
-   "source": "30 Sep 2026, ppt_Oct_2026.txt p.12"
-  },
-  {
-   "kpi": "Total borrowings",
-   "kpi_id": "total_borrowings",
-   "shared": false,
-   "mark": "A",
-   "number": "Rs 3,213 Mn",
-   "guidance_or_trend": "Mar 2026 Rs 2,717 Mn (d +18.3%)",
-   "source": "30 Sep 2026, ppt_Oct_2026.txt p.12"
-  },
-  {
-   "kpi": "Cash conversion cycle",
-   "kpi_id": "cash_conversion_cycle",
-   "shared": false,
-   "mark": "A",
-   "number": "94 days",
-   "guidance_or_trend": "guided 90-110 days; Mar 2026 84 days",
-   "source": "Sep 2026, ppt_Oct_2026.txt p.12, p.20"
-  },
-  {
-   "kpi": "Inventory days",
-   "kpi_id": "inventory_days",
-   "shared": false,
-   "mark": "A",
-   "number": "117 days",
-   "guidance_or_trend": "Mar 2026 86 days (d +31)",
-   "source": "Sep 2026, ppt_Oct_2026.txt p.20"
-  },
-  {
-   "kpi": "Top 10 customers",
-   "kpi_id": "top10_customer_share",
-   "shared": false,
-   "mark": "A",
-   "number": "85.2% of H1 revenue",
-   "guidance_or_trend": "FY26 76.4% (d +8.8 pp)",
-   "source": "H1 FY27, ppt_Oct_2026.txt p.13"
-  },
-  {
-   "kpi": "Top 5 customers",
-   "kpi_id": "top5_customer_share",
-   "shared": false,
-   "mark": "A",
-   "number": "76.5% of H1 revenue",
-   "guidance_or_trend": "FY26 62.2% (d +14.3 pp)",
-   "source": "H1 FY27, ppt_Oct_2026.txt p.13"
-  },
-  {
-   "kpi": "Repeat customer revenue",
-   "kpi_id": "repeat_customer_revenue",
-   "shared": false,
-   "mark": "G",
-   "number": "94.4% of H1 revenue",
-   "guidance_or_trend": "FY26 75.6%",
-   "source": "H1 FY27, ppt_Oct_2026.txt p.13"
-  },
-  {
-   "kpi": "New customers onboarded",
-   "kpi_id": "new_customers_onboarded",
-   "shared": false,
-   "mark": "A",
-   "number": "49 in H1 FY27",
-   "guidance_or_trend": "FY26 131; FY25 147; FY24 171; concall says 449, deck used",
-   "source": "H1 FY27, ppt_Oct_2026.txt p.13"
-  },
-  {
-   "kpi": "ROCE annualised",
-   "kpi_id": "roce_annualised",
-   "shared": false,
-   "mark": "A",
-   "number": "38.6%",
-   "guidance_or_trend": "no prior value in pack",
-   "source": "Sep 2026, ppt_Oct_2026.txt p.12"
-  },
-  {
-   "kpi": "ROE annualised",
-   "kpi_id": "roe_annualised",
-   "shared": false,
-   "mark": "A",
-   "number": "31.4%",
-   "guidance_or_trend": "no prior value in pack; workbook FY26 derived ROE 32.9%",
-   "source": "Sep 2026, ppt_Oct_2026.txt p.12"
-  }
+  {"kpi": "AI systems / GPU revenue", "kpi_id": "ai_gpu_revenue", "shared": true, "mark": "G", "number": "Rs 7,731 Mn (58.4% of revenue)", "guidance_or_trend": "py/pq not disclosed in B; +1,068.1% YoY (deck p.5); Q1 FY27 5,105 Mn (d 12,836-7,731), +51.4% QoQ (d); no guidance", "source": "Q2 FY27, deck p.5/p.10, 2026-10-24"},
+  {"kpi": "Order book", "kpi_id": "order_book", "shared": true, "mark": "G", "number": "Rs 26,290 Mn at 30-Sep-2026", "guidance_or_trend": "pq 25,069.35 Mn (pack s.4), +4.9% (d); order book + L1 32,815 vs 33,549.82 Mn", "source": "deck p.15, 2026-10-24"},
+  {"kpi": "Gross / EBITDA margin", "kpi_id": "gross_ebitda_margin", "shared": true, "mark": "A", "number": "14.9% operating EBITDA margin", "guidance_or_trend": "py 15.0%, pq 14.7%; management around 14%", "source": "deck p.7/p.11, 2026-10-24"},
+  {"kpi": "Receivables and concentration", "kpi_id": "receivable_days_concentration", "shared": true, "mark": "A", "number": "62 receivable days; top 5 = 76.5%", "guidance_or_trend": "py/pq not disclosed; top 5 76.5% vs 62.2% FY26", "source": "deck p.20, p.13"},
+  {"kpi": "Revenue from operations", "kpi_id": "revenue_from_operations", "shared": false, "mark": "G", "number": "Rs 13,233 Mn", "guidance_or_trend": "py 3,037; pq 8,197; FY27 target Rs 4,000 cr, H2 needs 18,570 Mn (d 40,000-21,430)", "source": "deck p.7/p.11, 2026-10-24"},
+  {"kpi": "Operating EBITDA margin", "kpi_id": "op_ebitda_margin", "shared": false, "mark": "A", "number": "14.9%", "guidance_or_trend": "py 15.0%; pq 14.7%", "source": "deck p.11"},
+  {"kpi": "AI Systems revenue", "kpi_id": "ai_systems_revenue", "shared": false, "mark": "G", "number": "Rs 7,731 Mn", "guidance_or_trend": "as ai_gpu_revenue", "source": "deck p.5"},
+  {"kpi": "L1 position", "kpi_id": "l1_position", "shared": false, "mark": "A", "number": "Rs 6,525 Mn", "guidance_or_trend": "pq 8,480.47 Mn (pack s.4), -23.1% (d)", "source": "deck p.15"},
+  {"kpi": "Pipeline", "kpi_id": "pipeline", "shared": false, "mark": "G", "number": "Rs 111,518 Mn", "guidance_or_trend": "pq 104,100 Mn (pack s.4), +7.1% (d); conversion about 60%", "source": "deck p.15"},
+  {"kpi": "Top 10 customer share", "kpi_id": "top10_customer_share", "shared": false, "mark": "A", "number": "85.2% (H1 FY27)", "guidance_or_trend": "FY26 76.4%; py H1 not disclosed", "source": "deck p.13"},
+  {"kpi": "Top 5 customer share", "kpi_id": "top5_customer_share", "shared": false, "mark": "A", "number": "76.5% (H1 FY27)", "guidance_or_trend": "FY26 62.2%", "source": "deck p.13"},
+  {"kpi": "Repeat customer revenue", "kpi_id": "repeat_customer_revenue", "shared": false, "mark": "A", "number": "94.4% (H1 FY27)", "guidance_or_trend": "FY26 75.6%", "source": "deck p.13"},
+  {"kpi": "New customers onboarded", "kpi_id": "new_customers_onboarded", "shared": false, "mark": "A", "number": "49 (H1 FY27, deck)", "guidance_or_trend": "FY26 131; concall Pos file says 449 (conflict, deck used)", "source": "deck p.13"},
+  {"kpi": "ROCE annualised", "kpi_id": "roce_annualised", "shared": false, "mark": "n/d", "number": "38.6% (Sep 2026)", "guidance_or_trend": "no py/pq row in B; not marked", "source": "deck p.12"},
+  {"kpi": "ROE annualised", "kpi_id": "roe_annualised", "shared": false, "mark": "A", "number": "31.4% (Sep 2026)", "guidance_or_trend": "workbook derived ROE FY26 32.9%", "source": "deck p.12; pack s.1"},
+  {"kpi": "PAT margin", "kpi_id": "pat_margin", "shared": false, "mark": "A", "number": "10.2% on total income", "guidance_or_trend": "py 10.3%; pq 10.3%", "source": "deck p.11"},
+  {"kpi": "Cash conversion cycle", "kpi_id": "cash_conversion_cycle", "shared": false, "mark": "A", "number": "94 days (Sep 2026)", "guidance_or_trend": "guidance 90-110 days; Mar-26 84, +10 days (d)", "source": "deck p.12/p.20"},
+  {"kpi": "Inventory days", "kpi_id": "inventory_days", "shared": false, "mark": "A", "number": "117 days", "guidance_or_trend": "Mar-26 86, +31 days (d)", "source": "deck p.20"},
+  {"kpi": "Net cash / debt", "kpi_id": "net_cash_debt", "shared": false, "mark": "A", "number": "net cash Rs 136 Mn (30-Sep-2026)", "guidance_or_trend": "Mar-26 not in B; FY-end DB basis differs", "source": "deck p.12"},
+  {"kpi": "Total borrowings", "kpi_id": "total_borrowings", "shared": false, "mark": "A", "number": "Rs 3,213 Mn", "guidance_or_trend": "Mar-26 2,717, +496 Mn (d), +18.3% (d)", "source": "deck p.12"},
+  {"kpi": "Cash flow", "kpi_id": "cash_flow", "shared": false, "mark": "n/d", "number": "no quarterly or H1 row", "guidance_or_trend": "FY26 CFO 171 cr vs NI 206 cr (pack s.1)", "source": "pack s.1 workbook"},
+  {"kpi": "Net profit (low weight)", "kpi_id": "code_net_profit", "shared": false, "mark": "G", "number": "Rs 137 cr", "guidance_or_trend": "py 31 (Q2 FY26); pq 85 (Q1 FY27)", "source": "quarterly.csv 2026-12-09; deck p.11"}
  ],
- "return": {
-  "since": "2026-09-17",
-  "to": "2026-12-03",
-  "return_pct": -2.4,
-  "vs_benchmark_pp": -8.6,
-  "stock_specific_pp": -4.5,
-  "cause": "no single cause found; coincident dated items: 2026-11-06 fall attributed to global AI/tech sell-off and valuation worries (partly sector-wide), 2026-11-11 Equirus working-capital remark; sub-sector part -4.0 pp"
- },
- "valuation": {
-  "status": "proposed",
-  "primary": "pe_on_5y_avg_eps, order_book_cover (cross-check ev_ebitda_ttm, receivable_days, roce)",
-  "numbers": "mcap Rs 25,132.6 cr (2026-12-02); P/E LTM 68.69x vs industry-group median 44.04x; P/E on 5y avg EPS 254.03x; LTM EPS 63.89 vs 5y mean 16.6428 (3.839x); fwd P/E 58.5/47.5; P/B 34.75x; EV/EBITDA TTM 48.37x (FY-end net cash) or (d) 48.96x with deck net cash Rs 13.6 cr; order book / TTM revenue (d) 0.71x",
-  "reading": "valuation method proposed (awaiting manager approval); context only: price needs EPS to stay about 3.8x its 5-year average and H2 billing to hold although the FY27 target implies H2 below H1"
- },
- "gaps": [
-  "no Q2FY27 broker report",
-  "deck not in S3 (screener.in text used)",
-  "pledge not_found",
-  "capex plan, dividend, physical AI/quantum monetisation not disclosed",
-  "H1 FY27 operating cash flow not found",
-  "conflicts: new customers 49 (deck, used) vs 449 (concall); unutilised QIP Rs 4,256 Mn (deck) vs ~Rs 403 cr (concall); CCC comparison date",
-  "DB cash Rs 1,133.69 cr (2026-09-30) vs deck free cash Rs 3,464 Mn: large gap, deck used, row not overwritten",
-  "net cash Mar 2026 Rs 317.9 cr vs Sep 2026 Rs 13.6 cr: basis may differ",
-  "no DC revenue / MW disclosed; tier rests on AI Systems share",
-  "prior-cycle status of liquidity fail and independent DB cross-check not in pack",
-  "no last-cycle thesis/card/decision log (setup quarter)"
- ],
- "lenses": [
-  {
-   "portfolio": "ai_dc",
-   "role": "held",
-   "start_weight_pct": 6.89,
-   "subsector": "compute_it",
-   "theme_fit": {
-    "passes": true,
-    "tier": "pure_play",
-    "grades": {
-     "concall": "B",
-     "ppt": "B",
-     "broker": "D",
-     "news": "C"
-    },
-    "quote": "global cloud service providers (CSPs), data centre operators, enterprises, and Neocloud providers are expanding GPU-intensive infrastructure to support the growing computational demands of AI training, inference and other AI-driven applications, with India emerging as an important destination; also 'AI-ready DC expansion driving sovereign private cloud demand' and private cloud/HCI supplied 'to colocation operators, cloud providers and enterprises'",
-    "source": "ppt_Oct_2026.txt (Q2 FY27) p.5 and p.14; tier measure is AI Systems share 58.4% of Q2 revenue (p.5)"
-   },
-   "mechanical_call": "HOLD-REVIEW",
-   "rule_fired": "any hard check fails (liquidity_check_pass 88.14 vs 90)",
-   "call": "HOLD-REVIEW",
-   "deviation_reason": "",
-   "why": "record delivery against guidance with no red marks; AI Systems revenue +1,068.1% YoY and order book up QoQ",
-   "worry": "working capital and customer concentration (CCC 94, inventory days 117, top 5 at 76.5%) in a lumpy business, plus the liquidity hard-check fail",
+ "return": {"since": "2026-09-17", "to": "2026-12-03", "return_pct": -2.4, "vs_benchmark_pp": -8.6, "stock_specific_pp": -4.5, "cause": "No single company-specific cause found; news 06-Nov-2026 attributes a 7% one-day / 15% seven-day fall to a global AI/tech sell-off and valuation concerns (partly sector-driven); 8% rebound on 11-Nov-2026; sub-sector -4.0 pp"},
+ "valuation": {"status": "proposed", "primary": "pe_on_5y_avg_eps, order_book_cover (cross-check ev_ebitda_ttm, receivable_days, roce)", "numbers": "mcap Rs 25,132.6 cr; P/E LTM 68.69x; P/E on 5y avg EPS 254.03x; EV/EBITDA TTM 48.37x (48.96x with Sep-26 deck net cash, d); P/B 34.75x; order book 1.23x H1 revenue (d); all 02-Dec-2026", "reading": "Price assumes H1 FY27 profit level repeats and grows; H2 target Rs 1,857 cr is below H1 Rs 2,143 cr; context only"},
+ "gaps": ["No Q2 FY27 broker report (BOS/BRS NA); broker views from news", "Deck not in S3; screener.in PPT text used", "py/pq not disclosed in B for ai_systems_revenue, order_book, l1_position, pipeline, borrowings, CCC, inventory days, ROCE, ROE, customer shares; Q1 values from pack s.4 summary", "No H1 FY27 cash flow in pack", "new_customers_onboarded: deck 49 vs concall Pos file 449 (deck used)", "Net cash deck Rs 136 Mn vs DB cash Rs 1,133.69 cr at 30-Sep-2026 not reconciled", "Pledge not_found (blank = none reported)", "Capex plan, dividend, physical AI / quantum monetisation not disclosed", "DB liquidity_check cross-check not in pack; no prior card or register (setup quarter)"],
+ "lenses": [{"portfolio": "ai_dc", "role": "held", "start_weight_pct": 6.89, "subsector": "compute_it",
+   "theme_fit": {"passes": true, "tier": "pure_play (proposed; AI systems 58.4% of Q2 revenue; DC-labelled share only about 5.0% of H1, so medium on a strict view)", "grades": {"concall": "B", "ppt": "B", "broker": "D", "news": "C"}, "quote": "Global cloud providers, CSPs, data center operators, and enterprises are expected to continue expanding GPU-intensive infrastructure for AI training and inference, with India emerging as a key destination.", "source": "concall Plan_NETWEB_Q2FY27 json, Q2 FY27, bullet 2 (no page number), 2026-10-29; deck p.10"},
+   "mechanical_call": "HOLD-REVIEW", "rule_fired": "any hard check fails: liquidity_check_pass, liq_perc_days 88.1356 vs cut-off 90", "call": "HOLD-REVIEW", "deviation_reason": "",
+   "why": "AI-system revenue and order book are growing and FY27 guidance is kept, but the hard check fails and cash, inventory and concentration marks are thin.",
+   "worry": "Top 10 customers 85.2% of H1 revenue plus CCC 94 days and borrowings up 18.3%, at 68.7x LTM earnings.",
    "vs_weakest": "",
    "triggers": [
-    {
-     "text": "Cash conversion cycle above the 90-110 day guide, or inventory days above 117 with borrowings above Rs 3,213 Mn, at Q3 FY27 results",
-     "kpi": "Cash conversion cycle",
-     "kpi_id": "cash_conversion_cycle",
-     "kpi_shared": false,
-     "threshold": "CCC above 110 days",
-     "date": "Q3 FY27 results",
-     "action": "REVIEW"
-    },
-    {
-     "text": "Order book falls below Rs 26,290 Mn, or FY27 Rs 4,000 cr revenue target cut or withdrawn",
-     "kpi": "Order book",
-     "kpi_id": "order_book",
-     "kpi_shared": true,
-     "threshold": "below Rs 26,290 Mn or guide cut",
-     "date": "Q3 FY27 results",
-     "action": "REVIEW"
-    },
-    {
-     "text": "Top 10 customer share above 85.2% together with receivable days above 62",
-     "kpi": "Receivables and concentration",
-     "kpi_id": "receivable_days_concentration",
-     "kpi_shared": true,
-     "threshold": "top 10 above 85.2% and receivable days above 62",
-     "date": "Q3 FY27 results",
-     "action": "REVIEW"
-    }
-   ],
-   "thesis": {
-    "line": "India's sovereign AI and HPC systems maker; AI Systems is 58.4% of Q2 FY27 revenue, a pure-play AI-compute supplier inside data centres",
-    "drivers": [
-     "AI Systems revenue growth (ai_gpu_revenue)",
-     "order book and pipeline conversion (order_book, pipeline)",
-     "operating margin 13-15% (gross_ebitda_margin)",
-     "cash conversion cycle inside 90-110 days (cash_conversion_cycle)"
-    ],
-    "kill_criteria": [
-     "FY27 revenue target cut or withdrawn",
-     "order book falls two quarters running",
-     "CCC above 110 days with borrowings rising",
-     "AI & DC tier below medium"
-    ],
-    "status": "proposed",
-    "proposed_new": ""
-   }
-  }
- ]
-}
+    {"text": "Cash conversion cycle above 110 days (top of 90-110 guide)", "kpi": "Cash conversion cycle", "kpi_id": "cash_conversion_cycle", "kpi_shared": false, "threshold": "> 110 days", "date": "14-Feb-2027", "action": "REVIEW"},
+    {"text": "Order book below Rs 26,290 Mn at 31-Dec-2026, or FY27 Rs 4,000 cr revenue target cut", "kpi": "Order book", "kpi_id": "order_book", "kpi_shared": true, "threshold": "< 26,290 Mn or guidance cut", "date": "14-Feb-2027", "action": "REVIEW"},
+    {"text": "Top 10 customer share above 85.2% for FY27, or FY27 revenue below Rs 4,000 cr", "kpi": "Top 10 customer share", "kpi_id": "top10_customer_share", "kpi_shared": false, "threshold": "> 85.2% or revenue < Rs 4,000 cr", "date": "30-May-2027", "action": "REVIEW"}],
+   "thesis": {"line": "India's high-end compute maker (AI GPU systems, HPC, private cloud) riding sovereign-AI and DC compute demand", "drivers": ["AI systems revenue and share (ai_gpu_revenue)", "Order book and L1 converting at about 60% (order_book, pipeline)", "Operating EBITDA margin around 14-15% (gross_ebitda_margin)", "Working capital inside 90-110 days (cash_conversion_cycle)"], "kill_criteria": ["FY27 revenue target cut together with order book below Rs 26,290 Mn", "CCC above 110 days for two quarters", "Operating EBITDA margin below 13%"], "status": "proposed", "proposed_new": ""}}]}

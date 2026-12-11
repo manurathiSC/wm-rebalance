@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Content *)",
+      "PowerShell(Select-String *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Select-Object *)",
+      "PowerShell(Format-Table *)",
+      "PowerShell(Measure-Object *)",
+      "mcp__claude_ai_Claude_Docs__guide",
+      "mcp__claude_ai_Claude_Docs__read",
+      "mcp__claude-artifacts__guide"
+    ]
+  }
+}

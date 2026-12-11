@@ -1,0 +1,318 @@
+{
+ "ticker": "POWERGRID",
+ "name": "Power Grid Corporation of India Limited",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-11",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass (workbook 2026-12-02): liquidity days 100 (>=90), MF 12.7626 (>=2.5), SDP 0.1169 (<0.2), pledge n/a; soft flags only: in_psu, quality_score 0.8592 vs 0.98185, ltg_score 0.55131 vs 0.638753",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Capex and capitalisation",
+   "kpi_id": "capex_capitalisation",
+   "shared": true,
+   "mark": "A",
+   "number": "Q2 capex Rs 9,099 cr; Q2 capitalisation Rs 4,023 cr; H1 capitalisation Rs 9,300 cr",
+   "guidance_or_trend": "py capex 8,404 (Q2 FY26) +8.3% (d); FY27 capex 37,000-40,000, capitalisation 25,000-30,000; H1 is 31.0-37.2% of capitalisation guide (d), back-ended",
+   "source": "ppt_Nov_2026.txt p.7, 2026-11-03; pack s.8 news 2026-11-03"
+  },
+  {
+   "kpi": "Project wins (TBCB)",
+   "kpi_id": "project_wins_tbcb",
+   "shared": true,
+   "mark": "G",
+   "number": "H1 FY27 annual tariff Rs 8,107 cr (definition_changed: H1 to 31-Oct-26)",
+   "guidance_or_trend": "py not disclosed; Q1 won 6 of 19; pipeline Rs 67,233 cr",
+   "source": "ppt_Nov_2026.txt p.12, p.14, 2026-11-03"
+  },
+  {
+   "kpi": "System availability",
+   "kpi_id": "availability",
+   "shared": true,
+   "mark": "G",
+   "number": "99.81% H1 FY27",
+   "guidance_or_trend": "py 99.83% (H1 FY26); above 99.75% incentive level",
+   "source": "ppt_Nov_2026.txt p.5, p.8, 2026-11-03"
+  },
+  {
+   "kpi": "DPU (InvIT)",
+   "kpi_id": "dpu",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "none",
+   "source": "row dpu not_disclosed"
+  },
+  {
+   "kpi": "Leverage (net debt / EBITDA)",
+   "kpi_id": "leverage",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not printed",
+   "guidance_or_trend": "none",
+   "source": "row leverage not_disclosed"
+  },
+  {
+   "kpi": "Transmission charges",
+   "kpi_id": "transmission_charges",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 11,191 cr",
+   "guidance_or_trend": "py 10,736 (+4.2% d); pq 10,905 (+2.6% d)",
+   "source": "ppt_Nov_2026.txt p.16"
+  },
+  {
+   "kpi": "Total income",
+   "kpi_id": "total_income",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 12,055 cr",
+   "guidance_or_trend": "py 11,670 (+3.3% d); pq 11,697 (+3.1% d)",
+   "source": "ppt_Nov_2026.txt p.16"
+  },
+  {
+   "kpi": "EBITDA gross margin",
+   "kpi_id": "ebitda_gross_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 10,166 cr",
+   "guidance_or_trend": "py 9,880 (+2.9% d); pq 9,612 (+5.8% d)",
+   "source": "ppt_Nov_2026.txt p.16"
+  },
+  {
+   "kpi": "Lines commissioned",
+   "kpi_id": "commissioned_ckm",
+   "shared": false,
+   "mark": "A",
+   "number": "981 ckm Q2 FY27",
+   "guidance_or_trend": "py, pq not disclosed; H1 2,616 so Q1 1,635 (d)",
+   "source": "ppt_Nov_2026.txt p.6; pack s.4"
+  },
+  {
+   "kpi": "Transformation commissioned",
+   "kpi_id": "commissioned_mva",
+   "shared": false,
+   "mark": "G",
+   "number": "14,600 MVA Q2 FY27",
+   "guidance_or_trend": "py, pq not disclosed; H1 25,100 so Q1 10,500 (d)",
+   "source": "ppt_Nov_2026.txt p.6; pack s.4"
+  },
+  {
+   "kpi": "Tripping per line",
+   "kpi_id": "tripping_per_line",
+   "shared": false,
+   "mark": "A",
+   "number": "0.17 H1 FY27",
+   "guidance_or_trend": "unchanged from H1 FY26 (py value not printed)",
+   "source": "ppt_Nov_2026.txt p.8"
+  },
+  {
+   "kpi": "Receivable days",
+   "kpi_id": "receivable_days",
+   "shared": false,
+   "mark": "G",
+   "number": "10.54 days",
+   "guidance_or_trend": "py 15.16; pq 12.11",
+   "source": "ppt_Nov_2026.txt p.15"
+  },
+  {
+   "kpi": "Realisation rate",
+   "kpi_id": "realisation_rate",
+   "shared": false,
+   "mark": "A",
+   "number": "102.1% H1 FY27",
+   "guidance_or_trend": "py 102.7% (H1 FY26)",
+   "source": "ppt_Nov_2026.txt p.15"
+  },
+  {
+   "kpi": "Works in hand",
+   "kpi_id": "works_in_hand",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2.20 lakh cr at 30-Sep-26",
+   "guidance_or_trend": "py, pq not in B; broker says +45% YoY (QS BOS, 2026-12-01)",
+   "source": "ppt_Nov_2026.txt p.13"
+  },
+  {
+   "kpi": "Bidding pipeline",
+   "kpi_id": "bidding_pipeline",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 67,233 cr at 31-Oct-26",
+   "guidance_or_trend": "py, pq not disclosed; level only",
+   "source": "ppt_Nov_2026.txt p.14"
+  },
+  {
+   "kpi": "Debt : equity",
+   "kpi_id": "debt_equity_split",
+   "shared": false,
+   "mark": "A",
+   "number": "59:41 at 30-Sep-26",
+   "guidance_or_trend": "py 58:42; pq not disclosed",
+   "source": "ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "Net worth",
+   "kpi_id": "net_worth",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,06,748 cr",
+   "guidance_or_trend": "py 98,932 (+7.9% d)",
+   "source": "ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "Return on net worth H1",
+   "kpi_id": "roe_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "6.99% H1 FY27 (not annualised)",
+   "guidance_or_trend": "py 7.27% (H1 FY26)",
+   "source": "ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "EPS H1",
+   "kpi_id": "eps_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 8.03",
+   "guidance_or_trend": "py 7.74 (H1 FY26)",
+   "source": "ppt_Nov_2026.txt p.19"
+  },
+  {
+   "kpi": "CRISIL ESG",
+   "kpi_id": "esg_crisil",
+   "shared": false,
+   "mark": "n/d",
+   "number": "66 (Sep-26)",
+   "guidance_or_trend": "py, pq not disclosed",
+   "source": "ppt_Nov_2026.txt p.23"
+  },
+  {
+   "kpi": "PAT consolidated (low weight)",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,867 cr",
+   "guidance_or_trend": "py 3,566 (+8.4% d); pq 3,598 (+7.5% d)",
+   "source": "ppt_Nov_2026.txt p.16"
+  },
+  {
+   "kpi": "PAT H1 (low weight)",
+   "kpi_id": "pat_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 7,465 cr",
+   "guidance_or_trend": "py 7,197 (+3.7% d)",
+   "source": "ppt_Nov_2026.txt p.16"
+  },
+  {
+   "kpi": "PAT standalone (low weight)",
+   "kpi_id": "pat_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 3,819 cr",
+   "guidance_or_trend": "py 3,555 (+7.4% d); pq 3,411 (+12.0% d); helped by Rs 345 cr subsidiary dividends",
+   "source": "ppt_Nov_2026.txt p.18"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 0.5,
+  "vs_benchmark_pp": -6.2,
+  "stock_specific_pp": 5.1,
+  "cause": "no single dated cause isolated; Q2 results and Rs 3 interim dividend 2026-11-02/03 and six TBCB wins 2026-11-02 fall in the window, link not tested (sub-sector -11.4 pp)"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pb_vs_regulated_roe (cross-check pe_on_5y_avg_eps, dividend_yield)",
+  "numbers": "mcap Rs 2,60,184 cr (2026-12-02); P/B 2.59 (2.44 d on deck net worth 30-Sep-26); P/E LTM 16.06; P/E on 5y avg EPS 17.01; dividend yield 3.32% (2026-12-09); EV/EBITDA 11.19; net debt Rs 1,37,001 cr (d, 30-Sep-26 debt 1,51,207 less cash 14,206) vs 1,31,937 at 31-Mar-26",
+  "reading": "allowed RoE not in pack so P/B vs regulated RoE not computed; question is what return 2.4-2.6x book needs given H1 RoNW 6.99% (not annualised)"
+ },
+ "gaps": [
+  "dpu and leverage not disclosed",
+  "py/pq not disclosed for commissioned_ckm, commissioned_mva, works_in_hand, bidding_pipeline, tripping_per_line, project_wins_tbcb",
+  "pledge not_found (blank = none)",
+  "allowed RoE, dividend plan, tariff outlook, net debt plan not in documents",
+  "guidance history to count misses not in pack",
+  "H1 capex 16,864 and capitalisation 9,300 from news items, not deck extract",
+  "project_wins_tbcb definition_changed (H1 to 31-Oct-26)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 11.55,
+   "subsector": "transmission",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "core transmission 92.8% of Q2 FY27 total income (d 11,191 / 12,055)",
+    "source": "ppt_Nov_2026.txt p.16; profile template_fit"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R, no hard check fails, no governance event",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "every core mark is G or A; collections and availability strong; order book and capex guide moved up",
+   "worry": "capitalisation back-ended (H1 Rs 9,300 cr of Rs 25,000-30,000 cr guide) with land-compensation cost risk",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 capitalisation below Rs 7,850 cr (d, 15,700/2) without reiterating the Rs 25,000 cr low end, or capitalisation guide cut",
+     "kpi": "Capex and capitalisation",
+     "kpi_id": "capex_capitalisation",
+     "kpi_shared": true,
+     "threshold": "Q3 capitalisation < 7,850 cr or guide cut",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Consolidated transmission charges YoY at or below zero in Q3 FY27 (Q2 +4.2% d; standalone H1 -1%)",
+     "kpi": "Transmission charges",
+     "kpi_id": "transmission_charges",
+     "kpi_shared": false,
+     "threshold": "YoY <= 0%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Debt:equity at 61:39 or worse, or debt growth above 11.2% (d) YoY",
+     "kpi": "Debt : equity",
+     "kpi_id": "debt_equity_split",
+     "kpi_shared": false,
+     "threshold": "D:E >= 61:39 (now 59:41)",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Regulated transmission compounder: works in hand and pipeline convert into capitalisation and regulated base, protected by high availability and fast collections",
+    "drivers": [
+     "capitalisation converting works in hand (capex_capitalisation)",
+     "order wins refilling the pipeline (project_wins_tbcb, bidding_pipeline)",
+     "availability above incentive level (availability)",
+     "collections and profit growth (receivable_days, pat)"
+    ],
+    "kill_criteria": [
+     "capitalisation guide cut with core mark R in two quarters",
+     "availability below 99.75%",
+     "two core KPIs R",
+     "governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

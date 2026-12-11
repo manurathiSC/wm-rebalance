@@ -138,14 +138,12 @@ stages:
       qs_as_of: 3
     kpis_to_extract: 178
   review_plan:
-    ran_at: '2026-12-10T17:49:13'
+    ran_at: '2026-12-11T12:55:11'
     portfolios:
-    - metal
-    - realty
     - infra
     - ai_dc
-    stocks: 49
-    groups: 15
+    stocks: 25
+    groups: 13
   funnel:
     ran_at: '2026-12-09T13:32:54'
     portfolios:
@@ -239,17 +237,17 @@ stages:
     note: 'pull run via pull.pull() directly; the stage-0 input re-check needs the
       G: Drive share, which is not on this machine'
   subsector_workbook:
-    ran_at: '2026-12-10T17:42:05'
+    ran_at: '2026-12-11T11:59:05'
     subsectors: 24
     kpi_values_found: true
     kpi_values_rows: 5754
     outputs: subsectors/<p>/<sub>/ (6 CSVs + xlsx), subsectors/index.csv
     note: macro.csv rows are 'to fetch' (no web in this build)
   kpi_fetch:
-    ran_at: '2026-12-10T17:41:57'
+    ran_at: '2026-12-11T12:54:46'
     outputs: data/kpi/kpi_values.csv, recheck.csv
-    scope: tickers
-    tickers: 80
+    scope: holdings_infra_aidc
+    tickers: 25
     rows: 5754
     by_method_status:
       code/not_disclosed: 15
@@ -262,6 +260,7 @@ stages:
     recheck: 0
     not_found_after_recheck: 0
     no_extract_file: 0
+    comparator_blanked: 1
     skipped_no_profile: []
   trial_s2:
     ran_at: '2026-12-10T18:10:08'

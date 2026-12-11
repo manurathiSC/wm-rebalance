@@ -1,0 +1,394 @@
+{
+ "ticker": "CGPOWER",
+ "name": "CG Power and Industrial Solutions",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-10",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks = 1 (pass); soft fails: pe 93.49 vs 92.69, fwd_pe_1y 77.41 vs 74.03, value_score 0.2784 vs 0.49325",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "+78% YoY, Rs 85 bn",
+   "guidance_or_trend": "power systems +137%; broker p.1 stray INR78b line vs concall Rs 8,485 cr",
+   "source": "B Q2 FY27 broker p.1; concall Pos 2026-10-29"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 236 bn, +58% YoY; book-to-bill 1.73x (d 23,646/13,700)",
+   "guidance_or_trend": "standalone book 21,820 vs Q1 17,333 cr, +25.9% QoQ (d)",
+   "source": "B Sep-26 broker p.1; pack s.2, s.4"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+30.1% YoY",
+   "guidance_or_trend": "Jun-26 +14%, Sep-25 +21%",
+   "source": "B Q2 FY27 broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "14.2%",
+   "guidance_or_trend": "Jun-26 12.1% (d), Sep-25 12.9% (d)",
+   "source": "B Q2 FY27 broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "G",
+   "number": "T3 +10,000 MVA to 75,000, Rs 680 m",
+   "guidance_or_trend": "12-15 months; Sehore commissioned Sep-26 in 13 months",
+   "source": "B broker p.2; concall Plan"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "",
+   "source": "B Q2 FY27 not_disclosed"
+  },
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed as a number",
+   "guidance_or_trend": "",
+   "source": "B Q2 FY27 not_disclosed"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "G",
+   "number": "inflow Rs 85 bn; book Rs 236 bn +58%",
+   "guidance_or_trend": "",
+   "source": "B broker p.1"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "G",
+   "number": "+3,600 breaker units to 10,800",
+   "guidance_or_trend": "6-9 months from 2026-10-23",
+   "source": "B broker p.2"
+  },
+  {
+   "kpi": "Consolidated revenue",
+   "kpi_id": "consolidated_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 38,015 m",
+   "guidance_or_trend": "Sep-25 Rs 29,230 m; +30.1%",
+   "source": "B broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "Consolidated EBITDA",
+   "kpi_id": "consolidated_ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 5,396 m",
+   "guidance_or_trend": "Sep-25 Rs 3,770 m; +43.1% (d)",
+   "source": "B broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "EBITDA margin (broker)",
+   "kpi_id": "consolidated_ebitda_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "14.2%",
+   "guidance_or_trend": "as ebitda_margin",
+   "source": "B broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "Power systems order book",
+   "kpi_id": "power_systems_order_book",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 190 bn, +81% YoY",
+   "guidance_or_trend": "",
+   "source": "B broker p.1"
+  },
+  {
+   "kpi": "Power systems EBIT margin",
+   "kpi_id": "power_systems_ebit_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "25.1%",
+   "guidance_or_trend": "guided sustain or improve; year ago 20.7%",
+   "source": "B broker p.4 (2026-10-25); concall Pos"
+  },
+  {
+   "kpi": "Industrial EBIT margin",
+   "kpi_id": "industrial_ebit_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "8.6%",
+   "guidance_or_trend": "broker +100bp QoQ; concall 9.4% PBIT, +60bp; year-ago not in pack",
+   "source": "B broker p.4 (2026-10-25); concall Exec"
+  },
+  {
+   "kpi": "Standalone sales",
+   "kpi_id": "standalone_sales",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,505 cr, +32% YoY",
+   "guidance_or_trend": "Q1 Rs 3,061 cr; +14.5% QoQ (d)",
+   "source": "B concall OverallSummary"
+  },
+  {
+   "kpi": "Standalone PBT",
+   "kpi_id": "standalone_pbt",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 602 cr, +47% YoY",
+   "guidance_or_trend": "margin 17.2% vs 15.4%",
+   "source": "B concall OverallSummary"
+  },
+  {
+   "kpi": "PBT margin consolidated",
+   "kpi_id": "consolidated_pbt_margin_concall",
+   "shared": false,
+   "mark": "G",
+   "number": "14.7%",
+   "guidance_or_trend": "13.3% a year ago",
+   "source": "B concall Pos"
+  },
+  {
+   "kpi": "Semiconductor revenue",
+   "kpi_id": "semiconductor_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,616 m",
+   "guidance_or_trend": "no guidance; no prior quarter in pack",
+   "source": "B broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "Semiconductor EBIT",
+   "kpi_id": "semiconductor_ebit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs -342 m (-21.2%)",
+   "guidance_or_trend": "no company guidance; FY28 breakeven is broker view",
+   "source": "B broker p.4 (2026-10-25)"
+  },
+  {
+   "kpi": "Operating cash flow H1",
+   "kpi_id": "ocf_h1",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 3.1 bn, -30% YoY",
+   "guidance_or_trend": "FY26 CFO 702 cr vs FY25 944 cr (workbook); not a core KPI",
+   "source": "B broker p.1"
+  },
+  {
+   "kpi": "Company RoCE",
+   "kpi_id": "roce_company",
+   "shared": false,
+   "mark": "A",
+   "number": "25% to 27%",
+   "guidance_or_trend": "basis conflict: broker p.12 FY26 20.9%, FY27E 18.9%",
+   "source": "B concall Pos"
+  },
+  {
+   "kpi": "Reported PAT (low weight)",
+   "kpi_id": "consolidated_reported_pat",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 4,120 m, +44% YoY (d)",
+   "guidance_or_trend": "Sep-25 net profit Rs 284 cr",
+   "source": "B broker p.4 (2026-10-25); pack s.2"
+  },
+  {
+   "kpi": "PBT (low weight)",
+   "kpi_id": "consolidated_pbt",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 5,592 m, +44% YoY (d)",
+   "guidance_or_trend": "Sep-25 Rs 388 cr",
+   "source": "B broker p.4 (2026-10-25); pack s.2"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16 (infra) / 2026-09-17 (ai_dc)",
+  "to": "2026-12-03",
+  "return_pct": -3.5,
+  "vs_benchmark_pp": -10.2,
+  "stock_specific_pp": -6.6,
+  "cause": "Partial: MPCB closure directive for Chhatrapati Sambhajinagar plant 2026-11-05, shares -4 to -4.3% that day; rest no cause found. ai_dc lens: -6.3%, -12.5 pp vs benchmark, stock-specific -5.9 pp."
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pe_on_5y_avg_eps, order_book_cover",
+  "numbers": "pe_on_5y_avg_eps 147.2x; ltm_vs_5y_avg_eps 1.577x; pe_ltm 93.49x vs GICS Capital Goods median 26.01x; ev_ebitda_ttm 69.61x (net cash Rs 3,101 cr at 2026-03-31); pb 16.11x; mcap/order book 5.4x (d); workbook 2026-12-02",
+  "reading": "Price needs a large earnings step-up (workbook FY2 EPS growth 58.5%) while FY27E free cash flow is negative; method awaiting manager approval"
+ },
+ "gaps": [
+  "No Q2FY27 investor deck posted",
+  "working_capital_days and dc_orders not_disclosed",
+  "Sep-26 net debt not in pack (FY-end used); pledge not found",
+  "No numeric company guidance",
+  "Industrial margin 8.6% (broker) vs 9.4% (concall); RoCE 25-27% (concall) vs 20.9% FY26 (broker)",
+  "MPCB order: segment and impact not in any source"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 5.65,
+   "subsector": "heavy_electrical",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "include list config/sectors/infra.yaml heavy_electrical; power systems 46.5% and industrial 49.1% of segment revenue (d, broker p.4)"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R, no hard check fail, theme fit holds, no governance event on accounts",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Every core KPI is G on own trend; order book 1.73x TTM sales and new capacity arriving.",
+   "worry": "Open MPCB plant-closure order (impact undisclosed) and weak cash conversion (H1 OCF 43% of profit, d).",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Power systems EBIT margin below Q1FY27 level at Q3 FY27 results",
+     "kpi": "Power systems EBIT margin",
+     "kpi_id": "power_systems_ebit_margin",
+     "kpi_shared": false,
+     "threshold": "below 23%",
+     "date": "Q3 FY27 results",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 operating cash flow below FY26",
+     "kpi": "Operating cash flow",
+     "kpi_id": "ocf_h1",
+     "kpi_shared": false,
+     "threshold": "FY27 CFO below Rs 702 cr (FY26, workbook)",
+     "date": "FY27 results (Q4 FY27)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Kavach approval not received or industrial margin falls",
+     "kpi": "Industrial EBIT margin",
+     "kpi_id": "industrial_ebit_margin",
+     "kpi_shared": false,
+     "threshold": "no approval by 2026-12-31, or margin below 8.6%",
+     "date": "Q3 FY27",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "T&D equipment maker converting a record order book via new capacity at about 25% power-systems margin, carrying a pre-profit semiconductor venture.",
+    "drivers": [
+     "order conversion (order_book, revenue_growth)",
+     "power-systems margin near 25% (power_systems_ebit_margin)",
+     "capacity on time (capacity_expansion)",
+     "cash conversion (ocf_h1)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "power-systems margin below 20.7% with inflow falling YoY",
+     "MPCB closure lasting and large enough to cut Industrial revenue"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  },
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 7.44,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "B",
+     "ppt": "D",
+     "broker": "A",
+     "news": "D"
+    },
+    "quote": "In Jan'26, CG secured its single largest order worth INR9bn from the US for supplying power transformers to be installed in Tallgrass' hyperscale data center (YES Securities); concall: order mix broad-based across utilities, AI-related demand, data centers",
+    "source": "YES Securities Main_CGPOWER_Q2FY27_3ca37bb0 p.1 (2026-10-24); concall Exec_CGPOWER_Q2FY27 (2026-10-29)"
+   },
+   "mechanical_call": "EXIT",
+   "rule_fired": "tier below medium with no dated DC order in the last 2 quarters (only dated order is Jan-26, Q4 FY26)",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "Jan-26 order is just outside the two-quarter window and is real and quantified; window reading and EXIT left to the manager.",
+   "why": "Strong business that sells into DC projects, but the DC share is not measured.",
+   "worry": "DC exposure is not disclosed in any number; tier may fall below the medium-or-better rule.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "No named, valued DC order in Q3 FY27 call or deck, second quarter running",
+     "kpi": "DC orders",
+     "kpi_id": "dc_orders",
+     "kpi_shared": true,
+     "threshold": "no named DC order with value",
+     "date": "Q3 FY27 results",
+     "action": "EXIT"
+    },
+    {
+     "text": "EBITDA margin below Q1FY27 level (talent-cost pressure in subsidiaries)",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "below 12.1%",
+     "date": "Q3 FY27 results",
+     "action": "REVIEW"
+    },
+    {
+     "text": "S3 EHV breaker capacity to 10,800 units not complete",
+     "kpi": "Capacity",
+     "kpi_id": "capacity_additions",
+     "kpi_shared": true,
+     "threshold": "not complete by about July-27 (6-9 months from 2026-10-23)",
+     "date": "2027-07",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "DC-linked demand for transformers and switchgear inside a wider T&D upcycle; DC evidence thin.",
+    "drivers": [
+     "dc_orders",
+     "order_inflow_book",
+     "capacity_additions",
+     "ebitda_margin"
+    ],
+    "kill_criteria": [
+     "tier stays low with no dated DC order for another quarter",
+     "EBITDA margin below 12.1%"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

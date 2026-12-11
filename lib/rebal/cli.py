@@ -29,7 +29,11 @@
   subsector-workbook  map step 10: per sub-sector / layer folder cycles/<c>/subsectors/<p>/<sub>/ (6 CSVs + xlsx) [--portfolio infra,ai_dc] [--subsector a,b]
   kpi-pack   revision step 9: one extraction pack per stock (fixed form header + source text) ->
              cycles/<c>/data/kpi/packs/<T>.txt; freezes each profile to stocks/<T>/profile.yaml
-             [--tickers T1,T2] [--scope holdings_infra_aidc|holdings|can_add]
+             [--tickers T1,T2] [--scope holdings_infra_aidc|holdings|can_add] [--mode values|comparators|pye]
+             --mode comparators: short form (only rows that already have a value) -> packs_cmp/<T>.txt; answers go to
+             extract_cmp/<T>.csv and kpi-fetch overlays them (py_* = year ago, pq_* = previous quarter, pye_* = last year-end)
+             --mode pye: only the point-in-time / ratio rows -> packs_pye/<T>.txt; answers go to extract_pye/<T>.csv
+             (pye_* only) and kpi-fetch overlays them
   kpi-fetch  revision step 9: code rows + the agents' extract rows + page check by code -> data/kpi/kpi_values.csv,
              recheck.csv [--tickers] [--scope]
   status     print cycles/<c>/status.yaml
@@ -87,6 +91,7 @@ def main(argv=None):
     ap.add_argument("--subsector", default="", help="subsector-workbook: comma list of sub-sector / layer ids (default: all)")
     ap.add_argument("--group", default="", help="profile-pack: only this coverage.csv group (holding | can_add); subsector-pack: a review group id or all")
     ap.add_argument("--scope", default="holdings_infra_aidc", help="kpi-pack / kpi-fetch: holdings_infra_aidc | holdings | can_add")
+    ap.add_argument("--mode", default="values", choices=["values", "comparators", "pye"], help="kpi-pack: values (default) | comparators | pye")
     ap.add_argument("--cycle", required=True)
     ap.add_argument("--tickers", default="", help="pull: extra comma-separated tickers (candidates)")
     ap.add_argument("--refresh", action="store_true", help="pull: re-download files already on disk; workbook / db-freeze: re-freeze")
@@ -164,11 +169,11 @@ def main(argv=None):
             ts, skipped = kpi.scope_tickers(c, a.scope, tk)
             for t, why in skipped:
                 print(f"SKIP {t}: {why}")
-            res, outdir = kpi.build_packs(c, ts)
+            res, outdir = kpi.build_packs(c, ts, a.mode)
             print(f"{'ticker':<12}{'input_plan':<18}{'lines':>6}{'est_tokens':>11}  missing")
             for r in res:
                 print(f"{r['ticker']:<12}{r['input_plan']:<18}{r['lines']:>6}{r['est_tokens']:>11}  {r['missing'] or '-'}")
-            print(f"{len(res)} packs, ~{sum(r['est_tokens'] for r in res)} tokens -> {outdir.relative_to(config.ROOT)}; profiles frozen to stocks/<T>/profile.yaml")
+            print(f"{len(res)} packs, ~{sum(r['est_tokens'] for r in res)} tokens -> {outdir.relative_to(config.ROOT)}" + ("; profiles frozen to stocks/<T>/profile.yaml" if a.mode == "values" else ""))
         else:
             summ, counts, rech, out = kpi.fetch(c, a.scope, tk)
             print(f"{summ['rows']} rows for {summ['tickers']} stocks -> {out.relative_to(config.ROOT)}")

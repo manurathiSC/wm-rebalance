@@ -2,9 +2,208 @@
 
 **Gaps this cycle:** ppt (not posted)
 
-**Adani Ports and Special Economic Zone Ltd**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ADANIPORTS/`.
+**Adani Ports and Special Economic Zone Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ADANIPORTS/`.
 
 - **infra** (SCTR_0005): held, start weight 6.61%; sub-sector **ports** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/ADANIPORTS.yaml`)
+
+Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: ADANIPORTS
+status: approved
+approved_on: 2026-12-10
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json", kind: broker, period: "Q2 FY27 update; FY25 to FY29E financials; Dec-27 / Dec-28E valuation", doc_date: 2026-12-06}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.txt", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.txt", kind: concall_summary (Evos BV acquisition call), period: "Q2 FY27 / Evos transaction", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json", kind: concall_summary_pos, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json", kind: concall_summary_pos (Evos), period: "Evos transaction", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json", kind: concall_summary_neg, period: "Q2 FY27", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Neg_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json", kind: concall_summary_neg (Evos), period: "Evos transaction", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefba.json", kind: concall_summary_plan, period: "FY27 H2 and FY27 guidance", doc_date: 2026-11-02}
+  - {path: "cycles/2026Q4/stocks/ADANIPORTS/concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce5685.json", kind: concall_summary_plan (Evos), period: "Evos transaction", doc_date: 2026-11-02}
+business_type: volume_asset_owner
+template_fit: partly_fits
+template_fit_reason: "Ports are volume x tariff (fits). Logistics (trucking, freight forwarding, ICDs) and marine (138 vessels) are manpower and asset-light services, not port assets. Evos BV (liquid storage, take-or-pay, CPI-linked contracts) fits contracted_cash_flow more than volume_asset_owner. No revenue split by business is in the pack except international ports."
+template_fit_source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (segment bullets); concall: Pos_ADANIPORTS_Q2FY27_6aef (Evos); broker p.1"
+segments:
+  - {name: "Domestic ports", what_it_does: "Port terminals on India's coasts: Mundra, Hazira, Dhamra, Kattupalli, Ennore, Krishnapatnam, Paradip (18 MT expansion completed), Vizhinjam (see separate line)", share: "Q2 FY27 revenue up 13% YoY; level not in documents; EBITDA margin 72.5%", base: "consolidated segment, Q2 FY27", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Domestic Port Network bullet)"}
+  - {name: "Domestic port volumes", what_it_does: "Volume (mntpa) of domestic ports", share: "FY26 451 mntpa; FY27E 474 mntpa (broker estimate); total 500 mntpa FY26 with international 49", base: "volume, FY26 actual per chart", source: "broker p.2 (Exhibit 1 chart)"}
+  - {name: "International ports", what_it_does: "Colombo (CWIT, automated terminal, doubling 1.6 to 3.2 mn TEU), Australia, Tanzania (berth extension planned), Haifa (war-related drag)", share: "16.2% of Q2 FY27 consolidated revenue (d) 1,839 / 11,340; 12.9% of EBITDA (d) 878 / 6,807", base: "Q2 FY27 consolidated", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (International Ports bullet); concall: Plan_ADANIPORTS_Q2FY27_6aea (Colombo, Australia, Tanzania bullets)"}
+  - {name: "International port volumes", what_it_does: "Volume (mntpa) of international ports", share: "FY26 49 mntpa; FY27E 94 mntpa (broker estimate)", base: "volume", source: "broker p.2 (Exhibit 1 chart)"}
+  - {name: "Logistics", what_it_does: "Trucking, integrated freight forwarding, ICDs (Virochan Nagar, Malur), EXIM yards, empty-yard and warehouse integration; asset-light and manpower-led", share: "Q2 FY27 revenue up 21% YoY; level not in documents", base: "Q2 FY27 consolidated segment", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Logistics bullets); concall: Plan_ADANIPORTS_Q2FY27_6aea (logistics bullet)"}
+  - {name: "Marine", what_it_does: "Vessel fleet (138 vessels), offshore logistics, subsea solutions", share: "Q2 FY27 revenue up 57%, EBITDA up 32% YoY; level not in documents", base: "Q2 FY27 consolidated segment", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Logistics and Marine bullet)"}
+  - {name: "Container terminals (Mundra CT5 and others)", what_it_does: "CT5 at Mundra expected to start operations in coming weeks (as of 2 Nov 2026); Mundra transshipment mix to return to 20-22% after CT5", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (CT5 bullets)"}
+  - {name: "Karanja Terminal and Logistics (KTLPL)", what_it_does: "Acquired 100% under IBC (NCLT Mumbai approval); multipurpose terminal at Karanja Creek, Raigad; 5 mntpa today; plan to double to 10 mntpa with Rs 20 bn+ over 10 years; no rail connection yet; described as the 17th domestic port", share: "not_in_this_document (acquisition completed per broker)", base: "n/a", source: "broker p.1 (Deal contours); broker p.3 (Exhibit 7)"}
+  - {name: "Vizhinjam (AVVPL)", what_it_does: "Vizhinjam port, Phase 2 scheduled for delivery by December 2028, on track per management; shown as a separate line in the broker SOTP", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (Vizhinjam bullet); broker p.4 (Exhibit 10)"}
+  - {name: "Dry bulk and coastal coal", what_it_does: "Coal and iron-ore handling; Dhamra iron-ore exports hit by an export ban after a vessel incident; coastal coal share lower at discharge ports; rail-sea-rail strategy", share: "not_in_this_document", base: "n/a", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Dry Bulk bullet); concall: Plan_ADANIPORTS_Q2FY27_6aea (coastal coal bullet)"}
+  - {name: "SEZ, land and warehousing", what_it_does: "Mundra empty-container yard on 120 acres (full), plans for 200 more acres and an integrated warehouse; industrial-zone development at Krishnapatnam and Dhamra", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Commercial Monetization bullet); concall: Plan_ADANIPORTS_Q2FY27_6aea (SEZ bullet)"}
+  - {name: "Evos BV (European liquid storage; agreed to acquire 100%)", what_it_does: "Eight port-based liquid terminals in five countries; take-or-pay, CPI-linked contracts with Tier-1 customers; blending and distribution; capacity from about 5.5 to 11.5 million cubic metres", share: "CY25 revenue EUR 392 mn; EBITDA margin 56%; not in APSEZ revenue yet (pending closing)", base: "Evos CY25 (not APSEZ)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef (Evos); concall: Pos_ADANIPORTS_Q2FY27_6aef (Evos bullets)"}
+  - {name: "GMB (Pipavav) concession", what_it_does: "Concession process progressing; comfort letter issued to Pipavav", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (GMB bullet)"}
+company_leads_with:
+  - {fact: "Q2 FY27 consolidated revenue Rs 11,340 cr, up 24% YoY; EBITDA Rs 6,807 cr, up 23% (d) margin 60.0%", period: "Q2 FY27", base: "consolidated", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea"}
+  - {fact: "FY27 guidance raised: revenue Rs 44,000-46,000 cr and EBITDA Rs 26,000-26,500 cr, each up Rs 1,000 cr; capex guidance up Rs 3,000 cr", period: "FY27", base: "consolidated (company guidance)", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (first bullet); concall: Pos_ADANIPORTS_Q2FY27_6aea (Broad-Based bullet)"}
+  - {fact: "Evos BV (100%) agreed: enterprise value EUR 2.56 bn, equity EUR 1.18 bn; CY25 revenue EUR 392 mn; 56% EBITDA margin; all-cash, debt-funded", period: "CY25 (Evos); transaction agreed", base: "Evos standalone", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef; concall: Pos_ADANIPORTS_Q2FY27_6aef"}
+  - {fact: "International ports Q2 revenue Rs 1,839 cr, up 71%; EBITDA Rs 878 cr, more than tripled; margin 47.7% vs 24.2% a year ago", period: "Q2 FY27", base: "international ports segment", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (International Ports bullet)"}
+  - {fact: "Karanja Terminal (KTLPL) acquisition completed: 100% for about Rs 6.8 bn upfront cash under IBC; plan to invest Rs 20 bn+ over 10 years to take capacity from 5 to 10 mntpa", period: "completed (broker dated 2026-12-06)", base: "KTLPL standalone", source: "broker p.1 (Deal contours); broker p.3 (Exhibit 6)"}
+  - {fact: "Domestic ports revenue up 13% YoY with EBITDA margin 72.5%; Marine revenue up 57%, EBITDA up 32%, fleet 138 vessels; Logistics revenue up 21%", period: "Q2 FY27", base: "segment", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}
+  - {fact: "Second-half drivers named by management: CT5 (Mundra), Colombo and Vizhinjam; volume and cost visibility described as largely in hand", period: "H2 FY27", base: "company outlook", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (second-half bullets); concall: Pos_ADANIPORTS_Q2FY27_6aea (Visible Second-Half bullet)"}
+kpis:
+  - {id: consolidated_revenue, name_in_document: "Consolidated revenue", unit: "Rs cr", disclosed: yes, where: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea", kind: own, latest: {value: 11340, period: "Q2 FY27", base: consolidated, source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: consolidated_ebitda, name_in_document: "EBITDA", unit: "Rs cr", disclosed: yes, where: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea; Pos_ADANIPORTS_Q2FY27_6aea", kind: own, latest: {value: 6807, period: "Q2 FY27", base: consolidated, source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: international_revenue, name_in_document: "International ports revenue", unit: "Rs cr", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea (International Ports bullet)", kind: own, latest: {value: 1839, period: "Q2 FY27", base: "international ports", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: international_ebitda, name_in_document: "International ports EBITDA", unit: "Rs cr", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea (International Ports bullet)", kind: own, latest: {value: 878, period: "Q2 FY27", base: "international ports", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: domestic_ebitda_margin, name_in_document: "Domestic ports EBITDA margin", unit: "%", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Domestic Port Network bullet)", kind: own, latest: {value: 72.5, period: "Q2 FY27", base: "domestic ports", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: domestic_revenue_growth, name_in_document: "Domestic ports revenue growth", unit: "% YoY", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea", kind: own, latest: {value: 13, period: "Q2 FY27", base: "domestic ports", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: logistics_revenue_growth, name_in_document: "Logistics revenue growth", unit: "% YoY", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea", kind: own, latest: {value: 21, period: "Q2 FY27", base: "logistics", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: marine_revenue_growth, name_in_document: "Marine revenue growth", unit: "% YoY", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea", kind: own, latest: {value: 57, period: "Q2 FY27", base: "marine", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: fleet_vessels, name_in_document: "Fleet", unit: "vessels", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Logistics and Marine bullet)", kind: own, latest: {value: 138, period: "Q2 FY27 (as stated)", base: "marine", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea"}}
+  - {id: net_debt_to_ebitda, name_in_document: "Net debt to EBITDA", unit: "x", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Strong Balance Sheet bullet); concall: Pos_ADANIPORTS_Q2FY27_6aef; concall: Plan_ADANIPORTS_Q2FY27_6aef", kind: own, latest: {value: 1.8, period: "not stated (bullet: over the past two years)", base: "not stated", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (see flags for other figures)"}}
+  - {id: pro_forma_net_debt_to_ebitda_evos, name_in_document: "Pro forma net debt/EBITDA after Evos", unit: "x", disclosed: yes, where: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef; Plan_ADANIPORTS_Q2FY27_6aef", kind: own, latest: {value: 2.76, period: "pro forma at closing", base: "pro forma", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef"}}
+  - {id: capacity_target_mntpa, name_in_document: "Port capacity target", unit: "bn tonnes per year", disclosed: yes, where: "concall: Pos_ADANIPORTS_Q2FY27_6aea; broker p.2 (Exhibit 1)", kind: own, latest: {value: 1, period: "by FY31 (slightly ahead of 2031 if on track)", base: "company target", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Strategic Capacity bullet)"}}
+guidance:
+  - {item: "FY27 revenue", status: given, value: "Rs 44,000-46,000 cr (raised by Rs 1,000 cr)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea; Plan_ADANIPORTS_Q2FY27_6aea (first bullet)"}
+  - {item: "FY27 EBITDA", status: given, value: "Rs 26,000-26,500 cr (raised by Rs 1,000 cr); margin guidance is assumption-based, not formulaic", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea; Plan_ADANIPORTS_Q2FY27_6aea (margin bullet)"}
+  - {item: "FY27 capex", status: given, value: "raised by Rs 3,000 cr, focused on India (Mundra, Dhamra, Hazira, Vizhinjam); absolute FY27 capex figure not in the pack", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea; Plan_ADANIPORTS_Q2FY27_6aea (capex bullets)"}
+  - {item: "Port capacity", status: given, value: "1 bn tonnes per year by FY31, potentially slightly ahead of 2031", source: "concall: Pos_ADANIPORTS_Q2FY27_6aea (Strategic Capacity bullet); Plan_ADANIPORTS_Q2FY27_6aea (CT5 bullet)"}
+  - {item: "Vizhinjam Phase 2", status: given, value: "delivery by December 2028; no change to timeline", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (Vizhinjam bullet)"}
+  - {item: "Colombo", status: given, value: "CWIT Phase 2 doubles capacity to 3.2 mn TEU; improved realization and cost efficiency expected to be sustainable", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (Colombo bullets)"}
+  - {item: "International ports margin by entity", status: given, value: "no entity-by-entity margin view yet (1-2 more quarters); Australia stable in a 1-2% band; Tanzania broadly constant", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (international portfolio bullet)"}
+  - {item: "Mundra transshipment mix", status: given, value: "back to about 20-22% after CT5 starts", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (Mundra transshipment bullet)"}
+  - {item: "Logistics margin", status: given, value: "around current levels (manpower-led, no material machine or fuel cost)", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (logistics margin bullet)"}
+  - {item: "Evos leverage", status: given, value: "pro forma net debt/EBITDA 2.76x at closing, back to about 2.5x (target) by end-FY27; another bullet says 'next year' (see flags)", source: "concall: Plan_ADANIPORTS_Q2FY27_6aef (first bullet); concall: OverallSummary_ADANIPORTS_Q2FY27_6aef"}
+  - {item: "Evos ROCE", status: given, value: "about 7% now; double-digit in 2-3 years without incremental capex", source: "concall: Pos_ADANIPORTS_Q2FY27_6aef (Return and Deleveraging bullet); concall: OverallSummary_ADANIPORTS_Q2FY27_6aef"}
+  - {item: "Evos financing", status: given, value: "local-currency debt at about 4.5% cost of capital; no capacity capex planned near term", source: "concall: Plan_ADANIPORTS_Q2FY27_6aef (financing and capex bullets)"}
+  - {item: "Evos closing", status: given, value: "regulatory approvals and works council consultation to begin immediately; detailed plan after due diligence and closing", source: "concall: Plan_ADANIPORTS_Q2FY27_6aef (first and business-plan bullets)"}
+  - {item: "Acquisition pipeline", status: given, value: "more than 20 international opportunities under evaluation; only accretive deals; focus on container and liquid assets in developed markets", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (international bullets); concall: Plan_ADANIPORTS_Q2FY27_6aef (pipeline bullet)"}
+  - {item: "Fiscal PAT and EBITDA margin beyond FY27", status: not_in_this_document, value: null, source: "concall: OverallSummary and Plan read for both calls; broker p.1 and p.5 contain broker forecasts, not company guidance"}
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3, 2026-12-10"
+  primary: [ev_ebitda_ttm]
+  cross_check: [ev_per_tonne, pe_on_5y_avg_eps]
+  not_used: ["pb (book is historic cost; default)", "ev_ebitda_ttm on current EV with Evos in the EBITDA or the deal debt left out (Evos not closed, not in consolidated)"]
+  reason: "A port owner earns on volume through long-life assets, so EV/EBITDA is the main measure; capacity per tonne is a cross-check, and the pending Evos deal and the non-port lines are separate parts."
+  follows: "infra/ports note section 4 (SOTP for multi-segment owners)"
+  sotp_parts:
+    - {part: "Ports (domestic and international)", method: "ev_ebitda_ttm on consolidated port EBITDA", input: "Q2 FY27 international ports EBITDA share (deck-based segment data); domestic split not_in_profile"}
+    - {part: "Logistics and marine", method: "EV/EBITDA on segment EBITDA", input: "not_in_profile (segment levels not in documents; broker SOTP EBITDA is an estimate)"}
+    - {part: "Evos BV (European liquid storage, not yet closed)", method: "EV/EBITDA on the deal, shown apart from consolidated EV", input: "EV EUR 2.56 bn, equity EUR 1.18 bn, CY25 EBITDA margin 56% (concall: OverallSummary_ADANIPORTS_Q2FY27); web facts carry URL and date and do not become KPI values"}
+  needs_input: ["ev_per_tonne: port capacity in the profile (volumes only), metric not computed by code", "sotp_parts: logistics and marine segment EBITDA, domestic port split", "Evos: closing date and acquisition debt; consolidated EV excludes it until closing"]
+valuation_inputs:
+  - {fact: "Broker target price Rs 2,300 (previous Rs 2,200), dated 2026-12-06; target date printed as Dec-27 on p.1 and valuation on Dec-28E on p.4 (see flags)", share_count: "n/a", source: "broker p.1 (header and TP box); broker p.4 (Exhibit 10); broker p.6 (recommendation history)"}
+  - {fact: "Report price Rs 1,917 at 2026-12-06; market cap Rs 4,417 bn; 2,304.0 mn shares outstanding", share_count: "2,304.0 mn (broker p.1); 2,304 mn in FY26 and FY27E (broker p.5)", balance_sheet_date: "not_in_this_document", source: "broker p.1 (Stock Data)"}
+  - {fact: "Net debt FY26 Rs 466,195 mn (actual); FY27E Rs 392,222 mn; FY28E Rs 374,694 mn (broker forecast)", balance_sheet_date: "Mar-26 (FY26), Mar-27E", base: "consolidated, broker", source: "broker p.5 (Balance Sheet); broker p.1 (Net-debt FY27E)"}
+  - {fact: "Total debt FY26 Rs 551,030 mn; cash and equivalents FY26 Rs 51,616 mn; minority interests FY26 Rs 28,562 mn", balance_sheet_date: "Mar-26", base: "consolidated, broker", source: "broker p.5 (Balance Sheet)"}
+  - {fact: "KTLPL: upfront cash about Rs 6.8 bn for 100%; capital employed Rs 13 bn (FY29) rising to Rs 27 bn (FY32-35) per broker; capex Rs 20 bn+ over 10 years", period: "FY29-FY35", base: "KTLPL standalone", source: "broker p.1 (Deal contours); broker p.3 (Exhibit 6)"}
+  - {fact: "Evos BV: enterprise value EUR 2.56 bn; equity value EUR 1.18 bn; CY25 revenue EUR 392 mn; 56% EBITDA margin; 'all-cash', debt-funded", period: "CY25", base: "Evos standalone (not in APSEZ consolidated yet)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef; concall: Pos_ADANIPORTS_Q2FY27_6aef"}
+  - {fact: "FY26 consolidated: revenue Rs 387,358 mn; EBITDA Rs 228,514 mn; adjusted PAT Rs 138,352 mn; reported PAT Rs 128,062 mn", period: "FY26", base: "consolidated, broker", source: "broker p.5 (Profit & Loss)"}
+  - {fact: "FY27E consolidated: revenue Rs 452,159 mn; EBITDA Rs 269,025 mn; adjusted PAT Rs 154,458 mn", period: "FY27E", base: "consolidated, broker estimate", source: "broker p.1 (Financial snapshot); broker p.5; broker p.4 (Exhibit 9)"}
+  - {fact: "FY27E capex Rs 178,433 mn; FY26 capex Rs 153,203 mn (cash flow)", period: "FY26 actual, FY27E", base: "consolidated, broker", source: "broker p.5 (Cash flows)"}
+  - {fact: "Broker SOTP segment EBITDA (Dec-28E, Rs bn): domestic ports ex AVVPL 265; international ports 36; marine 25; logistics 18; AVVPL (Vizhinjam) 5", period: "Dec-28E", base: "broker estimate", source: "broker p.4 (Exhibit 10)"}
+  - {fact: "Q2 FY27 consolidated revenue Rs 11,340 cr and EBITDA Rs 6,807 cr (company); broker quarterly base not given in the report", period: "Q2 FY27", base: "consolidated", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aea"}
+break_signals:
+  - {signal: "Broker: capex per mntpa for Karanja about Rs 2.7 bn vs Rs 1.7 bn per mntpa in the Ambition 2031 roadmap for domestic ports", source: "broker p.1 (Deal contours and capex paragraph)"}
+  - {signal: "Broker risk: KTLPL lacks rail connectivity; concession extension (15-40 years) depends on conditions; utilization and realization assumptions (80%, 5% CAGR) are broker assumptions", source: "broker p.1 (risk_factors); broker p.3 (Exhibit 6)"}
+  - {signal: "Marine margins fell in July and August as 7-8 vessels could not transit the Strait of Hormuz; fixed costs and war insurance continued", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Marine Margin Pressure bullet)"}
+  - {signal: "Haifa: war-related drag persists; management expects stability at a depressed level, not recovery", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Persistent Haifa bullet)"}
+  - {signal: "Dhamra iron-ore exports hit by an export ban after a vessel incident (described as a lasting volume setback)", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Dry Bulk bullet)"}
+  - {signal: "Q1 container throughput disrupted (manual storage, congestion), improved since: transshipment volumes above 800,000 in August", source: "concall: Neg_ADANIPORTS_Q2FY27_6aea (Temporary Container bullet)"}
+  - {signal: "Leverage after Evos: pro forma net debt/EBITDA 2.76x vs 2.5x target, with return to target by end-FY27 (company) or next year (Plan)", source: "concall: OverallSummary_ADANIPORTS_Q2FY27_6aef; Neg_ADANIPORTS_Q2FY27_6aef; Plan_ADANIPORTS_Q2FY27_6aea (leverage bullet)"}
+web_facts:
+  - {fact: "Karanja Terminal (KTLPL): existing capacity about 5 mntpa, target 10 mntpa with Rs 2,000 cr+ over about 10 years; NCLT Mumbai approved the Rs 682.01 cr resolution plan, giving APSEZ 100%; 17th domestic port. Confirms the broker's 671 mntpa is not Karanja's own capacity", source: web, url: "https://www.businesstoday.in/latest/corporate/story/adani-ports-adds-17th-domestic-port-to-acquire-karanja-terminal-for-rs-682-crore-571484-2026-12-06", date: 2026-12-06}
+  - {fact: "Evos BV: 100% from Igneo Infrastructure Partners, all-cash, debt-funded; EV EUR 2.56 bn, equity about EUR 1.18 bn (subject to closing adjustments); 11.7x CY25 EV/EBITDA (CY25 revenue EUR 392 mn, EBITDA EUR 219 mn); subject to regulatory approvals and works council consultation; announced 5 Nov 2026", source: web, url: "https://www.deccanherald.com/business/adani-ports-to-acquire-100-evos-bv-at-enterprise-value-of-256-billion-euros-4208603", date: 2026-11-05}
+  - {fact: "APSEZ net debt/EBITDA 1.8x at 30 Sep 2026 (Q2 FY27; Q1 FY27 1.9x), TTM basis; guidance ceiling up to 2.5x unchanged; gross debt Rs 57,717 cr, cash Rs 12,502 cr. Pre-Evos", source: web, url: "https://www.freepressjournal.in/business/apsez-q2-net-profit-jumps-to-3682-crore-revenue-hits-11340-crore-fy27-guidance-increased", date: 2026-10-28}
+flags:
+  - {type: basis_conflict, detail: "Leverage basis: 1.8x is reported Q2 FY27 (pre-Evos, concall Pos_6aea); ~2.5x is broker net debt/FY27E EBITDA incl. Evos (broker p.1); 2.76x is pro forma at Evos closing (concall Overall_6aef)."}
+  - {type: period_conflict, detail: "TP horizon: broker p.1 calls Rs 2,300 a Dec-27 target; broker p.4 Exhibit 10 values on Dec-28E EBITDA."}
+```
+
+## B. KPI values for ADANIPORTS (`cycles/2026Q4/data/kpi/kpi_values.csv`, 46 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 11340 | 9167 (Q2 FY26) | 10821 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 6807 | 5340 (Q2 FY26) | 6253 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 60 | 58 (Q2 FY26) | 58 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 378 | 837 (Q2 FY26) | 853 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 1006 | 1223 (Q2 FY26) | 1087 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 1713 | 1264 (Q2 FY26) | 1711 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 4466 | 3690 (Q2 FY26) | 4307 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 3682 | 3120 (Q2 FY26) | 3650 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 15.72 | 14.39 (Q2 FY26) | 15.71 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 60.99 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 63399 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 10927.5 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 13624.9 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 66.0314 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| consolidated_revenue |  | Q2 FY27 | 11,340 | not disclosed | not disclosed |  | Rs cr | consolidated | concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d | 2026-11-02 | extract | ok | up 24% YoY; Only YoY growth (24%) printed in concall summary; no year-ago or Q1 FY27 value |
+| consolidated_ebitda |  | Q2 FY27 | 6,807 | not disclosed | not disclosed |  | Rs cr | consolidated | concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d | 2026-11-02 | extract | ok | up 23% YoY; Only YoY growth (23%) printed; no year-ago or Q1 FY27 value |
+| international_revenue |  | Q2 FY27 | 1,839 | not disclosed | not disclosed |  | Rs cr | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | up 71% YoY; Only YoY growth (71%) printed; no year-ago or Q1 FY27 value |
+| international_ebitda |  | Q2 FY27 | 878 | not disclosed | not disclosed |  | Rs cr | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | international EBITDA margin 47.7%; Year-ago EBITDA margin 24.2% is a margin, not Rs cr; no year-ago EBITDA value |
+| domestic_ebitda_margin |  | Q2 FY27 | 72.5% | not disclosed | not disclosed |  | % | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | domestic ports; Summary says margins held at 72.5%; no year-ago or prior-quarter figure printed |
+| domestic_revenue_growth |  | Q2 FY27 | 13% | not disclosed | not disclosed |  | % YoY | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | domestic ports; Growth rate only; no prior-year growth printed |
+| logistics_revenue_growth |  | Q2 FY27 | 21% | not disclosed | not disclosed |  | % YoY | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | Growth rate only; no prior-year growth printed |
+| marine_revenue_growth |  | Q2 FY27 | 57% | not disclosed | not disclosed |  | % YoY | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | marine EBITDA up 32%; Growth rate only; no prior-year growth printed |
+| fleet_vessels |  | Q2 FY27 | 138 | not disclosed | not disclosed | not disclosed | vessels | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | marine fleet expanded to 138 vessels; No year-ago or Q1 FY27 vessel count printed; searched broker and concall |
+| net_debt_to_ebitda | yes | not stated | 1.8 | not disclosed | not disclosed | 2.0 (31-Mar-2026; p.5; broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json) | x | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | bullet: over the past two years; No year-ago or prior-quarter leverage printed; 2.5x is a target; broker table Net Debt/EBITDA FY26 (Y/E Mar |
+| pro_forma_net_debt_to_ebitda_evos |  | pro forma at closing | 2.76 | not disclosed | not disclosed | not disclosed | x | not stated | concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aef69845fc8 | 2026-11-02 | extract | ok | printed as about 2.76x; target 2.5x by end-FY27; Pro forma at closing; no year-ago or prior-quarter comparator printed; pro forma at closing |
+| capacity_target_mntpa |  | by FY31 (slightly ahead of 203 | 1 | not disclosed | not disclosed | not disclosed | bn tonnes per ye | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | company target: 1 billion capacity; Forward target; no comparator printed; target is forward-looking; no year-end value printed |
+| cargo_volume | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-11-02 | extract | not_disclosed | searched broker and concall; no Q2 cargo volume in MMT, concall gives trend only |
+| capacity_additions | yes | Q2 FY27 | 18 | not disclosed | not disclosed |  | million metric t | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | completed 18 million metric ton expansion at Paradip; No year-ago or prior-quarter capacity addition printed |
+| ebitda_margin_per_tonne | yes | Q2 FY27 | 72.5% | not disclosed | not disclosed |  | as printed | not stated | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | extract | ok | domestic port EBITDA margin; no per-tonne figure printed; Summary gives 72.5% only; no year-ago or prior-quarter figure printed |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_fy27_revenue | INR44,000 crore–INR46,000 crore | FY27 | concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d | 2026-11-02 | ok | raised by INR1,000 crore |
+| guidance_fy27_ebitda | INR26,000 crore–INR26,500 crore | FY27 | concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d | 2026-11-02 | ok | raised by INR1,000 crore |
+| guidance_fy27_capex | capex guidance was increased by INR3,000 crore | FY27 | concall/Q2FY27/OverallSummary_ADANIPORTS_Q2FY27_6aea2379bf0d | 2026-11-02 | ok | absolute capex guidance not printed in this file |
+| guidance_port_capacity | potentially reach the 1 billion capacity target slightly ahead of 2031 if execution remains on track | slightly ahead of 2031 | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aefb | 2026-11-02 | ok | CT5 to start operations in the coming weeks (Plan file) |
+| guidance_vizhinjam_phase_2 | Vizhinjam Phase 2 remains scheduled for delivery by December 2028 | December 2028 | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aef | 2026-11-02 | ok |  |
+| guidance_colombo | Colombo’s CWIT Phase 2 to lift Colombo’s share of aggregate revenue at a higher margin as volumes rise toward 3.2 million |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aef | 2026-11-02 | ok | Colombo doubling capacity to 3.2 million TEUs (overview file) |
+| guidance_international_ports_margin_by_entity | Australia is expected to remain broadly stable within a 1%–2% margin band |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aef | 2026-11-02 | ok | entity-by-entity view deferred one to two quarters |
+| guidance_mundra_transshipment_mix | Mundra’s transshipment mix is expected to return to about 20% to 22% after CT5 starts |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aef | 2026-11-02 | ok |  |
+| guidance_logistics_margin | it expects margins to remain around current levels |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aef | 2026-11-02 | ok |  |
+| guidance_evos_leverage | pro forma net debt/EBITDA to rise to 2.76x initially and then move back to the 2.5x guidance by end-FY27 | end-FY27 | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce56 | 2026-11-02 | ok |  |
+| guidance_evos_roce | expects returns to move into double-digit territory over the next two to three years without incremental capex | next two to three years | concall/Q2FY27/Pos_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce568 | 2026-11-02 | ok | starts from about 7% ROCE |
+| guidance_evos_financing | The acquisition is planned to be funded with local-currency debt at an approximate 4.5% cost of capital |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce56 | 2026-11-02 | ok |  |
+| guidance_evos_closing | APSEZ will begin regulatory approvals and works council consultation immediately for the 100% acquisition of Evos BV |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce56 | 2026-11-02 | ok | closing date not stated |
+| guidance_acquisition_pipeline | The company is evaluating more than 20 international acquisition opportunities |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aea2379bf0d3c9c423aef | 2026-11-02 | ok |  |
+| guidance_fiscal_pat_and_ebitda_margin_beyond_fy27 | expects PAT to trend into double-digit percentage terms as a share of revenue going forward |  | concall/Q2FY27/Plan_ADANIPORTS_Q2FY27_6aef69845fc8280d73ce56 | 2026-11-02 | ok | profile said not in document; Plan file has a PAT margin statement |
+
+**Profile may be stale** (fetch agent, 2026-12-06): Karanja Terminal (KTLPL) 100% acquisition completed under IBC, about Rs6.8bn upfront; capacity 5 to 10 mntpa planned; not in profile lines (source broker/Q2FY27/Main_ADANIPORTS_Q2FY27_bf9559d46a90626aceec3a8d.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
+
+**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+
+- primary: ['ev_ebitda_ttm']; cross-check: ['ev_per_tonne', 'pe_on_5y_avg_eps']; not used: ['pb (book is historic cost; default)', 'ev_ebitda_ttm on current EV with Evos in the EBITDA or the deal debt left out (Evos not closed, not in consolidated)']
+- reason: A port owner earns on volume through long-life assets, so EV/EBITDA is the main measure; capacity per tonne is a cross-check, and the pending Evos deal and the non-port lines are separate parts.; follows: infra/ports note section 4 (SOTP for multi-segment owners); needs input: ['ev_per_tonne: port capacity in the profile (volumes only), metric not computed by code', 'sotp_parts: logistics and marine segment EBITDA, domestic port split', 'Evos: closing date and acquisition debt; consolidated EV excludes it until closing']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 427154.0 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 51495.5 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 10927.47 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 24866.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/ADANIPORTS/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 478649.5 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 19.25 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 31.351 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 45.27 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 40.9564 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 1.489 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 40.9564 (DB freeze 2026-12-04) |
+| pb | 4.4437 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.39 | % | ok | screener | stocks/ADANIPORTS/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -24,7 +223,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 13,625 cr; 1y / 3y TTM NI CAGR 13.939 / 26.117; quality comment: valid data
 - Net debt Rs 51,495 cr at 31-Mar-26 (total debt 63,399 - cash 11,904, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 10,927 cr at 30-Sep-26; gross debt FY21 35,689, FY22 47,768, FY23 53,268, FY24 49,304, FY25 51,454, FY26 63,399. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 4.44; P/E 31.4 vs GICS industry-group (Transportation) median 21.1: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 28.6 / 23.5
+- P/B 4.44; P/E 31.4; fwd P/E 1y / 2y 28.6 / 23.5
 - Estimates: FY1 revenue growth 17.531; FY1 / FY2 EPS growth 6.437 / 29.269
 - Price: close 1,854.00; change 1m / 3m / 6m / 1y 0.2% / 12.5% / 2.8% / 22.2%; distance from 52-week high -6.3%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 66.03% (0.00 pp), MF 4.95% (-0.29 pp), FII 15.95% (0.37 pp), pledged n/a%
@@ -36,6 +235,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 91.5254 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0194 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.0638 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 4.9466 | >= 2.5 |
+| default probability (SDP) | 0.0319 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):       .
 Liquidity: avg Rs 516.2082 cr/day; % days 91.5254; one-mil % 0.0194; max 0.0638.
@@ -58,7 +276,7 @@ Source: `stocks/ADANIPORTS/quarterly.csv` <- https://www.screener.in/company/ADA
 
 ## 3. Return since the last rebalance
 
-- infra: 10.9% (2026-09-16 -> 2026-12-03); vs benchmark 4.2 pp; contribution 0.72 pp; peers (2) 6.7%; sub-sector 0.0 pp; stock-specific 4.2 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- infra: 10.9% (2026-09-16 -> 2026-12-03); vs benchmark 4.2 pp; contribution 0.72 pp; sub-sector 0.0 pp; stock-specific 4.2 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/ADANIPORTS/Q2FY27/`)
 
@@ -226,6 +444,9 @@ No Q2FY27 PPT in S3 or on screener.in.
 
 ## 8. News themes since the last rebalance (DB `news_themes`, `news_since_2026-09-17.json`)
 
+- 2026-12-08 [Financial Performance and Outlook; +0.65/-0.2]: Adani Ports reported strong financial results with consolidated Q2 revenue growing 24% year-on-year to Rs. 11,340 crore and EBITDA rising 23% to Rs. 6,800 crore. Following these results, management raised FY27 revenue guidance to Rs. 44,000-46,000 crore and EBITDA guidance to Rs. 26,000-27,000 crore, implying growth rates of 19% and 18% respectively, which are lower than the previous year's 27% re
+- 2026-12-08 [Strategic Acquisitions to Drive Growth; +0.75/-0.1]: Adani Ports and Special Economic Zone Ltd is actively pursuing acquisitions to sustain and accelerate growth amid moderating organic volume expansion. The company completed the acquisition of Karanja Terminal & Logistics for approximately USD 73.31 million, approved by the National Company Law Tribunal. Karanja Terminal, located in Raigad, Maharashtra, currently has a 5 million tonnes per annum ca
+- 2026-12-08 [Moderating Domestic Growth and Market Share Dynamics; +0.6/-0.25]: Adani Ports has experienced robust cargo volume growth recently, with a 22% year-on-year increase in November and 17% growth in the first eight months of FY27, though this is a moderation from previous higher growth rates (27% in October and 24% in FY26). Domestic market share gains have slowed significantly, increasing by only 50 basis points during FY24-26 compared to 12.8 percentage points in F
 - 2026-12-07 [Strategic Acquisitions and Expansion; +0.85/-0.05]: Adani Ports and Special Economic Zone Ltd (APSEZ) has secured approval from the National Company Law Tribunal to acquire Karanja Terminal & Logistics through the corporate insolvency resolution process for Rs6.82bn. The acquisition includes plans to invest over Rs20bn in the next decade to upgrade and expand Karanja Terminal's cargo-handling capacity from 5 million tonnes to 10 million tonnes per 
 - 2026-12-06 [Planned Investment and Expansion of Karanja Terminal; +0.8/-0.05]: APSEZ plans to invest over Rs.2,000 crore over the next 10 years to modernize and expand Karanja Terminal, aiming to double its cargo handling capacity from 5 MMTPA to 10 MMTPA. The expansion includes development of 1,000 metres of waterfront and reclamation of 200 acres of land, providing significant scope for growth. The terminal's strategic location near Mumbai harbour and the Nhava Sheva port 
 - 2026-12-06 [Acquisition of Karanja Terminal by Adani Ports; +0.7/-0.1]: Adani Ports and Special Economic Zone Ltd (APSEZ) completed the acquisition of Karanja Terminal & Logistics Private Limited (KTLPL) for Rs.682.01 crore through the Corporate Insolvency Resolution Process (CIRP), following approval by the National Company Law Tribunal (NCLT) Mumbai Bench. The acquisition involved a resolution plan comprising equity infusion and payments to financial creditors, oper
@@ -243,26 +464,24 @@ No Q2FY27 PPT in S3 or on screener.in.
 - 2026-11-07 [Adani Ports Stock Recommendation & Bullish Technical Outlook; +0.98/-0.0]: Adani Ports has been identified as a top stock pick for Muhurat trading 2026 by Sumeet Bagadia of Choice Broking. The recommendation is underpinned by a strong technical analysis, indicating an impulsive breakout from a multi-month symmetrical triangle pattern. The stock achieved a new lifetime high of Rs.1,948.90 and closed with solid strength at Rs.1,936.60. Furthermore, it exhibits clear bullis
 - 2026-11-06 [Adani Ports' Proposed Acquisition of Evos B.V.; +0.8/-0.1]: Adani Ports and Special Economic Zone Ltd (APSEZ) is reportedly planning a significant acquisition of Evos B.V., a European liquid storage operator. The proposed deal is valued at approximately €2.8 billion, equivalent to about Rs 27,200 crore. In a preparatory step for this acquisition, Adani Ports has incorporated a new unit in the Netherlands. This move indicates APSEZ's strategic intent to exp
 - 2026-11-05 [Adani Ports' Strategic Acquisition of Evos B.V.; +0.95/-0.0]: Adani Ports and Special Economic Zone Ltd (APSEZ) is acquiring a 100% stake in Netherlands-based liquid storage operator Evos B.V. from Igneo Infrastructure Partners. The transaction is valued at an enterprise value of €2.56 billion ($2.88 billion), with an equity consideration of €1.18 billion. This acquisition marks APSEZ's entry into the European market and represents its largest transaction by
-- 2026-11-04 [APSEZ Stock Performance and Growth Outlook; +0.95/-0.0]: Adani Ports and Special Economic Zone (APSEZ) hit an all-time high of ₹1,921, gaining 3% intraday and outperforming the market with a 31% year-to-date surge. Analysts at Motilal Oswal noted steady performance in Q2FY27, driven by strong international port operations (Colombo) and consolidation of NQXT. The company is well-positioned for broader industry growth due to ongoing capacity additions and
 - 2026-11-04 [Rumored Acquisition of Evos Terminals; +0.8/-0.1]: Adani Ports and Special Economic Zone Ltd (APSEZ) is rumored to be acquiring Evos Management BV (Evos Terminals), a Netherlands-based operator of fuel and chemical storage terminals, from Igneo Infrastructure Partners for USD3.3 billion (EUR3 billion). This strategic acquisition would expand APSEZ into Europe's liquid storage market, providing access to terminals serving fuel, chemical, and growin
+- 2026-11-04 [APSEZ Stock Performance and Growth Outlook; +0.95/-0.0]: Adani Ports and Special Economic Zone (APSEZ) hit an all-time high of ₹1,921, gaining 3% intraday and outperforming the market with a 31% year-to-date surge. Analysts at Motilal Oswal noted steady performance in Q2FY27, driven by strong international port operations (Colombo) and consolidation of NQXT. The company is well-positioned for broader industry growth due to ongoing capacity additions and
 - 2026-11-02 [Adani Ports Cargo Volume Growth; +0.95/-0.0]: Adani Ports and Special Economic Zone Ltd reported handling a cargo volume of 51 million metric tons (Mmt) in October 2026. This represents a substantial year-over-year (YoY) growth of 27%, indicating strong operational performance.
 - 2026-10-30 [Adani Ports Identified as a Breakout Stock; +0.8/-0.1]: An analyst has identified Adani Ports as a 'breakout stock,' placing it on their radar alongside other companies like Nykaa and Saregama. This classification suggests that the stock is showing strong technical indicators and is potentially poised for significant upward price movement or has demonstrated a strong performance trend, according to the analyst's assessment.
 - 2026-10-29 [Improved ESG Profile; +0.9/-0.0]: Fitch Ratings revised Adani Ports' ESG Relevance Scores for Group Structure and Governance Structure to '3' from '4'. This improvement is due to the expectation that funding and liquidity risks will substantially ease following the US Department of Justice's decision to drop criminal charges against certain Adani group board members.
-- 2026-10-29 [Strategic Growth Initiatives & Capex Plans; +0.9/-0.05]: Adani Ports is aggressively pursuing its FY31 ambition of ₹91,500 crore revenue and ₹52,000 crore EBITDA. To support this, the FY27 capex guidance was raised by ₹3,000 crore to ₹15,000–₹17,000 crore, reflecting increased investments in capacity enhancements at key domestic ports (Mundra, Dhamra, Hazira, Vizhinjam) and expansion into value-added logistics segments. The company is also evaluating ne
-- 2026-10-29 [Credit Rating Affirmation & Stable Outlook by Fitch; +0.8/-0.0]: Fitch Ratings affirmed Adani Ports' Long-Term Foreign-Currency Issuer Default Rating (IDR) and unsecured notes rating at 'BBB-', maintaining a Stable Outlook. This affirmation is based on APSEZ's robust portfolio of seaports, a financial profile stronger than its 'BBB-' rating despite larger capex plans, and expected healthy medium-term throughput growth driven by India's economic expansion. Fitch
-- 2026-10-29 [Brokerage Confidence & Positive Outlook; +0.95/-0.0]: Following the strong Q2 results and upgraded guidance, multiple brokerages (including Emkay, Jefferies, ICICI Securities, Motilal Oswal, and JM Financial) expressed high confidence, reiterating 'Buy' ratings and raising target prices. They highlighted Adani Ports' sustained ramp-up in international operations, sequential improvement in logistics, and accelerating brownfield projects. Analysts view
-- ... 11 older items in the file
+- ... 14 older items in the file
 
 ## 9. Manager comments (DB `company_comment`, read only)
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **Cargo volume** (infra / ports): MMT; YoY vs the FY guide; market share. Source: PPT, monthly updates
-- **Capacity additions** (infra / ports): MTPA added; acquisitions. Source: PPT
-- **EBITDA margin / per tonne** (infra / ports): port EBITDA margin; logistics and marine mix. Source: PPT
-- **Leverage** (infra / ports): net debt / EBITDA. Source: PPT
+- **Cargo volume** (`cargo_volume`, shared; infra / ports): MMT; YoY vs the FY guide; market share. row in B:  as printed (Q2 FY27, not_disclosed)
+- **Capacity additions** (`capacity_additions`, shared; infra / ports): MTPA added; acquisitions. row in B: 18 million metric ton (Q2 FY27, ok)
+- **EBITDA margin / per tonne** (`ebitda_margin_per_tonne`, shared; infra / ports): port EBITDA margin; logistics and marine mix. row in B: 72.5% as printed (Q2 FY27, ok)
+- **Leverage** (`net_debt_to_ebitda`, shared; infra / ports): net debt / EBITDA. row in B: 1.8 x (not stated, ok)
+
 
 ## 11. Last cycle
 

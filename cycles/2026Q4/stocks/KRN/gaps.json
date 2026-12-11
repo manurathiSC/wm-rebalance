@@ -1,6 +1,27 @@
 [
  {
   "ticker": "KRN",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "KRN",
+  "field": "kpi:segment_growth_margin",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KRN",
+  "field": "kpi:capacity_additions",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KRN",
   "field": "concall_s3",
   "why_needed": "management narrative",
   "tried": "S3; screener.in",
@@ -33,26 +54,5 @@
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "KRN",
-  "field": "kpi:DC / commercial cooling orders",
-  "why_needed": "cooling mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KRN",
-  "field": "kpi:Segment growth and margin",
-  "why_needed": "cooling mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KRN",
-  "field": "kpi:Capacity",
-  "why_needed": "cooling mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

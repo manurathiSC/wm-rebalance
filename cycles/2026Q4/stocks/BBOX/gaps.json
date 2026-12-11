@@ -1,6 +1,20 @@
 [
  {
   "ticker": "BBOX",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "BBOX",
+  "field": "kpi:ai_gpu_revenue",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "BBOX",
   "field": "broker",
   "why_needed": "street view",
   "tried": "S3 Q2FY27 + UNKNOWN",
@@ -12,33 +26,5 @@
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "BBOX",
-  "field": "kpi:AI systems / GPU revenue",
-  "why_needed": "compute_it mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "BBOX",
-  "field": "kpi:Order book",
-  "why_needed": "compute_it mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "BBOX",
-  "field": "kpi:Gross / EBITDA margin",
-  "why_needed": "compute_it mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "BBOX",
-  "field": "kpi:Receivables and concentration",
-  "why_needed": "compute_it mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

@@ -4,7 +4,7 @@ export const meta = {
   whenToUse: 'Only from the /rebal-review skill, with args = {plan (cycles/<c>/review/plan.json), mode: wave1 | wave2 | brief, ...}',
   phases: [
     { title: 'Holding cards', detail: 'wave 1: one card per held stock (agents/stock_card.md); numbers come from the pack (profile + kpi_values.csv), no extraction' },
-    { title: 'Check', detail: 'checker on HOLD-REVIEW / EXIT / ADD / override / failed-check cards; one fix round' },
+    { title: 'Check', detail: 'checker on every card (args.check_all, default true); one fix round' },
     { title: 'Sub-sector agents', detail: 'wave 1: one per review group (agents/subsector_view.md), started as soon as that group\'s cards and checks are done' },
     { title: 'Candidate cards', detail: 'wave 2: shortlisted candidates vs the weakest holding' },
     { title: 'Portfolio briefs', detail: 'decision-first report set per portfolio (agents/portfolio_brief.md)' },
@@ -21,9 +21,11 @@ export const meta = {
 // args.card_model  model for the card, fix, check and sub-sector agents: 'sonnet' (default, design 2026-12-08) or 'inherit'
 //                  (the session's model). No Haiku for judging. Brief agents always use the session model.
 // args.skip_subsector  wave1: true to stop after cards + checks (no sub-sector agents)
+// args.check_all   default true (manager, S2, 11-Dec-2026): run the checker on EVERY card. false = only cards with needs_check.
 // Order (map steps 11-13, 10-Dec): packs and kpi_values.csv exist BEFORE this runs (rebal.py card-pack / kpi-fetch). Cards do not
 // read a sub-sector view; the sub-sector agent reads the workbook + note + its group's cards (it builds its own pack first).
 const A = args || {}
+const CHECK_ALL = A.check_all !== false
 const plan = A.plan
 if (!plan || !plan.cycle) throw new Error('args.plan is missing: pass the JSON of cycles/<c>/review/plan.json')
 const C = plan.cycle, Q = plan.results_quarter, ROOT = plan.root
@@ -85,7 +87,7 @@ async function cardAndCheck(s, lenses, phase) {
   const card = await agent(cardPrompt(s, lenses), { label: `card:${s.ticker}`, phase, schema: SUMMARY, model: CARD_MODEL })
   if (!card) return { ticker: s.ticker, card: null, check: null }
   let check = null
-  if (card.needs_check) {
+  if (CHECK_ALL || card.needs_check) {
     check = await agent(checkPrompt(s.ticker, false), { label: `check:${s.ticker}`, phase: 'Check', schema: CHECK, model: CARD_MODEL })
     if (check && check.verdict === 'fail') {
       await agent(fixPrompt(s.ticker), { label: `fix:${s.ticker}`, phase: 'Check', schema: SUMMARY, model: CARD_MODEL })

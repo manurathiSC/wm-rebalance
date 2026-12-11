@@ -1,58 +1,37 @@
 [
  {
   "ticker": "KEI",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "KEI",
+  "field": "kpi:sales_volume",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KEI",
+  "field": "kpi:mix_institutional_b2c_export",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KEI",
+  "field": "kpi:working_capital_days",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KEI",
   "field": "ppt_s3",
   "why_needed": "segment / KPI tables",
   "tried": "S3; screener.in",
   "status": "filled from screener.in PDF (raw text)"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:C&W volume growth",
-  "why_needed": "cables_wires mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:Mix",
-  "why_needed": "cables_wires mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:EBITDA margin",
-  "why_needed": "cables_wires mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:Capacity and capex",
-  "why_needed": "cables_wires mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:Working capital",
-  "why_needed": "cables_wires mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:DC orders / EHV and specialty cable demand",
-  "why_needed": "cables mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
- },
- {
-  "ticker": "KEI",
-  "field": "kpi:C&W volume growth",
-  "why_needed": "cables mark",
-  "tried": "",
-  "status": "to extract by the stock agent"
  }
 ]

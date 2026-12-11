@@ -2,7 +2,7 @@
 
 **Gaps this cycle:** ppt (not posted)
 
-**CG Power and Industrial Solutions Limited**. Built 2026-12-10 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/CGPOWER/`.
+**CG Power and Industrial Solutions Limited**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/CGPOWER/`.
 
 - **infra** (SCTR_0005): held, start weight 5.65%; sub-sector **heavy_electrical** (from universe.csv)
 - **ai_dc** (SCNM_0027): held, start weight 7.44%; sub-sector **electrical_infra** (from universe.csv)
@@ -10,6 +10,7 @@
 ## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/CGPOWER.yaml`)
 
 Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
 
 ```yaml
 ticker: CGPOWER
@@ -120,51 +121,51 @@ flags:
 
 ## B. KPI values for CGPOWER (`cycles/2026Q4/data/kpi/kpi_values.csv`, 56 rows; the fixed quarterly fetch)
 
-Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
 
-| kpi_id | shared | period | value | unit | basis | source: page | source date | method | status | note |
-|---|---|---|---|---|---|---|---|---|---|---|
-| code_sales |  | Q2 FY27 | 3802 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
-| code_operating_profit |  | Q2 FY27 | 540 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
-| code_opm_pct |  | Q2 FY27 | 14 | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
-| code_other_income |  | Q2 FY27 | 82 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
-| code_interest |  | Q2 FY27 | 4 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
-| code_depreciation |  | Q2 FY27 | 58 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
-| code_pbt |  | Q2 FY27 | 559 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
-| code_net_profit |  | Q2 FY27 | 409 | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
-| code_eps_quarter |  | Q2 FY27 | 2.62 | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
-| code_eps_ltm |  | LTM | 8.73 | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
-| code_total_debt |  | 2026-03-31 | 118.51 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
-| code_cash_st_investments |  | 2026-09-30 | 3245.12 | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
-| code_net_income_ltm |  | LTM | 1373.42 | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
-| code_promoter_holding_pct |  | latest filing | 56.343 | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
-| code_pledged_pct |  | latest filing |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
-| consolidated_revenue |  | Q2 FY27 | 38,015 | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok |  |
-| consolidated_ebitda |  | Q2 FY27 | 5,396 | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok |  |
-| consolidated_ebitda_margin |  | Q2 FY27 | 14.2 | % | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok |  |
-| consolidated_pbt |  | Q2 FY27 | 5,592 | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | PBT before EO expense |
-| consolidated_reported_pat |  | Q2 FY27 | 4,120 | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | Reported PAT |
-| consolidated_pbt_margin_concall |  | Q2 FY27 | 14.7% | % | consolidated | concall/Q2FY27/Pos_CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd.j | 2026-10-29 | extract | ok | concall summary; consolidated margin as labelled |
-| standalone_sales |  | Q2 FY27 | 3,505 | Rs cr | standalone | concall/Q2FY27/OverallSummary_CGPOWER_Q2FY27_6ae4119261c4c8f | 2026-10-29 | extract | ok | concall summary; +32% YoY |
-| standalone_pbt |  | Q2 FY27 | 602 | Rs cr | standalone | concall/Q2FY27/OverallSummary_CGPOWER_Q2FY27_6ae4119261c4c8f | 2026-10-29 | extract | ok | PBT; concall summary, +47% YoY |
-| consolidated_order_inflow |  | Q2 FY27 | 85 | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | broker p.1 also has a line saying INR78b; concall gives 8,485 cr |
-| consolidated_order_book |  | Sep-26 | 236 | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | closing order book; concall gives 23,646 cr |
-| power_systems_order_book |  | Sep-26 | 190 | Rs bn | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | power systems closing order book |
-| power_systems_ebit_margin |  | Q2 FY27 | 25.1 | % | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | power systems margin row |
-| industrial_ebit_margin |  | Q2 FY27 | 8.6 | % | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | industrial systems margin row |
-| semiconductor_revenue |  | Q2 FY27 | 1,616 | Rs m | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | semiconductor revenue row |
-| semiconductor_ebit |  | Q2 FY27 | -342 | Rs m | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | semiconductor EBIT row |
-| ocf_h1 |  | H1 FY27 | 3.1 | Rs bn | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | OCF down 30% YoY |
-| roce_company |  | Q2 FY27 (as stated) | 25% to 27% | % | not stated | concall/Q2FY27/Pos_CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd.j | 2026-10-29 | extract | ok | ROCE range as stated in concall summary |
-| order_inflow | yes | Q2 FY27 | 78% | % YoY | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | consolidated order inflow growth; inflow Rs 85 bn (K09); power systems +137% |
-| order_book | yes | Q2 FY27 | 236 | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | closing order book, +58% YoY |
-| revenue_growth | yes | Q2 FY27 | 30.1 | % | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | net sales YoY change, quarterly model |
-| ebitda_margin | yes | Q2 FY27 | 14.2 | % | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | copied from K03 (same item) |
-| capacity_expansion | yes | Q2 FY27 | 10,000 | MVA | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.2 | 2026-10-25 | extract | ok | T3 Bhopal +10,000 MVA to 75,000 MVA in 12-15 months |
-| working_capital_days | yes | Q2 FY27 |  | as printed | not stated |  | 2026-10-25 | extract | not_disclosed | searched broker and concall; no H1 working-capital days (broker p.13 has FY26 annual days only) |
-| dc_orders | yes | Q2 FY27 |  | as printed | not stated |  | 2026-10-25 | extract | not_disclosed | searched broker and concall; no data-centre order value |
-| order_inflow_book | yes | Q2 FY27 | 85 | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | order inflow; closing book Rs 236 bn, +58% YoY |
-| capacity_additions | yes | Q2 FY27 | 3,600 | units | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.2 | 2026-10-25 | extract | ok | EHV circuit breakers +3,600 to 10,800 units in 6-9 months |
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 3802 | 2923 (Q2 FY26) | 3281 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 540 | 377 (Q2 FY26) | 397 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 14 | 13 (Q2 FY26) | 12 (Q1 FY27) |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 82 | 66 (Q2 FY26) | 84 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 4 | 3 (Q2 FY26) | 4 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 58 | 52 (Q2 FY26) | 54 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 559 | 388 (Q2 FY26) | 423 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 409 | 284 (Q2 FY26) | 308 (Q1 FY27) |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 2.62 | 1.82 (Q2 FY26) | 1.99 (Q1 FY27) |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 8.73 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 118.51 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 3245.12 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 1373.42 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 56.343 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing |  |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | not_found | stock_master.csv pledged_shareholding_pct_t |
+| consolidated_revenue |  | Q2 FY27 | 38,015 | 29,228 (2QFY26; p.4) | 32,808 (1QFY27; p.4) |  | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | Quarterly model net sales row |
+| consolidated_ebitda |  | Q2 FY27 | 5,396 | 3,767 (2QFY26; p.4) | 3,973 (1QFY27; p.4) |  | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | Quarterly model EBITDA row |
+| consolidated_ebitda_margin |  | Q2 FY27 | 14.2 | 12.9 (2QFY26; p.4) | 12.1 (1QFY27; p.4) |  | % | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | EBITDA margins row also on page 6 Exhibit 6 |
+| consolidated_pbt |  | Q2 FY27 | 5,592 | 3,881 (2QFY26; p.4) | 4,229 (1QFY27; p.4) |  | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | PBT before EO expense; PBT row of quarterly model |
+| consolidated_reported_pat |  | Q2 FY27 | 4,120 | 2,867 (2QFY26; p.4) | 3,130 (1QFY27; p.4) |  | Rs m | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | Reported PAT; Reported PAT row of quarterly model |
+| consolidated_pbt_margin_concall |  | Q2 FY27 | 14.7% | not disclosed | not disclosed |  | % | consolidated | concall/Q2FY27/Pos_CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd.j | 2026-10-29 | extract | ok | concall summary; consolidated margin as labelled; Concall gives 14.7 percent consolidated margin with no year-ago or prior-quarter figure; s |
+| standalone_sales |  | Q2 FY27 | 3,505 | not disclosed | not disclosed |  | Rs cr | standalone | concall/Q2FY27/OverallSummary_CGPOWER_Q2FY27_6ae4119261c4c8f | 2026-10-29 | extract | ok | concall summary; +32% YoY; Concall gives +32 percent YoY only; no year-ago or prior-quarter value printed; searched broker and concall summa |
+| standalone_pbt |  | Q2 FY27 | 602 | not disclosed | not disclosed |  | Rs cr | standalone | concall/Q2FY27/OverallSummary_CGPOWER_Q2FY27_6ae4119261c4c8f | 2026-10-29 | extract | ok | PBT; concall summary, +47% YoY; Concall gives +47 percent YoY only; no year-ago or prior-quarter value printed; searched broker and concall  |
+| consolidated_order_inflow |  | Q2 FY27 | 85 | 47,720 (2QFY26; p.7) | 52,110 (1QFY27; p.7) |  | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | broker p.1 also has a line saying INR78b; concall gives 8,485 cr; Exhibit 3 values printed in INR m (current 85 bn is 84,850 in the same exh |
+| consolidated_order_book |  | Sep-26 | 236 | 1,49,530 (2QFY26; p.7) | 1,89,650 (1QFY27; p.7) | 1,71,070 (31-Mar-2026; p.7) | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | closing order book; concall gives 23,646 cr; Exhibit 1 values printed in INR m (current 236 bn is 2,36,460 in the same exhibit); Exhibit 1 d |
+| power_systems_order_book |  | Sep-26 | 190 | not disclosed | not disclosed | not disclosed | Rs bn | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | power systems closing order book; Segment order book printed only for Sep-26; no year-ago or Jun-26 value in broker or concall; searched dec |
+| power_systems_ebit_margin |  | Q2 FY27 | 25.1 | 20.7 (2QFY26; p.4) | 23.2 (1QFY27; p.4) |  | % | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | power systems margin row; Segment table EBIT margin row; same series in Exhibit 8 on page 8 |
+| industrial_ebit_margin |  | Q2 FY27 | 8.6 | 8.9 (2QFY26; p.4) | 7.6 (1QFY27; p.4) |  | % | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | industrial systems margin row; Segment table EBIT margin row; same series in Exhibit 10 on page 8 |
+| semiconductor_revenue |  | Q2 FY27 | 1,616 | 1,279 (2QFY26; p.4) | 940 (1QFY27; p.4) |  | Rs m | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | semiconductor revenue row; Segment table Semiconductor revenue row |
+| semiconductor_ebit |  | Q2 FY27 | -342 | -217 (2QFY26; p.4) | -500 (1QFY27; p.4) |  | Rs m | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | semiconductor EBIT row; Segment EBIT table Semiconductor row |
+| ocf_h1 |  | H1 FY27 | 3.1 | not disclosed |  |  | Rs bn | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | OCF down 30% YoY; H1 FY27 OCF declined 30 percent YoY to 3.1 bn; H1 FY26 value not printed; half-year line so pq empty |
+| roce_company |  | Q2 FY27 (as stated) | 25% to 27% | not disclosed | not disclosed | not disclosed | % | not stated | concall/Q2FY27/Pos_CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd.j | 2026-10-29 | extract | ok | ROCE range as stated in concall summary; Concall gives 25 to 27 percent range with no year-ago or prior-quarter figure; no company FY-end Ro |
+| order_inflow | yes | Q2 FY27 | 78% | not disclosed | not disclosed |  | % YoY | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | consolidated order inflow growth; inflow Rs 85 bn (K09); power systems +137%; YoY growth of order inflow for 2QFY26 or 1QFY27 not printed in |
+| order_book | yes | Q2 FY27 | 236 | 1,49,530 (2QFY26; p.7) | 1,89,650 (1QFY27; p.7) | 1,71,070 (31-Mar-2026; p.7) | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | closing order book, +58% YoY; Exhibit 1 values printed in INR m (same as consolidated_order_book); Exhibit 1 data label 4QFY26 printed in IN |
+| revenue_growth | yes | Q2 FY27 | 30.1 | 21.1 (2QFY26; p.4) | 14.0 (1QFY27; p.4) |  | % | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | net sales YoY change, quarterly model; YoY change row of consolidated net sales |
+| ebitda_margin | yes | Q2 FY27 | 14.2 | 12.9 (2QFY26; p.4) | 12.1 (1QFY27; p.4) |  | % | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.4 | 2026-10-25 | extract | ok | copied from K03 (same item); Same as consolidated_ebitda_margin |
+| capacity_expansion | yes | Q2 FY27 | 10,000 | not disclosed | not disclosed |  | MVA | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.2 | 2026-10-25 | extract | ok | T3 Bhopal +10,000 MVA to 75,000 MVA in 12-15 months; Announced 10,000 MVA T3 addition; no year-ago or prior-quarter capacity addition printe |
+| working_capital_days | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-25 | extract | not_disclosed | searched broker and concall; no H1 working-capital days (broker p.13 has FY26 annual days only) |
+| dc_orders | yes | Q2 FY27 |  |  |  |  | as printed | not stated |  | 2026-10-25 | extract | not_disclosed | searched broker and concall; no data-centre order value |
+| order_inflow_book | yes | Q2 FY27 | 85 | 47,720 (2QFY26; p.7) | 52,110 (1QFY27; p.7) |  | Rs bn | consolidated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.1 | 2026-10-25 | extract | ok | order inflow; closing book Rs 236 bn, +58% YoY; Exhibit 3 values printed in INR m (same as consolidated_order_inflow) |
+| capacity_additions | yes | Q2 FY27 | 3,600 | not disclosed | not disclosed |  | units | not stated | broker/Q2FY27/Main_CGPOWER_Q2FY27_1c5d7044912b708ee7546870.j: p.2 | 2026-10-25 | extract | ok | EHV circuit breakers +3,600 to 10,800 units in 6-9 months; EHV circuit breaker addition of 3,600 units announced; no year-ago or prior-quart |
 
 **Company guidance rows** (the company's own targets; compare the numbers above with these)
 
@@ -206,9 +207,8 @@ Every number on the card must be one of these rows or a cited source. `code` row
 | ltm_vs_5y_avg_eps | 1.577 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 5.5366 (DB freeze 2026-12-04) |
 | pb | 16.1098 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
 | dividend_yield | 0.16 | % | ok | screener | stocks/CGPOWER/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
-| pe_median | 26.0121 | x | ok | workbook | stock_master.csv pe_median | 2026-12-02 | GICS industry group: Capital Goods |
 
-Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). `pe_median` is the GICS industry-group median, not the stock's own history.
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -228,7 +228,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 1,373 cr; 1y / 3y TTM NI CAGR 28.543 / 13.871; quality comment: valid data
 - Net cash Rs 3,101 cr at 31-Mar-26 (total debt 119 - cash 3,220, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 3,245 cr at 30-Sep-26; gross debt FY21 1,484, FY22 367, FY23 17, FY24 18, FY25 41, FY26 119. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 16.11; P/E 93.5 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 77.6 / 58.9
+- P/B 16.11; P/E 93.5; fwd P/E 1y / 2y 77.6 / 58.9
 - Estimates: FY1 revenue growth 24.854; FY1 / FY2 EPS growth 20.264 / 58.542
 - Price: close 815.00; change 1m / 3m / 6m / 1y 1.4% / -8.0% / -10.1% / 21.1%; distance from 52-week high -16.9%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 56.34% (-0.02 pp), MF 9.44% (-0.49 pp), FII 11.08% (-0.88 pp), pledged n/a%
@@ -240,6 +240,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 94.9153 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0399 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.1171 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | n/a | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | n/a | < 17.1442 (same) |
+| MF holding, % | 9.437 | >= 2.5 |
+| default probability (SDP) | 0.0128 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):      fwd_pe_1y [cutoff: 74.0258, got: 77.4053], fwd_pe_1y_smart_est [cutoff: 73.0106, got: 77.6258], fwd_pe_2y_smart_est [cutoff: 52.8981, got: 58.8843], pe [cutoff: 92.6869, got: 93.4911],  value_score [cutoff: 0.49325, got: 0.2784], .
 Liquidity: avg Rs 250.5088 cr/day; % days 94.9153; one-mil % 0.0399; max 0.1171.
@@ -262,8 +281,8 @@ Source: `stocks/CGPOWER/quarterly.csv` <- https://www.screener.in/company/CGPOWE
 
 ## 3. Return since the last rebalance
 
-- infra: -3.5% (2026-09-16 -> 2026-12-03); vs benchmark -10.2 pp; contribution -0.2 pp; peers (15) 3.1%; sub-sector -3.6 pp; stock-specific -6.6 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
-- ai_dc: -6.3% (2026-09-17 -> 2026-12-03); vs benchmark -12.5 pp; contribution -0.47 pp; peers (8) -0.4%; sub-sector -6.6 pp; stock-specific -5.9 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
+- infra: -3.5% (2026-09-16 -> 2026-12-03); vs benchmark -10.2 pp; contribution -0.2 pp; sub-sector -3.6 pp; stock-specific -6.6 pp  [source: infra_tracker\rebalance_2026Q4\data\returns_SCTR_0005.csv]
+- ai_dc: -6.3% (2026-09-17 -> 2026-12-03); vs benchmark -12.5 pp; contribution -0.47 pp; sub-sector -6.6 pp; stock-specific -5.9 pp  [source: ai_dc_theme\rebalance_2026Q4\data\returns_SCNM_0027.csv]
 
 ## 4. Concall Q2FY27 (S3 `aiConcall_output/CGPOWER/Q2FY27/`)
 
