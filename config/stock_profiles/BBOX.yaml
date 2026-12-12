@@ -54,7 +54,9 @@ guidance:
   - {item: "Capacity", status: not_in_this_document, value: null, source: "deck (whole), concall Pos/Neg/Plan read"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole), concall Pos/Neg/Plan read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pe_on_5y_avg_eps, order_book_cover]
   cross_check: [ev_ebitda_ttm, receivable_days, roce]

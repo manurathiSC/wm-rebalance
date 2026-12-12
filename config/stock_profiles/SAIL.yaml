@@ -76,7 +76,9 @@ guidance:
   - {item: "Employee count", status: given, value: "about 48,000 at Q2-end to 46,000 by year-end and 26,000 by 2031", source: "concall: Plan_SAIL_Q2FY27 (employee bullets)"}
   - {item: "EBITDA or margin for FY27", status: not_in_this_document, value: null, source: "deck (whole), concall OverallSummary, Pos, Neg, Plan read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pb, pe_on_5y_avg_eps]

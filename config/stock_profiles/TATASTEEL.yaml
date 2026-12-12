@@ -63,7 +63,9 @@ guidance:
   - {item: "Annual contract benefit, Netherlands", status: given, value: "still being negotiated; benefit from 1Q next year", source: "concall: Plan_TATASTEEL_Q2FY27_6af686a4513529a3b5f8987c.json"}
   - {item: "Consolidated EBITDA outlook", status: not_in_this_document, value: null, source: "deck (whole); concall gives only qualitative growth from next year's volumes"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [ev_per_tonne, pe_on_5y_avg_eps]

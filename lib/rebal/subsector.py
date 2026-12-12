@@ -26,7 +26,10 @@ VAL_COLS = ["metric_id", "value", "unit", "status", "basis", "source", "date", "
 MACRO_COLS = ["indicator", "value", "unit", "period", "source", "url", "fetched_on", "note"]
 MARKER_COLS = ["marker", "reading", "source", "date", "note"]
 LAST_COLS = ["item", "last_quarter_view", "call", "outcome", "source", "date", "note"]
-HOLDING_EXTRA = {"GRASIM"}          # holding companies valued in parts, besides profiles with holding_company: true
+# Peer-range outliers (manager OK 2026-12-12, runbook R1): a value beyond 1.5 x IQR from the quartiles is marked, never deleted.
+# Ranges with fewer than OUTLIER_MIN_N peers are not trimmed, only labelled. Ranges are context only, never a mark.
+OUTLIER_K = 1.5
+OUTLIER_MIN_N = 5
 
 
 def _read(p):
@@ -157,16 +160,49 @@ def _valuation(members, status_of, vrows, holding, p_sub):
                 rows.append({**base, "status": "not_found", "note": "no row in valuation_metrics.csv", "in_range": "no"})
                 continue
             use = r["status"] == "ok" and t not in holding and _num(r["value"]) is not None
-            rows.append({**base, **{k: r.get(k, "") for k in VAL_COLS}, "in_range": "yes" if use else "no"})
+            rows.append({**base, **{k: r.get(k, "") for k in VAL_COLS}, "in_range": "yes" if use else "no", "outlier": ""})
             if use:
-                vals.append(float(r["value"]))
+                vals.append((t, float(r["value"])))
         unit = next((r["unit"] for r in rows if r["metric_id"] == m and r.get("unit")), "")
-        for kind, fn in (("median", statistics.median), ("min", min), ("max", max)):
+        out_t, trimmed, rng_note = _outliers(vals)
+        for r in rows:
+            if r["metric_id"] == m and r["ticker"] in out_t:
+                r["outlier"] = "yes"
+        xs = [v for _, v in vals]
+        base_note = "members with status ok, holding companies excluded"
+        few = bool(vals) and len(vals) < OUTLIER_MIN_N
+        for kind, fn, data in (("median", statistics.median, xs), ("min", min, xs), ("max", max, xs),
+                               ("trimmed_min", min, trimmed), ("trimmed_max", max, trimmed)):
+            is_trim = kind.startswith("trimmed")
+            if is_trim and few:
+                summary.append({**p_sub, "ticker": kind.upper(), "metric_id": m, "row_type": kind, "unit": unit,
+                                "value": "", "n": len(vals), "status": "too_few_peers", "note": rng_note})
+                continue
             summary.append({**p_sub, "ticker": kind.upper(), "metric_id": m, "row_type": kind, "unit": unit,
-                            "value": round(fn(vals), 2) if vals else "", "n": len(vals),
-                            "status": "ok" if vals else "not_found",
-                            "note": "members with status ok, holding companies excluded"})
+                            "value": round(fn(data), 2) if data else "", "n": len(data),
+                            "status": "ok" if data else "not_found",
+                            "note": base_note + ("; outliers left out" if is_trim else "; full range, outliers included")})
+        summary.append({**p_sub, "ticker": "OUTLIERS", "metric_id": m, "row_type": "outliers", "unit": unit,
+                        "value": " ".join(sorted(out_t)), "n": len(out_t),
+                        "status": "too_few_peers" if few else ("ok" if vals else "not_found"), "note": rng_note})
     return rows + summary
+
+
+def _outliers(vals):
+    """vals: [(ticker, value)]. Returns (outlier tickers, values kept for the trimmed range, note).
+    Tukey fences: below Q1 - 1.5 IQR or above Q3 + 1.5 IQR (quartiles by the inclusive method). Fewer than
+    OUTLIER_MIN_N values: nothing is trimmed and the range is labelled 'too few peers'."""
+    xs = [v for _, v in vals]
+    if not xs:
+        return set(), [], "no values"
+    if len(xs) < OUTLIER_MIN_N:
+        return set(), xs, f"too few peers (n={len(xs)} < {OUTLIER_MIN_N}): range not trimmed"
+    q1, _, q3 = statistics.quantiles(xs, n=4, method="inclusive")
+    lo, hi = q1 - OUTLIER_K * (q3 - q1), q3 + OUTLIER_K * (q3 - q1)
+    out = {t for t, v in vals if v < lo or v > hi}
+    kept = [v for t, v in vals if t not in out]
+    return out, kept, (f"outside {OUTLIER_K} x IQR from the quartiles (Q1 {q1:.2f}, Q3 {q3:.2f}; fences {lo:.2f} to {hi:.2f}); "
+                       "marked, not deleted; context only, never a mark")
 
 
 def _macro(cycle, portfolio, sub, indicators):
@@ -264,7 +300,8 @@ def run(cycle, portfolios=None, subsectors=None):
     kv = _read(config.cycle_dir(cycle) / "data" / "kpi" / "kpi_values.csv")
     kv_found = (config.cycle_dir(cycle) / "data" / "kpi" / "kpi_values.csv").exists()
     vrows = _read(config.cycle_dir(cycle) / "data" / "valuation" / "valuation_metrics.csv")
-    holding = {t for t, d in prof.items() if d.get("holding_company")} | HOLDING_EXTRA
+    # P3a (2026-12-12): every profile with holding_company: true is shown but kept out of every range.
+    holding = {t for t, d in prof.items() if d.get("holding_company") is True}
     index, pnl_cache = [], {}
     for pk in portfolios or PORTFOLIOS:
         pcfg = config.portfolios()[pk]
@@ -302,7 +339,7 @@ def run(cycle, portfolios=None, subsectors=None):
             # 3 valuation
             val = _valuation(members, st, vrows, holding, p_sub)
             vcols = ["portfolio", "subsector", "ticker", "name", "held_status", "banner", "metric_id", "row_type", "value",
-                     "unit", "status", "n", "valued_in_parts", "in_range", "basis", "source", "date", "note"]
+                     "unit", "status", "n", "valued_in_parts", "in_range", "outlier", "basis", "source", "date", "note"]
             # 4 macro
             macro = _macro(cycle, pk, sub, scfg.get("macro") or [])
             # 5 cycle markers

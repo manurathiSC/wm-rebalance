@@ -1,67 +1,100 @@
-portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,mcap_cr,member,36102.1,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,mcap_cr,member,6356.0,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,mcap_cr,member,38511.7,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,net_debt_cr,member,-89.7,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 835.14 Rs cr at 2026-09-30 not used
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,net_debt_cr,member,176.5,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 176.92 Rs cr at 2026-09-30 not used
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,net_debt_cr,member,-529.9,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1683.6 Rs cr at 2026-09-30 not used
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ebitda_ttm_cr,member,924.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/BLUESTARCO/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ebitda_ttm_cr,member,163.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/KRN/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ebitda_ttm_cr,member,574.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ev_cr,member,36012.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ev_cr,member,6532.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ev_cr,member,37981.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ev_ebitda_ttm,member,38.97,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ev_ebitda_ttm,member,40.08,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ev_ebitda_ttm,member,66.07,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pe_ltm,member,67.5905,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pe_ltm,member,55.2543,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pe_ltm,member,82.3726,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pe_on_5y_avg_eps,member,87.43,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 20.0857 (DB freeze 2026-12-04)
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pe_on_5y_avg_eps,member,142.79,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 6.8 (DB freeze 2026-12-04)
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pe_on_5y_avg_eps,member,86.51,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 13.4534 (DB freeze 2026-12-04)
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ltm_vs_5y_avg_eps,member,1.309,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 20.0857 (DB freeze 2026-12-04)
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ltm_vs_5y_avg_eps,member,2.667,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 6.8 (DB freeze 2026-12-04)
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.109,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 13.4534 (DB freeze 2026-12-04)
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pb,member,10.5211,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pb,member,11.0733,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pb,member,6.0399,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,dividend_yield,member,0.47,%,ok,,,yes,screener,stocks/BLUESTARCO/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,dividend_yield,member,0.0,%,ok,,,yes,screener,stocks/KRN/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pe_median,member,22.4092,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Consumer Durables & Apparel
-ai_dc,cooling,MEDIAN,,,,mcap_cr,median,36102.1,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,mcap_cr,min,6356.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,mcap_cr,max,38511.7,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,net_debt_cr,median,-89.7,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,net_debt_cr,min,-529.9,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,net_debt_cr,max,176.5,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,ebitda_ttm_cr,median,574.8,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,ebitda_ttm_cr,min,163.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,ebitda_ttm_cr,max,924.0,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,ev_cr,median,36012.5,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,ev_cr,min,6532.5,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,ev_cr,max,37981.7,Rs cr,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,ev_ebitda_ttm,median,40.08,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,ev_ebitda_ttm,min,38.97,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,ev_ebitda_ttm,max,66.07,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,pe_ltm,median,67.59,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,pe_ltm,min,55.25,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,pe_ltm,max,82.37,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,pe_on_5y_avg_eps,median,87.43,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,pe_on_5y_avg_eps,min,86.51,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,pe_on_5y_avg_eps,max,142.79,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.31,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,ltm_vs_5y_avg_eps,min,1.11,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,ltm_vs_5y_avg_eps,max,2.67,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,pb,median,10.52,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,pb,min,6.04,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,pb,max,11.07,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,dividend_yield,median,0.23,%,ok,2,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,dividend_yield,min,0.0,%,ok,2,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,dividend_yield,max,0.47,%,ok,2,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MEDIAN,,,,pe_median,median,26.01,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MIN,,,,pe_median,min,22.41,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,cooling,MAX,,,,pe_median,max,26.01,x,ok,3,,,,,,"members with status ok, holding companies excluded"
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,outlier,basis,source,date,note
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,mcap_cr,member,36102.1,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,mcap_cr,member,6356.0,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,mcap_cr,member,38511.7,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,net_debt_cr,member,-89.7,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 835.14 Rs cr at 2026-09-30 not used
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,net_debt_cr,member,176.5,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 176.92 Rs cr at 2026-09-30 not used
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,net_debt_cr,member,-529.9,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1683.6 Rs cr at 2026-09-30 not used
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ebitda_ttm_cr,member,924.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/BLUESTARCO/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ebitda_ttm_cr,member,163.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/KRN/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ebitda_ttm_cr,member,574.8,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ev_cr,member,36012.5,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ev_cr,member,6532.5,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ev_cr,member,37981.7,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ev_ebitda_ttm,member,38.97,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ev_ebitda_ttm,member,40.08,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ev_ebitda_ttm,member,66.07,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pe_ltm,member,67.5905,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pe_ltm,member,55.2543,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pe_ltm,member,82.3726,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pe_on_5y_avg_eps,member,87.43,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 20.0857 (DB freeze 2026-12-04)
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pe_on_5y_avg_eps,member,142.79,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 6.8 (DB freeze 2026-12-04)
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pe_on_5y_avg_eps,member,86.51,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 13.4534 (DB freeze 2026-12-04)
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,ltm_vs_5y_avg_eps,member,1.309,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 20.0857 (DB freeze 2026-12-04)
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,ltm_vs_5y_avg_eps,member,2.667,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 6.8 (DB freeze 2026-12-04)
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.109,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 13.4534 (DB freeze 2026-12-04)
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pb,member,10.5211,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pb,member,11.0733,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pb,member,6.0399,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,dividend_yield,member,0.47,%,ok,,,yes,,screener,stocks/BLUESTARCO/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,dividend_yield,member,0.0,%,ok,,,yes,,screener,stocks/KRN/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,cooling,BLUESTARCO,Blue Star Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,cooling,KRN,KRN Heat Exchanger and Refrigeration Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,cooling,VOLTAS,Voltas Ltd,eligible,,pe_median,member,22.4092,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Consumer Durables & Apparel
+ai_dc,cooling,MEDIAN,,,,mcap_cr,median,36102.1,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,mcap_cr,min,6356.0,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,mcap_cr,max,38511.7,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,mcap_cr,trimmed_min,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,mcap_cr,trimmed_max,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,mcap_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,net_debt_cr,median,-89.7,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,net_debt_cr,min,-529.9,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,net_debt_cr,max,176.5,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,net_debt_cr,trimmed_min,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,net_debt_cr,trimmed_max,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,net_debt_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,ebitda_ttm_cr,median,574.8,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,ebitda_ttm_cr,min,163.0,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,ebitda_ttm_cr,max,924.0,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,ebitda_ttm_cr,trimmed_min,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,ebitda_ttm_cr,trimmed_max,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,ebitda_ttm_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,ev_cr,median,36012.5,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,ev_cr,min,6532.5,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,ev_cr,max,37981.7,Rs cr,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,ev_cr,trimmed_min,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,ev_cr,trimmed_max,,Rs cr,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,ev_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,ev_ebitda_ttm,median,40.08,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,ev_ebitda_ttm,min,38.97,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,ev_ebitda_ttm,max,66.07,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,ev_ebitda_ttm,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,ev_ebitda_ttm,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,ev_ebitda_ttm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,pe_ltm,median,67.59,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,pe_ltm,min,55.25,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,pe_ltm,max,82.37,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,pe_ltm,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,pe_ltm,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,pe_ltm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,pe_on_5y_avg_eps,median,87.43,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,pe_on_5y_avg_eps,min,86.51,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,pe_on_5y_avg_eps,max,142.79,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,pe_on_5y_avg_eps,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,pe_on_5y_avg_eps,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,pe_on_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.31,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,ltm_vs_5y_avg_eps,min,1.11,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,ltm_vs_5y_avg_eps,max,2.67,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,ltm_vs_5y_avg_eps,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,ltm_vs_5y_avg_eps,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,ltm_vs_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,pb,median,10.52,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,pb,min,6.04,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,pb,max,11.07,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,pb,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,pb,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,pb,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,dividend_yield,median,0.23,%,ok,2,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,dividend_yield,min,0.0,%,ok,2,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,dividend_yield,max,0.47,%,ok,2,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,dividend_yield,trimmed_min,,%,too_few_peers,2,,,,,,,too few peers (n=2 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,dividend_yield,trimmed_max,,%,too_few_peers,2,,,,,,,too few peers (n=2 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,dividend_yield,outliers,,%,too_few_peers,0,,,,,,,too few peers (n=2 < 5): range not trimmed
+ai_dc,cooling,MEDIAN,,,,pe_median,median,26.01,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MIN,,,,pe_median,min,22.41,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,MAX,,,,pe_median,max,26.01,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,cooling,TRIMMED_MIN,,,,pe_median,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,TRIMMED_MAX,,,,pe_median,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,cooling,OUTLIERS,,,,pe_median,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed

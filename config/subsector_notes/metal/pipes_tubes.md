@@ -41,7 +41,7 @@ Mark thresholds: **depends on open rule M3**.
 ## 7. Hypothesis template
 "We hold [ticker] because [volume growth / order-book conversion] should reach [figure, page] by [date] at [EBITDA per tonne or margin]. It is wrong if [volume growth falls below X, EBITDA per tonne below X, or order-book cover falls below X years, or cash conversion reverses]."
 
-## 8. Macro to watch (publisher and series; no values) (proposed)
+## 8. Macro to watch (publisher and series; no values) (accepted by manager 2026-12-12)
 Steel coil (HRC) prices as quoted in company decks; Ministry of Steel / JPC data; oil and gas capex (Petroleum Planning and Analysis Cell, major pipeline awards); Jal Jeevan and water-project awards (Ministry of Jal Shakti); US Section 232 steel tariffs (US Commerce Department); UAE / Gulf trade flows.
 
 ## 9. What changed this quarter

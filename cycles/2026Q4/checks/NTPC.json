@@ -1,0 +1,43 @@
+{
+ "ticker": "NTPC",
+ "verdict": "fail",
+ "checked_numbers": 62,
+ "issues": [
+  {
+   "check": 1,
+   "where": "KPI marks table, regulated_equity row, 'This quarter' cell: \"consolidated 1,16,022 per row note\"; Data gaps line on the same row",
+   "problem": "The consolidated regulated equity figure is shown next to 30-Sep-26 but it is the year-ago value. Deck p.17 prints the columns FY27-first (consolidated gross fixed assets 4,85,444 then 4,37,142, and p.19 says 4,85,444 is 30.09.2026). On that order consolidated regulated equity is 1,21,786 at 30-Sep-26 and 1,16,022 at 30-Sep-25. The card already uses the same order for the standalone figure (92,926 = 30-Sep-26).",
+   "evidence": "ppt_Nov_2026.txt p.17: 'Regulated Equity|92,926*|94,454|1,21,786|1,16,022' and 'Gross Fixed Assets|3,31,370|3,31,381|4,85,444|4,37,142'; p.19: 'Gross Group Fixed Assets 30.09.2026 - Rs 4,85,444 Crore, 30.09.2025 - Rs 4,37,142 Crore'. The B row note ('consolidated 1,16,022') is the source of the slip.",
+   "fix": "Remove the consolidated figure, or print 1,21,786 (30-Sep-26) vs 1,16,022 (30-Sep-25) with the column-order reasoning; do not label 1,16,022 as 30-Sep-26."
+  },
+  {
+   "check": 12,
+   "where": "Consolidated net profit row (code_net_profit, source quarterly.csv); 'Three consolidated Q2 profit figures' bullet; Data gaps ('deck consolidated P&L ... not in the pack'); Screener cross-check paragraph",
+   "problem": "Deck over screener (12b): deck p.14 (profit bridge, standalone to consolidated) prints consolidated profit Q2 FY27 7,351, Q2 FY26 5,225, Q1 FY27 6,896 (H1 FY27 14,247 vs 11,334). The card takes these from the screener, says the deck's consolidated line is not in the pack, and says deck-over-screener cannot be applied. That is wrong. The figures are equal, so no number changes, but the source and the 'not in pack' statements are wrong, and the 'three versions' item should say the deck agrees with the screener 7,351. The p.14 bridge also lists impairment provision and other adjustments, so 'the pack does not say whether items drove' is not fully true.",
+   "evidence": "ppt_Nov_2026.txt p.14: '...14,247|11,334|7,351|5,225|6,896|27,546|' under 'PROFIT BRIDGE - STANDALONE TO CONSOLIDATED' with the labels Consolidated Profit, Q2 FY27, Q2 FY26, Q1 FY27, Impairment provision, Other Adjustment.",
+   "fix": "Cite deck p.14 for the Q2 FY27 / Q2 FY26 / Q1 FY27 consolidated profit, note the screener agrees, and drop the 'deck consolidated line not in pack' statements in the three places."
+  }
+ ],
+ "flags": [
+  {
+   "check": 2,
+   "where": "Profile KPIs group_generation_bu, coal_plf, disincentive, gross_fixed_assets_group, weighted_avg_interest_rate (all G)",
+   "note": "G rule is 'improving YoY and QoQ' or beat guidance; these are marked G on a YoY (or year-end) comparison only because the line has no pq. Defensible but arguably A. No effect on the call (non-core)."
+  },
+  {
+   "check": 2,
+   "where": "capacity_under_construction (A)",
+   "note": "py, pq, pye empty; the A rests on 'more than 37 GW' (Q2) vs 'about 37 GW' (Q1) rounded summary text. Thin basis; n/d would also be defensible. Not core."
+  },
+  {
+   "check": 10,
+   "where": "Brokers line, PL Capital TP 421 (previous 421)",
+   "note": "Pack s.6 prints 'previous 421' but its own Q1FY27 line lists PL Capital TP 450. The card copies the pack; the previous TP is unreliable."
+  },
+  {
+   "check": 10,
+   "where": "Valuation block",
+   "note": "Section-C numbers on the card match section C (mcap, P/B 1.60, P/E 10.94, 15.43, dividend yield 2.77, EV/EBITDA 10.35, net debt 2,43,120). Valuation is not used as a mark or a reason for a call; no peer comparison. 'proposed' print not flagged per manager note."
+  }
+ ]
+}

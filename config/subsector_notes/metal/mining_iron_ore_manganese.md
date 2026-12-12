@@ -39,7 +39,7 @@ Mark thresholds: **depends on open rule M3**.
 ## 7. Hypothesis template
 "We hold [ticker] because [sales should catch production / realisation holds at Rs X per tonne] and [clearance or capex] should add [figure, page] by [date]. It is wrong if [sales stay below production for two quarters, realisation falls below X, or royalty or levy rises by X]."
 
-## 8. Macro to watch (publisher and series; no values) (proposed)
+## 8. Macro to watch (publisher and series; no values) (accepted by manager 2026-12-12)
 NMDC monthly production and sales release and price notices; MOIL price notices; Indian Bureau of Mines production data; Ministry of Mines (auctions, royalty rates); Ministry of Steel / JPC steel output; Ministry of Environment clearances.
 
 ## 9. What changed this quarter

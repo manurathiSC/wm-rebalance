@@ -60,7 +60,9 @@ guidance:
   - {item: "Capacity to be leased (Pune, EBH, pipeline)", status: not_in_this_document, value: null, source: "deck (whole), concall read; no leasing target beyond occupancy"}
   - {item: "Revenue or margin split by segment", status: not_in_this_document, value: null, source: "deck (whole), concall read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, distribution_yield_dpu]
   cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]

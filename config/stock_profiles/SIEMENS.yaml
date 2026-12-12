@@ -52,7 +52,9 @@ guidance:
   - {item: "Export share target (20%+ within 2 to 2.5 years was asked)", status: none_stated_by_company, value: null, source: "concall: transcript_Nov_2026.txt p.14 (13% today; no target given)"}
   - {item: "Kavach orders", status: given, value: "one developmental order; bidding for more once it is executed; no figure", source: "concall: transcript_Nov_2026.txt p.11"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm, order_book_cover]
   cross_check: [pe_ltm]

@@ -67,7 +67,9 @@ guidance:
   - {item: "Annual delivery rate", status: given, value: "7 mn sft (developable area, average of last decade; not a forecast)", source: "deck p.4"}
   - {item: "Capex / land spend", status: not_in_this_document, value: null, source: "deck p.18 (H1 actuals only)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, presales_vs_guide]
   cross_check: [pb, net_debt_cr]

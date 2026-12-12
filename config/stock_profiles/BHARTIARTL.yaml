@@ -66,7 +66,9 @@ guidance:
   - {item: "Next quarter (Q3)", status: given, value: "management expects Hexacom churn to normalise and Q3 to improve; no number", source: "concall: OverallSummary_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.txt; concall: Plan_BHARTIARTL_Q2FY27_6af6869f513529a3b5f82ed4.json"}
   - {item: "Full-year numbers", status: not_in_this_document, value: null, source: "broker p.1, p.5 gives broker FY27E-FY28E estimates only (broker, not company guidance); transcript not in pack"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [sum_of_parts, ev_ebitda_ttm]
   cross_check: []

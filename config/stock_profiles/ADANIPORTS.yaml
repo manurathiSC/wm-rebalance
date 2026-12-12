@@ -69,7 +69,9 @@ guidance:
   - {item: "Acquisition pipeline", status: given, value: "more than 20 international opportunities under evaluation; only accretive deals; focus on container and liquid assets in developed markets", source: "concall: Plan_ADANIPORTS_Q2FY27_6aea (international bullets); concall: Plan_ADANIPORTS_Q2FY27_6aef (pipeline bullet)"}
   - {item: "Fiscal PAT and EBITDA margin beyond FY27", status: not_in_this_document, value: null, source: "concall: OverallSummary and Plan read for both calls; broker p.1 and p.5 contain broker forecasts, not company guidance"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [ev_per_tonne, pe_on_5y_avg_eps]

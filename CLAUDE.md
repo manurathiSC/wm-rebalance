@@ -3,6 +3,7 @@
 Quarterly rebalance line for 4 Indian portfolios: Metal SCTR_0008, Realty SCTR_0010, Infra SCTR_0005, AI & DC SCNM_0027. Current cycle: `2026Q4`.
 
 ## Start here
+0. **If `cycles/2026Q4/RUNBOOK.md` exists, it comes first.** Follow its "How a session uses this file": take the next open step, ONE per session, log it in `cycles/2026Q4/RUNBOOK_LOG.md`, then stop. The handoff below is background for that plan.
 1. Read `docs/HANDOFF_profiles_approval_and_next_2026-12-10.md`, the latest handoff. It is the full plan to take cycle 2026Q4 to the end of the line: system-map steps 8-15, from finishing the stock profiles to the portfolio briefs and the decision log. It also lists the manager stop points (S1-S6), which are the only places you wait for the manager.
 2. Background only when a step needs it:
    - `REBALANCE_SYSTEM.md` (system design);

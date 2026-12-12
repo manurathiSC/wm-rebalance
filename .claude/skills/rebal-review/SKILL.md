@@ -18,6 +18,10 @@ Tell the manager the count before starting a full run; a trial (3 stocks) is abo
 2. Read `cycles/<c>/review/plan.json` and start the saved workflow:
    `Workflow({name: "rebal-review", args: {plan: <that JSON object>, mode: "wave1", portfolios: [...], tickers: [...] (trial only)}})`.
    Pass `plan` as a JSON object, not a string. Use `card_model: "inherit"` if the manager asks for the stronger model on cards.
+   Optional args: `reuse_cards: [tickers]` (no card agent for these; the card on disk counts as done), `skip_checks: true`
+   (no checker / fix agents), `check_note: "<text>"` (added to every checker prompt).
+   **Before passing `reuse_cards`, check both files exist for every ticker** (the workflow cannot read files); stop and tell the
+   manager if any is missing: `python -I -c "import sys,pathlib; m=[t for t in sys.argv[2:] for e in ('md','json') if not pathlib.Path(f'cycles/{sys.argv[1]}/cards/{t}.{e}').exists()]; print('MISSING', m) if m else print('ok')" <c> T1 T2 ...`
 3. When it returns: report calls per stock, checker results (any `failed_checks` still failing after one fix),
    and the shortlist per group. **Gate G2:** the manager reads the holding cards first
    (`python -I rebal.py assemble --cycle <c> --portfolio <p>` writes the scorecards file) and signs G2.

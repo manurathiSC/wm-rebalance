@@ -54,7 +54,9 @@ guidance:
   - {item: "Return threshold on BESS", status: given, value: "12-13 per cent IRR target on BESS (mgmt); recent projects above that", source: "concall: transcript_Nov_2026.txt p.10"}
   - {item: "Capex plan (augmentation and greenfield)", status: not_in_this_document, value: null, source: "deck p.18 (execution of augmentation and greenfield named, no amount); concall read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [distribution_yield_dpu, nav_per_unit]
   cross_check: [ev_ebitda_ttm, remaining_concession_life]

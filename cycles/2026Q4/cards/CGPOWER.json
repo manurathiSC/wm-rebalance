@@ -116,14 +116,14 @@
    "shared": false,
    "mark": "A",
    "number": "8.6%",
-   "guidance_or_trend": "py 8.9%; pq 7.6%; concall 9.4% (d) conflict shown",
+   "guidance_or_trend": "py 8.9%; pq 7.6%; value settled in the profile (broker p.4)",
    "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4; concall Pos"
   },
   {
    "kpi": "Semiconductor revenue",
    "kpi_id": "semiconductor_revenue",
    "shared": false,
-   "mark": "A",
+   "mark": "G",
    "number": "Rs 1,616 m",
    "guidance_or_trend": "py 1,279 m (+26.3% d); pq 940 m",
    "source": "broker Q2FY27 (MOFSL, 2026-10-25) p.4"
@@ -177,10 +177,10 @@
    "kpi": "ROCE (company)",
    "kpi_id": "roce_company",
    "shared": false,
-   "mark": "A",
+   "mark": "n/d",
    "number": "25% to 27% (basis not stated)",
-   "guidance_or_trend": "py/pq not disclosed; broker FY26 20.9%, FY27E 18.9% (conflict)",
-   "source": "concall Pos 2026-10-29; broker p.12"
+   "guidance_or_trend": "no guidance; py / pq / pye not disclosed in B: no basis, no grade (value settled in the profile)",
+   "source": "concall Pos 2026-10-29; profile flag"
   },
   {
    "kpi": "Profit (low weight)",
@@ -212,7 +212,7 @@
   "Sep-26 net debt not in pack",
   "py/pq missing: power systems order book, standalone sales/PBT, capacity rows, ocf_h1 py, roce_company",
   "code_pledged_pct not_found",
-  "conflicts shown: industrial sales/margin broker vs concall; inflow growth 78% vs 90% basis; RoCE concall vs broker; G2 qualification timing",
+  "conflicts shown: inflow growth 78% vs 90% basis; G2 qualification timing",
   "MPCB closure: no update or plant revenue share in pack",
   "DC quote page in broker (p.1) taken from profile pointer, not re-opened"
  ],
@@ -301,8 +301,8 @@
      "broker": "B",
      "news": "D"
     },
-    "quote": "Concall Q2 FY27 Pos (2026-10-29): management described the order mix as diversified across utilities, domestic customers, exports, AI-related demand and data centers. Broker MOFSL Q2 FY27 p.1 (2026-10-25): order intake broad-based across utility customers, AI and data centers, domestic markets, and exports. No DC order value, MW or share.",
-    "source": "concall Pos_CGPOWER_Q2FY27 (summary, page not given); broker Main_CGPOWER_Q2FY27_1c5d (p.1 per profile pointer, not re-opened); PPT not posted"
+    "quote": "Concall Q2 FY27 (Main_CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd.json, transcript page 5, PDF 'Page 6 of 15'), Amar Kaul (Managing Director and CEO): \"it's right from utility companies to your AI to your data centers.\" Also: \"It's not recurring\" and \"No, it's not material. If it was material, then we would have informed the stock exchange.\" Broker MOFSL Q2 FY27 (2026-10-25) p.1: \"The strong order intake was broad-based across utility customers, AI and data centers, domestic markets, and exports, rather than being driven by any single large order or end market.\" No DC order value, MW or share.",
+    "source": "concall Main_CGPOWER_Q2FY27_6ae4119261c4c8ff4b304bbd.json p.5 (PDF Page 6 of 15); broker MOFSL Q2FY27 p.1; PPT not posted"
    },
    "mechanical_call": "EXIT",
    "rule_fired": "AI & DC tier below medium with no dated DC order in the last 2 quarters (config/action_rules.yaml)",

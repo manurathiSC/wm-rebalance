@@ -62,7 +62,9 @@ guidance:
   - {item: "Full-year FY27 revenue or EBITDA", status: not_in_this_document, value: null, source: "deck and concall do not give a full-year figure"}
   - {item: "Margin level", status: given, value: "management says current margin is not a new normal; target 10-12% EBITDA margin for cable with stable metals (Plan)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]

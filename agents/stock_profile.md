@@ -122,6 +122,17 @@ is marked `(d)` with the sum shown, e.g. `(d) 7,904 / 76.47 = 103`.
     summaries), 7 (no duplicate segments), 8 (growth % check), 9 (year columns), 15, 17, and the `sources_used` note.
 17. **Guidance perimeter.** Every guidance row names the perimeter the company gave (parent, group, India business, excl. a stake, a segment).
     A guidance number with the wrong perimeter is worse than none; if the perimeter is not stated, write "perimeter not stated".
+18. **Added 12-Dec after the can-add spot check** (spot_check_sonnet_can_add.md; manager OK'd on S4):
+    (a) **Entity check.** Before extracting, read the title, cover letter and disclaimer of each source and write whose figures it reports. If a source
+    reports another entity (parent, group, sister company), every figure from it gets `kind: parent` and `base: <that entity>`; never put it in `kpis`
+    as `kind: own`, `company_leads_with` or `valuation_inputs`. Write the company's own item as `not_in_this_document` and add a flag "pack is the parent's".
+    (b) **Same-page footnotes before a flag.** Before writing any gap on cash, net debt or margin, search the page for `#`, `*`, `^`, "Includes", "Excludes", "restricted".
+    (c) **"Not legible" test (rule 4).** If chart values are present but labels are scrambled, try the sum test (parts sum to 100% or to a stated total)
+    and give the numbers with the mapping marked uncertain; do not write "not legible".
+    (d) **Subsidiary lines (rule 7).** Legal-entity subsidiaries from the notes with no described business go on ONE `segments` line (names only, no share).
+    Only businesses with a described activity or a share get their own line.
+    (e) **Rule 15 enforcement.** Before writing `company_leads_with`, list each candidate with its % change (a swing from loss to profit counts as larger
+    than any % growth), sort descending, and write the first 5-8 in that order.
 
 ## Business types (pick exactly one label for `business_type`)
 From learn/LEARN_valuation_by_business_type.md section 1:

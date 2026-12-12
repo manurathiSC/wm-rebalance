@@ -1,0 +1,341 @@
+{
+ "ticker": "TECHNOE",
+ "name": "Techno Electric & Engineering Company Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-12",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "trading 1 vs 1; PTT 1 vs 1; ASM 1 vs 1; GSM 1 vs 1; liquidity 100 vs >=90, 0.548 vs <20, 2.1759 vs <50; pledge n/a vs <39.4469 / <17.1442 (blank = none reported); MF holding 19.7996 vs >=2.5; SDP 0.0666 vs <0.2. Soft checks failing, context only: rs1yr_score 0.6206 vs 0.7344, momentum_score 0.6144 vs 0.70165.",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "n/d",
+   "number": "Rs 15,284 Mn (Q2 FY27)",
+   "guidance_or_trend": "py not disclosed; pq not disclosed; no guidance; no basis",
+   "source": "B Q2 FY27, PPT p.6, p.10"
+  },
+  {
+   "kpi": "Order inflow H1",
+   "kpi_id": "order_inflow_h1",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 21,950 Mn (H1 FY27)",
+   "guidance_or_trend": "py not disclosed; pq n/a (half year)",
+   "source": "B H1 FY27, PPT p.5"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "~Rs 101,000 Mn at 30-Sep-26; 2.79x TTM revenue (d)",
+   "guidance_or_trend": "py, pq, pye not disclosed; no guidance; no basis",
+   "source": "B as at 30-Sep-26, PPT p.10"
+  },
+  {
+   "kpi": "Revenue growth",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+31.4% YoY (Rs 11,079 Mn)",
+   "guidance_or_trend": "py Rs 8,434 Mn (Q2 FY26); YoY Q4 FY26 +24%, Q1 FY27 +20%, Q2 FY27 +31%; no revenue guidance",
+   "source": "B revenue_growth, revenue Q2 FY27, PPT p.7; pack s.2"
+  },
+  {
+   "kpi": "Core EBITDA margin, consolidated",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "16.38%",
+   "guidance_or_trend": "py 13.2% (Q2 FY26) = +3.18 pp (d); pq not printed; no consolidated guidance",
+   "source": "B Q2 FY27, PPT p.7"
+  },
+  {
+   "kpi": "Core EBITDA margin, standalone",
+   "kpi_id": "core_ebitda_margin_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "13.45%",
+   "guidance_or_trend": "guided band 13-14% met; py 13.77% = -0.32 pp (d)",
+   "source": "B Q2 FY27, guidance_core_ebitda_margin_standalone, PPT p.9"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "nwc_pct_revenue",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no NWC % or receivable days printed",
+   "source": "B row empty, PPT p.8"
+  },
+  {
+   "kpi": "Net debt",
+   "kpi_id": "net_debt",
+   "shared": true,
+   "mark": "G",
+   "number": "debt free (company statement)",
+   "guidance_or_trend": "cash + current investments 23,237 Mn at 30-Sep-26 vs 23,310 Mn at 31-Mar-26 (d), flat",
+   "source": "B Q2 FY27, PPT p.8, p.12"
+  },
+  {
+   "kpi": "AMI installation",
+   "kpi_id": "ami_install_pct",
+   "shared": false,
+   "mark": "A",
+   "number": "85% at 30-Oct-26",
+   "guidance_or_trend": "guidance 100% by end FY27 kept; pye 70% (FY26 close)",
+   "source": "B as at 30-Oct-26, PPT p.6, p.15"
+  },
+  {
+   "kpi": "Customer concentration",
+   "kpi_id": "customer_concentration",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Power Grid 37% of order book",
+   "guidance_or_trend": "py, pq, pye not disclosed; no guidance",
+   "source": "B as at 30-Sep-26, PPT p.10"
+  },
+  {
+   "kpi": "DC order inflow and book",
+   "kpi_id": "dc_order_inflow_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed (DC slice 3% of order book per profile)",
+   "guidance_or_trend": "no py / pq / guidance",
+   "source": "B row empty, PPT p.10"
+  },
+  {
+   "kpi": "Own DC assets (MW)",
+   "kpi_id": "own_dc_assets_mw",
+   "shared": true,
+   "mark": "A",
+   "number": "24 MW IT load live (Chennai Phase 1)",
+   "guidance_or_trend": "py, pq not disclosed; 250 MW planned by FY32; Noida Phase 1 by end FY27; no milestone yet due",
+   "source": "B as at 30-Sep-26, PPT p.16, p.17"
+  },
+  {
+   "kpi": "Cumulative DC capex",
+   "kpi_id": "dc_capex_cum",
+   "shared": false,
+   "mark": "n/d",
+   "number": "~Rs 658 Cr (Chennai ~Rs 565 Cr)",
+   "guidance_or_trend": "py, pq not disclosed; no capex guidance",
+   "source": "B cumulative to 30-Sep-26, PPT p.18"
+  },
+  {
+   "kpi": "DC revenue",
+   "kpi_id": "dc_revenue",
+   "shared": false,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed",
+   "source": "B row empty"
+  },
+  {
+   "kpi": "Execution and margin",
+   "kpi_id": "execution_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "16.38% (consolidated core EBITDA)",
+   "guidance_or_trend": "py 13.2% (Q2 FY26); no separate EPC margin printed",
+   "source": "B Q2 FY27, PPT p.7"
+  },
+  {
+   "kpi": "Contract assets (other current assets)",
+   "kpi_id": "balance_sheet_contract_assets",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 20,428 Mn at 30-Sep-26",
+   "guidance_or_trend": "pye Rs 17,048 Mn (31-Mar-26): +3,380 Mn (d) = +19.8% (d)",
+   "source": "PPT p.8"
+  },
+  {
+   "kpi": "Cash flow",
+   "kpi_id": "cash_flow",
+   "shared": false,
+   "mark": "n/d",
+   "number": "H1 FY27 operating cash flow not in pack",
+   "guidance_or_trend": "FY26 CFO -590 cr (workbook); no H1 value",
+   "source": "pack s.1"
+  },
+  {
+   "kpi": "PAT, continued ops",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,585 Mn (Q2 FY27, consolidated)",
+   "guidance_or_trend": "py Rs 1,040 Mn (Q2 FY26) = +52.4%; low weight; H1 only +17.2%",
+   "source": "B Q2 FY27, PPT p.7"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 0.8,
+  "vs_benchmark_pp": -5.9,
+  "stock_specific_pp": 3.6,
+  "cause": "Candidate cause only: Q2 FY27 results announced 12-Nov-2026 (pack s.8); no results-day price move in pack. ai_dc lens: -0.7% (2026-09-17 to 2026-12-03), vs benchmark -6.8 pp, stock-specific +3.8 pp."
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "order_book_cover, pe_on_5y_avg_eps (cross-check ev_ebitda_ttm); sum of the parts required",
+  "numbers": "mcap Rs 10,409.4 cr (02-Dec-2026); net debt -Rs 2,288.7 cr (31-Mar-2026); EV Rs 8,120.7 cr; EV/EBITDA TTM 15.07x; P/E LTM 21.44x; P/E on 5y avg EPS 34.97x; order book cover 2.79x TTM revenue (d); P/B 2.50x; dividend yield 0.74%",
+  "reading": "Context only. The price carries a 34.97x multiple on 5-year average EPS against 21.4x on LTM; net cash is 22.0% (d) of market cap; DC and TBCB parts of the SOTP lack inputs in the pack."
+ },
+ "gaps": [
+  "No Q2 FY27 concall (techno.co.in SSL failure); no broker report; PPT from screener.in PDF text",
+  "order_inflow, order_book, customer_concentration, dc_capex_cum: no py / pq / pye, so n/d",
+  "nwc_pct_revenue, dc_revenue, dc_order_inflow_book: not_disclosed; code_pledged_pct not_found",
+  "net_debt: only 'debt free' statement; no borrowings figure or share count in deck",
+  "code_eps_ltm 44.6194 (DB) vs sum of last four quarterly EPS 41.74 (d): shown, not resolved",
+  "H1 FY27 operating cash flow, DC contracted MW and rent, TBCB proceeds: not in pack"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 5.93,
+   "subsector": "epc",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "PPT p.10 (transmission EPC ~65% of order book; revenue split by segment not in deck)"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI is R, all hard checks pass, theme fit holds, no governance event",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Revenue +31.4% YoY and consolidated margin up 3.18 pp (d) with a debt-free balance sheet and an order book at 2.79x TTM revenue (d).",
+   "worry": "Three of six core KPIs cannot be graded (no concall, no prior-period inflow or order book); contract assets +Rs 3,380 Mn (d) in H1 while standalone margin slipped to 13.45%.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Standalone core EBITDA margin below 13% in Q3 FY27 (band 13-14%)",
+     "kpi": "Core EBITDA margin, standalone",
+     "kpi_id": "core_ebitda_margin_standalone",
+     "kpi_shared": false,
+     "threshold": "< 13%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "J&K AMI 2 not complete in Q3 FY27, or portfolio installation below 100% at FY27 end",
+     "kpi": "AMI installation",
+     "kpi_id": "ami_install_pct",
+     "kpi_shared": false,
+     "threshold": "< 100% by end FY27",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Contract assets above Rs 23,808 Mn (d, repeat of H1 build) at 31-Mar-2027",
+     "kpi": "Working capital (nearest row)",
+     "kpi_id": "nwc_pct_revenue",
+     "kpi_shared": true,
+     "threshold": "> Rs 23,808 Mn",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Transmission EPC contractor with a net-cash balance sheet funding smart-metering annuities and a data-centre platform from EPC cash flows.",
+    "drivers": [
+     "Order book conversion (order_book, order_inflow)",
+     "Execution at guided margin (core_ebitda_margin_standalone 13.45%, revenue_growth +31.4%)",
+     "Contract assets turning into billing (Rs 20,428 Mn)",
+     "AMI to 100% by end FY27 (ami_install_pct 85%)"
+    ],
+    "kill_criteria": [
+     "Two core KPIs R",
+     "Standalone margin below 13% for two quarters with band cut or withdrawn",
+     "Contract assets rising again with receivables rising and no billing",
+     "A governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  },
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 8.07,
+   "subsector": "construction_mep",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "D",
+     "ppt": "A",
+     "broker": "D",
+     "news": "D"
+    },
+    "quote": "\"~₹658 Cr Cumulative data centre capex across projects till date\" (PPT p.18); \"Phase 0 500 KW operational and customer onboarded\" (PPT p.17)",
+    "source": "screener/Q2FY27/ppt_Nov_2026.txt p.17, p.18 (Q2 FY27)"
+   },
+   "mechanical_call": "EXIT",
+   "rule_fired": "tier below medium with no dated DC order in the last 2 quarters",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "MW is a named theme-fit measure in config/sectors/ai_dc.yaml but has no written tier threshold (tier definitions are in % only); 24 MW live with a customer onboarded at Noida Phase 0 and Rs 658 Cr capex are disclosed (PPT grade A); design point left to the manager.",
+   "why": "A real, quantified DC platform exists (24 MW live, capex Rs 658 Cr, ~150 MW IT load under discussion) inside a net-cash business.",
+   "worry": "No DC revenue, contracted MW or rent is disclosed, so the tier rests on capacity and capex rather than revenue or orders.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "No dated DC order or contract with a value in the Q3 FY27 deck with tier still low (rule EXIT condition)",
+     "kpi": "DC order inflow and book",
+     "kpi_id": "dc_order_inflow_book",
+     "kpi_shared": true,
+     "threshold": "no dated DC order with value",
+     "date": "14-Feb-2027",
+     "action": "EXIT"
+    },
+    {
+     "text": "Noida Phase 1 (5 MW) not live by end FY27",
+     "kpi": "Own DC assets (MW)",
+     "kpi_id": "own_dc_assets_mw",
+     "kpi_shared": true,
+     "threshold": "not live by 31-Mar-2027",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Cumulative DC capex above Rs 658 Cr with still no DC revenue disclosed",
+     "kpi": "Cumulative DC capex",
+     "kpi_id": "dc_capex_cum",
+     "kpi_shared": false,
+     "threshold": "> Rs 658 Cr with dc_revenue not disclosed",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Own-and-operate data-centre platform (Techno Digital) built from EPC cash flows; 24 MW live of 250 MW planned by FY32.",
+    "drivers": [
+     "Own DC capacity going live (own_dc_assets_mw 24 MW)",
+     "DC contracts and revenue becoming visible (dc_order_inflow_book, dc_revenue)",
+     "Capital deployment funded from EPC cash (dc_capex_cum Rs 658 Cr, execution_margin 16.38%)"
+    ],
+    "kill_criteria": [
+     "Tier stays low and no dated DC order with a value for 2 consecutive quarters",
+     "Capex keeps rising with no DC revenue or contracted MW by Q4 FY27 results (30-May-2027)",
+     "Milestone slip (Noida Phase 1, Andhra Pradesh)"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

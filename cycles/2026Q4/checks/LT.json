@@ -1,0 +1,26 @@
+{
+ "ticker": "LT",
+ "verdict": "fail",
+ "checked_numbers": 42,
+ "issues": [
+  {
+   "check": 11,
+   "where": "KPI marks table, row 'PPM EBITDA margin (ppm_ebitda_margin_pct)' (mark A); Data gaps line 'py / pq / pye not disclosed or not printed in the deck: ... Q1 and H1 PPM margin'",
+   "problem": "The card says the Q1 and H1 PPM margin are not disclosed / not printed in the deck, and marks PPM margin A on Q2 vs py only. The deck prints the H1 PPM margin, and Q1 follows from it with the same H1-less-Q2 arithmetic the card uses for the group EBITDA margin. Both quarters are below the year ago, so the trend comparator was available and was not used.",
+   "evidence": "Deck screener/Q2FY27/ppt_Oct_2026.txt, 'Segment Details - H1 FY27' (pack page 32): Total (Projects, Products & Manufacturing) H1 FY26 EBITDA 6,804 on 93,887 = 7.2%; H1 FY27 EBITDA 7,315 on 104,582 = 7.0%. Q2 (page 31): Q2 FY26 3,536 on 48,562 = 7.3%; Q2 FY27 4,104 on 58,391 = 7.0%. Derived Q1 FY27 (7,315-4,104)/(104,582-58,391) = 3,211/46,191 = 6.95%; Q1 FY26 (6,804-3,536)/(93,887-48,562) = 3,268/45,325 = 7.21%. So PPM margin is below the year ago in Q1 (about -0.26 pp) and Q2 (-0.3 pp), and H1 7.0% vs 7.2%. Mark rule R = 'worse YoY two quarters running'; the card's A rests on 'guidance kept but back-ended into H2'. B row ppm_ebitda_margin_pct has py 7.3% (Q2 FY26) and pq not_disclosed, which is why the gap is only visible in the deck page.",
+   "fix": "Use deck page 32 (H1 7.0% vs 7.2%) and the derived Q1 6.95% vs 7.21% in the PPM row and the trend; remove 'Q1 and H1 PPM margin' from Data gaps; re-decide the mark under the rule (worse YoY two quarters running = R, with the target-kept clause shown). PPM margin is not an epc core KPI in config/sectors/infra.yaml, so the HOLD-REVIEW call and its rule line do not change unless the manager reads it otherwise; the thesis driver text ('PPM margin recovering from 7.0%') and trigger 1 can stay."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Data gaps, conflict (2); What the price assumes, P/E on 5-year average EPS 46.4x",
+   "note": "Card flags that workbook FY26 EPS Rs 126.04 does not match net income Rs 16,084 cr over about 137.6 cr shares (Rs 116.9) or the screener quarterly sum (116.92). I confirmed the arithmetic: 26.30+28.54+23.37+38.71 = 116.92 and mean of workbook EPS FY22-26 = 90.51. With FY26 at 116.9 the 5-year mean would be about 88.3 and the multiple about 47.6x. Valuation input question for the manager; not a send-back."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes: 'valuation method: proposed (awaiting manager approval)'",
+   "note": "Matches pack section C (PROPOSED) and the section-C numbers on the card match (mcap 577,884.8, EV 615,295.5, EV/EBITDA 16.82, P/E 32.35 / 46.4, PB 5.29, yield 0.9). Manager note: valuation approved 2026-12-12, so the wording is now stale; not counted. Valuation is not used as a mark or as the reason for the call. No peer comparison on the card."
+  }
+ ]
+}

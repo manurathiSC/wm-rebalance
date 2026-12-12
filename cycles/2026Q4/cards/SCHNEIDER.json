@@ -1,0 +1,346 @@
+{
+ "ticker": "SCHNEIDER",
+ "name": "Schneider Electric Infrastructure Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-12",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "All hard checks pass: liquidity % days 96.6102 vs >=90; Rs 10 lakh as % of avg daily value 0.3687 vs <20; of least-traded day 1.4354 vs <50; MF holding 3.8266% vs >=2.5; SDP 0.0831 vs <0.2; pledge n/a (none reported); trading, PTT, ASM, GSM = 1 (workbook, price date 02-Dec-2026)",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no value, share or order size in any source; DC wins are named only (see Lens). No basis",
+   "source": "B row `dc_orders`, status not_disclosed, 06-Nov-2026"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 1,265 cr, +50.9% YoY (record quarter); backlog Rs 2,701 cr, +49.6% YoY",
+   "guidance_or_trend": "py: not disclosed, only the growth is printed. pq 915 (Q1 FY27, derived (d): 2,180 - 1,265; pack s.4 Q1 summary also says \"record quarterly orders of INR 915 crore\"). Book-to-bill 1,265 / 779 = 1.62x (d) vs Q1 915 / 651 = 1.41x (d)",
+   "source": "B `order_inflow_book` Q2 FY27, deck p.16; pack s.4"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "8.4% (EBITDA Rs 65 cr, deck basis incl. other income)",
+   "guidance_or_trend": "py 13.6% (Q2 FY26, deck p.17). Worse YoY two quarters running: screener OPM Jun-26 5% vs Jun-25 11%; Sep-26 8% vs Sep-25 13% (also Mar-26 8% vs Mar-25 15%). No margin guidance; direction only: \"Margins are improving sequentially from Q1 FY27\" (deck p.16)",
+   "source": "B `ebitda_margin` Q2 FY27, deck p.17; pack s.2"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "A",
+   "number": "up to 3.75 lakh units a year (Kolkata MV components, planned)",
+   "guidance_or_trend": "Guided as planned capacity, no completion date. Vacuum-interrupter capacity 250,000 to 375,000 units a year plus new breaker capacity 18,000 units a year, approved 29-Oct-2026 (news, pack s.5 / s.8). Capitalisation has started in part; depreciation 9 vs 7 py (+30.7%, deck p.17). Cannot test \"on schedule\" with no date",
+   "source": "B `capacity_additions`, concall Pos 12-Nov-2026 (summary, no page); deck p.16"
+  },
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "+50.9% YoY, Q2 orders Rs 1,265 cr",
+   "guidance_or_trend": "same basis as `order_inflow_book`; H1 +24.7% YoY (deck p.16); pq 915 (d)",
+   "source": "B `order_inflow`, deck p.16"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 2,701 cr at Sep-26, +49.6% YoY",
+   "guidance_or_trend": "py and pq values not disclosed (growth only). TTM sales 1,029 + 590 + 651 + 779 = 3,049 (d, pack s.2); cover 2,701 / 3,049 = 0.89x (d)",
+   "source": "B `order_book`, deck p.16"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+19.8% YoY (Rs 779 cr)",
+   "guidance_or_trend": "py +8% (Sep-25) and pq +5% (Jun-26), screener YoY growth (pack s.2); improving. Sales growth trails backlog growth (+49.6%)",
+   "source": "B `revenue_growth`, deck p.17; pack s.2"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "A",
+   "number": "KMVC capex Rs 211 cr approved (to raise vacuum-interrupter and breaker capacity)",
+   "guidance_or_trend": "no py or pq; guidance row gives the amount, no schedule. Same reasoning as `capacity_additions`",
+   "source": "B `capacity_expansion`, deck p.16"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no row value; searched deck and concall. No basis",
+   "source": "B `working_capital_days`, status not_disclosed"
+  },
+  {
+   "kpi": "Orders, quarter",
+   "kpi_id": "orders_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,265 cr, +50.9% YoY",
+   "guidance_or_trend": "pq 915 (d); py not disclosed",
+   "source": "B, deck p.16"
+  },
+  {
+   "kpi": "Orders, H1",
+   "kpi_id": "orders_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,180 cr, +24.7% YoY",
+   "guidance_or_trend": "py not disclosed (growth only)",
+   "source": "B, deck p.16"
+  },
+  {
+   "kpi": "Order backlog",
+   "kpi_id": "order_backlog",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,701 cr, +49.6% YoY",
+   "guidance_or_trend": "py, pq, pye: not disclosed (growth only)",
+   "source": "B, deck p.16"
+  },
+  {
+   "kpi": "Sales, quarter",
+   "kpi_id": "sales_quarter",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 779 cr, +19.8% YoY",
+   "guidance_or_trend": "py 650 (Q2 FY26, p.17); pq 651 (Q1 FY27, `code_sales`)",
+   "source": "B, deck p.17"
+  },
+  {
+   "kpi": "Sales, H1",
+   "kpi_id": "sales_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,430 cr, +12.5% YoY",
+   "guidance_or_trend": "py 1,272 (H1 FY26, p.18)",
+   "source": "B, deck p.18"
+  },
+  {
+   "kpi": "EBIT margin, quarter",
+   "kpi_id": "ebit_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "7.2% (EBIT Rs 56 cr)",
+   "guidance_or_trend": "py 12.5% (Q2 FY26, p.17); Q1 FY27 EBIT 32 cr on sales 651 = 4.9% (d; call says \"close to 4%\", p.7) vs Q1 FY26 67 / 622 = 10.8% (d). Worse YoY two quarters running; better than Q1",
+   "source": "B, deck p.17; call p.7"
+  },
+  {
+   "kpi": "EBIT margin, H1",
+   "kpi_id": "ebit_margin_h1",
+   "shared": false,
+   "mark": "R",
+   "number": "6.2%",
+   "guidance_or_trend": "py 11.6% (H1 FY26, p.18). Same signal as the quarter",
+   "source": "B, deck p.18"
+  },
+  {
+   "kpi": "Material cost % sales",
+   "kpi_id": "material_cost_pct",
+   "shared": false,
+   "mark": "R",
+   "number": "65.3%",
+   "guidance_or_trend": "py 61.0% (Q2 FY26, p.17); Q1 FY27 930 - 509 = 421 / 651 = 64.7% (d) vs Q1 FY26 781 - 397 = 384 / 622 = 61.7% (d); worse YoY two quarters running",
+   "source": "B, deck p.17, p.18"
+  },
+  {
+   "kpi": "Export share",
+   "kpi_id": "export_share",
+   "shared": false,
+   "mark": "A",
+   "number": "12% to 13% of revenue",
+   "guidance_or_trend": "guidance row: \"management expects it to remain broadly stable\"; in line, but no earlier value to test the trend",
+   "source": "B, concall Pos 12-Nov-2026 (summary)"
+  },
+  {
+   "kpi": "Share of project business protectable by price variation",
+   "kpi_id": "pass_through_protectable",
+   "shared": false,
+   "mark": "n/d",
+   "number": "20% to 25%",
+   "guidance_or_trend": "no guidance and no py / pq / pye (all not disclosed). No basis",
+   "source": "B, concall Neg 12-Nov-2026; call p.9"
+  },
+  {
+   "kpi": "Kolkata MV components capacity",
+   "kpi_id": "kmvc_capacity",
+   "shared": false,
+   "mark": "A",
+   "number": "up to 3.75 lakh units a year (planned)",
+   "guidance_or_trend": "as `capacity_additions`; planned figure only",
+   "source": "B, concall Pos"
+  },
+  {
+   "kpi": "India installed DC capacity",
+   "kpi_id": "data_centre_operating_gw",
+   "shared": false,
+   "mark": "n/d",
+   "number": "about 1.6 GW (India market, not company revenue)",
+   "guidance_or_trend": "market figure, not a company KPI; no company basis",
+   "source": "B, deck p.5"
+  },
+  {
+   "kpi": "Total debt",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 548.25 cr at 31-Mar-2026 (FY-end, not the results quarter)",
+   "guidance_or_trend": "gross debt FY25 522 (pack s.1), so +26 cr or +5.0% (d); the Sep-26 figure is not in the pack",
+   "source": "B, DB freeze 04-Dec-2026"
+  },
+  {
+   "kpi": "Cash and short-term investments",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 261.63 cr at 30-Sep-2026",
+   "guidance_or_trend": "31-Mar-2026: 548.25 - 177.5 = 370.75 (d), so down about 109 cr in six months (d) with capex under way; debt at Sep-26 not in pack, so net debt direction cannot be closed",
+   "source": "B, DB freeze 04-Dec-2026; pack s.1"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "n/d",
+   "number": "no H1 FY27 value",
+   "guidance_or_trend": "FY26 CFO 224 cr vs net income 213 cr; FY25 308 vs 268 (workbook, pack s.1); no half-year figure",
+   "source": "pack s.1"
+  },
+  {
+   "kpi": "PAT, quarter",
+   "kpi_id": "pat_quarter",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 30 cr, -43.3% YoY",
+   "guidance_or_trend": "py 52 (Q2 FY26, p.17); Q1 FY27 12 vs Q1 FY26 42 (d); Mar-26 22 vs Mar-25 55 (pack s.2): lower YoY three quarters running",
+   "source": "B, deck p.17"
+  },
+  {
+   "kpi": "PAT, H1",
+   "kpi_id": "pat_h1",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 42 cr",
+   "guidance_or_trend": "py 94 (H1 FY26, p.18), -55.0%",
+   "source": "B, deck p.18"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -6.2,
+  "vs_benchmark_pp": -12.4,
+  "stock_specific_pp": -5.8,
+  "cause": "Partial: Q2 FY27 results 05/06-Nov-2026, shares fell 9.1% as net profit declined 43% YoY (QS news item 06-Nov-2026, pack s.5). Rest of the stock-specific part: no cause found. Sub-sector -6.6 pp."
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "P/E on 5-year average EPS read with order-book cover; cross-check EV/EBITDA TTM and LTM vs 5-year average EPS",
+  "numbers": "P/E 5y avg EPS 164.84x; P/E LTM 161.55x; EV/EBITDA TTM 83.98x (mcap 26,024.1 cr at 02-Dec-2026; net debt 177.5 cr at 31-Mar-2026; TTM EBITDA 312 cr); order-book cover 0.89x of TTM sales (d); P/B 33.60x",
+  "reading": "Method proposed, awaiting manager approval; context only. The price needs the EBITDA margin to move well above 8.4% and an unquantified DC contribution; backlog covers under one year of sales."
+ },
+ "gaps": [
+  "No Q2FY27 broker report in S3 (BOS/BRS NA)",
+  "dc_orders not disclosed (no DC value or share in any source)",
+  "working_capital_days not disclosed",
+  "No numeric guidance for EBIT margin, FY27 orders or revenue, capex beyond KMVC, cost-recovery timing",
+  "py/pq/pye not disclosed for orders, backlog, export share, pass-through share, KMVC capacity: trend from printed YoY growth and derived Q1 figures",
+  "Share of firm-priced tender and ETO work in the order book not in documents",
+  "Net debt at 30-Sep-2026, half-year cash flow and receivables not in pack",
+  "code_eps_ltm 8.2 vs sum of last four quarterly EPS 6.74 (conflict shown, not resolved)",
+  "Q1 backlog 'just over INR 2,100 crore' vs 2,215 implied (d); not resolved"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 7.18,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium (borderline, proposed)",
+    "grades": {
+     "concall": "B",
+     "ppt": "B",
+     "broker": "D",
+     "news": "D"
+    },
+    "quote": "The second one is data center is a unique thing which we have done, which is a skid-mounted station.",
+    "source": "Q2FY27 concall (06-Nov-2026) p.5, management; deck p.7 (06-Nov-2026): \"Technology-led differentiation driving strategic wins with leading Data Center customers\""
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R (ebitda_margin 8.4% vs 13.6% py); EXIT line not met as no guidance was cut or withdrawn",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "Order inflow and backlog are growing about 50% YoY with named DC and semiconductor wins, but margin is below last year and the DC share is not quantified.",
+   "worry": "Commodity costs that only 20-25% of projects can pass through keep margin below last year's 13.6% even as sales grow.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 EBITDA margin below Q2's 8.4% and H2 operating-leverage statement withdrawn at the Q3 call -> EXIT; margin below 8.4% with statement kept -> REVIEW",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "< 8.4% (Q2 FY27)",
+     "date": "14-Feb-2027",
+     "action": "EXIT"
+    },
+    {
+     "text": "Material cost % of sales above Q2 FY27 level",
+     "kpi": "Material cost % sales",
+     "kpi_id": "material_cost_pct",
+     "kpi_shared": false,
+     "threshold": "> 65.3%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 orders below Q3 sales (book-to-bill below 1.0x; Q2 was 1.62x (d))",
+     "kpi": "Order inflow and book",
+     "kpi_id": "order_inflow_book",
+     "kpi_shared": true,
+     "threshold": "book-to-bill < 1.0x",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Electrical-equipment maker with a fast-growing order book and named DC wins that must turn into margin as commodity costs are priced in.",
+    "drivers": [
+     "Order growth and backlog (order_inflow_book: orders +50.9%, backlog +49.6%)",
+     "Named DC wins continue (dc_orders: named in Q1 and Q2 calls, no value)",
+     "Margin recovers with H2 operating leverage (ebitda_margin: 8.4% vs 13.6% py)",
+     "KMVC capacity on stream (capacity_additions: up to 3.75 lakh units a year)"
+    ],
+    "kill_criteria": [
+     "DC tier falls below medium with no dated DC order in two quarters",
+     "ebitda_margin R again with the H2 leverage statement withdrawn",
+     "Governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

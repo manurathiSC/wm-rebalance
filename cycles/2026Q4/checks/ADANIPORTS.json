@@ -1,0 +1,38 @@
+{
+ "ticker": "ADANIPORTS",
+ "verdict": "fail",
+ "checked_numbers": 62,
+ "issues": [
+  {
+   "check": 12,
+   "where": "Other KPIs table, row Domestic ports revenue growth (domestic_revenue_growth): mark A (also Logistics revenue growth marked G, Marine revenue growth marked A)",
+   "problem": "No basis, no grade (12a). The card itself says 'Prior growth not printed, so the direction of growth is not testable' for domestic growth, yet gives it a mark. Logistics (G) has no growth guidance either; the only guidance is on margin ('around current levels') and the prior growth is not printed.",
+   "evidence": "Pack B rows domestic_revenue_growth, logistics_revenue_growth, marine_revenue_growth: py, pq and pye all 'not disclosed'; no guidance_* row for segment revenue growth (guidance_logistics_margin is a margin guide).",
+   "fix": "Mark domestic_revenue_growth n/d. Mark logistics n/d, or cite a dated trend source for the G and name it. Keep marine at A only if a trend source is named (the EBITDA-versus-revenue gap is a margin read, not a growth trend)."
+  },
+  {
+   "check": 12,
+   "where": "Capacity additions row, Guidance column: 'potentially slightly ahead of 2031 if execution remains on track'",
+   "problem": "Text in quotation marks is not the source's exact words (12c): words are dropped without an ellipsis.",
+   "evidence": "guidance_port_capacity and the concall Pos / Overall summary say 'potentially reach the 1 billion capacity target slightly ahead of 2031 if execution remains on track'.",
+   "fix": "Quote the full phrase verbatim or remove the quotation marks and paraphrase."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, EV/EBITDA bullet ('about 19.0x on the later net debt')",
+   "note": "Uses a web-fact net debt (Rs 45,215 cr, freepressjournal.in 2026-10-28) to derive a second multiple. Section C gives only 19.25x on FY-end net debt. Arithmetic checks (472,369 / 24,866 = 19.0x), but a web fact is feeding a valuation number; context only."
+  },
+  {
+   "check": 11,
+   "where": "Data gaps, 'Conflicts shown, not resolved': FY27 EBITDA guide top Rs 26,500 vs 27,000 cr",
+   "note": "Profile guidance (section A) already fixes Rs 26,000-26,500 cr from the concall, and the card's guidance section says the concall figure is used. Listing it again as unresolved reopens a settled value. The brief asks only for a flag here."
+  },
+  {
+   "check": 1,
+   "where": "KPI marks table, Leverage row (net_debt_to_ebitda 1.8x)",
+   "note": "Row B has period 'not stated' (concall bullet: 'over the past two years'). The card labels it Q2 FY27 using a web fact (30-Sep-2026). The card says so, and pq 1.9x and pye 2.0x are sourced, so no issue raised, but the period label rests on the web fact."
+  }
+ ]
+}

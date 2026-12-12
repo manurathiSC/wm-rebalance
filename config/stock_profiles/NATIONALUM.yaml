@@ -72,7 +72,9 @@ guidance:
   - {item: "Panchpatmali and South Block lease", status: given, value: "renewal expected automatic for PSU; additional royalty may apply", source: "concall: Plan_NATIONALUM_Q2FY27_6af5351b513529a3b5fb8bdc.json (Panchpatmali and South Block bullets)"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (pp.1-18) and concall files read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps]

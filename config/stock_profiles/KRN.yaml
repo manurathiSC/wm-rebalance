@@ -55,7 +55,9 @@ guidance:
   - {item: "Capex plan", status: not_in_this_document, value: null, source: "deck (whole), concall read; no capex amount stated"}
   - {item: "Bangalore facility size and cost", status: not_in_this_document, value: null, source: "concall: transcript_Oct_2026.txt p.11 names the plan only"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pe_on_5y_avg_eps, dc_order_growth]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]

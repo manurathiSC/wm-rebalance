@@ -63,7 +63,9 @@ guidance:
   - {item: "Lease expiries", status: given, value: "about 50% of gross rentals expire by FY30 with about 20% mark-to-market", source: "deck p.15; transcript: transcript_Nov_2026.txt p.3"}
   - {item: "Net zero Scope 1 and 2", status: given, value: "by 2030", source: "deck p.28"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, distribution_yield_dpu]
   cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]

@@ -22,10 +22,19 @@ export const meta = {
 //                  (the session's model). No Haiku for judging. Brief agents always use the session model.
 // args.skip_subsector  wave1: true to stop after cards + checks (no sub-sector agents)
 // args.check_all   default true (manager, S2, 11-Dec-2026): run the checker on EVERY card. false = only cards with needs_check.
+// args.reuse_cards wave1, optional [tickers]: start no card agent for these; the card on disk (cycles/<c>/cards/<T>.md + .json) is
+//                  treated as done. A script has no file access, so the CALLER must check both files exist before starting
+//                  (the /rebal-review skill does); here a ticker not in the plan throws, and a checker that finds no card fails it.
+// args.skip_checks wave1, optional true: start no checker / fix / recheck agents (e.g. a run that only needs the sub-sector agents).
+//                  Absent: the old behaviour (check_all decides).
+// args.check_note  optional text appended to every checker prompt (e.g. "the 'valuation method proposed' line is not an issue:
+//                  the valuation blocks were approved after these cards were written").
 // Order (map steps 11-13, 10-Dec): packs and kpi_values.csv exist BEFORE this runs (rebal.py card-pack / kpi-fetch). Cards do not
 // read a sub-sector view; the sub-sector agent reads the workbook + note + its group's cards (it builds its own pack first).
 const A = args || {}
 const CHECK_ALL = A.check_all !== false
+const SKIP_CHECKS = A.skip_checks === true
+const REUSE = new Set(A.reuse_cards || [])
 const plan = A.plan
 if (!plan || !plan.cycle) throw new Error('args.plan is missing: pass the JSON of cycles/<c>/review/plan.json')
 const C = plan.cycle, Q = plan.results_quarter, ROOT = plan.root
@@ -75,8 +84,10 @@ function cardPrompt(s, lenses) {
 }
 function checkPrompt(t, second) {
   return `${BASE}\nBrief: agents/checker.md.\nCard: cycles/${C}/cards/${t}.md and .json; pack cycles/${C}/stocks/${t}/pack.md.\n` +
+    `If either card file is missing, write nothing and return verdict fail, 1 issue, summary "CARD MISSING".\n` +
     `Write cycles/${C}/checks/${t}.json.${second ? ' This is the second check, after the card writer fixed the first one\'s issues.' : ''} ` +
-    `Return verdict, issue count and a one-line summary (valuation points are flags, never a fail).`
+    `Return verdict, issue count and a one-line summary (valuation points are flags, never a fail).` +
+    (A.check_note ? `\nNote from the manager for this run: ${A.check_note}` : '')
 }
 function fixPrompt(t) {
   return `${BASE}\nBrief: agents/stock_card.md.\nThe checker failed the card for ${t}. Read cycles/${C}/checks/${t}.json and fix ` +
@@ -84,10 +95,13 @@ function fixPrompt(t) {
 }
 
 async function cardAndCheck(s, lenses, phase) {
-  const card = await agent(cardPrompt(s, lenses), { label: `card:${s.ticker}`, phase, schema: SUMMARY, model: CARD_MODEL })
+  const reused = REUSE.has(s.ticker)
+  const card = reused
+    ? { ticker: s.ticker, calls: null, needs_check: true, flags: [`card reused from disk (${s.card_md}); not re-written in this run`] }
+    : await agent(cardPrompt(s, lenses), { label: `card:${s.ticker}`, phase, schema: SUMMARY, model: CARD_MODEL })
   if (!card) return { ticker: s.ticker, card: null, check: null }
   let check = null
-  if (CHECK_ALL || card.needs_check) {
+  if (!SKIP_CHECKS && (CHECK_ALL || card.needs_check)) {
     check = await agent(checkPrompt(s.ticker, false), { label: `check:${s.ticker}`, phase: 'Check', schema: CHECK, model: CARD_MODEL })
     if (check && check.verdict === 'fail') {
       await agent(fixPrompt(s.ticker), { label: `fix:${s.ticker}`, phase: 'Check', schema: SUMMARY, model: CARD_MODEL })
@@ -102,10 +116,14 @@ async function cardAndCheck(s, lenses, phase) {
 if (MODE === 'wave1') {
   let stocks = plan.stocks.filter(s => s.lenses.some(l => PS.includes(l.portfolio)))
   if (A.tickers && A.tickers.length) stocks = stocks.filter(s => A.tickers.includes(s.ticker))
+  const badReuse = [...REUSE].filter(t => !stocks.some(s => s.ticker === t))
+  if (badReuse.length) throw new Error(`reuse_cards not among this run's stocks (plan / portfolios / tickers): ${badReuse.join(', ')}`)
   const touched = new Set(stocks.flatMap(s => s.lenses.filter(l => PS.includes(l.portfolio)).map(l => `${l.portfolio}/${l.review_group}`)))
   const groups = []
   for (const p of PS) for (const [g, spec] of Object.entries(plan.portfolios[p].groups)) if (touched.has(`${p}/${g}`)) groups.push({ p, g, spec })
-  log(`wave 1: ${stocks.length} holding cards, ${A.skip_subsector ? 0 : groups.length} sub-sector agents (${PS.join(', ')}), card model ${CARD_MODEL || 'inherit'}`)
+  const nReuse = stocks.filter(s => REUSE.has(s.ticker)).length
+  log(`wave 1: ${stocks.length} holding cards (${stocks.length - nReuse} to write, ${nReuse} reused from disk), ` +
+    `checks ${SKIP_CHECKS ? 'skipped' : 'on'}, ${A.skip_subsector ? 0 : groups.length} sub-sector agents (${PS.join(', ')}), card model ${CARD_MODEL || 'inherit'}`)
 
   const cardP = {}
   for (const s of stocks) {

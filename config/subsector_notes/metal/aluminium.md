@@ -39,7 +39,7 @@ Mark thresholds: **depends on open rule M3**.
 ## 7. Hypothesis template
 "We hold [ticker] because [cost position / LME level / volume] should keep [EBITDA per tonne or segment EBITDA] at [figure, page] through [date]. It is wrong if [LME falls below X, cost per tonne rises above X, or net debt / EBITDA exceeds X]."
 
-## 8. Macro to watch (publisher and series; no values) (proposed)
+## 8. Macro to watch (publisher and series; no values) (accepted by manager 2026-12-12)
 LME aluminium official price and LME copper, zinc (London Metal Exchange); alumina index (Platts / Alumina Limited reports); regional premium (Platts / Argus); coal and CP coke prices (company decks); China primary aluminium output (National Bureau of Statistics); Ministry of Mines data.
 
 ## 9. What changed this quarter

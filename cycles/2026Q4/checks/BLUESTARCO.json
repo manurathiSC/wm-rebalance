@@ -1,0 +1,28 @@
+{
+ "ticker": "BLUESTARCO",
+ "verdict": "pass",
+ "checked_numbers": 60,
+ "issues": [],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, first line: 'valuation method: proposed (awaiting manager approval)'",
+   "note": "Pack section C says PROPOSED, so the card matches the pack. Per the manager note for this run (valuation blocks approved 2026-12-12, after the pack was built) this is not an issue and was not counted. Section-C numbers on the card match section C (P/E 5y avg 87.43x, LTM/5y 1.309x, P/E LTM 67.59x, P/B 10.52x, EV/EBITDA 38.97x with the 38.76x recompute shown from the deck net cash). Valuation is context only and is not used as a mark or as the reason for the call. No peer comparison on the card."
+  },
+  {
+   "check": 3,
+   "where": "KPI marks, 'Segment growth and margin' (core KPI, mark A) and Lens rule result",
+   "note": "The card itself says the margin leg is red by the rule (worse YoY two quarters running, 6.9% vs 8.8%; Q1 6.8% vs 7.9%) and grows G on the growth leg, then marks the combined KPI A. Section B's row for segment_growth_margin carries only the growth value (16.3%). The card discloses that one core R would give HOLD-REVIEW. Mixed A is defensible under the 'mixed' definition, so not an issue, but the call turns on this one reading and the manager should see it."
+  },
+  {
+   "check": 6,
+   "where": "Theme fit, tier line",
+   "note": "The DC share range 12.9% to 16.1% is given as (d) without its arithmetic. It is Rs 2,000 cr over FY27E guided revenue 15,502 (12.9%) and over FY26 revenue 12,402 (16.1%). Not shown on the card. The tier (medium) holds either way. Quotes for concall A (p.9), broker A (PL p.2) and news B (id 109204) are verbatim."
+  },
+  {
+   "check": 12,
+   "where": "Second check, after the card writer's fixes",
+   "note": "Both first-check issues are fixed in cards/BLUESTARCO.md: 'revenue growth should be picking up from Q3 onwards' (Q2 p.3) and 'around Rs.10,000 cr to Rs. 12,500 cr worth of orders may get finalized' (Q2 p.9) now match the transcript. Every quoted string on the card was machine-compared with the Q1/Q2 transcripts, PL/Emkay files and the deck text: all verbatim, pages confirmed for the Q2 and Q1 call quotes and the PL quote (p.2); the deck line 'Order enquiry remains strong...' is on p.12. Arithmetic re-done for the (d) values (H1 growth, H2 need, order-book changes, net cash swing, EBITDA margins, H1 segment margins, ex-gain profit, tax, TP vs price): all correct. Note: cards/BLUESTARCO.json (11-Dec 17:01) is older than the md (12-Dec 17:58); the md was edited after it, so the writer may want to regenerate the json."
+  }
+ ]
+}

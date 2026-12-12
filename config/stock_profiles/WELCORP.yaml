@@ -57,7 +57,9 @@ guidance:
   - {item: "Domestic DI volumes", status: given, value: "expected to fall materially (no figure given)", source: "concall: Plan_WELCORP; Neg_WELCORP"}
   - {item: "Dividend and buyback", status: not_in_this_document, value: null, source: "concall: Plan_WELCORP says cash deployment mix and timing are not yet specified"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm, order_book_cover]
   cross_check: [pe_on_5y_avg_eps]

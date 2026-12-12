@@ -1,0 +1,31 @@
+{
+ "ticker": "NCC",
+ "verdict": "fail",
+ "checked_numbers": 62,
+ "issues": [
+  {
+   "check": 12,
+   "where": "Guidance and earnings quality, 'Misses in the last 4 quarters' bullet: finance cost \"about Rs 166 cr per quarter, about 9.21% of sales\" (concall Plan)",
+   "problem": "Text in quotation marks is not the source's exact words (12c: paraphrase inside quotes). It is the profile's own summary wording, and the order of the two figures is reversed.",
+   "evidence": "Plan_NCC_Q2FY27 json says: \"Finance cost is expected to run at around 9.21% of sales, with a similar quarterly run-rate of roughly INR166 crore expected to persist into the second half.\" Neg json: \"roughly INR166 crore per quarter\".",
+   "fix": "Quote the Plan text exactly, or remove the quotation marks and state it as a paraphrase with the file name. The numbers themselves are right."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, EV/EBITDA",
+   "note": "Card reads the multiple on 5.80x (deck net debt Rs 3,887 cr at 30-Sep-26), not pack C 4.19x (FY-end net debt Rs 557.5 cr). Both are printed and the gap is explained. The method line is printed as proposed, as pack C says; the manager note on this line was applied. Section C numbers on the card match C (mcap 8,064.7; P/E 11.06; 5y-avg P/E 12.8; 1.158x; P/B 1.02; yield 1.78%). Valuation is not used as a mark or as a reason for the call."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes, 'questions' bullet",
+   "note": "Reasoning about whether the market discounts the cash gap and about street revenue growth (12.584) above the guide is valuation commentary on the card. Context only, not a mark. It leans on P/E LTM, which the profile lists as not used without a cash-conversion check; the card does include the CFO check."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks, retention_money R vs cash_equivalents A",
+   "note": "Retention money is marked R and cash is marked A. Both worsened on every comparator. The card justifies the split (an undated 'decline over time' guide for retention, no guide for cash). The R is not the sector rule text (missed or cut guidance, or worse YoY two quarters running), because no YoY value exists. It is not a core KPI, so it changes no call. Left as a flag for the manager, not counted as an issue."
+  }
+ ]
+}

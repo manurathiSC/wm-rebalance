@@ -55,7 +55,9 @@ guidance:
   - {item: "Capex and development spend", status: not_in_this_document, value: null, source: "deck (whole); K1 2.7 MSF potential shown with no capex"}
   - {item: "Leasing and occupancy outlook", status: not_in_this_document, value: null, source: "deck (whole); 6M FY27/28 commitments shown (p.28) but no target"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, distribution_yield_dpu]
   cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]

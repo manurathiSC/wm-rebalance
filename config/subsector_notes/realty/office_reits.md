@@ -46,7 +46,7 @@ Members (holdings with approved profiles): EMBASSY, MINDSPACE, BIRET, KRT, BAGMA
 
 ## 8. Macro to watch, with sources (no values unless sourced)
 - 10-year government bond yield (RBI / CCIL daily series) and the RBI repo rate (RBI MPC statements).
-- Office leasing and market rents by city: quarterly reports from property consultants, for example Cushman & Wakefield (Embassy's profile uses a C&W market-rent basis, deck p.6, p.20), JLL, CBRE. (proposed)
+- Office leasing and market rents by city: quarterly reports from property consultants, for example Cushman & Wakefield (Embassy's profile uses a C&W market-rent basis, deck p.6, p.20), JLL, CBRE. (accepted by manager 2026-12-12)
 - Valuer NAV updates published in each REIT's half-yearly results.
 - REIT results and databooks on each REIT's investor-relations page and on NSE/BSE.
 

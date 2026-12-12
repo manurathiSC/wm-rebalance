@@ -1,0 +1,33 @@
+{
+ "ticker": "BHARTIARTL",
+ "verdict": "pass",
+ "checked_numbers": 42,
+ "issues": [],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes: 'valuation method: proposed (awaiting manager approval)'",
+   "note": "Card prints the method as proposed and pack section C says PROPOSED. Per the manager's note for this run (valuation blocks approved 2026-12-12), this is not an issue. Section-C numbers on the card match section C (mcap 1,339,136.2; net debt 126,907.9; EV 1,466,044.1; TTM EBITDA 130,524; EV/EBITDA 11.23x; 10.94x alt re-computed OK; dividend yield 1.17%). Valuation is not used as a mark or as a reason for the call. No peer comparison on the card."
+  },
+  {
+   "check": 3,
+   "where": "Lens ai_dc: theme-fit tier 'medium (proposed)' and rule result HOLD",
+   "note": "The tier drives the mechanical rule. config/sectors/ai_dc.yaml defines tiers on revenue share (5-20% = medium) or recurring named DC orders; no MW cut-offs exist and no named DC orders or Nxtra revenue are in the pack. The card states this openly and says that a low tier would make the rule EXIT and the call HOLD-REVIEW (S2). Call HOLD equals the rule result as the card tiers it, so no 'rule:' tag is required; flagged as a manager design point, not a send-back."
+  },
+  {
+   "check": 1,
+   "where": "Risks (b): 'cannot give a capex per MW'",
+   "note": "Sentence follows a (concall p.6) cite; the per-MW refusal is on concall p.12 (Main file), not p.6. Quote itself ('we will not shy away ...') is verbatim on p.6. Page for the per-MW statement should read p.12."
+  },
+  {
+   "check": 1,
+   "where": "Bear case: 'Net debt rose in a quarter of record cash generation'",
+   "note": "Pack sources say operating free cash flow 'over Rs 19,000 cr' / 'strong cash generation'; 'record' is used for postpaid net adds only. Wording is unsupported; suggest 'strong'."
+  },
+  {
+   "check": 12,
+   "where": "Leverage (G, context) and operating FCF (G, context)",
+   "note": "No py/pq/pye in B and no numeric guidance; the grade rests on the concall summary text ('leverage continued to improve', cash flow 'rising') which is a cited trend source, so accepted under 12(a). Weak basis; both are marked context only and are not core KPIs."
+  }
+ ]
+}

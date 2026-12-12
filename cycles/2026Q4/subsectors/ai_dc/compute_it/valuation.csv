@@ -1,89 +1,122 @@
-portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,mcap_cr,member,15607.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),mcap_cr,member,10760.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,mcap_cr,member,13169.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,mcap_cr,member,46881.2,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),mcap_cr,member,25132.6,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,net_debt_cr,member,70.1,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1265.81 Rs cr at 2026-09-30 not used
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),net_debt_cr,member,-222.0,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 749.01 Rs cr at 2026-09-30 not used
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,net_debt_cr,member,,Rs cr,not_found,,,no,,stock_master.csv net_debt_flag,,no same-date cash for 2026-03-31
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,net_debt_cr,member,-2789.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 4066.1 Rs cr at 2026-09-30 not used
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),net_debt_cr,member,-317.9,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1133.69 Rs cr at 2026-09-30 not used
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,ebitda_ttm_cr,member,635.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/BBOX/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ebitda_ttm_cr,member,-43.0,Rs cr,not_meaningful,,,no,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,EBITDA <= 0
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ebitda_ttm_cr,member,170.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ebitda_ttm_cr,member,1517.4,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ebitda_ttm_cr,member,513.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/NETWEB/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,ev_cr,member,15677.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ev_cr,member,10538.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ev_cr,member,,Rs cr,not_found,,,no,,derived,,no net debt (no same-date cash for 2026-03-31)
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ev_cr,member,44091.4,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ev_cr,member,24814.8,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,ev_ebitda_ttm,member,24.69,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ev_ebitda_ttm,member,,x,not_meaningful,,,no,FY26 (fallback: no 4 consecutive quarters),derived,2026-12-02,EBITDA <= 0
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ev_ebitda_ttm,member,,x,not_found,,,no,,derived,,no net debt (no same-date cash for 2026-03-31)
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ev_ebitda_ttm,member,29.06,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ev_ebitda_ttm,member,48.37,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,pe_ltm,member,64.2175,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pe_ltm,member,91.7146,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pe_ltm,member,100.0,x,ok,,,yes,screener,stocks/ESDS/screener/page.html top ratios Stock P/E,2026-12-09,"screener basis, not the workbook"
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pe_ltm,member,35.6484,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pe_ltm,member,68.6904,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,pe_on_5y_avg_eps,member,88.45,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 9.936 (DB freeze 2026-12-04)
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pe_on_5y_avg_eps,member,574.12,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.9121 (DB freeze 2026-12-04)
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pe_on_5y_avg_eps,member,3.43,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 331.4143 (DB freeze 2026-12-04)
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pe_on_5y_avg_eps,member,39.37,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 112.2474 (DB freeze 2026-12-04)
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pe_on_5y_avg_eps,member,254.03,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.6428 (DB freeze 2026-12-04)
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,ltm_vs_5y_avg_eps,member,1.396,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 9.936 (DB freeze 2026-12-04)
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ltm_vs_5y_avg_eps,member,6.153,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.9121 (DB freeze 2026-12-04)
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ltm_vs_5y_avg_eps,member,,x,not_meaningful,,,no,,stock_master.csv eps_fy22_26,,mean of FY22-26 EPS <= 0
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.292,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 112.2474 (DB freeze 2026-12-04)
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ltm_vs_5y_avg_eps,member,3.839,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.6428 (DB freeze 2026-12-04)
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,pb,member,12.1278,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pb,member,6.3857,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pb,member,24.2245,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pb,member,7.2429,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pb,member,34.7473,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,dividend_yield,member,0.09,%,ok,,,yes,screener,stocks/BBOX/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,dividend_yield,member,0.0,%,ok,,,yes,screener,stocks/ESDS/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),dividend_yield,member,0.07,%,ok,,,yes,screener,stocks/NETWEB/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,compute_it,BBOX,Black Box Ltd,held,,pe_median,member,20.3717,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Software & Services
-ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pe_median,member,20.3717,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Software & Services
-ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pe_median,member,20.3717,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Software & Services
-ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pe_median,member,20.5769,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Commercial  & Professional Services
-ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pe_median,member,44.0397,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Technology Hardware & Equipment
-ai_dc,compute_it,MEDIAN,,,,mcap_cr,median,15607.4,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,mcap_cr,min,10760.3,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,mcap_cr,max,46881.2,Rs cr,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,net_debt_cr,median,-269.95,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,net_debt_cr,min,-2789.8,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,net_debt_cr,max,70.1,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,ebitda_ttm_cr,median,574.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,ebitda_ttm_cr,min,170.8,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,ebitda_ttm_cr,max,1517.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,ev_cr,median,20246.15,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,ev_cr,min,10538.3,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,ev_cr,max,44091.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,ev_ebitda_ttm,median,29.06,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,ev_ebitda_ttm,min,24.69,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,ev_ebitda_ttm,max,48.37,x,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,pe_ltm,median,68.69,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,pe_ltm,min,35.65,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,pe_ltm,max,100.0,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,pe_on_5y_avg_eps,median,88.45,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,pe_on_5y_avg_eps,min,3.43,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,pe_on_5y_avg_eps,max,574.12,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,ltm_vs_5y_avg_eps,median,2.62,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,ltm_vs_5y_avg_eps,min,1.29,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,ltm_vs_5y_avg_eps,max,6.15,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,pb,median,12.13,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,pb,min,6.39,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,pb,max,34.75,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,dividend_yield,median,0.07,%,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,dividend_yield,min,0.0,%,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,dividend_yield,max,0.09,%,ok,3,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MEDIAN,,,,pe_median,median,20.37,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MIN,,,,pe_median,min,20.37,x,ok,5,,,,,,"members with status ok, holding companies excluded"
-ai_dc,compute_it,MAX,,,,pe_median,max,44.04,x,ok,5,,,,,,"members with status ok, holding companies excluded"
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,outlier,basis,source,date,note
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,mcap_cr,member,15607.4,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),mcap_cr,member,10760.3,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,mcap_cr,member,13169.9,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,mcap_cr,member,46881.2,Rs cr,ok,,,yes,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),mcap_cr,member,25132.6,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,net_debt_cr,member,70.1,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1265.81 Rs cr at 2026-09-30 not used
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),net_debt_cr,member,-222.0,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 749.01 Rs cr at 2026-09-30 not used
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,net_debt_cr,member,,Rs cr,not_found,,,no,,,stock_master.csv net_debt_flag,,no same-date cash for 2026-03-31
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,net_debt_cr,member,-2789.8,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 4066.1 Rs cr at 2026-09-30 not used
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),net_debt_cr,member,-317.9,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1133.69 Rs cr at 2026-09-30 not used
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,ebitda_ttm_cr,member,635.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/BBOX/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ebitda_ttm_cr,member,-43.0,Rs cr,not_meaningful,,,no,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,EBITDA <= 0
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ebitda_ttm_cr,member,170.8,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ebitda_ttm_cr,member,1517.4,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ebitda_ttm_cr,member,513.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/NETWEB/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,ev_cr,member,15677.5,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ev_cr,member,10538.3,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ev_cr,member,,Rs cr,not_found,,,no,,,derived,,no net debt (no same-date cash for 2026-03-31)
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ev_cr,member,44091.4,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ev_cr,member,24814.8,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,ev_ebitda_ttm,member,24.69,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ev_ebitda_ttm,member,,x,not_meaningful,,,no,,FY26 (fallback: no 4 consecutive quarters),derived,2026-12-02,EBITDA <= 0
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ev_ebitda_ttm,member,,x,not_found,,,no,,,derived,,no net debt (no same-date cash for 2026-03-31)
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ev_ebitda_ttm,member,29.06,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ev_ebitda_ttm,member,48.37,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,pe_ltm,member,64.2175,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pe_ltm,member,91.7146,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pe_ltm,member,100.0,x,ok,,,yes,,screener,stocks/ESDS/screener/page.html top ratios Stock P/E,2026-12-09,"screener basis, not the workbook"
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pe_ltm,member,35.6484,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pe_ltm,member,68.6904,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,pe_on_5y_avg_eps,member,88.45,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 9.936 (DB freeze 2026-12-04)
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pe_on_5y_avg_eps,member,574.12,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.9121 (DB freeze 2026-12-04)
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pe_on_5y_avg_eps,member,3.43,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 331.4143 (DB freeze 2026-12-04)
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pe_on_5y_avg_eps,member,39.37,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 112.2474 (DB freeze 2026-12-04)
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pe_on_5y_avg_eps,member,254.03,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.6428 (DB freeze 2026-12-04)
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,ltm_vs_5y_avg_eps,member,1.396,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 9.936 (DB freeze 2026-12-04)
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),ltm_vs_5y_avg_eps,member,6.153,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 0.9121 (DB freeze 2026-12-04)
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,ltm_vs_5y_avg_eps,member,,x,not_meaningful,,,no,,,stock_master.csv eps_fy22_26,,mean of FY22-26 EPS <= 0
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.292,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 112.2474 (DB freeze 2026-12-04)
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),ltm_vs_5y_avg_eps,member,3.839,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.6428 (DB freeze 2026-12-04)
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,pb,member,12.1278,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pb,member,6.3857,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pb,member,24.2245,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pb,member,7.2429,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pb,member,34.7473,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,dividend_yield,member,0.09,%,ok,,,yes,,screener,stocks/BBOX/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,dividend_yield,member,0.0,%,ok,,,yes,,screener,stocks/ESDS/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),dividend_yield,member,0.07,%,ok,,,yes,,screener,stocks/NETWEB/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,compute_it,BBOX,Black Box Ltd,held,,pe_median,member,20.3717,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Software & Services
+ai_dc,compute_it,E2E,E2E Networks Ltd,blocked,BLOCKED: fails promoter_pledge_flag (promoter_pledged 60.46 vs cut-off 39.4469; pledged_shareholding 23.84 vs cut-off 17.1442),pe_median,member,20.3717,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Software & Services
+ai_dc,compute_it,ESDS,Esds Software Solution Ltd,eligible,,pe_median,member,20.3717,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Software & Services
+ai_dc,compute_it,LTTS,L&T Technology Services Ltd,eligible,,pe_median,member,20.5769,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Commercial  & Professional Services
+ai_dc,compute_it,NETWEB,Netweb Technologies India Ltd,held,HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90),pe_median,member,44.0397,x,ok,,,yes,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Technology Hardware & Equipment
+ai_dc,compute_it,MEDIAN,,,,mcap_cr,median,15607.4,Rs cr,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,mcap_cr,min,10760.3,Rs cr,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,mcap_cr,max,46881.2,Rs cr,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,mcap_cr,trimmed_min,10760.3,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,TRIMMED_MAX,,,,mcap_cr,trimmed_max,25132.6,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,OUTLIERS,,,,mcap_cr,outliers,LTTS,Rs cr,ok,1,,,,,,,"outside 1.5 x IQR from the quartiles (Q1 13169.90, Q3 25132.60; fences -4774.15 to 43076.65); marked, not deleted; context only, never a mark"
+ai_dc,compute_it,MEDIAN,,,,net_debt_cr,median,-269.95,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,net_debt_cr,min,-2789.8,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,net_debt_cr,max,70.1,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,net_debt_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,TRIMMED_MAX,,,,net_debt_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,OUTLIERS,,,,net_debt_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,MEDIAN,,,,ebitda_ttm_cr,median,574.0,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,ebitda_ttm_cr,min,170.8,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,ebitda_ttm_cr,max,1517.4,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,ebitda_ttm_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,TRIMMED_MAX,,,,ebitda_ttm_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,OUTLIERS,,,,ebitda_ttm_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,MEDIAN,,,,ev_cr,median,20246.15,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,ev_cr,min,10538.3,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,ev_cr,max,44091.4,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,ev_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,TRIMMED_MAX,,,,ev_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,OUTLIERS,,,,ev_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,MEDIAN,,,,ev_ebitda_ttm,median,29.06,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,ev_ebitda_ttm,min,24.69,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,ev_ebitda_ttm,max,48.37,x,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,ev_ebitda_ttm,trimmed_min,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,compute_it,TRIMMED_MAX,,,,ev_ebitda_ttm,trimmed_max,,x,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,compute_it,OUTLIERS,,,,ev_ebitda_ttm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,compute_it,MEDIAN,,,,pe_ltm,median,68.69,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,pe_ltm,min,35.65,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,pe_ltm,max,100.0,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,pe_ltm,trimmed_min,35.65,x,ok,5,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,TRIMMED_MAX,,,,pe_ltm,trimmed_max,100.0,x,ok,5,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,OUTLIERS,,,,pe_ltm,outliers,,x,ok,0,,,,,,,"outside 1.5 x IQR from the quartiles (Q1 64.22, Q3 91.71; fences 22.97 to 132.96); marked, not deleted; context only, never a mark"
+ai_dc,compute_it,MEDIAN,,,,pe_on_5y_avg_eps,median,88.45,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,pe_on_5y_avg_eps,min,3.43,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,pe_on_5y_avg_eps,max,574.12,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,pe_on_5y_avg_eps,trimmed_min,3.43,x,ok,5,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,TRIMMED_MAX,,,,pe_on_5y_avg_eps,trimmed_max,574.12,x,ok,5,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,OUTLIERS,,,,pe_on_5y_avg_eps,outliers,,x,ok,0,,,,,,,"outside 1.5 x IQR from the quartiles (Q1 39.37, Q3 254.03; fences -282.62 to 576.02); marked, not deleted; context only, never a mark"
+ai_dc,compute_it,MEDIAN,,,,ltm_vs_5y_avg_eps,median,2.62,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,ltm_vs_5y_avg_eps,min,1.29,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,ltm_vs_5y_avg_eps,max,6.15,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,ltm_vs_5y_avg_eps,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,TRIMMED_MAX,,,,ltm_vs_5y_avg_eps,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,OUTLIERS,,,,ltm_vs_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,compute_it,MEDIAN,,,,pb,median,12.13,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,pb,min,6.39,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,pb,max,34.75,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,pb,trimmed_min,6.39,x,ok,5,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,TRIMMED_MAX,,,,pb,trimmed_max,34.75,x,ok,5,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,OUTLIERS,,,,pb,outliers,,x,ok,0,,,,,,,"outside 1.5 x IQR from the quartiles (Q1 7.24, Q3 24.22; fences -18.23 to 49.70); marked, not deleted; context only, never a mark"
+ai_dc,compute_it,MEDIAN,,,,dividend_yield,median,0.07,%,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,dividend_yield,min,0.0,%,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,dividend_yield,max,0.09,%,ok,3,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,dividend_yield,trimmed_min,,%,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,compute_it,TRIMMED_MAX,,,,dividend_yield,trimmed_max,,%,too_few_peers,3,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,compute_it,OUTLIERS,,,,dividend_yield,outliers,,%,too_few_peers,0,,,,,,,too few peers (n=3 < 5): range not trimmed
+ai_dc,compute_it,MEDIAN,,,,pe_median,median,20.37,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MIN,,,,pe_median,min,20.37,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,MAX,,,,pe_median,max,44.04,x,ok,5,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,compute_it,TRIMMED_MIN,,,,pe_median,trimmed_min,20.37,x,ok,4,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,TRIMMED_MAX,,,,pe_median,trimmed_max,20.58,x,ok,4,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+ai_dc,compute_it,OUTLIERS,,,,pe_median,outliers,NETWEB,x,ok,1,,,,,,,"outside 1.5 x IQR from the quartiles (Q1 20.37, Q3 20.58; fences 20.06 to 20.88); marked, not deleted; context only, never a mark"

@@ -65,7 +65,9 @@ guidance:
   - {item: "Barcelona (Hyderabad) sales", status: given, value: "Q2 Rs 450-475 cr; rest of FY Rs 300-325 cr; FY about Rs 800 cr", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 6); Pos bullet 'Robust Residential Launches' (Rs 475 cr in launch quarter)"}
   - {item: "Liquidity", status: given, value: "adequate; bank and FI lines available", source: "concall: Plan_BRIGADE_Q2FY27 (planned_actions 13)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, presales_vs_guide]
   cross_check: [pb, net_debt_cr]

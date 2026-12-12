@@ -1,0 +1,18 @@
+{
+ "ticker": "CUMMINSIND",
+ "verdict": "pass",
+ "checked_numbers": 48,
+ "issues": [],
+ "flags": [
+  {
+   "check": 2,
+   "where": "KPI marks table, Distribution sales row (A)",
+   "note": "Card shows the Q1 call summary (pack s.4, paraphrase) of about 20% distribution growth against +13% in Q2 and +13.5% in H1 (PL p.3), and marks A. Not restated on the Q2 call and distribution is not a core KPI, so the call is unaffected; the manager may read it as a miss against guidance (R)."
+  },
+  {
+   "check": 12,
+   "where": "KPI marks table, Data-centre share of power-gen (data_centre_share_of_power_gen), A",
+   "note": "Row says 'no py / pq in B' and cites no comparator of its own; its A rests on the sister row dc_share_powergen_orders, whose only trend source is the Q1 40% figure from the DB manager note (pack s.9), not a company document. Within the rule (a cited trend source exists in the pack) so not an issue, but the basis is thin."
+  }
+ ]
+}

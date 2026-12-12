@@ -50,7 +50,7 @@ From ai_dc.yaml (connectivity.kpis):
 ## 8. Macro to watch
 - Global hyperscaler capex: quarterly results of MSFT, GOOGL, AMZN, META (company filings).
 - BharatNet tenders (Bharat Broadband Network Ltd / DoT notices).
-- TRAI telecom subscription and ARPU data (TRAI monthly reports) for telcos (proposed).
+- TRAI telecom subscription and ARPU data (TRAI monthly reports) for telcos (accepted by manager 2026-12-12).
 
 ## 9. What changed this quarter
 Dec-26 is the setup quarter.

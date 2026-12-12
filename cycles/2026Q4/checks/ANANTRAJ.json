@@ -1,36 +1,41 @@
 {
  "ticker": "ANANTRAJ",
- "verdict": "pass",
- "checked_numbers": 46,
+ "verdict": "fail",
+ "checked_numbers": 55,
  "issues": [
   {
-   "check": 8,
-   "where": "Next-quarter triggers, item 3 (capex funding)",
-   "problem": "The funding trigger has no numeric threshold: 'net cash falling sharply from Rs 2,150.39 cr'. 'Sharply' is not a cut-off, so the trigger cannot be tested at the date given. The date (14-Feb-2027) and the event wording (equity raise / QIP; no group housing licence by 31-Dec-2026) are fine.",
-   "evidence": "Card trigger 3. Pack B code_cash_st_investments 2150.39 at 30-Sep-2026 is the only cash row; the checker brief needs KPI/event + threshold + calendar date.",
-   "fix": "State a number, e.g. a cash level in Rs cr at the Q3 FY27 results, or keep the QIP / licence event as the only test. Listed for information; check 8 does not fail the card."
+   "check": 12,
+   "where": "Lens ai_dc, Next-quarter trigger 1: Rests on break signal \"ramp to 63 MW needs 35 MW more in the same year\" (deck p.10, p.33)",
+   "problem": "12(c) Quote not verbatim: words are dropped inside the quotation marks, with no ellipsis.",
+   "evidence": "Profile break_signals (pack section A) reads: \"Live DC base 28 MW; ramp to 63 MW by end FY27 needs 35 MW more in the same year\". The card's quote omits \"by end FY27\". The deck (p.10, p.33) does not use this wording; it is the profile's signal text.",
+   "fix": "Quote the profile signal exactly (\"ramp to 63 MW by end FY27 needs 35 MW more in the same year\", profile break_signals), or remove the quotation marks and paraphrase."
   }
  ],
  "flags": [
   {
    "check": 10,
    "where": "What the price assumes, bullet 3 (Motilal DC value Rs 12,300 cr vs market cap)",
-   "note": "The card computes a residual (16,091.9 - 12,300 = 3,791.9 cr) from a broker SoTP figure dated Sep-2026 (when the price was Rs 606-616) against the 02-Dec-2026 market cap. Profile valuation says implied_dc_value is not computed (needs share price / share count / DC EBITDA). Dates and bases differ; it is context only, not used for a mark or the call."
+   "note": "Residual 16,091.9 - 12,300 = 3,791.9 cr mixes a Sep-2026 broker SoTP figure (relayed in mgr comment) with the 02-Dec-2026 market cap. Section C does not compute an implied DC value. Arithmetic is correct and the card says so; context only, not used for a mark or the call."
   },
   {
    "check": 10,
-   "where": "What the price assumes, bullet 2 (P/E 26.8, EV/EBITDA 20.26, P/E on 5y EPS 52.26)",
-   "note": "Profile lists group P/E and EV/EBITDA as not_used for this stock. The card prints them 'for completeness / profile: not used'. Section-C values match (pe_ltm 26.8405, ev_ebitda_ttm 20.26, pe_on_5y_avg_eps 52.26, mcap 16091.9, ev 14546.2, net debt -1545.7, pb 2.7799, dividend yield 0.22). Method is printed as 'proposed', matching section C PROPOSED."
+   "where": "What the price assumes, bullet 2 (P/E 26.8, forward P/E, EV/EBITDA 20.26, P/E on 5y EPS 52.26)",
+   "note": "Profile marks group P/E, P/E on 5y EPS and group EV/EBITDA as not used; the card prints them (labelled for completeness / not used). Values match pack s.1 and section C. Not used as a mark or reason for the call."
   },
   {
    "check": 10,
-   "where": "Story item 1 (TP 710 is 58.8% above price)",
-   "note": "A broker-target upside is shown on the card. Arithmetic correct (710 / 447.15 = 1.588) and labelled Street context, not a mark or reason for the call. Valuation is not used as a mark or call reason anywhere."
+   "where": "Valuation method line",
+   "note": "Printed as 'proposed (awaiting manager approval)'; per the manager's note for this run (blocks approved 2026-12-12 after the card was written) this is not an issue. Not counted."
   },
   {
-   "check": 1,
-   "where": "Earnings quality, revenue mix; Risk (c); Bear case (i)",
-   "note": "The 'non-DC revenue fell about 8% YoY' figure mixes sources: Q2 FY26 DC revenue 35.47 comes from news (speaker not identified, DC only), Q2 FY27 DC 115.41 is the deck line 'Data Center, Infrastructure and Allied services', and group revenue is rounded (631). The earnings-quality paragraph says 'indicative', but Risk (c) and bear case (i) state it without that caveat. The arithmetic is correct (631 - 35.47 = 595.5; 546.12 / 595.5 = -8.3%); the Q1 FY27 DC figure of 90.00 (derived from deck p.8) equals the news figure, which supports the same basis. Not a fail."
+   "check": 2,
+   "where": "KPI marks: Revenue Q2 marked A",
+   "note": "Revenue is up YoY (+4.87%) and QoQ (631 to 662), which the literal default rule reads as G; the card marks A because growth slowed (23, 20, 20, 7, 5 %). Judgement call, reasoning shown on the card, not failed."
+  },
+  {
+   "check": 10,
+   "where": "Marks: Net debt row",
+   "note": "Net debt marked G on the FY25 deck bar (Rs 50 cr, stale); the card says so and gives the later net-cash figure. Noted only."
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "ticker": "ENRIN",
+ "verdict": "fail",
+ "checked_numbers": 58,
+ "issues": [
+  {
+   "check": 12,
+   "where": "KPI marks table, row 'Balance sheet: net cash' (G, context); cards/ENRIN.json mark code_net_debt",
+   "problem": "Net cash is marked G with no guidance and no py / pq / pye for net cash in section B and no cited trend source for net cash. The card itself says 'Prior-year cash not in pack, so the direction of net cash cannot be shown'. Brief line 12(a): no basis, no grade.",
+   "evidence": "Section B has code_total_debt 276 and code_cash_st_investments 4734.9 with empty py / pq / pye; pack s.1 gives gross debt FY24 124, FY25 148, FY26 276 only (a debt trend that is rising, not a net-cash trend).",
+   "fix": "Mark net cash n/d, or drop the mark and show it as a plain fact under earnings quality."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks table, rows 'Revenue execution' (revenue_growth) and 'EBITDA margin' (ebitda_margin), both n/d; json marks and rule_fired ('three of six core rows n/d')",
+   "problem": "Mark rule says n/d only where the company does not disclose. The company does disclose both: deck p.31 prints Q4 FY26 revenue 34.5 vs 26.5 (+30.4%) and profit from operations margin 22.6% vs 16.9% (+570 bps), and the card already marks the sibling rows G on those numbers. Two of six core KPIs are shown n/d only because the fetched rows are empty, which understates the core marks and feeds the rule line.",
+   "evidence": "ppt_Dec_2026.txt page 31: Revenue 26.5 / 34.5 / +30.4%; Profit from Operations (% of Revenue) 16.9% / 22.6% / +570 bps. Pack B rows revenue_growth and ebitda_margin: not_disclosed, 'searched deck and concall; both report FY26 only' (the fetch missed p.31).",
+   "fix": "Mark both from deck p.31 (revenue +30.4% YoY; margin 22.6% vs 16.9%, plus the FY26 reported and underlying margins) with the page, and say the B row is empty. Update rule_fired to 'one of six core rows n/d'. The call stays HOLD."
+  },
+  {
+   "check": 8,
+   "where": "Next-quarter trigger 3",
+   "problem": "The trigger is labelled 'PG order backlog (`order_inflow_pg`)' but the threshold is the PG backlog Rs 57.5 bn (PPT p.22); `order_inflow_pg` is PG inflow (FY26 Rs 45.5 bn). The KPI named and the threshold do not match. The date (14-Feb-2027) is fine. Listed only, does not fail on its own.",
+   "evidence": "Section B order_inflow_pg = 45.5 Rs bn (PG order inflow); PG backlog 57.5 is on deck p.22 and has no kpi_id row.",
+   "fix": "Name the metric as PG order backlog (deck p.22, no kpi_id), or set the threshold on PG inflow (Rs 45.5 bn FY26)."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Valuation block",
+   "note": "Method printed as 'proposed (awaiting manager approval)': ignored per the manager note for this run (approved 2026-12-12). Section C numbers on the card all match section C (mcap 118,662.9; net debt -4,458.9; TTM EBITDA 2,367.0; EV 114,204.0; EV/EBITDA 48.25x; P/E 66.63x; fwd 55.0x / 45.1x; P/B 19.87x; yield 0.12%)."
+  },
+  {
+   "check": 10,
+   "where": "The story, item 5 (bear case)",
+   "note": "'a 66.6x LTM P/E leaves little room for an inflow slowdown' uses valuation as an argument, labelled context only; it is not a mark or the reason for the call, so a flag only. Prefer to keep it under 'What the price assumes'."
+  },
+  {
+   "check": 10,
+   "where": "The story item 1; Return section",
+   "note": "Street views (PL TP, 55x Mar-28E, 16 recommendations) are the stock's own broker / street data, not a peer comparison; no peer comparison found."
+  }
+ ]
+}

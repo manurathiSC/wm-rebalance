@@ -1,0 +1,36 @@
+{
+ "ticker": "POLYCAB",
+ "verdict": "fail",
+ "checked_numbers": 62,
+ "issues": [
+  {
+   "check": 12,
+   "where": "KPI marks table, sales_volume row, This-quarter / Guidance column (and Quarter line context)",
+   "problem": "Text in quotation marks is not the source's exact words: the card quotes W&C volumes grew \"in the mid- to high-single-digit range\".",
+   "evidence": "pack s.4 Positives / Pos_POLYCAB_Q2FY27 json: \"volumes expanded in the mid- to high-single digits despite a tough base\". Words 'in the', 'range' and the hyphen in 'single-digit' are not in the source.",
+   "fix": "Quote exactly: \"volumes expanded in the mid- to high-single digits\" (pack s.4 Positives, concall summary, 2026-10-19), or drop the quotation marks and paraphrase."
+  },
+  {
+   "check": 12,
+   "where": "KPI marks table, wc_revenue_growth row; also Guidance section",
+   "problem": "\"about 12% to 13%\" is in quotation marks but is not the source's wording; it is taken from the kpi_values note, not the concall text.",
+   "evidence": "kpi_values guidance_wires_and_cables_growth note: 'summary says this implies about 12% to 13%'; the concall summary (pack s.4 line 300) says \"implying roughly 12% to 13% growth if the market continues around 7.8%\".",
+   "fix": "Use \"roughly 12% to 13%\" with the pack s.4 page/section, or remove the quotation marks."
+  },
+  {
+   "check": 12,
+   "where": "Guidance and Catalysts, NCLAT order item (catalyst 2): (no date: \"no timing commitment\", Plan summary)",
+   "problem": "Paraphrase inside quotation marks; the source words differ.",
+   "evidence": "Plan_POLYCAB_Q2FY27 json: \"while not providing any timing commitment for the final order\". 'no timing commitment' does not appear. (Main json also has: 'offering no timing estimate'.)",
+   "fix": "Quote \"not providing any timing commitment for the final order\" (Plan summary, 2026-10-19) or drop the quotation marks."
+  },
+  {
+   "check": 9,
+   "where": "Card lenses (JSON lenses has infra only)",
+   "problem": "stage1/ai_dc/candidate_status.csv lists POLYCAB as eligible in AI & DC (SCNM_0027) and pack header says 'ai_dc: universe', but the card has no ai_dc lens, no head-to-head against the weakest AI & DC cables holding, and no theme-fit grade; dc_ehv_cable_demand is only listed as not marked. Does not fail the card by itself (checks 7-9).",
+   "evidence": "stage1/ai_dc/candidate_status.csv line 24: POLYCAB,eligible; pack header lists the ai_dc membership; cards/POLYCAB.json lenses = [infra].",
+   "fix": "Add an ai_dc lens (candidate call, evidence grade with verbatim DC quote and page, head-to-head vs the weakest holding in the cables group rank file), or state why no ai_dc lens is written."
+  }
+ ],
+ "flags": []
+}

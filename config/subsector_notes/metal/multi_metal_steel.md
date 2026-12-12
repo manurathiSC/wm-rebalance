@@ -38,7 +38,7 @@ Mark thresholds are not settled: **depends on open rule M3**.
 ## 7. Hypothesis template
 "We hold SHYAMMETL because [volume growth / value-added share] should reach [figure, page] by [date], funded from [internal cash]. It is wrong if [volume growth falls below X, or ROCE below X, or EBITDA at constant depreciation falls for two quarters]."
 
-## 8. Macro to watch (publisher and series; no values) (proposed)
+## 8. Macro to watch (publisher and series; no values) (accepted by manager 2026-12-12)
 Same steel inputs as the integrated note (Ministry of Steel / JPC, domestic prices), plus ferro-alloy price trackers, LME aluminium for the foil segment, and coal and power price notices.
 
 ## 9. What changed this quarter

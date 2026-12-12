@@ -67,7 +67,9 @@ guidance:
   - {item: "Export qualification (US utilities)", status: given, value: "lengthy, customer by customer; not the only route for the American business", source: "concall: Plan_CGPOWER_Q2FY27 (US utilities bullet); broker p.6"}
   - {item: "Consolidated FY27E / FY28E / FY29E estimates", status: not_in_this_document, value: null, source: "broker estimates only (broker p.1, p.9, p.12); company gives no numeric guidance"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pe_on_5y_avg_eps, order_book_cover]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]

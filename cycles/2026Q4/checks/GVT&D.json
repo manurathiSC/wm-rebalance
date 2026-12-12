@@ -1,0 +1,28 @@
+{
+ "ticker": "GVT&D",
+ "verdict": "pass",
+ "checked_numbers": 48,
+ "issues": [],
+ "flags": [
+  {
+   "check": 12,
+   "where": "KPI table row 'Balance sheet: cash and ST investments' and Data gaps (cash conflict)",
+   "note": "Card marks the DB figure (Rs 2,463.4 cr, 30-Sep-2026) and lists deck Rs 32.5 bn (p.4) as 'both shown, not resolved'. Deck number should lead when sources differ; the definitions differ (deck includes cash-pool lending to LM Wind Power Blades), so left as a flag, not an issue. The deck figure is used in the cash_and_equivalents row."
+  },
+  {
+   "check": 1,
+   "where": "Guidance section, revenue quote 'going forward in next 3 years...' (concall p.19)",
+   "note": "Card says speaker not identified; the surrounding transcript text shows Sushil Kumar answering Parikshit Kandpal. Quote itself verbatim and page correct."
+  },
+  {
+   "check": 1,
+   "where": "Story, risk (d) pricing 'slight pressure' (Sandeep Zanzaria, p.19)",
+   "note": "Quote is verbatim in context ('then there is a slight pressure'), but on p.7 the same speaker said 'There's some slight pressure on the prices, yes, but very little, not significant.' The card ranks pricing as a risk without that qualifier. Context, not a fail."
+  },
+  {
+   "check": 10,
+   "where": "Price section",
+   "note": "Section-C numbers (288.74x, 15.3458, 58.607, 3.819x, 78.95x, 58.57x, EV 111,927.8 cr, TTM EBITDA 1,911.0 cr, DY 0.23%) all match; valuation not used as a mark or reason for the call; no peer comparison. 'Proposed' line not counted per manager note."
+  }
+ ]
+}

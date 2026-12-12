@@ -1,0 +1,14 @@
+{
+ "ticker": "KEI",
+ "verdict": "pass",
+ "checked_numbers": 42,
+ "issues": [],
+ "flags": [
+  {"check": 10, "where": "Valuation method line 'proposed (awaiting manager approval)'", "note": "Not an issue per manager note: valuation blocks approved 2026-12-12 after the pack was built. Not failed or fixed."},
+  {"check": 10, "where": "Section 'What the price assumes'", "note": "Section-C numbers match the card (mcap 36,058.4; EV 34,779.3; 23.58x; P/E 34.15x; 57.22x; P/B 5.41; derived 24.17x = 35,645.4/1,475.0). EV/EBITDA uses screener consolidated Operating Profit TTM (excludes other income) while the marks use deck standalone EBITDA (includes other income); different definitions side by side. Information only."},
+  {"check": 3, "where": "ai_dc 'Rule differs' line", "note": "Title line shows 'rule: EXIT' next to the ai_dc call. The reason's last clause ('the manager decides theme fit') is a process statement, not a fact; the factual parts (rule is DRAFT, two-quarter DC-order search incomplete in pack) hold. Information only."},
+  {"check": 12, "where": "EHV H1 growth and export growth wording", "note": "Card shows EHV H1 +35.2% (d 403/298) while deck p.5 prints 35.34%; export W&C Q2 +7.3% labelled (d 455/425-1 = 7.06%) while the deck p.4 prints 7.27%. Small gaps, no change needed."},
+  {"check": 7, "where": "Return since the last rebalance", "note": "Cause dated (results reaction 2026-10-22; MOFS TP cut 2026-10-22). ai_dc stock-specific -9.7 pp vs infra -2.6 pp; card states the windows differ."}
+ ],
+ "first_check_issues_recheck": "Both fixed. (1) Export W&C H1 now 763 vs 757, +0.9% (deck p.5: 0.87%), 834 vs 846 labelled as a total incl. EPC and SS wire. (2) Quotation marks removed from the summary wording; 'around 2,100' and 'a better reflection' now plain paraphrase with the summary named. Remaining quoted text verified verbatim: 'we are hopeful to grow...' and 'There is a good demand...' (Main_KEI_Q2FY27 p.3), 'is taking time to ramp up' (p.3), MOFS DC sentence (Main_KEI_Q2FY27_26b1a319, p.3)."
+}

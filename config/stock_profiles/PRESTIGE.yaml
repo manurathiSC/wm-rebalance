@@ -66,7 +66,9 @@ guidance:
   - {item: "FY28 bookings or launches", status: not_in_this_document, value: null, source: "concall: transcript_Nov_2026.txt p.7 (management: see how this year closes)"}
   - {item: "Commercial annuity exit rentals FY27 to FY31", status: given, value: "Rs 8,848 mn FY27 to Rs 48,916 mn FY31 (projection)", source: "deck p.32"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, presales_vs_guide]
   cross_check: [pb, net_debt_cr]

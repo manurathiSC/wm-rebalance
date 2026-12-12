@@ -1,0 +1,36 @@
+{
+ "ticker": "SCHNEIDER",
+ "verdict": "fail",
+ "checked_numbers": 38,
+ "issues": [
+  {
+   "check": 12,
+   "where": "KPI marks table, EBITDA margin row: 'Margins are improving sequentially from Q1 FY27' (deck p.16)",
+   "problem": "Quoted text is verbatim but the page is wrong (check 12c: quote with file and page). The sentence is on deck page 17 (the P&L slide), not p.16. The pack guidance row printed p.16, but the deck file shows it after the Q2 P&L table.",
+   "evidence": "ppt_Nov_2026.txt: '--- page 17 ---' contains the Q2 P&L table, then 'Profitability: ... Margins are improving sequentially from Q1 FY27.' before '--- page 18 ---'. Page 16 holds orders, backlog and 'Significant contribution from emerging sectors'.",
+   "fix": "Change '(deck p.16)' to '(deck p.17)' in the EBITDA margin row."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, P/E bullet",
+   "note": "Forward P/E 1y / 2y 117.6x / 65.8x are the smart-estimate values (pack s.1) while the eligibility paragraph lists fwd_pe_1y 88.2725 separately. The price bullet still does not label 117.6 / 65.8 as smart-estimate. Label it."
+  },
+  {
+   "check": 10,
+   "where": "'valuation method: proposed (awaiting manager approval)'",
+   "note": "Matches pack section C PROPOSED. Per the manager's note (blocks approved 2026-12-12) this is not an issue; update wording at next rebuild."
+  },
+  {
+   "check": 10,
+   "where": "Section C numbers",
+   "note": "mcap 26,024.1, net debt 177.5, EV 26,201.6, TTM EBITDA 312, EV/EBITDA 83.98, P/E 5y 164.84, P/E LTM 161.55, P/B 33.60, ltm_vs_5y 1.242 all match section C. Valuation is not a mark or a reason for the call. No peer comparison."
+  },
+  {
+   "check": 12,
+   "where": "Previous issue (emerging quote on deck p.7)",
+   "note": "Fixed: card now quotes deck p.7 only for the Landmark Front-End Fab and Technology-led lines, and 'emerging sectors' to deck p.16; emerging = DC and semis cited to Q1 call p.9. All verified."
+  }
+ ]
+}

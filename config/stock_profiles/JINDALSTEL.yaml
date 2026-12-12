@@ -66,7 +66,9 @@ guidance:
   - {item: "Full-year EBITDA or PAT guidance", status: not_in_this_document, value: null, source: "deck (whole) and all concall files read"}
   - {item: "No new capital commitment until utilisation reaches 100%", status: given, value: "earn-and-invest approach; further expansion to be reviewed only at 100% utilisation", source: "concall: Plan_JINDALSTEL bullet 28"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [ev_per_tonne, pe_on_5y_avg_eps]

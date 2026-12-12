@@ -56,7 +56,9 @@ guidance:
   - {item: "Net cash", status: given, value: "rise by Rs 600-700 crore to about Rs 2,300 crore", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
   - {item: "Steel supply and monthly volume", status: given, value: "supply to normalise from December; monthly volume about 4 lakh t possible", source: "concall: Plan_APLAPOLLO_Q2FY27_6ae411a361c4c8ff4b32535b.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [roce, pe_on_5y_avg_eps]

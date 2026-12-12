@@ -52,7 +52,7 @@ Members (holdings with approved profiles): DLF (hybrid), GODREJPROP, PRESTIGE, B
 
 ## 8. Macro to watch, with sources (no values unless sourced)
 - RBI repo rate and MPC statements (RBI).
-- 10-year government bond yield (RBI / CCIL daily series). (proposed)
+- 10-year government bond yield (RBI / CCIL daily series). (accepted by manager 2026-12-12)
 - Nifty Realty index level (NSE indices), the benchmark in RT.
 - Housing sales and launches by city: quarterly reports from property consultants such as Anarock, PropEquity, Knight Frank India. (proposed; publisher series to be fixed by the manager)
 - RERA and state approval changes; cement and steel prices (company decks and concalls).

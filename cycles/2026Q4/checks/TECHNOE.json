@@ -1,0 +1,12 @@
+{
+ "ticker": "TECHNOE",
+ "verdict": "pass",
+ "checked_numbers": 45,
+ "issues": [],
+ "flags": [
+  {"check": 10, "where": "Valuation block (card md line 81)", "note": "Card prints the method as 'proposed (awaiting manager approval)' while pack section C says PROPOSED. Per the manager's note for this run (valuation blocks approved 2026-12-12, after the packs were built) this is not an issue; no action. Section-C numbers on the card (mcap 10,409.4; net debt -2,288.7; EV 8,120.7; EBITDA TTM 539.0; EV/EBITDA 15.07x; P/E 21.4404x; P/E on 5y EPS 34.97x; P/B 2.5041x; yield 0.74%) match section C. Valuation is not used as a mark or as the reason for a call; no peer comparison."},
+  {"check": 2, "where": "Net debt mark G (card line 27)", "note": "G rests on the company statement 'debt free' (PPT p.12) plus a deck-derived cash trend (23,237 vs 23,310 Mn, PPT p.8), not on a B row with py / pq / pye (B has 'not disclosed'). Accepted as a cited trend source; noted for the manager."},
+  {"check": 10, "where": "Valuation bullet 1 (card md line 82)", "note": "'Net cash is 22.0% (d) of market cap' is computed from the FY-end Rs 2,288.7 cr (2,288.7 / 10,409.4); the deck's Rs 2,323.7 cr named in the same bullet gives 22.3%. Small gap, no action."}
+ ],
+ "notes": "Second check after the card writer's fixes. Both first-check issues are fixed: the p.18 quote is now verbatim ('~\u20b9658 Cr Cumulative data centre capex across projects till date') and the ai_dc deviation reason is now factual (MW named as a measure but no written tier threshold). Title line shows 'rule: EXIT' for ai_dc against call HOLD-REVIEW; infra call HOLD equals the rule result. All quotes with marks opened in ppt_Nov_2026.txt and matched with page (p.1, p.6, p.7, p.8, p.9, p.12, p.17, p.18, p.22). Derived numbers recomputed and tie (TTM sales 3,620 cr, 2.79x, +75.9% QoQ, PBT bridge 1,979, tax 20.0% / 25.5%, Q1 PAT 933 vs 1,109, contract assets +3,380 = 19.8%, trigger 23,808). No weights. Triggers all carry calendar dates."
+}

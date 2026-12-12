@@ -1,46 +1,60 @@
 {
  "ticker": "CGPOWER",
  "verdict": "fail",
- "checked_numbers": 42,
+ "checked_numbers": 46,
  "issues": [
   {
-   "check": 6,
-   "where": "Lens ai_dc, Theme fit, Concall bullet (grade B)",
-   "problem": "The concall B grade has a DC quote with file and quarter but no page ('page not given, summary file'). Check 6 needs file, quarter and page for every A/B grade. The card also quotes the summary text, not management's own words, though a transcript page exists.",
-   "evidence": "Concall Main_CGPOWER_Q2FY27_6ae4...json holds the transcript passage, parsed page 5 (PDF header 'Page 6 of 15'), Amar Kaul: 'it's right from utility companies to your AI to your data centers'. Same wording is in Pos summary, no page.",
-   "fix": "Cite the Main transcript quote with file, Q2 FY27 and page 5 (Amar Kaul, 23-Oct-2026 call), or give a page for the summary line. Keep grade B (named, not sized)."
+   "check": 12,
+   "where": "cards/CGPOWER.json marks[kpi_id=roce_company] vs card md KPI table row 'ROCE, company'",
+   "problem": "The json marks ROCE 'A' with no basis, and it reopens the RoCE conflict (broker FY26 20.9%, FY27E 18.9% 'conflict'; gaps list 'RoCE concall vs broker'). The md marks the same KPI n/d (no basis) and says 'as settled in the profile'. The two card files disagree, and the json breaks 'no basis, no grade' and 'settled stays settled'.",
+   "evidence": "Pack B roce_company: py, pq, pye all 'not disclosed', no guidance row for ROCE. Pack A flags: basis_conflict RoCE already settled; 'KPI roce_company shows the concall figure'. Section A: 'Don't reopen a conflict the profile resolved.'",
+   "fix": "Set mark to n/d in CGPOWER.json, drop the broker 20.9% / 18.9% conflict text from the marks entry and from gaps; keep the md wording."
+  },
+  {
+   "check": 12,
+   "where": "Card md, story item 3 / Lens ai_dc: Nuvama Q1 FY27 quote 'rising exports/data centre orders enabled by transformer capacities ramp-up'",
+   "problem": "Text in quotation marks has no page (and no file name). The wording is verbatim, but quote rule (c) needs file and page.",
+   "evidence": "broker/Q1FY27/Main_CGPOWER_Q1FY27_79801a88351610dba4b6546b.json, Nuvama 24-Jul-2026, page 1 text ('Key variables ... rising exports/data centre orders enabled by transformer capacities ramp-up').",
+   "fix": "Add 'Main_CGPOWER_Q1FY27_79801a88..., p.1' to the quote."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks, 'Semiconductor revenue' (A)",
+   "problem": "Mark A does not follow the default mark rule. Revenue improved both YoY and QoQ, which the rule marks G ('improving YoY and QoQ'); no reason for A is given on the card, and the loss is a separate KPI (semiconductor_ebit, already A).",
+   "evidence": "Pack B semiconductor_revenue: 1,616 vs py 1,279 and pq 940 (all up). config/sectors/infra.yaml mark_rule_default G: 'improving YoY and QoQ'.",
+   "fix": "Mark G, or state the one-off or guidance fact that justifies A; keep the EBIT loss in the semiconductor_ebit mark."
   }
  ],
  "flags": [
   {
    "check": 10,
-   "where": "Eligibility paragraph vs 'What the price assumes'",
-   "note": "Two different 1-year forward P/E values appear without labels: 77.4053 (fwd_pe_1y, workbook fail comment) and 77.6 (pack s.1 line, smart-estimate 77.6258). Label them or print one."
-  },
-  {
-   "check": 10,
-   "where": "Story 5, Bear case",
-   "note": "'valuation at 147x 5-year average EPS leaves little room' is valuation in the bear-case text. Not a mark and not the reason for either call, so context only; keep it out of the Why lines."
-  },
-  {
-   "check": 10,
    "where": "What the price assumes",
-   "note": "Method printed as 'proposed' (matches pack C PROPOSED). Section-C figures match: mcap 128,402.5; EV 125,301.5; EV/EBITDA 69.61 (TTM EBITDA 397+466+397+540=1,800); P/E LTM 93.49; P/E 5y 147.2; LTM/5y 1.577; P/B 16.11. No peer comparison on the card."
+   "note": "Method line printed as proposed while pack C says PROPOSED: consistent (manager note: not an issue). Section-C numbers on the card (147.2x, 1.577x, 93.49x, 69.61x, EV 125,301.5, P/B 16.11, 77.6x/58.9x) match C and the workbook. Valuation is not used as a mark or as a reason for a call. Story item 5 uses '147x' in the bear case only as context."
   },
   {
    "check": 11,
-   "where": "KPI marks, RoCE and industrial margin rows; Data gaps",
-   "note": "Profile settled roce_company on the concall figure (flag basis_conflict) and industrial margin on broker p.4 (8.6%); the card reopens both conflicts (RoCE 25-27% vs 20.9%/18.9%; concall 9.4% vs 8.6%). Flag only; both rows are marked A or G on the settled value."
+   "where": "cards/CGPOWER.json industrial_ebit_margin guidance_or_trend 'concall 9.4% (d) conflict shown'",
+   "note": "The json reopens the industrial-margin broker vs concall gap (8.6% vs 9.4%); the md says the value is settled in the profile (broker p.4). The md Data gaps line also lists industrial sales +22% (broker) vs +25% (concall); the profile uses +22%. Remove from json and gaps."
   },
   {
-   "check": 3,
-   "where": "Title line, ai_dc",
-   "note": "Title shows 'ai_dc HOLD-REVIEW (rule: EXIT, ...)'. Rule result recomputed: tier low, no dated DC order in last 2 quarters -> EXIT (action_rules theme-fit line). Departure is allowed by the S2 decision (11-Dec-2026) and is shown on line 1. Infra HOLD equals the rule result (no core R, all hard checks pass)."
+   "check": 6,
+   "where": "cards/CGPOWER.json lenses[ai_dc].theme_fit.quote",
+   "note": "The json quote field is a paraphrase with 'page not given' (concall) and 'not re-opened' (broker). The md carries the verbatim quotes with pages. I confirmed the md quotes: concall Main chunk page index 5 = PDF 'Page 6 of 15' ('it's right from utility companies to your AI to your data centers', 'It's not recurring', 'No, it's not material. If it was material, then we would have informed the stock exchange.'); broker MOFSL p.1 'The strong order intake was broad-based across utility customers, AI and data centers, domestic markets, and exports, rather than being driven by any single large order or end market.' Put the same quotes and pages in the json."
   },
   {
    "check": 1,
-   "where": "Order inflow and book rows (unit conversion)",
-   "note": "Conversions verified: 47,720 / 52,110 / 84,850 INR m = Rs 47.7 / 52.1 / 84.9 bn; 1,49,530 / 1,89,650 / 2,36,460 = Rs 149.5 / 189.7 / 236.5 bn. QoQ +62.8%, YoY +77.8%, book QoQ +24.7%, YoY +58.1%, book-to-bill 23,646/13,700 = 1.73x all recompute. No conversion error."
+   "where": "Lens ai_dc concall bullet",
+   "note": "The card says Amar Kaul's role is 'not shown in the extract'. The same transcript (Main file, intro) names Mr. Amar Kaul as Managing Director and CEO."
+  },
+  {
+   "check": 12,
+   "where": "KPI marks, 'Balance sheet: net cash' G (context)",
+   "note": "B has no py / pq / pye for code_total_debt and no guidance. The card's only trend is cash Rs 3,245 cr at 30-Sep-26 vs Rs 3,220 cr at 31-Mar-26 (pack s.1). Thin basis for a G; consider n/d or say the basis. Not counted as an issue because it is a context line with a pack trend."
+  },
+  {
+   "check": 8,
+   "where": "Triggers",
+   "note": "All six triggers carry a KPI or event, a threshold and a calendar date (14-Feb-2027, 31-Dec-2026, 30-May-2027). No weak dates."
   }
  ]
 }

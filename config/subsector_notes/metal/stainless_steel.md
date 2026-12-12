@@ -39,7 +39,7 @@ Mark thresholds: **depends on open rule M3**.
 ## 7. Hypothesis template
 "We hold JSL because [EBITDA per tonne in the guided Rs 20,000-22,000 band (LEARN s.5.3)] and [volume growth] should [hold] through [date]. It is wrong if [EBITDA per tonne averages below X over two quarters, imports take Y share, or net debt / EBITDA exceeds X]."
 
-## 8. Macro to watch (publisher and series; no values) (proposed)
+## 8. Macro to watch (publisher and series; no values) (accepted by manager 2026-12-12)
 LME nickel (official price); ferrochrome price (trade press); DGTR anti-dumping notices on Chinese stainless; BIS / Ministry of Steel quality-control orders; Indian Stainless Steel Development Association data.
 
 ## 9. What changed this quarter

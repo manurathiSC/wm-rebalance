@@ -1,78 +1,111 @@
-portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,mcap_cr,member,7868.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,mcap_cr,member,577884.8,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,mcap_cr,member,7729.2,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,mcap_cr,member,10409.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,net_debt_cr,member,4588.9,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 648.8 Rs cr at 2026-09-30 not used
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,net_debt_cr,member,37410.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 105351.04 Rs cr at 2026-09-30 not used
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,net_debt_cr,member,-943.5,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1630.15 Rs cr at 2026-09-30 not used
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,net_debt_cr,member,-2288.7,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 2360.8 Rs cr at 2026-09-30 not used
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ebitda_ttm_cr,member,1367.2,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ebitda_ttm_cr,member,36572.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/LT/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ebitda_ttm_cr,member,638.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ebitda_ttm_cr,member,539.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/TECHNOE/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ev_cr,member,12457.8,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ev_cr,member,615295.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ev_cr,member,6785.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ev_cr,member,8120.7,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ev_ebitda_ttm,member,9.11,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ev_ebitda_ttm,member,16.82,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ev_ebitda_ttm,member,10.62,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ev_ebitda_ttm,member,15.07,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pe_ltm,member,18.6201,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pe_ltm,member,32.3461,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pe_ltm,member,19.3149,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pe_ltm,member,21.4404,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pe_on_5y_avg_eps,member,18.31,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.1437 (DB freeze 2026-12-04)
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pe_on_5y_avg_eps,member,46.4,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 90.5115 (DB freeze 2026-12-04)
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pe_on_5y_avg_eps,member,29.31,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 83.41 (DB freeze 2026-12-04)
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pe_on_5y_avg_eps,member,34.97,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 25.5977 (DB freeze 2026-12-04)
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.12,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.1437 (DB freeze 2026-12-04)
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.429,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 90.5115 (DB freeze 2026-12-04)
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.517,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 83.41 (DB freeze 2026-12-04)
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ltm_vs_5y_avg_eps,member,1.743,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 25.5977 (DB freeze 2026-12-04)
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pb,member,1.2775,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pb,member,5.2876,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pb,member,3.0691,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pb,member,2.5041,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,dividend_yield,member,0.9,%,ok,,,yes,screener,stocks/LT/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,dividend_yield,member,0.74,%,ok,,,yes,screener,stocks/TECHNOE/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,construction_mep,MEDIAN,,,,mcap_cr,median,9139.15,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,mcap_cr,min,7729.2,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,mcap_cr,max,577884.8,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,net_debt_cr,median,1822.7,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,net_debt_cr,min,-2288.7,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,net_debt_cr,max,37410.8,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,ebitda_ttm_cr,median,1003.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,ebitda_ttm_cr,min,539.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,ebitda_ttm_cr,max,36572.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,ev_cr,median,10289.25,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,ev_cr,min,6785.7,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,ev_cr,max,615295.5,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,ev_ebitda_ttm,median,12.84,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,ev_ebitda_ttm,min,9.11,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,ev_ebitda_ttm,max,16.82,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,pe_ltm,median,20.38,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,pe_ltm,min,18.62,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,pe_ltm,max,32.35,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,pe_on_5y_avg_eps,median,32.14,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,pe_on_5y_avg_eps,min,18.31,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,pe_on_5y_avg_eps,max,46.4,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.47,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,ltm_vs_5y_avg_eps,min,1.12,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,ltm_vs_5y_avg_eps,max,1.74,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,pb,median,2.79,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,pb,min,1.28,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,pb,max,5.29,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,dividend_yield,median,0.82,%,ok,2,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,dividend_yield,min,0.74,%,ok,2,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,dividend_yield,max,0.9,%,ok,2,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MEDIAN,,,,pe_median,median,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MIN,,,,pe_median,min,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,construction_mep,MAX,,,,pe_median,max,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,outlier,basis,source,date,note
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,mcap_cr,member,7868.9,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,mcap_cr,member,577884.8,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,mcap_cr,member,7729.2,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,mcap_cr,member,10409.4,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,net_debt_cr,member,4588.9,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 648.8 Rs cr at 2026-09-30 not used
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,net_debt_cr,member,37410.8,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 105351.04 Rs cr at 2026-09-30 not used
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,net_debt_cr,member,-943.5,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1630.15 Rs cr at 2026-09-30 not used
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,net_debt_cr,member,-2288.7,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 2360.8 Rs cr at 2026-09-30 not used
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ebitda_ttm_cr,member,1367.2,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ebitda_ttm_cr,member,36572.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/LT/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ebitda_ttm_cr,member,638.8,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ebitda_ttm_cr,member,539.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/TECHNOE/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ev_cr,member,12457.8,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ev_cr,member,615295.5,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ev_cr,member,6785.7,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ev_cr,member,8120.7,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ev_ebitda_ttm,member,9.11,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ev_ebitda_ttm,member,16.82,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ev_ebitda_ttm,member,10.62,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ev_ebitda_ttm,member,15.07,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pe_ltm,member,18.6201,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pe_ltm,member,32.3461,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pe_ltm,member,19.3149,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pe_ltm,member,21.4404,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pe_on_5y_avg_eps,member,18.31,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.1437 (DB freeze 2026-12-04)
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pe_on_5y_avg_eps,member,46.4,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 90.5115 (DB freeze 2026-12-04)
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pe_on_5y_avg_eps,member,29.31,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 83.41 (DB freeze 2026-12-04)
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pe_on_5y_avg_eps,member,34.97,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 25.5977 (DB freeze 2026-12-04)
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.12,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 16.1437 (DB freeze 2026-12-04)
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.429,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 90.5115 (DB freeze 2026-12-04)
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.517,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 83.41 (DB freeze 2026-12-04)
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,ltm_vs_5y_avg_eps,member,1.743,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 25.5977 (DB freeze 2026-12-04)
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pb,member,1.2775,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pb,member,5.2876,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pb,member,3.0691,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pb,member,2.5041,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,dividend_yield,member,0.9,%,ok,,,yes,,screener,stocks/LT/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,dividend_yield,member,0.74,%,ok,,,yes,,screener,stocks/TECHNOE/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,construction_mep,KEC,KEC International Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,construction_mep,LT,Larsen and Toubro Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,construction_mep,POWERMECH,Power Mech Projects Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,construction_mep,TECHNOE,Techno Electric & Engineering Company Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,construction_mep,MEDIAN,,,,mcap_cr,median,9139.15,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,mcap_cr,min,7729.2,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,mcap_cr,max,577884.8,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,mcap_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,mcap_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,mcap_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,net_debt_cr,median,1822.7,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,net_debt_cr,min,-2288.7,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,net_debt_cr,max,37410.8,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,net_debt_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,net_debt_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,net_debt_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,ebitda_ttm_cr,median,1003.0,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,ebitda_ttm_cr,min,539.0,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,ebitda_ttm_cr,max,36572.0,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,ebitda_ttm_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,ebitda_ttm_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,ebitda_ttm_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,ev_cr,median,10289.25,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,ev_cr,min,6785.7,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,ev_cr,max,615295.5,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,ev_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,ev_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,ev_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,ev_ebitda_ttm,median,12.84,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,ev_ebitda_ttm,min,9.11,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,ev_ebitda_ttm,max,16.82,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,ev_ebitda_ttm,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,ev_ebitda_ttm,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,ev_ebitda_ttm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,pe_ltm,median,20.38,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,pe_ltm,min,18.62,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,pe_ltm,max,32.35,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,pe_ltm,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,pe_ltm,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,pe_ltm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,pe_on_5y_avg_eps,median,32.14,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,pe_on_5y_avg_eps,min,18.31,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,pe_on_5y_avg_eps,max,46.4,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,pe_on_5y_avg_eps,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,pe_on_5y_avg_eps,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,pe_on_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.47,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,ltm_vs_5y_avg_eps,min,1.12,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,ltm_vs_5y_avg_eps,max,1.74,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,ltm_vs_5y_avg_eps,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,ltm_vs_5y_avg_eps,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,ltm_vs_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,pb,median,2.79,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,pb,min,1.28,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,pb,max,5.29,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,pb,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,pb,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,pb,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,dividend_yield,median,0.82,%,ok,2,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,dividend_yield,min,0.74,%,ok,2,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,dividend_yield,max,0.9,%,ok,2,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,dividend_yield,trimmed_min,,%,too_few_peers,2,,,,,,,too few peers (n=2 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,dividend_yield,trimmed_max,,%,too_few_peers,2,,,,,,,too few peers (n=2 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,dividend_yield,outliers,,%,too_few_peers,0,,,,,,,too few peers (n=2 < 5): range not trimmed
+ai_dc,construction_mep,MEDIAN,,,,pe_median,median,26.01,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MIN,,,,pe_median,min,26.01,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,MAX,,,,pe_median,max,26.01,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,construction_mep,TRIMMED_MIN,,,,pe_median,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,TRIMMED_MAX,,,,pe_median,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,construction_mep,OUTLIERS,,,,pe_median,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed

@@ -1,17 +1,18 @@
-{"ticker": "NETWEB", "verdict": "fail", "checked_numbers": 46,
- "issues": [
-  {"check": 1, "where": "Card, The story, 1. Investment hypothesis: management quote \"reaffirmed a full-year revenue target of INR4,000 crores\" (Plan file, 29-Oct-2026)",
-   "problem": "Words inside quotation marks are not the source's words. The quote marks put the card's own word 'reaffirmed' into management's mouth.",
-   "evidence": "Plan_NETWEB_Q2FY27 json, bullet 10: \"Management reiterated a full-year revenue target of INR4,000 crores for the current financial year and said second-half performance should be assessed primarily through the order book...\". The word 'reaffirmed' appears only in OverallSummary (summary text, not a quote). Meaning and the INR4,000 crores number are correct.",
-   "fix": "Quote 'reiterated a full-year revenue target of INR4,000 crores' (Plan file), or drop the quote marks and paraphrase."},
-  {"check": 6, "where": "Lens ai_dc, Theme fit: PPT grade B (and the json theme_fit.source)",
-   "problem": "The PPT grade B has no DC quote. The card only paraphrases that deck p.10 'names data centre servers and HPS'. The concall quote has file and quarter but no page (the Plan json has no page numbers; the card says so).",
-   "evidence": "Deck p.10 label is 'Data centre server' (bundled with HPS solutions, software services, spares and others, about 5.0% of H1 revenue); deck p.5 commentary says 'global cloud service providers (CSPs), data centre operators, enterprises, and Neocloud providers are expanding GPU-intensive infrastructure'. Neither is quoted on the card. The concall passage is an industry-demand statement, not a named DC customer or order of Netweb; grade B for it is generous (C is arguable), but the PPT B keeps the tier off C/D-only evidence if it is properly quoted.",
-   "fix": "Add a verbatim PPT quote with deck page (for example the p.5 data-centre-operators sentence, or the p.10 'Data centre server' line) so that the B grade is supported; say the concall bullet is an industry statement, no page in the json."}
- ],
+{
+ "ticker": "NETWEB",
+ "verdict": "pass",
+ "checked_numbers": 62,
+ "issues": [],
  "flags": [
-  {"check": 10, "where": "Card, Main worry (and json worry): 'on a stock at 68.7x LTM earnings'", "note": "Valuation (P/E 68.7x) is named inside the main worry line. The call is HOLD-REVIEW from the failed liquidity check, so valuation is not the reason for the call and no mark uses it. Flag only: keep valuation in the 'What the price assumes' section."},
-  {"check": 10, "where": "Card, What the price assumes", "note": "Method printed as 'proposed' (matches pack section C PROPOSED). Section-C numbers match: mcap 25,132.6 cr; P/E 68.69x; P/E on 5y avg EPS 254.03x (mean EPS 16.64); LTM/5y EPS 3.84x (pack 3.839); EV 24,814.8 cr; EV/EBITDA 48.37x; EBITDA TTM 513; net cash 317.9 cr (31-Mar-2026); P/B 34.75x; yield 0.07%. The card's later-net-cash EV (25,119.0 cr, 48.96x) is correct arithmetic. No peer comparison on the card."},
-  {"check": 11, "where": "Card, KPI table new_customers_onboarded and Data gaps: 'concall Pos file says 449: conflict, deck number used'", "note": "The profile (section A) settled this value at 49 (deck p.13); the card keeps it as an open conflict in the table and in Data gaps. Same for the net-cash line (deck Rs 136 Mn vs DB cash Rs 1,133.69 cr) listed as a gap. Flag only."},
-  {"check": 11, "where": "KPI fetch gap (not a card fault): roce_annualised n/d; also roe, net_cash_debt and receivable days comparators", "note": "Deck prints comparators that section B lacks: ROCE Mar'25 34.4%, Mar'26 37.5%, Sep'26 38.6% (p.12); ROE Mar'26 32.9% (p.12); net debt Mar'26 (1,244) Mn (p.12); receivable days Mar'26 86 (p.20). B rows give a Mar-26 value only for CCC, inventory days and borrowings (in notes). The deck has no Jun-26 or Sep-25 balance-sheet comparators, so py/pq for these rows are truly not printed."}
- ]}
+  {
+   "check": 10,
+   "where": "Card 'Main worry' (md and json lens.worry): 'on a stock at 68.7x LTM earnings'",
+   "note": "Valuation figure (68.7x, pack C pe_ltm 68.6904) is used inside the Main worry line. The call and rule fired rest only on the liquidity hard check, and no mark uses valuation, so it is not used as the reason for the call; kept as a flag for context. Section-C numbers on the card all match pack C (mcap 25,132.6; EV 24,814.8; EV/EBITDA 48.37; P/E 68.69; 254.03x; P/B 34.75; dividend yield 0.07). Hand-computed order-book cover and the deck-net-cash EV (25,119.0; 48.96x) recompute correctly."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks: order_book G, roce_annualised G, pipeline G",
+   "note": "Mark rule G = met guidance or improving YoY and QoQ. These three rest on one comparator only (order book QoQ +4.9% from pack s.4; ROCE vs pye; pipeline QoQ +7.1%); YoY is not disclosed and order book + L1 fell 2.2% QoQ (32,815 vs 33,549.82 Mn). Not an issue (a basis exists and the call is set by the hard check), but A would be equally defensible. Judgement for the manager, not a send-back."
+  }
+ ]
+}

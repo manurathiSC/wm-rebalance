@@ -67,7 +67,9 @@ guidance:
   - {item: "Green power and emissions", status: given, value: "85% green power by FY30 (target); Scope 1 CO2 462 kg/t FY32 target (H1FY27 534)", source: "deck p.36"}
   - {item: "Dividend, buyback, share count", status: not_in_this_document, value: null, source: "deck (whole); concall Pos, Neg, Plan read for it"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm, pe_on_5y_avg_eps]
   cross_check: [ev_per_tonne]

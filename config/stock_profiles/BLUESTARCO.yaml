@@ -70,7 +70,9 @@ guidance:
   - {item: "Dividend, buyback, net cash deployment", status: not_in_this_document, value: null, source: "deck (whole); concall Pos, Neg, Plan read for it"}
   - {item: "Price and sale proceeds of the MedTech business", status: not_in_this_document, value: null, source: "deck p.10, p.14 (sale completed 31-Aug-26; consideration not given)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [order_book_cover, pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]

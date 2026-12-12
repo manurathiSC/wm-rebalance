@@ -69,7 +69,9 @@ guidance:
   - {item: "Distribution growth", status: none_stated_by_company, value: "no DPU guidance; management cites double-digit growth in recent quarters (14% last year)", source: "concall: transcript_Nov_2026.txt p.12, p.15"}
   - {item: "Acquisitions", status: none_stated_by_company, value: "no timeline; evaluating third-party assets; no active discussions on sponsor assets", source: "concall: transcript_Nov_2026.txt p.5, p.9, p.13"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, distribution_yield_dpu]
   cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]

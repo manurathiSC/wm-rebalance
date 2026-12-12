@@ -76,7 +76,9 @@ guidance:
   - {item: "Consolidated revenue or PAT guidance", status: not_in_this_document, value: null, source: "deck (whole) and all four concall files read; no P&L target found"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck and concall read; not in pack"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps]

@@ -47,8 +47,8 @@ Members (holdings with approved profiles): PHOENIXLTD (listed operating company;
 
 ## 8. Macro to watch, with sources (no values unless sourced)
 - RBI repo rate (RBI MPC statements) and 10-year government bond yield (RBI / CCIL).
-- Retail consumption indicators: the company's own consumption disclosure (Phoenix deck p.11-13, Nexus deck p.5-6, p.31); GST collections (GST Council / Ministry of Finance monthly). (proposed)
-- Mall supply and retail leasing: quarterly retail reports from property consultants. (proposed)
+- Retail consumption indicators: the company's own consumption disclosure (Phoenix deck p.11-13, Nexus deck p.5-6, p.31); GST collections (GST Council / Ministry of Finance monthly). (accepted by manager 2026-12-12)
+- Mall supply and retail leasing: quarterly retail reports from property consultants. (accepted by manager 2026-12-12)
 
 ## 9. What changed this quarter
 Dec-26 is the setup quarter, so this lists only sourced items.

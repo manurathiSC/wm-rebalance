@@ -1,0 +1,423 @@
+{
+ "ticker": "KEI",
+ "name": "KEI Industries Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-12",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass (workbook 2026-12-02): liquidity days 96.6102 (>=90), 0.0413 (<20), 0.1522 (<50); MF 22.9952 (>=2.5); SDP 0.0322 (<0.2); pledge n/a; soft flags only: change_3m -0.2951 vs -0.17797, change_6m -0.2781 vs -0.21094, 52wk_dist -0.3609 vs -0.3603, momentum 0.5017 vs 0.70165",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "C&W volume growth",
+   "kpi_id": "sales_volume",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no number, no py/pq/pye; no basis",
+   "source": "B row not_disclosed; deck p.4"
+  },
+  {
+   "kpi": "Mix",
+   "kpi_id": "mix_institutional_b2c_export",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no split printed; context (d) export 455/3,777=12.0% vs py 425/2,727=15.6%",
+   "source": "B row not_disclosed; deck p.4, p.9"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "10.62%",
+   "guidance_or_trend": "guide about 11% FY27, band 11-12%; py 11.43% (-0.81 pp d); pq 13.04% (-2.42 pp d); H1 11.73% vs 11.46%",
+   "source": "ppt_Oct_2026.txt p.9, 2026-10-21"
+  },
+  {
+   "kpi": "Capacity and capex",
+   "kpi_id": "capacity_capex",
+   "shared": true,
+   "mark": "A",
+   "number": "Sanand capex Rs 402 Cr H1 FY27 (definition_changed)",
+   "guidance_or_trend": "Phase 2 by end-Mar-27; ~Rs 200 Cr in H2; utilisation H1 77% cable, 64% house wire, 91% SS wire, 43% comm cable; ramp slower",
+   "source": "OverallSummary_KEI 2026-10-29; Main_KEI p.3"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "guide ~90 days COGS by Mar-27 vs Neg: elevated; no py/pq/pye; no basis",
+   "source": "B row not_disclosed; Plan_KEI bullet 8, Neg_KEI"
+  },
+  {
+   "kpi": "DC orders / EHV cable demand",
+   "kpi_id": "dc_ehv_cable_demand",
+   "shared": true,
+   "mark": "A",
+   "number": "EHV sale Rs 217 Cr",
+   "guidance_or_trend": "py 172 (+26.2%); H1 403 vs 298 (d +35.2%); no named DC order",
+   "source": "deck p.4, 2026-10-21"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,777 Cr",
+   "guidance_or_trend": "py 2,727 +38.5%; pq 3,185 +18.6% (d); guide >25% FY27; H1 +30.9%",
+   "source": "deck p.9"
+  },
+  {
+   "kpi": "W&C sale incl. export",
+   "kpi_id": "wc_sale",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,639 Cr",
+   "guidance_or_trend": "py 2,609 +39.5% (d); pq 3,092 +17.7% (d)",
+   "source": "deck p.4"
+  },
+  {
+   "kpi": "W&C share of revenue",
+   "kpi_id": "wc_share_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "96.35%",
+   "guidance_or_trend": "py 95.68% (+0.67 pp d)",
+   "source": "deck p.4"
+  },
+  {
+   "kpi": "Dealer and distributor share",
+   "kpi_id": "dealer_share",
+   "shared": false,
+   "mark": "G",
+   "number": "58.79%",
+   "guidance_or_trend": "guide 55-60%; py 54.12% (+4.67 pp d)",
+   "source": "deck p.4; Plan_KEI bullet 10"
+  },
+  {
+   "kpi": "Active dealers",
+   "kpi_id": "active_dealers",
+   "shared": false,
+   "mark": "G",
+   "number": "2,146",
+   "guidance_or_trend": "network described as around 2,100 in Plan summary (paraphrase); no py/pq",
+   "source": "deck p.4"
+  },
+  {
+   "kpi": "Export W&C",
+   "kpi_id": "export_wc_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 455 Cr",
+   "guidance_or_trend": "py 425 +7.3%; pq 308 (+47.7% d); H1 export W&C 763 vs 757 +0.9% (d); guide: grow substantially",
+   "source": "deck p.4, p.5"
+  },
+  {
+   "kpi": "Pending orders",
+   "kpi_id": "pending_orders",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 5,185 Cr",
+   "guidance_or_trend": "no py/pq in B; Q1 pending Rs 4,292 Cr (manager comment 2026-09-16) +20.8% (d)",
+   "source": "deck p.8; pack s.9"
+  },
+  {
+   "kpi": "Export order book",
+   "kpi_id": "export_order_book",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 991 Cr",
+   "guidance_or_trend": "no py/pq in B; Q1 exports pending Rs 822 Cr +20.6% (d)",
+   "source": "Plan_KEI 2026-10-29; pack s.9"
+  },
+  {
+   "kpi": "Sanand capex H1",
+   "kpi_id": "sanand_capex_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 402 Cr",
+   "guidance_or_trend": "guide ~Rs 200 Cr H2: 402+200=602 (d) vs ~Rs 600 Cr a year",
+   "source": "OverallSummary_KEI 2026-10-29"
+  },
+  {
+   "kpi": "Sanand monthly billing",
+   "kpi_id": "sanand_billing",
+   "shared": false,
+   "mark": "G",
+   "number": "about Rs 200 Cr per month",
+   "guidance_or_trend": "guide Rs 150-200 Cr this quarter; Rs 250-300 Cr in Q3 FY27 to be shown",
+   "source": "Plan_KEI bullet 14"
+  },
+  {
+   "kpi": "Metal capacity",
+   "kpi_id": "metal_capacity",
+   "shared": false,
+   "mark": "n/d",
+   "number": "183,000 MTPA",
+   "guidance_or_trend": "no guidance, py, pq or pye; no basis",
+   "source": "Plan_KEI bullet 4"
+  },
+  {
+   "kpi": "EBITDA",
+   "kpi_id": "ebitda_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 401 Cr",
+   "guidance_or_trend": "py 312 +28.5% (d); pq 415 -3.4% (d)",
+   "source": "deck p.9"
+  },
+  {
+   "kpi": "EBITDA margin H1",
+   "kpi_id": "ebitda_margin_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "11.73%",
+   "guidance_or_trend": "py 11.46% (+0.27 pp d); guide about 11%",
+   "source": "deck p.3, p.9"
+  },
+  {
+   "kpi": "Net debt / (cash)",
+   "kpi_id": "net_debt_cash",
+   "shared": false,
+   "mark": "A",
+   "number": "net cash Rs 413 Cr",
+   "guidance_or_trend": "pye net cash Rs 1,327 Cr (31-Mar-26); down Rs 914 Cr (d)",
+   "source": "deck p.8"
+  },
+  {
+   "kpi": "Gross debt",
+   "kpi_id": "gross_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 285 Cr",
+   "guidance_or_trend": "pye 186 (31-Mar-26) +99 (d)",
+   "source": "deck p.8"
+  },
+  {
+   "kpi": "Cash and bank",
+   "kpi_id": "cash_bank",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 698 Cr incl. QIP 168.91",
+   "guidance_or_trend": "pye 1,513 (31-Mar-26) -815 (d)",
+   "source": "deck p.8"
+  },
+  {
+   "kpi": "Total debt / (cash) incl. acceptances",
+   "kpi_id": "total_debt_cash",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 314 Cr",
+   "guidance_or_trend": "pye (592) (31-Mar-26); +906 (d)",
+   "source": "deck p.8"
+  },
+  {
+   "kpi": "Promoter holding",
+   "kpi_id": "promoter_holding",
+   "shared": false,
+   "mark": "G",
+   "number": "35.00%",
+   "guidance_or_trend": "workbook 2026-11-20 vs 2026-08-31: 0.00 pp; pledge n/a",
+   "source": "deck p.12; pack s.1"
+  },
+  {
+   "kpi": "PAT (low weight)",
+   "kpi_id": "pat_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 262 Cr",
+   "guidance_or_trend": "py 204 +28.4% (d); pq 274 -4.4% (d)",
+   "source": "deck p.9"
+  },
+  {
+   "kpi": "PAT margin (low weight)",
+   "kpi_id": "pat_margin_q2",
+   "shared": false,
+   "mark": "A",
+   "number": "6.95%",
+   "guidance_or_trend": "py 7.46% (-0.51 pp d); pq 8.61% (-1.66 pp d)",
+   "source": "deck p.9"
+  },
+  {
+   "kpi": "Finance cost H1 (low weight)",
+   "kpi_id": "finance_cost_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 34.92 Cr",
+   "guidance_or_trend": "py 28.66 +21.8% (d); management expects lower interest cost",
+   "source": "deck p.8"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16 (infra) / 2026-09-17 (ai_dc)",
+  "to": "2026-12-03",
+  "return_pct": -16.7,
+  "vs_benchmark_pp": -23.4,
+  "stock_specific_pp": -2.6,
+  "cause": "infra: -16.7%, vs benchmark -23.4 pp, sub-sector -20.8, stock-specific -2.6; ai_dc: -17.8%, vs benchmark -24.0 pp, sub-sector -14.3, stock-specific -9.7. Results reaction 2026-10-22: stock fell 10-11.5% on margins below expectations; MOFS TP cut to 5,180 (2026-10-22)"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm",
+  "numbers": "EV/EBITDA 23.58x (mcap 36,058.4 cr, FY-end net cash 1,279.1 cr, EBITDA TTM 1,475.0 cr, 2026-12-02); 24.17x (d) with deck net cash 413 cr; P/E LTM 34.15x; P/E on 5y avg EPS 57.22x; P/B 5.41x; fwd P/E 31.3x / 27.4x",
+  "reading": "Does the price need margin at 11-12% and about 20% revenue growth for several years? FY1 EPS growth 9.18% vs revenue growth 24.45% in the estimates. Method proposed, awaiting manager approval; context only."
+ },
+ "gaps": [
+  "sales_volume, mix and working_capital_days not_disclosed: n/d",
+  "code_pledged_pct not_found",
+  "no py/pq for gross debt, cash, pending orders, export order book, dealers, billing; order books use Q1 figures from manager comment",
+  "no consolidated P&L or balance sheet in deck; deck p.10 labels scrambled",
+  "ex_metal_volume_growth not computed; Sanand EHV revenue contribution and H1 cash flow not in pack",
+  "no named DC order or DC revenue in any source; no DC passage in the deck",
+  "MOFS previous TP 5,670 (Q2 report) vs 6,630 (Q1 list) unresolved",
+  "capacity_capex row definition_changed (H1 not Q2)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 5.99,
+   "subsector": "cables_wires",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "wires and cables 96.35% of Q2 FY27 revenue, deck p.4 (ppt_Oct_2026.txt, 2026-10-21)"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R; all hard checks pass; theme fit holds; no governance event",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Growth above guidance (H1 +30.9%), guidance kept, no R marks, net cash.",
+   "worry": "EBITDA margin 10.62% vs guided about 11%, new competitor, slower Sanand ramp.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 EBITDA margin below about 11%",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "below about 11% (Q2 10.62%)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Sanand Phase 2 not producing by end-Mar-27, or Q3 monthly billing below Rs 250-300 Cr",
+     "kpi": "Capacity and capex",
+     "kpi_id": "capacity_capex",
+     "kpi_shared": true,
+     "threshold": "Phase 2 by end-Mar-27; billing Rs 250-300 Cr a month in Q3",
+     "date": "31-Mar-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Inventory not back to about 90 days of COGS by Mar-27, or FY27 growth guide (>25%) cut",
+     "kpi": "Working capital",
+     "kpi_id": "working_capital_days",
+     "kpi_shared": true,
+     "threshold": "about 90 days of COGS; growth guide >25%",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Wire and cable converter growing above guidance on dealer-led domestic demand and EHV, funding Sanand from internal cash; margin to return to 11-12% as Sanand fills.",
+    "drivers": [
+     "Revenue growth above 25% (revenue, wc_sale, dealer_share)",
+     "EBITDA margin to 11-12% (ebitda_margin)",
+     "Sanand Phase 2 on time, billing Rs 250-300 Cr a month (capacity_capex, sanand_billing)",
+     "Inventory back to about 90 days of COGS (working_capital_days)"
+    ],
+    "kill_criteria": [
+     "EBITDA margin below the guided about 11% in both Q3 and Q4 FY27",
+     "Sanand Phase 2 not producing commercially after end-Mar-27",
+     "FY27 growth guide cut below 25%",
+     "net cash turning to net debt on the deck's own figure without matching capacity gain"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  },
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 8.12,
+   "subsector": "cables",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "B",
+     "ppt": "D",
+     "broker": "B",
+     "news": "D"
+    },
+    "quote": "There is a good demand and demand growth of our wires and cables in data center, power, T&D, renewable energy like solar and wind and also even the thermal power projects now coming up in a big",
+    "source": "Main_KEI_Q2FY27_6ae411a461c4c8ff4b325daa.json p.3, call 2026-10-29; broker: Motilal Oswal 2026-10-22 p.3 'Demand for C&W remains strong across data centers, power T&D, ...'"
+   },
+   "mechanical_call": "EXIT",
+   "rule_fired": "AI & DC tier below medium with no dated DC order in the last 2 quarters",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "ai_dc rule is DRAFT awaiting manager confirmation; pack holds only the Q2 call and a Q1 broker note, so the two-quarter order search is incomplete; manager decides theme fit.",
+   "why": "Business and marks sound (no R), EHV growing, but DC link is a named end-market with no order, MW or share.",
+   "worry": "Theme fit: low tier with no dated DC order.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "No named DC order or DC share in Q3 FY27 deck or call",
+     "kpi": "DC orders / EHV cable demand",
+     "kpi_id": "dc_ehv_cable_demand",
+     "kpi_shared": true,
+     "threshold": "no named DC order after two quarters",
+     "date": "14-Feb-2027",
+     "action": "EXIT"
+    },
+    {
+     "text": "Q3 FY27 EHV sale not above Q2 Rs 217 Cr",
+     "kpi": "DC orders / EHV cable demand",
+     "kpi_id": "dc_ehv_cable_demand",
+     "kpi_shared": true,
+     "threshold": "EHV sale <= Rs 217 Cr",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 EBITDA margin below about 11%",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "below about 11%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "EHV and HT cable supplier with Sanand capacity coming; DC exposure is narrative only until a named DC order appears.",
+    "drivers": [
+     "EHV and HT cable demand growing (dc_ehv_cable_demand: EHV +26.2% YoY)",
+     "Sanand Phase 2 by end-Mar-27 (capacity_capex)",
+     "a named DC order or DC share in disclosures (dc_ehv_cable_demand)"
+    ],
+    "kill_criteria": [
+     "tier stays low with no dated DC order after Q3 FY27 results",
+     "Sanand Phase 2 slips past end-Mar-27"
+    ],
+    "status": "proposed",
+    "proposed_new": "If no DC order appears, treat KEI as an infra cable name and let the manager decide whether it belongs in this portfolio."
+   }
+  }
+ ]
+}

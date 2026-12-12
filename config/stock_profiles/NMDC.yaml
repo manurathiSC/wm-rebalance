@@ -48,7 +48,9 @@ guidance:
   - {item: "Capex", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
   - {item: "Royalty and levy outlook", status: not_in_this_document, value: null, source: "deck (pages 1-15 read); concall missing from pack"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, dividend_yield]

@@ -40,7 +40,7 @@ Core KPIs are the four sub-sector KPIs (pack s.10, config/sectors/ai_dc.yaml). M
 | Dividend (`dividend_pct_fv`) | no | G | 50% of FV (FY26) | py 36.50% (FY25, p.7) | B row, deck p.7 |
 | Land bank (`land_bank`) | no | n/d | about 320 acres (Oct 2026) | no comparator printed | B row, deck p.14 |
 | Completed area (`completed_area`) | no | n/d | 11.30 msf | no comparator printed | B row, deck p.14 |
-| Commercial leasable claim (`commercial_leasable_claim`) | no | A | 1.92 msf "fully leased" (deck p.34) | Conflict inside the deck: p.23-24 listed operating leasable areas sum to 0.12 + 0.44 + 0.07 + 0.09 = 0.72 msf (d), and Panchkula is only part leased (profile flag). Both shown, not resolved | B row, deck p.34 vs p.23-24 |
+| Commercial leasable claim (`commercial_leasable_claim`) | no | n/d | 1.92 msf "fully leased" (deck p.34) | Conflict inside the deck: p.23-24 listed operating leasable areas sum to 0.12 + 0.44 + 0.07 + 0.09 = 0.72 msf (d), and Panchkula is only part leased (profile flag). Both shown, not resolved. No basis: no guidance and py / pq / pye all not disclosed, so n/d | B row, deck p.34 vs p.23-24 |
 | Balance sheet | no | G | Net cash Rs 1,546 cr at 31-Mar-2026 (debt 681, cash 2,226); cash Rs 2,150.39 cr at 30-Sep-2026 | Gross debt FY25 482 -> FY26 681 (pack s.1); no Sep-2026 debt in pack | pack s.1; B rows code_total_debt, code_cash_st_investments |
 | Cash flow | no | A | FY26 CFO -435 cr, FCF -638 cr | FY25 CFO 97, FCF 20 (workbook, pack s.1); no H1 FY27 cash flow in pack | pack s.1 |
 | Profit (low weight) | no | G | Net profit Rs 156 cr, EPS Rs 4.36 | py 138 / 4.02; pq 149 / 4.16 (code_net_profit, code_eps_quarter, quarterly.csv, screener.in, 09-Dec-2026) | B rows code_* |

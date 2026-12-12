@@ -1,31 +1,13 @@
-{
- "ticker": "ULTRACEMCO",
- "verdict": "pass",
- "checked_numbers": 58,
+{"ticker": "ULTRACEMCO", "verdict": "fail", "checked_numbers": 46,
  "issues": [
-  {
-   "check": 8,
-   "where": "Next-quarter triggers, item 3 (net debt), date 30-May-2027 and threshold 'consolidated net debt at 31-Mar-2027'",
-   "problem": "The trigger fixes the guided 'below 1x by end of March' as March 2027, but the card's own text (KPI table net_debt row, line 23) and the pack guidance row say the year is not printed. The assumption is not labelled on the trigger. The date itself (30-May-2027) is a valid regulatory deadline.",
-   "evidence": "pack B guidance_net_debt_to_ebitda: 'fall below 1x by the end of March', note 'year not printed'; Plan concall bullet has no year.",
-   "fix": "Add 'assumed March 2027; year not printed in the guidance' to trigger 3."
-  }
+  {"check": 1, "where": "KPI marks table, Grey fuel cost row (and the Realisation and cost per tonne row's fuel-guide reading)",
+   "problem": "The card compares the deck's Q2 fuel rate Rs 2.09 per '000 kcal (deck p.25) with the call guide 'about Rs 2.2 per kCal through Q3 and Q4' and says Q2 was 'inside the guide'. The pack marks this as a different measure that is not used, and the guide window is Q3 and Q4, not Q2. The 'inside the guide' reading supports the A mark on a cost line that is up 14.3% YoY and 12.2% QoQ.",
+   "evidence": "Pack section B, guidance_fuel_cost note: \"Deck p.25 shows Q2 fuel rate 2.09 Rs per '000 kcal (different measure, not used)\". Guide window in the same row: 'through 3Q and 4Q'. Deck p.25 prints the rate as Rs./'000 kcal.",
+   "fix": "Drop the 2.09 vs 2.2 comparison and the words 'inside the guide'. Mark grey fuel cost on the py 901 and pq 918 rows (up YoY and QoQ) and keep the 2.2 per kCal guide as a forward watch item for Q3 and Q4 only. Re-state the mark with that basis."}
  ],
  "flags": [
-  {
-   "check": 10,
-   "where": "Data gaps, 'Conflicts shown, deck used' (line 83)",
-   "note": "Reopens conflicts the profile settled (consolidated vs grey volume growth 12.9% / 13.8%; grey capacity 210.1 vs 204.7 mtpa; section A: 'Values in this profile are the settled ones'). Deck number is used, so no number is wrong; the conflict text could be dropped. Deck EBITDA 3,721 vs screener 3,719 is shown as dropped, which is fine."
-  },
-  {
-   "check": 10,
-   "where": "What the price assumes",
-   "note": "Method printed as 'proposed (awaiting manager approval)', matching pack C. All section-C numbers match (mcap 376,903; FY-end net debt 17,442; TTM EBITDA 18,244; EV/EBITDA 21.62x; P/E 5y avg 55.47x; mean EPS 231.06; P/E 42.82x; P/B 4.92; fwd P/E 40.4/32.6; div yield 1.96%). The deck-net-debt variant 21.95x is stated as (d) and arithmetic checks. Valuation is not used as a mark or as the reason for the call. No peer comparison on the card."
-  },
-  {
-   "check": 1,
-   "where": "EBITDA per tonne row; Data gaps first bullet; Misses bullet",
-   "note": "Minor, not a fail. The Q1-call figures (Q1 'above INR 1,200', Q2 'pressure of INR 130-140 per ton') come from the pack s.4 Q1FY27 call summary, which gives no call date or page, so the R mark rests on a dated-by-quarter-only source. The card says it is a floor and the size of the miss is approximate."
-  }
- ]
-}
+  {"check": 10, "where": "Quarter in one line; Return section; JSON return.cause", "note": "Price context 'moved up about 20% to Rs 12,817' is computed against the brokers' CMP of Rs 10,650 (19-21 Oct). It is context only and not used as a mark or as the reason for the call. The Q2 summary line may read as a valuation point; keep it out of the one-line summary."},
+  {"check": 10, "where": "Valuation block", "note": "All section-C numbers on the card match pack C (EV/EBITDA 21.62x, P/E on 5y avg EPS 55.47x, P/E LTM 42.82x, fwd P/E 40.4/32.6, P/B 4.92, dividend yield 1.96%, EPS ratio 1.30). The derived 21.95x with deck net debt (376,903 + 23,536) / 18,244 recomputes. 'Proposed' line not counted per the manager note (blocks approved 2026-12-12)."},
+  {"check": 11, "where": "Marks table, RMC volume row (n/d)", "note": "Deck p.12 prints YoY growth next to the 4.65 Mn m3 volume (the '23% YoY' tile), but row B has no py. n/d is allowed under the rules; a G/A trend mark could be made from the deck growth figure if the manager wants it."},
+  {"check": 12, "where": "Profit row, Other income Rs 105 cr", "note": "Screener other income 105 vs deck p.31 consolidated other income 111 (py 174 on both). Gap is small and the line is low weight; no change needed."}
+ ]}

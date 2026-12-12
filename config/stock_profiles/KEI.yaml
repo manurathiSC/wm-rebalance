@@ -70,7 +70,9 @@ guidance:
   - {item: "Export growth", status: given, value: "to grow substantially in coming quarters; order book converts in about 3 to 4 months (no number)", source: "concall: Plan_KEI bullet 1"}
   - {item: "Group (consolidated) figures", status: not_in_this_document, value: null, source: "deck p.11 has consolidated highlights only; no consolidated P&L or balance sheet in pack"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]

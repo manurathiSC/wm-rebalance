@@ -1,0 +1,43 @@
+{
+ "ticker": "JSWINFRA",
+ "verdict": "pass",
+ "checked_numbers": 64,
+ "issues": [],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Risk 5(a) 'about 31.6x EV / TTM EBITDA' vs 'What the price assumes' (29.4x)",
+   "note": "Two multiples on one card: 31.63x on FY-end net debt (pack C) and 29.4x on 30-Sep-26 net cash; the card labels which is which. Section-C numbers match pack C (mcap 82,926; EV 87,332; EBITDA TTM 2,761; 31.63x; P/E 57.51; 66.93; P/B 7.62; yield 0.26%). Valuation is not used as a mark or reason for the call. The 'proposed (awaiting manager approval)' line is not counted (manager note, blocks approved 2026-12-12). Information only."
+  },
+  {
+   "check": 10,
+   "where": "Peer comparison",
+   "note": "None present."
+  },
+  {
+   "check": 1,
+   "where": "RoCE row: net worth 'from Rs 9,836 cr (+78.8%, d, deck p.26)'",
+   "note": "9,836 is the H1 FY26 column of deck p.26, not year-end. Number and % correct; period label missing. Suggest 'from Rs 9,836 cr at H1 FY26'."
+  },
+  {
+   "check": 2,
+   "where": "logistics_revenue_cr mark A",
+   "note": "Overall summary says logistics turnover guide was reduced, which could read R; deck of 13-Nov still prints Rs 1,400 cr and the card discloses the cut, so A is defensible."
+  },
+  {
+   "check": 12,
+   "where": "network_locations mark G",
+   "note": "Basis is a two-year view (3 at Oct-2024 to 8 at Oct-2026, deck p.8), stated on the card. Information only."
+  }
+ ],
+ "verified": {
+  "first_check_issue": "Resolved: the '-3.7 pp (d)' now carries no 'deck prints 370 bps' claim.",
+  "check_1": "Opened deck p.21, 23, 25, 26 and pack B / quarterly.csv. Matched: revenue 1,481 / 1,266 / 1,445; EBITDA 674 / 610; PAT 328 / 369 / 358; PBT 431 / 463; other income 189 / 107 / 57; ports 594 / 1,202 / 53.1% -> 49.4%; H1 ports 1,195 / 2,409; Q1 port margins 49.8% / 51.7%; H2 needs 50.3% (1,405 / 2,791); net cash 1,693 = 8,985 - 7,292; net worth 17,587 vs 9,836; logistics 163 -> 279, 25 -> 81, 15.2% -> 28.9%, H1 517 / 153. Arithmetic recomputed and correct.",
+  "check_2_3_4": "Marks follow the infra rule; one core R (port margin) gives HOLD-REVIEW, equal to the card's call. Hard checks shown with value vs cut-off, none fail.",
+  "check_5": "No weights (start weight 6.93% is data).",
+  "check_7": "Stock-specific -0.8 pp with 'no cause found' and dated events.",
+  "check_8": "3 triggers with KPI, threshold and calendar date (14-Feb-2027; 30-May-2027).",
+  "check_11": "All py / pq / pye cells filled in B are used.",
+  "check_12": "Quotes verified verbatim in Q2 Plan / Overall summary, Q1 Overall summary and news (summaries have no page markers). No screener figure used where the deck prints the line. No settled conflict reopened."
+ }
+}

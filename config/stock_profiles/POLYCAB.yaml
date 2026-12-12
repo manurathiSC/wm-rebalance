@@ -58,7 +58,9 @@ guidance:
   - {item: "Total FY27 capex", status: not_in_this_document, value: null, source: "deck (whole), concall summaries read; full transcript not in pack"}
   - {item: "Asier Metals and IBC matters: timing of final order", status: none_stated_by_company, value: null, source: "concall: Plan_POLYCAB_Q2FY27 (no timing commitment)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]

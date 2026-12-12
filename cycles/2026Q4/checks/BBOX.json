@@ -1,0 +1,38 @@
+{
+ "ticker": "BBOX",
+ "verdict": "fail",
+ "checked_numbers": 62,
+ "issues": [
+  {
+   "check": 1,
+   "where": "Lens ai_dc, Theme fit paragraph: '(USD 55 mn multi-site order in Q2, USD 131 mn account being mobilised, USD 250 mn+ of DC bookings in H1, deck p.5, p.6)'",
+   "problem": "The USD 131 mn hyperscaler account is attributed to deck p.5 / p.6, but the deck text has no 131 figure on any page. The tier rests partly on this number.",
+   "evidence": "grep of screener/Q2FY27/ppt_Nov_2026.txt finds no '131'. The figure is in the concall Exec file ('mobilized a recently won $131 million hyperscaler account') and Main/Plan files, and in news_themes id 105328 (14-Oct-2026). Deck p.5 has the USD 250 mn and p.6 the USD 55 mn.",
+   "fix": "Cite the USD 131 mn to the concall Exec / Plan file (Q2 FY27, no page) and news id 105328, not to deck p.5 / p.6. Apply the same to the 'Investment hypothesis (b)' line if it implies a deck source."
+  },
+  {
+   "check": 1,
+   "where": "Guidance and earnings quality, 'Equity' bullet: 'Preferential issue Rs 386 cr, 75% received at end Mar-26 ... (deck p.24 footnote, p.25)'",
+   "problem": "Wrong page. The preferential-issue footnote (Rs 386 crore, 25% in FY25, 75% end Mar-26) is on deck p.23 in the PDF page markers, not p.24. The profile's valuation_inputs also cite p.23.",
+   "evidence": "ppt_Nov_2026.txt line 1030 lies under '--- page 23 ---' (page 24 starts at line 1033 with the FY21-FY26 P&L). Profile: 'deck p.23 footnote; deck p.25'.",
+   "fix": "Change 'deck p.24 footnote' to 'deck p.23 footnote'."
+  }
+ ],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Eligibility paragraph: 'bottom quintile on value'",
+   "note": "Workbook soft check, a universe-relative percentile statement. Context only and not used as a mark or call reason, but it is a comparison with other stocks; consider dropping the wording."
+  },
+  {
+   "check": 2,
+   "where": "KPI marks, gross_ebitda_margin = A",
+   "note": "Gross margin is lower YoY in Q1 and Q2 FY27 (30.9% to 30.5%, 30.2% to 29.6%), which the default rule (R: worse YoY two quarters running) would mark R on the gross line. The card marks A because EBITDA margin is flat or up YoY, and says so openly. This is a judgement for the manager. It does not change the call: with an R on this core KPI the rule gives HOLD-REVIEW, not HOLD. Please confirm the mark at the review."
+  },
+  {
+   "check": 12,
+   "where": "Net debt / TTM EBITDA 0.45x (d 285/635) and What the price assumes (EV/EBITDA)",
+   "note": "TTM EBITDA Rs 635 cr (pack C) uses screener operating profit for Q1 FY27 (149), where the deck prints EBITDA 160. The gap is about 1.7% of the TTM figure, so it is small and not an issue. Q3 and Q4 FY26 have no deck source in the pack."
+  }
+ ]
+}

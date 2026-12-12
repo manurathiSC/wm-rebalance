@@ -1,45 +1,78 @@
-portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,mcap_cr,member,100032.1,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,net_debt_cr,member,11188.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 9439.8 Rs cr at 2026-09-30 not used
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ebitda_ttm_cr,member,10672.4,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ev_cr,member,111220.5,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ev_ebitda_ttm,member,10.42,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pe_ltm,member,14.0744,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pe_on_5y_avg_eps,member,16.42,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 23.0891 (DB freeze 2026-12-04)
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.167,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 23.0891 (DB freeze 2026-12-04)
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pb,member,2.5232,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pe_median,member,21.0621,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Telecommunication Services
-infra,telecom_towers,MEDIAN,,,,mcap_cr,median,100032.1,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,mcap_cr,min,100032.1,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,mcap_cr,max,100032.1,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,net_debt_cr,median,11188.4,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,net_debt_cr,min,11188.4,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,net_debt_cr,max,11188.4,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,ebitda_ttm_cr,median,10672.4,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,ebitda_ttm_cr,min,10672.4,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,ebitda_ttm_cr,max,10672.4,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,ev_cr,median,111220.5,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,ev_cr,min,111220.5,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,ev_cr,max,111220.5,Rs cr,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,ev_ebitda_ttm,median,10.42,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,ev_ebitda_ttm,min,10.42,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,ev_ebitda_ttm,max,10.42,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,pe_ltm,median,14.07,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,pe_ltm,min,14.07,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,pe_ltm,max,14.07,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,pe_on_5y_avg_eps,median,16.42,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,pe_on_5y_avg_eps,min,16.42,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,pe_on_5y_avg_eps,max,16.42,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.17,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,ltm_vs_5y_avg_eps,min,1.17,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,ltm_vs_5y_avg_eps,max,1.17,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,pb,median,2.52,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,pb,min,2.52,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,pb,max,2.52,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,dividend_yield,median,,%,not_found,0,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,dividend_yield,min,,%,not_found,0,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,dividend_yield,max,,%,not_found,0,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MEDIAN,,,,pe_median,median,21.06,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MIN,,,,pe_median,min,21.06,x,ok,1,,,,,,"members with status ok, holding companies excluded"
-infra,telecom_towers,MAX,,,,pe_median,max,21.06,x,ok,1,,,,,,"members with status ok, holding companies excluded"
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,outlier,basis,source,date,note
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,mcap_cr,member,100032.1,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,net_debt_cr,member,11188.4,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 9439.8 Rs cr at 2026-09-30 not used
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ebitda_ttm_cr,member,10672.4,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ev_cr,member,111220.5,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ev_ebitda_ttm,member,10.42,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pe_ltm,member,14.0744,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pe_on_5y_avg_eps,member,16.42,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 23.0891 (DB freeze 2026-12-04)
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.167,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 23.0891 (DB freeze 2026-12-04)
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pb,member,2.5232,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+infra,telecom_towers,INDUSTOWER,Indus Towers Ltd,eligible,,pe_median,member,21.0621,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Telecommunication Services
+infra,telecom_towers,MEDIAN,,,,mcap_cr,median,100032.1,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,mcap_cr,min,100032.1,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,mcap_cr,max,100032.1,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,mcap_cr,trimmed_min,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,mcap_cr,trimmed_max,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,mcap_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,net_debt_cr,median,11188.4,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,net_debt_cr,min,11188.4,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,net_debt_cr,max,11188.4,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,net_debt_cr,trimmed_min,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,net_debt_cr,trimmed_max,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,net_debt_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,ebitda_ttm_cr,median,10672.4,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,ebitda_ttm_cr,min,10672.4,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,ebitda_ttm_cr,max,10672.4,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,ebitda_ttm_cr,trimmed_min,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,ebitda_ttm_cr,trimmed_max,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,ebitda_ttm_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,ev_cr,median,111220.5,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,ev_cr,min,111220.5,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,ev_cr,max,111220.5,Rs cr,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,ev_cr,trimmed_min,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,ev_cr,trimmed_max,,Rs cr,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,ev_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,ev_ebitda_ttm,median,10.42,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,ev_ebitda_ttm,min,10.42,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,ev_ebitda_ttm,max,10.42,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,ev_ebitda_ttm,trimmed_min,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,ev_ebitda_ttm,trimmed_max,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,ev_ebitda_ttm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,pe_ltm,median,14.07,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,pe_ltm,min,14.07,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,pe_ltm,max,14.07,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,pe_ltm,trimmed_min,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,pe_ltm,trimmed_max,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,pe_ltm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,pe_on_5y_avg_eps,median,16.42,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,pe_on_5y_avg_eps,min,16.42,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,pe_on_5y_avg_eps,max,16.42,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,pe_on_5y_avg_eps,trimmed_min,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,pe_on_5y_avg_eps,trimmed_max,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,pe_on_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.17,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,ltm_vs_5y_avg_eps,min,1.17,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,ltm_vs_5y_avg_eps,max,1.17,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,ltm_vs_5y_avg_eps,trimmed_min,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,ltm_vs_5y_avg_eps,trimmed_max,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,ltm_vs_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,pb,median,2.52,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,pb,min,2.52,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,pb,max,2.52,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,pb,trimmed_min,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,pb,trimmed_max,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,pb,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,MEDIAN,,,,dividend_yield,median,,%,not_found,0,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,dividend_yield,min,,%,not_found,0,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,dividend_yield,max,,%,not_found,0,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,dividend_yield,trimmed_min,,%,not_found,0,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+infra,telecom_towers,TRIMMED_MAX,,,,dividend_yield,trimmed_max,,%,not_found,0,,,,,,,"members with status ok, holding companies excluded; outliers left out"
+infra,telecom_towers,OUTLIERS,,,,dividend_yield,outliers,,%,not_found,0,,,,,,,no values
+infra,telecom_towers,MEDIAN,,,,pe_median,median,21.06,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MIN,,,,pe_median,min,21.06,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,MAX,,,,pe_median,max,21.06,x,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+infra,telecom_towers,TRIMMED_MIN,,,,pe_median,trimmed_min,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,TRIMMED_MAX,,,,pe_median,trimmed_max,,x,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+infra,telecom_towers,OUTLIERS,,,,pe_median,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed

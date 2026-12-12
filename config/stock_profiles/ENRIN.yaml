@@ -51,7 +51,9 @@ guidance:
   - {item: "Service hiring", status: none_stated_by_company, value: null, source: "transcript p.9 (no details of hiring numbers)"}
   - {item: "Order flow / STATCOM and SynCon tenders", status: not_in_this_document, value: null, source: "transcript p.8: management expects STATCOM market to rise again; no figure given; deck silent"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm, order_book_cover]
   cross_check: [pe_ltm]

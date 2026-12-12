@@ -113,19 +113,33 @@ def _val(rows):
     for r in sorted(mem, key=lambda r: (r["held_status"] != "held", r["ticker"])):
         ids.setdefault(r["ticker"], r["held_status"])
         cell[(r["ticker"], r["metric_id"])] = r
+    hold = sorted({r["ticker"] for r in mem if r.get("valued_in_parts")})
     L = ["Valuation context only: never a mark and never a ranking input (show it beside the fundamentals ranking). Source `valuation.csv` "
-         "(<- data/valuation/valuation_metrics.csv). `out` = outside the range used for the summary rows; `n/m` = not meaningful.", "",
+         "(<- data/valuation/valuation_metrics.csv). `out` = kept out of every range (holding company valued in parts, or status not ok); "
+         "`n/m` = not meaningful; `OUTLIER` = more than 1.5 x IQR beyond the quartiles of the range: still in the full min-max, left out of "
+         "the trimmed min-max, never deleted. Ranges with fewer than 5 peers are not trimmed (`too few peers`). "
+         f"Holding companies shown but outside every range: {', '.join(hold) or 'none'}.", "",
          "| ticker | status | " + " | ".join(mets) + " |", "|---|---|" + "---|" * len(mets)]
     for t, hs in ids.items():
         cs = []
         for m in mets:
             r = cell.get((t, m))
-            cs.append("" if not r else (_c(r["value"], 12) if r["status"] == "ok" and r["value"] != "" else "n/m") + ("" if r["in_range"] in ("yes", "") else " out"))
+            cs.append("" if not r else (_c(r["value"], 12) if r["status"] == "ok" and r["value"] != "" else "n/m")
+                      + ("" if r["in_range"] in ("yes", "") else " out") + (" OUTLIER" if r.get("outlier") == "yes" else ""))
         L.append(f"| {t} | {hs} | " + " | ".join(cs) + " |")
-    for typ in ("min", "median", "max"):
+    for typ, label in (("median", "median (all in range)"), ("trimmed_min", "trimmed min"), ("trimmed_max", "trimmed max"),
+                       ("min", "full min"), ("max", "full max"), ("outliers", "outlier tickers")):
         rs = {r["metric_id"]: r for r in rows if r["row_type"] == typ}
         if rs:
-            L.append(f"| **{typ}** | | " + " | ".join(_c((rs.get(m) or {}).get("value", ""), 12) for m in mets) + " |")
+            def show(r):
+                if not r:
+                    return ""
+                if r.get("status") == "too_few_peers":
+                    return f"too few peers (n={r.get('n')})"
+                if typ == "outliers":
+                    return _c(r.get("value"), 40) or ("none" if r.get("status") == "ok" else "")
+                return _c(r.get("value", ""), 12)
+            L.append(f"| **{label}** | | " + " | ".join(show(rs.get(m)) for m in mets) + " |")
     L += ["", "Basis / source / date per metric (first member row): "
           + "; ".join(f"{m}: {_c(next(r for r in mem if r['metric_id'] == m)['basis'], 40)} / {_c(next(r for r in mem if r['metric_id'] == m)['source'], 45)} / {next(r for r in mem if r['metric_id'] == m)['date']}" for m in mets)]
     return L

@@ -33,19 +33,19 @@
    "kpi": "Revenue execution",
    "kpi_id": "revenue_growth",
    "shared": true,
-   "mark": "n/d",
-   "number": "row empty (not_disclosed)",
-   "guidance_or_trend": "Sibling rows revenue and code_sales are G: Q4 revenue Rs 34.5 bn vs 26.5 (+30.4%); screener Sep-2026 sales 3,453 cr vs py 2,646 (+30.5%, d), pq 2,486 (+38.9%, d). Row looks wrong: deck p.31 prints Q4 columns",
-   "source": "B revenue_growth (empty); PPT p.31; quarterly.csv 09-Dec-2026"
+   "mark": "G",
+   "number": "Q4 FY26 revenue Rs 34.5 bn vs 26.5, +30.4% YoY",
+   "guidance_or_trend": "py 26.5 (Q4 FY25); screener Sep-2026 sales 3,453 cr vs py 2,646 (+30.5%, d), pq 2,486 (+38.9%, d). B row empty (fetch missed p.31)",
+   "source": "PPT p.31; B revenue_growth (empty); quarterly.csv 09-Dec-2026"
   },
   {
    "kpi": "EBITDA margin",
    "kpi_id": "ebitda_margin",
    "shared": true,
-   "mark": "n/d",
-   "number": "row empty (not_disclosed)",
-   "guidance_or_trend": "Sibling margin rows are G: Q4 profit from operations margin 22.6% vs 16.9% a year ago (deck over screener OPM 24%). No guided band. Row looks wrong",
-   "source": "B ebitda_margin (empty); PPT p.31"
+   "mark": "G",
+   "number": "Q4 FY26 profit from operations margin 22.6% vs 16.9%, +570 bps; FY26 reported 21.7%, underlying 20.2%",
+   "guidance_or_trend": "py 16.9% (Q4 FY25); FY25 reported 18.0%, underlying 16.7%; deck over screener OPM 24%. B row empty (fetch missed p.31)",
+   "source": "PPT p.20, p.31; B ebitda_margin (empty)"
   },
   {
    "kpi": "Capacity expansion",
@@ -177,9 +177,9 @@
    "kpi": "Balance sheet: net cash",
    "kpi_id": "code_net_debt",
    "shared": false,
-   "mark": "G",
+   "mark": "n/d",
    "number": "Net cash Rs 4,458.9 cr at 30-Sep-2026 (d: 4,734.9 - 276.0)",
-   "guidance_or_trend": "Gross debt FY24 124, FY25 148, FY26 276 cr; prior-year cash not in pack",
+   "guidance_or_trend": "no guidance, no prior-year cash in pack (py / pq / pye empty): no basis to grade. Gross debt FY24 124, FY25 148, FY26 276 cr (pack s.1). Shown as a plain fact",
    "source": "code_total_debt, code_cash_st_investments (DB freeze 04-Dec-2026); pack s.1"
   },
   {
@@ -216,11 +216,11 @@
   "reading": "Context only: street FY1 revenue growth estimate 22.6% vs +30.9% delivered in FY26; does inflow (+11.2% in FY26) keep the backlog near two years of revenue, and does margin hold near 20% (FY25 underlying 16.7%)? Method awaiting manager approval."
  },
  "gaps": [
-  "revenue_growth and ebitda_margin rows empty (not_disclosed) though deck p.31 prints Q4 columns: rows look wrong, marked n/d, sibling rows G; re-fetch suggested",
+  "revenue_growth and ebitda_margin B rows empty (not_disclosed) though deck p.31 prints Q4 columns: marked G from PPT p.31; re-fetch suggested",
   "working_capital_days not disclosed; capex_committed no basis",
   "code_pledged_pct not_found",
   "deck rows have empty pq; backlog and inflow pq from PL (Apr-Jun 2026, inflow calculated by PL)",
-  "prior-year cash not in pack; cause of FY26 CFO fall not in pack",
+  "prior-year cash not in pack, so net cash is n/d (no trend basis); cause of FY26 CFO fall not in pack",
   "basis differs: quarterly.csv standalone, deck basis not stated, PL consolidated; FY26 operating profit 2,166 (workbook) / 2,220 (deck, used) / 2,367 (screener TTM)",
   "workbook P/B note dates equity 31-Mar-26 though year ends 30-Sep",
   "pe_on_5y_avg_eps and ltm_vs_5y_avg_eps not_found",
@@ -245,7 +245,7 @@
     "source": "PPT p.9 (27-Nov-2026); PT 58.7% + PG 41.3% of FY26 revenue, PPT p.21; products 35.9% + solutions 41.7% = 77.6% (d)"
    },
    "mechanical_call": "HOLD",
-   "rule_fired": "HOLD: no core KPI R (three of six core rows n/d), all hard checks pass, no governance event, no guidance cut (none given), theme fit holds",
+   "rule_fired": "HOLD: no core KPI R (one of six core rows n/d), all hard checks pass, no governance event, no guidance cut (none given), theme fit holds",
    "call": "HOLD",
    "deviation_reason": "",
    "why": "Backlog about 2.0x revenue, revenue +30.9%, underlying margin 20.2% vs 16.7%, capacity doubling on the stated plan.",
@@ -271,8 +271,8 @@
      "action": "REVIEW"
     },
     {
-     "text": "PG order backlog below FY26 level, or segment backlog and inflow no longer printed (threshold proposed)",
-     "kpi": "PG order inflow",
+     "text": "PG order backlog (PPT p.22) below FY26 level, or segment backlog and inflow no longer printed (threshold proposed)",
+     "kpi": "PG order backlog (no kpi_id row; nearest row order_inflow_pg is PG inflow)",
      "kpi_id": "order_inflow_pg",
      "kpi_shared": false,
      "threshold": "PG backlog < Rs 57.5 bn",

@@ -61,7 +61,9 @@ guidance:
   - {item: "Project completion dates", status: given, value: "Tuticorin Q4 FY27; Kolkata Container Q3 FY28; slurry pipeline Mar-27; Dharamtar Mar-27; Jaigarh Jun-27; Jatadhar berth Mar-27; Jaigarh LPG marine Mar-27; Keni FY2030", source: "deck p.17, p.18, p.19; concall: Plan_JSWINFRA_Q2FY27_6ae5631bbf0d3c9c42a2c75f.json"}
   - {item: "Capacity (non-port)", status: not_in_this_document, value: null, source: "deck (whole); concall Overall/Pos/Neg/Plan read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [ev_per_tonne, pe_on_5y_avg_eps]

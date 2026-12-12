@@ -1,0 +1,23 @@
+{
+ "ticker": "SIEMENS",
+ "verdict": "pass",
+ "checked_numbers": 62,
+ "issues": [],
+ "flags": [
+  {
+   "check": 10,
+   "where": "What the price assumes, bullet 1 (EV/EBITDA 64.61x, EV Rs 124,247.8 cr)",
+   "note": "A second EV/EBITDA built by the card (cash 8,891.7 cr at 30-Sep-2026 less FY-end debt 306.6 cr, mixed dates). Not in pack section C (66.09x is). Arithmetic is right (8,891.7-306.6=8,585.1; 132,832.9-8,585.1=124,247.8; /1,923.0=64.61) and the card labels it (d) with the date mix. Context only; the method is printed as proposed, which the manager has said is not an issue."
+  },
+  {
+   "check": 10,
+   "where": "What the price assumes, bullet 4 ('What the numbers ask')",
+   "note": "Reads the price against a margin recovery to 12.8% and FY2 EPS growth 47.6%. It is framed as a question, not a mark or a reason for the call (calls rest on the margin red). Section-C numbers (mcap 132,832.9; EV/EBITDA 66.09; P/E 90.36; P/B 9.60; yield 0.49) all match."
+  },
+  {
+   "check": 1,
+   "where": "Lens infra, Theme fit and thesis line: 'Mobility 21.2% (deck p.17)'",
+   "note": "Minor citation slip, not failed: deck p.17 prints Mobility 6M revenue 22.1 (22.1/104.5 = 21.1%); the 21.2% is the p.19 segment-mix figure the profile settled (profile cites p.17 and p.19). Number is the settled one; add p.19 to the cite."
+  }
+ ]
+}

@@ -44,7 +44,7 @@ Why these: marks are on spreads, volumes and cost position, not on EPS (metal_tr
 ## 7. Hypothesis template
 "We hold [ticker] because [EBITDA per tonne / volume / capacity ramp] should [rise / hold] to [figure from deck, page] by [date], helped by [coal or realisation driver]. It is wrong if [EBITDA per tonne falls below X for two quarters, or capacity slips by 2+ quarters, or net debt / EBITDA rises above X]."
 
-## 8. Macro to watch (publisher and series; no values here) (proposed)
+## 8. Macro to watch (publisher and series; no values here) (accepted by manager 2026-12-12)
 - Domestic HRC and long-steel prices: company decks cite Mumbai HRC; independent trackers BigMint / Platts.
 - Premium low-vol coking coal, Australia (as quoted in Jindal Steel's deck, p.10), and Odisha iron-ore fines.
 - Ministry of Steel / JPC monthly production and consumption; worldsteel monthly production.

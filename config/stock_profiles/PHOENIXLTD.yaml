@@ -66,7 +66,9 @@ guidance:
   - {item: "New mall cities (10 scouted)", status: none_stated_by_company, value: "No timeline or guidance until land is finalised; positioned for 2035-36 plan", source: "concall: Plan_PHOENIXLTD_Q2FY27_6aecc67cbf0d3c9c42452525.json (new cities bullets)"}
   - {item: "FY27 EBITDA, PAT or capex", status: not_in_this_document, value: null, source: "deck (whole), concall summaries (Overall says capex elevated; amount not stated)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav_sotp]
   cross_check: [ev_ebitda_ttm, pb]

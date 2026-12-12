@@ -67,7 +67,9 @@ guidance:
   - {item: "Green hydrogen and ammonia", status: given, value: "proceed only with long-term take-or-pay; no dilution to ROE", source: "concall: Plan_LT_Q2FY27_6aea2378bf0d3c9c423acfab.json"}
   - {item: "Capacity (group)", status: not_in_this_document, value: null, source: "deck (whole); concall read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [order_book_cover, pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, working_capital_days]

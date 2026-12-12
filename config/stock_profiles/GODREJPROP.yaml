@@ -64,7 +64,9 @@ guidance:
   - {item: "Revenue or profit guidance (P&L)", status: not_in_this_document, value: null, source: "deck (whole) and all four concall files read; no P&L target stated"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck p.30 shows Rs 301 cr dividend paid in H1 only; no forward dividend policy in the pack"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, presales_vs_guide]
   cross_check: [pb, net_debt_cr]

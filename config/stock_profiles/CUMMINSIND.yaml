@@ -49,7 +49,9 @@ guidance:
   - {item: "Delivery lead time (QSK60, imported gensets)", status: none_stated_by_company, value: null, source: "concall: transcript_Nov_2026.txt p.11 ('we can't share lead time')"}
   - {item: "Full-year or FY27 sales / margin guidance", status: none_stated_by_company, value: null, source: "concall: transcript_Nov_2026.txt p.17; broker p.1 ('refrained from offering guidance')"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pe_on_5y_avg_eps, end_market_sales_growth]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
@@ -77,3 +79,4 @@ break_signals:
 web_facts: []
 flags:
   - {type: total_mismatch, detail: "Q2 FY27 PBT: Rs 641 cr, -22.2% YoY (broker p.2, used) vs Rs 601 cr, -28.4% YoY (concall p.3)"}
+  - {type: base_note, detail: "Segment shares (40%, 28%, 13%, 17%) are computed on the concall's Rs 3,247 cr, while sales above use the broker's Rs 3,301 cr. Shares left as they are, by manager decision on S1 P6 (option b), 2026-12-12."}

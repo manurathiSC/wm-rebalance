@@ -73,7 +73,9 @@ guidance:
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck p.19 shows first interim Rs 3.00 for FY27 only; no policy in pack"}
   - {item: "Capex for FY27 (standalone and group)", status: not_in_this_document, value: null, source: "deck and concall do not give a full-year capex figure; deck p.19 gives H1 only"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pb_vs_regulated_roe]
   cross_check: [pe_on_5y_avg_eps, dividend_yield, ev_ebitda_ttm]

@@ -1,0 +1,353 @@
+{
+ "ticker": "TDPOWERSYS",
+ "name": "TD Power Systems Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-12",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "liquidity % days 94.9153 vs >=90; MF 27.0026 vs >=2.5; SDP 0.0501 vs <0.2; pledge n/a; soft flags only: change_1m got -0.0871 vs -0.03469, value_score got 0.3266 vs 0.49325",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no basis; only qualitative DC mentions",
+   "source": "row Q2 FY27 not_disclosed"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 8,244 mn (Q2 FY27)",
+   "guidance_or_trend": "py 5,241 (Q2 FY26) +57% (d); Q1 inflow Rs 7.34 bn (pack s.4) +12% (d)",
+   "source": "ppt_Nov_2026 p.28, p.26"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "20.64% (Q2 FY27)",
+   "guidance_or_trend": "guidance around 19% sustainable (transcript p.13); py 18.83% (Q2 FY26)",
+   "source": "ppt p.30; transcript p.13"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no capacity figure printed; no basis",
+   "source": "row Q2 FY27 not_disclosed"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "A",
+   "number": "calendar Q1 of 2028 target",
+   "guidance_or_trend": "Siemens plant: ready calendar Q1 2028, outer limit June 2028; not yet due",
+   "source": "transcript p.9"
+  },
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 8,244 mn (Q2 FY27)",
+   "guidance_or_trend": "py 5,241 +57% (d)",
+   "source": "ppt p.28"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 23,187 mn (30 Sep 2026)",
+   "guidance_or_trend": "Q1 order book Rs 22.08 bn (pack s.4) +5% (d); py not disclosed; Q2 inflow/revenue 0.98x (d)",
+   "source": "ppt p.26, p.29"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "85% total income YoY (Q2 FY27)",
+   "guidance_or_trend": "FY27 guidance Rs 2,900-3,000 cr raised from 2,600; H1 = 51% of low end (d); Q2 sales 841 cr vs py 452, pq 640",
+   "source": "ppt p.30, p.38; quarterly.csv"
+  },
+  {
+   "kpi": "Working capital days",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no basis",
+   "source": "row Q2 FY27 not_disclosed"
+  },
+  {
+   "kpi": "Total income",
+   "kpi_id": "total_income",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 14,815.21 mn (H1 FY27)",
+   "guidance_or_trend": "py 8,294.88 (H1 FY26) +79% (d)",
+   "source": "ppt p.30"
+  },
+  {
+   "kpi": "Revenue from operations",
+   "kpi_id": "revenue_from_operations",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 8,413.19 mn (Q2 FY27)",
+   "guidance_or_trend": "py 4,524.65 (Q2 FY26) +86% (d)",
+   "source": "ppt p.30"
+  },
+  {
+   "kpi": "Gross profit margin",
+   "kpi_id": "gross_profit_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "33.5% (Q2 FY27)",
+   "guidance_or_trend": "py 33.4% (Q2 FY26), flat",
+   "source": "ppt p.30"
+  },
+  {
+   "kpi": "EBITDA",
+   "kpi_id": "ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,736.85 mn (Q2 FY27)",
+   "guidance_or_trend": "py 857.79 (Q2 FY26) +102% (d)",
+   "source": "ppt p.30"
+  },
+  {
+   "kpi": "PAT",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,237.47 mn (Q2 FY27)",
+   "guidance_or_trend": "py 601.93 (Q2 FY26) +106% (d)",
+   "source": "ppt p.30"
+  },
+  {
+   "kpi": "PAT margin",
+   "kpi_id": "pat_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "14.7% (Q2 FY27)",
+   "guidance_or_trend": "py 13.2% (Q2 FY26)",
+   "source": "ppt p.30"
+  },
+  {
+   "kpi": "Export share of order inflow",
+   "kpi_id": "export_share_order_inflow",
+   "shared": false,
+   "mark": "n/d",
+   "number": "90% (H1 FY27)",
+   "guidance_or_trend": "py not disclosed; no guidance: no basis",
+   "source": "ppt p.26"
+  },
+  {
+   "kpi": "Pending order book",
+   "kpi_id": "pending_order_book",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 2,300 cr (Nov 2026)",
+   "guidance_or_trend": "no comparator: no basis",
+   "source": "transcript p.5"
+  },
+  {
+   "kpi": "Average generator size",
+   "kpi_id": "average_generator_size",
+   "shared": false,
+   "mark": "n/d",
+   "number": "92 MW",
+   "guidance_or_trend": "no comparator: no basis",
+   "source": "transcript p.14"
+  },
+  {
+   "kpi": "Installed units",
+   "kpi_id": "installed_units",
+   "shared": false,
+   "mark": "n/d",
+   "number": "8,772 (30 Sep 2026)",
+   "guidance_or_trend": "no comparator: no basis",
+   "source": "ppt p.24"
+  },
+  {
+   "kpi": "FY26 total income",
+   "kpi_id": "fy26_total_income",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 18,694.59 mn (FY26)",
+   "guidance_or_trend": "FY25 12,910.80 +45% (d)",
+   "source": "ppt p.34"
+  },
+  {
+   "kpi": "FY26 EBITDA margin",
+   "kpi_id": "fy26_ebitda_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "18.3% (FY26)",
+   "guidance_or_trend": "FY25 18.8%, down 0.5 pp (d)",
+   "source": "ppt p.34"
+  },
+  {
+   "kpi": "FY26 PAT",
+   "kpi_id": "fy26_pat",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,387.76 mn (FY26)",
+   "guidance_or_trend": "FY25 1,745.75 +37% (d)",
+   "source": "ppt p.34"
+  },
+  {
+   "kpi": "Trade receivables",
+   "kpi_id": "trade_receivables",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 9,529.25 mn (30 Sep 2026)",
+   "guidance_or_trend": "pye 7,420.88 (31-Mar-2026) +28% (d); slower than sales growth",
+   "source": "ppt p.31"
+  },
+  {
+   "kpi": "Inventories",
+   "kpi_id": "inventories",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 5,993.31 mn (30 Sep 2026)",
+   "guidance_or_trend": "pye 5,030.59 (31-Mar-2026) +19% (d)",
+   "source": "ppt p.31"
+  },
+  {
+   "kpi": "Borrowings",
+   "kpi_id": "borrowings",
+   "shared": false,
+   "mark": "G",
+   "number": "nil (30 Sep 2026)",
+   "guidance_or_trend": "pye 180.96 (31-Mar-2026)",
+   "source": "ppt p.31"
+  },
+  {
+   "kpi": "Total equity",
+   "kpi_id": "total_equity",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 13,396.04 mn (30 Sep 2026)",
+   "guidance_or_trend": "pye 10,717.64 (31-Mar-2026) +25% (d)",
+   "source": "ppt p.31"
+  },
+  {
+   "kpi": "Cash and bank",
+   "kpi_id": "cash_and_bank",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 4,185.21 mn (d, deck); mgmt Rs 4.19 bn",
+   "guidance_or_trend": "definition_changed (includes customer advances and preferential issue money); no comparator",
+   "source": "ppt p.31; transcript p.3"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -6.1,
+  "vs_benchmark_pp": -12.2,
+  "stock_specific_pp": -5.6,
+  "cause": "no cause found (QIP at 5.6% discount 08-Oct-2026 and +9% results move 13-Nov-2026 do not explain it)"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "pe_on_5y_avg_eps, order_book_cover (cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps)",
+  "numbers": "mcap Rs 20,950.4 cr (02-Dec-2026); P/E LTM 61.88x; P/E on 5y avg EPS 146.88x; LTM EPS 2.44x 5y avg; EV/EBITDA TTM 43.93x; P/B 19.55; order book 0.92x TTM sales (d)",
+  "reading": "price assumes current ~20% margin and growth hold for years and that LTM EPS is a new base; context only"
+ },
+ "gaps": [
+  "no Q2 FY27 S3 concall summary or deck (screener.in text used); no Q2 broker report",
+  "dc_orders, capacity_additions, working_capital_days not disclosed",
+  "pq values not printed in deck for revenue, EBITDA, PAT, order inflow, order book",
+  "no H1 FY27 operating cash flow; Siemens plant capex, QIP/preferential size and post-QIP share count not in pack",
+  "segment revenue split not in pack"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 6.01,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "B",
+     "ppt": "B",
+     "broker": "D",
+     "news": "B"
+    },
+    "quote": "Secured large-volume serial-production orders from leading global OEMs for data-centre applications & distributed power applications, 13.8 kV.",
+    "source": "ppt_Nov_2026 Q2 FY27 p.27; concall transcript Nov 2026 p.4; news 01-Dec-2026"
+   },
+   "mechanical_call": "HOLD",
+   "rule_fired": "no core KPI R, no hard check fails, tier rests on B-grade evidence",
+   "call": "HOLD",
+   "deviation_reason": "",
+   "why": "Orders, revenue and margin beat own trend and guidance; DC demand named in deck and call.",
+   "worry": "DC exposure unquantified and indirect via OEMs; price 147x 5-year average EPS (context only).",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 sales below Rs 725 cr or FY27 revenue guidance Rs 2,900-3,000 cr cut",
+     "kpi": "Revenue execution",
+     "kpi_id": "revenue_growth",
+     "kpi_shared": true,
+     "threshold": "sales < Rs 725 cr or guidance cut",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "EBITDA margin below guided 19%",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "< 19%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Trade receivables growth over FY27 faster than FY27 revenue growth",
+     "kpi": "Trade receivables",
+     "kpi_id": "trade_receivables",
+     "kpi_shared": false,
+     "threshold": "growth vs 31-Mar-2026 base Rs 7,420.88 mn above revenue growth",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Generator supplier to gas-turbine and gas-engine OEMs; data-centre captive power is one of the demand sources behind a record order book; held as electrical infrastructure with indirect, unquantified DC exposure.",
+    "drivers": [
+     "order inflow and book (order_inflow_book)",
+     "EBITDA margin at or above 19% (ebitda_margin)",
+     "delivery against FY27 guidance Rs 2,900-3,000 cr (revenue_growth)",
+     "Siemens Energy plant ready by calendar Q1 2028 (capacity_expansion)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "FY27 guidance cut or withdrawn plus a second weak quarter on a core KPI",
+     "DC evidence grade C/D in both deck and call with no dated DC order in two quarters",
+     "gas-turbine OEM reservation cuts confirmed to reach TD Power",
+     "governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

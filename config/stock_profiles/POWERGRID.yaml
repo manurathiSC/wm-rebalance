@@ -66,7 +66,9 @@ guidance:
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
   - {item: "Tariff or RoE outlook", status: not_in_this_document, value: null, source: "deck (whole); concall OverallSummary, Pos, Neg, Plan read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pb_vs_regulated_roe]
   cross_check: [pe_on_5y_avg_eps, dividend_yield]

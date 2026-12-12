@@ -1,0 +1,23 @@
+{
+ "ticker": "TDPOWERSYS",
+ "verdict": "pass",
+ "checked_numbers": 48,
+ "issues": [],
+ "flags": [
+  {
+   "check": 10,
+   "where": "Lens ai_dc 'Main worry' and 'Bear case' (item 5)",
+   "note": "The price (147x the 5-year average EPS) is named in the main worry and the bear case. It is labelled 'context only' and no mark or call rests on it, so this is a flag only."
+  },
+  {
+   "check": 10,
+   "where": "'What the price assumes' section: net cash and EV",
+   "note": "The card says the EV is indicative: QIP cash is in neither net-cash figure and the share count may include the QIP shares. The section-C numbers themselves (mcap 20,950.4; EV 20,824.7; EV/EBITDA 43.93; P/E 61.88; 146.88x; 2.44x) match the pack. 'Proposed' wording is covered by the manager note of 2026-12-12 and is not flagged."
+  },
+  {
+   "check": 11,
+   "where": "Return section, stock-specific cause",
+   "note": "The card reads the Rs 604 intraday high (11-Nov-2026) against the Rs 775.35 QIP floor (08-Oct-2026) and calls the gap a fall. The pack does not say whether the price series is split-adjusted, and the card itself notes the Anand Rathi TP 1751 scale is unreconciled. The 'no cause found' wording is acceptable but this inference is weak."
+  }
+ ]
+}

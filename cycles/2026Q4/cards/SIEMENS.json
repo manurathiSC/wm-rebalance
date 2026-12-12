@@ -1,0 +1,373 @@
+{
+ "ticker": "SIEMENS",
+ "name": "Siemens Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-12",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "trading 1 vs 1; PTT 1 vs 1; ASM 1 vs 1; GSM 1 vs 1; liquidity pct days 100 vs >=90, Rs 10 lakh as pct of avg daily value 0.1071 vs <20, as pct of least-traded day 0.3228 vs <50; pledge n/a vs <39.4469 and <17.1442; MF 3.5832 vs >=2.5; SDP 0.0207 vs <0.2. Soft (context): value_score 0.3824 vs 0.49325; fwd_pe_1y 75.3865 vs 73.0106; fwd_pe_2y 57.035 vs 52.8981",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 62.3 bn, +37.8% YoY",
+   "guidance_or_trend": "py 45.2 (Q2 FY26); Q1 63.3 (d) so -1.6% QoQ (d); ex-Mobility 41.0 vs py 38.3, +7.0% (d); Q1 growth +16.5%; no guidance",
+   "source": "B order_inflow; deck p.14, p.17, p.18; call p.6; MOSL Q1 p.1"
+  },
+  {
+   "kpi": "Order inflow and book (ai_dc)",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 62.3 bn, +37.8% YoY",
+   "guidance_or_trend": "same row as order_inflow; SI Q2 orders +5.4%, SI book-to-bill 0.91 (Q1 1.56 (d))",
+   "source": "B order_inflow_book; deck p.14, p.16; call p.6"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 470.3 bn, +12.0% YoY, record",
+   "guidance_or_trend": "py 419.8; pq 466.7 (Q1, pack s.9) so +0.8% QoQ (d); backlog growth below revenue growth +17.0%",
+   "source": "B order_book; deck p.14; pack s.9"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 57.3 bn, +17.0% YoY",
+   "guidance_or_trend": "py 49.0; Q1 revenue 4,714 cr so +21.6% QoQ (d); Q1 growth +14.8% (pack s.9); no full-year guidance",
+   "source": "B revenue_growth; deck p.14; pack s.2"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "11.0%",
+   "guidance_or_trend": "py 12.8%; pq 9.2%; worse YoY in each of the last 4 quarters (screener OPM, rounded); 6M 10.2% vs 12.8%; no margin guidance (CEO: cannot predict, call p.13)",
+   "source": "B ebitda_margin; deck p.14, p.18; call p.4, p.13; pack s.2"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; qualitative on track only (deck p.8, p.21); no basis",
+   "source": "B capacity_expansion; deck p.8, p.21"
+  },
+  {
+   "kpi": "Capacity additions (ai_dc)",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; CEO: adequate capacity for data centres, room for expansion (call p.11); no figure",
+   "source": "B capacity_additions; call p.11"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; qualitative: strong collections, improved working capital execution (call p.6)",
+   "source": "B working_capital_days; call p.6"
+  },
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "8 to 10% of SI order income (verbal range)",
+   "guidance_or_trend": "py, pq not disclosed; CEO attributes the range to an earlier call not in the pack; named hyperscaler win deck p.7; no basis",
+   "source": "B dc_orders; call p.8; deck p.7"
+  },
+  {
+   "kpi": "Material cost % of revenue",
+   "kpi_id": "material_cost_pct",
+   "shared": false,
+   "mark": "A",
+   "number": "73%",
+   "guidance_or_trend": "py 70%; other costs 16% vs 17%; one quarter shown",
+   "source": "B material_cost_pct; call p.5, p.14"
+  },
+  {
+   "kpi": "DI book-to-bill",
+   "kpi_id": "di_book_to_bill",
+   "shared": false,
+   "mark": "G",
+   "number": "1.02",
+   "guidance_or_trend": "py 0.98 (d, 10.2/10.4); pq 0.88 (d, 10.0/11.3)",
+   "source": "B di_book_to_bill; deck p.15"
+  },
+  {
+   "kpi": "DI EBITDA margin",
+   "kpi_id": "di_ebitda_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "6.2%",
+   "guidance_or_trend": "py 7.5%; pq 5.6%; corridor cut from 6-8% to 5-7% (CFO, call p.12); inside new corridor; non-core KPI",
+   "source": "B di_ebitda_margin; call p.5, p.12"
+  },
+  {
+   "kpi": "SI revenue share",
+   "kpi_id": "si_revenue_share",
+   "shared": false,
+   "mark": "n/d",
+   "number": "no row value",
+   "guidance_or_trend": "status not_found; mix line, not performance",
+   "source": "B si_revenue_share; gap"
+  },
+  {
+   "kpi": "MO book-to-bill",
+   "kpi_id": "mo_book_to_bill",
+   "shared": false,
+   "mark": "G",
+   "number": "1.65 (H1 1.52)",
+   "guidance_or_trend": "pq 1.35 (d, 12.4/9.2); lumpy",
+   "source": "B mo_book_to_bill; deck p.17; call p.6"
+  },
+  {
+   "kpi": "MO EBITDA margin",
+   "kpi_id": "mo_ebitda_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 9.4%; Q2 8.1%",
+   "guidance_or_trend": "H1 +50 bp so py 8.9% (d); Q2 8.1% vs 11.1%; management says read half-yearly (call p.15)",
+   "source": "B mo_ebitda_margin; call p.6, p.15"
+  },
+  {
+   "kpi": "Export share",
+   "kpi_id": "export_share",
+   "shared": false,
+   "mark": "A",
+   "number": "13% (deck 12.9%)",
+   "guidance_or_trend": "py 13.0% (deck p.19); flat; no target",
+   "source": "B export_share; call p.7, p.14; deck p.19"
+  },
+  {
+   "kpi": "Locomotive deliveries",
+   "kpi_id": "locomotive_deliveries",
+   "shared": false,
+   "mark": "A",
+   "number": "FY27 target 80; H1 count not given",
+   "guidance_or_trend": "FY26 40 delivered on target; FY27 80 'bang on target' (call p.13); progress untested, back-ended",
+   "source": "B locomotive_deliveries; call p.13"
+  },
+  {
+   "kpi": "Cash and net cash",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "A",
+   "number": "cash Rs 8,891.7 cr at 30-Sep-2026",
+   "guidance_or_trend": "pye cash 6,057 cr (31-Mar-2026) so +2,834.7 (d); net cash 5,750.2 cr at 31-Mar-2026; Sep debt not in pack; sale proceeds inside",
+   "source": "B code_cash_st_investments, code_total_debt; pack s.1, s.C"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "operating_cash_flow",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 13.1 bn H1 FY27",
+   "guidance_or_trend": "py not disclosed; FY26 18-month CFO -535 cr not like-for-like; OCF/PBT 1.15x (d, 13.1/11.4)",
+   "source": "B operating_cash_flow; call p.5, p.6; workbook"
+  },
+  {
+   "kpi": "PBT",
+   "kpi_id": "profit_before_tax",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 6.8 bn",
+   "guidance_or_trend": "py 6.6, +3.0% (d); H1 11.4 vs 12.3; helped by other income, EBITDA flat",
+   "source": "B profit_before_tax; deck p.14, p.18"
+  },
+  {
+   "kpi": "Net profit",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 504 cr",
+   "guidance_or_trend": "py 485, +3.9% (d); Q1 2,143 holds one-off LVM sale gain",
+   "source": "B code_net_profit; pack s.2, s.9"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16 (infra) / 2026-09-17 (ai_dc)",
+  "to": "2026-12-03",
+  "return_pct": -0.4,
+  "vs_benchmark_pp": -7.1,
+  "stock_specific_pp": -3.2,
+  "cause": "no cause found. infra: -0.4%, sub-sector -3.8 pp, stock-specific -3.2 pp; ai_dc: -0.6%, vs benchmark -6.7 pp, sub-sector -7.3 pp, stock-specific +0.6 pp (pack s.3). Price Rs 3,730 (02-Dec-2026) is -7.0% (d) from Rs 4,011 in the 16-Sep-2026 manager comment while the returns files show -0.4%/-0.6%: gap unexplained"
+ },
+ "valuation": {
+  "status": "proposed",
+  "primary": "ev_ebitda_ttm; order_book_cover (cross-check pe_ltm)",
+  "numbers": "EV/EBITDA TTM 66.09x (net cash 5,750.2 cr at 31-Mar-2026; TTM EBITDA 1,923.0 cr) or 64.61x (d, with cash 8,891.7 cr at 30-Sep-2026 less FY-end debt 306.6 cr); mcap Rs 132,832.9 cr (02-Dec-2026); P/E LTM 90.36x; fwd P/E 1y 75.4x, 2y 57.0x; P/B 9.60x; dividend yield 0.49%; backlog / TTM revenue 2.49x (d), over annualised H1 revenue 2.25x (d); pe_on_5y_avg_eps not_found",
+  "reading": "At 66x trailing EBITDA and 75x forward earnings the price needs the margin back toward last year's 12.8% and the backlog converting for the FY2 EPS growth of 47.6% in the workbook; management gives no margin target. Context only."
+ },
+ "gaps": [
+  "concall and PPT not on S3: filled from screener.in text",
+  "capacity_expansion / capacity_additions and working_capital_days not_disclosed",
+  "si_revenue_share not_found; code_pledged_pct not_found",
+  "Q1 FY27 group orders, revenue, backlog not printed in the Q2 deck (pq not disclosed); Q1 values from pack s.9 and Motilal Oswal Q1 p.1",
+  "Q1 EBITDA margin: CFO 9.2% (used) vs manager comment 8.4%",
+  "Mobility H1 revenue 'up 30%' (CFO, call p.6) vs +13.1% (deck p.17): deck used",
+  "workbook net income Jun-2026 343.3 cr vs screener 2,143 cr (LVM sale gain)",
+  "debt at 30-Sep-2026, capex amounts, H1 locomotive count, DC capacity figure not in pack",
+  "workbook roe, 1y/3y NI CAGR, stg_score nan",
+  "price vs returns-file gap (-7.0% vs -0.4%) not explained"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "held",
+   "start_weight_pct": 3.0,
+   "subsector": "heavy_electrical (review group electrical_equipment)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "Smart Infrastructure 56.2% (d, 58.7/104.5) plus Mobility 21.2% of 6M revenue = 77.4% (d) from electrification and rail; seed member of heavy_electrical",
+    "source": "deck p.16, p.17, p.19; config/sectors/infra.yaml include"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R (ebitda_margin: worse YoY two quarters running, four on screener); no second core R; hard checks pass",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "Orders +37.8%, revenue +17.0%, backlog +12.0% record, but the one core red (EBITDA margin 11.0% vs 12.8%) persists.",
+   "worry": "Commodity and FX costs management cannot predict; orders excluding Mobility only +7.0% (d).",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 FY27 EBITDA margin below 11.0% (Q2 level)",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "< 11.0%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Backlog growth YoY below 12.0% while revenue growth stays above it (Q2: +12.0% vs +17.0%)",
+     "kpi": "Order book",
+     "kpi_id": "order_book",
+     "kpi_shared": true,
+     "threshold": "backlog YoY < 12.0% with revenue growth above it",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 DI EBITDA margin below the 5% floor of the new corridor",
+     "kpi": "DI EBITDA margin",
+     "kpi_id": "di_ebitda_margin",
+     "kpi_shared": false,
+     "threshold": "< 5%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Electrification and rail equipment maker with record backlog and fast order and revenue growth, margin 180 bp below last year on commodity and FX (proposed, setup quarter).",
+    "drivers": [
+     "order flow holds up beyond Mobility (order_inflow, A)",
+     "backlog converts to revenue (order_book G, revenue_growth G)",
+     "margin recovers from 11.0% toward 12.8% as pricing sticks (ebitda_margin, R)",
+     "80 locomotives delivered in FY27 (locomotive_deliveries, A)"
+    ],
+    "kill_criteria": [
+     "a second core KPI R (rule: EXIT)",
+     "Q3 margin below Q1's 9.2%",
+     "backlog falling YoY",
+     "locomotives clearly below 80 at Q4 results (30-May-2027)"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  },
+  {
+   "portfolio": "ai_dc",
+   "role": "held",
+   "start_weight_pct": 7.0,
+   "subsector": "electrical_infra (review group electrical_dc)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "B",
+     "broker": "A",
+     "news": "B"
+    },
+    "quote": "the data center business is roughly in the range of 8 to 10% of our Smart Infrastructure order income",
+    "source": "concall Q2FY27 transcript_Nov_2026.txt p.8 (25-Nov-2026, CEO Sunil Mathur); PPT ppt_Nov_2026.txt p.7 'Data Centre Hyperscalers'; broker Emkay 25-Nov-2026 page 3 'Data centers currently account for ~8-10% of SI order intake'; news id 116697 27-Nov-2026 'pursuing opportunities in high-growth sectors such as data centers (building/chiller plant management, power distribution)'. Group-basis share about 4.5-5.6% (d), on the low/medium line"
+   },
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R (ebitda_margin); dc_orders and capacity_additions n/d; hard checks pass; tier medium with A-grade evidence so theme-fit triggers do not fire",
+   "call": "HOLD-REVIEW",
+   "deviation_reason": "",
+   "why": "DC exposure is quantified at 8 to 10% of SI order income with named hyperscaler orders and adequate capacity.",
+   "worry": "The DC share is a verbal range with no trend and about 5% of group orders (d); EBITDA margin is red.",
+   "vs_weakest": "",
+   "triggers": [
+    {
+     "text": "Q3 call gives DC share of SI order income below 8%, or no DC share and no named DC order",
+     "kpi": "DC orders",
+     "kpi_id": "dc_orders",
+     "kpi_shared": true,
+     "threshold": "< 8% of SI order income, or no disclosure",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 EBITDA margin below 11.0% (Q2 level)",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "< 11.0%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 SI book-to-bill below 1.0 again (Q2 0.91)",
+     "kpi": "Order inflow and book",
+     "kpi_id": "order_inflow_book",
+     "kpi_shared": true,
+     "threshold": "< 1.0",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Held for DC electrical supply (MV, LV, building management for hyperscalers in India), not for the group (proposed, setup quarter).",
+    "drivers": [
+     "DC share of SI orders stays 8 to 10% or rises (dc_orders, n/d)",
+     "SI orders recover from muted Q2 +5.4% (order_inflow_book, A)",
+     "capacity stays ahead of demand (capacity_additions, n/d)",
+     "SI margin recovery (ebitda_margin, R)"
+    ],
+    "kill_criteria": [
+     "tier below medium with no dated DC order in two quarters (rule: EXIT)",
+     "DC share stated below 5% of SI orders",
+     "management reports capacity as a constraint"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

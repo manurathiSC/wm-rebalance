@@ -51,7 +51,9 @@ guidance:
   - {item: "Revenue, order inflow, margin (group)", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
   - {item: "Capex plan and funding for DC and TBCB", status: not_in_this_document, value: null, source: "deck (whole); concall missing, not read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [order_book_cover, pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm]

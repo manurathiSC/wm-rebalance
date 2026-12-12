@@ -1,78 +1,111 @@
-portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,basis,source,date,note
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,mcap_cr,member,118746.9,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,mcap_cr,member,25112.3,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,mcap_cr,member,6044.8,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,mcap_cr,member,103225.4,Rs cr,ok,,,yes,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,net_debt_cr,member,-3937.3,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 3838.45 Rs cr at 2026-09-30 not used
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,net_debt_cr,member,4284.8,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1336.91 Rs cr at 2026-09-30 not used
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,net_debt_cr,member,-862.5,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 560.17 Rs cr at 2026-09-30 not used
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,net_debt_cr,member,63472.4,Rs cr,ok,,,yes,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 12807.39 Rs cr at 2026-09-30 not used
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ebitda_ttm_cr,member,2398.0,Rs cr,ok,,,yes,TTM Dec 2025..Sep 2026,"stocks/CUMMINSIND/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ebitda_ttm_cr,member,1205.8,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ebitda_ttm_cr,member,262.0,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ebitda_ttm_cr,member,9844.6,Rs cr,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ev_cr,member,114809.6,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ev_cr,member,29397.1,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ev_cr,member,5182.3,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ev_cr,member,166697.9,Rs cr,ok,,,yes,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ev_ebitda_ttm,member,47.88,x,ok,,,yes,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ev_ebitda_ttm,member,24.38,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ev_ebitda_ttm,member,19.78,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ev_ebitda_ttm,member,16.93,x,ok,,,yes,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pe_ltm,member,52.7298,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_ltm,member,48.7466,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pe_ltm,member,20.2159,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pe_ltm,member,24.0147,x,ok,,,yes,workbook,stock_master.csv pe,2026-12-02,
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pe_on_5y_avg_eps,member,72.37,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 59.1922 (DB freeze 2026-12-04)
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_on_5y_avg_eps,member,62.48,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 27.6126 (DB freeze 2026-12-04)
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pe_on_5y_avg_eps,member,40.31,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 11.85 (DB freeze 2026-12-04)
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pe_on_5y_avg_eps,member,29.98,x,ok,,,yes,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 10.7752 (DB freeze 2026-12-04)
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ltm_vs_5y_avg_eps,member,1.43,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 59.1922 (DB freeze 2026-12-04)
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.28,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 27.6126 (DB freeze 2026-12-04)
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ltm_vs_5y_avg_eps,member,2.178,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 11.85 (DB freeze 2026-12-04)
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.242,x,ok,,,yes,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 10.7752 (DB freeze 2026-12-04)
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pb,member,14.0112,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pb,member,6.9367,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pb,member,3.0359,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pb,member,2.6155,x,ok,,,yes,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,dividend_yield,member,1.53,%,ok,,,yes,screener,stocks/CUMMINSIND/screener/page.html top ratios Dividend Yield,2026-12-09,
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,no screener page or no yield on it
-ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
-ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pe_median,member,18.3366,x,ok,,,yes,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Utilities
-ai_dc,power_backup,MEDIAN,,,,mcap_cr,median,64168.85,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,mcap_cr,min,6044.8,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,mcap_cr,max,118746.9,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,net_debt_cr,median,1711.15,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,net_debt_cr,min,-3937.3,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,net_debt_cr,max,63472.4,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,ebitda_ttm_cr,median,1801.9,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,ebitda_ttm_cr,min,262.0,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,ebitda_ttm_cr,max,9844.6,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,ev_cr,median,72103.35,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,ev_cr,min,5182.3,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,ev_cr,max,166697.9,Rs cr,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,ev_ebitda_ttm,median,22.08,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,ev_ebitda_ttm,min,16.93,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,ev_ebitda_ttm,max,47.88,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,pe_ltm,median,36.38,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,pe_ltm,min,20.22,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,pe_ltm,max,52.73,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,pe_on_5y_avg_eps,median,51.39,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,pe_on_5y_avg_eps,min,29.98,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,pe_on_5y_avg_eps,max,72.37,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.35,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,ltm_vs_5y_avg_eps,min,1.24,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,ltm_vs_5y_avg_eps,max,2.18,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,pb,median,4.99,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,pb,min,2.62,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,pb,max,14.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,dividend_yield,median,1.53,%,ok,1,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,dividend_yield,min,1.53,%,ok,1,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,dividend_yield,max,1.53,%,ok,1,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MEDIAN,,,,pe_median,median,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MIN,,,,pe_median,min,18.34,x,ok,4,,,,,,"members with status ok, holding companies excluded"
-ai_dc,power_backup,MAX,,,,pe_median,max,26.01,x,ok,4,,,,,,"members with status ok, holding companies excluded"
+portfolio,subsector,ticker,name,held_status,banner,metric_id,row_type,value,unit,status,n,valued_in_parts,in_range,outlier,basis,source,date,note
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,mcap_cr,member,118746.9,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,mcap_cr,member,25112.3,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,mcap_cr,member,6044.8,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,mcap_cr,member,103225.4,Rs cr,ok,,,yes,,workbook,stock_master.csv mcap_scaled_in_cr,2026-12-02,
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,net_debt_cr,member,-3937.3,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 3838.45 Rs cr at 2026-09-30 not used
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,net_debt_cr,member,4284.8,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 1336.91 Rs cr at 2026-09-30 not used
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,net_debt_cr,member,-862.5,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 560.17 Rs cr at 2026-09-30 not used
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,net_debt_cr,member,63472.4,Rs cr,ok,,,yes,,DB FY-end,stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04),2026-03-31,debt and cash both at 2026-03-31; negative = net cash; latest cash 12807.39 Rs cr at 2026-09-30 not used
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ebitda_ttm_cr,member,2398.0,Rs cr,ok,,,yes,,TTM Dec 2025..Sep 2026,"stocks/CUMMINSIND/quarterly.csv Operating Profit (screener.in, Rs cr)",2026-09-30,
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ebitda_ttm_cr,member,1205.8,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ebitda_ttm_cr,member,262.0,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ebitda_ttm_cr,member,9844.6,Rs cr,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),stock_master.csv operating_profit_2026 / 1e7,2026-03-31,
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ev_cr,member,114809.6,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ev_cr,member,29397.1,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ev_cr,member,5182.3,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ev_cr,member,166697.9,Rs cr,ok,,,yes,,mcap + FY-end net debt,derived: mcap_cr + net_debt_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ev_ebitda_ttm,member,47.88,x,ok,,,yes,,TTM Dec 2025..Sep 2026,derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ev_ebitda_ttm,member,24.38,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ev_ebitda_ttm,member,19.78,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ev_ebitda_ttm,member,16.93,x,ok,,,yes,,FY26 (fallback: no 4 consecutive quarters),derived: ev_cr / ebitda_ttm_cr,2026-12-02,mcap at 2026-12-02; net debt at 2026-03-31; EBITDA FY26
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pe_ltm,member,52.7298,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_ltm,member,48.7466,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pe_ltm,member,20.2159,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pe_ltm,member,24.0147,x,ok,,,yes,,workbook,stock_master.csv pe,2026-12-02,
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pe_on_5y_avg_eps,member,72.37,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 59.1922 (DB freeze 2026-12-04)
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_on_5y_avg_eps,member,62.48,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 27.6126 (DB freeze 2026-12-04)
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pe_on_5y_avg_eps,member,40.31,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 11.85 (DB freeze 2026-12-04)
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pe_on_5y_avg_eps,member,29.98,x,ok,,,yes,,workbook,stock_master.csv pe_on_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 10.7752 (DB freeze 2026-12-04)
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,ltm_vs_5y_avg_eps,member,1.43,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 59.1922 (DB freeze 2026-12-04)
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.28,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 27.6126 (DB freeze 2026-12-04)
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,ltm_vs_5y_avg_eps,member,2.178,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 11.85 (DB freeze 2026-12-04)
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,ltm_vs_5y_avg_eps,member,1.242,x,ok,,,yes,,workbook,stock_master.csv ltm_vs_5y_avg_eps,2026-12-02,mean EPS FY22-26 = 10.7752 (DB freeze 2026-12-04)
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pb,member,14.0112,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pb,member,6.9367,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pb,member,3.0359,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pb,member,2.6155,x,ok,,,yes,,workbook,stock_master.csv pb_derived,2026-12-02,mcap / total equity FY26 (31-Mar-26)
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,dividend_yield,member,1.53,%,ok,,,yes,,screener,stocks/CUMMINSIND/screener/page.html top ratios Dividend Yield,2026-12-09,
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,dividend_yield,member,,%,not_found,,,no,,,,,no screener page or no yield on it
+ai_dc,power_backup,CUMMINSIND,Cummins India Ltd,held,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,power_backup,KIRLOSENG,Kirloskar Oil Engines Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,power_backup,POWERICA,Powerica Ltd,eligible,,pe_median,member,26.0121,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Capital Goods
+ai_dc,power_backup,TATAPOWER,Tata Power Company Ltd,eligible,,pe_median,member,18.3366,x,ok,,,yes,,workbook,stock_master.csv pe_median,2026-12-02,GICS industry group: Utilities
+ai_dc,power_backup,MEDIAN,,,,mcap_cr,median,64168.85,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,mcap_cr,min,6044.8,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,mcap_cr,max,118746.9,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,mcap_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,mcap_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,mcap_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,net_debt_cr,median,1711.15,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,net_debt_cr,min,-3937.3,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,net_debt_cr,max,63472.4,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,net_debt_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,net_debt_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,net_debt_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,ebitda_ttm_cr,median,1801.9,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,ebitda_ttm_cr,min,262.0,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,ebitda_ttm_cr,max,9844.6,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,ebitda_ttm_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,ebitda_ttm_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,ebitda_ttm_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,ev_cr,median,72103.35,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,ev_cr,min,5182.3,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,ev_cr,max,166697.9,Rs cr,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,ev_cr,trimmed_min,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,ev_cr,trimmed_max,,Rs cr,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,ev_cr,outliers,,Rs cr,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,ev_ebitda_ttm,median,22.08,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,ev_ebitda_ttm,min,16.93,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,ev_ebitda_ttm,max,47.88,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,ev_ebitda_ttm,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,ev_ebitda_ttm,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,ev_ebitda_ttm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,pe_ltm,median,36.38,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,pe_ltm,min,20.22,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,pe_ltm,max,52.73,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,pe_ltm,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,pe_ltm,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,pe_ltm,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,pe_on_5y_avg_eps,median,51.39,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,pe_on_5y_avg_eps,min,29.98,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,pe_on_5y_avg_eps,max,72.37,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,pe_on_5y_avg_eps,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,pe_on_5y_avg_eps,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,pe_on_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,ltm_vs_5y_avg_eps,median,1.35,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,ltm_vs_5y_avg_eps,min,1.24,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,ltm_vs_5y_avg_eps,max,2.18,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,ltm_vs_5y_avg_eps,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,ltm_vs_5y_avg_eps,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,ltm_vs_5y_avg_eps,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,pb,median,4.99,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,pb,min,2.62,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,pb,max,14.01,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,pb,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,pb,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,pb,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,dividend_yield,median,1.53,%,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,dividend_yield,min,1.53,%,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,dividend_yield,max,1.53,%,ok,1,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,dividend_yield,trimmed_min,,%,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,dividend_yield,trimmed_max,,%,too_few_peers,1,,,,,,,too few peers (n=1 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,dividend_yield,outliers,,%,too_few_peers,0,,,,,,,too few peers (n=1 < 5): range not trimmed
+ai_dc,power_backup,MEDIAN,,,,pe_median,median,26.01,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MIN,,,,pe_median,min,18.34,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,MAX,,,,pe_median,max,26.01,x,ok,4,,,,,,,"members with status ok, holding companies excluded; full range, outliers included"
+ai_dc,power_backup,TRIMMED_MIN,,,,pe_median,trimmed_min,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,TRIMMED_MAX,,,,pe_median,trimmed_max,,x,too_few_peers,4,,,,,,,too few peers (n=4 < 5): range not trimmed
+ai_dc,power_backup,OUTLIERS,,,,pe_median,outliers,,x,too_few_peers,0,,,,,,,too few peers (n=4 < 5): range not trimmed

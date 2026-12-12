@@ -58,7 +58,9 @@ guidance:
   - {item: "DPU or distribution for FY27 or later", status: not_in_this_document, value: null, source: "deck (whole), concall (whole) read; no DPU guidance found"}
   - {item: "Acquisitions (ROFO and third-party)", status: none_stated_by_company, value: "no timeline; management cannot commit to any acquisition", source: "concall: transcript_Nov_2026.txt p.13"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [nav, distribution_yield_dpu]
   cross_check: [cap_rate_on_noi, net_debt_to_gav, pb]
