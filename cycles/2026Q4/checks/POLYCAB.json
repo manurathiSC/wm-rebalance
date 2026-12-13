@@ -1,38 +1,39 @@
 {
  "ticker": "POLYCAB",
- "verdict": "fail",
- "checked_numbers": 70,
- "issues": [
-  {
-   "check": 2,
-   "where": "KPI marks table, EBITDA margin (ebitda_margin) row, mark A; also ebitda_margin_h1",
-   "problem": "Mark does not follow the infra mark rule. The rule says R = 'worse YoY two quarters running'. The card itself shows EBITDA margin lower YoY in Q1 FY27 (13.8% vs 14.5%) and Q2 FY27 (14.4% vs 15.8%) and labels that reading R, then marks A as 'mixed'. The only offsetting reading is the 11-13% band, which the card says is the W&C segment band, not the consolidated margin, so it is not a guidance the consolidated KPI beat.",
-   "evidence": "config/sectors/infra.yaml mark_rule_default R: 'missed or cut guidance, or worse YoY two quarters running'. Pack s.B ebitda_margin: 14.4% vs py 15.8%, pq 13.8%; pack s.2 Jun 2025 858/5906 = 14.5% vs Jun 2026 1136/8210 = 13.8%. guidance_w_c_margin is a cable-and-wire margin band.",
-   "fix": "Mark ebitda_margin R (core KPI), or show a guidance on the consolidated margin that was met. Then recompute the rule result."
-  },
-  {
-   "check": 3,
-   "where": "Title line 1 and Lens: infra 'Rule result: HOLD'",
-   "problem": "With ebitda_margin (core, shared) at R, exactly one core KPI is R, so the rule result is HOLD-REVIEW (action_rules 'one core KPI R'). The card calls HOLD and the title line has no 'rule: HOLD-REVIEW' with a factual reason.",
-   "evidence": "config/action_rules.yaml HOLD-REVIEW: 'one core KPI R'. Card title: '(POLYCAB): infra HOLD'; Rule result says 'no core KPI is R'.",
-   "fix": "Call HOLD-REVIEW, or keep HOLD and show 'rule: HOLD-REVIEW' next to the call with a factual deviation reason."
-  }
- ],
+ "verdict": "pass",
+ "checked_numbers": 85,
+ "issues": [],
  "flags": [
   {
    "check": 10,
-   "where": "What the price assumes",
-   "note": "Section-C numbers (mcap 114,404 cr, EV 114,354.6 cr, EV/EBITDA 24.41x, P/E 36.25, 5y-avg-EPS P/E 66.59, P/B 9.53, yield 0.61%) and workbook forward P/E and EPS growth (32.4/28.5, 11.7%/26.9%) match pack s.C and s.1. Valuation is not used as a mark or call reason. The 'proposed' line is not flagged per the manager's note of 2026-12-12. No peer comparison."
+   "where": "What the price assumes, EV/EBITDA with deck net cash (card md and json valuation.numbers)",
+   "note": "Card shows 23.46x (d, 109,884/4,685). Recomputed 109,884/4,685 = 23.45x (23.454). Rounding gap of 0.01x, no effect on any call. Other section-C numbers match pack C and s.1: mcap 114,404 cr, EV 114,354.6 cr, EV/EBITDA 24.41x, P/E 36.25, P/E on 5y avg EPS 66.59 (mean EPS 113.99, 1.84x), P/B 9.53, yield 0.61%, fwd P/E 32.4/28.5, EPS growth 11.7%/26.9%. Valuation is not used as a mark or as a reason for the call. No peer comparison. The 'valuation method: proposed' line is not flagged, per the manager's note (valuation blocks approved 2026-12-12 after the card was written)."
   },
   {
    "check": 9,
    "where": "Card lenses (infra only)",
-   "note": "POLYCAB is eligible in AI & DC (stage1/ai_dc/candidate_status.csv) but no ai_dc lens is written; the card now says so in Data gaps. Not an issue, left for the manager."
+   "note": "POLYCAB is eligible in AI & DC (stage1/ai_dc/candidate_status.csv) but the card has no ai_dc lens; the card states this in Data gaps. Not an issue (card was assigned the infra lens); left for the manager."
+  },
+  {
+   "check": 12,
+   "where": "KPI marks table, sales_volume row: 'No guidance number'",
+   "note": "Pack has guidance_wires_and_cables_growth (1.5x market, about 12-13%, judged over 10-12 months). The card uses it on the wc_revenue_growth row and quotes the 10-12 month horizon on the volume row, so n/d for volume (row status not_disclosed, no number printed) is consistent. Minor wording only."
   },
   {
    "check": 1,
    "where": "Risks (c) 'W&C EBIT margin 14.2%'",
-   "note": "Deck p.7 says 'Margins improved ~90 bps QoQ to 14.2%' for W&C without naming EBIT or EBITDA; the label 'EBIT' is an inference (segment margins are EBIT per the deck footnote). Minor."
+   "note": "Deck p.7 says 'Margins improved ~90 bps QoQ to 14.2%' without EBIT or EBITDA; the concall Pos summary (pack s.4) says 'Wires and Cables EBIT margin at 14.2%', so the label is supported. Earlier flag withdrawn; listed for the record only."
   }
- ]
+ ],
+ "detail": {
+  "check_1_numbers": "Opened deck pages 4, 7, 9, 15, 16, 17, 18 and recomputed every (d). All pass: revenue +52.8% / +20.6% / H1 +46.2%; PAT +42.9% / +24.3%; EBITDA margin 14.4 vs 15.8 (-1.4 pp) and 13.8 (+0.6 pp), H1 14.1 vs 15.2; Q1 FY27 13.8% vs Q1 FY26 14.5% (1,136/8,210 vs 858/5,906, pack s.2); exports 4,931 vs 4,202 (+17.3%) and 2,671 (+84.6%), share 5.0 / 6.5 / 3.3; capex 2,924 vs 3,347 (-12.6%) and 3,166 (-7.6%), H1 6,090 vs 7,486 (-18.6%); net cash 45,199 vs 29,416 (+53.7%) and 39,900 (+13.3%), +15,783 mn; OCF 8,522 vs 7,217 (+18.1%) and 8,186 (+4.1%); H1 OCF 16,708 vs 17,905 (-6.7%), OCF/PAT 0.86x, 0.94x vs 1.39x; other income 884 vs 454 (+94.7%), 6.8% / 5.1% of PBT, PBT ex other income +39.1%; finance cost 936 vs 484 (+93.4%), LC interest 783 vs 302 (+159%); depreciation +14.7%; tax 24.2% vs 24.8%; balance-sheet lines +28.5 / +22.9 / +120.2 / +24.9%; acceptances +27.5% vs Jun-26; net cash less acceptances -20,361; working-capital days 33/35/40, inventory 86/83/78, payable 108/103/93, NWC 11/15/25 and avg -2/3/12; TTM EBITDA margin 13.5% (4,685/34,609); TP 10,000 = +31.7% over 7,591; return split -22.0 + 7.0 = -15.0; Rs 8,207 to Rs 7,591 = -7.5%; screener cross-check and EPS +42.4%; QS dimensions and previous values; eligibility cut-offs and values. No not_disclosed row shown as a number; no definition_changed row used.",
+  "check_2_marks": "EBITDA margin R is now correct: lower YoY in Q1 FY27 and Q2 FY27, the 11-13% band is a W&C guide, not a consolidated guide. Other marks follow the mark rule: mix A (down YoY, up QoQ), capex A, working capital A (debtors better, inventory worse), revenue G, PAT G, PAT margin A (low weight), net cash G, FMEG G with guidance or cited deck trend, wc_revenue_growth A with guidance, sales_volume n/d. Valuation and price not marked. All comparators used where py, pq or pye cells are filled.",
+  "check_3_rule": "One core KPI R (ebitda_margin) and no hard check fails: rule result HOLD-REVIEW; card call HOLD-REVIEW; no deviation, title line needs no 'rule:' tag. Card md and json agree (mechanical_call = call = HOLD-REVIEW).",
+  "check_4": "All hard checks shown with value vs cut-off; none fail; no override banner exists (candidate_status: held / eligible).",
+  "check_5": "No weights suggested; start weight 6.46% and contribution -0.53 pp are stated facts.",
+  "check_6": "No ai_dc lens, so not applicable.",
+  "check_7": "Stock-specific part +7.0 pp: 'no cause found', dated events listed and not tested for a link.",
+  "check_8": "Three triggers, each with KPI or event, threshold and a calendar date (14-Feb-2027 regulatory deadline x2, 30-Dec-2026 F&O exclusion date).",
+  "check_12": "(a) no G or A without a basis; (b) deck figures used, screener only for Q1 FY26 comparison absent from the deck; (c) quotes checked verbatim against the pack s.4 summaries (sources are summaries with no page markers, and the card says so); (d) no profile-settled conflict reopened except the net-cash definition gap, which the card shows as unreconciled between deck and DB and does not use to change a mark."
+ }
 }

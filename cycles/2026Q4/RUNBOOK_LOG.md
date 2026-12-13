@@ -258,3 +258,113 @@ Template:
   `approvals.yaml` `G2_holdings` left blank.
 - Files: cycles/2026Q4/review/G2_summary.md; infra_tracker/rebalance_2026Q4/report/scorecards_SCTR_0005_Q2FY27.md;
   ai_dc_theme/rebalance_2026Q4/report/scorecards_SCNM_0027_Q2FY27.md.
+
+## R5 (continued) | 2026-12-13 | waiting for manager (confirm item 2 wording and the G2 signature)
+- Manager answers to the G2 open items (2026-12-13):
+  1. The four "rule: EXIT" lines (CGPOWER, GVT&D, KEI, TECHNOE, ai_dc): keep HOLD-REVIEW.
+  2. BHARTIARTL tier basis: "Exception of airtel". **My reading, to confirm:** BHARTIARTL is an exception to the EXIT rule; its call stays HOLD and
+     the "rule: EXIT if Nxtra under 5%" line is not applied. Nothing in the card changed.
+  3. POLYCAB: HOLD-REVIEW (ebitda_margin R).
+  4. Re-run the four failing cards.
+  5. CUMMINSIND D-item: hold the call, and treat the margin fall as the sector's cycle as well.
+  6. Smaller items (BBOX tier, P12 banners, thin evidence): OK.
+- Did: workflow `rebal-review` wave 1, run `wf_dcab3ebd-276`, `fix_only` + `reuse_cards` for NTPC, POLYCAB, ULTRACEMCO, SCHNEIDER, `skip_subsector: true`.
+  8 Sonnet agents (4 fix + 4 recheck), 0 errors, about 0.71M tokens, under 3 min. Code: new optional arg `fix_note` ({TICKER: text}, added to
+  that ticker's fix prompt) in `.claude/workflows/rebal-review.js`; used to carry the POLYCAB decision. `rebal.py assemble` re-run for both
+  portfolios.
+- Found: all 4 checks now **pass, 0 issues** (checks/*.json 12-13 12:50). POLYCAB call changed HOLD -> HOLD-REVIEW in card md and json
+  (rule = mechanical call). NTPC, ULTRACEMCO, SCHNEIDER stay HOLD-REVIEW. All 25 checks now pass. Counts: infra 8 HOLD / 7 HOLD-REVIEW;
+  ai_dc 6 HOLD / 8 HOLD-REVIEW (4 "rule: EXIT"). Non-blocking flags left by the checkers: NTPC G marks on YoY-only lines; POLYCAB EV/EBITDA
+  rounding 23.46x vs 23.45x; "valuation method proposed" wording still on the cards (backlog L5).
+  POLYCAB's sub-sector view in `stage6/infra/cables_wires_*` was written when POLYCAB read HOLD; the call change moves it to HOLD-REVIEW, so
+  the group's weakest-holding / shortlist reading may need a look at R6 (not re-run; not changed).
+- Open: manager confirms (a) item 2 reading, (b) who signs G2 (name for `signed_by`) and that G2 is signed. `approvals.yaml` `G2_holdings` still blank.
+- Files: cycles/2026Q4/review/G2_summary.md (updated); cycles/2026Q4/cards/{NTPC,POLYCAB,ULTRACEMCO,SCHNEIDER}.{md,json};
+  cycles/2026Q4/checks/{same 4}.json; both scorecards files.
+
+## R5 (closed) | 2026-12-13 | done
+- Item 2 confirmed by the session user ("exception of airtel", repeated): BHARTIARTL is an exception to the EXIT rule; call stays HOLD, no rule-EXIT line applied.
+- G2 signed in `approvals.yaml` (`G2_holdings`): `signed_by: manu`, `date: 2026-12-13`. **Note:** the session user (not Manu in person, as far as the session
+  shows) instructed Claude to sign in Manu's name; this is recorded in the slot's `notes`.
+- Next: R6 (funnel + shortlist review). Check there: POLYCAB now HOLD-REVIEW, so the cables_wires group view/shortlist (written when it read HOLD) may need a look.
+
+## R6 | 2026-12-13 | waiting for manager (shortlist approval)
+- Did: no agents. `rebal.py funnel` failed for both portfolios: **DB connection timed out** (same as R2). Nothing was rewritten; the
+  2026-12-10 `stage8/<p>/funnel.md` and `funnel.csv` stay. They are the un-held universe and the cheap rank only, and the sub-sector
+  agents already worked from them. Merged the 11 `stage6/<p>/<group>_shortlist.json` into `review/shortlist_review.md`, with a draft
+  of the wave-2 arg in `review/shortlist_draft.json`.
+- Found: 27 shortlisted names (infra 16, ai_dc 11), all 27 distinct, caps held. Profiles: 25 `draft_haiku`, 2 `approved` (APARINDS, GVT&D,
+  both holdings in the other portfolio). Six names carry a banner (override): TARIL, GMRAIRPORT, LODHA, MARINE, STLTECH, HFCL; the banner
+  text is in the shortlist json for all six (LODHA and MARINE included, so R4's worry is cleared).
+  - Thin profile inputs: ADANIENT (no deck, concall only); GMRAIRPORT, INDUSTOWER, NHPC, SUZLON (no deck, broker + concall);
+    MARINE (deck only, no concall or broker). INDIACEM: concall summaries are UltraTech's (kept off the numbers). WELENT: investor-day deck.
+    ACC is not shortlisted, so the Ambuja-proxy point only matters if the manager adds it.
+  - POLYCAB (now HOLD-REVIEW): the cables_wires view/rank were written when it read HOLD (rank says "no R"; it now has one R on
+    ebitda_margin, labelled "mixed", not sector-wide, so no D-item). The weakest holding stays APARINDS and the shortlist is un-held
+    names, so it does not change. Not re-run. The group view/rank still say "POLYCAB checker verdict fail"; that is now out of date (all pass).
+  - inside_dc has only two connectivity overrides, no cooling or compute_it candidate (from R4).
+- Open: manager approves or edits the 27 names (add, drop, swap). Then save `review/shortlist_final.json` and set R6 `done`.
+- Files: cycles/2026Q4/review/shortlist_review.md, cycles/2026Q4/review/shortlist_draft.json.
+
+## R6 (closed) | 2026-12-13 | done
+- Manager approved the 27 names as listed ("approved"), no changes. Saved `review/shortlist_final.json` (copy of `shortlist_draft.json`, wave-2 arg shape).
+- Next: R7 (S4): upgrade the 25 `draft_haiku` profiles among them (rule 18 check + valuation section). Tell the manager the agent count first.
+
+## R7 | 2026-12-13 | waiting for manager (S4: approve each profile)
+- Did: 9 Sonnet agents (8 x 3 names + WABAG), manager go. Each: rule-18 check (a-e) on the draft + valuation block per `agents/valuation_section.md`
+  (status `proposed`). No DB, no web. All 9 returned, 0 errors. (One agent was started by mistake with a placeholder prompt; it did nothing
+  and changed nothing.) 25 profiles edited, all `status: draft_haiku` still (not approved). Verified by the master: all 25 parse, all 25 have
+  `valuation.status: proposed`; `profile_check.py .` -> 132 profiles, 0 parse failures, 9 issues, none among the 25 (ADANIPORTS, BBOX,
+  BLUESTARCO, INDUSINVIT, IRBINVIT, RAILTEL, RVNL, SAIL, TATAPOWER, all older). Review sheet rebuilt: `cycles/2026Q4/profiles/review_sheet.html` (all 132).
+  APARINDS and GVT&D were already approved and were not touched.
+- Rule-18 fixes (letters): (e) re-sort of company_leads_with on all 25. (a) INDIACEM (4 UltraTech guidance rows -> parent, flag "pack is the
+  parent's"), SUZLON (Renom profit is Renom's), ADANIPOWER (Mutiara in a 49% SPV, noted). (b) WABAG, NHPC, ELECON, CEMPRO, KIRLOSENG, POWERICA,
+  STLTECH (restricted cash ~Rs 396 cr in net cash 703), POWERINDIA. (c) WABAG, TARIL, WELENT, RRKABEL, POWERINDIA, STLTECH, POWERICA, ADANIPOWER.
+  (d) LODHA, POWERMECH, KIRLOSENG, POWERICA, STLTECH (19 subs -> 1 line), KIRLOSENG.
+- SOTP parts added (rule 3): ADANIENT 6, LODHA 5, GMRAIRPORT 8, NHPC 4, ADANIPOWER 4, POWERICA 4, SUZLON 4, ACMESOLAR 3, POWERMECH 2, MARINE 2,
+  HFCL 2, RRKABEL 2, ELECON 2, WELENT 2, KIRLOSENG 2, WABAG 2, ADANIENSOL 2. None for the other 8.
+- **Decisions for the manager at S4:**
+  1. SOTP departures from the sub-sector notes: POWERMECH and WELENT (infra/epc note reserves SOTP for L&T, Techno Electric); NHPC, ADANIPOWER,
+     ACMESOLAR (not `holding_company`; rule-3 reading); POWERICA (Platino) and SUZLON (DevCo, Renom) are small/undisclosed, may be dropped;
+     ELECON Gear/MHE; WABAG O&M and HAM/BOOT; ADANIENT: set `holding_company: true` once the stakes are known?
+  2. Rule-15 ranking of items with no % base (targets, from-zero items): agents ranked them last, except LODHA (annuity target first) and
+     RRKABEL (FMEG breakeven-to-loss first). Pick one rule for all.
+  3. STLTECH: 5y-average EPS lags the step-up; EV/EBITDA primary instead of pe_on_5y_avg_eps? (kept the note's default.)
+  4. MARINE: own line for Defence & Marine; only a deck exists, fetch the concall first? POWERINDIA: HVDC as a separate part?
+  5. ADANIENT: concall summaries only; fetch the Q2 FY27 deck or a broker report? INDIACEM: needs India Cements' own call (pack's are UltraTech's).
+  6. WABAG: Yanbu order status (Motilal cancellation report 27-Nov-26 not in pack). WELENT: strip the Rs 194 cr Mukarba Chowk gain from P/E and EV inputs?
+  7. DIACABS: treatment of the Rs 957 cr legacy receivables (about Rs 300 cr expected recoverable).
+- Data conflicts found (not resolved, mostly net debt: code uses the 31-Mar-26 DB figure; deck rule says use the deck): CEMPRO (code net cash vs deck net
+  debt Rs 527 cr), POWERMECH (DB net cash 943.5 cr vs deck net debt about 230 cr), MARINE (sign), JKCEMENT (4,792 vs deck 3,370 cr), GMRAIRPORT (three net
+  debt figures; workbook FY26 EBITDA below the broker's, so 35.8x EV/EBITDA may be on the wrong basis), DIACABS (pre-QIP vs post-QIP), LODHA (deck net debt
+  52.8 bn vs 68.6 bn from borrowings less cash). Outside rule 18, left as is: ADANIPOWER revenue 17,528 vs 17,014 cr; NHPC institutional holders 37.6%
+  not summing; ACMESOLAR PPA-signed 92% (concall) vs 87% (deck); SUZLON broker Q2 total 48,961 vs parts 48,691; TARIL receivables 1,053 vs 825 cr;
+  MARINE Q2 EPS 3.51 vs about 2.3; HFCL warrants flag (7.5 crore vs 75 lakh) lacks "tried (a)-(d)"; INDUSTOWER broker p.2 vs p.7 net-cash direction.
+- Process note: the HFCL agent used a small Python script (not Edit) for one rewrite; line endings were kept (CRLF), checks clean.
+- Cost: about 1.84M Sonnet tokens (sum of the 9 agents), about 6 min wall.
+- Next: manager approves, edits or rejects each of the 25 profiles on the review sheet. Mark approved ones `approved` with the date in the profile
+  (and `cycles/2026Q4/profiles/approvals.csv`, `valuation.status: approved`). Then R7 `done`; R8 (wave 2 data) needs DB access, which timed out in R2/R6.
+- Files: config/stock_profiles/{the 25}.yaml; cycles/2026Q4/profiles/profile_check.csv, review_sheet.html.
+
+## R7 (manager answers, 2026-12-13) | waiting for manager (S4 approvals; two questions open)
+- Manager answers to the 7 decisions: (1) SOTP: "whatever looks best". Applied: dropped the small/undisclosed parts, POWERICA Platino and SUZLON DevCo + Renom
+  (both now watch items in `needs_input`); every other SOTP part kept (rule 3: own capex, segment above 5%, or a different business type). The note-departures
+  (POWERMECH, WELENT) and NHPC / ADANIPOWER / ACMESOLAR stay as proposed. (2) Rule-15 ranking: manager asked for the options; **not decided**, options given in chat.
+  (3) POWERINDIA HVDC: "I think HVDC is the main business"; **not applied** (no HVDC split in the pack; unclear whether this means "no separate part" or "separate part"); asked to confirm.
+  (4) ADANIENT: manager asked for the Q2 deck. Re-ran `gapfill` (screener.in): **still not posted** (concall only), so no deck; INDIACEM skipped (same as UltraTech); MARINE Defence line and concall skipped for now.
+  (5) "whatever looks best": WELENT Mukarba Chowk gain stripped from EBITDA and the earnings used for P/E; DIACABS receivables read as a separate line, not netted into EV; WABAG Yanbu held out of order_book_cover until checked.
+  (6) Net debt conflicts: deck number wins (CLAUDE.md rule); figure written into `needs_input` for CEMPRO, POWERMECH, MARINE, JKCEMENT, LODHA, DIACABS; GMRAIRPORT has no deck, so the Mar-26 balance sheet figure (broker p.6) is used and the 35.8x EV/EBITDA basis is to be checked.
+- **Slip, repaired:** `rebal.py gapfill --tickers ADANIENT` does NOT limit the run to that ticker (`--tickers` adds to holdings + watchlist): it re-ran 36 names, rewrote
+  `stage2/screener_fill.csv`, the `screener_fill` block of `status.yaml` (111 -> 36 names) and the `pulled_on` date in 36 `stocks/*/screener/Q2FY27/manifest.json`. No file was downloaded
+  (no new untracked files). Restored: manifests and `screener_fill.csv` from git (all were clean at session start), `status.yaml` from a copy taken just before the run. Verified: the block reads ran_at 2026-12-10, 111 names. Lesson: do not use `gapfill --tickers` to refetch one name.
+- Files: config/stock_profiles/{WELENT,DIACABS,WABAG,CEMPRO,POWERMECH,MARINE,JKCEMENT,GMRAIRPORT,LODHA,SUZLON,POWERICA}.yaml; review_sheet.html rebuilt; profile_check: 132 profiles, 0 parse failures, same 9 old issues.
+
+## R7 (rule 15, option B chosen) | 2026-12-13 | waiting for manager (S4 approvals; HVDC question open)
+- Manager chose **option B** for items with no % base: a from-zero ACTUAL item (already reporting revenue, profit or booked orders) ranks first, like a loss-to-profit swing;
+  targets, guides and plans rank after the measured changes. Applied by the master (no agents), item order only, text untouched, checked that the same items are present:
+  - from-zero actual moved up: TARIL (first-ever nuclear order -> 1), INDUSTOWER (Africa tower roll-out -> 1), GMRAIRPORT (Vizag start-up -> 3, after the two loss-to-profit items);
+  - targets/plans moved down: LODHA (annuity target 9x, FY27 pre-sales guide), HFCL (defence FY28 target, FY27 growth guide), ACMESOLAR (2030 targets, FY27 BESS target), TARIL (backward-integration target, Changodar capex),
+    WELENT (Pune-Shirur not yet started, FY27 order target), MARINE (Goa capacity "triple" expectation), STLTECH (capex plan below the margin target);
+  - the other 14 profiles already satisfied B (e.g. RRKABEL FMEG and DIACABS data-centre cables were already first). Judgement calls left as they were: LODHA NCR pilot (JDAs signed, no revenue yet, so tail), ADANIENT copper utilisation guide, NHPC Kamala/Subansiri.
+- Checks: profile_check 132 profiles, 0 parse failures, same 9 old issues; review sheet rebuilt.
+- Still open: POWERINDIA HVDC (separate part or not); S4 approval of each of the 25.

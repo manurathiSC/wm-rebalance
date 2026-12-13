@@ -19,12 +19,12 @@ segments:
   - {name: "EIMCO Elecon (India) Ltd stake", what_it_does: "reclassified from associate to financial asset w.e.f. 23 Apr 2025; the pack does not say what it does", share: "not_in_document", base: "n/a", source: "deck p.18 footnote ***"}
   - {name: "Overseas acquisitions (under evaluation, none announced)", what_it_does: "small and medium companies in America and Europe, supplied and supported from India; no target size stated", share: "n/a", base: "n/a", source: "concall: Plan_ELECON_Q2FY27 (inorganic bullets)"}
 company_leads_with:
+  - {fact: "Overseas export order inflow H1 Rs 420 cr vs Rs 291 cr a year earlier (d: 420 / 291 = +44%); Q2 Rs 230 cr vs Rs 172 cr (d: +34%)", period: "H1 FY27 / Q2 FY27", base: "exports (management figure, not in deck)", source: "concall: Pos_ELECON_Q2FY27 (Overseas Expansion bullet)"}
+  - {fact: "MHE order intake Rs 438 cr in H1 (+34.8% YoY) and Rs 253 cr in Q2 (+32.5%)", period: "H1 FY27 / Q2 FY27", base: "MHE division", source: "deck p.14, p.16"}
   - {fact: "Open order book Rs 1,635 cr at 30-Sep-26, +33.4% YoY vs Rs 1,226 cr. Gear Rs 1,056 cr (+37.0%), MHE Rs 579 cr (+27.3%)", period: "30-Sep-26", base: consolidated, source: "deck p.16; Gear p.13; MHE p.14"}
-  - {fact: "MHE order intake Rs 253 cr in Q2 (+32.5% YoY) and Rs 438 cr in H1 (+34.8%)", period: "Q2 FY27 / H1 FY27", base: "MHE division", source: "deck p.14, p.16"}
-  - {fact: "Gear EBIT Rs 108 cr in Q2, +27.2%; EBIT margin 22.1%, +290 bps. Gear order intake Rs 493 cr in Q2, -0.8% YoY (flat)", period: "Q2 FY27", base: "Gear division", source: "deck p.13"}
-  - {fact: "Overseas export order inflow Rs 230 cr in Q2 vs Rs 172 cr a year earlier (d: +34%); H1 Rs 420 cr vs Rs 291 cr", period: "Q2 FY27 / H1 FY27", base: "exports (management figure, not in deck)", source: "concall: Pos_ELECON_Q2FY27 (Overseas Expansion bullet)"}
-  - {fact: "Consolidated Q2 revenue Rs 639 cr, +10.5% YoY; EBITDA Rs 148 cr, +17.7%; EBITDA margin 23.1%, +140 bps", period: "Q2 FY27", base: consolidated, source: "deck p.10, p.18"}
   - {fact: "Overseas revenue (exports and overseas subsidiaries) Rs 159 cr in Q2, +30.6% YoY; 27% of H1 FY27 revenue (Rs 309 cr)", period: "Q2 FY27; H1 FY27", base: consolidated, source: "deck p.11 (Q2); deck p.15 (H1 split)"}
+  - {fact: "Gear EBIT Rs 108 cr in Q2, +27.2%; EBIT margin 22.1%, +290 bps. Gear order intake Rs 493 cr in Q2, -0.8% YoY (flat)", period: "Q2 FY27", base: "Gear division", source: "deck p.13"}
+  - {fact: "Consolidated Q2 revenue Rs 639 cr, +10.5% YoY; EBITDA Rs 148 cr, +17.7%; EBITDA margin 23.1%, +140 bps", period: "Q2 FY27", base: consolidated, source: "deck p.10, p.18"}
   - {fact: "H1 FY27 revenue Rs 1,160 cr, +11.1% vs ADJUSTED H1 FY26 Rs 1,043 cr (excl. Rs 25 cr arbitration income); +8.5% vs reported Rs 1,069 cr", period: "H1 FY27", base: consolidated, source: "deck p.10, p.12, p.18"}
   - {fact: "P-17 Bravo defence order: budgetary offers submitted, final ordering deferred; award expected around the start of FY29 after the next RFP step; Elecon expected as single bidder, 2-3 years execution", period: "next financial year", base: "defence (Indian Navy follow-on to P-17 Alpha)", source: "concall: Plan_ELECON_Q2FY27 (P-17 Bravo bullets)"}
 kpis:
@@ -50,7 +50,18 @@ guidance:
   - {item: "Three-year capex programme. Amount not in this document", status: not_in_this_document, value: null, source: "deck (whole): no capex amount; concall: Plan_ELECON_Q2FY27 'three-year capital expenditure program remains on track' (no figure)"}
   - {item: "Overseas acquisitions. Target size not given", status: none_stated_by_company, value: null, source: "concall: Plan_ELECON_Q2FY27 (inorganic bullets: 'no further detail on target size')"}
   - {item: "P-17 Bravo award timing. Perimeter: defence order to Elecon", status: given, value: "award expected around the start of FY29", source: "concall: Plan_ELECON_Q2FY27 (P-17 Bravo bullets)"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step R7, 2026-12-13"
+  primary: [pe_on_5y_avg_eps, open_order_book_growth]
+  cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
+  not_used: ["pe_ltm alone (flatters at a cycle peak; Elecon's own EPS history swings with one-offs such as the arbitration income and the EIMCO revaluation gain)", "pb (equipment maker; book value is not the earning base)"]
+  reason: "Gear (the larger division) is an industrial equipment maker, so P/E on the 5-year average EPS read with order growth fits; the order book is disclosed, so order growth is used and the end-market-sales fallback in the note is not needed."
+  follows: "infra/capital_goods note section 4 (default kept; order book is disclosed, so order growth is used)"
+  sotp_parts:
+    - {part: "Gear division (industrial gearboxes; equipment maker)", method: "earnings multiple on Gear EBIT, read with the Gear order book", input: "not_in_profile (divisional EBIT and order book are on deck p.13, not yet in valuation_inputs)"}
+    - {part: "MHE division (project-based bulk handling; closer to order_book_contractor per template_fit_reason)", method: "order-book cover with an earnings multiple on MHE EBIT", input: "not_in_profile (divisional EBIT and order book are on deck p.14, not yet in valuation_inputs)"}
+  needs_input: ["open_order_book_growth: order book and intake are in kpis (deck p.10, p.16); growth rate not computed by code", "sotp_parts: divisional EBIT for Gear and MHE and a peer multiple for each; manager to decide whether a two-part view is wanted or the group P/E is enough", "ev_ebitda_ttm: code uses FY26 EBITDA (no 4 consecutive quarters) and 31-Mar-26 net cash; deck has a 30-Sep-26 balance sheet with lease liabilities counted in debt (deck p.17 note 3) and large current investments, so the net cash definition is not set", "40% power/infra end-market gate (note section 5): not stated as a share of revenue in the pack; deck p.29-p.30 list end-user industries only", "share count: implied only (profile valuation_inputs); not stated in the pack"]
 valuation_inputs:
   - {fact: "Implied share count: Q2 FY27 PAT Rs 96 cr / EPS Rs 4.29 = 22.4 cr shares (d)", share_count: "not stated in pack; no fundraise seen in pack, so count is current", source: "deck p.18"}
   - {fact: "Cash Rs 125 cr; bank balances other than cash Rs 172 cr; current investments Rs 687 cr; non-current investments Rs 229 cr", balance_sheet_date: "30-Sep-26", base: consolidated, source: "deck p.19"}
@@ -73,4 +84,3 @@ break_signals:
 web_facts: []
 flags:
   - {type: guidance_conflict, detail: "FY27 revenue growth about 15% full year (Plan, OverallSummary) vs 15% for H2 only (Plan), about +12% full year."}
-  - {type: net_cash_mismatch, detail: "Net cash about Rs 700 cr (concall) vs Rs 623-852 cr from the deck p.19 balance sheet; deck defines no net cash."}

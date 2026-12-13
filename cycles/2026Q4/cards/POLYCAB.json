@@ -33,9 +33,9 @@
    "kpi": "EBITDA margin",
    "kpi_id": "ebitda_margin",
    "shared": true,
-   "mark": "A",
+   "mark": "R",
    "number": "14.4%",
-   "guidance_or_trend": "py 15.8% (-1.4 pp d); pq 13.8% (+0.6 pp d); H1 14.1% vs 15.2%; W&C guided band 11-13% longer term (segment); lower YoY two quarters running vs above guided band: mixed",
+   "guidance_or_trend": "py 15.8% (-1.4 pp d); pq 13.8% (+0.6 pp d); H1 14.1% vs 15.2%; Q1 FY27 13.8% vs 14.5% (d); lower YoY two quarters running = R; the 11-13% band is a W&C segment guide, not a consolidated guidance",
    "source": "ppt_Oct_2026.txt p.15, 2026-10; guidance_w_c_margin concall 2026-10-19"
   },
   {
@@ -78,9 +78,9 @@
    "kpi": "EBITDA margin, H1",
    "kpi_id": "ebitda_margin_h1",
    "shared": false,
-   "mark": "A",
+   "mark": "R",
    "number": "14.1%",
-   "guidance_or_trend": "py 15.2% -1.1 pp (d)",
+   "guidance_or_trend": "py 15.2% -1.1 pp (d); same reading as the quarter (lower YoY two quarters running)",
    "source": "ppt p.15"
   },
   {
@@ -227,9 +227,9 @@
     "quote": "",
     "source": "W&C 84% of revenue (news 2026-10-16, pack s.8); FMEG 10.0% (d, deck p.9/p.4); no written inclusion_test in config/sectors/infra.yaml"
    },
-   "mechanical_call": "HOLD",
-   "rule_fired": "no core KPI R, no hard check fails, no listed governance event",
-   "call": "HOLD",
+   "mechanical_call": "HOLD-REVIEW",
+   "rule_fired": "one core KPI R (ebitda_margin, shared: worse YoY two quarters running); no hard check fails, no listed governance event",
+   "call": "HOLD-REVIEW",
    "deviation_reason": "",
    "why": "Revenue and PAT at records, no guidance cut, FMEG EBIT margin 10.1% above its FY30 EBITDA aspiration, net cash up Rs 15,783 mn YoY (d).",
    "worry": "Margin lower YoY two quarters while growth is copper-led, working capital resting on letters of credit, F&O exclusion due 30-Dec-2026.",

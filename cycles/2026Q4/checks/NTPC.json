@@ -1,16 +1,8 @@
 {
  "ticker": "NTPC",
- "verdict": "fail",
- "checked_numbers": 72,
- "issues": [
-  {
-   "check": 12,
-   "where": "Guidance and earnings quality, first bullet: deck p.21 \"commissioning expected to commence from June 2027\" (per the row note)",
-   "problem": "12c: text in quotation marks is attributed to deck p.21 but is not the deck's wording. It is the pack row note's paraphrase. The '(per the row note)' tag does not make it the deck's words.",
-   "evidence": "ppt_Nov_2026.txt p.21 prints: 'Commissioning is expected to commence from June 27 onwards.' The B row note (guidance_battery_storage) reads 'deck p.21 says commissioning expected to commence from June 2027'.",
-   "fix": "Quote the deck exactly (\"Commissioning is expected to commence from June 27 onwards\", deck p.21), or drop the quotation marks and paraphrase."
-  }
- ],
+ "verdict": "pass",
+ "checked_numbers": 84,
+ "issues": [],
  "flags": [
   {
    "check": 2,
@@ -19,13 +11,23 @@
   },
   {
    "check": 2,
+   "where": "regulated_equity (A)",
+   "note": "A rests on one comparator (-1.6% YoY, py 94,454; pq and pye not disclosed) and a qualitative guide. The rule's R test (worse YoY two quarters running) cannot be run, so A follows the rule, but regulated_equity is a core KPI: if the manager reads the fall as R, two core KPIs would be R (rule: EXIT). Card states the reason; no change needed."
+  },
+  {
+   "check": 2,
    "where": "capacity_under_construction (A); standalone_revenue (A)",
-   "note": "capacity_under_construction rests on the rounded '37 GW pipeline' text in the Q1 summary (pack s.4), a thin but cited basis. standalone_revenue is A at -8.8% YoY (H1 line only) while EBITDA and PAT down similar amounts are R. Non-core."
+   "note": "capacity_under_construction rests on the rounded '37 GW pipeline' text in the Q1 summary (pack s.4), a thin but cited basis (passes 12a). standalone_revenue is A at -8.8% YoY (H1 line only) while EBITDA and PAT down similar amounts are R. Non-core."
+  },
+  {
+   "check": 1,
+   "where": "The story, item 1: 'Khavda connectivity clears (guided \"largely resolved by mid-July next year\")'",
+   "note": "The quoted words are verbatim from the Plan file, but there they refer to NTPC Green's connectivity and curtailment constraints; Khavda full connectivity is guided to November 2027 (card line on renewable_connectivity_pct and trigger 3 state this correctly). The pack's own guidance row id also joins them, so not an issue; wording only."
   },
   {
    "check": 12,
    "where": "Data gaps last bullet; Guidance first bullet",
-   "note": "The profile (section A) gives 'no thermal addition' and the battery timing (deck June 2027) as facts and names the three Q2 profit versions under not_used. The card lists these as 'sources that differ and are not resolved'. It reopens them mildly and adds no new numbers; flag only (12d would be an issue only if shown as an open conflict against the profile's settled value)."
+   "note": "The profile (section A) gives 'no thermal addition' and the battery timing (deck June 2027) as facts and names the three Q2 profit versions under not_used. The card lists these as 'sources that differ and are not resolved' but also reasons through each (the 'no thermal' line can only cover the rest of the year; deck figure used for profit). It adds no new numbers; flag only. The first-check issue (battery quote) is fixed: the card now quotes deck p.21 exactly ('Commissioning is expected to commence from June 27 onwards')."
   },
   {
    "check": 10,
@@ -35,7 +37,7 @@
   {
    "check": 10,
    "where": "Valuation block",
-   "note": "Section-C numbers on the card match section C (mcap, P/B 1.60, P/E 10.94 and 15.43, dividend yield 2.77, EV/EBITDA 10.35, net debt 2,43,120). Valuation is not used as a mark or a reason for a call; no peer comparison. 'proposed' print not flagged per manager note."
+   "note": "Section-C numbers on the card match section C (mcap, price, P/B 1.60, P/E 10.94 and 15.43, LTM EPS 1.41x, dividend yield 2.77, EV/EBITDA 10.35, net debt 2,43,120, TP upsides 10.3/19.3/25.5%). Valuation is not used as a mark or a reason for a call; no peer comparison. 'proposed' print not flagged per manager note (valuation approved 2026-12-12 after the card was written)."
   }
  ]
 }

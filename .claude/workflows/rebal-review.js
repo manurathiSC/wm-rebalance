@@ -32,6 +32,7 @@ export const meta = {
 // args.fix_only    wave1, optional [tickers], each also in reuse_cards: the first-pass check already FAILED and its file
 //                  (cycles/<c>/checks/<T>.json) is on disk; start no checker, go straight to one fix + one recheck.
 //                  For a run stopped by the spend limit during the fix rounds (R3, 12-Dec-2026). The caller checks the files.
+// args.fix_note    optional object {TICKER: "text"}: added to that ticker's fix prompt (e.g. a manager decision the fix must carry).
 // Order (map steps 11-13, 10-Dec): packs and kpi_values.csv exist BEFORE this runs (rebal.py card-pack / kpi-fetch). Cards do not
 // read a sub-sector view; the sub-sector agent reads the workbook + note + its group's cards (it builds its own pack first).
 const A = args || {}
@@ -96,7 +97,8 @@ function checkPrompt(t, second) {
 }
 function fixPrompt(t) {
   return `${BASE}\nBrief: agents/stock_card.md.\nThe checker failed the card for ${t}. Read cycles/${C}/checks/${t}.json and fix ` +
-    `every listed issue in cycles/${C}/cards/${t}.md and .json, changing nothing else. Return the summary object.`
+    `every listed issue in cycles/${C}/cards/${t}.md and .json, changing nothing else. Return the summary object.` +
+    ((A.fix_note && A.fix_note[t]) ? `\nManager decision to carry in the card: ${A.fix_note[t]}` : '')
 }
 
 async function cardAndCheck(s, lenses, phase) {

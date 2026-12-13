@@ -38,9 +38,9 @@ the step, and the `reuse_cards` / `skip_checks` options (step R1) keep finished 
 | R2 | Wave 1a: the 6 missing holding cards + their checks | R1 | - | done | 2026-12-12 |
 | R3 | Wave 1b: checks on the 19 finished cards | R2 | - | done | 2026-12-12 |
 | R4 | Wave 1c: 11 sub-sector agents (views, ranks, shortlists) | R3 | - | done | 2026-12-12 |
-| R5 | G2 page: one line per holding; `assemble` | R4 | **G2 (S3)** | waiting for manager (G2 sign-off) | 2026-12-12 |
-| R6 | Funnel + shortlist review | R5 | **shortlist** | todo | |
-| R7 | S4: upgrade the shortlisted names' profiles | R6 | **S4** | todo | |
+| R5 | G2 page: one line per holding; `assemble` | R4 | **G2 (S3)** | done | 2026-12-13 |
+| R6 | Funnel + shortlist review | R5 | **shortlist** | done | 2026-12-13 |
+| R7 | S4: upgrade the shortlisted names' profiles | R6 | **S4** | waiting for manager (S4) | 2026-12-13 |
 | R8 | Wave 2 data: pull, gapfill, quarterly, packs for the shortlist | R7 | - | todo | |
 | R9 | Wave 2 agents: candidate cards + checks + portfolio briefs | R8 | **G3 (S5)** | todo | |
 | R10 | `/rebal-log` per portfolio; Drive copy on OK | R9 | - | todo | |

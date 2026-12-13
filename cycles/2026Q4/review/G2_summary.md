@@ -5,8 +5,8 @@ Source: `cycles/2026Q4/cards/*.json` (built 2026-12-11 / 12), banner from `stage
 No weights are suggested. "rule" = what the call rules say when it differs from the card's call. Triggers are the card's first trigger; each card has 3.
 All numbers are from the cards (document + page there). Valuation is context only and never a reason for a call.
 
-**Count:** Infra: 9 HOLD, 6 HOLD-REVIEW, 0 EXIT. AI & DC: 6 HOLD, 8 HOLD-REVIEW (4 of them "rule: EXIT"), 0 EXIT.
-**Checks:** 25 stocks checked; 21 pass, 4 fail after the fix round (NTPC, POLYCAB, ULTRACEMCO, SCHNEIDER; see open items).
+**Count:** Infra: 8 HOLD, 7 HOLD-REVIEW, 0 EXIT. AI & DC: 6 HOLD, 8 HOLD-REVIEW (4 of them "rule: EXIT"), 0 EXIT.
+**Checks:** 25 stocks checked; all 25 pass. NTPC, POLYCAB, ULTRACEMCO and SCHNEIDER were re-fixed and re-checked on 2026-12-13 (run `wf_dcab3ebd-276`). Manager answers to the open items are in the section at the bottom.
 
 ## Infra (SCTR_0005)
 
@@ -21,12 +21,12 @@ All numbers are from the cards (document + page there). Valuation is context onl
 | KEI | HOLD | | H1 growth +30.9%, guidance kept, no R, net cash | Q3 EBITDA margin below about 11%: 14-Feb-2027 | none | pass |
 | LT | HOLD-REVIEW | = | core KPI R: EBITDA margin down YoY two quarters (8.7% vs 10.0%); Q2 profit helped by other income | Q3 group margin below 8.7% or PPM below 7.0%: 14-Feb-2027 | none | pass |
 | NCC | HOLD | | revenue and margin at or above guide; but H1 CFO Rs -100 cr and net debt +38.1% since March | net debt and cash worse again at Q3: 14-Feb-2027 | none | pass |
-| NTPC | HOLD-REVIEW | = | core KPI R: capacity addition guide cut 9.5 to about 8 GW; standalone EBITDA, PAT down two quarters | guide cut again at Q3 with capacity_gw R a second quarter: 14-Feb-2027 | none | **fail (1)** |
-| POLYCAB | HOLD | see open item | records in revenue and PAT, no guidance cut, net cash; checker says EBITDA margin should be R | Q3 consolidated margin below 13.8%: 14-Feb-2027 | none | **fail (2)** |
+| NTPC | HOLD-REVIEW | = | core KPI R: capacity addition guide cut 9.5 to about 8 GW; standalone EBITDA, PAT down two quarters | guide cut again at Q3 with capacity_gw R a second quarter: 14-Feb-2027 | none | pass |
+| POLYCAB | HOLD-REVIEW | = (manager, 2026-12-13) | core KPI R: EBITDA margin lower YoY two quarters (14.4% vs 15.8%); records in revenue and PAT, no guidance cut, net cash | Q3 consolidated margin below 13.8%: 14-Feb-2027 | none | pass |
 | POWERGRID | HOLD | | every graded core mark G or A; capex guide raised | Q3 capitalisation below Rs 7,850 cr: 14-Feb-2027 | none | pass |
 | SIEMENS | HOLD-REVIEW | = | core KPI R: EBITDA margin 11.0% vs 12.8%; orders +37.8%, backlog record | Q3 margin below 11.0%: 14-Feb-2027 | none | pass |
 | TECHNOE | HOLD | | revenue +31.4%, margin +3.18 pp, debt-free; 3 of 6 core KPIs not gradable (no concall) | standalone margin below 13% in Q3: 14-Feb-2027 | none | pass |
-| ULTRACEMCO | HOLD-REVIEW | = | core KPI R: EBITDA per tonne missed the Q1 guide; net debt +41.6% since March | Q3 EBITDA/t below year-ago or below Rs 974: 14-Feb-2027 | none | **fail (1)** |
+| ULTRACEMCO | HOLD-REVIEW | = | core KPI R: EBITDA per tonne missed the Q1 guide; net debt +41.6% since March | Q3 EBITDA/t below year-ago or below Rs 974: 14-Feb-2027 | none | pass |
 
 ## AI & DC (SCNM_0027)
 
@@ -42,12 +42,16 @@ All numbers are from the cards (document + page there). Valuation is context onl
 | KEI | HOLD-REVIEW | **EXIT** | tier low, DC is a named end-market with no order, MW or share; marks sound | no named DC order or DC share at Q3: 14-Feb-2027 | none | pass |
 | KRN | HOLD | | DC revenue Rs 18 cr to Rs 116 cr YoY; cash absorbed by growth, Q2 margin 15.27% (py 19.90%) | Q3 margin below 13.27%: 14-Feb-2027 | none | pass |
 | NETWEB | HOLD-REVIEW | = | hard check: liquidity 88.1 days vs 90; AI revenue growing, top 10 customers 85.2% | cash conversion cycle above 110 days: 14-Feb-2027 | HOLD-REVIEW: fails liquidity_check_pass (88.14 vs 90) | pass |
-| SCHNEIDER | HOLD-REVIEW | = | core KPI R: EBITDA margin 8.4% vs 13.6%; inflow and backlog +50% YoY; tier medium (borderline, proposed) | Q3 margin below 8.4% and H2 leverage statement withdrawn: 14-Feb-2027 | none | **fail (1)** |
+| SCHNEIDER | HOLD-REVIEW | = | core KPI R: EBITDA margin 8.4% vs 13.6%; inflow and backlog +50% YoY; tier medium (borderline, proposed) | Q3 margin below 8.4% and H2 leverage statement withdrawn: 14-Feb-2027 | none | pass |
 | SIEMENS | HOLD-REVIEW | = | core KPI R: EBITDA margin; DC 8-10% of SI orders (about 5% of group), tier medium proposed | Q3 call: DC share below 8% or none given: 14-Feb-2027 | none | pass |
 | TDPOWERSYS | HOLD | | orders, revenue, margin beat trend and guide; DC named but unquantified, tier medium on B-grade evidence | Q3 sales below Rs 725 cr or FY27 guide Rs 2,900-3,000 cr cut: 14-Feb-2027 | none | pass |
 | TECHNOE | HOLD-REVIEW | **EXIT** | tier low, no dated DC order; 24 MW live, capex Rs 658 cr, no DC revenue disclosed | no dated, valued DC order at Q3: 14-Feb-2027 | none | pass |
 
-## Open items for the manager (sign G2 after deciding these)
+## Open items for the manager: answers of 2026-12-13 (items 1-6 below as put to the manager)
+
+**Answers:** (1) keep HOLD-REVIEW for all four "rule: EXIT" lines. (2) BHARTIARTL: exception, reading recorded in the log (kept HOLD, EXIT rule not applied). (3) POLYCAB: HOLD-REVIEW (card changed). (4) re-run the four failing cards: done, all pass. (5) CUMMINSIND: hold the call and treat the margin fall as the sector's cycle as well. (6) the smaller items: OK.
+
+### The items as put
 
 1. **The four "rule: EXIT" lines** (CGPOWER, GVT&D, KEI, TECHNOE in AI & DC): all are theme-fit tier "low" with no dated DC order. Cards show HOLD-REVIEW per S2 decision 4 (CGPOWER). The AI & DC EXIT rule is still DRAFT; GVT&D's and KEI's cards say the two-quarter order window may not be fully covered by the pack. Keep HOLD-REVIEW for all four, or decide each?
 2. **BHARTIARTL tier basis:** "medium" rests on Nxtra MW (200-250 MW, land for 400-500 MW). If the tier is set on revenue share and Nxtra is under 5%, it is low and the rule reads EXIT (so HOLD-REVIEW). Which basis?

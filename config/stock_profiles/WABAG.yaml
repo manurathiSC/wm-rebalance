@@ -23,15 +23,17 @@ segments:
   - {name: "Blue Seed (start-up investment initiative)", what_it_does: "first investment committed to Nimble Vision (IoT water infrastructure); exploring further start-up investments", share: "not_in_document", base: "n/a", source: "deck p.15"}
   - {name: "Digital and AI operations (pilots)", what_it_does: "AI operations and decision support at Koyambedu TTRO and Bahrain AMAS plant; AI NRW reduction pilot at GNN TTRO; no revenue or capex figure", share: "not_in_document", base: "n/a", source: "deck p.15; concall: Plan_WABAG_Q2FY27 (AI knowledge platforms)"}
 company_leads_with:
-  - {fact: "H1 FY27 order intake Rs 5,191 cr excluding framework orders (deck); the two Mega orders were RIL Jamnagar (201 MLD SWRO plus 72 MLD remineralisation) and MEWRE Kuwait (272 MLD SWRO, debut in Kuwait); 51% of intake outside India (d) 26,713 / 51,908", period: "H1 FY27", base: "not stated", source: "deck p.6; deck p.29; concall: OverallSummary_WABAG_Q2FY27 (intake above Rs 5,200 cr, rounded)"}
-  - {fact: "Order book Rs 20,207 cr, first time above Rs 20,000 cr; up about Rs 3,859 cr in H1 (d) 20,207 - 16,348 (opening per deck p.30)", period: "H1 FY27", base: "not stated", source: "deck p.5; deck p.30; concall: OverallSummary_WABAG_Q2FY27"}
-  - {fact: "H1 revenue Rs 18,870 mn, +20.3% (+Rs 3,185 mn); Q2 revenue Rs 10,002 mn, +19.9%", period: "H1 FY27 and Q2 FY27", base: consolidated, source: "deck p.6; deck p.19"}
-  - {fact: "H1 EBITDA Rs 2,608 mn, +20.7% (+Rs 447 mn); margin 13.8% (H1 FY26 13.8%, flat); this EBITDA includes a forex gain of Rs 570 mn (H1 FY26: Rs 176 mn)", period: "H1 FY27", base: consolidated, source: "deck p.19; deck p.6"}
+  # sorted by % change, largest first (rule 18e); order intake ranked on its size against the opening backlog (no prior-year intake in the pack)
+  - {fact: "Forex gain inside EBITDA Rs 570 mn in H1 FY27 against Rs 176 mn in H1 FY26, +224% (d) 570 / 176 - 1; Q2 FY27 Rs 202 mn against Rs 312 mn in Q2 FY26, -35% (d) 202 / 312 - 1", period: "H1 FY27", base: consolidated, source: "deck p.19"}
+  - {fact: "Net cash excl HAM Rs 11,442 mn (Rs 10,361 mn incl HAM), +69.4% against Q2 FY26 Rs 6,753 mn (d) 11,442 / 6,753 and +20.4% against Q4 FY26 Rs 9,500 mn (d) 11,442 / 9,500; net cash positive for the 15th consecutive quarter. Chart labels on p.18 are scrambled: periods mapped by the sum test (cash less borrowing equals net cash in every column, e.g. 12,104 - 661 = 11,443) and by the FY26 balance-sheet cash (10,591 vs 10,592 on p.21); the Q2 FY26 column is uncertain", period: "30 Sep 2026 (H1 FY27)", base: "not stated", source: "deck p.6; deck p.18; deck p.21; deck p.5"}
+  - {fact: "Order book Rs 20,207 cr, first time above Rs 20,000 cr; +37% YoY (deck p.28 'Order Backlog Growth (YoY) 37%'; (d) 202,071 / 147,643 = +36.9%, where 147,643 = 92,101 + 55,542 EPC and O&M H1 FY26 from the p.28 charts, mapping inferred and matching the stated EPC +49% p.26 and O&M +17% p.27); up Rs 3,584 cr from the opening Rs 16,624 cr (d) 202,071 - 166,235 mn (opening per deck p.31). Figure excludes framework orders (footnote p.30). The deck roll-forward 166,235 + 51,908 - 18,682 = 199,461 mn is Rs 2,610 mn below the stated closing; the deck does not explain the gap", period: "H1 FY27", base: "not stated", source: "deck p.5; deck p.28; deck p.30; deck p.31; concall: OverallSummary_WABAG_Q2FY27"}
+  - {fact: "H1 FY27 order intake Rs 5,191 cr excluding framework orders (footnote p.29), equal to 31.2% of the opening backlog (d) 51,908 / 166,235; the two Mega orders were RIL Jamnagar (201 MLD SWRO plus 72 MLD remineralisation) and MEWRE Kuwait (272 MLD SWRO, debut in Kuwait); 51% of intake outside India (d) 26,713 / 51,908", period: "H1 FY27", base: "not stated", source: "deck p.6; deck p.29; deck p.31; concall: OverallSummary_WABAG_Q2FY27 (intake above Rs 5,200 cr, rounded)"}
   - {fact: "H1 PAT Rs 1,947 mn, +29.3% (+Rs 441 mn); Q2 PAT Rs 1,046 mn, +23.3%; PAT margin 10.3%", period: "H1 FY27", base: consolidated, source: "deck p.19; deck p.6"}
+  - {fact: "H1 EBITDA Rs 2,608 mn, +20.7% (+Rs 447 mn); margin 13.8% (H1 FY26 13.8%, flat); this EBITDA includes the forex gain in the first item", period: "H1 FY27", base: consolidated, source: "deck p.19; deck p.6"}
+  - {fact: "H1 revenue Rs 18,870 mn, +20.3% (+Rs 3,185 mn); Q2 revenue Rs 10,002 mn, +19.9%", period: "H1 FY27 and Q2 FY27", base: consolidated, source: "deck p.6; deck p.19"}
   - {fact: "O&M revenue Rs 3,301 mn, +13% (+Rs 382 mn (d)); O&M share of segment revenue 17.7% against a medium-term target of 20%", period: "H1 FY27", base: "segment (group)", source: "deck p.25; deck p.27; deck p.17; concall: Plan_WABAG_Q2FY27 (20% target)"}
-  - {fact: "Net cash excluding HAM Rs 11,442 mn (Rs 10,361 mn including HAM); net cash positive for the 15th consecutive quarter", period: "30 Sep 2026 (H1 FY27)", base: "not stated", source: "deck p.6; deck p.18; deck p.5"}
 kpis:
-  - {id: order_book_cr, name_in_document: "Closing backlog (Rs cr) (EPC and O&M)", unit: "Rs cr", disclosed: yes, where: "deck p.6; deck p.30; deck p.5", kind: own, latest: {value: 20207, period: "H1 FY27 (30 Sep 2026 assumed; page has no date)", base: "not stated", source: "deck p.30"}}
+  - {id: order_book_cr, name_in_document: "Closing backlog (Rs cr) (EPC and O&M; page footnote: Excludes Framework)", unit: "Rs cr", disclosed: yes, where: "deck p.6; deck p.30; deck p.5", kind: own, latest: {value: 20207, period: "H1 FY27 (30 Sep 2026 assumed; page has no date)", base: "not stated", source: "deck p.30"}}
   - {id: order_intake_h1_cr, name_in_document: "Order intake (Rs cr, excl framework)", unit: "Rs cr", disclosed: yes, where: "deck p.6; deck p.29", kind: own, latest: {value: 5191, period: "H1 FY27", base: "not stated", source: "deck p.29"}}
   - {id: revenue_h1_mn, name_in_document: "Revenue from operations (Rs mn)", unit: "Rs mn", disclosed: yes, where: "deck p.6; deck p.19", kind: own, latest: {value: 18870, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
   - {id: ebitda_margin_h1, name_in_document: "EBITDA margin (%)", unit: "%", disclosed: yes, where: "deck p.6; deck p.19", kind: own, latest: {value: 13.8, period: "H1 FY27", base: consolidated, source: "deck p.19"}}
@@ -55,11 +57,30 @@ guidance:
   - {item: "Bangladesh project", status: given, value: "about six months delay, no margin impact, payments on time", source: "concall: Plan_WABAG_Q2FY27; perimeter: single project"}
   - {item: "Indosol (India) projects", status: given, value: "remaining 100 acres to be secured in about a quarter; 1 GW project near commissioning", source: "concall: Plan_WABAG_Q2FY27; perimeter: Indosol projects"}
   - {item: "Wriddhi 2.0 (next five-year strategy)", status: given, value: "to be unveiled at the investor meet in May 2027", source: "concall: Plan_WABAG_Q2FY27; perimeter: group"}
-valuation: TO_BE_SET
+valuation:
+  status: proposed
+  set_by: "sonnet, step B3 (runbook R7), 2026-12-13"
+  primary: [order_book_cover, pe_ltm]
+  cross_check: [ev_ebitda_ttm, pe_on_5y_avg_eps, working_capital_days]
+  not_used: ["pb (asset-light EPC and O&M; book value is not the earning base)", "ev_ebitda_ttm as the main measure (reported EBITDA includes a forex gain, and net debt, EBITDA period and market cap sit on three different dates)"]
+  reason: "Water EPC billed against an order book, with an annuity-like O&M stream; order-book cover shows how long the book feeds revenue and P/E reads the earnings, with the forex gain in H1 earnings kept in view."
+  follows: "infra/water note section 4 (default order_book_contractor kept)"
+  sotp_parts:
+    - {part: "O&M (recurring service, about 18% of H1 FY27 segment revenue)", method: "separate earnings multiple on O&M profit (water note: O&M share can support a higher multiple on that part)", input: "O&M revenue and backlog (segments line, deck p.25; valuation_inputs O&M backlog, deck p.30); O&M profit not_in_profile"}
+    - {part: "HAM and BOOT projects (owner-operator exposure)", method: "equity invested in the projects, net of HAM borrowing", input: "HAM net borrowing (valuation_inputs, deck p.18); equity invested not_in_profile"}
+  needs_input:
+    - "order_book_cover: not computed by code; order book is in valuation_inputs (deck p.30) but a full-year or trailing revenue base is not in the profile (only H1 FY27 revenue)"
+    - "working_capital_days: not computed by code; the company measure is the nwc_days KPI (deck p.6) and the water note says broker receivable-day definitions differ, so state the definition used"
+    - "ev_ebitda_ttm: EBITDA is the FY26 fallback (no four consecutive quarters), net debt is 31-Mar-26 and the latest cash (30-Sep-26) is not used; the code row and the H1 FY27 deck cash differ in date"
+    - "pe_ltm: H1 FY27 PAT includes the forex gain inside EBITDA (deck p.19); ex-forex earnings are not in the profile"
+    - "sotp_parts O&M: segment profit or margin not disclosed in the deck (revenue and backlog only)"
+    - "sotp_parts HAM and BOOT: no revenue, profit or equity-invested figure in the profile"
+    - "Yanbu order status: concall (Plan) says engineering is substantially complete, while the water note cites a broker report of cancellation dated 27-Nov-26; confirm before relying on order_book_cover"
+    - "Yanbu: held out of order_book_cover until the 27-Nov-26 Motilal Oswal cancellation report is checked against the company (decided 2026-12-13)"
 valuation_inputs:
   - {fact: "Market capitalisation Rs 12,854 cr at closing price Rs 2,061 (30 Sep 2026); (d) check 6,23,54,776 x 2,061 = Rs 12,851 cr, within rounding", share_count: "6,23,54,776 as on 30 Sep 2026; no fundraise shown in the pack", source: "deck p.23"}
   - {fact: "Cash and bank balances (consolidated) Rs 12,172 mn; borrowings (consolidated) Rs 1,821 mn; net cash (d) 10,351 mn; deck states 10,361 mn incl. HAM", balance_sheet_date: "H1 FY27 (30 Sep 2026 assumed)", base: consolidated, source: "deck p.21; deck p.6"}
-  - {fact: "Net cash excl HAM Rs 11,442 mn; cash balance excl HAM and HAM net borrowing shown on the slide", balance_sheet_date: "H1 FY27 (30 Sep 2026 assumed)", base: "not stated", source: "deck p.18"}
+  - {fact: "Net cash excl HAM Rs 11,442 mn; cash balance excl HAM Rs 12,104 mn, borrowing excl HAM Rs 661 mn, HAM net borrowing Rs 1,081 mn. Chart labels are scrambled; mapping by the sum test (d) 12,104 - 661 = 11,443 vs 11,442 stated (rounding) and 11,442 - 1,081 = 10,361 incl HAM (p.6 footnote), so the mapping is supported but marked uncertain", balance_sheet_date: "H1 FY27 (30 Sep 2026 assumed)", base: "not stated", source: "deck p.18; deck p.6"}
   - {fact: "Total equity (net worth) Rs 27,553 mn consolidated (FY26 Rs 25,737 mn); standalone Rs 22,582 mn (FY26 Rs 21,082 mn)", balance_sheet_date: "H1 FY27", base: "consolidated and standalone", source: "deck p.21"}
   - {fact: "Trade receivables Rs 25,807 mn (FY26 Rs 25,236 mn); trade payables Rs 11,863 mn (FY26 Rs 12,622 mn)", balance_sheet_date: "H1 FY27", base: consolidated, source: "deck p.21"}
   - {fact: "Order book Rs 20,207 cr, about 4x annual revenue per concall; O&M backlog Rs 6,510 cr (d) 65,098 mn", source: "deck p.30; deck p.17; concall: OverallSummary_WABAG_Q2FY27"}
