@@ -1,0 +1,292 @@
+{
+ "ticker": "ADANIENT",
+ "name": "Adani Enterprises Limited",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass: liquidity % days 96.6102 vs >=90; Rs 10 lakh as % of avg daily value 0.0208 vs <20; of least-traded day 0.06 vs <50; promoter pledge 0.7904 vs <39.4469; total pledged 0.5688 vs <17.1442; MF 6.6159% vs >=2.5; SDP 0.1221 vs <0.2. Soft screens failing (not hard checks): net_income_1y_cagr -29.1183 vs -28.9608, quality_score 0.6324 vs 0.98185",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "DC capacity",
+   "kpi_id": "dc_capacity_mw",
+   "shared": true,
+   "mark": "G",
+   "number": "94.6 MW operational (Nov 2026)",
+   "guidance_or_trend": "guidance 120-150 MW by FY27 exit kept, ~500 MW in following 12-18 months; pq 65.4 MW (d, 94.6 - 29.2), +44.6% QoQ (d); 25.4 to 55.4 MW still to add (d); platform figure",
+   "source": "B row dc_capacity_mw; CALL p.3, p.5"
+  },
+  {
+   "kpi": "Contracted / pre-leased capacity",
+   "kpi_id": "dc_contracted_mw",
+   "shared": true,
+   "mark": "A",
+   "number": "1.2 GW+ cumulative contracted after new 240 MW hyperscale contract; customers not named",
+   "guidance_or_trend": "implied pq 0.96 GW (d) but analyst says 1.2 GW already shown at FY26 end (CALL p.7); 1.4 GW under construction, 1.2 GW tied up; floor figure; no guidance",
+   "source": "B row dc_contracted_mw; CALL p.3, p.7"
+  },
+  {
+   "kpi": "DC revenue / EBITDA",
+   "kpi_id": "dc_revenue_ebitda",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no guidance, py, pq or pye; DC financials promised 'towards the end of the year' (CALL p.14); DC not consolidated",
+   "source": "B row dc_revenue_ebitda not_disclosed; CALL p.14"
+  },
+  {
+   "kpi": "Capex and funding",
+   "kpi_id": "dc_capex_funding",
+   "shared": true,
+   "mark": "A",
+   "number": "funding ~20/80 to 30/70 equity-debt; no capex per MW printed",
+   "guidance_or_trend": "guidance is the ratio itself, nothing to test against; 70-80% debt (d); capex inflation priced into new sign-ups (CALL p.12); H1 equity-accounted investments ~Rs 2,400 cr (analyst figure), 'primarily data center' (mgmt)",
+   "source": "B row dc_capex_funding; CALL p.5, p.12-13"
+  },
+  {
+   "kpi": "EBITDA, consolidated",
+   "kpi_id": "ebitda_consolidated",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 Rs 11,958 cr (record)",
+   "guidance_or_trend": "+56% YoY (company); Q2 operating profit 5,509 vs py 3,307 (+66.6%, d) vs pq 5,019 (+9.8%, d); headline includes other income",
+   "source": "B row ebitda_consolidated; CALL p.2; pack s.2"
+  },
+  {
+   "kpi": "Total income",
+   "kpi_id": "total_income",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 Rs 71,569 cr",
+   "guidance_or_trend": "+62% YoY (company); Q2 sales 37,216 vs py 21,249 and pq 32,924",
+   "source": "B row total_income; CALL p.2; pack s.2"
+  },
+  {
+   "kpi": "PBT continuing",
+   "kpi_id": "pbt_continuing",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 Rs 3,297 cr (low weight)",
+   "guidance_or_trend": "+45% YoY (company); screener H1 PBT 653 (d, 2,002 - 1,349): conflict shown, not resolved",
+   "source": "B row pbt_continuing; CALL p.2; pack s.2"
+  },
+  {
+   "kpi": "Airport EBITDA",
+   "kpi_id": "airport_ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 Rs 3,275 cr (Adani Airport Holdings, record)",
+   "guidance_or_trend": "+52% YoY (company); Q2 1,641 cr +55% YoY; 27.4% of group H1 EBITDA (d, 3,275 / 11,958)",
+   "source": "B row airport_ebitda; CALL p.2; pack s.4"
+  },
+  {
+   "kpi": "Passenger traffic",
+   "kpi_id": "airport_traffic",
+   "shared": false,
+   "mark": "n/d",
+   "number": "21.3 mn passengers (Q2 FY27)",
+   "guidance_or_trend": "no py, pq or guidance for total traffic",
+   "source": "B row airport_traffic"
+  },
+  {
+   "kpi": "DC operational capacity",
+   "kpi_id": "dc_operational_mw",
+   "shared": false,
+   "mark": "G",
+   "number": "94.6 MW",
+   "guidance_or_trend": "same row and mark as dc_capacity_mw",
+   "source": "B row dc_operational_mw"
+  },
+  {
+   "kpi": "DC contracted",
+   "kpi_id": "dc_contracted_gw",
+   "shared": false,
+   "mark": "A",
+   "number": "1.2 GW",
+   "guidance_or_trend": "same row and mark as dc_contracted_mw",
+   "source": "B row dc_contracted_gw"
+  },
+  {
+   "kpi": "Copper volume",
+   "kpi_id": "copper_volume",
+   "shared": false,
+   "mark": "n/d",
+   "number": "80.6 KT (period not stated)",
+   "guidance_or_trend": "no prior number or guidance; period unknown",
+   "source": "B row copper_volume"
+  },
+  {
+   "kpi": "Copper utilisation",
+   "kpi_id": "copper_utilisation",
+   "shared": false,
+   "mark": "A",
+   "number": "64% (Q2 FY27)",
+   "guidance_or_trend": "guidance 80-85% by FY27 year-end, +16 to +21 pp to add (d); back-ended; pq not printed",
+   "source": "B row copper_utilisation; pack s.4"
+  },
+  {
+   "kpi": "Solar module capacity",
+   "kpi_id": "solar_module_capacity",
+   "shared": false,
+   "mark": "G",
+   "number": "10 GW (completed 31-Aug-2026)",
+   "guidance_or_trend": "5.7 GW before (d, 10 - 4.3); +6 GW cell capacity on track by year-end",
+   "source": "B row solar_module_capacity; pack s.4"
+  },
+  {
+   "kpi": "Domestic module sales growth",
+   "kpi_id": "domestic_module_sales_growth",
+   "shared": false,
+   "mark": "G",
+   "number": "+35% YoY, 1,478 MW",
+   "guidance_or_trend": "company's own YoY",
+   "source": "B row domestic_module_sales_growth; pack s.4"
+  },
+  {
+   "kpi": "Wind turbine sales growth",
+   "kpi_id": "wind_turbine_sales_growth",
+   "shared": false,
+   "mark": "G",
+   "number": "+25% YoY, 35 sets",
+   "guidance_or_trend": "company's own YoY",
+   "source": "B row wind_turbine_sales_growth; pack s.4"
+  },
+  {
+   "kpi": "Digital share of airport non-aero",
+   "kpi_id": "digital_share_non_aero",
+   "shared": false,
+   "mark": "n/d",
+   "number": "nearly 25% (Nov 2026)",
+   "guidance_or_trend": "no py, pq or guidance",
+   "source": "B row digital_share_non_aero"
+  },
+  {
+   "kpi": "Balance sheet",
+   "kpi_id": "balance_sheet",
+   "shared": false,
+   "mark": "A",
+   "number": "net debt Rs 87,057 cr at 31-Mar-2026; cash Rs 25,615 cr at 30-Sep-2026 (no matching debt)",
+   "guidance_or_trend": "gross debt FY25 91,819 to FY26 106,622 (+16.1%, d); D/E 1.82 to 1.32; CARE AA/stable upgrade Oct 2026",
+   "source": "pack s.1; CALL p.2"
+  },
+  {
+   "kpi": "Cash flow",
+   "kpi_id": "cash_flow",
+   "shared": false,
+   "mark": "A",
+   "number": "FY26 CFO Rs 2,357 cr, FCF -31,012 cr",
+   "guidance_or_trend": "FY25 CFO 4,561, FCF -24,610; no H1 FY27 cash flow in pack",
+   "source": "pack s.1"
+  },
+  {
+   "kpi": "Profit (low weight)",
+   "kpi_id": "profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Q2 net profit Rs 1,221 cr, EPS Rs 11.02",
+   "guidance_or_trend": "py 3,414 / 27.75 (-64.2%, d) on a high other-income base (4,179); pq -1,462 / -8.92",
+   "source": "B rows code_net_profit, code_eps_quarter, code_other_income; pack s.2"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -11.3,
+  "vs_benchmark_pp": -17.5,
+  "stock_specific_pp": null,
+  "cause": "no cause found (sub-sector / stock-specific split not in the pack)"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "sum of the parts by business (airports EV/EBITDA, DC on contracted rent or EV per MW, solar and wind, copper, PVC at cost, roads/mining/coal); cross-check implied DC value vs MW and group EV/EBITDA TTM; P/E and P/B not used",
+  "numbers": "mcap Rs 357,234.3 cr (02-Dec-2026); net debt Rs 87,057.0 cr (31-Mar-2026); EV Rs 444,291.3 cr (d); EBITDA TTM Rs 17,901 cr; EV/EBITDA TTM 24.82x (group, context only); P/E 62.26, P/B 4.41, fwd P/E 68.7 / 49.2 (not used by profile); div yield 0.05%",
+  "reading": "SOTP and implied DC value cannot be computed from the pack (segment EBITDA, debt, stakes in AAHL and AdaniConneX, DC financials missing). Question: what must each part earn for the group multiple to hold when Q2 operating profit after interest and depreciation is Rs 1,195 cr (d), and what is a contracted MW worth with no DC revenue per MW disclosed?"
+ },
+ "gaps": [
+  "Investor presentation Q2FY27 missing: all figures from call, call summaries, QS news or screener; deck would settle the Rs 2,644 cr company-vs-screener H1 PBT gap (d) and the Kutch Copper EBITDA figures (2,033 vs 1,283)",
+  "Broker Q2FY27 none; no target price in pack",
+  "dc_revenue_ebitda not_disclosed; DC financials promised towards the end of the year (CALL p.14); no capex per MW from management; no named DC customer",
+  "B rows carry no py, pq or pye for ADANIENT; pq for DC MW derived from the call (d); copper_volume, domestic_module_sales_growth, wind_turbine_sales_growth period not stated; airport_traffic and digital_share_non_aero no comparator (n/d)",
+  "AEL stake in AdaniConneX and Adani Airport Holdings not in pack; net debt after 31-Mar-2026, receivables, H1 FY27 cash flow not in pack",
+  "Return split (sub-sector / stock-specific) not in pack",
+  "QS BOS and BRS NA (no broker); manager comments none"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "dc_platforms",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "D",
+     "broker": "D",
+     "news": "A"
+    },
+    "quote": "AdaniConneX has signed up a new hyperscale contract of 240 MW capacity, taking cumulative contracted capacity to 1.2 + GW; During the quarter, we handed over additional 29.2 MW data center to customers, taking operational capacity to 94.6 MW; Data Centres tied-up capacity >1.2 GW",
+    "source": "CALL Q2FY27 transcript (Main_ADANIENT_Q2FY27) p.3 (speaker not identified on that page); QS news bullet 29-Oct-2026 (pack s.5)"
+   },
+   "mechanical_call": "WATCH",
+   "rule_fired": "WATCH: eligible, no core KPI R, tier medium on A evidence, but not clearly better than the weakest holding on marks and a data gap blocks a core mark (dc_revenue_ebitda not_disclosed)",
+   "call": "WATCH",
+   "deviation_reason": "",
+   "why": "Much larger and faster-growing DC platform (94.6 MW operating, +29.2 MW in the quarter, 1.2 GW+ contracted, guidance kept) with no R mark, but DC revenue, EBITDA and customers are not disclosed and the group carries Rs 87,057 cr net debt.",
+   "worry": "DC earnings and take-or-pay cannot be tested yet; funding is 70-80% debt inside a group with FY26 FCF of -31,012 cr.",
+   "vs_weakest": "vs ANANTRAJ: dc_capacity_mw clearly better (94.6 vs 28 MW); dc_contracted_mw better (1.2 GW+ disclosed vs n/d); dc_revenue_ebitda worse (n/d vs Rs 115.41 cr); dc_capex_funding similar (A vs A); balance sheet worse (A vs G); profit worse (A vs G, low weight). Not clearly better overall.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 results show operational DC capacity still 94.6 MW (no handover in the quarter), or no dated plan for the remaining 25.4 MW to the 120 MW low end (d)",
+     "kpi": "DC capacity",
+     "kpi_id": "dc_capacity_mw",
+     "kpi_shared": true,
+     "threshold": "operational MW above 94.6 or a dated delivery plan",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q4 / year-end FY27 results show operational DC capacity below 120 MW, or the 120-150 MW guide cut or deferred; EXIT if the capacity KPI is R for a second quarter running and the guide is cut",
+     "kpi": "DC capacity",
+     "kpi_id": "dc_capacity_mw",
+     "kpi_shared": true,
+     "threshold": "operational MW >= 120 and guide intact",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "DC revenue and EBITDA not published by Q3 FY27 results, or published with funding worse than 20/80 equity to debt, or a CARE rating downgrade from AA/stable",
+     "kpi": "DC revenue / EBITDA; Capex and funding",
+     "kpi_id": "dc_revenue_ebitda",
+     "kpi_shared": true,
+     "threshold": "DC financials disclosed; equity share >= 20%; rating AA/stable",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "(proposed, setup quarter) A diversified infrastructure group whose AI and data-centre exposure is AdaniConneX, a hyperscale DC platform (94.6 MW operating, 1.2 GW+ contracted, 120-150 MW guided for FY27 exit), funded 20/80 to 30/70 equity to debt inside a heavily capex-funded group.",
+    "drivers": [
+     "DC capacity ramp 94.6 to 120-150 MW by FY27 exit and ~500 MW after (dc_capacity_mw)",
+     "Contracted 1.2 GW+ turning into named, billed capacity (dc_contracted_mw)",
+     "DC revenue and EBITDA disclosed at a lease-rental margin (dc_revenue_ebitda)",
+     "Funding at 20/80 to 30/70 with group rating at AA/stable (dc_capex_funding)"
+    ],
+    "kill_criteria": [
+     "120-150 MW guide cut or missed together with a second R on the capacity KPI",
+     "DC financials not disclosed through the year-end results",
+     "funding mix above 80% debt, or a rating downgrade",
+     "take-or-pay protection confirmed absent",
+     "AEL's economic share of AdaniConneX too small for the tier test to hold"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

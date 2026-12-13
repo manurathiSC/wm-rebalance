@@ -1,0 +1,240 @@
+{
+ "ticker": "RRKABEL",
+ "name": "R R Kabel",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all hard checks pass; liquidity % days 93.2203 vs >=90; Rs 10 lakh % avg daily value 0.0781 vs <20; max-day 0.3439 vs <50; MF holding 9.6978 vs >=2.5; SDP 0.0402 vs <0.2; pledge n/a (none reported). Soft (context): change_1m -0.1268 vs -0.03469; change_3m -0.3745 vs -0.17797; 52wk_dist -0.3984 vs -0.3603; momentum_score 0.6988 vs 0.70165",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "C&W volume growth",
+   "kpi_id": "sales_volume",
+   "shared": true,
+   "mark": "R",
+   "number": "Q2 FY27 high single digits (wires double digits, cables single digit); H1 FY27 low teens; no tonnage printed",
+   "guidance_or_trend": "B py/pq/pye empty (words only). Guidance FY27 14-15%, cut from 16-18%: \"Earlier, we were expecting around 16%-18%, and we have just fine-tuned around 15%\" (CALL p.12, Rajesh Jain, COO); management: \"we have corrected by just few basis point on this.\" (CALL p.11); analyst Pathanjali Srinivasan: \"it cut down your volume guidance by 2%.\" (CALL p.11). Q2 high single digits below the FY 14-15%; H2 guide mid-teens (Plan). R because guide cut (rule); a trim, not a miss",
+   "source": "B sales_volume Q2 FY27, 04-Nov-2026; CALL p.4, p.5, p.11, p.12 (29-Oct-2026)"
+  },
+  {
+   "kpi": "Mix: export share",
+   "kpi_id": "mix_institutional_b2c_export",
+   "shared": true,
+   "mark": "G",
+   "number": "32% of Q2 FY27 revenue",
+   "guidance_or_trend": "py 27% (Q2 FY26); pq 29% (Q1 FY27) (deck chart, mapping checked in profile); +5 pp YoY, +3 pp QoQ (d); guidance 30-35% for rest of FY27: inside; institutional vs B2C not printed",
+   "source": "B Q2 FY27, PPT p.8, 28-Oct-2026; guidance_export_share 04-Nov-2026"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "H1 FY27 8.9% (Q2 8.7%)",
+   "guidance_or_trend": "py H1 7.6% (+130 bp); Q2 py 8.1% (+60 bp), pq 9.0% (-30 bp QoQ, d). Up YoY, down QoQ: mixed; no group margin guidance",
+   "source": "B H1 FY27, PPT p.9, p.5"
+  },
+  {
+   "kpi": "Capacity and capex",
+   "kpi_id": "capacity_capex",
+   "shared": true,
+   "mark": "G",
+   "number": "FY27 plan Rs 550-600 cr",
+   "guidance_or_trend": "Guidance kept: \"whatever we have planned in the beginning of the year in the range of like INR 550 crores to INR 600 crores, it will be there. As our capex plan is on track and we are executing on time.\" (CALL p.7); spend about INR 281 crores at H1 = 46.8-51.1% of plan (d, 281/600; 281/550); land INR 200 cr and UM Cables payout outside the plan (CALL p.12); CWIP 1,855 vs 722 Mar-26 (PPT p.10); no utilisation figure",
+   "source": "B FY27, Plan summary 04-Nov-2026; CALL p.7, p.12; PPT p.10"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "G",
+   "number": "46 days at Sep-26",
+   "guidance_or_trend": "Guidance 45-50 days: inside; pye 49 (Mar-26), pq 50 (Jun-26); deck days chart (69+32-55=46; 64+34-49=49): inventory 69 (64), debtors 32 (34), creditors 55 (49): fall came from creditors +6 days while inventory days +5 (d); management: \"we have balanced more towards trade payable\" (CALL p.7)",
+   "source": "B Sep-26, PPT p.8; CALL p.4, p.7, p.10"
+  },
+  {
+   "kpi": "Revenue H1",
+   "kpi_id": "revenue_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "64,522 INR mn (H1 FY27)",
+   "guidance_or_trend": "py 42,223 (H1 FY26): +53%; no revenue guidance; volume low teens vs revenue +53%, so mostly realisation (PPT p.5)",
+   "source": "B H1 FY27, PPT p.9"
+  },
+  {
+   "kpi": "Revenue Q2",
+   "kpi_id": "revenue_q2",
+   "shared": false,
+   "mark": "G",
+   "number": "32,840 INR mn (Q2 FY27)",
+   "guidance_or_trend": "py 21,638 (Q2 FY26): +52%; pq 31,682 (Q1 FY27): +4%",
+   "source": "B Q2 FY27, PPT p.9"
+  },
+  {
+   "kpi": "Gross margin",
+   "kpi_id": "gross_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "17.9% (Q2 FY27)",
+   "guidance_or_trend": "py 18.9%, pq 18.5%: -100 bp YoY, -60 bp QoQ; Q1 FY27 up YoY (18.5% vs 18.2% (d): (7,826-4,084)/(42,223-21,638)), so not two quarters worse: A; management: \"product mix is there. Secondly, since we are working on very high raw material base prices, there will be some impact.\" (CALL p.8)",
+   "source": "B Q2 FY27, PPT p.9; CALL p.8"
+  },
+  {
+   "kpi": "W&C segment margin",
+   "kpi_id": "wc_segment_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 9.6% (Q2 9.4%)",
+   "guidance_or_trend": "py H1 8.4%; guidance about 9.5% FY27 / about 10.5% FY28 kept (CALL p.6); Q2 9.4% vs py 9.2% (d, 1,804/19,712), pq 9.9% (d, 2,854/28,800); H1 above guide",
+   "source": "B H1 FY27, PPT p.6; guidance_w_c_ebit_margin 04-Nov-2026; CALL p.6"
+  },
+  {
+   "kpi": "FMEG segment margin",
+   "kpi_id": "fmeg_segment_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 -2.2% (Q2 -4.5%)",
+   "guidance_or_trend": "py H1 -4.5%, Q2 py -6.1%, pq 0.0%; Q2 result -124 vs py -117 INR mn; H1 -124 vs -188; FY27 EBIT breakeven guide kept, H2 must earn at least 124 (d): back-ended",
+   "source": "B H1 FY27, PPT p.7; CALL p.8"
+  },
+  {
+   "kpi": "Export share",
+   "kpi_id": "export_share",
+   "shared": false,
+   "mark": "G",
+   "number": "32% (Q2 FY27)",
+   "guidance_or_trend": "same data as mix row: py 27%, pq 29%, inside 30-35% guide; concall summary 'around 35%' not used (deck over concall, profile settled)",
+   "source": "B Q2 FY27, PPT p.8"
+  },
+  {
+   "kpi": "Balance sheet: net debt",
+   "kpi_id": "net_debt_deck",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 427.3 cr at 30-Sep-26 (d: borrowings 4,734 - cash 189 - bank 72 - current investments 200 = 4,273 mn), leases excluded",
+   "guidance_or_trend": "vs Rs 91.5 cr at 31-Mar-26 (d: 2,323 - 1,408 = 915 mn); up; pack FY-end figure Rs 200.6 cr includes leases; borrowings/equity 0.16x (d, 4,734/30,381); inventories +25.6%, receivables +28.2%, payables +32.8% (d)",
+   "source": "PPT p.10; pack s.1 (DB 31-Mar-26)"
+  },
+  {
+   "kpi": "Cash flow: operating cash flow H1",
+   "kpi_id": "cfo_h1_deck",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 1,214 mn (H1 FY27)",
+   "guidance_or_trend": "py -1,297 (H1 FY26); 31.5% (d, 1,214/3,858) of H1 PAT; working-capital change -3,630",
+   "source": "PPT p.11"
+  },
+  {
+   "kpi": "Profit (low weight)",
+   "kpi_id": "pat_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "3,858 INR mn (H1 FY27)",
+   "guidance_or_trend": "py 2,060: +87%; Q2 1,806 vs py 1,163 (+55%), pq 2,052 (-12%); other income 522 vs 293 (10.1% (d) of PBT); Q1 exceptional gain 138 (2.7% (d) of H1 PBT), nature not stated",
+   "source": "B H1 FY27, PPT p.9"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": -28.7,
+  "vs_benchmark_pp": -35.4,
+  "stock_specific_pp": null,
+  "cause": "split not in pack for a non-held name; no cause found for the fall after results (dated events: results 28-Oct-2026, volume guide trim 29-Oct-2026, Muhurat rally 08-Nov-2026; close 1,795.10 on 02-Dec-2026 is 15.4% (d) below the 2,123 broker CMP of 29-Oct-2026)"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "ev_ebitda_ttm (cross-check pe_on_5y_avg_eps, ltm_vs_5y_avg_eps); approved 13-Dec-2026",
+  "numbers": "mcap Rs 20,303.6 cr (02-Dec-2026); net debt Rs 200.6 cr (31-Mar-2026); EBITDA Rs 673.0 cr (FY26 fallback); EV Rs 20,504.1 cr; EV/EBITDA 30.47x; P/E LTM 30.21x; P/E on 5y avg EPS 66.65x; LTM vs 5y avg EPS 2.27x; P/B 7.89x. Derived (d): deck TTM EBITDA Rs 1,022.5 cr gives 20.05x (code EV) to 20.38x (30-Sep-26 net debt incl. leases Rs 531.1 cr)",
+  "reading": "Context only. At about 20x TTM EBITDA on a margin of 8.7-8.9%, what volume growth and W&C margin does the price expect in FY28, and does it already assume the 10.5% W&C margin? Current EPS is 2.27x the FY22-26 average: how much is copper-led and how much durable?"
+ },
+ "gaps": [
+  "code_pledged_pct not_found (blank = none reported); dividend_yield not_found",
+  "B has no py/pq/pye for any row; trends read from deck PPT p.5-p.9, transcript and pack s.2; sales_volume is words only (no tonnage); capacity_capex row gives plan only, no utilisation",
+  "Valuation: code EV/EBITDA 30.47x uses FY26 workbook EBITDA 673.0 cr and FY-end net debt; deck TTM EBITDA Rs 1,022.5 cr (d, 7,702-3,191+5,714 mn) gives 20.05x-20.38x (d); ev_sales_fmeg not computed; price and share count not in pack",
+  "DB code_cash_st_investments 118.5 cr at 30-Sep-2026 vs deck cash 189 + bank 72 mn = Rs 26.1 cr (d): conflict; deck used",
+  "Profile company_leads_with treats Rajasthan land as about 36% of FY27 capex plan; transcript CALL p.12 says land is outside the plan; card uses transcript",
+  "FMEG cumulative loss about INR 17 crores (CALL p.11) vs deck H1 loss 124 mn: deck used, period of cumulative figure not stated",
+  "Leverage: management '0.55%' (CALL p.12) and QS '~0.55x' vs deck borrowings/equity 0.16x (d); unit and basis not stated",
+  "Exceptional item Q1 FY27 138 mn and non-current investments 3,422 mn (Mar-26 1,767): nature not in pack",
+  "Pack s.3 has no sub-sector / stock-specific split for a non-held name; no cause found for the price fall after results",
+  "News themes label results 'Q2 FY24' while quoting Q2 FY27 figures; treated as label error",
+  "Next results date not in pack: regulatory deadlines used (14-Feb-2027; 30-May-2027). No manager comments, no web_facts, no previous card"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "cables_wires",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "config/sectors/infra.yaml seed include member of cables_wires; W&C 91.7% (d, 30,103/32,840) of Q2 FY27 revenue, PPT p.6, p.9"
+   },
+   "mechanical_call": "REJECT",
+   "rule_fired": "candidate with a core KPI R (sales_volume: FY27 volume guide cut from 16-18% to 14-15%)",
+   "call": "WATCH",
+   "deviation_reason": "The R rests on a trimmed guide (management: 'corrected by just few basis point') while volume is still growing, and the card is clearly better than APARINDS on three of five shared KPIs; keep on view for the Q3 FY27 volume print. Manager decides.",
+   "why": "W&C margin at guide (H1 9.6% vs about 9.5%), export share 32% inside 30-35%, working-capital days 46 inside 45-50, H1 operating cash flow +1,214 mn; only red mark is the trimmed volume guide.",
+   "worry": "Volume must re-accelerate to mid-teens in H2 on a high base while finance cost (2.0x YoY), borrowings (2.04x (d) since Mar-26) and FMEG's loss pull the other way, and the price fell 28.7% with no cause found.",
+   "vs_weakest": "vs APARINDS: sales_volume both R (RRKABEL growing, APARINDS -9.2%; better on direction, measures differ); mix better; ebitda_margin similar (both A); capacity_capex better (G vs n/d); working_capital_days better (G vs n/d); cash flow better (+1,214 mn vs -863 cr); revenue and profit similar.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 W&C volume growth below mid-teens (H2 guide), or FY27 14-15% guide cut again",
+     "kpi": "C&W volume growth",
+     "kpi_id": "sales_volume",
+     "kpi_shared": true,
+     "threshold": "below mid-teens in Q3 FY27 / any second cut of the 14-15% guide",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Working-capital days above 50 at Dec-26, or Q3 finance cost above INR 326 mn with LC-backed purchases above about INR 1,290 crores",
+     "kpi": "Working capital",
+     "kpi_id": "working_capital_days",
+     "kpi_shared": true,
+     "threshold": "days > 50 (top of 45-50 guide); finance cost > 326 mn",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 W&C segment margin below 9.4% with gross margin below 17.9%, or FY27 W&C EBIT margin below about 9.5%",
+     "kpi": "W&C segment margin",
+     "kpi_id": "wc_segment_margin",
+     "kpi_shared": false,
+     "threshold": "segment margin < 9.4% and gross margin < 17.9% (Q3); FY27 < about 9.5%",
+     "date": "14-Feb-2027 (Q3); 30-May-2027 (FY27)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Wires-and-cables converter (91.7% of Q2 FY27 revenue) guiding 14-15% FY27 volume growth and W&C EBIT margin about 9.5% rising to about 10.5% by FY28, with cable capacity, exports and an FMEG add-on near breakeven.",
+    "drivers": [
+     "W&C volume growth 14-15% FY27, mid-teens H2 (sales_volume)",
+     "W&C EBIT margin about 9.5% FY27 toward about 10.5% FY28 (wc_segment_margin, ebitda_margin)",
+     "Export share inside 30-35% as cable capacity ramps (export_share, mix_institutional_b2c_export)",
+     "Working capital inside 45-50 days with finance cost contained (working_capital_days)"
+    ],
+    "kill_criteria": [
+     "FY27 volume guide cut a second time, or FY27 W&C EBIT margin below about 9.5% without volume making up",
+     "Working-capital days above 50 with finance cost still rising",
+     "FMEG not at breakeven for FY27 (FY27 results, 30-May-2027)"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

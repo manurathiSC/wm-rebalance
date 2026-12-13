@@ -1,0 +1,322 @@
+{
+ "ticker": "JKCEMENT",
+ "name": "J K Cement Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "liquidity % days 98.3051 vs >=90; Rs10 lakh % avg traded value 0.3696 vs <20; % least-traded day 2.084 vs <50; pledge n/a vs <39.4469 / <17.1442; MF 19.3792 vs >=2.5; SDP 0.0793 vs <0.2; PTT/ASM/GSM/trading 1 vs 1; soft checks quality_score 0.9716 vs 0.98185 and stg_score 1.0774 vs 1.1653 are not hard checks",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Volume growth",
+   "kpi_id": "sales_volume",
+   "shared": true,
+   "mark": "G",
+   "number": "+19% YoY combined grey+white; grey standalone 53.7 lakh t (+21.2% d)",
+   "guidance_or_trend": "Guide FY27 grey 23 MT reaffirmed; H1 grey 113.3 lakh t (d 53.7+59.6) = 49% of 23 MT; pq combined 66.0 (d 60.0+6.0) vs 59.8 (d 54.2+5.6), -9% QoQ seasonal per deck; py combined 50.2 (d 44.6+5.6)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.14, p.12; concall Plan/Pos 2026-10-28"
+  },
+  {
+   "kpi": "Capacity utilisation",
+   "kpi_id": "capacity_utilisation",
+   "shared": true,
+   "mark": "n/d",
+   "number": "67% Nimbahera cement only (clinker 95%); definition_changed",
+   "guidance_or_trend": "Company-wide not printed; no guidance; py and pq not printed",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.13"
+  },
+  {
+   "kpi": "EBITDA per tonne",
+   "kpi_id": "ebitda_per_tonne",
+   "shared": true,
+   "mark": "R",
+   "number": "Rs 852/t standalone",
+   "guidance_or_trend": "pq 983 (-13.3% d); py 902 (-5.5% d); H1 921 vs 1,075; Q1 FY27 983 also below its year ago (d, Q2 FY26 902 < H1 FY26 avg 1,075); worse YoY two quarters running; guide: among top 3-4 peers on EBITDA/t (peer test left to sub-sector agent); power and fuel up in Q3, Q4",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.12, p.23; concall Plan"
+  },
+  {
+   "kpi": "Realisation and cost per tonne",
+   "kpi_id": "realisation_cost_per_tonne",
+   "shared": true,
+   "mark": "A",
+   "number": "Grey net realisation Rs 4,963/t; power and fuel Rs 857/t",
+   "guidance_or_trend": "Realisation pq 4,958 (+0.1% d), py not printed; fuel pq 778 (+10.2% d), py 791 (+8.3% d); guide fuel toward Rs 2/kcal; further Rs 10-15/bag may be feasible after Diwali; one quarter of evidence",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.13, p.20; guidance_pricing, guidance_power_and_fuel_cost"
+  },
+  {
+   "kpi": "Capacity additions",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "A",
+   "number": "6 lakh MT wall putty (Nathdwara, Rs 195 cr) commissioned 2026-08-12; no grey added; grey 32.3 MTPA at 2026-03-31",
+   "guidance_or_trend": "Guide 40 MTPA FY28, 50 MTPA FY30; Jaisalmer Rs 1,831 of 3,630 cr (50% d), Bikaner 315 of 565 (56% d) as per schedule H1 FY28; Bhatinda 108 of 610 (18% d), about Sep 2027, slightly delayed vs earlier expectation; py/pq not printed",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.10, p.6-9; concall Plan"
+  },
+  {
+   "kpi": "Net debt",
+   "kpi_id": "net_debt",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 4,571 cr at 2026-09-30",
+   "guidance_or_trend": "pye 3,370 at 2026-03-31, +1,201 cr, +35.6% (d); guided peak near Rs 6,000 cr (1,429 more, d) and 2.25-2.35x by end FY27; gross debt 6,255 vs 5,136; cash 1,684 vs 1,765; equity 7,287 vs 6,961; net debt/equity 0.63x; deck used over DB 4,792",
+   "source": "30-Sep-26, screener/Q2FY27/ppt_Oct_2026.txt p.25"
+  },
+  {
+   "kpi": "Grey volume",
+   "kpi_id": "grey_volume",
+   "shared": false,
+   "mark": "G",
+   "number": "53.7 lakh t standalone",
+   "guidance_or_trend": "py 44.3 (+21.2% d); pq 59.6 (-9.9% d, seasonal per deck); tracks 23 MT guide",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.14, p.12"
+  },
+  {
+   "kpi": "White cement volume",
+   "kpi_id": "white_volume",
+   "shared": false,
+   "mark": "R",
+   "number": "5.0 lakh t standalone; subsidiary 0.6; combined 5.6",
+   "guidance_or_trend": "py standalone 4.4 (+13.6% d), subsidiary 1.2, combined 5.6 flat; pq standalone 5.3, subsidiary 0.7, combined 6.0; guidance walked down: full-year white cement growth likely to fall short of earlier 8% to 10% expectations (concall Neg)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.14; concall Neg 2026-10-28"
+  },
+  {
+   "kpi": "Net sales (standalone)",
+   "kpi_id": "net_sales_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 3,516 cr",
+   "guidance_or_trend": "py 2,754 (+27.7% d); pq 3,786 (-7.1% d); p.16 prints 3,318 on a different basis (profile flag)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.23"
+  },
+  {
+   "kpi": "Net sales (consolidated)",
+   "kpi_id": "net_sales_consolidated",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 3,561 cr",
+   "guidance_or_trend": "py 2,932 (+21.5% d); pq 3,896 (-8.6% d)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.24, p.17"
+  },
+  {
+   "kpi": "EBITDA (standalone)",
+   "kpi_id": "ebitda_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 500 cr; margin 14.2%",
+   "guidance_or_trend": "py 440 (+13.6% d), margin 15.9%; pq 639 (-21.8% d), margin 16.9%",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.23"
+  },
+  {
+   "kpi": "EBITDA (consolidated)",
+   "kpi_id": "ebitda_consolidated",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 507 cr; margin 14.2% (d)",
+   "guidance_or_trend": "py 447 (+13.4% d), margin 15.2% (d); pq 648 (-21.8% d), margin 16.6% (d)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.24"
+  },
+  {
+   "kpi": "Net sales realisation (grey)",
+   "kpi_id": "net_realisation_grey",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 4,963/t",
+   "guidance_or_trend": "pq 4,958 (+0.1% d); trade mix 71% vs 69%; premium share of trade 20% vs 18%",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.13"
+  },
+  {
+   "kpi": "Fuel cost (Rs/kcal)",
+   "kpi_id": "fuel_cost_kcal",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1.71/kcal",
+   "guidance_or_trend": "py 1.56 (+9.6% d), pq 1.53 (+11.8% d); guide toward about Rs 2 (forward watch item)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.20"
+  },
+  {
+   "kpi": "Fuel cost (Rs/MT)",
+   "kpi_id": "fuel_cost_tonne",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 857/t",
+   "guidance_or_trend": "py 791 (+8.3% d), pq 778 (+10.2% d)",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.20"
+  },
+  {
+   "kpi": "Logistics cost (Rs/MT)",
+   "kpi_id": "logistics_cost",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,290/t",
+   "guidance_or_trend": "py 1,234 (+4.5% d); pq 1,315 (-1.9% d); mixed",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.21"
+  },
+  {
+   "kpi": "Pet coke price",
+   "kpi_id": "pet_coke_price",
+   "shared": false,
+   "mark": "n/d",
+   "number": "USD 164/MT Sep 2026 (chart read by position)",
+   "guidance_or_trend": "Only comparator Jul-2025 110, not same period; QS BRS quotes USD 185-190 CFR; no basis",
+   "source": "Sep 2026, screener/Q2FY27/ppt_Oct_2026.txt p.19"
+  },
+  {
+   "kpi": "Net debt / EBITDA",
+   "kpi_id": "net_debt_ebitda",
+   "shared": false,
+   "mark": "A",
+   "number": "1.95x at 2026-09-30 (LTM basis not stated)",
+   "guidance_or_trend": "pq 1.69x (Q1 call summary, pack s.4); guide peak 2.25-2.35x by end FY27 then below 1.5x",
+   "source": "30-Sep-26, screener/Q2FY27/ppt_Oct_2026.txt p.25; pack s.4"
+  },
+  {
+   "kpi": "Paints revenue",
+   "kpi_id": "paint_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 116 cr Q2 (inside consolidated white)",
+   "guidance_or_trend": "H1 about Rs 250 cr so Q1 about 134 (d); guide FY27 about Rs 500 cr; EBITDA loss in quarter; EBITDA positive this year (Plan 10) vs around break-even (Plan 19), not resolved",
+   "source": "Q2 FY27, screener/Q2FY27/ppt_Oct_2026.txt p.17 note; concall Pos, Neg, Plan"
+  },
+  {
+   "kpi": "RMC plants",
+   "kpi_id": "rmc_plants",
+   "shared": false,
+   "mark": "A",
+   "number": "23 plants at the call",
+   "guidance_or_trend": "Guide 50 plants by March 2027 (27 to add, d); RMC and CC revenue about Rs 60 cr vs Rs 50 cr Q1; guide about Rs 100 cr in Q4; loss-making at EBITDA",
+   "source": "Q2 FY27, concall Plan, Neg, Exec"
+  },
+  {
+   "kpi": "Cash flow",
+   "kpi_id": "operating_cash_flow",
+   "shared": false,
+   "mark": "n/d",
+   "number": "No row in B; no cash-flow page in deck",
+   "guidance_or_trend": "FY26 CFO Rs 1,873 cr, FCF Rs -393 cr (workbook, context only)",
+   "source": "none; pack s.1"
+  },
+  {
+   "kpi": "Net profit (consolidated)",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 169 cr; EPS 22.39",
+   "guidance_or_trend": "py 159 (+6.3% d); pq 275 (-38.5% d); standalone PAT 190 vs 291 pq (-34.7% d), 176 py (+8.0% d)",
+   "source": "Q2 FY27, quarterly.csv (screener.in 2026-12-10); deck p.23, p.24"
+  },
+  {
+   "kpi": "Sales, OPM, interest, other income, depreciation, PBT",
+   "kpi_id": "code_sales",
+   "shared": false,
+   "mark": "A",
+   "number": "Revenue from operations Rs 3,733 cr; OPM 14%; other income 38; interest 120; depreciation 170; PBT 256",
+   "guidance_or_trend": "Sales py 3,019 (+23.7% d), pq 4,032 (-7.4% d); OPM py 15, pq 16; other income py 51, pq 39; interest py 105, pq 114; depreciation py 149, pq 167; PBT py 243, pq 406 (deck 255, gap small)",
+   "source": "Q2 FY27, quarterly.csv; deck p.24"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 12.4,
+  "vs_benchmark_pp": 5.7,
+  "stock_specific_pp": null,
+  "cause": "no cause found; sub-sector / stock-specific split not in pack s.3 (benchmark 6.7% d)"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "ev_ebitda_ttm (cross-check ev_per_tonne, pe_on_5y_avg_eps)",
+  "numbers": "mcap Rs 42,571 cr (2026-12-02); pack C EV/EBITDA 28.23x on FY26 EBITDA and FY-end DB net debt; refreshed (d) 19.7x = (42,570.9 + 4,571) / 2,394 TTM EBITDA; EV/tonne Rs 14,595 on 32.3 MTPA (d); P/E LTM 45.02x; P/E on 5y avg EPS 56.76x; fwd P/E 1y/2y 40.0x/32.0x; P/B 6.05x",
+  "reading": "context only; workbook FY26 operating profit (1,678) conflicts with the four FY26 quarters in quarterly.csv (2,374), not resolved; price needs EBITDA/t to recover as capacity goes to 40 MTPA"
+ },
+ "gaps": [
+  "py/pq/pye cells empty on all B rows; trend read from the deck pages the rows cite",
+  "capacity_utilisation definition_changed (Nimbahera only)",
+  "pet_coke_price chart reading, no same-period comparator, conflicts with QS USD 185-190",
+  "code_cash_st_investments, code_pledged_pct not_found; dividend yield not found",
+  "no cash flow, receivables or working-capital data",
+  "deck p.16 net sales 3,318 vs p.23 3,516 (profile flag)",
+  "DB total debt 6,183 / cash 1,390 vs deck gross debt 5,136 / cash 1,765 at 2026-03-31 (deck used)",
+  "concall summary 28% sequential vs deck 28% YoY; H1 white volume 19% not reconciled",
+  "fuel inflation INR80-100 vs INR80-90 and unit unclear",
+  "workbook FY26 operating profit vs quarterly.csv sum not reconciled",
+  "segment EBITDA for white/putty, paints, RMC and share count not in pack"
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "cement",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {
+     "concall": "",
+     "ppt": "",
+     "broker": "",
+     "news": ""
+    },
+    "quote": "",
+    "source": "grey cement 75.6% of Q2 FY27 consolidated net sales (d 2,693 / 3,561), deck p.17"
+   },
+   "mechanical_call": "REJECT",
+   "rule_fired": "a core KPI R (ebitda_per_tonne: worse YoY two quarters running)",
+   "call": "REJECT",
+   "deviation_reason": "",
+   "why": "Volume and the 7 MTPA build are ahead of the year ago and guidance is kept, but EBITDA per tonne is below the year ago for two quarters, fuel cost is guided higher, and leverage is higher than the holding's and still rising.",
+   "worry": "Rs 20 per bag of price so far does not cover the cost rise; another Rs 10-15 per bag is needed while net debt moves toward Rs 6,000 cr.",
+   "vs_weakest": "vs ULTRACEMCO: sales_volume better (+19% vs +12.9%, bases differ); capacity_utilisation not comparable; ebitda_per_tonne worse (both R; 852 down YoY vs 974 up YoY); realisation_cost_per_tonne similar (both A); capacity_additions worse this quarter (no grey added vs 4.6 mtpa); net_debt worse (1.95x guided to 2.25-2.35x vs about 1.29x d guided below 1x). Not clearly better.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 standalone EBITDA per tonne below Rs 852, or below the Q3 FY26 figure (read from Q3 deck)",
+     "kpi": "EBITDA per tonne",
+     "kpi_id": "ebitda_per_tonne",
+     "kpi_shared": true,
+     "threshold": "below Rs 852/t or below Q3 FY26",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Fuel cost above Rs 2.0 per kcal (from 1.71) with grey net realisation not above Rs 4,963/t, i.e. post-Diwali Rs 10-15 per bag not seen",
+     "kpi": "Realisation and cost per tonne",
+     "kpi_id": "realisation_cost_per_tonne",
+     "kpi_shared": true,
+     "threshold": "fuel > Rs 2.0/kcal and realisation <= Rs 4,963/t",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Net debt above guided Rs 6,000 cr peak or net debt/EBITDA above 2.35x at 31-Mar-2027",
+     "kpi": "Net debt",
+     "kpi_id": "net_debt",
+     "kpi_shared": true,
+     "threshold": "> Rs 6,000 cr or > 2.35x",
+     "date": "30-May-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "North and Central India grey-cement grower adding 7 MTPA in the North (32.3 to 40 MTPA by FY28) plus premium white / putty / paints, funded by debt that peaks near Rs 6,000 cr",
+    "drivers": [
+     "grey volume to the 23 MT FY27 guide on new capacity (grey_volume, sales_volume)",
+     "EBITDA per tonne recovering on price while fuel runs toward Rs 2/kcal (ebitda_per_tonne, realisation_cost_per_tonne)",
+     "7 MTPA North expansion landing H1 FY28 (capacity_additions)",
+     "net debt peaking near Rs 6,000 cr then net debt/EBITDA below 1.5x (net_debt, net_debt_ebitda)"
+    ],
+    "kill_criteria": [
+     "EBITDA per tonne below the year ago for a third quarter running with the Rs 10-15 per bag not realised",
+     "net debt above Rs 6,000 cr or net debt/EBITDA above 2.35x before Jaisalmer starts",
+     "Jaisalmer or Bikaner commissioning slipping past H1 FY28 (30-Sep-2027)",
+     "FY27 grey volume guide cut below 23 MT"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

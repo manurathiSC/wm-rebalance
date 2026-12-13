@@ -396,3 +396,4 @@ Template:
 ## R9 | 2026-12-13 | in_progress
 - Manager go (27 candidate cards + checks + fix rounds, Sonnet; 2 brief agents on the session model; one run, both portfolios). Action rules: file still says DRAFT for infra/ai_dc, but the manager OK'd those drafts on 2026-12-09 (handoff), so run on them.
 - Started workflow rebal-review wave2, run id `wf_fb4f2940-593` (resume only from the session that started it). APARINDS (infra holding) and GVT&D (ai_dc holding) get a candidate lens added to their existing cards; their check files are overwritten.
+- First pass stopped by the spend limit (reset 17:40 IST): 1 of 30 agents done (card GVT&D, infra call ADD, written 13:45); 29 refused (26 cards, check GVT&D, 2 briefs), no partial files. ~2.43M subagent tokens used. Manager: "continue where it stopped" -> resumed at 17:40 IST from cache (`resumeFromRunId: wf_fb4f2940-593`).

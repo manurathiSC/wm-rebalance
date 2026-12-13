@@ -357,6 +357,72 @@
     "status": "proposed",
     "proposed_new": "None needed for the business; manager to decide whether it belongs in AI & DC or only in Infra"
    }
+  },
+  {
+   "portfolio": "infra",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "heavy_electrical",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {},
+    "quote": "",
+    "source": "config/sectors/infra.yaml heavy_electrical include list; profile segments (deck p.5, p.6): transformers, GIS/AIS, reactors, breakers; domestic 13,832 / 20,270 = 68.2% of Q2 FY27 revenue (d, deck p.8); product revenue share not in document"
+   },
+   "mechanical_call": "ADD",
+   "rule_fired": "candidate eligible; no core heavy_electrical KPI R; clearly better than weakest holding SIEMENS on marks (SIEMENS ebitda_margin R, GVT&D none)",
+   "call": "ADD",
+   "deviation_reason": "",
+   "why": "Revenue +31.8% against 'more than 30%' guide and Q2 EBITDA margin 27.1% against 'mid-20s' guide; no core mark red, while SIEMENS margin is 180 bp below last year.",
+   "worry": "Order book flat (Rs 214,432 mn Sep-26 vs Rs 214.6 bn Mar-26, H1 book-to-bill 0.93x (d)) and Rs 31,000 mn related-party export approvals lapsed; growth guide needs a Q3/Q4 order pick-up; price assumes a lot (context only).",
+   "vs_weakest": "vs SIEMENS: order_inflow clearly better (G vs A); order_book worse (A vs G, flat vs +12.0% YoY; cover 2.98x vs 2.49x); revenue_growth clearly better (+31.8% vs +17.0%, both G); ebitda_margin clearly better (G 27.1% vs R 11.0%); capacity_expansion similar (A vs n/d); working_capital_days similar (both n/d).",
+   "triggers": [
+    {
+     "text": "Dec-26 backlog below the Sep-26 level (H1 book-to-bill 0.93x) (threshold proposed)",
+     "kpi": "Order book",
+     "kpi_id": "order_book",
+     "kpi_shared": true,
+     "threshold": "below Rs 214,432 mn",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 EBITDA margin below the low end of 'mid-20s' (threshold proposed)",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "below 25%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 revenue growth YoY below the 'more than 30%' guide (threshold proposed)",
+     "kpi": "Revenue execution",
+     "kpi_id": "revenue_growth",
+     "kpi_shared": true,
+     "threshold": "below 30% YoY",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Grid-equipment maker converting a Rs 214,432 mn backlog (2.8 years of annualised H1 revenue (d)) at a mid-20s EBITDA margin, guide of more than 30% average revenue growth over three years",
+    "drivers": [
+     "Order inflow keeps backlog at or above Rs 214,432 mn (order_inflow, order_book)",
+     "Revenue growth stays above 30% (revenue_growth)",
+     "EBITDA margin stays near mid-20s (ebitda_margin)",
+     "Rs 10 bn capacity programme progresses (capacity_expansion)"
+    ],
+    "kill_criteria": [
+     "A core KPI R for the second quarter running (rule: EXIT)",
+     "Backlog below the Mar-26 level (Rs 214.6 bn) at both Dec-26 and Mar-27",
+     "Two core KPIs R",
+     "EBITDA margin below 25% for two quarters with the guide cut or withdrawn"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
   }
  ]
 }

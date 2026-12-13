@@ -1,0 +1,251 @@
+{
+ "ticker": "TARIL",
+ "name": "Transformers and Rectifiers (India) Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": false,
+  "failed": [
+   "mf_sdp_check_all_cap"
+  ],
+  "detail": "MF holding 1.1191% vs cut-off >= 2.5 (FAIL, 1.3809 pp short (d), fell 0.16 pp since 31-Aug-2026); SDP 0.0893 vs < 0.2 (pass). Passing: trading 1 vs 1; PTT 1; ASM 1; GSM 1; liquidity % days 98.3051 vs >= 90, one-mil % 0.0723 vs < 20, max 0.6192 vs < 50; promoter pledge 21.8428 vs < 39.4469; total pledge 14.0589 vs < 17.1442. Soft: quality_score 0.8539 vs 0.98185. DII 4.2% (Dec-25) to 1.2% (Sep-26) per ICICI Direct p.1, looks structural. Previous-cycle status unknown (setup quarter).",
+  "banner": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.12 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09."
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "G",
+   "number": "+97% YoY (Q2 FY27); INR 1,169 cr",
+   "guidance_or_trend": "Guidance about INR 1,100 cr a quarter for the next two quarters (figure first put in an analyst's question; CEO said it will continue, CALL p.7); Q2 is 6.3% above (d, 1,169/1,100-1). py: growth on a low base (CEO, CALL p.2). pq Q1 FY27 2,114 (pack s.4), so QoQ -44.7% (d, 1,169/2,114-1).",
+   "source": "B order_inflow (deck p.13), order_inflow_q2; CALL p.2, p.7; pack s.4"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "INR 7,237 cr at 30.09.2026",
+   "guidance_or_trend": "py 5,472 (deck p.10) +32%; pq 6,630 (pack s.4) +9.2% (d); pye 5,005 (FY26, deck p.21) +44.6% (d); book / TTM revenue 2.56x (d, 7,237/2,831.78). No order-book guidance; executable over 18-24 months (CEO, CALL p.2).",
+   "source": "B order_book (deck p.10); deck p.21; pack s.2, s.4"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+66% YoY standalone (INR 709.04 cr); consolidated +61%",
+   "guidance_or_trend": "Guidance FY27 25% growth (deck p.13) and INR 3,200 cr (CEO, CALL p.12). H1 +35% (deck p.28). py 428.42, pq 559.28: +65.5% YoY, +26.8% QoQ (d). H2 needs 1,931.68 (d, 3,200-1,268.32); CFO: INR 900-odd cr a quarter (CALL p.12); H1 is 39.6% of 3,200 vs 39.2% of FY26 (d). 25% of 2,395 = 2,994 (d) vs 3,200: guidance reads two ways.",
+   "source": "B revenue_growth (deck p.28); deck p.13, p.28, p.29; CALL p.12"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "16.1% standalone, Q2 FY27",
+   "guidance_or_trend": "Guidance FY27 16% (deck p.13); Q2 on the guided line (CFO, paraphrase, CALL p.9). py 8.7% (deck p.28; CFO says 8.8%, deck used), pq 13.3%: +7.4 pp YoY, +2.8 pp QoQ (d). H1 14.6% below 16%, so FY27 needs H2 16.9% (d, 326.86/1,931.68). Consolidated 17.4% vs py 12.8%, pq 16.6% (deck p.29).",
+   "source": "B ebitda_margin (deck p.28); deck p.13, p.28, p.29; CALL p.4, p.9"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "A",
+   "number": "Changodar about 35,000 MVA, near completion",
+   "guidance_or_trend": "Guided commercial production around Diwali (deck p.13; CEO, CALL p.3); no later company statement in pack. Baselines conflict: Changodar 12,000 to 35,000 (+23,000 (d); analyst's 25,000 accepted by CFO) vs total 75,000 (CALL p.8, p.10; deck p.6). Capex about INR 150 cr (CFO, CALL p.8). BI dates (deck p.26): CTC Q3 FY27, bushings and pressboard Q4 FY27, fabrication Q1 FY28; all by Q1 FY28 after up to one quarter delay (deck p.13). Analyst said CTC was guided to 2Q FY27; CFO denied delay (CALL p.15).",
+   "source": "B capacity_expansion; deck p.13, p.26; CALL p.3, p.8, p.10, p.15"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "A",
+   "number": "154 days at 30.09.2026 (company; basis not stated)",
+   "guidance_or_trend": "Target roughly 120-130 days, below 120 this year (CFO, CEO, CALL p.6). pq about 170 days (pack s.4): -16 (d). Derived standalone trade working capital days FY26 169.9 (d), H1 FY27 155.7 (d) (deck p.30, p.11, p.28). 24 days above top of target (d).",
+   "source": "B working_capital_days; CALL p.4, p.6; deck p.30; pack s.4"
+  },
+  {
+   "kpi": "H1 order inflow",
+   "kpi_id": "order_inflow_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 3,283 cr, H1 FY27, +161% YoY",
+   "guidance_or_trend": "Deck p.6, p.13 label H1; deck p.10 labels it the quarter; 3,283-1,169 = 2,114 = Q1 (d), so H1. Trend as order_inflow.",
+   "source": "B order_inflow_h1 (deck p.6); deck p.6, p.10, p.13"
+  },
+  {
+   "kpi": "Quarterly order inflow",
+   "kpi_id": "order_inflow_q2",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 1,169 cr, Q2 FY27",
+   "guidance_or_trend": "Guide about 1,100; pq 2,114; +97% YoY (as order_inflow).",
+   "source": "B order_inflow_q2; CALL p.2"
+  },
+  {
+   "kpi": "Revenue, standalone",
+   "kpi_id": "revenue_standalone",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 709.04 cr",
+   "guidance_or_trend": "py 428.42, pq 559.28 (deck p.28); as revenue_growth.",
+   "source": "B revenue_standalone; deck p.28"
+  },
+  {
+   "kpi": "EBITDA margin, standalone",
+   "kpi_id": "ebitda_margin_standalone",
+   "shared": false,
+   "mark": "A",
+   "number": "16.1%",
+   "guidance_or_trend": "As ebitda_margin (same row).",
+   "source": "B ebitda_margin_standalone; deck p.28"
+  },
+  {
+   "kpi": "Net working capital days",
+   "kpi_id": "net_working_capital_days",
+   "shared": false,
+   "mark": "A",
+   "number": "154 days",
+   "guidance_or_trend": "As working_capital_days (same row).",
+   "source": "B net_working_capital_days; CALL p.4"
+  },
+  {
+   "kpi": "Debt to equity",
+   "kpi_id": "debt_to_equity",
+   "shared": false,
+   "mark": "A",
+   "number": "0.35x at 30.09.2026 (company; basis not stated)",
+   "guidance_or_trend": "Deck check (d) 544.68/(30.02+1,531.65)=0.349; pq about 0.3x (pack s.4); pye 0.294 (d, 424.12/(30.02+1,410.17), deck p.30). Rising; no leverage guidance; funding 'already well planned', no additional capex (CFO, CALL p.14).",
+   "source": "B debt_to_equity; deck p.30; CALL p.4, p.14"
+  },
+  {
+   "kpi": "Standalone borrowings and net debt",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Borrowings 544.68 cr, cash and bank 76.65 cr, net debt 468.03 cr (d) at 30.09.2026",
+   "guidance_or_trend": "pye: borrowings 424.12, cash 138.70, net debt 285.42 (d); net debt +64.0% (d), borrowings +28.4% (d) (deck p.30). Consolidated borrowings 580.54, cash 80.51, net debt 500.03 (d) (deck p.31). DB cash and ST investments 179.18 at 30.09.2026 (code_cash_st_investments); DB total debt 456.65 at 31.03.2026. Inventory +16.1%, receivables -3.3%, payables +31.8%, CWIP +93.3% (d, deck p.30).",
+   "source": "B code_total_debt, code_cash_st_investments; deck p.30, p.31"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "operating_cash_flow",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 not in pack",
+   "guidance_or_trend": "FY26 CFO Rs -105 cr, FCF -215 cr; FY25 CFO 160, FCF -75 (workbook). One year worse; no current-year basis. Positive FCF expected once working-capital days fall (CFO, CALL p.6).",
+   "source": "workbook s.1; CALL p.6"
+  },
+  {
+   "kpi": "PAT, standalone",
+   "kpi_id": "pat_standalone",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 75.06 cr (margin 10.6%)",
+   "guidance_or_trend": "py 17.13 (+338%), pq 49.92 (+50.4% (d); deck prints 52%); H1 124.98, margin 9.9% inside 9-10% guide (deck p.8, p.13, p.28). Other income small (2.80 vs 12.15).",
+   "source": "B pat_standalone; deck p.8, p.13, p.28"
+  },
+  {
+   "kpi": "PAT, consolidated",
+   "kpi_id": "pat_consolidated",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 81.28 cr (PAT after comprehensive income)",
+   "guidance_or_trend": "py 37.46 (+117%), pq 64.34 (+26%), H1 145.62 (+39%) (deck p.29); PAT margin 11.0% Q2, 11.1% H1 (d); guide 9-10% perimeter not stated.",
+   "source": "B pat_consolidated; deck p.29"
+  }
+ ],
+ "return": {
+  "since": "2026-09-16",
+  "to": "2026-12-03",
+  "return_pct": 8.6,
+  "vs_benchmark_pp": 1.9,
+  "stock_specific_pp": null,
+  "cause": "No cause found. Split not available for a candidate (attribution file covers holdings only). Dated events in window: results 13-Oct-2026; ICICI Direct upgrade to Buy 14-Oct-2026 (CMP 356); +7.4% intraday to 321.85 on 27-Oct-2026 plant-investment news; close 298.95 on 02-Dec-2026 is 16.0% below 356 (d). Not tied to the +1.9 pp."
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps",
+  "numbers": "mcap Rs 8,973.5 cr (02-Dec-2026); P/E on 5y avg EPS 76.13x (mean EPS FY22-26 3.9268; deck standalone mean 4.12 gives 72.56x (d), different share count); LTM vs 5y avg EPS 2.585x; P/E LTM 29.47x; fwd P/E 1y 28.5x, 2y 22.8x; P/B 5.92x; EV/EBITDA TTM as computed 24.49x (EV 9,258.1, FY26 EBITDA 378.1, net debt 284.6 at 31-Mar-2026); with later figures 20.09x (d, EV 9,374.86 on net debt 401.36, TTM EBITDA 466.67) or 20.30x (d, net debt 500.03, EV 9,473.53); order-book cover 2.56x TTM consolidated (d), 2.66x TTM standalone (d). Price 298.95; 19.6% below 52-week high; ICICI TP 430 (14-Oct-2026) is 43.8% above (d).",
+  "reading": "At 76x the five-year average EPS the price sits on LTM EPS being 2.6x the average, a window that includes FY22-FY24 operating margin of 4.6-8.4%. Does the 16% margin (plus 200-300 bps from backward integration) hold through FY28-FY29, and does the Rs 5,000-6,000 cr revenue the expanded capacity supports get filled? ICICI's TP needs FY28E EPS 14.4, 41.9% above LTM (d). Context only, not a mark."
+ },
+ "gaps": [
+  "Investor presentation not on S3 (ppt_s3); filled from screener.in PDF text. Section B has empty py, pq and pye cells for all 44 rows; trends taken from deck P&L, balance sheets, pack s.2 and s.4.",
+  "Not found: dividend (not_disclosed / not_found); H1 FY27 cash flow; total capex and funding; NPCIL order value; PGCIL order value in a company document (value appears in an analyst question, CALL p.11); confirmation Changodar and CTC plant started; revenue by product (deck p.18 scrambled); subsidiary details.",
+  "Conflicts shown not resolved: capacity baseline (12,000 to 35,000 at Changodar vs 75,000 total vs news 40,000 to 75,000); FY27 guide 25% vs INR 3,200 cr; deck p.10 label of 3,283 as quarter (tied to H1 by 3,283-1,169=2,114=Q1); call date 13-Oct-2026 (transcript) vs 21-Oct-2026 (pack header); deck PAT QoQ 52% vs 50.4% (d); ICICI Direct EBITDA growth 149.9% and py margin 11.2% vs deck consolidated 119% and 12.8% (deck used); news 'exceptional gain Rs 131.5 cr' vs deck (131.49 = EBITDA 128.77 + other income 2.72, d; deck used).",
+  "Guidance figures that first appear in analyst questions: INR 1,100 cr inflow run-rate, INR 7,000 cr to be billed, PGCIL INR 1,000 cr, 25,000 MVA increment.",
+  "Manager comments none; no previous card, thesis register or decision log (setup quarter)."
+ ],
+ "lenses": [
+  {
+   "portfolio": "infra",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "heavy_electrical",
+   "theme_fit": {
+    "passes": true,
+    "tier": "",
+    "grades": {},
+    "quote": "Order book 30.09.2026: power transformers 83%, reactors 9%, distribution 2%, furnace 2%, rectifier 1%, specialty 4% (printed sum 101%); seed include member of heavy_electrical",
+    "source": "deck p.21; config/sectors/infra.yaml"
+   },
+   "mechanical_call": "ADD",
+   "rule_fired": "Candidate with override status, no core KPI R (3 G, 3 A), theme fit shown, clearly better than weakest holding SIEMENS on marks (order_inflow G vs A; ebitda_margin A vs R).",
+   "call": "ADD",
+   "deviation_reason": "",
+   "why": "Order book (+32%), revenue (+66%) and EBITDA margin (16.1% from 8.7%) all moved up against the company's own trend and guidance with no red mark, while SIEMENS carries a red on margin.",
+   "worry": "154 working-capital days, standalone borrowings up 28.4% (d) and FY26 operating cash flow of Rs -105 cr, while the capacity and backward-integration plants the H2 guidance relies on are not yet confirmed running.",
+   "vs_weakest": "vs SIEMENS: order_inflow clearly better (G vs A); order_book similar (G/G); revenue_growth similar (G/G); ebitda_margin clearly better (A vs R); capacity_expansion not comparable (SIEMENS n/d); working_capital_days not comparable (SIEMENS n/d; TARIL's exposed point). Net debt rising at TARIL vs SIEMENS net cash growing; TARIL fails MF-SDP (override), SIEMENS passes all.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 net working capital days at or above 154 (no decline) or standalone borrowings above INR 544.68 cr with cash below INR 76.65 cr",
+     "kpi": "Working capital",
+     "kpi_id": "working_capital_days",
+     "kpi_shared": true,
+     "threshold": "days >= 154, or borrowings > 544.68 cr with cash < 76.65 cr (30.09.2026)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Changodar commercial production not confirmed, or CTC plant not commissioned (guided Q3 FY27, commercial by Q4 FY27), at the Q3 results; or full backward-integration commissioning guided later than Q1 FY28 (check again by 14-Aug-2027)",
+     "kpi": "Capacity expansion",
+     "kpi_id": "capacity_expansion",
+     "kpi_shared": true,
+     "threshold": "Changodar not running / CTC not commissioned / BI later than Q1 FY28",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 standalone EBITDA margin below the 16% FY27 guide (Q2 16.1%), or FY27 revenue guide of about INR 3,200 cr cut",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "margin < 16%, or revenue guide cut below about INR 3,200 cr",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Single-business transformer and reactor maker converting a Rs 7,237 cr order book into growth, with margin at the guided 16% and backward integration due to add 200-300 bps from FY28; exposed on working capital and borrowings.",
+    "drivers": [
+     "Order book converts to revenue (order_book G, revenue_growth G)",
+     "EBITDA margin holds 16% as Changodar fills and backward integration adds 200-300 bps from FY28 (ebitda_margin A)",
+     "Capacity and backward-integration plants arrive on schedule (capacity_expansion A)",
+     "Working capital falls toward 120-130 days (working_capital_days A)"
+    ],
+    "kill_criteria": [
+     "A second core KPI R (rule: EXIT)",
+     "Q3 and Q4 working-capital days both above 154 with borrowings still rising (Q4 results by 30-May-2027, regulatory deadline)",
+     "Changodar or backward-integration full commissioning slipping beyond Q1 FY28 (14-Aug-2027, regulatory deadline)",
+     "FY27 revenue or margin guide cut at the Q4 results (30-May-2027)",
+     "Order book falling YoY"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

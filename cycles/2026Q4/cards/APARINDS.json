@@ -224,7 +224,8 @@
   "profile break_signals says payables partly offset the build; deck p.10 shows payables -771 (outflow); wording only",
   "no full-year FY27 guidance; no prior guidance record, misses in last 4 quarters not countable; setup quarter, no register or previous card",
   "valuation needs_input open: ex-metal volume growth not computed, oil-division margin mix awaits manager, code net debt is FY-end",
-  "Nuvama Q1 FY27 note date not in pack; supplier acceptances about Rs 3,500 cr (CALL p.11) location in balance sheet not shown"
+  "Nuvama Q1 FY27 note date not in pack; supplier acceptances about Rs 3,500 cr (CALL p.11) location in balance sheet not shown",
+  "ai_dc lens: no DC revenue or DC share of revenue disclosed in any source (tier rests on order value); no sub-sector or stock-specific split for the ai_dc return window (-11.8%, 17-Sep to 03-Dec-2026, -17.9 pp vs benchmark; pack s.3); Q1 FY27 had approvals but no named DC order value, so dc_ehv_cable_demand has no py/pq and stays n/d; PPT has no DC passage (grade D); cable volume not printed (sales_volume R rests on conductor tonnes)"
  ],
  "lenses": [
   {
@@ -292,6 +293,77 @@
      "conductor volume down YoY a third quarter with H2-recovery guidance cut or withdrawn",
      "EBITDA margin back to about 8.7% (year-ago) without volume making up",
      "FY27 operating cash flow still negative with receivables rising"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  },
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "cables (layer cables; review group electrical_dc)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "D",
+     "broker": "A",
+     "news": "B"
+    },
+    "quote": "\"We have also received almost INR1,000 crores of orders from Google data center in the U.S. and Amazon's largest data center, which is coming up in India.\" (concall, prepared remarks, speaker not identified, p.6); Kushal Desai, p.22: \"So we have about 1,000 out of the 3,000 approximately. They are from the 2 large ones.\"; PL Capital p.4: \"Data centre-related cable orders of ~INR10bn have been secured from Google in the US and Amazon in India.\"; news 14-Oct-2026: \"companies like Apar Industries, tied to data centers, fibre networks, and power infrastructure, have 'bucked the trend' and performed well in a challenging market year\"; PPT: no DC passage (searched)",
+    "source": "concall/Q2FY27/Main_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json p.6, p.22 (call 29-Oct-2026); broker/Q2FY27/Main_APARINDS_Q2FY27_eecbdfa7a1164b71cebf9146.json p.4 (PL Capital 30-Oct-2026); news_since_2026-09-17.json id 105310 (14-Oct-2026); screener/Q2FY27/ppt_Nov_2026.txt (29-Oct-2026). Share (d): 1,000/12,025 = 8.3% of group order book (PPT p.3); 1,000/3,012 = 33.2% of cable order book (PPT p.5); DC revenue not disclosed"
+   },
+   "mechanical_call": "REJECT",
+   "rule_fired": "candidates REJECT: a core KPI R (sales_volume R: conductor volume -9.2% YoY, down two quarters; ADD also closed, needs no core KPI R)",
+   "call": "WATCH",
+   "deviation_reason": "The R rests on conductor tonnes, the non-DC line; cable volume (the DC line) is not printed, so a data gap blocks the volume mark where the DC business sits; DC evidence is the best in the cables group (named, dated, quantified orders) but the head-to-head vs KEI is not clearly better. The ai_dc action rule is a DRAFT; the manager decides between REJECT and WATCH.",
+   "why": "Only named, dated, quantified DC orders in the cables group (about Rs 1,000 cr, Google and Amazon, executing to about March 2027), cable order book Rs 3,012 cr (+82.2% (d) YoY) and cable margin 11.0% inside guidance.",
+   "worry": "Conductor volume R for a second quarter, H1 operating cash flow Rs -863 cr, and group margin leaning on an oil spread management says is not a new normal: the DC story sits in a business that has not yet shown it turns the order book into volume and cash.",
+   "vs_weakest": "vs KEI: dc_ehv_cable_demand clearly better on DC evidence (named Rs 1,000 cr, tier medium vs KEI low; marks not comparable, n/d vs A); sales_volume worse (R vs n/d, not like-for-like); ebitda_margin similar mark (A vs A), better YoY trend (+2.7 pp vs -0.81 pp (d)) but oil-led; mix not comparable (A vs n/d); capacity_capex worse (n/d vs A); working_capital_days similar (n/d vs n/d). Overall not clearly better. Valuation context only: EV/EBITDA TTM 24.19x vs 23.58x.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 conductor volume at or below 57,137 MT or still down YoY -> REVIEW (WATCH tips to REJECT); down YoY a third quarter with the second-half-stronger volume guide cut or withdrawn -> REJECT confirmed",
+     "kpi": "C&W volume growth (conductor volume)",
+     "kpi_id": "sales_volume",
+     "kpi_shared": true,
+     "threshold": "<= 57,137 MT or negative YoY",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 call or deck shows no named DC order beyond the Q2 figure of about Rs 1,000 cr and no execution progress, or cable US revenue still down YoY (Q2 -53.8%, PPT p.5) while over Rs 440 cr of cables in transit were due to be booked",
+     "kpi": "DC orders / EHV and specialty cable demand",
+     "kpi_id": "dc_ehv_cable_demand",
+     "kpi_shared": true,
+     "threshold": "no new named DC order or execution progress; cable US revenue growth <= 0% YoY",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Google-linked order of over Rs 500 cr, guided to be fully executed by around March, not reported as executed in the Q4 FY27 results",
+     "kpi": "DC orders / EHV and specialty cable demand",
+     "kpi_id": "dc_ehv_cable_demand",
+     "kpi_shared": true,
+     "threshold": "not fully executed by about 31-Mar-2027 (company guide)",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Metal-converter group whose cable division has the only quantified, dated DC orders in the cables layer (about Rs 1,000 cr, Google and Amazon); the DC link must show as executed US data-centre cable revenue with cable margin holding 10-12%",
+    "drivers": [
+     "DC orders executed on time, Google order over Rs 500 cr by about March 2027 (dc_ehv_cable_demand)",
+     "cable growth about 25% YoY with the Rs 3,012 cr cable book converting (cable_pending_orders, guidance_cable_segment_growth)",
+     "cable margin inside 10-12% (cable_ebitda_margin, 11.0% in Q2)",
+     "conductor volume turns up in H2 so the core KPI leaves R (sales_volume)"
+    ],
+    "kill_criteria": [
+     "no named DC order or execution progress in Q3 and Q4 FY27 and the tier falls to low",
+     "Google order not executed by about March 2027",
+     "conductor volume down YoY a third quarter with the H2 volume guide cut",
+     "cable margin below 10% (low end of guided band)"
     ],
     "status": "proposed",
     "proposed_new": ""

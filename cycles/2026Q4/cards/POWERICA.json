@@ -1,0 +1,295 @@
+{
+ "ticker": "POWERICA",
+ "name": "Powerica Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 hard checks pass; liquidity % days 94.9153 vs >=90, Rs10 lakh as % of avg value 1.0546 vs <20, least-traded day 4.5709 vs <50; pledge n/a vs <39.4469 / <17.1442; MF 15.8474 vs >=2.5; SDP 0.0591 vs <0.2. Soft checks failing (context): fy1_eps_growth_smart_est -20.9508 vs -10.857; fy2_eps_growth_smart_est -2.35094 vs 2.37227; net_income_3y_cagr, stg_score, rs1yr_score nan",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "15.2% (reported, incl. associates; 14.8% before)",
+   "guidance_or_trend": "py 15.9% (Q2 FY26) -0.7pp (d); pq 13.6% (Q1 FY27) +1.6pp (d); Q1 FY27 13.6% vs Q1 FY26 14.3% (d) so worse YoY two quarters running; guidance: margins likely to remain under pressure near term",
+   "source": "B ebitda_margin Q2 FY27, PPT p.30; PPT p.19; PPT p.21"
+  },
+  {
+   "kpi": "Reported EBITDA margin",
+   "kpi_id": "reported_ebitda_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "15.2%",
+   "guidance_or_trend": "same line as ebitda_margin",
+   "source": "B reported_ebitda_margin, PPT p.19"
+  },
+  {
+   "kpi": "Gross margin",
+   "kpi_id": "gross_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "35.1%",
+   "guidance_or_trend": "py 38.6% -3.5pp (d); pq 33.5% +1.6pp (d); Q1 FY27 33.5% vs Q1 FY26 36.8% (d), worse YoY two quarters running",
+   "source": "B gross_margin, PPT p.19"
+  },
+  {
+   "kpi": "DC share of power-gen",
+   "kpi_id": "dc_share_powergen_orders",
+   "shared": true,
+   "mark": "A",
+   "number": "~20% of generator set revenue Q2 FY27 (definition_changed: revenue share, not orders)",
+   "guidance_or_trend": "py not disclosed; Q1 about 20% (CALL p.11), flat; DC share of order book 61.5% vs 52.9% at 31-Jul-26 (d); H2 share not quantified (CALL p.6-7)",
+   "source": "B dc_share_powergen_orders, PPT p.28; CALL p.11"
+  },
+  {
+   "kpi": "Power-gen segment growth",
+   "kpi_id": "powergen_segment_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+14% YoY Cummins-powered gensets (definition_changed)",
+   "guidance_or_trend": "H1 generator set segment +12.7% (PPT p.33); guidance double-digit revenue growth FY27 (CALL p.4); both above 10%",
+   "source": "B powergen_segment_growth, CALL p.5; PPT p.33"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 1,950 cr as of Oct-26 (order book, definition_changed)",
+   "guidance_or_trend": "pq Rs 1,700 cr Jul-26 +14.7% (PPT p.28); no py so A not G",
+   "source": "B order_inflow_book, PPT p.28"
+  },
+  {
+   "kpi": "Power / infra share of revenue",
+   "kpi_id": "power_infra_share",
+   "shared": true,
+   "mark": "n/d",
+   "number": "19.4% = wind segment share of H1 revenue, not an end-market split (definition_changed)",
+   "guidance_or_trend": "wind share 19.4% vs 19.5% H1 FY26; end-market share not disclosed, no basis for the KPI as defined",
+   "source": "B power_infra_share, PPT p.19"
+  },
+  {
+   "kpi": "DG order book",
+   "kpi_id": "dg_order_book",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,950 cr",
+   "guidance_or_trend": "pq 1,700 (+14.7%); no py",
+   "source": "B dg_order_book, PPT p.28"
+  },
+  {
+   "kpi": "DC order book",
+   "kpi_id": "dc_order_book",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,200 cr (61.5% of book)",
+   "guidance_or_trend": "pq about Rs 900 cr at 31-Jul-26 (pack s.4 paraphrase) +33.3% (d); no py",
+   "source": "B dc_order_book, PPT p.28"
+  },
+  {
+   "kpi": "Revenue, quarter",
+   "kpi_id": "revenue_quarter",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 847.6 cr",
+   "guidance_or_trend": "py 831.5 +1.9%; pq 780.1 +8.7%; H1 +12.5%; guidance double-digit FY27 needs H2 +7.7% (d)",
+   "source": "B revenue_quarter, PPT p.19, p.11"
+  },
+  {
+   "kpi": "Generator set EBITDA margin",
+   "kpi_id": "genset_ebitda_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 6.5%; Q2 FY27 7.4%",
+   "guidance_or_trend": "py H1 FY26 10.1% (-360bps); pq Q1 5.6% (+180bps); steady-state guidance about 9% (CALL p.9), no date",
+   "source": "B genset_ebitda_margin, PPT p.19, p.20"
+  },
+  {
+   "kpi": "Wind EBITDA margin",
+   "kpi_id": "wind_ebitda_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 47.4%",
+   "guidance_or_trend": "py H1 FY26 37.3% (+10.1pp d); steady-state guidance 60-65% blended (CALL p.9); H1 seasonally higher",
+   "source": "B wind_ebitda_margin, PPT p.20"
+  },
+  {
+   "kpi": "Wind operating MW",
+   "kpi_id": "wind_operating_mw",
+   "shared": false,
+   "mark": "A",
+   "number": "330.85 MW",
+   "guidance_or_trend": "pq 330 MW (pack s.4); guidance 330 to 638 MW in about 2.5 years (CALL p.13); not yet testable",
+   "source": "B wind_operating_mw, PPT p.48"
+  },
+  {
+   "kpi": "MSLG share of revenue",
+   "kpi_id": "mslg_share",
+   "shared": false,
+   "mark": "R",
+   "number": "1.0% of H1 FY27 revenue (Rs 16 cr)",
+   "guidance_or_trend": "py 5.1% (Rs 74 cr) -78% (d); impacted second consecutive quarter (PPT p.20); restart guided about a month or two (CALL p.12)",
+   "source": "B mslg_share, PPT p.19, p.20; CALL p.5, p.12"
+  },
+  {
+   "kpi": "Allied business share",
+   "kpi_id": "allied_share",
+   "shared": false,
+   "mark": "A",
+   "number": "9.9% of H1 FY27 revenue",
+   "guidance_or_trend": "py 11.8%; Rs 161 cr vs 171 cr -5.7% (d); defence orders deliberately slowed (CALL p.12)",
+   "source": "B allied_share, PPT p.19"
+  },
+  {
+   "kpi": "Wind EPC and O&M for BoP share",
+   "kpi_id": "wind_epc_bop_share",
+   "shared": false,
+   "mark": "A",
+   "number": "8.0% of H1 FY27 revenue",
+   "guidance_or_trend": "py 10.9%; about Rs 130 cr vs 158 cr -17.5% (d); project timing (CALL p.5); guidance is a margin (about 10%)",
+   "source": "B wind_epc_bop_share, PPT p.19"
+  },
+  {
+   "kpi": "Top 10 customers share of revenue",
+   "kpi_id": "top10_customer_share",
+   "shared": false,
+   "mark": "A",
+   "number": "27.6% (FY26)",
+   "guidance_or_trend": "pye FY25 18.89% +8.7pp (d); FY23 13.32%; no company target",
+   "source": "B top10_customer_share, PPT p.42"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "cfo_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 120.6 cr H1 FY27",
+   "guidance_or_trend": "py Rs 219.7 cr -45.1% (d); working capital Rs (86.2) cr vs +31.3; 0.89x H1 PAT (d) vs 1.63x",
+   "source": "B cfo_h1, PPT p.32"
+  },
+  {
+   "kpi": "Net cash",
+   "kpi_id": "net_cash",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 181.0 cr at 30-Sep-26 (company definition)",
+   "guidance_or_trend": "pye Rs 402.7 cr at 31-Mar-26 (PPT p.31) -Rs 221.7 cr (d); inventories +26.2% (d), receivables +9.6% (d)",
+   "source": "B net_cash, PPT p.30, p.31"
+  },
+  {
+   "kpi": "Profit (low weight)",
+   "kpi_id": "code_net_profit",
+   "shared": false,
+   "mark": "A",
+   "number": "PAT Rs 70.9 cr (deck); EPS Rs 5.5",
+   "guidance_or_trend": "py Rs 84.0 cr -15.6%; pq Rs 64.4 cr +10.1%; tax rate 26.5% vs 19.7% (d)",
+   "source": "B code_net_profit, PPT p.19, p.30"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -12.7,
+  "vs_benchmark_pp": -18.8,
+  "stock_specific_pp": null,
+  "cause": "no cause found; sub-sector / stock-specific split not in pack for a non-held name; Q2 results 05-Nov-2026 inside window but no price reaction, news or broker report in pack"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps (cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps, order_book_cover; SOTP wind IPP and EPC parts)",
+  "numbers": "mcap Rs 6,044.8 cr; P/E on 5y avg EPS 40.31x (mean EPS FY22-26 Rs 11.85); LTM/5y EPS 2.178x; P/E LTM 20.22x; P/B 3.04x; EV Rs 5,182.3 cr; EV/EBITDA 19.78x (FY26 workbook EBITDA 262.0, FY-end net cash 862.5; on deck FY26 EBITDA 386.3 (d) 13.4x); fwd P/E 23.4x / 19.0x; 02-Dec-2026",
+  "reading": "At 40.3x the 5-year average EPS with LTM earnings 2.18x that mean and street FY1 EPS growth -20.95%, what earnings does the price need; EBITDA basis conflict (workbook 262.0 vs deck 386.3) shown, not resolved; context only"
+ },
+ "gaps": [
+  "No S3 concall summary or deck; screener.in transcript and deck text used (deck OCR noise)",
+  "Section B extract rows have empty py/pq/pye; trend read from deck pages cited per row",
+  "No broker report, no news, no manager comments, no previous card (setup quarter)",
+  "QS is Q1 FY27 as of 07-Sep-2026 (before results), 2 of 6 dimensions",
+  "code_pledged_pct and dividend_yield not_found",
+  "power_infra_share has no end-market value (n/d)",
+  "No YoY basis for order book, DC order book, wind MW (A not G)",
+  "Workbook FY26 operating profit 262.0 vs deck-derived EBITDA 386.3 (deck used); workbook quarterly net income differs from deck on 5 of 8 quarters; screener other income 12 vs deck 8.6",
+  "Two net cash definitions (DB 862.5 vs company 402.7 at 31-Mar-26); three bases for DC about 20%",
+  "Net working capital days not in text; Q2 genset segment revenue not given",
+  "Valuation inputs not computed: ev_per_mw, PPA life, wind EBITDA amount, Platino, share-count basis of 5y EPS"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "power_backup",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "A",
+     "broker": "D",
+     "news": "D"
+    },
+    "quote": "\"~20% Revenue contribution from Data Center to total Generator set business\" (PPT p.28, Q2 FY27); \"Of this, data center-related orders accounted for approximately INR1,200 crore\" (Jai Ram Oberoi, CALL p.3, 16-Nov-2026)",
+    "source": "screener/Q2FY27/ppt_Nov_2026.txt p.28; screener/Q2FY27/transcript_Nov_2026.txt p.3, p.6"
+   },
+   "mechanical_call": "REJECT",
+   "rule_fired": "a core KPI R: ebitda_margin worse YoY two quarters running (Q2 15.2% vs 15.9%; Q1 13.6% vs 14.3%)",
+   "call": "WATCH",
+   "deviation_reason": "R rests on a 0.7pp YoY gap each quarter with QoQ +1.6pp (held name -6.6pp); other core KPIs G and A; not ADD because a core KPI is R and DC share is below CUMMINSIND's",
+   "why": "DC order book up to Rs 1,200 cr and Cummins-powered growth +14% against a held name that shrank, but margin is R and DC revenue share (about 20%) is below CUMMINSIND's 30-40%.",
+   "worry": "Gross margin 35.1% (-3.5pp YoY) with a fresh steel/copper round and longer pass-on lag; 61.5% of the book is DC, delivered on the customer's schedule.",
+   "vs_weakest": "ebitda_margin: level similar (15.2% vs 15.3%), trend clearly better, both R; gross_margin: similar, both R; powergen_segment_growth: clearly better (+14% vs -2%); dc_share_powergen_orders: worse on revenue share (~20% vs 30-40%); order_inflow_book: cannot compare (CUMMINSIND n/d); profit: similar. Not clearly better on marks.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 reported EBITDA margin below 15.2%, or gross margin below 35.1%",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "below 15.2% (Q2 FY27); gross margin below 35.1%",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "DC order book below Rs 1,200 cr (or total Cummins DG order book below Rs 1,950 cr)",
+     "kpi": "DC order book",
+     "kpi_id": "dc_order_book",
+     "kpi_shared": false,
+     "threshold": "below Rs 1,200 cr (Oct-26)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 double-digit revenue growth guide cut or withdrawn at Q3; FY27 revenue below Rs 3,312.7 cr at FY27 results",
+     "kpi": "Revenue",
+     "kpi_id": "revenue_quarter",
+     "kpi_shared": false,
+     "threshold": "guide cut/withdrawn (REVIEW); FY27 revenue below Rs 3,312.7 cr (d: 3,011.5 x 1.10) (EXIT)",
+     "date": "14-Feb-2027 (Q3 guide); 30-May-2027 (FY27 results)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Cummins-powered DG sets with a DC-led order book (Rs 1,200 cr of Rs 1,950 cr) plus a contracted wind IPP; the fit holds if DC orders convert and price hikes restore margin.",
+    "drivers": [
+     "DC book converts: dc_order_book at or above Rs 1,200 cr and powergen_segment_growth at double digits",
+     "Margin recovery: genset_ebitda_margin from 7.4% toward about 9% and gross_margin above 35.1%",
+     "DC revenue share rises from about 20%: dc_share_powergen_orders",
+     "Wind build: wind_operating_mw 330.85 to 638 MW"
+    ],
+    "kill_criteria": [
+     "ebitda_margin below 15.2% and genset_ebitda_margin below 6.5% in the same quarter",
+     "dc_order_book below about Rs 900 cr (31-Jul-2026)",
+     "FY27 double-digit revenue guide withdrawn",
+     "no MSLG restart by FY27 results (30-May-2027)"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

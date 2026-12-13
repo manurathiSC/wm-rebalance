@@ -1,0 +1,302 @@
+{
+ "ticker": "KIRLOSENG",
+ "name": "Kirloskar Oil Engines Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "all 7 checks pass; liquidity % days 93.2203 vs >=90; Rs10L/avg value 0.0998 vs <20; vs least-traded day 0.3918 vs <50; MF 24.0824 vs >=2.5; SDP 0.0578 vs <0.2; pledge n/a vs <39.4469 / <17.1442. Soft fails (context): change_1m -0.0395 vs -0.03469; change_3m -0.1932 vs -0.17797; 52wk_dist -0.3658 vs -0.3603; quality_score 0.8773 vs 0.98185",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "11.0% (standalone EBITDA Rs 191.1 cr)",
+   "guidance_or_trend": "py 14.0% (-3.0 pp, d); pq 11.2% (-0.2 pp, d); Q1 FY27 11.2% vs 13.5% (d: 171.6 / 1,272.0), worse YoY two quarters running. No numeric guidance; Rahul Sahai p.9: 'we are fully committed to protecting our margins, and we are looking to sequentially improve that.'",
+   "source": "B ebitda_margin Q2 FY27; deck p.14 (04-Nov-2026); concall Main p.9 (call 05-Nov-2026)"
+  },
+  {
+   "kpi": "Standalone EBITDA margin",
+   "kpi_id": "standalone_ebitda_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "11.0%",
+   "guidance_or_trend": "same line as ebitda_margin; H1 11.1% vs 13.8%",
+   "source": "B standalone_ebitda_margin; deck p.14"
+  },
+  {
+   "kpi": "Power-gen segment growth",
+   "kpi_id": "powergen_segment_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "Powergen Rs 792 cr, +17% YoY",
+   "guidance_or_trend": "py 678; pq 720 (d: 1,512 - 792), +10.0% QoQ (d); Q1 +18.2% YoY (d: 720 / 609). Up YoY and QoQ. No numeric guidance",
+   "source": "B powergen_segment_growth, powergen_sales; deck p.7, p.8"
+  },
+  {
+   "kpi": "Powergen sales",
+   "kpi_id": "powergen_sales",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 792 cr",
+   "guidance_or_trend": "same as powergen_segment_growth",
+   "source": "B powergen_sales; deck p.7"
+  },
+  {
+   "kpi": "DC share of power-gen orders",
+   "kpi_id": "dc_share_powergen_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; no py / pq / pye, no guidance: no basis. DC order delayed (Gauri Kirloskar p.8: 'there has been a delay at the customer's end.')",
+   "source": "B row empty; concall Main p.8"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed",
+   "source": "B row empty"
+  },
+  {
+   "kpi": "Power / infra share of revenue",
+   "kpi_id": "power_infra_share",
+   "shared": true,
+   "mark": "n/d",
+   "number": "48% (pie)",
+   "guidance_or_trend": "no py / pq / pye and no guidance; pie base vs (d) ratio 46.0% settled in profile, no trend built",
+   "source": "B power_infra_share; deck p.7"
+  },
+  {
+   "kpi": "Net sales, consolidated",
+   "kpi_id": "net_sales_consol",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,257.1 cr",
+   "guidance_or_trend": "py 1,935.3 (+16.6%, d); pq 1,982.8 (+13.8%, d)",
+   "source": "B net_sales_consol; deck p.17"
+  },
+  {
+   "kpi": "Net sales, standalone",
+   "kpi_id": "net_sales_standalone",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 1,722.5 cr",
+   "guidance_or_trend": "py 1,449.3 (+18.9%, d); pq 1,461.4 (+17.9%, d)",
+   "source": "B net_sales_standalone; deck p.14"
+  },
+  {
+   "kpi": "Industrial sales",
+   "kpi_id": "industrial_growth",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 381 cr, +2% YoY",
+   "guidance_or_trend": "py 373; pq 368 (d: 749 - 381), +3.5% QoQ (d); Q1 +18.7% YoY (d: 368 / 310), growth slowed sharply",
+   "source": "B industrial_growth; deck p.7, p.8"
+  },
+  {
+   "kpi": "Export sales",
+   "kpi_id": "exports_share",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 222 cr, 13% of standalone sales",
+   "guidance_or_trend": "py 163 (+36.2%, d); pq 92 (d: 314 - 222); Q1 -22.0% YoY (d: 92 / 118), Q2 a recovery. Target 30% of revenue by FY30 (concall summary); International bar 257 is 14.9% of sales (d)",
+   "source": "B exports_share; deck p.7, p.8"
+  },
+  {
+   "kpi": "Fluid Dynamics (B2C) revenue",
+   "kpi_id": "b2c_sales",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 330.2 cr, +28% YoY",
+   "guidance_or_trend": "py 258.4; pq 301.0 (+9.7%, d)",
+   "source": "B b2c_sales; deck p.18"
+  },
+  {
+   "kpi": "Financial services AUM",
+   "kpi_id": "fs_aum",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 7,781 cr",
+   "guidance_or_trend": "py 7,558 (+2.9%, d); pq 7,651 (+1.7%, d); pye 7,947 (-2.1%, d)",
+   "source": "B fs_aum; deck p.11"
+  },
+  {
+   "kpi": "Financial services loan book",
+   "kpi_id": "fs_loan_book",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 5,754 cr",
+   "guidance_or_trend": "py 5,831 (-1.3%, d); pq 5,519 (+4.3%, d); pye 5,732 (+0.4%, d)",
+   "source": "B fs_loan_book; deck p.11"
+  },
+  {
+   "kpi": "Financial services total debt",
+   "kpi_id": "fs_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 5,332 cr; D/E 3.9x",
+   "guidance_or_trend": "py ratio 4.0x; py amount, pq, pye not in B or deck text; no guidance",
+   "source": "B fs_debt; deck p.11"
+  },
+  {
+   "kpi": "Financial services segment result",
+   "kpi_id": "fs_segment_result",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 6.1 cr (after interest)",
+   "guidance_or_trend": "py 33.5 (-82%); pq 9.4; Q1 -31% YoY (d: 9.4 / 13.7), worse YoY two quarters running; guided investment phase (12-18 month payback, summary paraphrase). Low weight, no B row",
+   "source": "deck p.18, p.11; guidance rows 2026-11-11"
+  },
+  {
+   "kpi": "Standalone net cash",
+   "kpi_id": "standalone_net_cash",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 309 cr (30-Sep-2026)",
+   "guidance_or_trend": "py 475; pq 485; pye 552 (Mar-2026); down 166 YoY, 176 QoQ, 243 vs year-end (d); still net cash",
+   "source": "B standalone_net_cash; deck p.15"
+  },
+  {
+   "kpi": "Consolidated debt and cash",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "total debt Rs 5,374.33 cr (31-Mar-2026); cash and ST investments Rs 1,336.91 cr (30-Sep-2026)",
+   "guidance_or_trend": "gross debt FY25 5,819 vs FY26 5,374 (-7.6%, d); cash 1,090 at 31-Mar-2026 (+22.7%, d); debt appears to include Arka lending borrowings (profile)",
+   "source": "B code_total_debt, code_cash_st_investments (DB freeze 2026-12-04); pack s.1"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "no_b_row_cfo",
+   "shared": false,
+   "mark": "n/d",
+   "number": "no quarterly figure",
+   "guidance_or_trend": "no B row, no H1 FY27 cash flow in pack. FY26 workbook CFO Rs 932 cr, FCF 592; FY22-FY25 CFO negative; group level incl. lender",
+   "source": "pack s.1 (workbook 2026-12-02)"
+  },
+  {
+   "kpi": "PAT, continuing (low weight)",
+   "kpi_id": "consol_pat",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 130.3 cr; EPS Rs 9.03",
+   "guidance_or_trend": "py 159.2 (-18.1%, d); pq 111.1 (+17.3%, d); Q1 -17.2% YoY (d: 111.1 / 134.2), worse YoY two quarters running; EPS py 11.18 (-19.2%, d), pq 7.82",
+   "source": "B consol_pat, code_eps_quarter; deck p.17; pack s.2"
+  },
+  {
+   "kpi": "PBT and other P&L (low weight)",
+   "kpi_id": "code_pbt",
+   "shared": false,
+   "mark": "A",
+   "number": "PBT Rs 175.5 cr (deck); other income 10.7; depreciation 51.6; finance cost 121.2",
+   "guidance_or_trend": "py PBT 216.3 (-19%); other income py 12.2; depreciation py 42.0 (+23%); finance cost py 136.0 (-11%); deck used over screener",
+   "source": "B code_* rows; deck p.17"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -13.3,
+  "vs_benchmark_pp": -19.5,
+  "stock_specific_pp": null,
+  "cause": "no cause found tied to the move; results 04-Nov-2026 (standalone EBITDA -6%, PAT -14%, deck p.13) are the dated company event in the window but the pack has no price move for that day; sub-sector / stock-specific split not in pack for a candidate"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps (cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps)",
+  "numbers": "P/E on 5y avg EPS 62.48x (mean EPS FY22-26 27.61); LTM EPS 35.36 is 1.28x that mean; P/E LTM 48.75x; forward P/E 1y 40.7x, 2y 30.9x; P/B 6.94x; EV/EBITDA TTM 24.38x (EV Rs 29,397.1 cr = mcap 25,112.3 + FY-end net debt 4,284.8 at 31-Mar-2026; EBITDA FY26 1,205.8; net debt appears to include Arka lending debt); standalone net cash Rs 309 cr at 30-Sep-2026 (deck p.15); workbook 2026-12-02; method approved 2026-12-13",
+  "reading": "Forward P/Es imply EPS about Rs 42.4 (1y) and Rs 55.8 (2y) (d), +19.9% and +57.7% on LTM EPS 35.36, while Q2 EPS is 19.2% below a year ago (d) and H1 EPS 19.6% below (d). Does margin recover from 11.0% and does the delayed DC order land for earnings to rise about 58%? Context only."
+ },
+ "gaps": [
+  "Deck from screener.in PDF text (gap ppt_s3); transcript from S3 Main files with pages; S3 summary files have no page markers",
+  "Not disclosed: dc_share_powergen_orders, order_inflow_book; no DC order value, customer, revenue or revised date; no node-by-node HHP share",
+  "code_pledged_pct not_found (flag shows 1); dividend yield not found",
+  "Section B has no py / pq / pye for deck rows; deck comparative columns used; Q1 values are H1 less Q2 (d)",
+  "Call date: pack s.4 says 2026-11-11 (summary date); deck p.1 and transcript p.8 show 05-Nov-2026, used",
+  "Revenue ambition currency conflict ($2 billion vs INR 2 billion, one Plan bullet) is a profile flag, not resolved; capex plan year not stated",
+  "Profile needs_input open: industrial net debt and EBITDA, Arka net worth and ROE, industrial-only EPS",
+  "Deck working-capital day counts not mappable from text; rupee values read in chart label order",
+  "IDBI metadata lists previous rating None while text says it replaces a Hold; Q1 Motilal Oswal report date not in pack",
+  "Manager comment 2026-09-16 says Hold while stage 1 lists KIRLOSENG as eligible candidate; role follows the task"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "power_backup",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "B",
+     "ppt": "D",
+     "broker": "B",
+     "news": "D"
+    },
+    "quote": "we are getting a lot of acceptance from all the hyperscalers, colos, neoclouds.",
+    "source": "concall Q2FY27 Main_KIRLOSENG_Q2FY27_6af6869d513529a3b5f81303.json p.12 (Rahul Sahai, call 2026-11-05) B; Q1FY27 Main_KIRLOSENG_Q1FY27_6a7e8e174f55f13979cbafd0.json p.6 (Sachin Kejriwal, call 2026-08-07): 'we secured our first hyperscale data center order of approximately' 192 MW (printed '1 92 megawatts') A for Q1; p.8 Q2 (Gauri Kirloskar): 'there has been a delay at the customer's end.'; IDBI Capital 2026-11-06 p.2: 'The Optiprime range saw strong traction across data centers, real estate, and manufacturing.' B; deck: no DC passage D; news: no DC item D"
+   },
+   "mechanical_call": "REJECT",
+   "rule_fired": "a core KPI R: ebitda_margin R (11.0% vs 14.0%; Q1 11.2% vs 13.5% (d), worse YoY two quarters running); theme fit not shown (tier low, dc_share_powergen_orders n/d), so ADD conditions not met",
+   "call": "REJECT",
+   "deviation_reason": "",
+   "why": "Powergen is growing (+17% YoY, +10% QoQ (d)) and exports recovered, but standalone margin is 11.0% and down two quarters running, and the data-centre case rests on one delayed ~192 MW order with no disclosed share or revenue.",
+   "worry": "Standalone EBITDA margin 11.0% vs 14.0% a year ago while consolidated PAT is -18% on sales +17%; the manager's own markers (margin toward 13.5%, DC revenue landing) are not met.",
+   "vs_weakest": "CUMMINSIND: ebitda_margin similar (both R; 11.0% -3.0 pp vs 15.3% -6.6 pp, bases differ); powergen_segment_growth clearly better (+17% vs -2%); dc_share_powergen_orders worse (n/d vs 30-40% of power-gen sales); order_inflow_book and power_infra_share similar (both n/d); profit similar (-18.1% vs -18.5%). Not clearly better overall.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 standalone EBITDA margin below 11.0%, or standalone EBITDA down YoY again",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "margin < 11.0%",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "No revised schedule, or a further delay, for the announced data-centre order at the Q3 FY27 call",
+     "kpi": "DC share of power-gen orders",
+     "kpi_id": "dc_share_powergen_orders",
+     "kpi_shared": true,
+     "threshold": "no revised date given",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "No DC genset revenue recognised in FY27 (Q1 call p.14: 'the revenue recognition will happen in this financial year'), or the order cancelled",
+     "kpi": "DC share of power-gen orders",
+     "kpi_id": "dc_share_powergen_orders",
+     "kpi_shared": true,
+     "threshold": "no DC revenue in FY27",
+     "date": "30-May-2027 (regulatory deadline)",
+     "action": "EXIT"
+    }
+   ],
+   "thesis": {
+    "line": "KOEL gains share in HHP gensets and has one ~192 MW hyperscale order (delayed); for AI & DC the case needs that order's revenue to land and standalone margin to recover from 11.0%",
+    "drivers": [
+     "~192 MW DC order delivered and recognised: dc_share_powergen_orders (needs disclosed DC revenue or MW)",
+     "Powergen keeps growing: powergen_segment_growth (+17% now)",
+     "Margin recovers from 11.0%: ebitda_margin (manager marker toward 13.5%)",
+     "HHP node expansion continues: no KPI (qualitative guidance)"
+    ],
+    "kill_criteria": [
+     "ebitda_margin below 11.0% in Q3 FY27 with powergen_segment_growth negative YoY (two core KPIs R)",
+     "DC order cancelled, or no revised schedule and no DC revenue by FY27 results (30-May-2027)",
+     "capital raise that dilutes without an explained use"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "ticker": "HFCL",
+ "name": "HFCL Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": false,
+  "failed": [
+   "asm_flag"
+  ],
+  "detail": "ASM 0 vs 1 (fail: in_asm; LT ASM-4 per news 06-Oct-2026; BSE T group from 16-Sep-2026); trading 1 vs 1; PTT 1 vs 1; GSM 1 vs 1; liquidity % days 94.9153 vs >=90, Rs10L/avg value 0.0535 vs <20, vs least-traded day 0.3276 vs <50; MF 8.0269 vs >=2.5; SDP 0.1164 vs <0.2; pledge flag 1 but promoter pledge 57.8576 vs <39.4469 and total pledged 16.3716 vs <17.1442 (flag shown as verdict, value shown); PSU 1 (context)",
+  "banner": "⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09."
+ },
+ "marks": [
+  {
+   "kpi": "DC / enterprise revenue",
+   "kpi_id": "dc_enterprise_revenue",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed as a reported figure",
+   "guidance_or_trend": "B status not_disclosed (09-Dec-2026); no guidance, no py / pq / pye; no basis, no grade. Management verbal range is on the lens, not a mark",
+   "source": "B Q2 FY27 row empty; gaps.json"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 28,911 cr at 30-Sep-2026 (products 19,751 + EPC 9,160)",
+   "guidance_or_trend": "no order-book guidance; pq Rs 26,665 cr (Q1 FY27, +8.4% (d: 28,911 / 26,665)); last year-end Rs 21,206 cr (31-Mar-2026, +36.3% (d: 28,911 / 21,206)); FY25 Rs 9,967 cr",
+   "source": "B Q2 FY27, deck p.14; deck p.13; Q1 FY27 concall summary (pack s.4)"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "H1 FY27 24.75%; Q2 FY27 25.89%",
+   "guidance_or_trend": "guidance 25-27% by FY28 (deck p.20), Q2 already at its low end; Q2 pq 23.25% (+2.64 pp); Q2 py 19.49% (d: 25.89 - 6.40; concall +640 bps); FY26 16.70% (H1 +8.05 pp (d)); FY25 12.47%",
+   "source": "B H1 FY27, deck p.13; concall Pos / Exec; deck p.20"
+  },
+  {
+   "kpi": "Revenue from operations",
+   "kpi_id": "revenue_from_operations",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 Rs 4,457 cr; Q2 Rs 2,541.79 cr",
+   "guidance_or_trend": "guidance FY27 growth at least 80% (raised from 40% after Q1, 20% aspiration): FY26 4,949 x 1.8 = 8,908 (d); H1 is 50.0% of it (d); H1 py Rs 1,914 cr (d: 871 + 1,043), +132.9% (d); Q2 +143.62% YoY, +32.73% QoQ (concall)",
+   "source": "B H1 FY27, deck p.13; guidance_fy27_revenue_growth (Plan 26-Oct-2026); concall Pos; screener 10-Dec-2026"
+  },
+  {
+   "kpi": "Export share",
+   "kpi_id": "export_share",
+   "shared": false,
+   "mark": "G",
+   "number": "about 63% of H1 FY27 revenue",
+   "guidance_or_trend": "guidance exports above 60% from FY27 (deck p.20): met; py / pq / pye not in pack",
+   "source": "B H1 FY27, deck p.13, p.12"
+  },
+  {
+   "kpi": "Export growth",
+   "kpi_id": "export_growth",
+   "shared": false,
+   "mark": "G",
+   "number": "about 493% YoY (Q2 FY27, base not stated)",
+   "guidance_or_trend": "value is itself a YoY change; no guidance; Nuvama p.3 attaches 493% to the export order book, concall to export performance (conflict shown)",
+   "source": "B Q2 FY27, concall Pos 26-Oct-2026; Nuvama p.3"
+  },
+  {
+   "kpi": "Products share of revenue",
+   "kpi_id": "products_share_of_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "about 91% of H1 FY27 revenue",
+   "guidance_or_trend": "last year-end 68.2% of FY26 (d: 1 - 1,573 / 4,949; EPC pro-forma Rs 1,573 cr, deck p.19); mix descriptor",
+   "source": "B H1 FY27, deck p.13; deck p.19"
+  },
+  {
+   "kpi": "Connectivity solutions revenue",
+   "kpi_id": "connectivity_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "about Rs 300 cr in Q2 FY27 (management expectation, not reported)",
+   "guidance_or_trend": "guidance FY27 above Rs 800 cr, FY28 about Rs 2,000 cr; pq nil (Q1 FY27, concall p.20); H1 is 37.5% of the FY27 guide (d: 300 / 800); deck silent",
+   "source": "B Q2 FY27 row; concall Main p.20; guidance_connectivity_revenue_fy27_and_fy28"
+  },
+  {
+   "kpi": "EPC PBIT (HCSL)",
+   "kpi_id": "epc_pbit",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs -210 cr in H1 FY27 (pro-forma, unaudited)",
+   "guidance_or_trend": "guidance: Q2 EPC loss about Rs 121 cr, Rs 75-100 cr in each of next two quarters, profit in Q1 of next calendar year; no py / pq / pye; guidance untested, profit back-ended",
+   "source": "B H1 FY27, deck p.19; guidance_epc_segment_loss_path"
+  },
+  {
+   "kpi": "EPC order book",
+   "kpi_id": "epc_order_book",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 9,160 cr at 30-Sep-2026",
+   "guidance_or_trend": "no guidance; no py / pq / pye in B or pack; no basis, no grade",
+   "source": "B 30-Sep-26, deck p.14"
+  },
+  {
+   "kpi": "Balance sheet: gross debt",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,896.33 cr at 31-Mar-2026; cash Rs 1,233.83 cr at 30-Sep-2026",
+   "guidance_or_trend": "gross debt FY25 Rs 1,522 cr, +24.6% to FY26 (d); D/E 0.39 FY26 vs 0.37 FY25; guidance 'Debt reduction is expected to begin in the current year', no figure; no 30-Sep-2026 debt in pack",
+   "source": "B 31-Mar-2026 and 30-Sep-2026 (DB freeze 04-Dec-2026); pack s.1; guidance_debt"
+  },
+  {
+   "kpi": "Cash flow: operating cash flow",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 about Rs 460 cr (broker INR 4.6bn)",
+   "guidance_or_trend": "FY26 Rs -378 cr, FY25 Rs 396 cr (workbook); H1 cash is 71.9% of H1 PAT 640 (d: 460 / 640); single broker figure, no company figure; FY27 capex about Rs 700 cr (deck p.20)",
+   "source": "Nuvama p.1 (19-Oct-2026); pack s.1; deck p.20"
+  },
+  {
+   "kpi": "Profit (low weight): PAT",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "H1 FY27 Rs 640 cr; Q2 Rs 394.22 cr",
+   "guidance_or_trend": "H1 py Rs 42.62 cr (concall Exec); FY26 Rs 329 cr, H1 is 1.95x FY26 (d: 640 / 329); Q2 screener 394 vs py 72, pq 246",
+   "source": "B H1 FY27, deck p.13; concall Exec; screener 10-Dec-2026"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -14.8,
+  "vs_benchmark_pp": -20.9,
+  "stock_specific_pp": null,
+  "cause": "Benchmark / sub-sector / stock-specific split not in the pack. Dated context: BSE T group 2026-09-16; LT ASM-4 2026-10-06; two lower circuits and 34% off October highs amid a global AI-stock sell-off (news 2026-11-23); 14% fall in a week and 29% in a month by 2026-11-25; upper circuits after results 2026-10-19. No cause found that can be sized."
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps, order_book_cover (approved 2026-12-13); cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps; not used: pe_ltm alone, pb",
+  "numbers": "mcap Rs 27,660.3 cr (2026-12-02); net debt Rs 684.3 cr (2026-03-31, FY-end; later cash 1,233.83 at 2026-09-30 not used); EV Rs 28,344.6 cr; EV/EBITDA 46.75x on FY26 EBITDA 606.3 (stale basis); 17.87x (d: 28,344.6 / 1,586, screener operating profit Dec-2025 to Sep-2026, excludes other income); P/E on 5y avg EPS 87.54x (mean EPS FY22-26 2.0647); LTM EPS 2.758x 5y avg; P/E LTM 31.88x; fwd P/E 1y/2y 21.3/15.9; P/B 5.66; order book 28,911 = 5.84x FY26 revenue 4,949 (d) and 2.84x Q2 revenue annualised (d); products order book 19,751 = 2.44x pro-forma HFCL H1 revenue annualised (d); HCSL net worth Rs 2,383 cr = 8.6% of mcap (d), book value only",
+  "reading": "Does the price still pay for the order book converting at a margin near 25% when LTM EPS is 2.76x its 5-year average; how much of the market cap is the loss-making EPC arm being separated; does a stock under LT ASM-4 and T group trade on fundamentals or liquidity."
+ },
+ "gaps": [
+  "dc_enterprise_revenue: B status not_disclosed; verbal DC share (65% to 75% of telecom revenue), Rs 300 cr connectivity estimate and 70% hyperscaler share of order book are estimates in the call, not reported lines",
+  "Q2 deck not in S3; filled from screener.in PDF (09-Dec-2026, results plus demerger); it does not print the Rs 18,500 cr OFC and DC interconnect order book that an analyst and Arihant cite",
+  "py / pq / pye cells in B are empty for every HFCL row; trends taken from cited deck, concall, broker, screener pages; epc_order_book and epc_pbit have no prior period; products vs EPC order book split at 31-Mar-2026 not in pack",
+  "Conflicts shown, not resolved: order book about 26,000 (concall Exec) vs 26,665 (Q1); call date (page footers 19-Oct-2026 vs cover letter 26-Oct-2026); 493% (export performance in concall vs export order book in Nuvama); telecom split 70-30 direction not stated (p.8) vs DC 65-75% (p.15); pledge flag 1 vs promoter pledge 57.8576 vs cut-off 39.4469",
+  "No next-results date in pack: Q3 FY27 uses regulatory deadline 14-Feb-2027",
+  "ASM: previous-cycle extract (new vs repeat) and exchange ASM list not in pack",
+  "Return split (benchmark / sub-sector / stock-specific) not in pack for HFCL",
+  "Cash flow, receivables and working-capital days: no company figure; H1 operating cash flow is the broker's",
+  "Not yet available: ex-EPC EPS and carve-out accounts, aerospace consideration and stake, HCSL market value (listing around Q4 FY28); dividend_yield not_found"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "connectivity (review group inside_dc)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "pure_play (proposed; high if the manager requires a reported figure)",
+    "grades": {
+     "concall": "A",
+     "ppt": "B",
+     "broker": "A",
+     "news": "B"
+    },
+    "quote": "concall p.15 (Mahendra Nahata): \"I would generally say anywhere between data center would be 65% to 75%, telcos would be between 25% to 35%.\"; deck p.12: \"Hyperscaler, AI and DC-driving demand for HFCL’s high-fiber-count cables\"; Arihant p.4: \"Revenue mix guided at ~65-75% data centers and ~25-35% telcos\"; news 2026-11-09: \"This robust performance was primarily driven by strong demand for optical fibre cables, particularly from AI data centers\"",
+    "source": "concall Main_HFCL_Q2FY27_6ae01d1261c4c8ff4b3d30fb.json p.15, p.20, p.22; screener deck ppt_Dec_2026.txt page 12 (S3 Q2 deck missing); broker Arihant Main_HFCL_Q2FY27_ee0a65ad24747382a849f59d.json p.4 (2026-10-21); Nuvama Main_HFCL_Q2FY27_ce34e6e03363c57d45bfc8b2.json p.3 (2026-10-19); DB news theme 2026-11-09"
+   },
+   "mechanical_call": "WATCH",
+   "rule_fired": "no core KPI R (order book G, EBITDA margin G); tier and evidence pass; dc_enterprise_revenue n/d (data gap blocks the theme KPI mark) and marks not clearly better than BHARTIARTL: WATCH. Override and ASM-4 are context, not a mark",
+   "call": "WATCH",
+   "deviation_reason": "",
+   "why": "Order book up 36.3% since 31-Mar-2026 (d) and margin up 6.4 pp YoY, with DC the core of the business (management: 65% to 75% of telecom revenue).",
+   "worry": "DC revenue is not reported, about 45% of the order book is hyperscaler-linked under NDA (d), and the stock sits under LT ASM-4 and T group after a 14.8% fall.",
+   "vs_weakest": "BHARTIARTL: dc_enterprise_revenue similar (HFCL n/d vs Bharti A; neither reports DC revenue, units differ); order_book HFCL better by default (G vs n/d, Bharti has no order book); ebitda_margin similar on the mark (both G; HFCL +6.4 pp YoY vs Bharti +0.7 pp, different business models). Not clearly better on marks.",
+   "triggers": [
+    {
+     "text": "Total order book below Rs 28,911 cr at 31-Dec-2026 (hyperscaler concentration / data-centre slowdown)",
+     "kpi": "Order book",
+     "kpi_id": "order_book",
+     "kpi_shared": true,
+     "threshold": "below Rs 28,911 cr",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 EPC loss above the guided Rs 75-100 cr (EPC loss and delayed billing)",
+     "kpi": "EPC PBIT (HCSL)",
+     "kpi_id": "epc_pbit",
+     "kpi_shared": false,
+     "threshold": "EPC loss above Rs 100 cr",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Aerospace acquisition not closed by quarter end 31-Dec-2026 (concall: expected to close in the current quarter)",
+     "kpi": "Aerospace acquisition (event)",
+     "kpi_id": "",
+     "kpi_shared": false,
+     "threshold": "not closed by 31-Dec-2026",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "DC-led optical fibre and connectivity maker (DC 65% to 75% of telecom revenue, verbal) on a Rs 28,911 cr order book at a 24.75% H1 margin, with the loss-making EPC arm being demerged.",
+    "drivers": [
+     "Rs 28,911 cr order book converts on schedule (order_book)",
+     "margin holds in the guided 25-27% (ebitda_margin)",
+     "connectivity solutions reach above Rs 800 cr in FY27 (connectivity_revenue)",
+     "EPC loss narrows to Rs 75-100 cr a quarter and the demerger completes (epc_pbit)"
+    ],
+    "kill_criteria": [
+     "two core KPIs R",
+     "FY27 growth guide of at least 80% cut or withdrawn",
+     "order book down QoQ for two quarters with no new hyperscaler order",
+     "EBITDA margin back below the Q1 FY27 level of 23.25%",
+     "surveillance escalates beyond LT ASM-4 and T group, or a pledge is invoked",
+     "aerospace deal lapses"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

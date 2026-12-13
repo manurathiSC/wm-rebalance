@@ -1,0 +1,293 @@
+{
+ "ticker": "POWERMECH",
+ "name": "Power Mech Projects Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "trading 1 vs 1; PTT 1 vs 1; ASM 1 vs 1; GSM 1 vs 1; liquidity 98.3051 vs >=90, 0.7767 vs <20, 2.6504 vs <50; pledge n/a vs <39.4469 / <17.1442 (blank = none reported); MF holding 20.1715 vs >=2.5; SDP 0.0671 vs <0.2",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 1,890 cr (Q2 FY27, ex-MDO)",
+   "guidance_or_trend": "Guide FY27 Rs 12,000 cr kept; py Rs 1,020 cr (Q2 FY26, call speaker S.K. Ramaiah) = +85.3% (d); pq Rs 1,864 cr (d) = +1.4% (d); improving but guidance back-ended",
+   "source": "B Q2 FY27; screener/Q2FY27/transcript_Dec_2026.txt p.4, p.5"
+  },
+  {
+   "kpi": "Order book (incl. MDO)",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 56,729 cr; MDO Rs 39,243 cr (69.2% d); ex-MDO Rs 17,317 cr (PPT p.3); 8.39x TTM revenue (d), ex-MDO 2.56x (d)",
+   "guidance_or_trend": "pye Rs 55,151 cr (FY26) = +2.9% (d); pq Rs 55,398 cr = +2.4% (d); py about +3% (management); no guidance",
+   "source": "B FY27 YTD; screener/Q2FY27/ppt_Dec_2026.txt p.10, p.3, p.5; screener/Q2FY27/transcript_Dec_2026.txt p.4"
+  },
+  {
+   "kpi": "Order backlog incl. MDO",
+   "kpi_id": "order_backlog_incl_mdo",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 56,729 cr",
+   "guidance_or_trend": "same row as order_book",
+   "source": "B FY27 YTD; screener/Q2FY27/ppt_Dec_2026.txt p.10"
+  },
+  {
+   "kpi": "Revenue growth",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "A",
+   "number": "+30% YoY (Rs 1,609.34 cr)",
+   "guidance_or_trend": "py 1,237.87 (+30.0% d); pq 1,623.68 (-0.9% d); YoY growth Dec-25 +6, Mar-26 +14, Jun-26 +26, Sep-26 +30 (pack s.2); mgmt: short by 2%-3% of H1 growth plan; mixed",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.14, p.15, p.19; screener/Q2FY27/transcript_Dec_2026.txt p.17"
+  },
+  {
+   "kpi": "Revenue from operations",
+   "kpi_id": "revenue_from_ops",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,609.34 cr",
+   "guidance_or_trend": "same row as revenue_growth",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.19"
+  },
+  {
+   "kpi": "EBITDA margin vs guidance",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "R",
+   "number": "11.55% (incl. other income); ex other income 11.11% (d); H1 11.17%",
+   "guidance_or_trend": "Guide FY27 min 11.6% ex other income, 12.25-12.5% incl.; reiterated; py 12.65% (-110 bps); pq 10.78% (+77 bps); Q1 FY27 10.78% vs Q1 FY26 13.98% (d): worse YoY two quarters running = R by default rule (guidance not yet missed; one-off high base per management)",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.16, p.19; screener/Q2FY27/transcript_Dec_2026.txt p.4, p.10, p.14"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "nwc_pct_revenue",
+   "shared": true,
+   "mark": "A",
+   "number": "about 120 days (definition_changed: days of net current assets, not % of revenue); receivables Rs 1,383.11 cr, inventories Rs 549.86 cr",
+   "guidance_or_trend": "No guidance; pye Mar-26 receivables 1,546.79, inventories 264.27 (+108.1% d); H1 working-capital outflow 256.83 vs 304.98 py; JJM WIP about Rs 150 cr pending certification; mixed",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.20, p.21; screener/Q2FY27/transcript_Dec_2026.txt p.13, p.14"
+  },
+  {
+   "kpi": "Net debt",
+   "kpi_id": "net_debt",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed; context: deck borrowings 651.30 less cash and bank 421.80 = Rs 229.50 cr at 30-Sep-26 (d)",
+   "guidance_or_trend": "status not_disclosed; Mar-26 same basis Rs 230.32 cr (d), flat",
+   "source": "B row empty; screener/Q2FY27/ppt_Dec_2026.txt p.20"
+  },
+  {
+   "kpi": "DC order inflow and book",
+   "kpi_id": "dc_order_inflow_book",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed; management only exploring data centres",
+   "source": "B row empty; screener/Q2FY27/transcript_Dec_2026.txt p.18"
+  },
+  {
+   "kpi": "Own DC assets (MW)",
+   "kpi_id": "own_dc_assets_mw",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "status not_disclosed",
+   "source": "B row empty"
+  },
+  {
+   "kpi": "Execution and margin",
+   "kpi_id": "execution_margin",
+   "shared": true,
+   "mark": "n/d",
+   "number": "8%-9% (verbal range, construction segments)",
+   "guidance_or_trend": "no guidance (current statement), no py/pq/pye, no other trend: no basis",
+   "source": "B Q2 FY27; screener/Q2FY27/transcript_Dec_2026.txt p.17"
+  },
+  {
+   "kpi": "EBITDA",
+   "kpi_id": "ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 186.85 cr",
+   "guidance_or_trend": "py 157.99 (+18.3% d); pq 175.99 (+6.2% d)",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.19"
+  },
+  {
+   "kpi": "Order inflow YTD (ex-MDO)",
+   "kpi_id": "order_inflow_ytd",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 4,801 cr to mid-Nov-2026 (40.0% d of guide)",
+   "guidance_or_trend": "Guide Rs 12,000 cr kept; Rs 7,199 cr needed (d) vs FY26 full-year Rs 7,210 cr; H1 Rs 3,754 cr vs Rs 2,290 cr (+64.0% d); guidance kept but back-ended",
+   "source": "B FY27 YTD; screener/Q2FY27/ppt_Dec_2026.txt p.10; screener/Q2FY27/transcript_Dec_2026.txt p.5, p.7"
+  },
+  {
+   "kpi": "MDO order book",
+   "kpi_id": "mdo_backlog",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 39,243 cr",
+   "guidance_or_trend": "no guidance; py, pq, pye empty; no other trend: no basis",
+   "source": "B Sep-26; screener/Q2FY27/ppt_Dec_2026.txt p.5"
+  },
+  {
+   "kpi": "O&M backlog",
+   "kpi_id": "om_backlog",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 4,642 cr (Nov 2026)",
+   "guidance_or_trend": "py Rs 2,972 cr = +56.2% (d); O&M revenue guide about Rs 2,100 cr FY27 rising about Rs 500 cr by 2028",
+   "source": "B Nov-26; screener/Q2FY27/transcript_Dec_2026.txt p.6, p.8"
+  },
+  {
+   "kpi": "MDO revenue",
+   "kpi_id": "mdo_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 85 cr",
+   "guidance_or_trend": "py 31 (+174.2% d); pq 84 (+1.2% d); FY27 guide about Rs 500 cr, H1 169, H2 needs 331 (d): kept but back-ended",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.15; screener/Q2FY27/transcript_Dec_2026.txt p.8, p.14"
+  },
+  {
+   "kpi": "O&M capacity India",
+   "kpi_id": "om_capacity_india",
+   "shared": false,
+   "mark": "n/d",
+   "number": "38.55 GW (d: 10.18 + 19.40 + 8.97)",
+   "guidance_or_trend": "no guidance; py, pq, pye empty: no basis",
+   "source": "B Nov-26; screener/Q2FY27/ppt_Dec_2026.txt p.8"
+  },
+  {
+   "kpi": "CWIP",
+   "kpi_id": "cwip",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 575.98 cr (Sep-26)",
+   "guidance_or_trend": "pye Rs 181.66 cr (Mar-26) = +217.1% (d); capex guide about Rs 900 cr; washery delay on client side; funded by equipment loans",
+   "source": "B Sep-26; screener/Q2FY27/ppt_Dec_2026.txt p.20; screener/Q2FY27/transcript_Dec_2026.txt p.8, p.9, p.13"
+  },
+  {
+   "kpi": "Operating cash flow H1",
+   "kpi_id": "cfo_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs -2.85 cr (H1 FY27)",
+   "guidance_or_trend": "py Rs -62.59 cr (H1 FY26); narrower but negative vs H1 PAT Rs 177.06 cr",
+   "source": "B H1 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.21, p.19"
+  },
+  {
+   "kpi": "PAT (low weight)",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 87.75 cr (after NCI Rs 83.84 cr)",
+   "guidance_or_trend": "py 78.11 (+12.3% d); pq 89.31 (-1.7% d)",
+   "source": "B Q2 FY27; screener/Q2FY27/ppt_Dec_2026.txt p.19"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 7.3,
+  "vs_benchmark_pp": 1.2,
+  "stock_specific_pp": null,
+  "cause": "No confirmed cause; split not in pack. Candidates in window: O&M order wins 28-30 Sep-2026 (shares +3.2% to +3.8% on 29-30 Sep), orders 19-Oct and 06-Nov, Q2 results 11-Nov-2026; no results-day price move in pack."
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "order_book_cover, pe_ltm (cross-check ev_ebitda_ttm, pe_on_5y_avg_eps, cfo_vs_ebitda); MDO mines valued apart (sum of the parts)",
+  "numbers": "mcap Rs 7,729.2 cr (02-Dec-2026); net debt Rs 229.50 cr at 30-Sep-2026 (deck, d) over DB net cash Rs 943.5 cr (31-Mar-2026); EV Rs 7,958.7 cr (d); EV/EBITDA 12.46x on deck net debt and FY26 EBITDA Rs 638.8 cr (d), code 10.62x on DB net cash; P/E LTM 19.31x; P/E on 5y avg EPS 29.31x; LTM EPS 1.517x 5y average; ex-MDO order-book cover 2.56x TTM revenue (d); H1 CFO / EBITDA -0.8% (d); P/B 3.07x (not used)",
+  "reading": "Context only. LTM earnings are 1.5x the 5-year average; does 19.3x assume the step-up lasts while H1 margin (11.17%) is below the 12.25-12.5% guide? MDO sum-of-the-parts inputs (mine-level debt, EBITDA by mine, ramp view) not in pack."
+ },
+ "gaps": [
+  "No S3 concall summary, deck or Q2 FY27 broker report (concall and deck are screener.in copies); QS 4 of 6 dimensions NA",
+  "Section B py/pq/pye cells empty for every row; trends from deck pages and the call, cited per row; Q2 FY26 and H1 FY26 order inflow from the call (S.K. Ramaiah)",
+  "net_debt, dc_order_inflow_book, own_dc_assets_mw: not_disclosed; nwc_pct_revenue definition_changed (days); execution_margin, mdo_backlog, om_capacity_india: no basis (n/d)",
+  "code_pledged_pct not_found; dividend yield not_found",
+  "DB cash Rs 1,630.15 cr (30-Sep-2026) and DB net cash Rs 943.5 cr differ from deck cash and bank Rs 421.80 cr; profile settled deck basis; analyst (Riya, call p.13) says net debt rose about Rs 425 cr, deck-derived net debt flat: shown, not resolved",
+  "Reserves +Rs 358 cr in H1 vs PAT after NCI Rs 164 cr with no issue or dividend in pack (profile: gap, not flag)",
+  "O&M revenue guide ambiguous (Rs 2,100 cr current year; Rs 2,600 cr also stated); share count implied (3.16 cr), not printed",
+  "Ex-MDO order book Rs 17,317 cr (deck) vs Rs 17,486 cr (call): small gap, deck used",
+  "Return split (benchmark / sub-sector / stock-specific) for ai_dc lens not in pack",
+  "No data-centre passage in the deck or news; only a closing remark on the call (p.18)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "construction_mep",
+   "theme_fit": {
+    "passes": false,
+    "tier": "low",
+    "grades": {
+     "concall": "B",
+     "ppt": "D",
+     "broker": "D",
+     "news": "D"
+    },
+    "quote": "\"But one area perhaps the investment is coming in a big way is in the data centers. The government's plan is to put up data centers. They have already planned about 9,000 MW.\" (S.K. Ramaiah, Director (Non-Board) Business Development; the 9,000 MW is a government plan figure, not company capacity) and \"we are discussing with some developers on that also. We have recently made a visit to see the data centers in Mumbai.\"",
+    "source": "screener/Q2FY27/transcript_Dec_2026.txt p.18 (Q2 FY27 call, 13-Nov-2026)"
+   },
+   "mechanical_call": "REJECT",
+   "rule_fired": "core KPI R (ebitda_margin, worse YoY two quarters running) and theme fit not shown (tier low: no DC order, MW or revenue); not clearly better than the weakest holding TECHNOE",
+   "call": "REJECT",
+   "deviation_reason": "",
+   "why": "Sound power O&M and civil contractor with revenue +30%, but no data-centre exposure to test and a margin below last year's level.",
+   "worry": "All three DC KPIs are not_disclosed, so nothing ties it to the AI & DC theme.",
+   "vs_weakest": "vs TECHNOE: order_inflow similar (TECHNOE n/d); order_book similar on cover (ex-MDO 2.56x vs 2.79x, d); revenue_growth similar (+30% vs +31.4%); ebitda_margin worse (R 11.55%, -110 bps vs G 16.38%, +3.18 pp); nwc_pct_revenue no clear read (A vs n/d); net_debt worse (net debt about Rs 230 cr vs debt free); dc_order_inflow_book worse (nothing vs 3% DC share of order book); own_dc_assets_mw worse (none vs 24 MW live); execution_margin worse (n/d vs G). Not clearly better.",
+   "triggers": [
+    {
+     "text": "EBITDA margin (incl. other income) below Q2's 11.55% in Q3 FY27, or FY27 margin guide (11.6% ex other income; 12.25-12.5% incl.) cut",
+     "kpi": "EBITDA margin",
+     "kpi_id": "ebitda_margin",
+     "kpi_shared": true,
+     "threshold": "< 11.55% or guide cut",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 ex-MDO order inflow below the Rs 12,000 cr guide (YTD Rs 4,801 cr at mid-Nov-2026; Rs 7,199 cr needed); YTD checked in the Q3 deck, full year at Q4 results (30-May-2027, regulatory deadline)",
+     "kpi": "Order inflow YTD (ex-MDO)",
+     "kpi_id": "order_inflow_ytd",
+     "kpi_shared": false,
+     "threshold": "< Rs 12,000 cr for FY27",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "A dated DC order, contracted MW or DC revenue appears in the Q3 FY27 deck or call (the only event that could lift tier above low)",
+     "kpi": "DC order inflow and book",
+     "kpi_id": "dc_order_inflow_book",
+     "kpi_shared": true,
+     "threshold": "any dated DC order, MW or DC revenue",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Power-sector order-book contractor (construction, O&M, MDO mining) with no data-centre business yet; data centres are an exploratory diversification only.",
+    "drivers": [
+     "A DC order or MW appearing (dc_order_inflow_book, own_dc_assets_mw: both not_disclosed)",
+     "Margin recovery to the FY27 guide (ebitda_margin 11.55% Q2, 11.17% H1)",
+     "MDO ramp (mdo_revenue Rs 85 cr Q2 vs Rs 500 cr FY27 guide)",
+     "Order inflow toward Rs 12,000 cr (order_inflow_ytd Rs 4,801 cr)"
+    ],
+    "kill_criteria": [
+     "No DC order, MW or revenue disclosed by the Q4 FY27 results (30-May-2027, regulatory deadline)",
+     "FY27 margin guide cut",
+     "H2 operating cash flow still negative"
+    ],
+    "status": "proposed",
+    "proposed_new": "none; does not fit the AI & DC theme on the evidence in the pack; the steel pipeline does not change that"
+   }
+  }
+ ]
+}

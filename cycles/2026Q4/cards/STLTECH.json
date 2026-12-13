@@ -1,0 +1,263 @@
+{
+ "ticker": "STLTECH",
+ "name": "Sterlite Technologies Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": false,
+  "failed": [
+   "asm_flag"
+  ],
+  "detail": "ASM 0 (in_asm) vs 1 = not under ASM; other checks pass: liquidity % days 98.3051 vs >=90, Rs10L/avg value 0.0554 vs <20, vs least-traded day 0.4518 vs <50; MF 12.3114 vs >=2.5; SDP 0.0813 vs <0.2; pledge n/a vs <39.4469 / <17.1442; PSU 1 (context). Soft fails (context): roe 5.0258 vs 5.52644; change_1m -0.2201 vs -0.03469; 52wk_dist -0.3883 vs -0.3603; quality_score 0.7083 vs 0.98185; ltg_score 0.503582 vs 0.638753",
+  "banner": "⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09."
+ },
+ "marks": [
+  {
+   "kpi": "DC / enterprise revenue",
+   "kpi_id": "dc_enterprise_revenue",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed in Rs",
+   "guidance_or_trend": "status not_disclosed; no basis on this row; DC share carried by dc_share_of_revenue",
+   "source": "B Q2 FY27 row empty (23-Oct-2026)"
+  },
+  {
+   "kpi": "Order book (equipment makers)",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 35,274 cr at 30-Sep-2026",
+   "guidance_or_trend": "pye Rs 7,687 cr (FY26 year-end), 4.6x (d); pq Rs 18,618 cr (Q1 FY27, pack s.4), +89.5% (d); no numeric guidance; Rs 3,021 cr scheduled Q3 FY27",
+   "source": "B 30-Sep-2026, deck p.28; pack s.4"
+  },
+  {
+   "kpi": "Margin: reported EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "33.5% (EBITDA Rs 846 cr)",
+   "guidance_or_trend": "py 13.6% (Q2 FY26), pq 20.8% (Q1 FY27), deck p.29; A because it includes the ~Rs 161 cr one-time US tariff refund",
+   "source": "B Q2 FY27, deck p.29; deck p.42 note 11"
+  },
+  {
+   "kpi": "Operational EBITDA margin",
+   "kpi_id": "operational_ebitda_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "27.1% (Rs 685 cr / Rs 2,529 cr)",
+   "guidance_or_trend": "pq 20.8% (+6.3 pp (d); deck p.26 624 bps); py 13.6% (+13.5 pp (d)); H1 24.4% (d) vs 23% FY27 guide raised at Q1; guide: match or exceed Q2 (qualitative, Plan bullet 20)",
+   "source": "B Q2 FY27, deck p.26, p.29; pack s.4"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,529 cr",
+   "guidance_or_trend": "py Rs 1,034 cr (+144.6% (d)); pq Rs 1,910 cr (+32.4% (d)); FY29 guide Rs 20,000 cr; Q2 x 4 = Rs 10,116 cr (d)",
+   "source": "B Q2 FY27, deck p.29, p.35, p.4"
+  },
+  {
+   "kpi": "Order intake",
+   "kpi_id": "order_intake",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 32,026 cr, H1 FY27",
+   "guidance_or_trend": "FY26 full year Rs 7,687 cr, 4.2x (deck p.19); Q1 FY27 Rs 13,100 cr (pack s.4), Q2 Rs 18,926 cr (d)",
+   "source": "B H1 FY27, deck p.19; pack s.4"
+  },
+  {
+   "kpi": "Data-centre share of revenue",
+   "kpi_id": "dc_share_of_revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "33% of H1 FY27 revenue (about Rs 1,465 cr (d))",
+   "guidance_or_trend": "guidance 50% in the current fiscal (Plan bullet 12); Q1 21% and FY26 1% (manager comment 16-Sep-2026, pack s.9); Q2 about 42% (d); needs about 65% of H2 revenue on Nuvama's FY27E revenue (d, estimate); back-ended",
+   "source": "B H1 FY27, concall Main p.7 (CFO); pack s.9; broker p.1"
+  },
+  {
+   "kpi": "Optical connectivity attach rate",
+   "kpi_id": "attach_rate",
+   "shared": false,
+   "mark": "A",
+   "number": "24% H1 FY27",
+   "guidance_or_trend": "py 20% (H1 FY26, deck p.20), +4 pp (d); guidance 25% and beyond in the current year (Plan bullet 2), not yet reached",
+   "source": "B H1 FY27, deck p.20"
+  },
+  {
+   "kpi": "Global ex-China OFC market share",
+   "kpi_id": "ex_china_share",
+   "shared": false,
+   "mark": "G",
+   "number": "9% H1 FY27",
+   "guidance_or_trend": "py 7% (H1 FY26, deck p.20), +2 pp (d); no guidance; pq not printed",
+   "source": "B H1 FY27, deck p.20"
+  },
+  {
+   "kpi": "Balance sheet: net cash",
+   "kpi_id": "net_cash",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 703 cr at 30-Sep-2026",
+   "guidance_or_trend": "pq Rs 483 cr (Q1 FY27, pack s.4); pye net debt Rs 1,500 cr (31-Mar-2026, pack C); includes ~Rs 396 cr restricted cash, ~Rs 307 cr without (d); equity-funded by the Rs 1,500 cr QIP",
+   "source": "B 30-Sep-2026, deck p.29; deck p.40 note 3"
+  },
+  {
+   "kpi": "Balance sheet: trade receivables",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 1,606 cr at 30-Sep-2026",
+   "guidance_or_trend": "pye Rs 1,066 cr, +Rs 540 cr (d), +50.7% (d); absorbed Rs 568 cr of H1 operating cash; NWC days guide 45-50, MD said rose slightly in Q2",
+   "source": "deck p.37, p.38; concall Main p.13"
+  },
+  {
+   "kpi": "Balance sheet: borrowings",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 864 cr (d: 547 + 317)",
+   "guidance_or_trend": "pye Rs 1,827 cr (d: 1,155 + 672), -52.7% (d); prepaid from the QIP",
+   "source": "deck p.37, p.39, p.40 note 3"
+  },
+  {
+   "kpi": "Finance costs",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 63 cr",
+   "guidance_or_trend": "py Rs 55 cr, pq Rs 55 cr, +14.5% (d); guide: decline from Q3 FY27 (qualitative)",
+   "source": "deck p.29, p.35"
+  },
+  {
+   "kpi": "Cash flow: operating cash flow",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 692 cr, H1 FY27",
+   "guidance_or_trend": "py Rs 268 cr (2.6x (d)); 55.7% of EBITDA Rs 1,243 cr (d); 0.97x PAT Rs 714 cr (d); working capital absorbed Rs 441 cr",
+   "source": "deck p.38, p.35"
+  },
+  {
+   "kpi": "Capex",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 257 cr purchase of PPE, H1 FY27",
+   "guidance_or_trend": "py Rs 81 cr (H1 FY26); guide ~Rs 1,000 cr a year FY27-29, H1 is 25.7% (d), back-ended; CWIP Rs 175 cr vs pye Rs 19 cr",
+   "source": "deck p.39, p.37, p.11"
+  },
+  {
+   "kpi": "Profit (low weight): net profit",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 517 cr",
+   "guidance_or_trend": "py Rs 4 cr, pq Rs 197 cr (deck p.4); includes Rs 161 cr (net) one-off; PAT ex-gain not stated",
+   "source": "deck p.35, p.4"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": -19.1,
+  "vs_benchmark_pp": -25.2,
+  "stock_specific_pp": null,
+  "cause": "Split not in the pack for a candidate. Price action: two 5% lower circuits (news 02-Nov-2026), October -10% and November -22% read as profit booking (news 17-Nov-2026); Q2 print 23-Oct-2026 lifted shares about 2.1% (news 23-Oct-2026). No company-specific negative event found; no cause found beyond profit booking."
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps; cross-check ev_ebitda_ttm, ltm_vs_5y_avg_eps, order_book_cover",
+  "numbers": "P/E on 5y avg EPS 357.25x (mean EPS FY22-26 Rs 1.7998); LTM EPS 7.694x the 5y average; P/E LTM 43.7x; P/B 14.58x; EV Rs 34,563.7 cr (mcap 33,063.7 + 31-Mar-2026 net debt 1,500); EV/EBITDA TTM 127.54x on FY26 fallback EBITDA Rs 271 cr (55.0x (d) on the deck's FY26 EBITDA Rs 628 cr); with 30-Sep-2026 net cash Rs 703 cr EV Rs 32,360.7 cr (d), 13.0x (d) on H1 EBITDA x 2; order-book cover 3.5x Q2 revenue x 4 (d); price date 02-Dec-2026",
+  "reading": "The 5-year average EPS covers losses and low profit, so 357.25x says the earnings base changed, not what the business is worth. What revenue and operating margin must the Rs 35,274 cr order book deliver for Nuvama's FY28E EPS of Rs 37.2 (17.3x (d) at Rs 643.00)? Is the Rs 161 cr refund, and Q2 PAT of Rs 517 cr, a base to annualise?"
+ },
+ "gaps": [
+  "All B rows for STLTECH have empty py / pq / pye; trend taken from deck pages and the pack's Q1 summary",
+  "dc_enterprise_revenue not_disclosed (no DC revenue in Rs); DC share base not stated; deck p.27 chart mapping uncertain (profile settled)",
+  "code_pledged_pct not_found; dividend_yield not_found",
+  "FY27 revenue guidance not given; margin, finance-cost and working-capital guidance qualitative",
+  "PAT excluding the Rs 161 cr one-off not stated; Speedon Rs 49 cr not reconciled to deck lines; Prysmian amount not provided",
+  "Call date conflict shown: pack header 27-Oct-2026 vs transcript 23-Oct-2026",
+  "Deck EBITDA Rs 846 cr includes other income Rs 34 cr; screener operating profit Rs 812 cr does not (deck used)",
+  "Valuation needs_input per profile: FY26 fallback EBITDA Rs 271 cr vs deck Rs 628 cr; net debt 31-Mar-2026; restricted cash; 5y average EPS pre-dates step-up",
+  "ASM stage, entry date, previous-cycle status and NSE cross-check not in the pack",
+  "Concall Exec file not opened",
+  "Return split (benchmark / sub-sector / stock-specific) not in the pack for a candidate"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "connectivity (review group inside_dc)",
+   "theme_fit": {
+    "passes": true,
+    "tier": "high (proposed; manager confirms)",
+    "grades": {
+     "concall": "A",
+     "ppt": "A",
+     "broker": "A",
+     "news": "B"
+    },
+    "quote": "Concall (CFO Ajay Jhanjhari): \"our Data Center segment saw a strong momentum, contributing 33% in H1 FY '27. Keeping us firmly on track towards scaling this segment to 50% of revenues in the current fiscal.\"; PPT: \"Secured ~₹10,500+ Cr from a hyperscaler to supply optical connectivity products from FY27 to FY29 for next-gen AI data centers\"; broker: \"More than USD100mn order for Neuralis integrated AI data-centre connectivity solutions from multiple hyperscalers during Q1FY27\"; news 24-Sep-2026: \"These assemblies are purpose-built to meet the unprecedented surge in bandwidth demand from AI, cloud, and high-performance computing workloads in hyperscale and enterprise data centers.\"",
+    "source": "concall Main_STLTECH_Q2FY27_6ae16e9961c4c8ff4ba395a1.json p.7; deck ppt_Oct_2026.txt p.19; broker Nuvama Main_STLTECH_Q2FY27_d44329d7cf2ac89c4242fdbe.json p.1 (02-Oct-2026); DB news theme 24-Sep-2026"
+   },
+   "mechanical_call": "WATCH",
+   "rule_fired": "candidate allowed (override, banner printed); no core KPI R; tier high with A-grade evidence; but not clearly better than BHARTIARTL on marks (6 G / 9 A / 1 n/d vs 12 G / 7 A / 2 n/d) and a data gap blocks a mark (dc_enterprise_revenue not disclosed in Rs)",
+   "call": "WATCH",
+   "deviation_reason": "",
+   "why": "The DC business is measured and guided (33% of H1 FY27 revenue, 50% aim), the order book is 4.6x the FY26 year-end and the operational margin rose 13.5 pp (d) in a year; no core KPI is red.",
+   "worry": "One quarter of evidence after a very low base; cash conversion lags profit (receivables +Rs 540 cr (d), operating cash flow 0.97x PAT (d)); reported margin and PAT carry a Rs 161 cr one-off; the stock is under ASM.",
+   "vs_weakest": "BHARTIARTL: dc_enterprise_revenue not like-for-like (STLTECH n/d on the row but DC share 33% measured and guided; Bharti A on MW, revenue not printed): better on evidence, Bharti ahead on the mark; order_book not comparable (STLTECH G, Bharti n/d); ebitda_margin mixed (level worse 27.1% operational vs 57.4%, trend clearly better +13.5 pp vs +0.7 pp, mark A vs G); revenue growth clearly better (+144.6% vs +16.7%); balance sheet similar (both A); marks 6 G / 9 A / 1 n/d vs 12 G / 7 A / 2 n/d, so not clearly better.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 operational EBITDA margin below Q2's 27.1% (guide: match or exceed Q2), or finance costs above Rs 63 cr after the guide to decline from Q3",
+     "kpi": "Operational EBITDA margin (reported twin: ebitda_margin)",
+     "kpi_id": "operational_ebitda_margin",
+     "kpi_shared": false,
+     "threshold": "margin below 27.1% or finance costs above Rs 63 cr",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Trade receivables above Rs 1,606 cr at 31-Dec-2026 with net working capital days above the 45-50 guide",
+     "kpi": "Trade receivables / working-capital days (break signal)",
+     "kpi_id": "",
+     "kpi_shared": false,
+     "threshold": "receivables above Rs 1,606 cr and NWC days above 50",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 revenue below the Rs 3,021 cr of backlog scheduled for the quarter, or no DC-share update against the 50% aim (DC execution break signal)",
+     "kpi": "Data-centre share of revenue",
+     "kpi_id": "dc_share_of_revenue",
+     "kpi_shared": false,
+     "threshold": "revenue below Rs 3,021 cr or no DC-share update",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "An optical fibre, cable and connectivity maker whose AI & DC seat rests on multi-year hyperscaler supply agreements (order book Rs 35,274 cr, DC 33% of H1 FY27 revenue, 50% aim), converting into a 27.1% operational EBITDA margin.",
+    "drivers": [
+     "Hyperscaler orders convert on schedule (order_book, revenue; Rs 3,021 cr scheduled for Q3 FY27)",
+     "DC mix rises toward the 50% aim (dc_share_of_revenue; 33% in H1 FY27)",
+     "Operational margin holds at or above 27.1% with a higher attach rate (operational_ebitda_margin, attach_rate; 24% vs 25% aim)",
+     "Cash conversion catches up (receivables Rs 1,606 cr; operating cash flow Rs 692 cr vs PAT Rs 714 cr)"
+    ],
+    "kill_criteria": [
+     "Two core KPIs R",
+     "Q3 revenue and the order book both fall QoQ with no new hyperscaler award",
+     "Operational margin back below 20.8% (the Q1 FY27 level)",
+     "DC share not above 33% at the FY27 results",
+     "ASM Stage II or a GSM listing",
+     "A cash charge from the Prysmian case"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

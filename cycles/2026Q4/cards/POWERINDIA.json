@@ -1,0 +1,318 @@
+{
+ "ticker": "POWERINDIA",
+ "name": "Hitachi Energy India Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": true,
+  "failed": [],
+  "detail": "trading 1 vs 1; PTT 1; ASM 1; GSM 1; liquidity % days 98.3051 vs >=90, avg-value 0.0241 vs <20, least-day 0.0706 vs <50; pledge n/a vs <39.4469 / <17.1442; MF 3.6951 vs >=2.5; SDP 0.0171 vs <0.2. Soft fails (context): pe 118.543 vs 92.6869; fwd_pe_1y 91.7226 vs 74.0258; fwd_pe_2y_smart_est 62.7783 vs 52.8981; value_score 0.2809 vs 0.49325",
+  "banner": ""
+ },
+ "marks": [
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "no value, share or order size in any source; named orders only. No basis",
+   "source": "B row dc_orders Q2 FY27, status not_disclosed"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 4,120.8 cr with HVDC, +85.9% YoY; backlog Rs 33,335.4 cr, +13.3% YoY",
+   "guidance_or_trend": "py 2,217.1 (Q2 FY26); pq 5,096.5 (Q1 FY27) so -19.1% QoQ with HVDC; ex-HVDC +21.8% QoQ (deck p.7); H1 9,217.3 vs 13,556.3 py = -32.0%; backlog +3.5% QoQ; book-to-bill 1.38x (d: 4,120.8/2,996.5) vs Q1 2.04x (d). Mixed, so A",
+   "source": "B order_inflow_book Q2 FY27, deck p.13, p.7; call p.10"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "G",
+   "number": "16.5% (operational EBITDA Rs 494.4 cr, excludes Rs 88.1 cr notional forex loss)",
+   "guidance_or_trend": "py 15.9% (Q2 FY26), pq 16.0% (Q1 FY27), deck p.13: +0.6 pp YoY, +0.5 pp QoQ (d). Conflict shown: screener-basis 13.5% (406/2,997) vs 16.3% py (299/1,833) = -2.8 pp (d); deck over screener",
+   "source": "B ebitda_margin / op_ebitda_margin Q2 FY27, deck p.13; pack s.2"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "A",
+   "number": "qualitative: Building capacity ahead of demand (Karjan, Savli, Mysuru, Halol, Maneja, Peenya, Chennai, Doddaballapura)",
+   "guidance_or_trend": "guidance: Majority of capex will complete by 2028 (deck p.9); no capacity numbers or plant dates, cannot test on schedule",
+   "source": "B capacity_additions Q2 FY27, deck p.9"
+  },
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": true,
+   "mark": "A",
+   "number": "Rs 4,120.8 cr, +85.9% YoY",
+   "guidance_or_trend": "same basis as order_inflow_book; pq 5,096.5, -19.1% QoQ",
+   "source": "B order_inflow, deck p.13"
+  },
+  {
+   "kpi": "Order book",
+   "kpi_id": "order_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 33,335.4 cr at 30-Sep-2026",
+   "guidance_or_trend": "+13.3% YoY, +3.5% QoQ (deck p.7); cover 33,335.4/10,326.4 = 3.23x (d)",
+   "source": "B order_book, deck p.7"
+  },
+  {
+   "kpi": "Revenue execution",
+   "kpi_id": "revenue_growth",
+   "shared": true,
+   "mark": "G",
+   "number": "+63.5% YoY (Rs 2,996.5 cr), +20.2% QoQ",
+   "guidance_or_trend": "py growth +18% (Sep-25, screener): accelerating; pq Rs 2,493.7 cr",
+   "source": "B revenue_growth, deck p.13; pack s.2"
+  },
+  {
+   "kpi": "Capacity expansion",
+   "kpi_id": "capacity_expansion",
+   "shared": true,
+   "mark": "A",
+   "number": "majority of capex complete by 2028",
+   "guidance_or_trend": "as capacity_additions; no schedule",
+   "source": "B capacity_expansion, deck p.9"
+  },
+  {
+   "kpi": "Working capital",
+   "kpi_id": "working_capital_days",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "searched deck and concall; no basis",
+   "source": "B working_capital_days, status not_disclosed"
+  },
+  {
+   "kpi": "Orders, quarter",
+   "kpi_id": "orders_q",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 4,120.8 cr",
+   "guidance_or_trend": "as order_inflow_book",
+   "source": "B orders_q, deck p.13"
+  },
+  {
+   "kpi": "Orders, H1",
+   "kpi_id": "orders_h1",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 9,217.3 cr, -32.0% YoY with HVDC",
+   "guidance_or_trend": "py 13,556.3; Q1 FY27 -55.1% YoY (d), Q2 +85.9%: not two quarters running; ex-HVDC H1 +53.1%",
+   "source": "B orders_h1, deck p.13, p.7"
+  },
+  {
+   "kpi": "Order backlog",
+   "kpi_id": "obl",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 33,335.4 cr",
+   "guidance_or_trend": "+13.3% YoY, +3.5% QoQ (deck p.7)",
+   "source": "B obl, deck p.7"
+  },
+  {
+   "kpi": "Revenue, quarter",
+   "kpi_id": "revenue_q",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,996.5 cr",
+   "guidance_or_trend": "py 1,832.6, pq 2,493.7: +63.5% YoY, +20.2% QoQ",
+   "source": "B revenue_q, deck p.13"
+  },
+  {
+   "kpi": "Operational EBITDA",
+   "kpi_id": "op_ebitda_q",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 494.4 cr",
+   "guidance_or_trend": "py 291.6, pq 399.9: +69.5% YoY, +23.6% QoQ; reported-basis operating profit +35.8% YoY (d: 406/299, screener)",
+   "source": "B op_ebitda_q, deck p.13; pack s.2"
+  },
+  {
+   "kpi": "Operational EBITDA margin",
+   "kpi_id": "op_ebitda_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "16.5%",
+   "guidance_or_trend": "py 15.9%, pq 16.0%",
+   "source": "B op_ebitda_margin, deck p.13"
+  },
+  {
+   "kpi": "PAT, quarter",
+   "kpi_id": "pat_q",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 318.5 cr",
+   "guidance_or_trend": "py 264.4, pq 294.2: value +20.5% YoY, +8.3% QoQ; PAT margin 10.6% vs 14.4% py, 11.8% pq. Mixed; low weight",
+   "source": "B pat_q, deck p.13, p.14"
+  },
+  {
+   "kpi": "Material cost % revenue",
+   "kpi_id": "material_cost_pct",
+   "shared": false,
+   "mark": "R",
+   "number": "61.7%",
+   "guidance_or_trend": "py 57.5% (+4.2 pp), pq 59.4%; Q1 FY27 59.4% vs Q1 FY26 55.6% (d): worse YoY two quarters running",
+   "source": "B material_cost_pct, deck p.14"
+  },
+  {
+   "kpi": "Exchange and commodity loss",
+   "kpi_id": "exchange_commodity_loss",
+   "shared": false,
+   "mark": "R",
+   "number": "Rs 56.1 cr loss",
+   "guidance_or_trend": "py nil loss and Rs 12.8 cr gain; pq Rs 60.0 cr loss; Q1 FY26 nil: loss vs none two quarters running; management: timing, net of realised gain",
+   "source": "B exchange_commodity_loss, deck p.14; call p.14"
+  },
+  {
+   "kpi": "Notional forex loss",
+   "kpi_id": "notional_forex_loss",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 88.1 cr (30-Sep-2026 quarter)",
+   "guidance_or_trend": "no py or pq amount printed. No basis",
+   "source": "B notional_forex_loss, deck p.13 footnote"
+  },
+  {
+   "kpi": "TRIFR YTD",
+   "kpi_id": "trifr_ytd",
+   "shared": false,
+   "mark": "A",
+   "number": "0.10",
+   "guidance_or_trend": "target 0.09 (deck p.4); YTD reading, no py or pq; non-core",
+   "source": "B trifr_ytd, deck p.4"
+  },
+  {
+   "kpi": "Total debt",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 86.1 cr at 31-Mar-2026",
+   "guidance_or_trend": "gross debt FY25 88 (pack s.1): flat; Sep-26 not in pack",
+   "source": "B code_total_debt, DB freeze 2026-12-04; pack s.1"
+  },
+  {
+   "kpi": "Cash and short-term investments",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 4,626.11 cr at 30-Sep-2026",
+   "guidance_or_trend": "31-Mar-2026 Rs 4,876 cr: down Rs 249.9 cr (d) in six months; still net cash",
+   "source": "B code_cash_st_investments, DB freeze 2026-12-04; pack s.1"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 Rs 91 cr",
+   "guidance_or_trend": "H1 FY26 Rs 874 cr; FY26 CFO 1,245 vs FY25 1,494 (workbook); management: HVDC contract assets not yet invoiced, reversal on invoicing, no date",
+   "source": "call p.13; pack s.1, s.4"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 4.4,
+  "vs_benchmark_pp": -1.7,
+  "stock_specific_pp": null,
+  "cause": "Split not in pack. Dated events: Macquarie Outperform, shares +3.1% (12-Oct-2026); results 12-Nov-2026, shares +8-9% on 13-Nov-2026; Nuvama upgrade and MOSL Buy (12-Nov-2026). Stock still trailed the benchmark by 1.7 pp: no cause found for the shortfall."
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps (cross-check: ev_ebitda_ttm, ltm_vs_5y_avg_eps, book_to_bill); HVDC part not runnable (no split disclosed)",
+  "numbers": "P/E on 5y avg EPS 377.46x (mean EPS FY22-26 Rs 84.8701); ltm_vs_5y_avg_eps 3.328x; P/E LTM 118.5x; fwd P/E 1y/2y 92.6x/62.8x; P/B 27.59x; EV/EBITDA TTM 125.57x on FY26 EBITDA fallback (90.1x (d) on screener TTM op profit 1,531); mcap Rs 142,787.6 cr (2026-12-02); net cash Rs 4,789.9 cr (31-Mar-2026)",
+  "reading": "Context only: at about 377x the 5y average EPS and 118.5x LTM earnings the price needs growth and margin recovery well beyond what management has guided; LTM EPS is 3.3x the 5y mean. Conflict not resolved: code_eps_ltm 282.41 vs 270.23 sum of four quarters (d)."
+ },
+ "gaps": [
+  "B py / pq / pye cells empty for every POWERINDIA row; trend taken from deck p.7, p.13, p.14 and screener quarterly table",
+  "Not disclosed: dc_orders, working_capital_days; no numeric FY27 revenue, order or margin guidance; HVDC backlog, revenue and profit; notional_forex_loss py or pq amount",
+  "DC share of orders, revenue or backlog: no source; deck p.11 7% label mapping uncertain (profile), not used",
+  "Net debt at 30-Sep-2026, receivable days, HVDC contract-asset amount, H1 FY27 cash flow statement beyond Rs 91 cr vs Rs 874 cr operating figures",
+  "Call date: pack says 2026-11-18 (filing letter date), transcript says 12-Nov-2026; Q1 call 07-Aug-2026",
+  "code_pledged_pct and dividend_yield not_found",
+  "EPS LTM conflict: code_eps_ltm 282.41 vs sum of four quarterly EPS 270.23 (d), not overwritten"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium (proposed)",
+    "grades": {
+     "concall": "B",
+     "ppt": "B",
+     "broker": "B",
+     "news": "B"
+    },
+    "quote": "We also continued to see strong traction in the data center segment, with multiple orders from global hyperscalers.",
+    "source": "Q2 FY27 call (12-Nov-2026) p.5, Venu Nuguri (MD & CEO); Q1 FY27 call (07-Aug-2026) p.4; deck p.7; Motilal Oswal 12-Nov-2026 p.4; news 12-Oct-2026 (id 104818)"
+   },
+   "mechanical_call": "ADD",
+   "rule_fired": "eligible, no core KPI R (dc_orders n/d, order_inflow_book A, ebitda_margin G, capacity_additions A), tier medium with B evidence, clearly better than SCHNEIDER on marks (SCHNEIDER core ebitda_margin R)",
+   "call": "ADD",
+   "deviation_reason": "",
+   "why": "No core R, medium tier on repeated named hyperscaler orders, margin held (16.5% vs 15.9% py) while SCHNEIDER's fell 5.2 pp, backlog cover 3.23x vs 0.89x.",
+   "worry": "DC share unquantified and cash conversion weak: H1 operating cash flow Rs 91 cr vs Rs 874 cr, and a Rs 88.1 cr notional forex loss (20.5% of PBT) sits outside the operational margin.",
+   "vs_weakest": "vs SCHNEIDER: dc_orders similar (both n/d, named only); order_inflow_book similar (POWERINDIA A: +85.9% YoY, -19.1% QoQ, cover 3.23x; SCHNEIDER G: +50.9% YoY, +38.3% QoQ, cover 0.89x); ebitda_margin clearly better (G +0.6 pp vs R -5.2 pp); capacity_additions similar (both A); material_cost_pct similar (both R); revenue and PAT growth clearly better. Overall clearly better on marks.",
+   "triggers": [
+    {
+     "text": "Q3 FY27 orders with HVDC below Q2's Rs 4,120.8 cr again (second QoQ fall after -19.1%) with no HVDC approval announced",
+     "kpi": "Order inflow and book",
+     "kpi_id": "order_inflow_book",
+     "kpi_shared": true,
+     "threshold": "below Rs 4,120.8 cr",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Material cost above 61.7% of revenue, or PAT margin below 10.6%",
+     "kpi": "Material cost % revenue",
+     "kpi_id": "material_cost_pct",
+     "kpi_shared": false,
+     "threshold": "above 61.7% (PAT margin below 10.6%)",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Q3 FY27 deck and call name no data-centre order (grade D), so the tier falls to low",
+     "kpi": "DC orders",
+     "kpi_id": "dc_orders",
+     "kpi_shared": true,
+     "threshold": "no named DC order",
+     "date": "14-Feb-2027 (regulatory deadline)",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Grid-equipment and HVDC maker with a backlog of about 3.2x revenue and recurring named hyperscaler DC orders, which has to convert the backlog into cash and keep its operational margin while material and forex costs are absorbed.",
+    "drivers": [
+     "backlog conversion (order_book Rs 33,335.4 cr; revenue_growth +63.5%)",
+     "margin holds (ebitda_margin 16.5% vs 15.9% py; material_cost_pct 61.7%)",
+     "DC orders named each quarter (dc_orders: Q1 and Q2, no value)",
+     "capacity arrives (capacity_additions: majority of capex by 2028)"
+    ],
+    "kill_criteria": [
+     "tier falls below medium with no dated DC order in two quarters",
+     "ebitda_margin below the prior-year quarter on the company's own measure for two quarters running",
+     "HVDC contract assets not invoiced by Q4 FY27 results (30-May-2027, regulatory deadline) with operating cash flow still below the prior year",
+     "governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

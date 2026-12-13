@@ -1,0 +1,322 @@
+{
+ "ticker": "LODHA",
+ "name": "Lodha Developers Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": false,
+  "failed": [
+   "mf_sdp_check_all_cap"
+  ],
+  "detail": "trading 1, PTT 1, ASM 1, GSM 1, liquidity 1 (% days 100 vs >=90; 0.0546 vs <20; 0.2008 vs <50), pledge n/a vs <39.4469 / <17.1442, SDP 0.0578 vs <0.2; FAIL: MF holding 0.7319 vs >=2.5 (mf_shareholding_top100 [cutoff: 2.5, got: 0.7319]); repeat fail (MF 1.88% at 31-Aug-2026, d); structural thin domestic-institution base (inference); override stands, manager decides",
+  "banner": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09."
+ },
+ "marks": [
+  {
+   "kpi": "DC capacity",
+   "kpi_id": "dc_capacity_mw",
+   "shared": true,
+   "mark": "A",
+   "number": "Phase 1 planned 3.5 GW on 365 acres, 5 GW power approved; no operational MW printed; DC completed and leased area are dashes",
+   "guidance_or_trend": "Guidance (paraphrase): 1 GW input power signed by FY30, delivery by FY32, first BTS documents and construction in FY27, rent from FY29; kept, back-ended, nothing due yet; py / pq none in B",
+   "source": "B row dc_capacity_mw Q2 FY27; deck p.29, p.31, p.32; call p.10, p.12"
+  },
+  {
+   "kpi": "Contracted / pre-leased capacity",
+   "kpi_id": "dc_contracted_mw",
+   "shared": true,
+   "mark": "A",
+   "number": "1+ GW already developing by AWS, STT and Digital Edge on land bought from Lodha; no BTS tenant signed",
+   "guidance_or_trend": "Guidance: first BTS definitive documents and construction in FY27 (call p.12); 132 of 365 Phase 1 acres sold; customers' own build, not leased MW with rent to Lodha; py / pq none in B",
+   "source": "B row dc_contracted_mw Q2 FY27; deck p.5, p.29"
+  },
+  {
+   "kpi": "DC revenue / EBITDA",
+   "kpi_id": "dc_revenue_ebitda",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed; no DC revenue, EBITDA or rent per MW",
+   "guidance_or_trend": "No basis: rent is future guidance only. Context: Q1 land sale Rs 1,200 cr = INR 12.0 bn, 24.0% of Q1 revenue 49.9 bn (d); Q2 had no land sale (call p.4)",
+   "source": "B row dc_revenue_ebitda status not_disclosed; pack s.4 Q1 summary"
+  },
+  {
+   "kpi": "Capex and funding",
+   "kpi_id": "dc_capex_funding",
+   "shared": true,
+   "mark": "A",
+   "number": "capex about US$ 6 mn per MW turnkey shell; DC invested INR 0.3 bn, balance INR 100.0-110.0 bn",
+   "guidance_or_trend": "Plan largely self-funded from sale of balance Phase 1 capacity; 143 acres for about INR 90 bn over 3-4 years; gap to balance 10-20 bn (d); Q2 net debt up INR 3.5 bn; no py / pq",
+   "source": "B row dc_capex_funding Q2 FY27; deck p.5, p.29, p.32"
+  },
+  {
+   "kpi": "Pre-sales",
+   "kpi_id": "presales",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 50.4 bn Q2; 1H 96.7",
+   "guidance_or_trend": "Q2 +10% YoY, 1H +7% YoY; FY27 guide 240 kept (+17.1% on 205, d); 1H = 40.3% of guide (d); H2 needs 143.3 bn (d) vs guided 135-155 bn (d); back-ended",
+   "source": "B row presales Q2 FY27; deck p.10"
+  },
+  {
+   "kpi": "Collections",
+   "kpi_id": "collections",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 34.5 bn Q2; 1H 76.5",
+   "guidance_or_trend": "Q2 flat YoY; 1H +19% YoY; Q1 42.0 (d), Q2 -17.9% QoQ (d); no guidance",
+   "source": "B row collections Q2 FY27; deck p.10, p.11"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 44.7 bn Q2; 1H 94.6",
+   "guidance_or_trend": "py 38.0 (Q2 FY26) +17.6%; 1H py 72.9 +29.8%; pq 49.9 (d) so -10.4% QoQ (d, Q1 had land sale); no guidance",
+   "source": "B row revenue Q2 FY27; deck p.21"
+  },
+  {
+   "kpi": "Adj. EBITDA margin",
+   "kpi_id": "adj_ebitda_margin",
+   "shared": false,
+   "mark": "G",
+   "number": "36.2% Q2; 1H 39.8%",
+   "guidance_or_trend": "py 34.4% (+180 bp); guidance 100-200 bp of margin a year (Pos file): met; pq 43.1% (d) lower on Q1 land sale",
+   "source": "B row adj_ebitda_margin Q2 FY27; deck p.21"
+  },
+  {
+   "kpi": "PAT",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 10.1 bn Q2; 1H 23.9 (adjusted for forex and exceptional items)",
+   "guidance_or_trend": "py 7.9 (+28.3%); 1H py 14.6 (+62.9%); guidance FY27 PAT growth above 20% = 41.2 bn (d); 1H is 58.1% of it (d); pq 13.8 (d) lower",
+   "source": "B row pat Q2 FY27; deck p.21; Plan file"
+  },
+  {
+   "kpi": "PAT margin",
+   "kpi_id": "pat_margin",
+   "shared": false,
+   "mark": "A",
+   "number": "22.1% Q2; 1H 24.6%",
+   "guidance_or_trend": "py 20.4% (+170 bp); pq 27.7% (d) lower on Q1 land sale; printed base is not PAT / revenue (22.6%, d); no guidance",
+   "source": "B row pat_margin Q2 FY27; deck p.21"
+  },
+  {
+   "kpi": "Net debt",
+   "kpi_id": "net_debt",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 52.8 bn at Sep-26; net D/E 0.21x",
+   "guidance_or_trend": "ceiling below 0.5x met; pq 49.3 (d) so +3.5 QoQ; pye FY26 54 (deck p.6, rounded) so -1.2 (d); dividend 3.7 vs surplus 0.3; DevCo debt-free in 2-3 years not yet due",
+   "source": "B row net_debt Sep-26; deck p.5, p.6, p.10, p.11, p.21"
+  },
+  {
+   "kpi": "Annuity income",
+   "kpi_id": "annuity_income",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 3.2 bn annualised at Sep-26",
+   "guidance_or_trend": "FY26 2.9 so +10.3% (d); FY32 guide 30.0+ bn = 9.4x (d); DC part 20.0+ bn is zero today; rent from FY29",
+   "source": "B row annuity_income Sep-26; deck p.5, p.10, p.32"
+  },
+  {
+   "kpi": "DC land sold",
+   "kpi_id": "dc_land_sold",
+   "shared": false,
+   "mark": "A",
+   "number": "132 of 365 Phase 1 acres at 30-Sep-2026 (36.2%, d)",
+   "guidance_or_trend": "no sale in Q2 (call p.4); guided one sale of about INR 15 bn in Q4 FY27, then about every six months; last sale Jun-26; 143 acres to sell; no py / pq",
+   "source": "B row dc_land_sold 30-Sep-2026; deck p.29; call p.12"
+  },
+  {
+   "kpi": "DC land price",
+   "kpi_id": "dc_land_price",
+   "shared": false,
+   "mark": "G",
+   "number": "INR 425 mn per acre (Digital Edge, Jun-26)",
+   "guidance_or_trend": "CY25 about 210 (STT): 2.02x (d); CY24 120; CY21 26; next sale guided materially above 425; fair value about 650 over 18 months (call p.13)",
+   "source": "B row dc_land_price Jun-26; deck p.30"
+  },
+  {
+   "kpi": "Launches",
+   "kpi_id": "launches_gdv",
+   "shared": false,
+   "mark": "A",
+   "number": "INR 40.8 bn GDV in 1H FY27 (7 projects, 3.5 msf)",
+   "guidance_or_trend": "H2 guide about INR 200 bn; deck p.16 pipeline 190.7 bn = 4.7x 1H (d); one project slipped Q4 FY27 to Q1 FY28 (call p.10); back-ended",
+   "source": "B row launches_gdv 1H FY27; deck p.15, p.16"
+  },
+  {
+   "kpi": "Business development",
+   "kpi_id": "bd_gdv",
+   "shared": false,
+   "mark": "A",
+   "number": "2.8 msf added in 1H FY27, est. GDV INR 71 bn",
+   "guidance_or_trend": "Q1 1.9 msf / GDV 23 bn, Q2 0.9 msf / GDV 48 bn: GDV up QoQ, area down; no guidance",
+   "source": "B row bd_gdv 1H FY27; deck p.17"
+  },
+  {
+   "kpi": "Residual collections",
+   "kpi_id": "residual_collections",
+   "shared": false,
+   "mark": "n/d",
+   "number": "INR 258.3 bn at Sep-26",
+   "guidance_or_trend": "no guidance; py / pq / pye empty and no earlier figure in the deck: no basis",
+   "source": "B row residual_collections Sep-26; deck p.18"
+  },
+  {
+   "kpi": "Price growth",
+   "kpi_id": "price_growth",
+   "shared": false,
+   "mark": "A",
+   "number": "4% YTD like-to-like",
+   "guidance_or_trend": "guidance 5-7% a year; half-year figure",
+   "source": "B row price_growth YTD FY27; deck p.10"
+  },
+  {
+   "kpi": "Cost of debt",
+   "kpi_id": "cost_of_debt",
+   "shared": false,
+   "mark": "n/d",
+   "number": "7.8% at Sep-26, steady",
+   "guidance_or_trend": "no guidance, no earlier number: no basis",
+   "source": "B row cost_of_debt Sep-26; deck p.10"
+  },
+  {
+   "kpi": "Market share, top 6 cities",
+   "kpi_id": "market_share_top6",
+   "shared": false,
+   "mark": "n/d",
+   "number": "~3.5% (CY25)",
+   "guidance_or_trend": "market data (Anarock), no guidance, no comparator: no basis",
+   "source": "B row market_share_top6 CY25; deck p.25"
+  },
+  {
+   "kpi": "Balance sheet",
+   "kpi_id": "balance_sheet",
+   "shared": false,
+   "mark": "A",
+   "number": "borrowings INR 103.9 bn, cash 35.3, other financial liabilities 135.2, trade receivables 44.6 at Sep-26",
+   "guidance_or_trend": "pye Mar-26: borrowings 98.8 (+5.2%, d), cash 39.4 (-10.4%, d), other financial liabilities 103.2 (+31.0%, d), receivables 35.4 (+26.0%, d); nature not explained in pack; net D/E inside 0.5x ceiling",
+   "source": "deck p.22; pack s.1"
+  },
+  {
+   "kpi": "Cash flow",
+   "kpi_id": "cash_flow",
+   "shared": false,
+   "mark": "A",
+   "number": "operating cash flow INR 8.8 bn Q2; 27.6 bn 1H (deck definition)",
+   "guidance_or_trend": "guide about INR 85 bn: 1H is 32.5% (d); H2 needs 57.4 bn, 2.1x 1H (d); Q1 18.8 (d) so Q2 lower; 1H OCF 1.15x 1H PAT (d)",
+   "source": "deck p.11; guidance_fy27_operating_cash_flow"
+  },
+  {
+   "kpi": "Profit (low weight)",
+   "kpi_id": "profit",
+   "shared": false,
+   "mark": "G",
+   "number": "net profit Rs 1,014 cr (screener) = deck PAT INR 10.1 bn",
+   "guidance_or_trend": "Sep-2025 Rs 790 cr (+28.4%, d); Jun-2026 Rs 1,373 cr; deck figure used where printed",
+   "source": "B row code_net_profit; deck p.21"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 12.0,
+  "vs_benchmark_pp": 5.9,
+  "stock_specific_pp": null,
+  "cause": "no cause found; sub-sector / stock-specific split not in pack; +24.6% in the month to 02-Dec-2026 came after results (30-Oct-2026) and broker notes (02/03-Nov-2026), no dated driver in pack"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "NAV and pre-sales vs guide (cross-check: P/B, net debt, EV vs pre-sales); P/E and EV/EBITDA not used",
+  "numbers": "mcap Rs 129,120.4 cr (02-Dec-2026); net debt INR 52.8 bn = Rs 5,280 cr (deck, Sep-26); EV Rs 134,400.4 cr (d); 1H pre-sales 40.3% of INR 240 bn guide (d); EV / FY27 pre-sales guide 5.60x (d), / FY26 pre-sales 6.56x (d); P/B 5.54 (FY26 equity), 5.09 on Sep-26 networth (d); not used: P/E 29.68, EV/EBITDA 28.46; NAV not computed",
+  "reading": "143 acres of DC land still to sell are INR 60.8 bn at 425, 85.8 at 600, 93.0 at 650 mn per acre (d) = 4.7% to 7.2% of market cap (d); what does the rest of the price need from DevCo pre-sales growth and from a BTS rent of INR 20.0+ bn that needs INR 100.0-110.0 bn of capex?"
+ },
+ "gaps": [
+  "dc_revenue_ebitda not disclosed; no DC revenue, EBITDA or rent per MW",
+  "No operational DC MW printed; no BTS agreement signed",
+  "B rows carry no py / pq / pye; trends from deck p.21 and derivations",
+  "residual_collections, cost_of_debt, market_share_top6: no basis (n/d)",
+  "Net debt definition not stated in deck (profile settled on headline); NAV and SOTP not computed (cap rates not set)",
+  "Sub-sector / stock-specific split of the return not in pack; no news; no dated cause for post-results price rise",
+  "Call date: pack header 2026-11-05 vs transcript cover letter saying the call was held 02-Nov-2026",
+  "MF holding: no independent check (filing not in pack)"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "dc_platforms",
+   "theme_fit": {
+    "passes": true,
+    "tier": "medium",
+    "grades": {
+     "concall": "A",
+     "ppt": "A",
+     "broker": "A",
+     "news": "D"
+    },
+    "quote": "\"AWS, STT & Digital Edge already developing 1+ GW\" (deck p.5); \"Phase 1 will be of 3.5 GW (out of 5 GW) on 365 acres. 132 acres already sold as of 30th Sep 2026\" (deck p.29); \"5 gigawatts is an outcome of the available transmission ecosystem in and around the site\" (call p.10, speaker not identified); \"Our progress on the BTS is very positive\" (call p.12, Abhishek Lodha); \"plans to build a 1GW powered shell (BTS), largely self-funded from the land sales in DC Park\" (ICICI Securities, 02-Nov-2026, p.1)",
+    "source": "deck Q2FY27 p.5, p.29; call Q2FY27 p.10, p.12; ICICI Securities 02-Nov-2026 p.1; news none (pack s.8)"
+   },
+   "mechanical_call": "WATCH",
+   "rule_fired": "WATCH: good marks but not clearly better than the weakest holding (ANANTRAJ), and a data gap blocks a mark (dc_revenue_ebitda n/d); no core KPI R",
+   "call": "WATCH",
+   "deviation_reason": "",
+   "why": "DC platform is quantified on land and power (5 GW approved, 1+ GW being built by three named operators, land price 2.02x CY25) but no capacity operates, no BTS is signed and no DC revenue is disclosed, so it is not clearly better than the held name.",
+   "worry": "DC case rests on one unsigned BTS agreement and a Q4 land sale, both due by 31-Mar-2027, with INR 100.0-110.0 bn of capex to fund.",
+   "vs_weakest": "vs ANANTRAJ: dc_capacity_mw worse (28 MW operating vs none operating; 3.5 GW planned); dc_contracted_mw better on disclosure (1+ GW, three named customers vs not disclosed; customers' builds on sold land, not leased MW); dc_revenue_ebitda worse (n/d vs DC revenue Rs 115.41 cr, 17.4% of revenue); dc_capex_funding similar (both A). Overall not clearly better.",
+   "triggers": [
+    {
+     "text": "First BTS definitive documents and construction start not achieved in FY27 (management: this fiscal year, call p.12)",
+     "kpi": "Contracted / pre-leased capacity",
+     "kpi_id": "dc_contracted_mw",
+     "kpi_shared": true,
+     "threshold": "BTS definitive documents signed and construction started by 31-Mar-2027",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Guided DC land sale of about INR 15 bn not closed in Q4 FY27, or closed at or below INR 425 mn per acre",
+     "kpi": "DC land sold / DC land price",
+     "kpi_id": "dc_land_sold",
+     "kpi_shared": false,
+     "threshold": "sale of about INR 15 bn by 31-Mar-2027 at a price above INR 425 mn per acre",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "9M FY27 operating cash flow below INR 56.3 bn (d, 27.6 + 57.4 / 2; proposed cut-off), or net debt above INR 52.8 bn for a second quarter",
+     "kpi": "Collections / operating cash flow",
+     "kpi_id": "collections",
+     "kpi_shared": false,
+     "threshold": "9M OCF >= INR 56.3 bn (d); net debt not above INR 52.8 bn",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "A Mumbai-region developer whose Palava DC park gives DC exposure through land sales now and BTS rent from FY29, funded largely from land sales.",
+    "drivers": [
+     "DC land sales at rising prices (dc_land_sold 132 of 365 acres; dc_land_price 425 vs 210 mn per acre)",
+     "First BTS signing (dc_contracted_mw: 1+ GW being built by named customers, no BTS signed)",
+     "Self-funding of the INR 100.0-110.0 bn build (dc_capex_funding) with net D/E inside 0.5x (net_debt 0.21x)",
+     "DevCo pre-sales and collections carrying the group (presales 96.7 of 240 bn)"
+    ],
+    "kill_criteria": [
+     "No BTS signed in FY27 together with no Q4 land sale",
+     "Next land price at or below INR 425 mn per acre",
+     "Net D/E above the 0.5x ceiling",
+     "DC tier below medium (no dated DC land order in two quarters)",
+     "A core DC KPI R for two quarters with the 1 GW by FY30 target cut"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

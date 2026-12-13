@@ -1,0 +1,324 @@
+{
+ "ticker": "MARINE",
+ "name": "Marine Electricals (India) Ltd",
+ "cycle": "2026Q4",
+ "results_quarter": "Q2FY27",
+ "built_on": "2026-12-13",
+ "eligibility": {
+  "all_pass": false,
+  "failed": [
+   "mf_sdp_check_all_cap"
+  ],
+  "detail": "MF holding 0.1693% vs cut-off >= 2.5 (short by 2.33 pp); SDP 0.0805 vs < 0.2 pass; trading, PTT, ASM, GSM, liquidity (91.5254 vs >= 90; 0.1409 vs < 20; 0.6684 vs < 50), pledge pass; screener.in DIIs 1.08% at Sep-2026 confirms the fail",
+  "banner": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.17 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09."
+ },
+ "marks": [
+  {
+   "kpi": "DC orders",
+   "kpi_id": "dc_orders",
+   "shared": true,
+   "mark": "n/d",
+   "number": "not disclosed",
+   "guidance_or_trend": "Row not_disclosed; no DC share of inflow. Deck p.10 lists valued orders for named DC clients (e.g. Digital Edge DC (India) 229.7) but no share; no basis",
+   "source": "B dc_orders Q2 FY27 not_disclosed; deck p.10"
+  },
+  {
+   "kpi": "Order inflow and book",
+   "kpi_id": "order_inflow_book",
+   "shared": true,
+   "mark": "G",
+   "number": "Rs 2,059 cr inflow; backlog Rs 3,514 cr, +386% YoY",
+   "guidance_or_trend": "no guidance; backlog +386% YoY (p.6); pq backlog 2,072.9 (d 1,373.5+699.4), +69.5% QoQ (d); book-to-bill 5.08x (d 2,059/405); implied Q1 inflow 1,077.8 (d); roll-forward conflict: stated 2,059 vs implied 1,846.1 (d), gap 212.9",
+   "source": "B order_inflow_book Q2 FY27, deck p.5; deck p.6, p.28, p.35, p.8"
+  },
+  {
+   "kpi": "EBITDA margin",
+   "kpi_id": "ebitda_margin",
+   "shared": true,
+   "mark": "A",
+   "number": "13.0% (EBITDA 53.1 / total income 408.2, incl other income)",
+   "guidance_or_trend": "no guidance; py 13.2% (Q2 FY26) -0.2pp (d); pq 12.3% (Q1 FY27) +0.7pp (d); pye 12.4% (FY26); flat YoY, up QoQ; screener OPM 12% vs 12% py",
+   "source": "B ebitda_margin Q2 FY27, deck p.11; pack s.2"
+  },
+  {
+   "kpi": "Capacity",
+   "kpi_id": "capacity_additions",
+   "shared": true,
+   "mark": "A",
+   "number": "3x manufacturing capacity expected; sixth facility at Goa inaugurated",
+   "guidance_or_trend": "guided without date; cannot test on schedule; depreciation 5.1 vs 3.6 py (+41.7% d); news 21-Sep-2026: 800 PTUs a year by March 2027",
+   "source": "B capacity_additions Q2 FY27, deck p.7; deck p.5, p.11; pack s.8"
+  },
+  {
+   "kpi": "Revenue",
+   "kpi_id": "revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 405 cr, +82% YoY",
+   "guidance_or_trend": "py 222 (Q2 FY26, p.9); pq 259 (Q1 FY27, p.8) +56.4% QoQ (d)",
+   "source": "B revenue, deck p.6; deck p.8, p.9"
+  },
+  {
+   "kpi": "Revenue, H1",
+   "kpi_id": "revenue_h1",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 664 cr, +71% YoY",
+   "guidance_or_trend": "py 390 (H1 FY26, p.9)",
+   "source": "B revenue_h1, deck p.6; deck p.9"
+  },
+  {
+   "kpi": "Total income",
+   "kpi_id": "total_income",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 408.2 cr",
+   "guidance_or_trend": "py 226.2 (+80%), pq 263.5 (+55%), deck p.11",
+   "source": "B total_income, deck p.11"
+  },
+  {
+   "kpi": "EBITDA",
+   "kpi_id": "ebitda",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 53.1 cr, +78% YoY",
+   "guidance_or_trend": "py 29.8, pq 32.5, pye FY26 110.8, deck p.11",
+   "source": "B ebitda, deck p.11"
+  },
+  {
+   "kpi": "Gross profit margin",
+   "kpi_id": "gp_margin",
+   "shared": false,
+   "mark": "R",
+   "number": "24.2% (gross profit 98.6)",
+   "guidance_or_trend": "py 32.2% (-8.0pp d); pq 28.9%; Q1 FY26 32.3% (d), so worse YoY two quarters running; opex 11.1% of income vs 19.0% py (d) held EBITDA margin",
+   "source": "B gp_margin, deck p.11"
+  },
+  {
+   "kpi": "Order backlog",
+   "kpi_id": "order_book",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,514 cr at 30-Sep-2026, +386% YoY",
+   "guidance_or_trend": "9.9x the Rs 356 cr of 31-Mar-2022 (p.10)",
+   "source": "B order_book, deck p.6, p.10"
+  },
+  {
+   "kpi": "Backlog, Industrial",
+   "kpi_id": "order_book_industry",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 3,064.9 cr",
+   "guidance_or_trend": "pq 1,373.5 (Jun-26) +123.1% (d); pye 791.8 (Mar-26); Mar-25 239.6",
+   "source": "B order_book_industry, deck p.35"
+  },
+  {
+   "kpi": "Backlog, Defence & Marine",
+   "kpi_id": "order_book_defence",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 449.0 cr",
+   "guidance_or_trend": "pq 699.4 (Jun-26) -35.8% (d); pye 462.3 (Mar-26) -2.9% (d); implied net inflow -108.4 (d); YoY test not possible (Sep-25 not in pack); first break signal",
+   "source": "B order_book_defence, deck p.28"
+  },
+  {
+   "kpi": "Order inflow",
+   "kpi_id": "order_inflow",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 2,059 cr in Q2 FY27",
+   "guidance_or_trend": "pq implied 1,077.8 (d); backlog +386% YoY; Industrial implied inflow 1,954.4 (d)",
+   "source": "B order_inflow, deck p.5; deck p.35"
+  },
+  {
+   "kpi": "Industrial revenue",
+   "kpi_id": "industrial_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 263 cr",
+   "guidance_or_trend": "py 100 (Q2 FY26) +163% (d); pq 156 (d) +68.6% QoQ",
+   "source": "B industrial_revenue, deck p.9"
+  },
+  {
+   "kpi": "Defence & Marine revenue",
+   "kpi_id": "defence_marine_revenue",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 142 cr",
+   "guidance_or_trend": "py 123 (Q2 FY26) +15.4% (d); pq 103 (d) +37.9% QoQ; backlog behind it fell",
+   "source": "B defence_marine_revenue, deck p.9"
+  },
+  {
+   "kpi": "EPS",
+   "kpi_id": "eps",
+   "shared": false,
+   "mark": "n/d",
+   "number": "no value",
+   "guidance_or_trend": "B row not_found: deck 3.51 does not reconcile; screener 2.27",
+   "source": "B eps not_found"
+  },
+  {
+   "kpi": "Employees",
+   "kpi_id": "employees",
+   "shared": false,
+   "mark": "n/d",
+   "number": "1,200+ (not dated)",
+   "guidance_or_trend": "no py/pq/pye, no guidance; no basis",
+   "source": "B employees, deck p.15"
+  },
+  {
+   "kpi": "Trade receivables",
+   "kpi_id": "receivables",
+   "shared": false,
+   "mark": "A",
+   "number": "Rs 544.9 cr at 30-Sep-2026",
+   "guidance_or_trend": "pye 427.7 (Mar-26) +27.4% (d) vs H1 revenue +71%; 1.35x latest quarter revenue vs 1.54x at Mar-26 (d); inventories +75.7% (d); mixed",
+   "source": "B receivables, deck p.12, p.8"
+  },
+  {
+   "kpi": "Net cash",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 71.4 cr net cash ex leases at 30-Sep-2026 (d)",
+   "guidance_or_trend": "pye net cash 63.9 (31-Mar-2026, d), +7.5 cr; incl leases 35.2",
+   "source": "deck p.12, p.13 (profile valuation_inputs)"
+  },
+  {
+   "kpi": "Total debt",
+   "kpi_id": "code_total_debt",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 88.5976 cr at 31-Mar-2026 (DB FY-end)",
+   "guidance_or_trend": "deck borrowings Mar-26 84.2; DB about deck borrowings plus leases 4.1; deck used, no mark",
+   "source": "B code_total_debt, DB freeze 2026-12-04"
+  },
+  {
+   "kpi": "Cash and short-term investments",
+   "kpi_id": "code_cash_st_investments",
+   "shared": false,
+   "mark": "n/d",
+   "number": "Rs 29.5678 cr at 30-Sep-2026 (DB)",
+   "guidance_or_trend": "deck cash 9.2 + bank balances 129.4 = 138.6 (d); deck used, no mark",
+   "source": "B code_cash_st_investments; deck p.12"
+  },
+  {
+   "kpi": "Operating cash flow",
+   "kpi_id": "",
+   "shared": false,
+   "mark": "A",
+   "number": "H1 FY27 Rs 30.8 cr",
+   "guidance_or_trend": "py 28.3 (H1 FY26) +8.8% (d); pye FY26 -16.1; WC outflow 45.1 vs 17.5; OCF/PAT 62% vs 100% (d)",
+   "source": "deck p.13, p.11"
+  },
+  {
+   "kpi": "PAT",
+   "kpi_id": "pat",
+   "shared": false,
+   "mark": "G",
+   "number": "Rs 32.1 cr, +93% YoY",
+   "guidance_or_trend": "py 16.6, pq 17.5, pye FY26 58.6, deck p.11; net income LTM 79.3 (workbook)",
+   "source": "B pat, deck p.11"
+  }
+ ],
+ "return": {
+  "since": "2026-09-17",
+  "to": "2026-12-03",
+  "return_pct": 21.3,
+  "vs_benchmark_pp": 15.1,
+  "stock_specific_pp": null,
+  "cause": "Split not in pack. Dated news (pack s.8): 28-Sep-2026 orders 2.51 bn rupees (shares rose); 05-Oct-2026 orders 3.94 bn, shares +7.2% to 468.20; 27-Oct-2026 orders 3.62 bn, shares +7.5%; results 04-Nov-2026. Rest: no cause found"
+ },
+ "valuation": {
+  "status": "approved",
+  "primary": "pe_on_5y_avg_eps (cross-check: ev_ebitda_ttm, ltm_vs_5y_avg_eps, order_book_cover)",
+  "numbers": "P/E on 5y avg EPS 164.14x (mean EPS FY22-26 2.5484); P/E LTM 73.80x; LTM vs 5y avg EPS 2.228x; P/B 11.88x; mcap Rs 5,853.9 cr (02-Dec-2026); EV/EBITDA recomputed on deck figures 40.0x (d: EV 5,782.5 = mcap less net cash 71.4 at 30-Sep-2026; TTM EBITDA 144.5 incl other income) instead of section C's 72.71x (DB net debt, FY26 EBITDA 81.1); order-book cover 3.05x total, 4.76x Industrial, 0.89x Defence & Marine (d)",
+  "reading": "At 164x the five-year average EPS and 2.2x it on the last twelve months, the price pays for backlog already won (3.05x trailing revenue) and for orders still to come; it needs the 13.0% EBITDA margin to hold while gross margin falls and capacity is added."
+ },
+ "gaps": [
+  "Q2FY27 concall not posted: no call guidance; MGS, RSS NA",
+  "No Q2FY27 broker report; BOS, BRS NA",
+  "QS as_of 2026-09-07, target Q1FY27, before results; 2 of 6 dimensions",
+  "Deck from screener.in PDF text, tables garbled; section B has no py/pq/pye for MARINE, trend taken from deck tables",
+  "dc_orders not_disclosed although deck p.10 lists valued named DC-client orders (e.g. Digital Edge DC (India) 229.7); list sums to 1,478.0 of 2,059, no DC share computable",
+  "eps not_found: deck 3.51 vs screener 2.27; share count not in deck",
+  "code_pledged_pct not_found (blank = none reported)",
+  "Order inflow conflict: stated 2,059 vs implied 1,846.1 (d), not resolved",
+  "DB cash 29.5678 vs deck cash plus bank balances 138.6 (deck used); DB net debt vs deck net cash (deck used); workbook FY26 EBITDA 81.1 vs deck 110.8",
+  "Not in any source: D&M backlog at Sep-25, segment profit, DC share of orders, customer concentration, MEL Shipyard sale terms, reason for 3.00 pp promoter reduction, previous cycle hard-check extract, return split"
+ ],
+ "lenses": [
+  {
+   "portfolio": "ai_dc",
+   "role": "candidate",
+   "start_weight_pct": 0,
+   "subsector": "electrical_infra",
+   "theme_fit": {
+    "passes": true,
+    "tier": "high (proposed)",
+    "grades": {
+     "concall": "D",
+     "ppt": "A",
+     "broker": "D",
+     "news": "A"
+    },
+    "quote": "\"Digital Edge DC (India)\" with \"229.7\" (deck p.10, Rs cr); \"Data centres have emerged as a key growth driver\" (deck p.5); \"INR 2.30 billion from Digital Edge DC\" (QS NPS 2026-09-01)",
+    "source": "ppt_Nov_2026.txt p.10, p.5; pack s.5 NPS 2026-09-01; pack s.8 2026-10-27"
+   },
+   "mechanical_call": "WATCH",
+   "rule_fired": "WATCH: a data gap blocks a core mark (dc_orders n/d; concall and broker absent), although no core KPI is R, tier is medium or better on A/B evidence and the marks are clearly better than SCHNEIDER",
+   "call": "WATCH",
+   "deviation_reason": "",
+   "why": "Orders, revenue and profit grew far faster than at SCHNEIDER (book-to-bill 5.08x vs 1.62x, EBITDA margin 13.0% flat vs 8.4% down) with valued named DC orders; evidence is deck-only, concall missing, hard-check override stands.",
+   "worry": "Gross margin down 8.0 pp YoY (d) with EBITDA margin held by cost leverage; receivables +27.4% and inventories +75.7% (d) in six months; no concall to explain either.",
+   "vs_weakest": "SCHNEIDER: dc_orders similar (both n/d; MARINE evidence stronger); order_inflow_book clearly better (5.08x, backlog +386% vs 1.62x, +49.6%); ebitda_margin clearly better (13.0% vs py 13.2% vs SCHNEIDER 8.4% vs py 13.6%); capacity_additions similar (both A, no date). Red marks 1 vs 6.",
+   "triggers": [
+    {
+     "text": "Defence & Marine backlog below Rs 449.0 cr again or implied net inflow below zero (Q2: -108.4 d)",
+     "kpi": "Order backlog, Defence & Marine",
+     "kpi_id": "order_book_defence",
+     "kpi_shared": false,
+     "threshold": "below Rs 449.0 cr or implied net inflow < 0",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "FY27 operating cash flow negative, or receivables above Rs 544.9 cr at 31-Mar-2027 with revenue below Q2's Rs 405 cr per quarter",
+     "kpi": "Trade receivables",
+     "kpi_id": "receivables",
+     "kpi_shared": false,
+     "threshold": "FY27 OCF < 0 (FY26 -16.1; H1 FY27 +30.8) or receivables > 544.9",
+     "date": "30-May-2027",
+     "action": "REVIEW"
+    },
+    {
+     "text": "Stated Q3 inflow differs from roll-forward-implied inflow by more than Rs 212.9 cr, or Q3 book-to-bill below 1.0x",
+     "kpi": "Order inflow and book",
+     "kpi_id": "order_inflow_book",
+     "kpi_shared": true,
+     "threshold": "gap > 212.9 (Q2: 2,059 vs 1,846.1 d) or book-to-bill < 1.0x (Q2 5.08x d)",
+     "date": "14-Feb-2027",
+     "action": "REVIEW"
+    }
+   ],
+   "thesis": {
+    "line": "Data-centre-led power-distribution equipment maker (plus naval and marine packages) whose record backlog must convert to revenue at a held EBITDA margin while capacity triples.",
+    "drivers": [
+     "order inflow and backlog (order_inflow_book: Rs 2,059 cr, backlog Rs 3,514 cr, +386% YoY)",
+     "named DC orders continue each quarter (dc_orders: n/d; valued named orders deck p.10; Rs 1,099.1 cr announced 05-Oct to 02-Dec-2026, d)",
+     "EBITDA margin holds near 13% as gross margin falls (ebitda_margin: 13.0% vs 13.2% py)",
+     "Goa capacity arrives (capacity_additions: 3x, no date)"
+    ],
+    "kill_criteria": [
+     "ebitda_margin R (worse YoY two quarters running) with gross margin still falling",
+     "Q3 FY27 book-to-bill below 1.0x",
+     "FY27 operating cash flow negative again",
+     "no dated DC order in two quarters",
+     "governance event"
+    ],
+    "status": "proposed",
+    "proposed_new": ""
+   }
+  }
+ ]
+}

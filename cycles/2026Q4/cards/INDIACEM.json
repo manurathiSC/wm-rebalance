@@ -1,0 +1,93 @@
+{
+  "ticker": "INDIACEM",
+  "name": "The India Cements Limited",
+  "cycle": "2026Q4",
+  "results_quarter": "Q2FY27",
+  "built_on": "2026-12-13",
+  "eligibility": {
+    "all_pass": true,
+    "failed": [],
+    "detail": "liquidity % days 100 vs >=90; Rs 10 lakh as % of avg daily value 0.1514 vs <20; % of least-traded day 8.3463 vs <50; pledge n/a vs <39.4469 / <17.1442; MF holding 9.2002% vs >=2.5; SDP 0.0961 vs <0.2; trading, PTT, ASM, GSM, liquidity overall, PSU flags all 1",
+    "banner": ""
+  },
+  "marks": [
+    {"kpi": "Volume growth", "kpi_id": "sales_volume", "shared": true, "mark": "G", "number": "+16.2% YoY; 2.83 Mt", "guidance_or_trend": "YoY growth printed on the same page; pq volume not in pack; management industry estimate about 10% is the UltraTech parent call (context only)", "source": "Q2 FY27, deck p.5, 17-Oct-2026"},
+    {"kpi": "Capacity utilisation", "kpi_id": "capacity_utilisation", "shared": true, "mark": "n/d", "number": "not disclosed", "guidance_or_trend": "no guidance, no py/pq/pye; concall 71% is UltraTech's, not used", "source": "Q2 FY27, B row not_disclosed"},
+    {"kpi": "EBITDA per tonne", "kpi_id": "ebitda_per_tonne", "shared": true, "mark": "A", "number": "Rs 510/t", "guidance_or_trend": "py Rs 333 (d 510-177, deck +Rs 177/t YoY); pq not in pack; target Rs 1,400/t exit-Mar-2028 (profile guidance, UltraTech call); operating profit 144 vs Q1 156 (-7.7% QoQ d)", "source": "Q2 FY27, deck p.5; pack s.2"},
+    {"kpi": "Realisation and cost per tonne", "kpi_id": "realisation_cost_per_tonne", "shared": true, "mark": "A", "number": "net realisation Rs 3,798/t; fuel Rs 1,143/t; power Rs 527/t", "guidance_or_trend": "realisation py 3,761 (+1.0% d), pq 3,847 (-1.3%); fuel worse YoY and QoQ, power and raw material better YoY: mixed", "source": "Q2 FY27, deck p.9, p.11-p.14"},
+    {"kpi": "Capacity additions", "kpi_id": "capacity_additions", "shared": true, "mark": "A", "number": "plan +3.10 Mtpa (14.45 to 17.55 by FY28); none reported commissioned in Q2", "guidance_or_trend": "guidance 17.55 Mtpa by FY28; Rs 1,728 cr of Rs 2,000 cr committed to Sep-26 (86.4% d); row definition_changed (plan, not Q2 additions)", "source": "FY28 plan, deck p.6, p.7"},
+    {"kpi": "Net debt", "kpi_id": "net_debt", "shared": true, "mark": "A", "number": "Rs 1,591 cr at 30-Sep-26", "guidance_or_trend": "pye Rs 1,271 cr (31-Mar-2026): +Rs 320 cr (d), +25.2% (d); no India Cements leverage guidance in deck", "source": "30-Sep-26, deck p.19"},
+    {"kpi": "Domestic cement volume", "kpi_id": "domestic_volume", "shared": false, "mark": "G", "number": "2.83 Mt (deck label MTPA; quarterly volume)", "guidance_or_trend": "same item as sales_volume; row definition_changed", "source": "Q2 FY27, deck p.5"},
+    {"kpi": "Operating EBITDA/t", "kpi_id": "operating_ebitda_per_t", "shared": false, "mark": "A", "number": "Rs 510/t", "guidance_or_trend": "same item as ebitda_per_tonne", "source": "Q2 FY27, deck p.5"},
+    {"kpi": "Net realisation", "kpi_id": "net_realisation", "shared": false, "mark": "A", "number": "Rs 3,798/t", "guidance_or_trend": "py 3,761 (+1.0% d); pq 3,847 (-1.3%)", "source": "Q2 FY27, deck p.9"},
+    {"kpi": "Fuel cost", "kpi_id": "fuel_per_t", "shared": false, "mark": "A", "number": "Rs 1,143/t", "guidance_or_trend": "py 1,004 (+14%), pq 1,044 (+9%); worse YoY and QoQ, second YoY quarter not shown (Q1 FY26 not in pack)", "source": "Q2 FY27, deck p.12, p.11"},
+    {"kpi": "Power cost", "kpi_id": "power_per_t", "shared": false, "mark": "A", "number": "Rs 527/t", "guidance_or_trend": "py 615 (-14%); QoQ +13% per p.11 column order (not fully certain)", "source": "Q2 FY27, deck p.13, p.11"},
+    {"kpi": "Raw material cost", "kpi_id": "raw_material_per_t", "shared": false, "mark": "A", "number": "Rs 890/t", "guidance_or_trend": "py 945 (-6%), pq 887 (+0.3%)", "source": "Q2 FY27, deck p.14"},
+    {"kpi": "Renewable power share", "kpi_id": "renewable_power_share", "shared": false, "mark": "G", "number": "24.7%", "guidance_or_trend": "py 7.1% (+17.6 pp d); pq not in pack; FY27 roadmap 28.0% (chart text, label order read); green power 6% to 80% by FY29", "source": "Q2 FY27, deck p.13, p.22"},
+    {"kpi": "Clinker conversion", "kpi_id": "clinker_conversion", "shared": false, "mark": "A", "number": "1.55x", "guidance_or_trend": "py 1.45x; label order read from chart text, not fully certain", "source": "Q2 FY27, deck p.21"},
+    {"kpi": "Installed capacity", "kpi_id": "installed_capacity", "shared": false, "mark": "n/d", "number": "14.45 Mtpa (FY25 base)", "guidance_or_trend": "target 17.55 Mtpa FY28; no current capacity printed, no actual to mark", "source": "FY25, deck p.7"},
+    {"kpi": "EBITDA", "kpi_id": "ebitda", "shared": false, "mark": "A", "number": "Rs 148 cr (operating 144 + other income 4)", "guidance_or_trend": "py 110 (+34%); pq 159 (-6.9% d); up YoY, down QoQ", "source": "Q2 FY27, deck p.10, p.17"},
+    {"kpi": "Net working capital (context)", "kpi_id": "net_working_capital", "shared": false, "mark": "n/d", "number": "Rs 128 cr at 30-Sep-26", "guidance_or_trend": "pye Rs 191 cr (31-Mar-2026); not a profile KPI", "source": "deck p.19"},
+    {"kpi": "Cash flow", "kpi_id": "cash_flow", "shared": false, "mark": "n/d", "number": "no quarterly cash flow in deck", "guidance_or_trend": "workbook FY26 CFO Rs -27 cr, FCF Rs -249 cr; no basis for the quarter", "source": "workbook (pack s.1)"},
+    {"kpi": "PAT before exceptional items", "kpi_id": "pat_before_exceptional", "shared": false, "mark": "A", "number": "Rs 39 cr", "guidance_or_trend": "py 15 (+160%), pq 52 (-25% d); tax Rs 13 cr vs Rs -4 cr a year ago; low weight", "source": "Q2 FY27, deck p.10, p.18"},
+    {"kpi": "Sales, OPM, other income, interest, D&A, PBT, net profit, EPS (code rows)", "kpi_id": "code_rows", "shared": false, "mark": "A", "number": "Sales Rs 1,142 cr; OPM 13%; other income Rs 4 cr; interest Rs 24 cr; D&A Rs 72 cr; PBT Rs 52 cr; net profit Rs 39 cr; EPS Rs 1.25", "guidance_or_trend": "sales py 1,117 (+2.2% d), pq 1,019; op profit py 81, pq 156; OPM py 7, pq 15; other income py 29 (deck; screener 23); PBT py 4, pq 36; net profit py 9, pq 27 (deck Q1 PAT before exceptional 52); EPS py 0.28, pq 0.87; low weight", "source": "Q2 FY27, quarterly.csv (screener.in, 10-Dec-2026); deck p.17, p.18"}
+  ],
+  "return": {"since": "2026-09-16", "to": "2026-12-03", "return_pct": -8.6, "vs_benchmark_pp": -15.3, "stock_specific_pp": null, "cause": "no cause found for the decline; 22% two-day rally to about Rs 359 after the 17-Oct-2026 results (news 21-22 Oct-2026), Supreme Court win vs Zuari Cement 18-Nov-2026; close Rs 314.65 on 02-Dec-2026 is about 12% below Rs 359 (d); sub-sector / stock-specific split not in pack"},
+  "valuation": {
+    "status": "approved",
+    "primary": "ev_ebitda_ttm (cross-check ev_per_tonne); pe_ltm alone and pe_on_5y_avg_eps not used",
+    "numbers": "mcap Rs 9,750.9 cr (02-Dec-2026); deck net debt Rs 1,591 cr (30-Sep-26); EV Rs 11,341.9 cr (d); TTM operating profit Rs 532 cr (d 79+153+156+144, screener); EV/EBITDA TTM 21.3x (d); EV per tonne Rs 7,849 on 14.45 Mtpa FY25 capacity (d), Rs 6,463 on 17.55 Mtpa (d); pack C EV/EBITDA not_meaningful (FY26 operating profit Rs -51.8 cr); P/E LTM 73.07x; P/B 0.96x; workbook FY26 op profit -52 vs screener quarters' sum 396 (d): conflict shown, not resolved",
+    "reading": "Does the price assume EBITDA per tonne reaches Rs 1,400 (+Rs 890 from Rs 510, d) before net debt rises further? Book value includes Rs 5,294 cr revaluation reserves (deck p.19), so P/B 0.96x is not a clean floor."
+  },
+  "gaps": [
+    "capacity_utilisation not_disclosed (concall 71% is UltraTech's, not used): n/d",
+    "B py/pq/pye cells empty for every row; trends read from the same deck pages and pack s.2; Q1 FY27 volume and EBITDA/t not in pack",
+    "B guidance rows say not given for deck; EBITDA/t Rs 1,400 target, fuel, leverage, capex only in the UltraTech parent call; profile guidance list used, parent figures not used as India Cements guidance",
+    "concall summaries are UltraTech's group call",
+    "capacity_additions and domestic_volume rows are definition_changed",
+    "code_pledged_pct not_found (none reported)",
+    "conflicts, deck used: net debt 31-Mar-2026 deck 1,271 vs DB 1,186.4; Q1 FY27 PAT deck 52 vs screener 27; other income py deck 29 vs screener 23. Not resolved: workbook FY26 op profit -52 vs screener quarters 396",
+    "logistics cost Rs 40 cr vs Rs 198 cr a year ago: reason not given",
+    "uncertain page-text reads: clinker conversion labels (p.21), p.11 QoQ column order, p.22 roadmap labels",
+    "Tamil Nadu levy amount, UltraTech stake, share count: not in pack",
+    "no Q2 FY27 broker report; Q1 Motilal Oswal Sell TP 350 undated; sub-sector / stock-specific return split not in pack; current installed capacity not printed"
+  ],
+  "lenses": [
+    {
+      "portfolio": "infra",
+      "role": "candidate",
+      "start_weight_pct": 0,
+      "subsector": "cement",
+      "theme_fit": {"passes": true, "tier": "", "grades": {"concall": "", "ppt": "", "broker": "", "news": ""}, "quote": "Consistent growth in Volume and Profitability", "source": "deck p.5 (cement is the only business shown; profile segments; on the cement include list)"},
+      "mechanical_call": "WATCH",
+      "rule_fired": "no hard check fails and no core KPI R, but not clearly better than the weakest holding (ULTRACEMCO) on marks and one core KPI (capacity_utilisation) is n/d",
+      "call": "WATCH",
+      "deviation_reason": "",
+      "why": "Earnings recovering on volume, lower power cost and operating EBITDA Rs 63 cr above a year ago with no red mark, but the base is low (Rs 510/t), debt is rising and the margin gain rests partly on an unexplained logistics line.",
+      "worry": "Fuel Rs 1,143/t (+14% YoY) and net debt Rs 1,591 cr (+25.2% since Mar-26) before the Rs 1,400/t target is near.",
+      "vs_weakest": "vs ULTRACEMCO: sales_volume similar to better (G both; +16.2% vs +12.9%); capacity_utilisation worse (n/d vs A 71%); ebitda_per_tonne mixed (A vs R on own guidance, but Rs 510 vs Rs 974 level); realisation_cost_per_tonne similar (A both); capacity_additions worse (A plan only vs G 4.6 mtpa commissioned); net_debt similar mark (A both), higher leverage level 2.99x TTM (d) vs 1.29x, smaller rise (+25.2% vs +41.6%). Not clearly better: not an ADD.",
+      "triggers": [
+        {"text": "Q3 FY27 reported EBITDA below Rs 148 cr or PAT before exceptional below Rs 39 cr (second QoQ fall; Q1 FY27 Rs 159 cr and Rs 52 cr)", "kpi": "EBITDA / PAT before exceptional", "kpi_id": "ebitda", "kpi_shared": false, "threshold": "EBITDA < Rs 148 cr or PAT before exceptional < Rs 39 cr", "date": "14-Feb-2027", "action": "REVIEW"},
+        {"text": "Fuel cost per tonne above Rs 1,143 with net realisation below Rs 3,798/t (regulatory deadline date)", "kpi": "Fuel cost per tonne", "kpi_id": "fuel_per_t", "kpi_shared": false, "threshold": "fuel > Rs 1,143/t and net realisation < Rs 3,798/t", "date": "14-Feb-2027", "action": "REVIEW"},
+        {"text": "Net debt at 31-Mar-2027 above Rs 1,591 cr (30-Sep-26) after a Rs 320 cr rise in six months", "kpi": "Net debt", "kpi_id": "net_debt", "kpi_shared": true, "threshold": "net debt > Rs 1,591 cr", "date": "30-May-2027", "action": "REVIEW"}
+      ],
+      "thesis": {
+        "line": "UltraTech-owned south-India cement maker in recovery: volume +16.2%, operating EBITDA/t Rs 510 (+Rs 177 YoY) heading to Rs 1,400/t exit-March 2028 while Rs 2,000 cr of upgrades and a 14.45 to 17.55 Mtpa expansion run",
+        "drivers": [
+          "EBITDA per tonne rising from Rs 510 toward Rs 1,400 (ebitda_per_tonne)",
+          "Volume growth on the existing base, then the 17.55 Mtpa build (sales_volume, capacity_additions)",
+          "Cost per tonne led by fuel, power and renewable share (fuel_per_t, power_per_t, renewable_power_share)",
+          "Net debt stopping its rise through the upgrade programme (net_debt)"
+        ],
+        "kill_criteria": [
+          "EBITDA per tonne at or below the year-ago Rs 333 (d) in any quarter",
+          "Rs 1,400/t exit-March 2028 target cut or withdrawn",
+          "Net debt higher again at 31-Mar-2027 without a rise in operating EBITDA",
+          "Volume growth turning negative YoY"
+        ],
+        "status": "proposed",
+        "proposed_new": ""
+      }
+    }
+  ]
+}
