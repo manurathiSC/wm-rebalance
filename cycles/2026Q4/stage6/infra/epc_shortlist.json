@@ -1,0 +1,36 @@
+{
+  "portfolio": "infra",
+  "group": "epc",
+  "weakest": {"epc": "LT", "water": "none (no holding; candidates measured against group weakest LT)"},
+  "labels": [
+    {"ticker": "LT", "kpi_id": "ebitda_margin", "mark": "R", "label": "mixed", "evidence": "Of 10 non-blocked peers, 5 fell >=0.3 pp YoY in Sep-26 (AHLUCONT -3.3, KEC -2.1, POWERMECH -0.9, KPIL -0.3, TRANSRAILL -0.3) and 5 were flat or up; peer median 11.1% vs 11.4% (workbook 5, 2026-12-10) vs LT -1.3 pp (screener basis)."},
+    {"ticker": "NCC", "kpi_id": "ebitda_margin", "mark": "A", "label": "mixed", "evidence": "Same peer split (5 down, 5 flat or up, Sep-26 vs Sep-25); NCC +0.1 pp YoY, 8.79% inside the 8.5-9% guide, A comes from the QoQ dip (-59 bps, card)."},
+    {"ticker": "NCC", "kpi_id": "order_inflow", "mark": "A", "label": "company-specific", "evidence": "NCC Q2 -22.3% YoY (d 4,838/6,223); every peer that prints a YoY is up: LT +28% (Q2), ENGINERSIN +196% (Q2 standalone), KPIL +60% (YTD); others print no YoY. Thin evidence, bases differ."},
+    {"ticker": "NCC", "kpi_id": "order_book", "mark": "A", "label": "cannot label", "evidence": "Peer table has only the 30-Sep-26 level for each peer; no prior-period peer values except LT."},
+    {"ticker": "NCC", "kpi_id": "nwc_pct_revenue", "mark": "A", "label": "cannot label", "evidence": "Peers print NWC in different units (LT 1.7% of revenue, KEC 155 days, POWERMECH 120 days) or not_disclosed; no common basis or trend."},
+    {"ticker": "NCC", "kpi_id": "net_debt", "mark": "A", "label": "cannot label", "evidence": "Only KEC shows a trend (Rs 4,601 cr to 5,614 cr, consolidated, definition_changed); LT and POWERMECH not_disclosed, TECHNOE debt free, others single level."}
+  ],
+  "cycle_call": {
+    "epc": {"phase": "healthy on volume, flat-to-softer on margin, pockets of stress (proposed note frame; note's current reading is not set)", "numbers": "Peer median revenue growth +27.6% and PAT growth +20.2% YoY, median EBITDA margin 11.1% vs 11.4% a year ago (n=12, Sep-26, workbook 5, peer_pnl.csv 2026-12-10); KEC revenue guide cut to 8-10% from 12-15% and NWC 138 to 155 days; NCC retention 13.3% of revenue vs 8.5%. Macro: not available."},
+    "water": {"phase": "cannot read (one name, no receivable-day or cancellation data in pack)", "numbers": "WABAG revenue +19.9%, EBITDA margin 12.4% vs 10.7% (+1.7 pp), PAT +22.4% YoY, Sep-26 (workbook 5/2, 2026-12-10). Macro: not available."}
+  },
+  "shortlist": [
+    {"ticker": "CEMPRO", "subsector": "epc", "status": "eligible", "banner": "", "vs_weakest": "LT", "reason": "Funnel default kept; own fundamentals rank 3 of 11 (top half = 6). Cover 3.04x vs LT 2.84x (d), revenue +25.2% inside 20-25% guide, margin +0.5 pp vs LT -1.3 pp. Caveats: inflow printed H1 only, NWC not_disclosed, valuation outlier (context only)."},
+    {"ticker": "WELENT", "subsector": "epc", "status": "eligible", "banner": "", "vs_weakest": "LT", "reason": "Swapped in for ENGINERSIN; own rank 2 of 11. Revenue +32.0% beating 10-20% guide vs ENGINERSIN -10.5%; cover 4.93x (d). Caveats: Q2 margin/PAT include a one-off, inflow and NWC not_disclosed."},
+    {"ticker": "WABAG", "subsector": "water", "status": "eligible", "banner": "", "vs_weakest": "LT", "reason": "Funnel default kept; only water name, rank 1 of 1. Margin 14.5% (deck p.19), revenue +19.9%; no holding in water so measured against group weakest LT; no receivable-day or cancellation data in pack."}
+  ],
+  "dropped": [
+    {"ticker": "ENGINERSIN", "reason": "Funnel default; own rank 6 of 11 only via tie-break, revenue -10.5%, 3 of 6 shared KPIs not_disclosed, margin definition_changed, standalone book; swapped for WELENT."},
+    {"ticker": "TRANSRAILL", "reason": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.08 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09. Rank 8 of 11, outside top half; H1 growth 18% below 20-22% guide."},
+    {"ticker": "POWERMECH", "reason": "Rank 5 of 11 but epc cap is 2 and CEMPRO, WELENT rank higher; cover 8.39x includes MDO; net debt not_disclosed. First reserve."},
+    {"ticker": "AHLUCONT", "reason": "Rank 9 of 11, outside top half."},
+    {"ticker": "KPIL", "reason": "Rank 10 of 11, outside top half."},
+    {"ticker": "KEC", "reason": "Rank 11 of 11, outside top half; revenue guide cut."},
+    {"ticker": "AFCONS", "reason": "BLOCKED: fails promoter_pledge_flag (promoter_pledged 100.00 vs cut-off 39.4469; pledged_shareholding 50.17 vs cut-off 17.1442)"},
+    {"ticker": "SKIPPER", "reason": "BLOCKED: fails liquidity_check_pass, mf_sdp_check_all_cap (mf_shareholding_gt100 2.06 vs cut-off 2.5; liq_perc_days 88.14 vs cut-off 90)"},
+    {"ticker": "WAAREERTL", "reason": "BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.07 vs cut-off 2.5; sdp_gt100 nan vs cut-off 0.2)"},
+    {"ticker": "DBL", "reason": "BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.09 vs cut-off 2.5; sdp_gt100 0.27 vs cut-off 0.2)"},
+    {"ticker": "LCCPROJECT", "reason": "BLOCKED: fails liquidity_check_pass, mf_sdp_check_all_cap (mf_shareholding_gt100 0.15 vs cut-off 2.5; liq_perc_days 74.58 vs cut-off 90)"}
+  ],
+  "d_items": []
+}

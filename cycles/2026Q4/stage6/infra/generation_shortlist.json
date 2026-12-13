@@ -1,0 +1,22 @@
+{"portfolio": "infra", "group": "generation",
+ "weakest": {"power_generation": "NTPC", "renewable_ipp": "none"},
+ "labels": [
+  {"ticker": "NTPC", "kpi_id": "capacity_gw", "mark": "R", "label": "cannot label", "evidence": "R rests on NTPC's own FY27 guide cut (9.5 to about 8 GW); peer rows carry no guidance and bases differ (MW group vs GW vs GWp)."},
+  {"ticker": "NTPC", "kpi_id": "plant_availability_plf", "mark": "A", "label": "cannot label", "evidence": "NTPC row is coal PLF 73.53%; peers print PAF or single-plant PLF (90.4 to 95%) with no YoY or QoQ."},
+  {"ticker": "NTPC", "kpi_id": "regulated_equity", "mark": "A", "label": "cannot label", "evidence": "Only TATAPOWER discloses a value (Rs 15,465 cr, no prior period); ADANIPOWER, CESC, NHPC, TORNTPOWER not_disclosed."},
+  {"ticker": "NTPC", "kpi_id": "pat", "mark": "R", "label": "company-specific", "evidence": "NTPC standalone adjusted PAT -15.4% (d) YoY; of 5 peers 4 rose (NHPC +65%, TATAPOWER +22%, TORNTPOWER +12.9% d, ADANIPOWER +141.5% reported) and CESC -2.2%. Basis differs (NTPC standalone; consolidated net profit +40.7% d)."}
+ ],
+ "cycle_call": {
+  "power_generation": {"phase": "earnings strengthening, commissioning mixed", "numbers": "peer median revenue +25.4%, PAT +34.4% (n=6, Sep 2026); EBITDA margin 23.8% vs 24.9% (-1.1 pp d); NTPC FY27 addition guide cut to about 8 GW. Macro not available."},
+  "renewable_ipp": {"phase": "build phase (n=2)", "numbers": "ACMESOLAR under construction 3,460 MW vs 2,990 MW operating; peer median revenue +65.5%, PAT +75.0% (n=2, Sep 2026); margin 87.1% vs 86.0%. Macro not available."}
+ },
+ "shortlist": [
+  {"ticker": "NHPC", "subsector": "power_generation", "status": "eligible", "banner": "", "vs_weakest": "NTPC", "reason": "Funnel default kept; own fundamentals rank 1 of 6: 7.2 GW, Subansiri 1,250 MW commissioned, PAF 92.24%, 51 receivable days, PAT +36.0% (d)."},
+  {"ticker": "ADANIPOWER", "subsector": "power_generation", "status": "eligible", "banner": "", "vs_weakest": "NTPC", "reason": "Funnel default kept; own fundamentals rank 2 of 6: revenue +44.5%, margin +4.0 pp, 11,720 MW under construction; fuel pass-through lag to test."},
+  {"ticker": "ACMESOLAR", "subsector": "renewable_ipp", "status": "eligible", "banner": "", "vs_weakest": "NTPC", "reason": "Funnel default kept; own fundamentals rank 1 of 2: 87% of portfolio under signed PPAs, CUF 27.8% vs 24.1%, 3.6x net debt/EBITDA; no holding in sub-sector so measured against group weakest NTPC."}
+ ],
+ "dropped": [
+  {"ticker": "ADANIGREEN", "reason": "Funnel default dropped: rank 2 of 2 on own fundamentals, outside top half; pipeline, CUF and leverage not_disclosed; no other eligible renewable name."},
+  {"ticker": "TATAPOWER", "reason": "Eligible, own rank 3 of 6, not a default; group cap of 3 already full."}
+ ],
+ "d_items": []}

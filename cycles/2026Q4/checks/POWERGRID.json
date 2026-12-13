@@ -1,29 +1,9 @@
 {
  "ticker": "POWERGRID",
- "verdict": "fail",
- "checked_numbers": 42,
- "issues": [
-  {
-   "check": 12,
-   "where": "Guidance and earnings quality, One-offs and quality bullet (and Screener cross-check line): 'Consolidated other income Rs 333 cr vs py 712 (screener): lower, so consolidated profit growth is not other-income driven'",
-   "problem": "12(b) deck over screener: the card uses the screener other-income line (333 vs 712) to draw a conclusion, but the deck prints the same line and it points the other way.",
-   "evidence": "Deck p.16 (consolidated P&L): Other income Q2 FY27 239, Q2 FY26 194, +23%, Q1 FY27 200. Screener (code_other_income): 333 vs 712. The gap is large and the direction differs, so it is not a small gap.",
-   "fix": "Use the deck figure (239 vs 194, +23%, p.16) for the other-income statement and drop or reword the conclusion 'not other-income driven'. Keep the screener numbers only as an unlabelled cross-check with no inference."
-  },
-  {
-   "check": 12,
-   "where": "Guidance and earnings quality, bullet 'Sources differ on capitalisation'",
-   "problem": "12(d) settled stays settled: the card reopens a capitalisation-guidance conflict with broker and news statements and says 'Not resolved here'.",
-   "evidence": "Pack section A guidance: FY27 capitalisation 'Rs 25,000-30,000 cr, intact' (deck p.7; concall Plan file), and 'Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.'",
-   "fix": "State the company's guide (Rs 25,000-30,000 cr, intact, deck p.7) as settled; remove the open-conflict framing. The broker wording can stay as a short context note on the brokers' view, not as an unresolved source conflict."
-  },
-  {
-   "check": 1,
-   "where": "KPI table row capex_capitalisation; Data gaps last-but-two bullet",
-   "problem": "H1 capex Rs 16,864 cr and H1 capitalisation Rs 9,300 cr are cited to news items (pack s.8) and the card says they are 'not the deck extract'. The deck prints both, so the cited source is wrong and a news item is used for a KPI value. The deck's prior-year capitalisation is also left out.",
-   "evidence": "Deck p.7: Capex Q2 FY26 8,404, H1 FY26 15,385, Q2 FY27 9,099, H1 FY27 16,864; Capitalisation Q2 FY26 2,205, H1 FY26 3,888, Q2 FY27 4,023, H1 FY27 9,300. Q2 capitalisation is +82% YoY (d 4,023 / 2,205) and H1 +139% (d 9,300 / 3,888), but the mark A rests only on the Q1 comparison and the guide share.",
-   "fix": "Cite deck p.7 for H1 capex, H1 capitalisation, Q2 capitalisation and the py values; add the py comparisons for capitalisation to the mark text and re-check whether A is still the right mark against the company's guide and trend; correct the Data gaps bullet."
-  }
- ],
- "flags": []
+ "verdict": "pass",
+ "checked_numbers": 48,
+ "issues": [],
+ "flags": [
+  {"check": 10, "where": "valuation block, method line", "note": "Card prints the method as proposed (awaiting manager approval); per the manager's note for this run (blocks approved 2026-12-12, after the card was written) this is not flagged as an issue. Section-C numbers on the card match section C (mcap 2,60,184; P/B 2.59; P/E 16.06; 5y-avg P/E 17.01; yield 3.32%; EV/EBITDA 11.19; derived P/B 2.44 = 260,184/106,748). Valuation is not used as a mark or for the call; no peer comparison."}
+ ]
 }

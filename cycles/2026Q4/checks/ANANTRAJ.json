@@ -1,16 +1,8 @@
 {
  "ticker": "ANANTRAJ",
- "verdict": "fail",
- "checked_numbers": 55,
- "issues": [
-  {
-   "check": 12,
-   "where": "Lens ai_dc, Next-quarter trigger 1: Rests on break signal \"ramp to 63 MW needs 35 MW more in the same year\" (deck p.10, p.33)",
-   "problem": "12(c) Quote not verbatim: words are dropped inside the quotation marks, with no ellipsis.",
-   "evidence": "Profile break_signals (pack section A) reads: \"Live DC base 28 MW; ramp to 63 MW by end FY27 needs 35 MW more in the same year\". The card's quote omits \"by end FY27\". The deck (p.10, p.33) does not use this wording; it is the profile's signal text.",
-   "fix": "Quote the profile signal exactly (\"ramp to 63 MW by end FY27 needs 35 MW more in the same year\", profile break_signals), or remove the quotation marks and paraphrase."
-  }
- ],
+ "verdict": "pass",
+ "checked_numbers": 58,
+ "issues": [],
  "flags": [
   {
    "check": 10,
@@ -37,5 +29,6 @@
    "where": "Marks: Net debt row",
    "note": "Net debt marked G on the FY25 deck bar (Rs 50 cr, stale); the card says so and gives the later net-cash figure. Noted only."
   }
- ]
+ ],
+ "recheck_note": "Second check: trigger 1 now quotes the profile break_signal verbatim (pack s.A: 'ramp to 63 MW by end FY27 needs 35 MW more in the same year'), so the earlier 12(c) issue is closed. Re-verified quotes (deck p.8, p.9, p.10, p.34; news line in pack s.5), marks, rule result HOLD = call, triggers with dates."
 }

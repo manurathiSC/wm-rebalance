@@ -1,0 +1,26 @@
+{"portfolio": "ai_dc", "group": "power_for_dc",
+ "weakest": {"power_backup": "CUMMINSIND", "renewable_power_for_dc": "none"},
+ "labels": [
+  {"ticker": "CUMMINSIND", "kpi_id": "ebitda_margin", "mark": "R", "label": "sector-wide", "evidence": "KIRLOSENG -4.8 pp, TATAPOWER -2.5 pp, POWERICA -0.6 pp YoY (screener.in, Sep 2026); peer median 15.1% vs 20.4% a year ago; CUMMINSIND -6.6 pp is the largest fall"},
+  {"ticker": "CUMMINSIND", "kpi_id": "powergen_segment_growth", "mark": "A", "label": "company-specific", "evidence": "CUMMINSIND -2% alone; KIRLOSENG +17% (ppt p.7), POWERICA +14% (definition_changed); TATAPOWER not_disclosed; definitions differ"},
+  {"ticker": "CUMMINSIND", "kpi_id": "dc_share_powergen_orders", "mark": "A", "label": "cannot label", "evidence": "KIRLOSENG and TATAPOWER not_disclosed; POWERICA ~20% is a revenue share (definition_changed); no year-ago CUMMINSIND figure"}
+ ],
+ "cycle_call": {
+  "power_backup": {"phase": "weakening on margin, mixed on demand (proposed reading)", "numbers": "peer median EBITDA margin 15.1% vs 20.4% a year ago; revenue growth +10.6%; PAT growth -16.9% (n=4, Sep 2026, peer_pnl.csv 2026-12-10); macro not available"},
+  "renewable_power_for_dc": {"phase": "margins easing, earnings falling; peak pattern not confirmed", "numbers": "peer median EBITDA margin 15.1% vs 18.6% a year ago; revenue growth +21.0%; PAT growth -36.6% (n=7/6, Sep 2026); no DC orders named; macro not available"}
+ },
+ "shortlist": [
+  {"ticker": "KIRLOSENG", "subsector": "power_backup", "status": "eligible", "banner": "", "vs_weakest": "CUMMINSIND", "reason": "funnel default kept; own fundamentals rank 1 of 4: power-gen +17%, revenue +17.1%, margin -4.8 pp to 11.0% (deck, standalone)"},
+  {"ticker": "POWERICA", "subsector": "power_backup", "status": "eligible", "banner": "", "vs_weakest": "CUMMINSIND", "reason": "funnel default kept; own fundamentals rank 2 of 4: power-gen +14% (definition_changed), margin -0.6 pp to 15.2%"},
+  {"ticker": "SUZLON", "subsector": "renewable_power_for_dc", "status": "eligible", "banner": "", "vs_weakest": "CUMMINSIND", "reason": "funnel default kept; own fundamentals rank 3 of 6 (top half); shared KPI not_disclosed, PAT -69.2% YoY; no holding in this sub-sector so measured against the group's weakest holding"}
+ ],
+ "dropped": [
+  {"ticker": "SAATVIKGL", "reason": "funnel default; own rank 5 of 6, outside top half; group cap of 3 is full so no swap added"},
+  {"ticker": "INOXGREEN", "reason": "best-ranked (1 of 6) but ⚠ OVERRIDE and group cap of 3 full; rank rests on a Rs 89 cr revenue quarter; manager may swap"},
+  {"ticker": "WAAREEENER", "reason": "rank 2 of 6, not a funnel default; group cap of 3 full"},
+  {"ticker": "WAAREERTL", "reason": "BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.07 vs cut-off 2.5; sdp_gt100 nan vs cut-off 0.2)"},
+  {"ticker": "CLEANMAX", "reason": "BLOCKED: fails liquidity_check_pass, mf_sdp_check_all_cap (sdp_gt100 0.25 vs cut-off 0.2; liq_perc_days 86.44 vs cut-off 90)"}
+ ],
+ "d_items": [
+  {"ticker": "CUMMINSIND", "kpi_id": "ebitda_margin", "mark": "R", "label": "sector-wide", "rule_fired": "one core KPI R -> HOLD-REVIEW (card, 15.3% vs 21.9% YoY; Q1 18.0% vs 21.5%)", "question": "Same fall across the group: hold the call, or treat as the sector's cycle?"}
+ ]}

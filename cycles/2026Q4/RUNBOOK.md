@@ -36,9 +36,9 @@ the step, and the `reuse_cards` / `skip_checks` options (step R1) keep finished 
 |---|---|---|---|---|---|
 | R1 | Code: workflow reuse options, peer-range outliers, P3a, macro notes; rebuild workbooks | - | - | done | 2026-12-12 |
 | R2 | Wave 1a: the 6 missing holding cards + their checks | R1 | - | done | 2026-12-12 |
-| R3 | Wave 1b: checks on the 19 finished cards | R2 | - | in_progress (2026-12-12 18:30) | 2026-12-12 |
-| R4 | Wave 1c: 11 sub-sector agents (views, ranks, shortlists) | R3 | - | todo | |
-| R5 | G2 page: one line per holding; `assemble` | R4 | **G2 (S3)** | todo | |
+| R3 | Wave 1b: checks on the 19 finished cards | R2 | - | done | 2026-12-12 |
+| R4 | Wave 1c: 11 sub-sector agents (views, ranks, shortlists) | R3 | - | done | 2026-12-12 |
+| R5 | G2 page: one line per holding; `assemble` | R4 | **G2 (S3)** | waiting for manager (G2 sign-off) | 2026-12-12 |
 | R6 | Funnel + shortlist review | R5 | **shortlist** | todo | |
 | R7 | S4: upgrade the shortlisted names' profiles | R6 | **S4** | todo | |
 | R8 | Wave 2 data: pull, gapfill, quarterly, packs for the shortlist | R7 | - | todo | |

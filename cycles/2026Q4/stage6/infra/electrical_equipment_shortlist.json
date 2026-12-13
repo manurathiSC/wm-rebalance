@@ -1,0 +1,24 @@
+{"portfolio": "infra", "group": "electrical_equipment",
+ "weakest": {"heavy_electrical": "SIEMENS", "capital_goods": "none"},
+ "labels": [
+  {"ticker": "SIEMENS", "kpi_id": "ebitda_margin", "mark": "R", "label": "mixed", "evidence": "Of 14 other names with a Sep-26 margin (pack peer P&L, screener, 2026-12-10), 7 fell YoY (ABB -0.7, ATLANTAELE -2.0, POWERINDIA -2.8, SCHNEIDER -5.2, SHILCTECH -10.9, TRITURBINE -9.9, VOLTAMP -4.0 pp) and 7 rose (CGPOWER +1.3, ENRIN +5.7, BHEL +3.3, GVT&D +1.4, QPOWER +5.6, TARIL +6.2, TDPOWERSYS +2.3); peer median 15.4% vs 17.4% (n=15). Bases mixed; 'two quarters running' cannot be compared (peer table has latest quarter only)."},
+  {"ticker": "SIEMENS", "kpi_id": "order_inflow", "mark": "A", "label": "cannot label", "evidence": "A rests on QoQ -1.6% (62.3/63.3) and ex-Mobility +7.0%; peers print only YoY (ABB +56%, GVT&D +52%, POWERINDIA +85.9%, SCHNEIDER +50.9%, TARIL +97%, TRITURBINE +17.2%, CGPOWER +78%), no peer QoQ."},
+  {"ticker": "ENRIN", "kpi_id": "order_inflow", "mark": "A", "label": "cannot label", "evidence": "ENRIN row is full-year FY26 (+11.2%, deck p.20) while peer rows are Q2 FY27 quarters; bases differ. Q4 FY26 quarter inflow +92.1% (deck p.31) is in line with strong peer quarters."}
+ ],
+ "cycle_call": {
+  "heavy_electrical": {"phase": "upcycle on demand, margin-peak watch (proposed note reading; note's current reading is not set)", "numbers": "inflow/revenue >1.0x at 7 of 9 names with absolute inflow (CGPOWER 2.23x, ENRIN 1.31x, SIEMENS 1.09x); peer median revenue +30.1% YoY, PAT +28.0% (n=15); peer median EBITDA margin 15.4% vs 17.4% a year ago (-2.0 pp), 8 of 15 names lower YoY (pack workbook 5, 2026-12-10). Macro not available."},
+  "capital_goods": {"phase": "weakening (margin below recent level for two quarters at CUMMINSIND and KIRLOSENG, note late-cycle signal, proposed)", "numbers": "peer median EBITDA margin 14.9% vs 19.6% a year ago (-4.7 pp, n=5); revenue +10.6% and PAT -15.5% YoY medians; ELECON and THERMAX order intake 1.17x and 1.18x revenue (d). Macro not available."}
+ },
+ "shortlist": [
+  {"ticker": "GVT&D", "subsector": "heavy_electrical", "status": "eligible", "banner": "", "vs_weakest": "SIEMENS", "reason": "Funnel default kept; own fundamentals rank 5 of 14 (inflow/revenue 1.20x, book 2.98x TTM revenue, margin 27.1% +1.4 pp)."},
+  {"ticker": "TARIL", "subsector": "heavy_electrical", "status": "override", "banner": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.12 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.", "vs_weakest": "SIEMENS", "reason": "Swapped in for TDPOWERSYS (own rank 9 of 14, not top half). TARIL own rank 1 of 14 on 2 of 3 criteria (book 2.56x TTM revenue standalone, margin +6.2 pp, inflow +97% YoY, no absolute inflow); WC days 154 (concall). ⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.12 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09."},
+  {"ticker": "ELECON", "subsector": "capital_goods", "status": "eligible", "banner": "", "vs_weakest": "SIEMENS", "reason": "Funnel default kept; own fundamentals rank 1 of 5 (revenue +10.6%, margin 23.1% +1.4 pp, order intake 1.17x revenue (d)). No holding in capital_goods, so measured against the group's weakest holding SIEMENS. 40% infra/power gate not shown in the pack."}
+ ],
+ "dropped": [
+  {"ticker": "TDPOWERSYS", "reason": "Funnel default; own rank 9 of 14, not in top half (order book 0.92x TTM revenue, rank 12)."},
+  {"ticker": "POWERICA", "reason": "Funnel default; own rank 4 of 5, not in top half (revenue +1.9%, margin -0.6 pp). Best replacement THERMAX (rank 2 of 5) not added: group cap of 3 reached; THERMAX power share is 3% of order book (gate not shown)."},
+  {"ticker": "THERMAX", "reason": "Rank 2 of 5 in capital_goods, but group cap of 3 reached; next in line if the manager wants a fourth name."},
+  {"ticker": "KANOHAR", "reason": "BLOCKED: fails liquidity_check_pass (liq_perc_days 76.27 vs cut-off 90)."}
+ ],
+ "d_items": []
+}

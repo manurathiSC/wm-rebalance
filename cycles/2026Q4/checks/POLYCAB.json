@@ -1,36 +1,38 @@
 {
  "ticker": "POLYCAB",
  "verdict": "fail",
- "checked_numbers": 62,
+ "checked_numbers": 70,
  "issues": [
   {
-   "check": 12,
-   "where": "KPI marks table, sales_volume row, This-quarter / Guidance column (and Quarter line context)",
-   "problem": "Text in quotation marks is not the source's exact words: the card quotes W&C volumes grew \"in the mid- to high-single-digit range\".",
-   "evidence": "pack s.4 Positives / Pos_POLYCAB_Q2FY27 json: \"volumes expanded in the mid- to high-single digits despite a tough base\". Words 'in the', 'range' and the hyphen in 'single-digit' are not in the source.",
-   "fix": "Quote exactly: \"volumes expanded in the mid- to high-single digits\" (pack s.4 Positives, concall summary, 2026-10-19), or drop the quotation marks and paraphrase."
+   "check": 2,
+   "where": "KPI marks table, EBITDA margin (ebitda_margin) row, mark A; also ebitda_margin_h1",
+   "problem": "Mark does not follow the infra mark rule. The rule says R = 'worse YoY two quarters running'. The card itself shows EBITDA margin lower YoY in Q1 FY27 (13.8% vs 14.5%) and Q2 FY27 (14.4% vs 15.8%) and labels that reading R, then marks A as 'mixed'. The only offsetting reading is the 11-13% band, which the card says is the W&C segment band, not the consolidated margin, so it is not a guidance the consolidated KPI beat.",
+   "evidence": "config/sectors/infra.yaml mark_rule_default R: 'missed or cut guidance, or worse YoY two quarters running'. Pack s.B ebitda_margin: 14.4% vs py 15.8%, pq 13.8%; pack s.2 Jun 2025 858/5906 = 14.5% vs Jun 2026 1136/8210 = 13.8%. guidance_w_c_margin is a cable-and-wire margin band.",
+   "fix": "Mark ebitda_margin R (core KPI), or show a guidance on the consolidated margin that was met. Then recompute the rule result."
   },
   {
-   "check": 12,
-   "where": "KPI marks table, wc_revenue_growth row; also Guidance section",
-   "problem": "\"about 12% to 13%\" is in quotation marks but is not the source's wording; it is taken from the kpi_values note, not the concall text.",
-   "evidence": "kpi_values guidance_wires_and_cables_growth note: 'summary says this implies about 12% to 13%'; the concall summary (pack s.4 line 300) says \"implying roughly 12% to 13% growth if the market continues around 7.8%\".",
-   "fix": "Use \"roughly 12% to 13%\" with the pack s.4 page/section, or remove the quotation marks."
-  },
+   "check": 3,
+   "where": "Title line 1 and Lens: infra 'Rule result: HOLD'",
+   "problem": "With ebitda_margin (core, shared) at R, exactly one core KPI is R, so the rule result is HOLD-REVIEW (action_rules 'one core KPI R'). The card calls HOLD and the title line has no 'rule: HOLD-REVIEW' with a factual reason.",
+   "evidence": "config/action_rules.yaml HOLD-REVIEW: 'one core KPI R'. Card title: '(POLYCAB): infra HOLD'; Rule result says 'no core KPI is R'.",
+   "fix": "Call HOLD-REVIEW, or keep HOLD and show 'rule: HOLD-REVIEW' next to the call with a factual deviation reason."
+  }
+ ],
+ "flags": [
   {
-   "check": 12,
-   "where": "Guidance and Catalysts, NCLAT order item (catalyst 2): (no date: \"no timing commitment\", Plan summary)",
-   "problem": "Paraphrase inside quotation marks; the source words differ.",
-   "evidence": "Plan_POLYCAB_Q2FY27 json: \"while not providing any timing commitment for the final order\". 'no timing commitment' does not appear. (Main json also has: 'offering no timing estimate'.)",
-   "fix": "Quote \"not providing any timing commitment for the final order\" (Plan summary, 2026-10-19) or drop the quotation marks."
+   "check": 10,
+   "where": "What the price assumes",
+   "note": "Section-C numbers (mcap 114,404 cr, EV 114,354.6 cr, EV/EBITDA 24.41x, P/E 36.25, 5y-avg-EPS P/E 66.59, P/B 9.53, yield 0.61%) and workbook forward P/E and EPS growth (32.4/28.5, 11.7%/26.9%) match pack s.C and s.1. Valuation is not used as a mark or call reason. The 'proposed' line is not flagged per the manager's note of 2026-12-12. No peer comparison."
   },
   {
    "check": 9,
-   "where": "Card lenses (JSON lenses has infra only)",
-   "problem": "stage1/ai_dc/candidate_status.csv lists POLYCAB as eligible in AI & DC (SCNM_0027) and pack header says 'ai_dc: universe', but the card has no ai_dc lens, no head-to-head against the weakest AI & DC cables holding, and no theme-fit grade; dc_ehv_cable_demand is only listed as not marked. Does not fail the card by itself (checks 7-9).",
-   "evidence": "stage1/ai_dc/candidate_status.csv line 24: POLYCAB,eligible; pack header lists the ai_dc membership; cards/POLYCAB.json lenses = [infra].",
-   "fix": "Add an ai_dc lens (candidate call, evidence grade with verbatim DC quote and page, head-to-head vs the weakest holding in the cables group rank file), or state why no ai_dc lens is written."
+   "where": "Card lenses (infra only)",
+   "note": "POLYCAB is eligible in AI & DC (stage1/ai_dc/candidate_status.csv) but no ai_dc lens is written; the card now says so in Data gaps. Not an issue, left for the manager."
+  },
+  {
+   "check": 1,
+   "where": "Risks (c) 'W&C EBIT margin 14.2%'",
+   "note": "Deck p.7 says 'Margins improved ~90 bps QoQ to 14.2%' for W&C without naming EBIT or EBITDA; the label 'EBIT' is an inference (segment margins are EBIT per the deck footnote). Minor."
   }
- ],
- "flags": []
+ ]
 }

@@ -1,43 +1,34 @@
 {
  "ticker": "APARINDS",
- "verdict": "fail",
- "checked_numbers": 45,
- "issues": [
-  {
-   "check": 12,
-   "where": "KPI marks table, row 'Cable pending orders' (card .md line 36): guidance order book \"toward Rs 3,000 cr\" (Plan summary)",
-   "problem": "Text inside quotation marks is not the source's words (12c). The words \"toward Rs 3,000 cr\" do not appear in the Plan summary file.",
-   "evidence": "Plan_APARINDS_Q2FY27_...json says: \"Management expects the cable business to grow about 25% year-on-year, with the order book rising to nearly INR30 billion from a historical INR16 billion to INR19 billion range, led primarily by data center products.\" The phrase \"toward Rs 3,000 cr\" is the profile's own wording (section A guidance row), not the file's. The mark G itself is supported (3,012 vs 1,653 py).",
-   "fix": "Quote the Plan sentence verbatim (\"the order book rising to nearly INR30 billion\") or drop the quotation marks and write it as a paraphrase."
-  },
-  {
-   "check": 12,
-   "where": "KPI marks table, row 'C&W volume growth' (card .md line 21): guidance \"conductor volumes should bottom out next quarter before improving in Q3 and Q4\" (OverallSummary, 04-Nov-2026)",
-   "problem": "Quoted guidance is the kpi_values extract wording, not the source's words (12c). The cited OverallSummary file does not contain this sentence.",
-   "evidence": "The B row guidance_conductor_volumes holds this text, but the OverallSummary / Main summary text reads: \"management expects the recent volume decline to bottom out next quarter, with Q3 and Q4 likely stronger as project completion activity seasonally picks up.\" The verbatim management words are in CALL p.23: \"we expect the second half from conductors volume to be stronger than the first half\" (verified).",
-   "fix": "Replace with the verbatim summary sentence above (with file) or the CALL p.23 quote, or remove the quotation marks."
-  }
- ],
+ "verdict": "pass",
+ "checked_numbers": 62,
+ "issues": [],
  "flags": [
   {
    "check": 10,
    "where": "What the price assumes",
-   "note": "Card prints the method as 'proposed (awaiting manager approval)'; pack section C says PROPOSED. Per manager note for this run (blocks approved 2026-12-12) this is not an issue. Section-C numbers on the card (mcap 58,629.3; net debt 87.4; TTM EBITDA 2,427; EV 58,716.7; EV/EBITDA 24.19x; P/E 42.6x; 77.69x; P/B 10.87; yield 0.38%) all match section C. Valuation is not used as a mark or a call reason. No peer comparison (broker SOTP multiples are the stock's own broker view)."
+   "note": "Method printed as 'proposed (awaiting manager approval)' while pack s.C says PROPOSED; per the manager's note for this run (blocks approved 2026-12-12) this is not an issue. Section-C numbers on the card (mcap 58,629.3; net debt 87.4; TTM EBITDA 2,427; EV 58,716.7; EV/EBITDA 24.19x; P/E 42.6x; 77.69x; 1.935x; P/B 10.87; yield 0.38%) match section C. Valuation is not used as a mark or call reason. No peer comparison."
   },
   {
    "check": 11,
    "where": "Data gaps, line on profile break_signals 'partly offset'",
-   "note": "Card reopens a point in the settled profile (break_signals says payables partly offset the build; deck p.10 shows -771). Marked as wording only and no number changed, so shown as a flag, not an issue."
+   "note": "Card notes the profile wording on payables versus deck p.10 (-771). Wording only, no number changed; shown as a flag, not an issue."
+  },
+  {
+   "check": 1,
+   "where": "order_book row, QoQ +18.0% (d) and thesis line",
+   "note": "Q1 FY27 backlog 'about INR 10,190 crore' (pack s.4) is not labelled group or conductor. The deck prints the 12,025 line on the conductor-division page (p.3) and the QS BOS text calls it the conductor order book (INR120.3bn), while B and the profile say 'group'. The profile settles it as group so it is not reopened; G rests on the deck's +67.2% growth line, so no change to the mark."
+  },
+  {
+   "check": 1,
+   "where": "oil_ebitda_per_kl row, 'down 8.7% QoQ (d)'",
+   "note": "Deck p.4 prints -18.0% QoQ for EBITDA per KL, which does not fit its own levels (23,262 vs 25,482 = -8.7%). The card derives -8.7% from the deck levels and shows the arithmetic; mark A is unaffected. Worth a one-word note that the deck's own % differs."
   },
   {
    "check": 2,
    "where": "cfo_h1 mark R",
-   "note": "R rests on H1 FY27 vs H1 FY26 (-863 vs +169), a two-quarter period, not two separate quarters YoY; defensible, non-core KPI, no effect on the call."
-  },
-  {
-   "check": 1,
-   "where": "order_book row, QoQ +18.0% (d)",
-   "note": "Q1 FY27 'backlog of about INR 10,190 crore' (pack s.4 Q1 summary) is not labelled group or conductor; basis not confirmed. Mark G rests on the deck's +67.2% growth line, so no change."
+   "note": "R rests on H1 FY27 vs H1 FY26 (-863 vs +169), a half-year comparison, not two separate quarters; defensible, non-core KPI, no effect on the call."
   }
- ]
+ ],
+ "notes": "Second check. Both first-check issues are fixed: the Plan sentence is now a paraphrase without quotation marks, and the OverallSummary sentence on conductor volume is verbatim (file text matched). All other quotations opened and matched with page and speaker: CALL p.2 (DDP INR800 crores), p.9, p.11 (x3), p.15, p.16, p.17, p.23 (x2); PPT p.3 volume sentence; 'continues to guide cable EBITDA margins toward 11% to 12%' matches the Plan file. Deck figures (p.2-p.10) and all derived arithmetic recomputed and correct. Rule result HOLD-REVIEW (one core KPI R: sales_volume; the other core KPIs are A or n/d; EXIT lines do not fire; no hard check fails) equals the card's call. No weights; triggers have calendar dates (14-Feb-2027, 30-May-2027)."
 }

@@ -1,0 +1,20 @@
+{"portfolio":"infra","group":"cables_wires","weakest":{"cables_wires":"APARINDS"},
+"labels":[
+{"ticker":"APARINDS","kpi_id":"sales_volume","mark":"R","label":"company-specific","evidence":"Only holding with measured volume fall (-9.2% conductor volume, deck p.3); POLYCAB and RRKABEL volume grew in words (different basis); no peer fell"},
+{"ticker":"APARINDS","kpi_id":"mix_institutional_b2c_export","mark":"A","label":"sector-wide","evidence":"Export share down YoY at APARINDS 34.7 to 27.6 (-7.1pp) and POLYCAB 6.5 to 5.0 (-1.5pp); KEI export W&C share 15.6 to 12.0 (card); RRKABEL no py"},
+{"ticker":"APARINDS","kpi_id":"ebitda_margin","mark":"A","label":"mixed","evidence":"+2.3pp YoY; FINCABLES +3.2, DIACABS +0.6, RRKABEL +0.5, KEI +0.1 up, POLYCAB -1.4 (screener, Sep 2026); APAR rise oil-led"},
+{"ticker":"KEI","kpi_id":"ebitda_margin","mark":"A","label":"mixed","evidence":"KEI +0.1pp screener (-0.81pp deck); POLYCAB -1.4, four peers up"},
+{"ticker":"KEI","kpi_id":"capacity_capex","mark":"A","label":"cannot label","evidence":"peers print plans, H1 spend or nothing; definition_changed, no on-schedule data"},
+{"ticker":"POLYCAB","kpi_id":"mix_institutional_b2c_export","mark":"A","label":"sector-wide","evidence":"Export share down YoY at POLYCAB (-1.5pp) and APARINDS (-7.1pp), KEI similar; RRKABEL no py"},
+{"ticker":"POLYCAB","kpi_id":"ebitda_margin","mark":"A","label":"mixed","evidence":"-1.4pp YoY the only fall on screener; KEI deck margin also -0.81pp; others up"},
+{"ticker":"POLYCAB","kpi_id":"capacity_capex","mark":"A","label":"cannot label","evidence":"peer capex is plans or H1 figures, no on-schedule data"},
+{"ticker":"POLYCAB","kpi_id":"working_capital_days","mark":"A","label":"cannot label","evidence":"only RRKABEL prints days (46, no trend); others not_disclosed or not_found"}],
+"cycle_call":{"cables_wires":{"phase":"strong demand, margin mixed, volume unproven (note phase reading is proposed)","numbers":"peer median revenue +52.3% YoY, PAT +61.8%, margin 10.8% vs 10.2% a year ago (n=6, Sep 2026, cycle markers 2026-12-10); APARINDS volume -9.2%; macro not available"}},
+"shortlist":[
+{"ticker":"RRKABEL","subsector":"cables_wires","status":"eligible","banner":"","vs_weakest":"APARINDS","reason":"funnel default kept; own fundamentals rank 2 of 6 (volume high single digits in words, 46 WC days, all 5 shared rows filled)"},
+{"ticker":"DIACABS","subsector":"cables_wires","status":"eligible","banner":"","vs_weakest":"APARINDS","reason":"swapped in for FINCABLES; own fundamentals rank 3 of 6 (margin 12.9%, capex Rs 366 cr, 2 of 5 rows ok); EV/EBITDA 122.71x is an OUTLIER, context only"}],
+"dropped":[
+{"ticker":"FINCABLES","reason":"funnel default but own fundamentals rank 4 of 6, not top half: volume, mix nd, WC not_found, capex definition_changed"},
+{"ticker":"UNIVCABLES","reason":"BLOCKED: fails mf_sdp_check_all_cap (mf_shareholding_gt100 1.90 vs cut-off 2.5)"},
+{"ticker":"VMARCIND","reason":"BLOCKED: fails promoter_pledge_flag, mf_sdp_check_all_cap (mf_shareholding_gt100 0.00 vs cut-off 2.5; promoter_pledged 43.15 vs cut-off 39.4469; pledged_shareholding 27.99 vs cut-off 17.1442)"}],
+"d_items":[]}

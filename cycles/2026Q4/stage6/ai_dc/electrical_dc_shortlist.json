@@ -1,0 +1,142 @@
+{
+ "portfolio": "ai_dc",
+ "group": "electrical_dc",
+ "weakest": {
+  "electrical_infra": "SCHNEIDER",
+  "cables": "KEI"
+ },
+ "labels": [
+  {
+   "ticker": "SCHNEIDER",
+   "kpi_id": "ebitda_margin",
+   "mark": "R",
+   "label": "mixed",
+   "evidence": "YoY margin change Sep-26 (screener): 4 of 8 peers fell (SIEMENS -1.5, ABB -0.7, POWERINDIA -2.8, SHILCTECH [⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.10 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.] -10.9 pp), 4 rose (CGPOWER +1.3, GVT&D +1.4, TDPOWERSYS +2.3, MARINE [⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.17 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.] +0.6); SCHNEIDER -5.2 pp, second-largest fall."
+  },
+  {
+   "ticker": "SIEMENS",
+   "kpi_id": "ebitda_margin",
+   "mark": "R",
+   "label": "mixed",
+   "evidence": "Same peer split (4 fell, 4 rose); SIEMENS -1.5 pp screener, deck 11.0% vs 12.8%."
+  },
+  {
+   "ticker": "SIEMENS",
+   "kpi_id": "order_inflow_book",
+   "mark": "A",
+   "label": "company-specific",
+   "evidence": "A rests on QoQ -1.6% and +7.0% YoY ex-Mobility; peers with QoQ comparator all rose (CGPOWER +62.8%, SCHNEIDER +38.3%, TDPOWERSYS +12%, GVT&D +114.4%); bases differ."
+  },
+  {
+   "ticker": "GVT&D",
+   "kpi_id": "order_book",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "GVT&D has QoQ +2.5% only; peers print YoY backlog growth: different periods."
+  },
+  {
+   "ticker": "GVT&D",
+   "kpi_id": "capacity_expansion",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "No units printed by GVT&D; peer rows in different units, 5 of 9 not_disclosed or qualitative."
+  },
+  {
+   "ticker": "SCHNEIDER",
+   "kpi_id": "capacity_additions",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "Planned capacity, no date; peer rows in other units, 5 of 9 not_disclosed or qualitative."
+  },
+  {
+   "ticker": "TDPOWERSYS",
+   "kpi_id": "order_book",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "Only a QoQ comparator on a possibly different basis; peers print YoY backlog growth."
+  },
+  {
+   "ticker": "TDPOWERSYS",
+   "kpi_id": "capacity_expansion",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "Target not yet due (calendar Q1 2028); no like-for-like peer row."
+  },
+  {
+   "ticker": "KEI",
+   "kpi_id": "ebitda_margin",
+   "mark": "A",
+   "label": "mixed",
+   "evidence": "Screener YoY: KEI +0.1, APARINDS +2.3, DIACABS +0.6, POLYCAB -1.4 pp; QoQ KEI -2.4, APARINDS -1.1, DIACABS -0.1, POLYCAB +0.6; deck (10.62% vs 11.43%) vs screener basis differs."
+  },
+  {
+   "ticker": "KEI",
+   "kpi_id": "dc_ehv_cable_demand",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "KEI row is EHV sales; peers are DC order amounts or not_disclosed: different measures."
+  },
+  {
+   "ticker": "KEI",
+   "kpi_id": "capacity_capex",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "No capacity row in the cables peer table."
+  }
+ ],
+ "cycle_call": {
+  "electrical_infra": {
+   "phase": "upcycle on orders, margin not yet confirming",
+   "numbers": "book-to-bill above 1.0x at 7 of 8 names with data (TDPOWERSYS 0.98x); peer median EBITDA margin 14.2% vs 15.5% a year ago (n=9, Sep 2026, cycle markers 2026-12-10); median revenue +30.1%, PAT +20.5%; pricing 'slight pressure' / 'plateaued' (note s.9)"
+  },
+  "cables": {
+   "phase": "strong on value, not confirmed on volume",
+   "numbers": "median revenue +45.7% (value, includes copper), PAT +60.1%, margin 10.8% vs 10.2% (n=4, cycle markers 2026-12-10); APARINDS conductor volume -9.2% (deck p.3), POLYCAB verbal mid-to-high single digit, KEI and DIACABS not disclosed"
+  }
+ },
+ "shortlist": [
+  {
+   "ticker": "APARINDS",
+   "subsector": "cables",
+   "status": "eligible",
+   "banner": "",
+   "vs_weakest": "KEI",
+   "reason": "Own fundamentals rank 1 of 4 in cables: margin +2.3 pp YoY (best), named DC orders about Rs 1,000 cr (concall summary 2026-11-04); weak point conductor volume -9.2% (deck p.3)."
+  },
+  {
+   "ticker": "MARINE",
+   "subsector": "electrical_infra",
+   "status": "override",
+   "banner": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 0.17 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.",
+   "vs_weakest": "SCHNEIDER",
+   "reason": "Own fundamentals rank 1 of 9 in electrical_infra: book-to-bill 5.08x (2,059/405 cr), cover 3.05x, margin +0.6 pp; small base and concall missing from the pack. Funnel default kept."
+  },
+  {
+   "ticker": "POWERINDIA",
+   "subsector": "electrical_infra",
+   "status": "eligible",
+   "banner": "",
+   "vs_weakest": "SCHNEIDER",
+   "reason": "Own fundamentals rank 4 of 9 (top half is rank <= 5): cover 3.23x (best), book-to-bill 1.37x, margin -2.8 pp YoY; valuation outlier is context only. Funnel default kept."
+  }
+ ],
+ "dropped": [
+  {
+   "ticker": "POLYCAB",
+   "reason": "Funnel default dropped: own rank 3 of 4 in cables, outside the top half (rank <= 2); DC not_disclosed, margin -1.4 pp YoY."
+  },
+  {
+   "ticker": "DIACABS",
+   "reason": "Would replace POLYCAB (own rank 2 of 4, named DC orders Rs 485 cr basic, deck p.18) but the group cap of 3 is full; first reserve."
+  },
+  {
+   "ticker": "ABB",
+   "reason": "Eligible, own rank 5 of 9 (top half) but not a funnel default and the group cap is full."
+  },
+  {
+   "ticker": "SHILCTECH",
+   "reason": "Own rank 9 of 9 (margin -10.9 pp, no inflow figure); not a funnel default."
+  }
+ ],
+ "d_items": []
+}

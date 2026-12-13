@@ -1,6 +1,6 @@
 # Sub-sector pack: Infra Tracker (SCTR_0005) / review group `networks`, Q2FY27 (cycle 2026Q4)
 
-Built 2026-12-11 by `rebal.py subsector-pack` from frozen files. Sub-sectors: transmission, telecom_towers. Holdings in this group: INDIGRID, POWERGRID. Universe names: 5.
+Built 2026-12-12 by `rebal.py subsector-pack` from frozen files. Sub-sectors: transmission, telecom_towers. Holdings in this group: INDIGRID, POWERGRID. Universe names: 5.
 
 Benchmark Nifty 500. Returns file for context: `infra_tracker/rebalance_2026Q4/data/returns_SCTR_0005.md` (not part of this pack).
 
@@ -101,8 +101,8 @@ Members: INDIGRID (held); POWERGRID (held); ADANIENSOL (eligible); PGINVIT (elig
 
 | ticker | status | period | value | unit | basis | guidance (for) | source: page | date | row status | note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| INDIGRID | held | Q2 FY27 | 99.37% | % | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | ok | same figure as K11 (transmission revenue-basis availability) |
-| POWERGRID | held | H1 FY27 | 99.81% | % | not stated |  | POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-11-03 | ok | above 99.75% incentive level (p.8) |
+| INDIGRID | held | Q2 FY27 | 99.37% | % | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.11 | 2026-11 | ok | same figure as K11 (transmission revenue-basis availability); Year-ago availability not printed |
+| POWERGRID | held | H1 FY27 | 99.81% | % | not stated |  | POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.5 | 2026-11-03 | ok | above 99.75% incentive level (p.8); H1 line: pq left empty |
 | ADANIENSOL | eligible | Q2 FY27 | 99.75% | % | not stated |  | ADANIENSOL/screener/Q2FY27/ppt_Oct_2026.txt: p.27 | 2026-10-23 | ok | Revenue-weighted, provisional; p.9 text rounds to 99.8% |
 | PGINVIT | eligible | Q2 FY27 | 99.75% | % | not stated |  | PGINVIT/screener/Q2FY27/transcript_Dec_2026.txt: p.4 | 2026-11-25 | definition_changed | Call: average across all SPVs exceeded 99.75 percent, provisional, awaiting RPC certificate; deck p. |
 
@@ -111,7 +111,7 @@ Members: INDIGRID (held); POWERGRID (held); ADANIENSOL (eligible); PGINVIT (elig
 | ticker | status | period | value | unit | basis | guidance (for) | source: page | date | row status | note |
 |---|---|---|---|---|---|---|---|---|---|---|
 | INDIGRID | held | Q2 FY27 |  |  |  |  |  | 2026-11 | not_disclosed | searched deck and concall |
-| POWERGRID | held | Q2 FY27 | 9,099 | Rs cr | consolidated |  | POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-11-03 | ok | Q2 FY27 capex from chart; Q2 FY27 capitalisation 4,023 |
+| POWERGRID | held | Q2 FY27 | 9,099 | Rs cr | consolidated |  | POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.7 | 2026-11-03 | ok | Q2 FY27 capex from chart; Q2 FY27 capitalisation 4,023; Chart p7 values read by label order (Q2 FY26 |
 | ADANIENSOL | eligible | Q2 FY27 | 4,353 | Rs cr | not stated |  | ADANIENSOL/screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-23 | ok | Q2 capex; capitalisation not printed in deck |
 | PGINVIT | eligible | Q2 FY27 |  |  |  |  |  | 2026-11-25 | not_disclosed | Deck p.9 NDCF bridge has a CAPEX label but values do not map to labels reliably, so not used; no cap |
 
@@ -119,7 +119,7 @@ Members: INDIGRID (held); POWERGRID (held); ADANIENSOL (eligible); PGINVIT (elig
 
 | ticker | status | period | value | unit | basis | guidance (for) | source: page | date | row status | note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| INDIGRID | held | Q2 FY27 | 4.12 | Rs per unit | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | ok |  |
+| INDIGRID | held | Q2 FY27 | 4.12 | Rs per unit | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.13 | 2026-11 | ok | Q1 FY27 DPU not printed in deck or concall |
 | POWERGRID | held | Q2 FY27 |  | as printed | not stated |  |  | 2026-11-03 | not_disclosed | searched deck and concall; no InvIT distribution per unit in pack |
 | ADANIENSOL | eligible | Q2 FY27 |  |  |  |  |  | 2026-10-23 | not_disclosed | searched deck and concall |
 | PGINVIT | eligible | Q2 FY27 | 3.00 | Rs per unit | not stated |  | PGINVIT/screener/Q2FY27/ppt_Dec_2026.txt: p.12 | 2026-11-25 | ok | Q2 FY27 distribution; call p.4 also says Rs 3 per unit |
@@ -128,7 +128,7 @@ Members: INDIGRID (held); POWERGRID (held); ADANIENSOL (eligible); PGINVIT (elig
 
 | ticker | status | period | value | unit | basis | guidance (for) | source: page | date | row status | note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| INDIGRID | held | Q2 FY27 | 60.4% | % | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | ok | Net Debt/AUM as printed; no net debt/EBITDA printed |
+| INDIGRID | held | Q2 FY27 | 60.4% | % | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.6 | 2026-11 | ok | Net Debt/AUM as printed; no net debt/EBITDA printed; Only 30-Sep-26 printed; searched deck and conca |
 | POWERGRID | held | Q2 FY27 |  | as printed | not stated |  |  | 2026-11-03 | not_disclosed | searched deck and concall; net debt/EBITDA not printed (debt:equity is K15) |
 | ADANIENSOL | eligible | 1HFY27 | 3.63x | x | consolidated |  | ADANIENSOL/screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-23 | definition_changed | Printed for 1HFY27 not Q2 FY27 (Net Debt to EBITDA); net debt 41,067 Cr |
 | PGINVIT | eligible | Q2 FY27 | 4.68% | % | not stated |  | PGINVIT/screener/Q2FY27/ppt_Dec_2026.txt: p.6 | 2026-11-25 | definition_changed | Printed as net borrowing ratio (InvIT basis), not net debt / EBITDA |
@@ -137,8 +137,8 @@ Members: INDIGRID (held); POWERGRID (held); ADANIENSOL (eligible); PGINVIT (elig
 
 | ticker | status | period | value | unit | basis | guidance (for) | source: page | date | row status | note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| INDIGRID | held | Q2 FY27 | 1,24,644 | Rs cr | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-11 | ok | active bids worth (pipeline), not projects won in the quarter |
-| POWERGRID | held | H1 FY27 | 8,107 | Rs cr | not stated |  | POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-11-03 | definition_changed | annual tariff; H1 FY27 wins (9 ISTS + 2 InSTS) to 31 Oct 2026, not Q2 only |
+| INDIGRID | held | Q2 FY27 | 1,24,644 | Rs cr | not stated |  | INDIGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.10 | 2026-11 | ok | active bids worth (pipeline), not projects won in the quarter; Active bids shown for Q2 FY27 only; s |
+| POWERGRID | held | H1 FY27 | 8,107 | Rs cr | not stated |  | POWERGRID/screener/Q2FY27/ppt_Nov_2026.txt: p.12 | 2026-11-03 | definition_changed | annual tariff; H1 FY27 wins (9 ISTS + 2 InSTS) to 31 Oct 2026, not Q2 only; H1 line: H1 FY26 TBCB wi |
 | ADANIENSOL | eligible | Q2 FY27 | two | projects | not stated |  | ADANIENSOL/screener/Q2FY27/ppt_Oct_2026.txt: p.9 | 2026-10-23 | ok | Vizag Power Transmission and Satara Power Transmission; ~2,000 ckm; ~INR 1,474 Cr annual tariff |
 | PGINVIT | eligible | Q2 FY27 |  |  |  |  |  | 2026-11-25 | not_disclosed | No TBCB project win printed for Q2; consortium with POWERGRID for TBCB bids around Rs 500 crores und |
 
@@ -173,9 +173,9 @@ Source: `peer_pnl.csv` (screener.in quarterly, consolidated where stated; pulled
 | ADANIENSOL | eligible | 557.0 | 574.0 | 723.0 | 1237.0 | 1364.0 | +144.9% |
 | PGINVIT | eligible | 279.0 | 198.0 | 244.0 | 185.0 | 214.0 | -23.3% |
 
-### Workbook 3: valuation (`transmission/valuation.csv`, 77 rows)
+### Workbook 3: valuation (`transmission/valuation.csv`, 110 rows)
 
-Valuation context only: never a mark and never a ranking input (show it beside the fundamentals ranking). Source `valuation.csv` (<- data/valuation/valuation_metrics.csv). `out` = outside the range used for the summary rows; `n/m` = not meaningful.
+Valuation context only: never a mark and never a ranking input (show it beside the fundamentals ranking). Source `valuation.csv` (<- data/valuation/valuation_metrics.csv). `out` = kept out of every range (holding company valued in parts, or status not ok); `n/m` = not meaningful; `OUTLIER` = more than 1.5 x IQR beyond the quartiles of the range: still in the full min-max, left out of the trimmed min-max, never deleted. Ranges with fewer than 5 peers are not trimmed (`too few peers`). Holding companies shown but outside every range: PGINVIT.
 
 | ticker | status | mcap_cr | ev_ebitda_ttm | pe_ltm | pe_on_5y_avg_eps | ltm_vs_5y_avg_eps | pb | dividend_yield | net_debt_cr | ev_cr | ebitda_ttm_cr | pe_median |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -183,9 +183,12 @@ Valuation context only: never a mark and never a ranking input (show it beside t
 | POWERGRID | held | 260184.4 | 11.19 | 16.0649 | 17.01 | 1.043 | 2.5891 | 3.32 | 131937.3 | 392121.7 | 35056.0 | 18.3366 |
 | ADANIENSOL | eligible | 162518.4 | 33.54 | 43.8291 | 92.07 | 2.221 | 6.3914 | n/m out | 41467.2 | 203985.6 | 6082.6 | 18.3366 |
 | PGINVIT | eligible | n/m out | n/m out | n/m out | n/m out | n/m out | n/m out | n/m out | n/m out | n/m out | n/m out | n/m out |
-| **min** | | 18663.0 | 11.19 | 16.06 | 17.01 | 1.04 | 2.59 | 3.32 | 41467.2 | 203985.6 | 3336.0 | 18.34 |
-| **median** | | 162518.4 | 22.36 | 31.2 | 54.54 | 1.63 | 2.78 | 5.08 | 86702.25 | 298053.65 | 6082.6 | 18.34 |
-| **max** | | 260184.4 | 33.54 | 43.83 | 92.07 | 2.22 | 6.39 | 6.85 | 131937.3 | 392121.7 | 35056.0 | 18.34 |
+| **median (all in range)** | | 162518.4 | 22.36 | 31.2 | 54.54 | 1.63 | 2.78 | 5.08 | 86702.25 | 298053.65 | 6082.6 | 18.34 |
+| **trimmed min** | | too few peers (n=3) | too few peers (n=2) | too few peers (n=3) | too few peers (n=2) | too few peers (n=2) | too few peers (n=3) | too few peers (n=2) | too few peers (n=2) | too few peers (n=2) | too few peers (n=3) | too few peers (n=2) |
+| **trimmed max** | | too few peers (n=3) | too few peers (n=2) | too few peers (n=3) | too few peers (n=2) | too few peers (n=2) | too few peers (n=3) | too few peers (n=2) | too few peers (n=2) | too few peers (n=2) | too few peers (n=3) | too few peers (n=2) |
+| **full min** | | 18663.0 | 11.19 | 16.06 | 17.01 | 1.04 | 2.59 | 3.32 | 41467.2 | 203985.6 | 3336.0 | 18.34 |
+| **full max** | | 260184.4 | 33.54 | 43.83 | 92.07 | 2.22 | 6.39 | 6.85 | 131937.3 | 392121.7 | 35056.0 | 18.34 |
+| **outlier tickers** | | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) |
 
 Basis / source / date per metric (first member row): mcap_cr: workbook / stock_master.csv mcap_scaled_in_cr / 2026-12-02; ev_ebitda_ttm: FY26 (fallback: no 4 consecutive quarter / derived: ev_cr / ebitda_ttm_cr / 2026-12-02; pe_ltm: workbook / stock_master.csv pe / 2026-12-02; pe_on_5y_avg_eps: workbook / stock_master.csv pe_on_5y_avg_eps / 2026-12-02; ltm_vs_5y_avg_eps: workbook / stock_master.csv ltm_vs_5y_avg_eps / 2026-12-02; pb: workbook / stock_master.csv pb_derived / 2026-12-02; dividend_yield:  /  / ; net_debt_cr: DB FY-end / stock_master.csv net_debt_fy_cr (DB freeze 20 / 2026-03-31; ev_cr: mcap + FY-end net debt / derived: mcap_cr + net_debt_cr / 2026-12-02; ebitda_ttm_cr: FY26 (fallback: no 4 consecutive quarter / stock_master.csv operating_profit_2026 / 1e7 / 2026-03-31; pe_median: workbook / stock_master.csv pe_median / 2026-12-02
 
@@ -327,16 +330,19 @@ Source: `peer_pnl.csv` (screener.in quarterly, consolidated where stated; pulled
 |---|---|---|---|---|---|---|---|
 | INDUSTOWER | eligible | 1839.0 | 1776.0 | 1793.0 | 1746.0 | 1793.0 | -2.5% |
 
-### Workbook 3: valuation (`telecom_towers/valuation.csv`, 44 rows)
+### Workbook 3: valuation (`telecom_towers/valuation.csv`, 77 rows)
 
-Valuation context only: never a mark and never a ranking input (show it beside the fundamentals ranking). Source `valuation.csv` (<- data/valuation/valuation_metrics.csv). `out` = outside the range used for the summary rows; `n/m` = not meaningful.
+Valuation context only: never a mark and never a ranking input (show it beside the fundamentals ranking). Source `valuation.csv` (<- data/valuation/valuation_metrics.csv). `out` = kept out of every range (holding company valued in parts, or status not ok); `n/m` = not meaningful; `OUTLIER` = more than 1.5 x IQR beyond the quartiles of the range: still in the full min-max, left out of the trimmed min-max, never deleted. Ranges with fewer than 5 peers are not trimmed (`too few peers`). Holding companies shown but outside every range: none.
 
 | ticker | status | mcap_cr | ev_ebitda_ttm | pe_ltm | pe_on_5y_avg_eps | ltm_vs_5y_avg_eps | pb | dividend_yield | net_debt_cr | ev_cr | ebitda_ttm_cr | pe_median |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | INDUSTOWER | eligible | 100032.1 | 10.42 | 14.0744 | 16.42 | 1.167 | 2.5232 | n/m out | 11188.4 | 111220.5 | 10672.4 | 21.0621 |
-| **min** | | 100032.1 | 10.42 | 14.07 | 16.42 | 1.17 | 2.52 |  | 11188.4 | 111220.5 | 10672.4 | 21.06 |
-| **median** | | 100032.1 | 10.42 | 14.07 | 16.42 | 1.17 | 2.52 |  | 11188.4 | 111220.5 | 10672.4 | 21.06 |
-| **max** | | 100032.1 | 10.42 | 14.07 | 16.42 | 1.17 | 2.52 |  | 11188.4 | 111220.5 | 10672.4 | 21.06 |
+| **median (all in range)** | | 100032.1 | 10.42 | 14.07 | 16.42 | 1.17 | 2.52 |  | 11188.4 | 111220.5 | 10672.4 | 21.06 |
+| **trimmed min** | | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) |  | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) |
+| **trimmed max** | | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) |  | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) | too few peers (n=1) |
+| **full min** | | 100032.1 | 10.42 | 14.07 | 16.42 | 1.17 | 2.52 |  | 11188.4 | 111220.5 | 10672.4 | 21.06 |
+| **full max** | | 100032.1 | 10.42 | 14.07 | 16.42 | 1.17 | 2.52 |  | 11188.4 | 111220.5 | 10672.4 | 21.06 |
+| **outlier tickers** | | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) |  | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) | too few peers (n=0) |
 
 Basis / source / date per metric (first member row): mcap_cr: workbook / stock_master.csv mcap_scaled_in_cr / 2026-12-02; ev_ebitda_ttm: FY26 (fallback: no 4 consecutive quarter / derived: ev_cr / ebitda_ttm_cr / 2026-12-02; pe_ltm: workbook / stock_master.csv pe / 2026-12-02; pe_on_5y_avg_eps: workbook / stock_master.csv pe_on_5y_avg_eps / 2026-12-02; ltm_vs_5y_avg_eps: workbook / stock_master.csv ltm_vs_5y_avg_eps / 2026-12-02; pb: workbook / stock_master.csv pb_derived / 2026-12-02; dividend_yield:  /  / ; net_debt_cr: DB FY-end / stock_master.csv net_debt_fy_cr (DB freeze 20 / 2026-03-31; ev_cr: mcap + FY-end net debt / derived: mcap_cr + net_debt_cr / 2026-12-02; ebitda_ttm_cr: FY26 (fallback: no 4 consecutive quarter / stock_master.csv operating_profit_2026 / 1e7 / 2026-03-31; pe_median: workbook / stock_master.csv pe_median / 2026-12-02
 
@@ -371,199 +377,203 @@ Excel copy for the manager: `cycles/2026Q4/subsectors/infra/telecom_towers/telec
 
 ### INDIGRID (`cycles/2026Q4/cards/INDIGRID.md`, `INDIGRID.json`)
 
-Checker verdict: **fail** (2 issues; `checks/INDIGRID.json`).
+Checker verdict: **pass** (0 issues; `checks/INDIGRID.json`).
 
 # IndiGrid Infrastructure Trust (INDIGRID): infra HOLD
 
 **Thesis (one line):** Proposed (setup quarter): a listed transmission-led InvIT held for contracted, fixed-tariff cash flow paid out as DPU (FY27 guide Rs 16.48), with growth from the EnerGrid acquisition pipeline.
-**Quarter in one line:** Distribution held on guidance (DPU Rs 4.12, +3.0% YoY, FY27 guide Rs 16.48 kept) while the trust paid out more than it generated (Rs 392 cr vs NDCF Rs 380 cr), NAV per unit fell 6.7% YoY on non-cash valuation inputs, and a substation fire at GPTL pulled availability just under the 99.5% target.
+**Quarter in one line:** DPU stayed on guidance (Rs 4.12, +3.0% YoY, FY27 guide Rs 16.48 kept) while the trust paid out more than it generated (Rs 392 cr vs NDCF Rs 380 cr), NAV per unit fell 6.7% YoY on non-cash valuation inputs, and a substation fire at GPTL pulled transmission availability just under the 99.5% target.
 
 ### Eligibility (model workbook, price date 2026-12-02)
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
-All seven hard checks pass (pack s.1); no dedicated review. Values vs cut-off:
-- Liquidity (pack s.1): % days 98.3051 vs >= 90; Rs 10 lakh as % of average daily value 0.7713 vs < 20; least-traded day 1.9102 vs < 50 (cut-offs from `config/review_triggers.yaml`); average Rs 12.965 cr/day.
-- MF-SDP: MF shareholding 4.27% (pack s.1, 2026-11-20) vs cut-off 2.5% (mf_2_5 run). The pack's fail comment lists "sdp_gt100 [cutoff: 0.2, got: nan]" with no value: a missing value, not a fail; the flag column reads 1.
-- Pledge: flag 1; pledge value not_found (B `code_pledged_pct`); promoter holding 1.1133% (B `code_promoter_holding_pct`, workbook 2026-11-20).
-- PSU check (context): 1 (not PSU). The soft-check list in the fail comment is all "got: nan" (workbook has no score data for the trust); not a trigger.
+All hard checks pass (pack s.1); no dedicated review. Value vs cut-off:
+- trading on price date 1 vs 1; PTT 1 vs 1 (1 = not listed); ASM 1 vs 1; GSM 1 vs 1.
+- Liquidity: % of days Rs 10 lakh < 25% of traded value 98.3051 vs >= 90; Rs 10 lakh as % of average daily traded value 0.7713 vs < 20; as % of least-traded day 1.9102 vs < 50; overall 1 vs 1; average Rs 12.965 cr/day.
+- Pledge: promoter pledge n/a vs < 39.4469; total pledged n/a vs < 17.1442; flag 1 (blank = none reported); B `code_pledged_pct` not_found; promoter holding 1.1133% (B `code_promoter_holding_pct`, 2026-11-20).
+- MF holding 4.2723% vs >= 2.5 (2026-11-20). Default probability (SDP) n/a vs < 0.2: the fail comment shows "sdp_gt100 got: nan", a missing value for a trust, not a fail; flag column reads 1.
+- PSU flag 1 (not PSU). The soft-check list in the fail comment is all "got: nan" (workbook has no score data for the trust); not a trigger.
 
 ### KPI marks (transmission / InvIT; against the company's own guidance and trend)
-Marks use `mark_rule_default` (infra). Peer comparison is left to the sub-sector agent. "Not in pack" means the comparator is not in B or the pack tables.
+Marks use `mark_rule_default` (infra). Peer comparison is left to the sub-sector agent. py = year ago (Q2 FY26), pq = prior quarter (Q1 FY27), both from section B; "not disclosed" means the company does not print it.
 
-| KPI (kpi_id) | shared? | Mark | This quarter | Guidance / last quarter / year ago | Source (row period, file, page) |
+| KPI (kpi_id) | shared? | Mark | This quarter | Guidance / pq (last quarter) / py (year ago), from section B | Source (row period, file, page) |
 |---|---|---|---|---|---|
-| DPU (`dpu`) | yes | G | Rs 4.12 per unit | Year ago Rs 4.00, +3.0%; FY27 guide Rs 16.48, "in-line with the annual DPU guidance" (kept). Last quarter not in pack. Mix: no dividend part this quarter (Q2 FY26 Rs 0.0907) | B `dpu` Q2 FY27, deck p.13, p.14; `guidance_dpu_fy27` deck p.18 |
-| Capex and capitalisation (`capex_capitalisation`) | yes | n/d | not disclosed | Company gives no amount for augmentation / greenfield capex (`guidance_capex_plan_augmentation_and_greenfield`, deck p.18) | B `capex_capitalisation` Q2 FY27 (not_disclosed) |
-| Project wins, TBCB (`project_wins_tbcb`) | yes | A | Active bids Rs 1,24,644 cr (pipeline, not wins in the quarter) | Row is a pipeline, so no win count or cost for the quarter; no prior value in pack. Acquisition guide: add about Rs 2,000 cr of EnerGrid assets in FY27 (deck p.18); Shongtong and Luhri signed (deck p.6). Mark is a judgement: pipeline large, wins not stated | B `project_wins_tbcb` Q2 FY27, deck p.10; `guidance_acquisitions_fy27` |
-| System availability (`availability`) | yes | A | 99.37% (transmission, revenue-weighted) | Company target "sustain 99.5%+" (deck p.18): 0.13 pp below (d 99.5 - 99.37). Cause: GPTL fire on 8-Aug-26, full operations by May 2027 (deck p.11). Last quarter and year ago not in pack | B `availability` Q2 FY27, deck p.11; `guidance_availability_target` |
-| Leverage (`leverage`) | yes | G | Net debt/AUM 60.4% | Inside the 70% cap (deck p.3); mgmt raises capital at 64-65% and has no plan now (call p.8). Last quarter and year ago not in pack, so direction unknown | B `leverage` Q2 FY27, deck p.6; `guidance_leverage_ceiling_and_capital_raising` |
-| Reported revenue (`reported_revenue`) | no | A | Rs 1,315 cr | Year ago Rs 827 cr, +59.0%; last quarter Rs 1,087 cr (screener Jun 2026). Rs 443 cr is service concession accounting contribution (34% of the total, deck p.13); growth is from acquisitions (mgmt, call p.5-6). Helped by the accounting line, so A | B `reported_revenue` Q2 FY27, deck p.13; pack s.2 |
-| Operational revenue (`operational_revenue`) | no | G | Rs 872 cr | Year ago +8.4% (deck p.6, p.13). Last quarter not in pack. No guidance | B `operational_revenue` Q2 FY27, deck p.6 |
-| Operational EBITDA margin (`operational_ebitda_margin`) | no | A | 85.4% | Operational EBITDA Rs 782 cr (deck p.13). Year-ago margin not in pack. 782 / 872 = 89.7% (d), which does not match the printed 85.4%: see Data gaps | B `operational_ebitda_margin` Q2 FY27, deck p.6 |
-| NDCF generated (`ndcf_generated`) | no | A | Rs 380 cr | Year ago Rs 363 cr, +4.7% (deck p.13). Per unit: 380 / 95.26 = Rs 3.99 vs 363 / 83.45 = Rs 4.35 (d), -8.3% on 14.2% more units (d 95.26 / 83.45). Total up, per unit down | B `ndcf_generated` Q2 FY27, deck p.13, p.14 |
-| Net debt / AUM (`net_debt_to_aum`) | no | G | 60.4% | Same row as `leverage` | B `net_debt_to_aum` 30-Sep-26, deck p.6, p.16 |
-| Average cost of debt (`avg_cost_of_debt`) | no | A | 7.46% | No guidance or comparator in pack; 86% of Rs 215 bn gross borrowing is fixed-rate (deck p.16) | B `avg_cost_of_debt` 30-Sep-26, deck p.16 |
-| EBITDA / interest (`ebitda_to_interest`) | no | A | 1.99x | No guidance or comparator in pack | B `ebitda_to_interest` Q2 FY27, deck p.16 |
-| NAV per unit (`nav_per_unit`) | no | A | Rs 138.5 | Year ago Rs 148.4, -6.7% (d 138.5 / 148.4 - 1). Mgmt: about 50% of the fall is the risk-free rate, 25-30% the SPV tax rate, "all of these are non-cash items" (call p.8). Last quarter not in pack | B `nav_per_unit` 30-Sep-26, deck p.14 |
-| Units outstanding (`units_outstanding`) | no | A | 95.26 cr | Year ago 83.45 cr: +14.2% (d), after a fundraise this year (mgmt, call p.6). Dilution flag, not a performance mark | B `units_outstanding` Q2 FY27, deck p.14 |
-| Transmission availability (`transmission_availability`) | no | A | 99.37% | Same figure as `availability`; p.6 prints 99.4% (rounded) | B `transmission_availability` Q2 FY27, deck p.11 |
-| Solar CUF (`solar_cuf`) | no | G | 22% | Year ago 20.9% (deck p.11); generation 562.3 MU vs 533.3 MU | B `solar_cuf` Q2 FY27, deck p.11 |
-| BESS round-trip efficiency (`bess_rte`) | no | G | 88.56% | Contractual requirement 85% (deck p.11) | B `bess_rte` Q2 FY27, deck p.11 |
-| Collections, transmission (`collections_transmission`) | no | A | 103% | Year ago 108%; last quarter 95% (deck p.13 chart). DSO 37 days vs 35 days Sep-25. Above 100%, below the year-ago level | B `collections_transmission` Q2 FY27, deck p.13 |
+| DPU (`dpu`) | yes | G | Rs 4.12 per unit | py Rs 4.00 (Q2 FY26), +3.0% (d 4.12 / 4.00 - 1); pq not disclosed. FY27 guide Rs 16.48 kept. Mix: no dividend part this quarter (Q2 FY26 Rs 0.0907) | B `dpu` Q2 FY27, deck p.13, p.14; `guidance_dpu_fy27` deck p.18 |
+| Capex and capitalisation (`capex_capitalisation`) | yes | n/d | not disclosed | Row status not_disclosed (searched deck and concall); no capex amount guided (`guidance_capex_plan_augmentation_and_greenfield`, deck p.18) | B `capex_capitalisation` Q2 FY27 |
+| Project wins, TBCB (`project_wins_tbcb`) | yes | n/d | Active bids Rs 1,24,644 cr (pipeline, not wins in the quarter) | py and pq not disclosed (active bids shown for Q2 FY27 only); no guidance on TBCB wins. No basis, no grade. Context only: the EnerGrid acquisition guide (about Rs 2,000 cr in FY27, `guidance_acquisitions_fy27`, deck p.18) and the signed Shongtong and Luhri deals (deck p.6) are acquisitions, not TBCB wins | B `project_wins_tbcb` Q2 FY27, deck p.10 |
+| System availability (`availability`) | yes | A | 99.37% (transmission, revenue basis) | Company target "Sustain 99.5%+ availability across the operational portfolio" (deck p.18): 0.13 pp below (d 99.5 - 99.37). Cause: GPTL fire 8-Aug-26, full operations by May 2027 (deck p.11). py and pq not disclosed | B `availability` Q2 FY27, deck p.11 |
+| Leverage (`leverage`) | yes | G | Net debt/AUM 60.4% (30-Sep-26) | Inside the 70% cap (deck p.3); mgmt raises capital at 64-65% and has no plan now (call p.8). py and pq not disclosed (only 30-Sep-26 printed) | B `leverage` Q2 FY27, deck p.6 |
+| Reported revenue (`reported_revenue`) | no | A | Rs 1,315 cr | py Rs 827 cr (Q2 FY26), +59.0% (d); pq Rs 1,087 cr (Q1 FY27, B `code_sales`), +21.0% (d 1,315 / 1,087 - 1). Rs 443 cr is service concession accounting contribution (33.7% of total, d 443 / 1,315; deck p.13); growth from acquisitions (mgmt, call p.5-6). Helped by the accounting line | B `reported_revenue` Q2 FY27, deck p.13; `code_sales` |
+| Operational revenue (`operational_revenue`) | no | G | Rs 872 cr | py Rs 805 cr (Q2 FY26), +8.4% (deck p.6, p.13); pq not disclosed. No guidance | B `operational_revenue` Q2 FY27, deck p.6 |
+| Operational EBITDA margin (`operational_ebitda_margin`) | no | n/d | 85.4% | Operational EBITDA Rs 782 cr (deck p.13). No guidance; py and pq not disclosed, so no basis. 782 / 872 = 89.7% (d) does not match the printed 85.4%: see Data gaps | B `operational_ebitda_margin` Q2 FY27, deck p.6 |
+| NDCF generated (`ndcf_generated`) | no | A | Rs 380 cr | py Rs 363 cr (Q2 FY26), +4.7% (deck p.13); pq not disclosed. Per unit (d): 380 / 95.26 = Rs 3.99 vs 363 / 83.45 = Rs 4.35, -8.3% on 14.2% more units. Total up, per unit down | B `ndcf_generated` Q2 FY27, deck p.13, p.14 |
+| Net debt / AUM (`net_debt_to_aum`) | no | G | 60.4% | Same figure as `leverage`; py and pq not disclosed | B `net_debt_to_aum` 30-Sep-26, deck p.6, p.16 |
+| Average cost of debt (`avg_cost_of_debt`) | no | n/d | 7.46% | No guidance; py, pq and pye not disclosed, so no basis. 86% of Rs 215 bn gross borrowing fixed-rate (deck p.16) | B `avg_cost_of_debt` 30-Sep-26, deck p.16 |
+| EBITDA / interest (`ebitda_to_interest`) | no | n/d | 1.99x | No guidance; py and pq not disclosed, so no basis | B `ebitda_to_interest` Q2 FY27, deck p.16 |
+| NAV per unit (`nav_per_unit`) | no | A | Rs 138.5 (30-Sep-26) | py about Rs 148.4 (Q2 FY26), -6.7% (d); pq not disclosed. Mgmt: about 50% of the fall is the risk-free rate, 25-30% the SPV tax rate, "all of these are non-cash items" (call p.8) | B `nav_per_unit` 30-Sep-26, deck p.14 |
+| Units outstanding (`units_outstanding`) | no | n/d | 95.26 cr | py 83.45 cr (Q2 FY26), +14.2% (d), after a fundraise this year (mgmt, call p.6); pq not disclosed. Dilution flag, not graded (no guidance; unit count is not a performance KPI) | B `units_outstanding` Q2 FY27, deck p.14 |
+| Transmission availability (`transmission_availability`) | no | A | 99.37% | Same figure as `availability`; p.6 prints 99.4% (rounded). py and pq not disclosed | B `transmission_availability` Q2 FY27, deck p.11 |
+| Solar CUF (`solar_cuf`) | no | G | 22% | py 20.9% (Q2 FY26, deck p.11); pq not disclosed. Generation 562.3 MU vs 533.3 MU (deck p.11) | B `solar_cuf` Q2 FY27, deck p.11 |
+| BESS round-trip efficiency (`bess_rte`) | no | n/d | 88.56% | No basis: no guidance, py, pq and pye all not disclosed. Context only: deck p.11 prints a contractual RTE requirement of 85% (a contract minimum, not guidance or trend) | B `bess_rte` Q2 FY27, deck p.11 |
+| Collections, transmission (`collections_transmission`) | no | A | 103% | py 108% (Q2 FY26), pq 95% (Q1 FY27), both deck p.13. Above 100% and up on last quarter, below the year-ago level. DSO 37 days vs 35 (Sep-25) | B `collections_transmission` Q2 FY27, deck p.13 |
 
-**Balance sheet:** net debt/AUM 60.4% (30-Sep-26); gross borrowing about Rs 215 bn, cash Rs 15.68 bn (deck p.16). FY27 refinancing Rs 8.5 bn (deck p.16). Direction vs last quarter not in pack.
-**Cash flow:** operating cash flow not in pack (workbook CFO blank; trusts are not covered). NDCF is the cash measure: row above.
-**Profit (low weight):** A. Net profit Rs 79 cr (B `code_net_profit`, screener 2026-12-09) vs Rs 39 cr year ago (+Rs 40 cr, d) and Rs 246 cr last quarter (pack s.2). EPS Rs 0.79. Mgmt: "We do not track PAT as a number" (call p.12). Interest Rs 431 cr and depreciation Rs 306 cr in the quarter (B).
+**Balance sheet:** net debt/AUM 60.4% (30-Sep-26); gross borrowing about Rs 215 bn, cash Rs 15.68 bn; FY27 refinancing Rs 8.5 bn (deck p.16). Prior values not disclosed, so direction is not known. Interest Rs 431 cr vs Rs 425 cr py and Rs 396 cr pq (B `code_interest`, screener 2026-12-09).
+**Cash flow:** operating cash flow not in pack (workbook CFO blank; trusts are not covered). NDCF is the cash measure (row above).
+**Profit (low weight):** A. Net profit Rs 79 cr (B `code_net_profit`, screener 2026-12-09) vs py Rs 39 cr and pq Rs 246 cr: up on the year, down 68% on the quarter (d 79 / 246 - 1). PBT Rs 146 cr vs py 35, pq 238 (B `code_pbt`). EPS Rs 0.79 vs py 0.52, pq 2.55. Mgmt: "We do not track PAT as a number" (call p.12). Screener operating profit Rs 814 cr vs py 714, pq 870 (B `code_operating_profit`); screener OPM 62% vs py 86%, pq 80% counts the Rs 443 cr accounting line in sales.
 
 ### Guidance and earnings quality
-- **DPU guidance: kept.** Rs 16.48 for FY27 ("in line with the annual DPU guidance", deck p.14). FY28: "Yes, most likely it will remain at least INR16.48. Will it go up or not? That decision will come in the quarter four results" (call p.12). Misses or cuts in the last four quarters: none found in the pack; earlier-quarter guidance is not in the pack, so the count is not verified.
+- **DPU guidance: kept.** Rs 16.48 for FY27 ("in-line with the annual DPU guidance of ₹16.48 for FY27", deck p.14). FY28: "Yes, most likely it will remain at least INR16.48. Will it go up or not? That decision will come in the quarter four results" (call p.12). Misses or cuts in the last four quarters: none found; earlier-quarter guidance is not in the pack, so the count is not verified.
 - **Other guidance:** acquisitions of about Rs 2,000 cr in FY27 (deck p.18); about Rs 12,000 cr of EnerGrid projects under agreement over 3-4 years (call p.11); GPTL full operations by May 2027 (deck p.11). No amount is guided for capex.
-- **Payout vs generation:** distribution about Rs 392 cr vs NDCF generated Rs 380 cr, so about Rs 12 cr came from reserves, leaving about Rs 510 cr (deck p.15; call p.6, via profile). The distribution table prints about Rs 396 cr (deck p.14): two deck numbers, shown not resolved. Reserve of Rs 510 cr / 392 = 1.3 quarters of distribution (d); the profile says about 1.5 quarters on its own base.
-- **DPU make-up:** interest Rs 3.1878 and capital repayment Rs 0.9322; dividend nil vs Rs 0.0907 and other income Rs 0.0644 a year ago (deck p.14). Mgmt says the split follows the tax law (call p.8).
-- **Revenue and one-offs:** Rs 443 cr of reported revenue is service concession accounting contribution, which the deck does not explain (deck p.13). Other income Rs 70 cr (B `code_other_income`). Screener operating profit Rs 814 cr (B `code_operating_profit`) vs deck reported EBITDA Rs 858 cr (deck p.13): two sources, deck used.
-- **Profit vs cash:** PAT fell sequentially while NDCF rose year on year: mgmt says acquisition interest comes before acquired EBITDA (call p.12-13). Tax: PBT Rs 146 cr less net profit Rs 79 cr = Rs 67 cr (d).
-- **Net debt direction and working capital:** net debt/AUM 60.4%; prior value not in pack. Transmission DSO 37 days (35 a year ago); solar DSO 35 days (51 a year ago); government receivable detail not in pack (deck p.13).
+- **Payout vs generation:** distribution about Rs 392 cr vs NDCF generated Rs 380 cr, so about Rs 12 cr came from reserves, leaving about Rs 510 cr (deck p.15; call p.6). The distribution table prints about Rs 396 cr (deck p.14): two deck numbers, shown not resolved. Reserve 510 / 392 = 1.3 quarters of distribution (d); the profile says about 1.5.
+- **DPU make-up:** interest Rs 3.1878 and capital repayment Rs 0.9322; dividend nil vs Rs 0.0907 a year ago (deck p.14). Mgmt says the split follows the tax law (call p.8).
+- **Revenue and one-offs:** Rs 443 cr of reported revenue is service concession accounting contribution, not explained in the deck (deck p.13). Other income Rs 70 cr vs py 37, pq 64 (B `code_other_income`). Screener operating profit Rs 814 cr vs deck reported EBITDA Rs 858 cr (deck p.13): two sources, deck used.
+- **Profit vs cash:** PAT fell sequentially while NDCF rose on the year: mgmt says acquisition interest comes before acquired EBITDA (call p.12-13). PBT Rs 146 cr less net profit Rs 79 cr = Rs 67 cr tax (d).
+- **Net debt direction and working capital:** net debt/AUM 60.4%, prior not disclosed. Transmission DSO 37 days (35 a year ago); solar DSO 35 days (51 a year ago); solar collections 94% vs 89% (deck p.13). Government receivable detail not in pack.
 
 ### Return since the last rebalance
--6.1% (2026-09-16 to 2026-12-03), -12.8 pp vs benchmark (pack s.3, `returns_SCTR_0005.csv`). Contribution to the portfolio -0.32 pp. Split: sub-sector -9.2 pp, stock-specific -3.6 pp; the three sub-sector peers returned -2.5%. Dated cause of the stock-specific part: no cause found. The two news items in the window are positive or neutral (Rajasthan BESS COD 2026-10-27; SPV amalgamation withdrawn 2026-10-29), and the Q2 results and NAV fall came on the 2026-11-06 call; none can be tied to the move from the pack.
+-6.1% (2026-09-16 to 2026-12-03), -12.8 pp vs benchmark (pack s.3, `returns_SCTR_0005.csv`). Contribution to the portfolio -0.32 pp. Split: sub-sector -9.2 pp, stock-specific -3.6 pp. Dated cause of the stock-specific part: no cause found. The two news items in the window are positive or neutral (Rajasthan BESS COD 2026-10-27; SPV amalgamation withdrawn 2026-10-29); the Q2 results and NAV fall came on the 2026-11-06 call, but the pack does not tie them to the move.
 
 ### The story
-1. **Investment hypothesis.** Management (call p.12): "once we have increased the DPU, we have a fairly good confidence that we will be able to maintain it for a few years". Street: no broker report this quarter (pack s.6). What has to be true: NDCF per unit supports Rs 16.48 without reserve drawdown; acquisitions are financed without leverage past the 64-65% zone; availability returns to 99.5% as GPTL is restored.
-2. **Catalysts.** DPU decision for FY28 at the Q4 FY27 board meeting (call p.12). GPTL full operations by May 2027 (deck p.11). About Rs 2,000 cr of EnerGrid assets in FY27 (deck p.18). Shongtong COD Q4 FY29 and Luhri COD Q3 FY30 (deck p.6). The Rajasthan BESS (250 MW / 500 MWh) is commissioned (COD 2026-10-27, news pack s.8).
-3. **Risks, ranked.** (a) Distribution cover: NDCF Rs 380 cr vs distribution Rs 392 cr; watch NDCF per unit (Rs 3.99 now, d). (b) Leverage into acquisitions: net debt/AUM 60.4% vs the 64-65% raise zone; EBITDA/interest 1.99x. (c) NAV: Rs 138.5, sensitive to the risk-free rate (mgmt cites 6.8 to 7.2%). (d) GPTL availability: 99.37% vs 99.5% target until May 2027. (e) Collections: transmission 103% vs 108% a year ago. (f) BESS competition: mgmt has stopped bidding on aggressive utility-scale BESS (call p.9, p.14).
-4. **QS vs marks.** QS 8.0 (previous 8.5, as of 2026-12-01), built on 2 of 6 dimensions (MGS, RSS, BOS, BRS are NA); news positive 8 (previous 7), news negative 8 (previous 10). Where QS and marks agree: no news-driven concern and no red mark. The QS says nothing on distribution cover or the NAV fall, since concall and broker scores are absent, so QS does not test the points in risks (a) and (c).
-5. **Bear case not captured by marks.** Units rose 14.2% and NDCF per unit fell 8.3% (d) while DPU rose 3.0%: the payout is being held by drawing reserves, not by per-unit cash growth. Rs 443 cr of revenue (34%) is an accounting line without a deck explanation. Not in any source: the unit price on the date of the deck (needed for yield), the investment-manager fee terms, and the capex amount.
+1. **Investment hypothesis.** Management (Harsh Shah, Managing Director, call p.12): "But once we have increased the DPU, we have a fairly good confidence that we will be able to maintain it for a few years, otherwise we do not increase". Street: no broker report this quarter (pack s.6). What has to be true: NDCF per unit supports Rs 16.48 without reserve drawdown; acquisitions are financed without leverage passing the 64-65% zone; availability returns to 99.5% as GPTL is restored.
+2. **Catalysts.** FY28 DPU decision at the Q4 FY27 board meeting (call p.12; results by 30-May-2027, regulatory deadline). GPTL full operations by May 2027 (deck p.11). About Rs 2,000 cr of EnerGrid assets in FY27 (deck p.18). Shongtong COD Q4 FY29 and Luhri COD Q3 FY30 (deck p.6). Rajasthan BESS 250 MW / 500 MWh commissioned 2026-10-27 (news, pack s.8).
+3. **Risks, ranked.** (a) Distribution cover: NDCF Rs 380 cr vs distribution Rs 392 cr; NDCF per unit Rs 3.99 (d). (b) Leverage into acquisitions: net debt/AUM 60.4% vs the 64-65% raise zone; EBITDA/interest 1.99x. (c) NAV Rs 138.5, sensitive to the risk-free rate (analyst cites 6.8 to 7.2%, call p.8). (d) Transmission availability 99.37% (portfolio, revenue basis) vs 99.5% target; GPTL itself 95.32% (deck p.21) until full operations by May 2027. (e) Collections: transmission 103% vs 108% py. (f) BESS competition: mgmt has stopped bidding on aggressive utility-scale BESS (call p.9, p.14).
+4. **QS vs marks.** QS 8.0 (previous 8.5, as of 2026-12-01), on 2 of 6 dimensions (MGS, RSS, BOS, BRS NA); news positive 8 (previous 7), news negative 8 (previous 10). They agree there is no news-driven concern and no red mark. QS says nothing on distribution cover or the NAV fall since concall and broker scores are absent, so it does not test risks (a) and (c).
+5. **Bear case not captured by marks.** Units rose 14.2% and NDCF per unit fell 8.3% (d) while DPU rose 3.0%: the payout is held by drawing reserves, not per-unit cash growth. Rs 443 cr (33.7%, d) of revenue is an accounting line without a deck explanation. In none of the sources: the unit price at the deck date, investment-manager fee terms, the capex amount.
 
 ### What the price assumes (context, not marks)
-**valuation method: proposed (awaiting manager approval).** Primary: distribution yield on DPU and price vs NAV per unit; cross-check: EV/EBITDA (TTM) and remaining concession life. Not used: P/E and P/B on workbook equity (profile).
-- Market cap Rs 18,663 cr (screener, 2026-12-09, pack C). Implied unit price Rs 195.9 (d 18,663 / 95.26 units; unit price itself is not in the pack).
-- Price vs NAV: 195.9 / 138.5 = 1.41x (d); NAV is dated 30-Sep-26, price 2026-12-09.
-- Yield on the FY27 DPU guide: 16.48 / 195.9 = 8.4% (d). Screener dividend yield 6.85% (pack C) counts only the dividend part of the distribution; the two figures differ and are not reconciled. The 10-year G-sec reference yield is not in the pack, so no spread is shown.
-- EV/EBITDA: not_found (no net debt in the DB for trusts). EBITDA TTM Rs 3,336 cr (screener, to 2026-09-30). P/E 31.2x and P/B 2.78x are screener figures, not used by the method. `pe_median`: not_found. Concession life: not in pack.
-- What the numbers ask: at about 1.4x NAV, the price assumes the NAV falls no further and that DPU keeps rising with acquisitions. Is the FY28 DPU decision likely to be above Rs 16.48 when NDCF per unit fell in the quarter?
+**valuation method: proposed (awaiting manager approval).** Primary: distribution yield on DPU and price vs NAV per unit; cross-check: EV/EBITDA (TTM) and remaining concession life. Not used: P/E, and P/B on workbook equity (profile).
+- Market cap Rs 18,663 cr (screener, 2026-12-09, pack C). Implied unit price Rs 195.9 (d 18,663 / 95.26 units; unit price itself not in pack).
+- Price vs NAV: 195.9 / 138.5 = 1.41x (d); NAV dated 30-Sep-26, price 2026-12-09.
+- Yield on the FY27 DPU guide: 16.48 / 195.9 = 8.4% (d). Screener dividend yield 6.85% (pack C) counts only the dividend part of the distribution; the two differ and are not reconciled. 10-year G-sec yield is not in the pack, so no spread is shown.
+- EV/EBITDA: not_found (no net debt in the DB for trusts). EBITDA TTM Rs 3,336 cr (screener, to 2026-09-30). Screener P/E 31.2x and P/B 2.78x are not used by the method. Concession life: not in pack.
+- What the numbers ask: at about 1.4x NAV, does the price assume NAV falls no further and DPU keeps rising with acquisitions? Is a FY28 DPU above Rs 16.48 likely when NDCF per unit fell in the quarter?
 - Shareholding (2026-11-20 vs 2026-08-31, pack s.1): promoter 1.11% (0.00 pp), MF 4.27% (-0.23 pp), FII 23.92% (-2.69 pp). Street counts: none (no broker report).
 
 ### Data gaps
-- Gaps this cycle (pack): S3 concall summary absent (screener transcript used); no broker report; S3 PPT absent (screener PPT text used).
+- Pack gaps: S3 concall summary absent (screener transcript used); no broker report; S3 PPT absent (screener PPT text used).
 - B: `capex_capitalisation` not_disclosed; `code_eps_ltm`, `code_net_income_ltm`, `code_pledged_pct` not_found.
 - `project_wins_tbcb` holds the bid pipeline (Rs 1,24,644 cr), not wins in the quarter.
+- py and pq not disclosed (company does not print them) for: DPU pq, operational EBITDA margin, net debt/AUM, cost of debt, EBITDA/interest, availability, BESS RTE, NAV pq, leverage. Where there is also no guidance, the KPI is n/d (no basis): project wins, operational EBITDA margin, cost of debt, EBITDA/interest; units outstanding is a dilution flag and not graded.
 - Operational EBITDA margin 85.4% (deck p.6) does not equal 782 / 872 = 89.7% (d); printed number used, basis unclear.
 - Solar CUF: B row is the Q2 FY27 column (22%); deck p.6 prints 20.9%, which is the Q2 FY26 column (B note).
-- Prior-quarter values for DPU, availability, leverage, NAV, cost of debt and EBITDA/interest are not in the pack; trend marks rest on year-ago values and guidance.
 - Net debt for EV/EBITDA, unit price, 10-year G-sec, concession life, investment-manager fees: not in pack.
 - No `profile_may_be_stale` row in B.
 
 ## Lens: infra
 **Role:** held (start weight 5.32%). **Sub-sector:** transmission (review group: networks).
-**Theme fit:** Infra: passes the sub-sector inclusion test. Transmission is about 76% of operating AUM (d 245,635 / 324,959, Rs mn), solar about 20% and BESS about 4% (deck p.21, p.22; profile). Operating AUM is used as the share base because revenue is not split by segment in the deck.
-**Rule result:** HOLD because none of the EXIT or HOLD-REVIEW lines fired: no red core KPI (DPU G, leverage G, availability A, project wins A, capex n/d), all hard checks pass, theme fit holds, no governance event in the pack, and this is the setup quarter with no last-quarter watch items. **Call: HOLD**
-**Why:** DPU is on its FY27 guide with leverage inside its stated limits, and the assets are contracted.
+**Theme fit:** Infra: passes the transmission inclusion test (power transmission utilities and InvITs). Transmission is about 76% of operating AUM (d 245,635 / 324,959, Rs mn); solar about 20%, BESS about 4% (deck p.21, p.22; profile). Operating AUM is the share base because revenue is not split by segment in the deck.
+**Rule result:** HOLD because none of the EXIT or HOLD-REVIEW lines fired: no red core KPI (DPU G, leverage G, availability A, project wins n/d, capex n/d), all hard checks pass, theme fit holds, no governance event in the pack, and this is the setup quarter with no last-quarter watch items. **Call: HOLD**
+**Why:** DPU is on its FY27 guide, leverage is inside its stated limits and the assets are contracted.
 **Main worry:** the Rs 392 cr payout above Rs 380 cr NDCF, with NDCF per unit down 8.3% (d) on 14.2% more units.
 **Next-quarter triggers (from break_signals):**
-1. Q3 FY27 NDCF generated below distribution again, reserve (about Rs 510 cr) falling further, or FY27 DPU below Rs 16.48: KPI `ndcf_generated` (shared: no) and `dpu` (shared: yes); Q3 FY27 results (date not in pack), and the Q4 FY27 board decision on FY28 DPU -> REVIEW.
-2. Net debt/AUM at or above 64% (mgmt's raise zone, call p.8) or EBITDA/interest below 1.99x: KPI `leverage` (shared: yes), `ebitda_to_interest` (shared: no); Q3 FY27 results. Above the 70% cap (deck p.3) -> EXIT; the other two -> REVIEW. Because `leverage` is shared, an EXIT here would need a D-item at the portfolio stage.
-3. Transmission availability below 99.5% at Q4 FY27 (GPTL full operations due May 2027), or transmission collections below 100%: KPI `availability` (shared: yes), `collections_transmission` (shared: no); Q4 FY27 results -> REVIEW.
-**Thesis:** proposed. Drivers: (1) DPU held at or above Rs 16.48, KPI `dpu`; (2) NDCF covers distribution, KPI `ndcf_generated`; (3) leverage stays inside 64-65% with acquisitions added, KPI `leverage`; (4) availability back to 99.5% or more, KPI `availability`. Kill criteria: FY27 DPU cut below Rs 16.48; net debt/AUM above the 70% cap; transmission no longer the majority of operating AUM (76% now, d). Proposed new thesis: not needed.
+1. `ndcf_generated` (shared: no) and `dpu` (shared: yes): Q3 FY27 NDCF below distribution again with the reserve (about Rs 510 cr) falling, or FY27 DPU below Rs 16.48. Date 14-Feb-2027 (Q3 FY27 results, regulatory deadline) -> REVIEW. FY28 DPU decision at Q4 FY27 results, by 30-May-2027 (regulatory deadline).
+2. `leverage` (shared: yes) and `ebitda_to_interest` (shared: no): net debt/AUM at or above 64% (mgmt's raise zone, call p.8) or EBITDA/interest below 1.99x. Date 14-Feb-2027 (regulatory deadline) -> REVIEW; net debt/AUM above the 70% cap (deck p.3) -> EXIT. Because `leverage` is shared, an EXIT here would need a D-item at the portfolio stage.
+3. `availability` (shared: yes) and `collections_transmission` (shared: no): transmission availability below 99.5% after GPTL full operations are due (May 2027), or transmission collections below 100%. Date 14-Aug-2027 (Q1 FY28 results, regulatory deadline) -> REVIEW.
+**Thesis:** proposed. Drivers: (1) DPU at or above Rs 16.48, KPI `dpu`; (2) NDCF covers distribution, KPI `ndcf_generated`; (3) leverage inside 64-65% with acquisitions added, KPI `leverage`; (4) availability back to 99.5% or more, KPI `availability`. Kill criteria: FY27 DPU cut below Rs 16.48; net debt/AUM above the 70% cap; transmission no longer the majority of operating AUM (76% now, d). Proposed new thesis: not needed.
 
 ### POWERGRID (`cycles/2026Q4/cards/POWERGRID.md`, `POWERGRID.json`)
 
-Checker verdict: **fail** (5 issues; `checks/POWERGRID.json`).
+Checker verdict: **pass** (0 issues; `checks/POWERGRID.json`).
 
 # Power Grid Corporation of India Limited (POWERGRID): infra HOLD
 
-**Thesis (one line):** Regulated transmission anchor of the infra portfolio: earns an allowed return on a growing asset base (works in hand Rs 2.20 lakh cr), so the thesis lives on capitalisation converting capex into earning assets, continued TBCB wins and availability above the incentive level. Status: proposed (setup quarter; no register row).
-**Quarter in one line:** Numbers up modestly and in line with the company's own trend (consolidated PAT Rs 3,866 cr, +8.4% YoY (d)), capex guidance raised to a Rs 37,000-40,000 cr range, but only 31-37% (d) of the FY27 capitalisation guide is done in H1, so it is back-ended into H2.
+**Thesis (one line):** Regulated transmission compounder: a Rs 2.20 lakh cr works-in-hand and a Rs 67,233 cr bidding pipeline convert into capitalisation and a growing regulated base, with high availability and fast collections protecting the cash flow (proposed, setup quarter).
+**Quarter in one line:** Numbers and guidance both moved modestly up: consolidated transmission charges +4.2% YoY (d, 11,191 vs py 10,736) and PAT +8.4% YoY (d, 3,867 vs py 3,566); FY27 capex guide raised toward Rs 40,000 cr, capitalisation guide of Rs 25,000-30,000 cr kept (H1 done: Rs 9,300 cr). Reported growth was held back by Rs 354 cr regulatory impact and Rs 193 cr non-recurring items (deck p.17).
 
 ### Eligibility (model workbook, price date 2026-12-02)
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 1 (cut-off 1) | 1 (1 = not on list) | 1 (1 = not under ASM) | 1 (1 = not under GSM) | 1 | none reported (blank) | 1 | 1 |
 
-All seven hard checks pass (pack s.1). Liquidity: avg Rs 263.87 cr/day, 100% of days traded (pack s.1). Pledged % is `not_found` in the workbook (kpi `code_pledged_pct`); the pledge check itself passes. The workbook fail comment lists soft flags only, none a hard check: in_psu (PSU flag 0 = a PSU; Government of India holds 51.34%, pack s.1), quality_score (got 0.8592 vs cut-off 0.98185) and ltg_score (got 0.55131 vs cut-off 0.638753). No dedicated review needed. No override or HOLD-REVIEW banner in the pack.
+Values vs cut-off (pack s.1): % days Rs 10 lakh < 25% of day's value 100 (>= 90); Rs 10 lakh as % of average daily traded value 0.0379 (< 20); as % of least-traded day 0.0906 (< 50); liquidity overall 1 (1); promoter pledge n/a (< 39.4469); total pledged n/a (< 17.1442); MF holding 12.7626% (>= 2.5); default probability (SDP) 0.1169 (< 0.2). All pass; no dedicated review. Soft flags in the workbook fail comment (not hard checks): in_psu, quality_score got 0.8592 vs cut-off 0.98185, ltg_score got 0.55131 vs cut-off 0.638753. Context only; they do not move the call.
 
 ### KPI marks (transmission; against the company's own guidance and trend)
-Marks are G / A / R vs the company's own guidance and trend. Year-ago and last-quarter figures are screener.in `quarterly.csv` rows (consolidated, pulled 2026-12-09) unless stated.
+Marks use the company's own guidance and trend (value vs py and pq from section B). Percent changes are (d) = plain ratios of the two cited numbers.
 
-| KPI (kpi_id) | shared? | Mark | This quarter | Guidance / last quarter / year ago | Source (row period, file, page) |
+| KPI (kpi_id) | shared? | Mark | This quarter | Guidance / pq / py (section B) | Source (row period, file, page) |
 |---|---|---|---|---|---|
-| Capex and capitalisation (capex_capitalisation) | yes | A | Q2 FY27 capex Rs 9,099 cr; capitalisation Rs 4,023 cr | FY27 guide: capex Rs 37,000-40,000 cr, capitalisation Rs 25,000-30,000 cr. H1 capitalisation Rs 9,300 cr = 5,277 (Q1) + 4,023 (Q2) (d); that is 31.0-37.2% of the guide (d 9,300/30,000, 9,300/25,000); H2 needs Rs 15,700-20,700 cr (d). H1 capex Rs 16,864 cr = 42.2-45.6% of the capex guide (d) | row capex_capitalisation, Q2 FY27, ppt_Nov_2026.txt p.7, 2026-11-03; H1 figures pack s.8 (2026-11-03); Q1 capitalisation pack s.4 (Q1FY27 summary) |
-| Project wins, TBCB (project_wins_tbcb) | yes | G | H1 FY27 annual tariff Rs 8,107 cr (9 ISTS + 2 intra-state); definition_changed: H1 to 31-Oct-26, not Q2 only | Q1: won 6 of 19 bids (pack s.4). Bidding pipeline Rs 67,233 cr (31-Oct-26). No numeric guide | row project_wins_tbcb, H1 FY27, ppt p.12, 2026-11-03; deck p.14 |
-| System availability (availability) | yes | G | 99.81% (H1 FY27) | Above 99.75% incentive level (deck p.8); Q1 99.8% (pack s.4) | row availability, H1 FY27, ppt p.5, p.8 |
-| DPU (InvIT) (dpu) | yes | n/d | not disclosed | InvIT KPI; POWERGRID is not an InvIT. Company dividend: interim Rs 3/share (pack s.8, 2026-11-03) | row dpu, not_disclosed |
-| Leverage, net debt / EBITDA (leverage) | yes | n/d | not printed in deck or concall | Debt:equity is printed (below) | row leverage, not_disclosed |
-| Transmission charges (transmission_charges) | no | G | Rs 11,191 cr consolidated, +4% YoY, +3% QoQ (deck p.16) | Screener sales 11,816 vs 11,476 (Sep-25, +3.0% (d)) vs 11,497 (Jun-26, +2.8% (d)). Standalone H1 -1% YoY (deck p.16, p.18) | row transmission_charges, Q2 FY27, ppt p.16 |
-| Total income (total_income) | no | G | Rs 12,055 cr | +3% YoY (pack s.8, 2026-11-02); screener sales above | row total_income, Q2 FY27, ppt p.16 |
-| EBITDA - gross margin (ebitda_gross_margin) | no | G | Rs 10,166 cr (deck definition) | Screener operating profit (different definition) 9,716 vs 9,055 YoY (+7.3% (d)) vs 9,430 QoQ (+3.0% (d)); OPM 82 vs 79 YoY, 82 QoQ | row ebitda_gross_margin, Q2 FY27, ppt p.16; code_operating_profit |
-| Commissioned lines (commissioned_ckm) | no | A | 981 ckm | Q1 1,635 ckm (d 2,616 - 981); H1 2,616 (pack s.4). Down QoQ; no year-ago in pack; no ckm guide | row commissioned_ckm, Q2 FY27, ppt p.6 |
-| Commissioned transformation (commissioned_mva) | no | G | 14,600 MVA | Q1 10,500 MVA (d 25,100 - 14,600); H1 25,100 | row commissioned_mva, Q2 FY27, ppt p.6 |
-| Receivable days (receivable_days) | no | G | 10.54 days | Q1 12 days (pack s.4); concall: dues beyond 45 days fell | row receivable_days, Q2 FY27, ppt p.15 |
-| Realisation rate (realisation_rate) | no | A | 102.1% (H1 FY27) | H1 FY26 102.7% (row note); Q1 FY27 104% (pack s.4) | row realisation_rate, H1 FY27, ppt p.15 |
-| Works in hand (works_in_hand) | no | G | Rs 2.20 lakh cr (30-Sep-26), incl CWIP Rs 55,419 cr | Up 45% YoY (QS broker note, pack s.5); excludes Pang-Kaithal HVDC | row works_in_hand, ppt p.13 |
-| Bidding pipeline (bidding_pipeline) | no | n/d | Rs 67,233 cr (31-Oct-26) | No prior-period pipeline in pack, so no mark | row bidding_pipeline, ppt p.14 |
-| **Balance sheet** | | | | | |
-| Debt : equity (debt_equity_split) | no | A | 59:41 (30-Sep-26) | Debt Rs 1,51,207 cr vs Rs 1,35,923 cr YoY (+11.2% (d)) (deck p.18-19); FY-end total debt 1,48,071 (kpi code_total_debt, 2026-03-31) | row debt_equity_split, ppt p.19 |
-| Net worth (net_worth) | no | G | Rs 1,06,748 cr consolidated | No prior in pack; context only | row net_worth, ppt p.19 |
-| Return on net worth H1 (roe_h1) | no | A | 6.99% (not annualised) | Crude annualised 13.98% (d 6.99 x 2); FY26 derived ROE 16.5% (pack s.1) so lower | row roe_h1, ppt p.19 |
-| **Cash flow** | | | | | |
-| Operating cash flow | no | n/d | no H1 FY27 figure in pack | FY26 CFO Rs 40,800 cr, FCF Rs 3,521 cr vs FY25 FCF Rs 12,089 cr (pack s.1, workbook) | pack s.1; Data gaps |
-| **Profit (low weight)** | | | | | |
-| PAT consolidated (pat) | no | G | Rs 3,867 cr (deck); screener 3,866 | Sep-25 3,566 (+8.4% (d)); Jun-26 3,598 (+7.4% (d)) | row pat, Q2 FY27, ppt p.16 |
-| PAT H1 (pat_h1) | no | G | Rs 7,465 cr | Q1 3,598 + Q2 3,866 = 7,464 (d), ties to deck within rounding | row pat_h1, ppt p.16 |
-| PAT standalone (pat_standalone) | no | n/d | Rs 3,819 cr | No standalone comparator in pack | row pat_standalone, ppt p.18 |
-| EPS H1 (eps_h1) | no | n/d | Rs 8.03 (not annualised) | Quarter EPS 4.16 vs 3.83 YoY (kpi code_eps_quarter; screener) | row eps_h1, ppt p.19 |
-| CRISIL ESG (esg_crisil) | no | G | 66 (Sep-26) | 58 in 2025-26 (row note) | row esg_crisil, ppt p.23 |
+| Capex and capitalisation (capex_capitalisation) | yes | A | Q2 FY27 capex Rs 9,099 cr; Q2 capitalisation Rs 4,023 cr; H1 capex Rs 16,864 cr; H1 capitalisation Rs 9,300 cr | py: Q2 capex 8,404 (Q2 FY26), +8.3% (d); H1 capex 15,385 (H1 FY26), +9.6% (d 16,864/15,385); Q2 capitalisation 2,205 (Q2 FY26), +82% (d 4,023/2,205); H1 capitalisation 3,888 (H1 FY26), +139% (d 9,300/3,888); pq not disclosed (Q1 capitalisation 5,277, pack s.4, so Q2 is below Q1). Guide FY27 capex 37,000-40,000, capitalisation 25,000-30,000. H1 capex = 42.2-45.6% of the capex guide (d 16,864/40,000; 16,864/37,000). H1 capitalisation = 31.0-37.2% of the guide (d 9,300/30,000; 9,300/25,000): capitalisation is well above last year on trend, but guidance is kept and back-ended into H2, so the mark stays A (not G) on the guide share | B row capex_capitalisation; ppt_Nov_2026.txt p.7 (Q2 and H1 capex, Q2 and H1 capitalisation, py values), 2026-11-03; guidance_fy27_capex / guidance_fy27_capitalisation p.7 |
+| Project wins, TBCB (project_wins_tbcb) | yes | n/d | H1 FY27 annual tariff Rs 8,107 cr (9 ISTS + 2 intra-state). Status definition_changed: H1 to 31-Oct-26, not Q2 only | No basis: no guidance figure; py not disclosed (H1 FY26 wins not printed); pq and pye empty. Level facts only: bidding pipeline Rs 67,233 cr (31-Oct-26); Q1 FY27 summary says 6 of 19 bid projects won (pack s.4, a count, not a tariff, so not like-for-like with H1 tariff). Not graded | B row project_wins_tbcb, ppt p.12, p.14, 2026-11-03 |
+| System availability (availability) | yes | G | 99.81% H1 FY27 | py 99.83% (H1 FY26), -0.02 pp (d); above the 99.75% incentive level; pq n/a (H1 line) | B row availability, ppt p.5, p.8, 2026-11-03 |
+| DPU, InvIT (dpu) | yes | n/d | not disclosed (POWERGRID is not an InvIT) | none | B row dpu, not_disclosed |
+| Leverage, net debt / EBITDA (leverage) | yes | n/d | not printed by the company | see debt_equity_split below for the company's own leverage line | B row leverage, not_disclosed |
+| Transmission charges (transmission_charges) | no | G | Rs 11,191 cr | py 10,736 (Q2 FY26) +4.2% (d); pq 10,905 (Q1 FY27) +2.6% (d) | B row, ppt p.16, 2026-11-03 |
+| Total income (total_income) | no | G | Rs 12,055 cr | py 11,670 +3.3% (d); pq 11,697 +3.1% (d) | B row, ppt p.16 |
+| EBITDA gross margin (ebitda_gross_margin) | no | G | Rs 10,166 cr | py 9,880 +2.9% (d); pq 9,612 +5.8% (d) | B row, ppt p.16 |
+| Commissioned lines (commissioned_ckm) | no | A | 981 ckm Q2 FY27 | py, pq not disclosed. H1 2,616 ckm (pack s.4) so Q1 is 1,635 (d 2,616 - 981): Q2 below Q1 | B row, ppt p.6; pack s.4 executed actions |
+| Commissioned transformation (commissioned_mva) | no | G | 14,600 MVA Q2 FY27 | py, pq not disclosed. H1 25,100 (pack s.4) so Q1 is 10,500 (d 25,100 - 14,600): Q2 above Q1 | B row, ppt p.6; pack s.4 |
+| Tripping per line (tripping_per_line) | no | A | 0.17 H1 FY27 | py value not printed; ppt p.8 says unchanged from H1 FY26 | B row, ppt p.8 |
+| Receivable days (receivable_days) | no | G | 10.54 days Q2 FY27 | py 15.16 (Q2 FY26); pq 12.11 (Q1 FY27) | B row, ppt p.15 |
+| Realisation rate (realisation_rate) | no | A | 102.1% H1 FY27 | py 102.7% (H1 FY26), -0.6 pp (d); still above 100% | B row, ppt p.15 |
+| Works in hand (works_in_hand) | no | n/d | Rs 2.20 lakh cr at 30-Sep-26 (incl CWIP Rs 55,419 cr; excludes Pang-Kaithal HVDC) | No basis: py, pq, pye all not disclosed in B; no guidance. A broker, cited in the QS panel, says work-in-hand is up 45% YoY (QS BOS, pack s.5, 2026-12-01): broker view, not a company number, so not used for a grade. Concall summary (10-Nov-2026) says the orderbook strengthened | B row works_in_hand, ppt p.13 |
+| Bidding pipeline (bidding_pipeline) | no | n/d | Rs 67,233 cr at 31-Oct-26 (Rs 63,086 cr under bidding + Rs 4,147 cr to be floated, profile, deck p.14) | No basis: py, pq, pye all not disclosed; no guidance. Level only, no trend. Not graded | B row bidding_pipeline, ppt p.14 |
+| Debt : equity (debt_equity_split) | no | A | 59:41 at 30-Sep-26 | py 58:42 (30-Sep-25); pq not disclosed: slightly more debt-funded | B row, ppt p.19 |
+| Net worth (net_worth) | no | G | Rs 1,06,748 cr | py 98,932 (30-Sep-25) +7.9% (d) | B row, ppt p.19 |
+| Return on net worth, H1 not annualised (roe_h1) | no | A | 6.99% H1 FY27 | py 7.27% (H1 FY26), -0.28 pp (d): net worth grew faster than profit | B row, ppt p.19 |
+| EPS H1 (eps_h1) | no | G | Rs 8.03 | py 7.74 (H1 FY26) +3.7% (d) | B row, ppt p.19 |
+| CRISIL ESG (esg_crisil) | no | G | 66 (Sep-26) | pye 58 (2025-26, deck p.23) so +8 points (d 66 - 58); py / pq not disclosed (row note: p.23 chart shows a 2025-26 point, not a Sep-25 point). Concall summary also says CRISIL rose from 58 to 66. Low weight | B row esg_crisil, ppt p.23 |
 
-Red marks: 0. Amber: 5 (capex_capitalisation, commissioned_ckm, realisation_rate, debt_equity_split, roe_h1).
+**Balance sheet / cash flow (not marked individually):** gross debt Rs 1,51,207 cr at 30-Sep-26 vs Rs 1,35,923 cr a year ago, +11.2% (d, profile break signal, ppt p.19); cash Rs 14,206 cr at 30-Sep-26 (DB freeze, 2026-12-04); FY26 operating cash flow Rs 40,800 cr, FCF Rs 3,521 cr vs Rs 12,089 cr in FY25 (workbook, pack s.1).
+
+**Profit (low weight):**
+| KPI | shared? | Mark | This quarter | py / pq | Source |
+|---|---|---|---|---|---|
+| PAT consolidated (pat) | no | G | Rs 3,867 cr | py 3,566 +8.4% (d); pq 3,598 +7.5% (d) | B row, ppt p.16 |
+| PAT H1 (pat_h1) | no | G | Rs 7,465 cr | py 7,197 (H1 FY26) +3.7% (d) | B row, ppt p.16 |
+| PAT standalone (pat_standalone) | no | A | Rs 3,819 cr | py 3,555 +7.4% (d); pq 3,411 +12.0% (d). A: helped by subsidiary dividend income (Rs 345 cr per concall, pack s.4) | B row, ppt p.18 |
+
+Screener cross-check, not marked (quarterly.csv, 2026-12-09, consolidated): operating profit Rs 9,716 cr (py 9,055; pq 9,430), OPM 82% (py 79; pq 82), other income Rs 333 cr (py 712; pq 202; cross-check only, no inference drawn; the deck figure on p.16 is used above), interest Rs 2,191 cr (py 2,148; pq 2,023), net profit Rs 3,866 cr vs deck Rs 3,867 cr (gap Rs 1 cr, flag dropped).
 
 ### Guidance and earnings quality
-- **Capex:** deck gives FY27 capex Rs 37,000-40,000 cr (p.7). Concall summary: "raised from Rs 37,000 crore to Rs 40,000 crore" (Plan, 2026-11-10). Read as: capex guide raised toward the top of the range; deck and concall word it differently, both shown.
-- **Capitalisation:** Rs 25,000-30,000 cr, "remains intact" (concall Plan, 2026-11-10). Conflict in sources: both brokers say capitalisation guidance was "revised (lower)" (QS BRS, pack s.5; PL Capital 2026-11-03) and news says the guide was revised (pack s.8, 2026-11-05). Prior guide value is not in the pack, so the size of the cut is not known. Misses or cuts in the last four quarters: one possible (capitalisation), unquantified.
-- **Beyond FY27:** "Future capex is expected to stay well above Rs 40,000 crore" (concall, no year given). Tariff / RoE outlook, dividend policy, borrowing plan: not given in deck or concall.
-- **Regulatory timing:** Rs 354 cr regulatory impact and Rs 193 cr non-recurring items in the Q2 operating income bridge (deck p.17); net Rs 340 cr of the Rs 887 cr rise in operating income (profile, deck p.17). Management attributes reported growth restraint to timing, not operations. Q1 had about Rs 560 cr of regulatory mechanics (pack s.4). Two quarters running of regulatory drag: a pattern to watch, not yet a mark.
-- **One-offs and other income:** consolidated other income Rs 333 cr vs 712 cr YoY and 202 cr QoQ (screener), i.e. 7.1% (d 333/4,663) of PBT. Standalone EBITDA includes other income Rs 1,851 cr, 18% (d) of standalone EBITDA, +37% YoY (deck p.18). Dividend income from subsidiaries Rs 345 cr; incentive income fell to Rs 98 cr (concall Exec). Consolidated depreciation Rs 3,196 cr, interest Rs 2,191 cr (screener).
-- **Profit vs cash:** no H1 operating cash flow in the pack. FY26 CFO Rs 40,800 cr but FCF only Rs 3,521 cr (workbook), as capex absorbs cash. Capex running above capitalisation (H1 capex 16,864 vs capitalisation 9,300 (d)) means CWIP of Rs 55,419 cr (deck p.19) earns nothing until capitalised.
-- **Net debt:** pack C uses FY-end Rs 131,937 cr (2026-03-31). Later figures: deck debt Rs 1,51,207 cr (30-Sep-26) and cash Rs 14,206 cr (2026-09-30, DB) give about Rs 1,37,001 cr (d 151,207 - 14,206; mixed sources), up Rs 5,064 cr (d) from FY-end. Direction: rising. Board approved FY27 borrowing up to Rs 45,000 cr of NCDs plus ECBs of $800 million (news 2026-11-30, 2026-12-01).
-- **Receivables:** 10.54 days vs 12 in Q1; overdue above 45 days fell (concall). Counterparty risk contained.
-- **Conflict shown:** news (2026-11-05) cites "adjusted net profit up 24% to Rs 3,800 crore"; the deck reports PAT +8%. Deck number used.
-- **Profile staleness:** storage under the Section 62 RTM route and a first BESS tender (100 MW / 400 MWh, news 2026-11-17) are new adjacencies. BESS Rs 250 cr is in works in hand (deck p.13). It does not change the thesis today; it adds an optional growth line.
+- **Guidance:** capex raised, capitalisation kept. Concall summary (10-Nov-2026, Plan file): "Capex guidance has been raised from ₹37,000 crore to ₹40,000 crore, while capitalization guidance is set at ₹25,000 crore to ₹30,000 crore."; the capitalisation target "remains intact" (pack s.4 Plans). Deck p.7 prints the range Rs 37,000-40,000 cr. Capex beyond FY27: "Future capex is expected to stay well above ₹40,000 crore" (concall summary, Plan file; no year given).
+- **Capitalisation guide (settled in the profile):** Rs 25,000-30,000 cr for FY27, intact (deck p.7; concall Plan file). Broker context only: ICICI Securities (2026-11-04) describes the commissioning guidance as "widened"; the company's own deck number is the one used.
+- **Misses in the last 4 quarters:** not determinable from the pack (no earlier guidance rows). Q1 FY27 summary: profit diluted by about Rs 560 cr of regulatory mechanics (pack s.4 Q1).
+- **One-offs and quality:** Q2 growth tempered by Rs 354 cr regulatory impact plus Rs 193 cr order-timing / differential tariff recognition (deck p.17; concall Negatives). Incentive income fell to Rs 98 cr; dividends from subsidiaries rose to Rs 345 cr and from JVs to Rs 60 cr (concall executed actions). Standalone EBITDA of Rs 10,295 cr includes other income of Rs 1,851 cr, 18% (d), other income +37% YoY (profile break signal, deck p.18). Consolidated other income per the deck (p.16, consolidated P&L): Rs 239 cr in Q2 FY27 vs Rs 194 cr in Q2 FY26, +23% (Q1 FY27 Rs 200 cr); the deck figure is used over screener. A news item calls adjusted net profit +24% (pack s.8, 2026-11-05); the deck number (+8.4%) is used. The screener Mar-2026 quarter shows PBT 155 against net profit 4,546 and OPM 45%; cause not in the pack.
+- **Profit vs cash:** FY26 net income Rs 15,928 cr vs operating cash flow Rs 40,800 cr (workbook; cash flow is large because of depreciation, d ratio 2.6x) but FCF only Rs 3,521 cr after capex. Q2 FY27 cash flow statement is not in the pack.
+- **Net debt:** direction up. FY-end Rs 1,31,937 cr (31-Mar-26, pack C). Later figures: debt Rs 1,51,207 cr (deck p.19) less cash Rs 14,206 cr (DB, 30-Sep-26) = Rs 1,37,001 cr (d), +Rs 5,064 cr (+3.8%, d). Mixed sources; this later figure is the one used. Board approved FY27 borrowing up to Rs 45,000 cr of NCDs plus USD 800 mn ECBs (news, 2026-11-30 / 2026-12-01).
+- **Receivables:** 10.54 days vs py 15.16 and pq 12.11; overdue balances above 45 days "declining significantly" (concall summary, 10-Nov-2026).
 
 ### Return since the last rebalance
-+0.5% (2026-09-16 to 2026-12-03), vs benchmark -6.2 pp (pack s.3). Implied benchmark return 6.7% (d 0.5 + 6.2). Split: sub-sector -11.4 pp, stock-specific +5.1 pp (infra_tracker returns_SCTR_0005.csv). Stock-specific cause: no price-reaction data is in the pack, so no single cause is proven. Dated events in the window: Q2 results and Rs 3 interim dividend (2026-11-02/03), six project wins incl. Barmer-II HVDC (2026-11-02), two Buy reports (ICICI Securities 2026-11-04, PL Capital 2026-11-03). Cause: no cause found.
+0.5% (2026-09-16 to 2026-12-03); vs benchmark -6.2 pp; sub-sector -11.4 pp; stock-specific +5.1 pp (infra_tracker returns_SCTR_0005.csv, pack s.3; the two parts sum to -6.3 pp (d) against -6.2 shown, rounding). Contribution to the portfolio 0.06 pp. Stock-specific cause: no single dated cause isolated. Dated events in the window: Q2 results and interim dividend of Rs 3 per share (2026-11-02 / 11-03), six TBCB wins announced 2026-11-02 (news, pack s.8). Whether these drove the +5.1 pp was not tested, so the link is not claimed.
 
 ### The story
-1. **Investment hypothesis.** Management: "entering the next phase of expansion with strong commissioning momentum, a deeper project pipeline, and a still-solid balance sheet" (concall summary, 2026-11-10). Street: ICICI Securities Buy, TP Rs 350 (previous 360), 2026-11-04; PL Capital Buy, TP Rs 321 (previous 317), 2026-11-03; Q1 Nuvama Hold TP 283 (pack s.6). 26 recommendations, buy ratio 0.69 vs 0.61 three months ago (pack s.1). What has to be true: H2 commissioning lifts capitalisation toward Rs 25,000-30,000 cr; wins keep converting works in hand; ROW and land-compensation costs stay manageable.
-2. **Catalysts.** FY27 capitalisation delivery at Q3 / Q4 results; HVDC awards (some "by FY28", concall; Barmer HVDC already won); GEC-III about Rs 1.36 lakh cr and BESS about Rs 50,000 cr in the pipeline (concall); 7.5 GW renewable transmission scheme allotted under RTM, estimated Rs 314.28 bn (news 2026-12-09); Rs 4,000 cr+ HVDC contracts awarded to Tata Projects (news 2026-12-07); data centre commissioning expected FY2027 (deck p.22).
-3. **Risks, ranked.** (a) Capitalisation slip: H2 must capitalise Rs 15,700-20,700 cr (d) vs Rs 9,300 cr in H1. (b) Land and ROW compensation: market-rate guidance may add capex, quantum unclear (concall Neg). (c) Regulatory timing drag: Rs 354 cr + Rs 193 cr this quarter. (d) Rising debt: +11.2% YoY (d), standalone finance cost +7% YoY (deck p.18). (e) Intra-state competition from new entrants (PL Capital).
-4. **QS vs marks.** QS 7.7 (previous 7.2, 2026-12-01): MGS 8 (8), RSS 7 (8), BOS 8 (7), BRS 8 (6), NPS 8 (8), NNS 7 (6). Agree on execution and visibility. QS is more positive on the capitalisation item than our amber mark: BRS rose to 8 even though brokers flag a lower capitalisation guide. RSS fell to 7 for the regulatory and land risks, which our marks only capture indirectly through the amber capitalisation mark.
-5. **Bear case not in the marks.** Reported growth is only about 3% (sales) while capex and debt rise faster; the stock-specific return is positive although the sub-sector is weak, so the market may already price delivery. ICICI cut its TP (360 to 350). Quality (0.86) and long-term-growth (0.55) percentiles are below the workbook's bottom-quintile cut-offs (soft flags). Ratings: international BBB / Baa3 (deck p.4), Fitch affirmed BBB- (news 2026-12-07). Not in any source: H1 operating cash flow, tariff or RoE outlook, dividend policy, and the prior capitalisation guide value.
+1. **Hypothesis.** Management, as the concall summary (10-Nov-2026, not a transcript) reports: the key execution bottleneck "has shifted away from equipment supply toward right-of-way and local clearances"; 981 ckm and 14,600 MVA commissioned in Q2. Street: ICICI Securities Buy, TP 350 (previous 360), 2026-11-04; PL Capital Buy, TP 321 (previous 317), 2026-11-03; Q1 notes: Nuvama Hold TP 283, PL Buy 331, ICICI Buy 360. 26 recommendations, buy ratio 0.692 vs 0.609 three months ago (workbook, 2026-12-02). Must be true: works in hand converts to capitalisation in H2 (needs Rs 15,700 cr more by FY27 on the low end, d 25,000 - 9,300); ROW delays and land-compensation cost stay contained; collections stay near 10-12 days.
+2. **Catalysts.** Q3 FY27 results by 14-Feb-2027 (regulatory deadline): capitalisation and capex run-rate. HVDC awards "by FY28" (guidance_hvdc_awards). Bidding pipeline Rs 67,233 cr, GEC-III Rs 1.36 lakh cr and BESS Rs 50,000 cr (concall summary). Pang scheme revised to EHVAC 3.75 GW, about Rs 31,000 cr, discussed at the 44th NCT on 29-Oct-2026 (deck p.13). Data centre commissioning expected in FY2027 (deck p.22). News since: Ministry of Power allotted a 7.5 GW RE transmission scheme (est. Rs 314.28 bn) on the RTM route (2026-12-09, after the return window).
+3. **Risks, ranked.** (a) Capitalisation back-ended: H1 Rs 9,300 cr vs Rs 25,000-30,000 cr; Q3 capitalisation shows it. (b) Land compensation raising project cost, quantum unknown (concall Negatives; both brokers). (c) Regulatory timing keeps reported growth low: Rs 354 cr + Rs 193 cr items. (d) Rising debt: +11.2% YoY (d), D:E 59:41 vs 58:42. (e) Competition from new entrants in intra-state bids (PL Capital, 2026-11-03).
+4. **QS vs marks.** QS 7.7 (previous 7.2, 2026-09-07): MGS 8 (8), RSS 7 (8), BOS 8 (7), BRS 8 (6), NPS 8 (8), NNS 7 (6). Agrees with marks on growth, availability and collections. Slight disagreement: QS rose on broker dimensions while the marks keep capex / capitalisation at A (back-ended) and RoE H1 slipped to 6.99% from 7.27%.
+5. **Bear case outside the marks.** Standalone transmission charges H1 -1% YoY (deck p.18, profile) while consolidated +4% shows growth comes from subsidiary SPVs; stake-level returns and the allowed RoE are not in the pack. ICICI cut its TP from 360 to 350 despite Buy. Not in any source: allowed RoE or tariff outlook (company gave none), net debt / EBITDA.
+
+**Profile may be stale (storage under the Section 62 RTM route):** concall (Plan file, 10-Nov-2026) says integrated storage is now allowed under RTM, regional clearances secured and petitions filed. BESS is Rs 250 cr of works in hand (profile, deck p.13) against Rs 2.20 lakh cr; a BESS tender at Rayalaseema was floated (news 2026-11-17). Adds optionality; it does not change the thesis.
 
 ### What the price assumes (context, not marks)
-**valuation method: proposed (awaiting manager approval).** Primary: P/B against regulated RoE; cross-checks: P/E on 5-year average EPS, dividend yield. Allowed RoE and regulated equity are not in the pack, so code computes P/B only (profile needs_input).
-- Market cap Rs 260,184 cr (2026-12-02, workbook); P/B 2.59x on FY26 equity (2026-12-02); P/E LTM 16.06x vs GICS Utilities group median 18.34x (a peer-group median, not own history); P/E on 5-year average EPS 17.01x (mean FY22-26 EPS 16.4474); LTM EPS 17.15 vs 5-year average ratio 1.043; dividend yield 3.32% (screener, 2026-12-09). EV/EBITDA TTM 11.19x (EV Rs 392,122 cr; mcap at 2026-12-02, net debt at 2026-03-31, EBITDA Dec-25 to Sep-26): shown for reference only; the profile says CWIP of Rs 55,419 cr is not earning, so this ratio understates the cost of the earning base. Forward P/E 15.5x (1y) and 14.5x (2y); close Rs 279.75; 13.9% below the 52-week high (pack s.1).
-- Questions the numbers raise: H1 return on net worth is 6.99%, about 14% annualised (d); does that, together with a P/B of 2.59x, require the allowed return to stay at or above current levels as CWIP is capitalised? Is a 3.3% dividend yield safe with FCF of Rs 3,521 cr in FY26? Forward P/E of 14.5x two years out assumes EPS growth of 12.2% in FY2 (pack s.1): does that require capitalisation to land in H2?
-- Shareholding (2026-11-20 vs 2026-08-31): promoter 51.34% (0.00 pp), MF 12.76% (-0.86 pp), FII 24.03% (-0.30 pp); pledge not available. Street: 26 recommendations, buy ratio 0.69.
+**valuation method: proposed (awaiting manager approval).** Primary: P/B against the regulated RoE; cross-check: P/E on 5-year average EPS and dividend yield. The allowed RoE and regulated equity are not in the pack, so code computes P/B only.
+- Market cap Rs 2,60,184 cr (workbook, 2026-12-02); price Rs 279.75; -13.9% from the 52-week high; 1m / 3m / 6m / 1y +5.6% / +5.8% / -1.9% / +3.6%.
+- P/B 2.59 (market cap / FY26 equity, 31-Mar-26). With the deck's net worth of Rs 1,06,748 cr (30-Sep-26) it is 2.44 (d 2,60,184 / 1,06,748).
+- P/E LTM 16.06; P/E on 5-year average EPS 17.01 (mean EPS FY22-26 Rs 16.45); forward P/E 1y / 2y 15.5 / 14.5; dividend yield 3.32% (screener, 2026-12-09). EV/EBITDA TTM 11.19 (not the main measure, no CWIP adjustment; CWIP Rs 55,419 cr).
+- Question these numbers raise: what return on the regulated equity does 2.4-2.6x book need, given H1 return on net worth of 6.99% (not annualised) and a workbook ROE falling from 23.0% (FY22) to 16.5% (FY26)? Forward EPS growth is 5.1% (FY1) and 12.2% (FY2) (workbook); the price needs the capitalisation ramp to deliver the FY2 step.
+- Shareholding 2026-11-20 vs 2026-08-31: promoter 51.34% (0.00 pp), MF 12.76% (-0.86 pp), FII 24.03% (-0.30 pp). Street counts above. Brokers' CMP was Rs 260 on 3-4 Nov; the workbook price is Rs 279.75 on 2-Dec.
 
 ### Data gaps
-- No H1 FY27 operating cash flow; FY26 only (workbook).
-- Prior capitalisation guidance value not in pack: the size of the reported "revised lower" cut cannot be checked.
-- `code_pledged_pct` not_found; `dpu` and `leverage` not_disclosed (net debt / EBITDA not printed; debt:equity used instead).
-- No comparator for pat_standalone, bidding_pipeline, net_worth; share count and broker price date mismatch (brokers' CMP Rs 260 vs close Rs 279.75 at 2026-12-02).
-- Guidance not given: tariff or RoE outlook, dividend, net debt or borrowing plan (deck and concall).
-- Market cap date on deck p.5 not stated; the workbook value (2026-12-02) is used.
-- `project_wins_tbcb` is definition_changed: an H1 / to-31-Oct figure, marked as such.
-- Net debt used here (Rs 137,001 cr) mixes a deck debt figure with a DB cash figure; pack C figure is FY-end Rs 131,937 cr.
+- DPU and net debt / EBITDA: not disclosed (rows dpu, leverage).
+- No basis, so n/d: project_wins_tbcb, works_in_hand, bidding_pipeline (guidance none; py, pq, pye not disclosed or empty). py or pq not disclosed, other trend used: commissioned_ckm and commissioned_mva (pq derived as H1 less Q2, pack s.4), tripping_per_line (py value not printed; deck p.8 says unchanged), esg_crisil (pye 58 used). For debt_equity_split, net_worth: pq not disclosed. H1 lines have no pq by construction.
+- Pledge: not_found (blank = none reported).
+- Allowed RoE, regulated equity, dividend and net-debt plans, tariff outlook: not in the documents read.
+- Prior-quarter guidance and capitalisation history (to count misses): not in the pack. Q2 cash flow statement: not in the pack.
+- Share count and broker TP on the latest price: pack gives no deck broker target; ICICI and PL TPs above.
+- Capex_capitalisation row holds only Q2 capex 9,099; Q2 capitalisation 4,023, H1 capex 16,864, H1 capitalisation 9,300 and the py values are read from deck p.7 (ppt_Nov_2026.txt), not from the B row.
+- `project_wins_tbcb` is definition_changed: H1 to 31-Oct-26.
 
 ## Lens: infra
-**Role:** held (start weight 11.55%). **Sub-sector:** transmission (review group: networks).
-**Theme fit:** Infra: passes the sub-sector inclusion test. Core transmission is 92.8% (d 11,191 / 12,055) of Q2 FY27 consolidated total income (deck p.16); ring core, on the sub-sector include list.
-**Rule result:** HOLD because none of the EXIT or HOLD-REVIEW lines fired: no core KPI is R (capex_capitalisation A, project_wins_tbcb G, availability G, leverage and dpu n/d), all hard checks pass, theme fit holds, no governance event in the sources. **Call: HOLD**
-**Why:** Operations and order book are on trend (availability 99.81%, wins Rs 8,107 cr annual tariff, works in hand Rs 2.20 lakh cr) and the PAT growth is in line with the company's own trend.
-**Main worry:** H2 has to capitalise Rs 15,700-20,700 cr (d) against Rs 9,300 cr in H1, while debt rises +11.2% YoY (d).
-**Next-quarter triggers (1-3, from break_signals):**
-1. FY27 capitalisation guide cut below Rs 25,000 cr, or 9M FY27 capitalisation not materially above the H1 Rs 9,300 cr; KPI capex_capitalisation; shared yes; Q3 FY27 results (date not in pack) -> REVIEW. Because the KPI is shared, a sector-wide cause would be raised as a D-item only if it moved to EXIT.
-2. Standalone transmission charges still below the prior year at 9M FY27 (H1 FY27 Rs 19,473 cr, -1% YoY), or Rs 354 cr-type regulatory impact repeating again; KPI transmission_charges; shared no; Q3 FY27 results -> REVIEW.
-3. Realisation rate below 102.1% (H1 FY27) with receivable days above 10.54, or debt above Rs 1,51,207 cr growing faster than operating profit; KPIs realisation_rate and receivable_days; shared no; Q3 FY27 results -> REVIEW.
-**Thesis:** status proposed (first cycle). Drivers: (1) capitalisation converts capex into earning assets (capex_capitalisation); (2) TBCB wins and works in hand sustain growth (project_wins_tbcb, works_in_hand); (3) availability above the 99.75% incentive threshold (availability); (4) collections stay strong (receivable_days, realisation_rate). Kill criteria: a core KPI R for a second quarter with capitalisation or capex guidance cut or withdrawn; availability below 99.75%; no new TBCB wins for two consecutive half-years; theme fit lost (core transmission share of income falling materially below the 92.8% base).
+**Role:** held (start weight 11.55%). **Sub-sector:** transmission (review group networks).
+**Theme fit:** passes the transmission inclusion test: core transmission is 92.8% of Q2 FY27 total income (d 11,191 / 12,055; deck p.16, per profile). Sub-sector inclusion_test text is not yet written in the sector file; the test applied is the revenue-share relied on.
+**Rule result:** HOLD because no core KPI is R (capex_capitalisation A, availability G; project_wins_tbcb, dpu and leverage n/d for no basis or not disclosed), no hard check fails and no governance event is in the pack. **Call: HOLD**
+**Why:** every graded core mark is G or A, collections and availability are strong, and the capex guide moved up (the concall summary says the orderbook strengthened, but the pack has no prior value to grade it). **Main worry:** capitalisation is back-ended (H1 Rs 9,300 cr of a Rs 25,000-30,000 cr guide) with land-compensation cost risk.
+**Next-quarter triggers (from break_signals):**
+1. Q3 FY27 capitalisation (capex_capitalisation, shared yes): below Rs 7,850 cr (d, 15,700 / 2, an even H2 split of the low end of the guide) without the Rs 25,000 cr guide being reiterated, or the capitalisation guide cut: REVIEW, 14-Feb-2027 (regulatory deadline).
+2. Consolidated transmission charges YoY at or below zero in Q3 FY27 (transmission_charges, shared no; Q2 was +4.2% (d), standalone H1 -1%): REVIEW, 14-Feb-2027 (regulatory deadline).
+3. Debt : equity at 61:39 or worse, or debt up more than the 11.2% (d) seen at 30-Sep-26 (debt_equity_split, shared no; now 59:41, py 58:42): REVIEW, 30-May-2027 (regulatory deadline for year-end FY27 results).
+**Thesis:** proposed (setup quarter). Drivers: (1) capitalisation converting works in hand (capex_capitalisation); (2) order wins refilling the pipeline (project_wins_tbcb, bidding_pipeline; both ungraded this quarter, no comparator); (3) availability above the incentive level (availability 99.81% vs 99.75%); (4) collections and profit growth (receivable_days, pat). Kill criteria: capitalisation guide cut with core mark R in two quarters; availability below 99.75%; two core KPIs R; a governance event.
 

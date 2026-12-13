@@ -1,28 +1,23 @@
 {
  "ticker": "INDIGRID",
  "verdict": "pass",
- "checked_numbers": 52,
+ "checked_numbers": 58,
  "issues": [],
  "flags": [
   {
    "check": 10,
    "where": "What the price assumes, first line",
-   "note": "Card prints 'valuation method: proposed (awaiting manager approval)', matching pack C (PROPOSED). Per the manager's note for this run (valuation blocks approved 2026-12-12) this is not an issue; update to 'approved' at the next card refresh. Section-C numbers on the card (mcap 18,663; EBITDA TTM 3,336; P/E 31.2x; P/B 2.78x; dividend yield 6.85%) match C. Valuation is not used as a mark or for the call. No peer comparison on the card."
+   "note": "Card prints the method as 'proposed (awaiting manager approval)', matching pack C (PROPOSED). Per the manager's note for this run (valuation blocks approved 2026-12-12) this is not an issue. Section-C numbers on the card (mcap 18,663; EBITDA TTM 3,336; P/E 31.2x; P/B 2.78x; dividend yield 6.85%) match C. Valuation is not a mark or a reason for the call. No peer comparison."
   },
   {
    "check": 10,
    "where": "Implied unit price Rs 195.9, price/NAV 1.41x, yield 8.4%",
-   "note": "Derived from the 2026-12-09 market cap divided by the 30-Sep-26 unit count (95.26 cr). Arithmetic checked (18,663/95.26 = 195.9; 195.9/138.5 = 1.41; 16.48/195.9 = 8.4%). If units changed after 30-Sep-26 these move. Context only."
+   "note": "Derived from the 2026-12-09 market cap and the 30-Sep-26 unit count (95.26 cr); arithmetic correct (18,663/95.26 = 195.9; /138.5 = 1.41; 16.48/195.9 = 8.4%). Moves if units changed after 30-Sep-26. Context only."
   },
   {
    "check": 11,
-   "where": "KPI row Operational EBITDA margin (n/d, py not disclosed)",
-   "note": "B py cell is 'not disclosed', so n/d is within the rule. Deck p.13 does print py operational EBITDA 724 and operational revenue 805 (about 89.9%, d), so a trend could be derived once the 85.4% vs 89.7% basis gap is resolved. Not an issue."
-  },
-  {
-   "check": 11,
-   "where": "Guidance and earnings quality, Payout vs generation: 'Reserve 510 / 392 = 1.3 quarters (d); the profile says about 1.5'",
-   "note": "Profile break_signals (settled) says about 1.5 quarters. The card shows its own derived 1.3 beside it and discloses the difference; deck p.15 prints reserve about Rs 510 cr and distribution -392. The card does not reopen a fact (the 1.5 is a profile derivation, not a deck figure), so this is a flag only."
+   "where": "Payout vs generation: reserve 510/392 = 1.3 quarters; profile says about 1.5",
+   "note": "Card shows its own derived 1.3 beside the profile's 1.5 and discloses the difference (deck p.15: reserve about Rs 510 cr, distribution 392). Flag only."
   }
  ]
 }

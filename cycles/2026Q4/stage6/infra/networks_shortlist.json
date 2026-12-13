@@ -1,0 +1,15 @@
+{"portfolio": "infra", "group": "networks",
+ "weakest": {"transmission": "INDIGRID", "telecom_towers": "none"},
+ "labels": [
+  {"ticker": "INDIGRID", "kpi_id": "availability", "mark": "A", "label": "company-specific", "evidence": "99.37% vs 99.5% target; POWERGRID 99.81% (H1), ADANIENSOL 99.75%, PGINVIT 99.75% all above; cause GPTL fire 8-Aug-26 (deck p.11)"},
+  {"ticker": "POWERGRID", "kpi_id": "capex_capitalisation", "mark": "A", "label": "cannot label", "evidence": "INDIGRID and PGINVIT not_disclosed; ADANIENSOL prints capex Rs 4,353 cr only, no capitalisation or guide"}
+ ],
+ "cycle_call": {
+  "transmission": {"phase": "build-out (proposed reading)", "numbers": "POWERGRID works in hand Rs 2.20 lakh cr = 7.3-8.8 years of FY27 capitalisation guide (d); H1 capitalisation Rs 9,300 cr vs 3,888 cr py (+139%, d); ADANIENSOL 2 TBCB wins Q2; macro not available"},
+  "telecom_towers": {"phase": "flat", "numbers": "revenue +4.0% YoY, EBITDA margin -1.9 pp, PAT -2.5% YoY (screener, Sep 2026); net macro tenancy adds 7,903 (broker p.7, 2026-10-28); macro not available"}},
+ "shortlist": [
+  {"ticker": "ADANIENSOL", "subsector": "transmission", "status": "eligible", "banner": "", "vs_weakest": "INDIGRID", "reason": "funnel default kept; fundamentals rank 2 of 4 (top half): 2 TBCB wins, availability 99.75%, leverage 3.63x printed; capitalisation not printed"},
+  {"ticker": "INDUSTOWER", "subsector": "telecom_towers", "status": "eligible", "banner": "", "vs_weakest": "INDIGRID", "reason": "funnel default kept; rank 1 of 1; sub-sector with no holding; measured against group weakest INDIGRID; thin KPIs"}
+ ],
+ "dropped": [{"ticker": "PGINVIT", "reason": "rank 4 of 4 on fundamentals; capex and wins not_disclosed, two definition_changed rows; not a funnel default"}],
+ "d_items": []}

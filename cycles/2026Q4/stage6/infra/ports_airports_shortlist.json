@@ -1,0 +1,15 @@
+{"portfolio": "infra", "group": "ports_airports",
+ "weakest": {"ports": "JSWINFRA", "airports": "none"},
+ "labels": [
+  {"ticker": "JSWINFRA", "kpi_id": "ebitda_margin_per_tonne", "mark": "R", "label": "company-specific", "evidence": "Consolidated EBITDA margin Sep 2026 vs Sep 2025: ADANIPORTS +1.7 pp, GPPL +3.0 pp, JSWINFRA -2.7 pp (peer_pnl, screener, pulled 2026-12-09); card port margin 49.4% vs 53.1%. KPI rows have no py for peers, so the P&L basis was used."},
+  {"ticker": "ADANIPORTS", "kpi_id": "ebitda_margin_per_tonne", "mark": "A", "label": "cannot label", "evidence": "A rests on domestic margin 72.5% vs 74% pq; peers' ports-level margins have no pq or py and bases differ."},
+  {"ticker": "ADANIPORTS", "kpi_id": "capacity_additions", "mark": "A", "label": "cannot label", "evidence": "JSWINFRA and GPPL capacity rows are not_disclosed."},
+  {"ticker": "JSWINFRA", "kpi_id": "cargo_volume", "mark": "A", "label": "cannot label", "evidence": "ADANIPORTS and GPPL cargo rows are not_disclosed."}],
+ "cycle_call": {
+  "ports": {"phase": "mixed, leaning expansion (proposed note phase names); margin strain at JSWINFRA", "numbers": "Peer median revenue YoY +17.0%; median EBITDA margin 60.0% vs 58.3% a year ago (n=3, Sep 2026, workbook 2026-12-10); JSWINFRA cargo +1.7% total, India +8%. Macro not available."},
+  "airports": {"phase": "flat to weakening, single name only", "numbers": "GMRAIRPORT passengers +1% YoY, LFL -3% (broker p.1, 2026-10-29); EBITDA margin 36.1% vs 39.4% (-3.3 pp, d); revenue +11.7%. Macro not available."}},
+ "shortlist": [
+  {"ticker": "GMRAIRPORT", "subsector": "airports", "status": "override", "banner": "⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.32 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.", "vs_weakest": "JSWINFRA", "reason": "Rank 1 of 1 in airports (top half); no holding in the sub-sector, so measured against the group's weakest holding. ⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.32 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09."}],
+ "dropped": [
+  {"ticker": "GPPL", "reason": "Funnel default, but rank 3 of 3 in my own ports ranking (top half needs rank <= 2): 3 of 4 shared KPIs not_disclosed. No other eligible or override ports name in the funnel to swap in, so the ports slot is empty."}],
+ "d_items": []}

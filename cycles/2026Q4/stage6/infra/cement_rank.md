@@ -1,51 +1,39 @@
-# Infra (SCTR_0005) / cement: ranking, weakest holding, shortlist, D-items. Q2FY27, cycle 2026Q4
+# Infra / `cement`: ranking and shortlist, Q2FY27 (cycle 2026Q4)
 
-Inputs: `cement_view.md` (same folder) and the pack `cycles/2026Q4/review/packs/infra/cement.md`. (d) = computed here. No weights are suggested.
+Source: pack `cycles/2026Q4/review/packs/infra/cement.md`; (d) = derived here. No weights. Valuation is a context column, never a mark, never a rank input.
 
-## 1. Ranking on fundamentals, sub-sector cement
+## Rule used
+Note section 5, **proposed (not approved)**: (1) volume growth vs industry; (2) EBITDA per tonne vs same quarter last year; (3) cost per tonne trend; (4) net debt / EBITDA. Applied as: average of two ordinal ranks, volume YoY % (rank 1 = highest) and EBITDA margin change in pp YoY from the peer P&L (used as the year-on-year proxy because EBITDA/t prior year is printed for only 5 names). Criteria 3 and 4 cannot rank: no peer has a prior-period cost per tonne, and no peer has a like-for-like net debt/EBITDA. Industry growth is printed for UltraTech and SHREECEM only, so volume is compared peer to peer. Ties: lower average first; a single-criterion name sits below equal averages. Left out: GRASIM (holding company valued in parts, design 7a; its cement rows repeat UltraTech's). No peer is blocked.
 
-Rule: the note's section 5 rule, **proposed, not approved** ((1) volume growth vs industry; (2) EBITDA per tonne vs same quarter last year; (3) cost per tonne trend; (4) net debt / EBITDA). Used here:
-- Criterion 1: Q2FY27 YoY volume growth as printed (bases differ: JKCEMENT grey+white, SHREECEM and INDIACEM domestic, JSWCEMENT total, the override name cement+clinker).
-- Criterion 2: EBITDA margin change YoY in pp (peer P&L, pack workbook 2), used for every name because a year-ago EBITDA/t is printed for only 6 names. It is a proxy for EBITDA/t, not the same item.
-- Criteria 3 and 4 are not used: cost per tonne has no prior period on peer rows, and net debt / EBITDA has mixed bases and missing comparators (see the view). Net debt direction is shown in the view, not scored.
-- Method: rank on 1 and on 2 (ties share the average rank); order by the sum, lowest first. Indicative only, bases differ; no rank is claimed across a gap of 1 to 2 places.
-Left out: GRASIM (holding company, kept out of rankings as the pack marks it; its cement rows repeat UltraTech's); ACC (no KPI rows yet, profile pending a rebuild; P&L only: margin -7.1 pp, revenue -5.3% YoY); AMBUJACEM is ranked last on criterion 1 because only a volume level (16.5 MnT) is in the pack, no growth rate (no data, not a judgement). No peer is blocked. STARCEMENT ⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09. is ranked (override names are included in the peer ranges).
+| rank | ticker | status | vol rank | margin-chg rank | average (d) | key fundamentals | EV/EBITDA TTM | P/E on 5y avg EPS |
+|---|---|---|---|---|---|---|---|---|
+| 1 | INDIACEM | eligible | 4 (+16.2%) | 1 (+5.3 pp, low base 7.3%) | 2.5 | EBITDA/t 510; revenue +2.2%; net debt +25.2%; utilisation not_disclosed | n/m | n/m |
+| 2 | JKCEMENT | eligible | 2 (+19%) | 4 (-1.2 pp) | 3.0 | EBITDA/t 852 standalone; net debt +35.6%; bases plant/standalone | 28.23 | 56.76 |
+| 3 | ULTRACEMCO (held) | held | 5 (+12.9%) | 2 (+0.2 pp) | 3.5 | EBITDA/t 974 (+60 YoY); net debt +41.6%; util 71% | 21.62 | 55.47 |
+| 4 | SHREECEM | eligible | 3 (+17.8%) | 5 (-3.3 pp) | 4.0 | EBITDA/t 912 (-15.3%); net cash | 47.47 | 53.48 |
+| 5 | JSWCEMENT | eligible | 1 (+26.1%) | 8 (-4.2 pp) | 4.5 | EBITDA/t 708; volume includes GGBS | n/m | 142.7 (outlier) |
+| 6 | NUVOCO | eligible | 6.5 (+9%) | 3 (-0.3 pp) | 4.75 | EBITDA/t, utilisation, realisation not_disclosed | 18.81 | 75.09 |
+| 7 | RAMCOCEM | eligible | 6.5 (+9%) | 6.5 (-4.1 pp) | 6.5 | EBITDA/t 669; util 72% | 33.16 | 46.34 |
+| 8 | JKLAKSHMI | eligible | 9 (+5%) | 6.5 (-4.1 pp) | 7.75 | EBITDA/t 517 (-29.4%) | 11.63 | 15.49 |
+| 9 | BIRLACORPN | eligible | 8 (+7%) | 9 (-4.4 pp) | 8.5 | EBITDA/t 502 (-30%) | 8.78 | 17.76 |
+| 10 | STARCEMENT | override | 11 (+2%) | 10 (-5.0 pp) | 10.5 | EBITDA/t 1,372; util, net debt not_disclosed | 12.97 | 25.95 |
+| 11 | DALBHARAT | eligible | 10 (+3%) | 12 (-6.6 pp) | 11.0 | EBITDA/t 698; PAT negative | 17.64 | 26.72 |
+| 12 | AMBUJACEM | eligible | n/a (level only) | 11 (-5.4 pp) | 11 (one criterion) | EBITDA/t 770 (-27.4%); debt free | 34.37 | n/m |
+| 13 | ACC | eligible | n/a (no row) | 13 (-7.1 pp) | 13 (one criterion) | no KPI rows; revenue -5.3%, PAT -91.7% | 12.36 | n/m |
 
-Valuation sits beside the rank, as context only (never a mark, never moves a rank). Main method EV/EBITDA (TTM) with cross-check P/E on 5-year average EPS (note section 4; EV per tonne not computed, capacity not in valuation inputs). Source: pack workbook 3, market cap 2026-12-02. n/m = not meaningful.
+STARCEMENT, on every line: ⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09. GRASIM for reference only (outside ranges): EV/EBITDA 10.39, P/E 5y 35.6 (workbook 3, 2-Dec-2026). EV per tonne (the cross-check) is not in the valuation matrix: not available. Valuation date 2026-12-02; the ranking is only as good as two criteria, and the margin proxy comes from screener.in P&L (2026-12-10), not decks.
 
-| fundamentals rank | ticker | vol YoY (rank) | margin pp YoY (rank) | sum | EV/EBITDA TTM | P/E on 5y avg EPS | status |
-|---|---|---|---|---|---|---|---|
-| 1 | INDIACEM | +16.2% (4) | +5.3 (1) | 5 | n/m | n/m | eligible |
-| 2 | JKCEMENT | +19% (2) | -1.2 (4) | 6 | 28.23x | 56.76x | eligible |
-| 3 | ULTRACEMCO (held) | +12.9% (5) | +0.2 (2) | 7 | 21.62x | 55.47x | held |
-| 4 | SHREECEM | +17.8% (3) | -3.3 (5) | 8 | 47.47x | 53.48x | eligible |
-| 5 | JSWCEMENT | +26.1% (1) | -4.2 (8) | 9 | n/m | 142.70x | eligible |
-| 6 | NUVOCO | +9% (6.5) | -0.3 (3) | 9.5 | 18.81x | 75.09x | eligible |
-| 7 | RAMCOCEM | +9% (6.5) | -4.1 (6.5) | 13 | 33.16x | 46.34x | eligible |
-| 8 | JKLAKSHMI | +5% (9) | -4.1 (6.5) | 15.5 | 11.63x | 15.49x | eligible |
-| 9 | BIRLACORPN | +7% (8) | -4.4 (9) | 17 | 8.78x | 17.76x | eligible |
-| 10 | STARCEMENT ⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09. | +2% (11) | -5.0 (10) | 21 | 12.97x | 25.95x | override |
-| 11 | DALBHARAT | +3% (10) | -6.6 (12) | 22 | 17.64x | 26.72x | eligible |
-| 12 | AMBUJACEM | no growth rate (12) | -5.4 (11) | 23 | 34.37x | n/m | eligible |
-| not ranked | GRASIM (holding co.) | +12.9% | +0.2 | n/a | 10.39x (out of range) | 35.60x (out of range) | eligible |
-| not ranked | ACC (no KPI rows) | n/a | -7.1 | n/a | 12.36x | n/m | eligible |
+## Weakest holding per sub-sector
+- **cement: ULTRACEMCO** (the only holding in the group). Card marks: EBITDA per tonne R (Rs 974 against its own Q1 guide), net debt A (+41.6% since Mar-26), against G on volume and capacity additions. Card call HOLD-REVIEW. Within the group it ranks 3 of 13 on the fundamentals above.
 
-Peer ranges used as context (pack, n as shown there): EV/EBITDA 8.78x to 47.47x, median 18.81x (n=11); P/E on 5-year average EPS 15.49x to 142.70x, median 49.91x (n=10). GRASIM is outside both ranges.
-Caution: INDIACEM's top rank comes from a low base (margin 7.3% a year ago, 12.6% now) and its net debt rose 25.2% (d) since Mar-26; JSWCEMENT's volume includes new grinding capacity; ranks 1 to 3 are within 2 sum points.
+## Shortlist (wave-2 cards; max 2 per sub-sector, single sub-sector group)
+Funnel default: NUVOCO, GRASIM.
+- **INDIACEM** (eligible), vs ULTRACEMCO: swapped in; own fundamentals rank 1 of 13 (volume +16.2%, margin +5.3 pp YoY from a low base, one of two peers with margin up). Caveats for the card: EBITDA/t only Rs 510, net debt +25.2%, capacity-addition row definition_changed.
+- **JKCEMENT** (eligible), vs ULTRACEMCO: swapped in; own rank 2 of 13 (volume +19%, margin -1.2 pp, EBITDA/t Rs 852 standalone, data on most shared KPIs). Bases differ (standalone; plant-level utilisation).
 
-## 2. Weakest holding per sub-sector
-- cement: **ULTRACEMCO** (the only holding). From the card marks (not price): no R mark; core marks G 2, A 4. The weakest lines are A marks on EBITDA per tonne (Rs 974 against a Q1 guide that implied about Rs 1,060 or more), net debt (+41.6% since Mar-26) and realisation and cost per tonne (fuel +12% QoQ). The card's checker verdict in the pack is fail (3 issues): not resolved here.
+Dropped:
+- **GRASIM** (funnel default): holding company, not ranked (design 7a), cement rows repeat UltraTech's, so cannot rank top half in my ranking.
+- **NUVOCO** (funnel default): own rank 6 of 13 (top half is 7, so the rank rule alone would keep it), swapped out because three of six shared KPIs (EBITDA/t, utilisation, realisation) are not_disclosed and net debt is a lower bound, so wave-2 marks would rest on little; the better-ranked INDIACEM and JKCEMENT have fuller data. The manager can restore it. Next in line if either drops: SHREECEM (rank 4).
 
-## 3. Shortlist for wave-2 cards (max 3 per group, max 2 per sub-sector; one sub-sector, so max 2)
-Funnel default: NUVOCO, GRASIM. Both are measured against ULTRACEMCO (the weakest holding).
-
-| ticker | sub-sector | status | vs weakest | reason |
-|---|---|---|---|---|
-| NUVOCO | cement | eligible (kept from funnel default) | ULTRACEMCO | Funnel rank 1 (score 60.5). Fundamentals rank 6: volume +9%, margin about flat YoY (-0.3 pp, vs the group median -2.8 pp); EBITDA/t, utilisation and realisation are not_disclosed, so its card must read the deck. |
-| JKCEMENT | cement | eligible (swapped in for GRASIM) | ULTRACEMCO | Funnel rank 6. Fundamentals rank 2: volume +19% vs UltraTech +12.9% and EBITDA per tonne Rs 852 (standalone) in a group where margin fell. Different bases (grey+white, standalone), so the card must test it. |
-
-Dropped from the funnel default: GRASIM: a holding company valued in parts, kept out of rankings (design 7a), and its cement rows are the same figures as UltraTech's (974 Rs/t, +12.9%, 5,176 Rs/t, 4.6 mtpa), so it is not an independent peer.
-Not shortlisted: STARCEMENT ⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_gt100 2.49 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09. was not a default and ranks 10th; no blocked name is in the group.
-
-## 4. D-items
-None. The card's call is HOLD because no core KPI is R. The only KPI labelled sector-wide is net_debt (A); the card's net-debt trigger is a REVIEW trigger (not EXIT or HOLD-REVIEW) and the card itself says no EXIT trigger rests on a shared KPI. Flagged for the manager in view question 1: the net-debt rise is the group's pattern, so the REVIEW trigger on net debt (card trigger 2) would fire on sector-wide movement. Labels `mixed` (ebitda_per_tonne) and `cannot label` (capacity_utilisation, realisation_cost_per_tonne) are also not triggers or the basis of the HOLD, so they are not listed as D-items.
+## D-items
+None. Only `sector-wide` labels make D-items. The one sector-wide label (net_debt, A) is not what the card's call rests on: the call and the rule result rest on ebitda_per_tonne (R), labelled mixed (one-line note in the view, section 2). Rule line, for the record: HOLD-REVIEW, "one core KPI R". The net-debt REVIEW trigger on the card is a future watch item, flagged in the view and left to the manager.

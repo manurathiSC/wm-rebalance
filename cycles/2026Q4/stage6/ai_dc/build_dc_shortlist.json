@@ -1,0 +1,17 @@
+{"portfolio":"ai_dc","group":"build_dc",
+ "weakest":{"dc_platforms":"ANANTRAJ","construction_mep":"TECHNOE"},
+ "labels":[
+  {"ticker":"ANANTRAJ","kpi_id":"dc_capacity_mw","mark":"A","label":"cannot label","evidence":"peers print different measures (ADANIENT 94.6 MW operational, RELIANCE 44 MW under completion, LODHA planned GW); no peer prints delivery vs its own dated plan on one basis"},
+  {"ticker":"ANANTRAJ","kpi_id":"dc_capex_funding","mark":"A","label":"cannot label","evidence":"RELIANCE not_disclosed; ADANIENT ratio only; LODHA US$ 6 mn per MW vs ANANTRAJ Rs 4,500 cr for 50 MW; ANANTRAJ funding split not printed"},
+  {"ticker":"TECHNOE","kpi_id":"own_dc_assets_mw","mark":"A","label":"cannot label","evidence":"only LT prints a MW figure (30 MW, status unclear); KEC and POWERMECH not_disclosed"}],
+ "cycle_call":{
+  "dc_platforms":{"phase":"strengthening on demand, unproven on delivery","numbers":"peer median revenue +23.7% YoY, EBITDA margin 23.5% vs 22.3% (n=4, Sep-26); 1.2 GW (ADANIENT) and 1+ GW (LODHA) contracted vs 28 / 94.6 MW operational; macro not available"},
+  "construction_mep":{"phase":"mixed: volume strong, margins easing","numbers":"peer median EBITDA margin 11.1% vs 12.2%; revenue +22.9%, PAT +20.0% YoY (n=4, Sep-26); no DC order value at any peer; macro not available"}},
+ "shortlist":[
+  {"ticker":"ADANIENT","subsector":"dc_platforms","status":"eligible","banner":"","vs_weakest":"ANANTRAJ","reason":"fundamentals rank 1 of 4; swapped in for RELIANCE (rank 4 of 4, DC KPIs not_disclosed); 94.6 MW operational, 1.2 GW contracted"},
+  {"ticker":"LODHA","subsector":"dc_platforms","status":"override","banner":"⚠ OVERRIDE: fails mf_sdp_check_all_cap (mf_shareholding_top100 0.73 vs cut-off 2.5); allowed as a candidate by the manager on 2026-12-09.","vs_weakest":"ANANTRAJ","reason":"fundamentals rank 2 of 4; 1+ GW contracted with named customers (deck p.5); no operational MW or DC revenue"},
+  {"ticker":"POWERMECH","subsector":"construction_mep","status":"eligible","banner":"","vs_weakest":"TECHNOE","reason":"fundamentals rank 2 of 4; revenue +30.0% YoY, margin -0.9 pp vs LT -1.3 pp; DC KPIs not_disclosed"}],
+ "dropped":[
+  {"ticker":"RELIANCE","reason":"funnel default, rank 4 of 4 in dc_platforms, outside top half"},
+  {"ticker":"LT","reason":"funnel default, rank 3 of 4 in construction_mep, outside top half; group cap of 3 full; KEC (rank 4) not swapped in"}],
+ "d_items":[]}

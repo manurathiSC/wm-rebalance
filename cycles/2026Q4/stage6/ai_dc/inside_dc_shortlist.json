@@ -1,0 +1,107 @@
+{
+ "portfolio": "ai_dc",
+ "group": "inside_dc",
+ "weakest": {
+  "cooling": "BLUESTARCO",
+  "compute_it": "NETWEB",
+  "connectivity": "BHARTIARTL"
+ },
+ "labels": [
+  {
+   "ticker": "BLUESTARCO",
+   "kpi_id": "dc_cooling_orders",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "KRN reports DC revenue (Rs 180 cr H1), not orders; VOLTAS not_disclosed; no comparable peer series."
+  },
+  {
+   "ticker": "BLUESTARCO",
+   "kpi_id": "segment_growth_margin",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "KRN not_disclosed; VOLTAS gives only a Segment B net margin 2.5%-3% with no prior; group EBITDA margin -0.6pp (BLUESTARCO), -4.3pp (KRN), +1.8pp (VOLTAS) is a different measure."
+  },
+  {
+   "ticker": "BBOX",
+   "kpi_id": "gross_ebitda_margin",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "BBOX gross 29.6% vs 30.2%; peers print EBITDA (NETWEB, ESDS) or gross with no prior (LTTS); EBITDA margin YoY BBOX +0.0pp, NETWEB +0.1pp, LTTS +1.8pp."
+  },
+  {
+   "ticker": "BBOX",
+   "kpi_id": "receivable_days_concentration",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "BBOX days derived 42.8; peers DSO 62/82/78, single level, no trend, different basis."
+  },
+  {
+   "ticker": "NETWEB",
+   "kpi_id": "gross_ebitda_margin",
+   "mark": "A",
+   "label": "mixed",
+   "evidence": "Flat 14.9% vs 15.0%; BBOX flat (+0.0pp), LTTS +1.8pp, ESDS no YoY (peer P&L Sep-26). Banner: HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90)"
+  },
+  {
+   "ticker": "NETWEB",
+   "kpi_id": "receivable_days_concentration",
+   "mark": "A",
+   "label": "company-specific",
+   "evidence": "Top 10 85.2% (top 5 76.5% vs 62.2% FY26) vs BBOX top 10 48%, LTTS 26.7% LTM; peer DSO 78-82 vs NETWEB 62; level comparison only, no peer trend. Banner: HOLD-REVIEW: fails liquidity_check_pass (liq_perc_days 88.14 vs cut-off 90)"
+  },
+  {
+   "ticker": "BHARTIARTL",
+   "kpi_id": "dc_enterprise_revenue",
+   "mark": "A",
+   "label": "cannot label",
+   "evidence": "HFCL, RAILTEL, STLTECH, TATACOMM all not_disclosed on DC/enterprise revenue (HFCL, STLTECH and RAILTEL are overrides, see shortlist banners)."
+  }
+ ],
+ "cycle_call": {
+  "cooling": {
+   "phase": "mixed: DC demand strengthening, margins weakening",
+   "numbers": "Peer median revenue +21.0%, EBITDA margin 6.9% vs 7.5% (n=3, Sep-26); Blue Star DC orders about Rs 2,000 cr, FY27 target Rs 4,000 cr; KRN DC revenue Rs 116 cr vs Rs 18 cr, margin -4.3pp. Macro not available."
+  },
+  "compute_it": {
+   "phase": "strengthening on billings; order-book growth slower than billing at NETWEB",
+   "numbers": "Revenue YoY NETWEB +335.2%, BBOX +22.1%, LTTS +12.1%; BBOX backlog +10.0% QoQ, +88% YoY; NETWEB order book +4.9% QoQ vs revenue +61% QoQ (d), L1 -23.1%. Macro not available."
+  },
+  "connectivity": {
+   "phase": "equipment makers strengthening; telcos steady; DC link at the telco unmeasured",
+   "numbers": "HFCL revenue +143.7%, margin +6.6pp; STLTECH +144.6%, +19.6pp; order books Rs 28,911 cr and Rs 35,274 cr; BHARTIARTL revenue +16.7%, margin 57.4% (+0.7pp), Nxtra 200-250 MW no prior. Macro not available."
+  }
+ },
+ "shortlist": [
+  {
+   "ticker": "STLTECH",
+   "subsector": "connectivity",
+   "status": "override",
+   "banner": "⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09.",
+   "vs_weakest": "BHARTIARTL",
+   "reason": "Funnel default kept; own fundamentals rank 1 of 5 in connectivity (top-half limit 3): order book Rs 35,274 cr (about 3.5x Q2 revenue annualised, d), revenue +144.6%, margin +19.6pp; three margin definitions in the pack (27.1%-33.5%). ⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09."
+  },
+  {
+   "ticker": "HFCL",
+   "subsector": "connectivity",
+   "status": "override",
+   "banner": "⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09.",
+   "vs_weakest": "BHARTIARTL",
+   "reason": "Funnel default kept; own fundamentals rank 2 of 5 in connectivity (top-half limit 3): order book Rs 28,911 cr (about 2.8x, d), revenue +143.7%, margin +6.6pp to 24.8%; DC revenue not_disclosed. ⚠ OVERRIDE: fails asm_flag (IN ASM); allowed as a candidate by the manager on 2026-12-09."
+  }
+ ],
+ "dropped": [
+  {
+   "ticker": "VOLTAS",
+   "reason": "Funnel default; own rank 3 of 3 in cooling (top-half limit 2): DC orders and capacity not_disclosed; no other eligible cooling name to swap in."
+  },
+  {
+   "ticker": "LTTS",
+   "reason": "Funnel default; own rank 3 of 4 in compute_it (limit 2): order book not_disclosed, AI-led about 9.5% of revenue; the only other eligible name (ESDS) ranks 4, so no swap."
+  },
+  {
+   "ticker": "ESDS",
+   "reason": "Funnel default; own rank 4 of 4 in compute_it (limit 2): shared KPIs mostly not_disclosed (no AI/GPU revenue, no order book, no YoY data)."
+  }
+ ],
+ "d_items": []
+}

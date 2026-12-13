@@ -29,12 +29,17 @@ export const meta = {
 //                  Absent: the old behaviour (check_all decides).
 // args.check_note  optional text appended to every checker prompt (e.g. "the 'valuation method proposed' line is not an issue:
 //                  the valuation blocks were approved after these cards were written").
+// args.fix_only    wave1, optional [tickers], each also in reuse_cards: the first-pass check already FAILED and its file
+//                  (cycles/<c>/checks/<T>.json) is on disk; start no checker, go straight to one fix + one recheck.
+//                  For a run stopped by the spend limit during the fix rounds (R3, 12-Dec-2026). The caller checks the files.
 // Order (map steps 11-13, 10-Dec): packs and kpi_values.csv exist BEFORE this runs (rebal.py card-pack / kpi-fetch). Cards do not
 // read a sub-sector view; the sub-sector agent reads the workbook + note + its group's cards (it builds its own pack first).
 const A = args || {}
 const CHECK_ALL = A.check_all !== false
 const SKIP_CHECKS = A.skip_checks === true
 const REUSE = new Set(A.reuse_cards || [])
+const FIX_ONLY = new Set(A.fix_only || [])
+for (const t of FIX_ONLY) if (!REUSE.has(t)) throw new Error(`fix_only ticker ${t} must also be in reuse_cards`)
 const plan = A.plan
 if (!plan || !plan.cycle) throw new Error('args.plan is missing: pass the JSON of cycles/<c>/review/plan.json')
 const C = plan.cycle, Q = plan.results_quarter, ROOT = plan.root
@@ -102,7 +107,10 @@ async function cardAndCheck(s, lenses, phase) {
   if (!card) return { ticker: s.ticker, card: null, check: null }
   let check = null
   if (!SKIP_CHECKS && (CHECK_ALL || card.needs_check)) {
-    check = await agent(checkPrompt(s.ticker, false), { label: `check:${s.ticker}`, phase: 'Check', schema: CHECK, model: CARD_MODEL })
+    // fix_only: the first-pass check already failed and is on disk (checks/<T>.json); go straight to fix + recheck
+    check = FIX_ONLY.has(s.ticker)
+      ? { verdict: 'fail', from_disk: true }
+      : await agent(checkPrompt(s.ticker, false), { label: `check:${s.ticker}`, phase: 'Check', schema: CHECK, model: CARD_MODEL })
     if (check && check.verdict === 'fail') {
       await agent(fixPrompt(s.ticker), { label: `fix:${s.ticker}`, phase: 'Check', schema: SUMMARY, model: CARD_MODEL })
       check = await agent(checkPrompt(s.ticker, true), { label: `recheck:${s.ticker}`, phase: 'Check', schema: CHECK, model: CARD_MODEL })

@@ -153,3 +153,108 @@ Template:
   - DB access timed out from this machine at 17:5x; R8 (`pull`, `card-pack`) needs it.
 - Files: cycles/2026Q4/cards/{BLUESTARCO,SIEMENS,KEI,TDPOWERSYS,SCHNEIDER,TECHNOE}.{md,json},
   cycles/2026Q4/checks/{same 6}.json. Old packs backed up (unchanged) in the session scratchpad only.
+
+## R3 | 2026-12-12 21:50 | done
+- Did: workflow `rebal-review` wave 1, run `wf_59188450-53b`, the 19 tickers in `tickers` and `reuse_cards`, `skip_subsector: true`,
+  `check_note` (the "valuation method proposed" line is not an issue). One run, manager go ("continue").
+  - Pass 1 (about 18:09): 47 agents started, 33 done, **14 refused by the 5-hour spend limit** (12 rechecks + LT and ULTRACEMCO
+    fix agents), about 4.0M Sonnet tokens. Every card got its check file.
+  - Resumed in the same session after the reset (21:43, `resumeFromRunId`): 19 results came from cache; the resume re-ran call 20
+    onwards (28 agents, not just the 14 refused), 0 errors, about 2.06M tokens. **R3 total about 6.1M Sonnet tokens.**
+  - All 19 cards dated 2026-12-11 (none a trial file). The 6 old S2-trial check files (12-11 12:4x) were replaced.
+  - Fix agents rewrote parts of these cards today: ADANIPORTS, ANANTRAJ, APARINDS, BBOX (md), CGPOWER, ENRIN, INDIGRID, JSWINFRA (md),
+    LT, NCC (md), NTPC, POLYCAB, POWERGRID, ULTRACEMCO.
+- Found (calls from the card JSONs after the fix round; check verdict):
+
+  | Stock | Portfolio | Call | Rule | Check |
+  |---|---|---|---|---|
+  | ADANIPORTS | infra | HOLD | HOLD | pass |
+  | ANANTRAJ | ai_dc | HOLD | HOLD | pass |
+  | APARINDS | infra | HOLD-REVIEW | = (core KPI sales_volume R) | pass |
+  | BBOX | ai_dc | HOLD | HOLD | pass |
+  | BHARTIARTL | ai_dc | HOLD | HOLD | pass |
+  | CGPOWER | infra | HOLD | HOLD | pass |
+  | CGPOWER | ai_dc | HOLD-REVIEW | **EXIT** (tier low, no dated DC order) | pass |
+  | CUMMINSIND | ai_dc | HOLD-REVIEW | = (core KPI ebitda_margin R) | pass |
+  | ENRIN | infra | HOLD | HOLD | pass |
+  | GVT&D | ai_dc | HOLD-REVIEW | **EXIT** (tier low: DC under 2% of backlog; US DC order unbooked) | pass |
+  | INDIGRID | infra | HOLD | HOLD | pass |
+  | JSWINFRA | infra | HOLD-REVIEW | = (core KPI ports EBITDA margin R) | pass |
+  | KRN | ai_dc | HOLD | HOLD | pass |
+  | LT | infra | HOLD-REVIEW | = (core KPI ebitda_margin R) | pass |
+  | NCC | infra | HOLD | HOLD | pass |
+  | NETWEB | ai_dc | HOLD-REVIEW | = (hard check: liquidity 88.1 days vs 90) | pass |
+  | NTPC | infra | HOLD-REVIEW | = (core KPI capacity_gw: FY27 addition guide cut 9.5 to about 8 GW) | **fail** |
+  | POLYCAB | infra | HOLD | HOLD | **fail** |
+  | POWERGRID | infra | HOLD | HOLD | pass |
+  | ULTRACEMCO | infra | HOLD-REVIEW | = (core KPI EBITDA/t missed Q1 guide) | **fail** |
+
+  - **Still failing after the fix round (3):**
+    - **POLYCAB (2 issues, call-changing):** ebitda_margin marked A, but it is worse YoY two quarters running (Q1 13.8% vs 14.5%,
+      Q2 14.4% vs 15.8%); the 11-13% band is the W&C segment band, not consolidated. Marked R, one core KPI R gives rule
+      HOLD-REVIEW, so the card's HOLD needs either HOLD-REVIEW or "rule: HOLD-REVIEW" with a reason.
+    - **NTPC (1 issue, wording):** quotes "commissioning expected to commence from June 2027" as deck p.21; the deck says
+      "Commissioning is expected to commence from June 27 onwards." Flag: PL Capital previous TP 421 is unreliable (pack also shows 450).
+    - **ULTRACEMCO (1 issue, mark):** grey power cost marked G on YoY alone (382 to 337); deck p.23 prints QoQ 0.4% (sign not
+      printed), so it should be A. No effect on the call (HOLD-REVIEW stands on EBITDA/t).
+  - New vs the R0 list for G2: GVT&D ai_dc joins CGPOWER, KEI, TECHNOE as HOLD-REVIEW with "rule: EXIT" (theme-fit tier); LT,
+    JSWINFRA, NETWEB, NTPC are HOLD-REVIEW. POLYCAB is eligible in AI & DC but has no ai_dc lens (flag, for the manager).
+- Open:
+  - Manager: re-run the fix agents for POLYCAB, NTPC, ULTRACEMCO (and SCHNEIDER from R2), about 4-8 Sonnet agents, or carry them to
+    G2 as known issues? POLYCAB's is the only one that changes a call.
+  - Wave 1 checks are now complete for all 25 holdings (R2: 6, R3: 19). Failing: SCHNEIDER, NTPC, POLYCAB, ULTRACEMCO.
+- Files: cycles/2026Q4/checks/{the 19}.json; card md/json touched by fix agents as listed above.
+
+## R4 | 2026-12-12 22:00 | done
+- Did: workflow `rebal-review` wave 1, run `wf_1abf2571-b30`, all 25 tickers in `reuse_cards`, `skip_checks: true`, no
+  `skip_subsector`. Manager go ("Go: R4 as written"; the 4 failing cards, SCHNEIDER, NTPC, POLYCAB and ULTRACEMCO, are carried to G2
+  as known issues, not fixed first). 11 Sonnet sub-sector agents, 0 errors, about 1.24M tokens, about 5 min.
+  - All 25 cards were reused; no card or check agent started. renewable_equipment and transport_build got no agent (no holdings).
+  - The 10-Dec S2-trial files `stage6/infra/cement_*` were overwritten (backup in the session scratchpad only).
+- Found: 33 files written (`stage6/<p>/<group>_view.md`, `_rank.md`, `_shortlist.json` for all 11 groups). The shortlists have
+  27 entries for 27 distinct tickers (infra 16, ai_dc 11). All are within the caps (3 per group, 2 per sub-sector).
+
+  | Portfolio / group | Weakest holding (per sub-sector) | Shortlist (vs weakest) | Phase headline |
+  |---|---|---|---|
+  | infra / generation | power_generation NTPC | NHPC, ADANIPOWER, ACMESOLAR (renewable_ipp) | earnings strengthening, commissioning mixed |
+  | infra / networks | transmission INDIGRID | ADANIENSOL, INDUSTOWER (telecom_towers) | transmission build-out; towers flat |
+  | infra / electrical_equipment | heavy_electrical SIEMENS | GVT&D, TARIL (override), ELECON (capital_goods) | upcycle on demand, margin-peak watch |
+  | infra / cables_wires | APARINDS | RRKABEL, DIACABS (swapped in for FINCABLES) | strong demand, margin mixed |
+  | infra / epc | epc LT | CEMPRO, WELENT (swapped in for ENGINERSIN), WABAG (water) | healthy volume, softer margin |
+  | infra / ports_airports | ports JSWINFRA | GMRAIRPORT (override) | ports mixed; airports flat to weak |
+  | infra / cement | ULTRACEMCO | INDIACEM (in for GRASIM), JKCEMENT (in for NUVOCO) | volume strong, margins and profit weak |
+  | ai_dc / build_dc | dc_platforms ANANTRAJ; construction_mep TECHNOE | ADANIENT, LODHA (override), POWERMECH | DC demand strengthening, delivery unproven |
+  | ai_dc / power_for_dc | power_backup CUMMINSIND | KIRLOSENG, POWERICA, SUZLON (renewable_power_for_dc) | power_backup weakening on margin |
+  | ai_dc / electrical_dc | electrical_infra SCHNEIDER; cables KEI | APARINDS (cables), MARINE (override), POWERINDIA | orders upcycle, margin not confirming |
+  | ai_dc / inside_dc | cooling BLUESTARCO; compute_it NETWEB; connectivity BHARTIARTL | STLTECH (override), HFCL (override), both connectivity | mixed: DC demand up, cooling margins down |
+
+  - **D-items: 1** (only sector-wide labels become D-items, S2 decision 6). power_for_dc, CUMMINSIND ebitda_margin R, labelled
+    sector-wide (KIRLOSENG -4.8 pp, TATAPOWER -2.5 pp, POWERICA -0.6 pp YoY). Question: "Same fall across the group: hold the
+    call, or treat as the sector's cycle?"
+  - Labels on the other holding R marks: SIEMENS, LT, SCHNEIDER and ULTRACEMCO are "mixed"; APARINDS and JSWINFRA are "company-specific";
+    NTPC capacity_gw is "cannot label".
+  - 6 override names on the shortlist (manager allowed them 2026-12-09): TARIL, GMRAIRPORT, LODHA and MARINE fail mf_sdp_check_all_cap;
+    STLTECH and HFCL fail asm_flag. **LODHA's and MARINE's shortlist reasons do not carry the banner text**. Their status is
+    `override`. R6 and the wave-2 cards must show the banner from `stage1/ai_dc/candidate_status.csv`.
+  - Cross-portfolio names: GVT&D (held in ai_dc) is an infra candidate; APARINDS (held in infra) is an ai_dc candidate.
+  - Many phase readings say "(proposed)" or note that the sub-sector note's current reading is not set. Every group reports
+    "macro not available" (S2 decision).
+- Open:
+  - R6 profile flags to check: INDIACEM (its concall is UltraTech's) and WELENT (investor-day deck) are both shortlisted. ACC is not.
+  - inside_dc shortlist is two connectivity names only (both ASM overrides); no cooling or compute_it candidate. For the manager at R6.
+  - The 4 failing cards from R2 and R3 (SCHNEIDER, NTPC, POLYCAB and ULTRACEMCO) go to G2 (R5) as known issues. POLYCAB's call is the one that could change.
+- Files: cycles/2026Q4/stage6/{infra,ai_dc}/*_{view,rank}.md and *_shortlist.json (33 files); cycles/2026Q4/review/packs/{infra,ai_dc}/<group>.md
+  (rebuilt by the agents' step 0).
+
+## R5 | 2026-12-12 | waiting for manager (G2 sign-off)
+- Did: no agents. `assemble` for both portfolios (infra 15 cards -> `scorecards_SCTR_0005_Q2FY27.md`; ai_dc 14 cards ->
+  `scorecards_SCNM_0027_Q2FY27.md`). Wrote `cycles/2026Q4/review/G2_summary.md` from the card JSONs: one line per holding (29 lines for
+  25 stocks), plus open items.
+- Found: infra 9 HOLD / 6 HOLD-REVIEW; ai_dc 6 HOLD / 8 HOLD-REVIEW, 4 of them "rule: EXIT" (CGPOWER, GVT&D, KEI, TECHNOE). 21 of 25
+  checks pass; 4 fail (NTPC, POLYCAB, ULTRACEMCO, SCHNEIDER). Only banner on a held name: NETWEB (liquidity 88.14 vs 90). No banner in
+  `candidate_status.csv` for TDPOWERSYS, KRN, BBOX (P12).
+- Open: manager signs G2 after the 9 open items at the bottom of the page; mainly the 4 "rule: EXIT" lines, BHARTIARTL tier basis,
+  POLYCAB's call (margin R would give HOLD-REVIEW), and whether to re-run the 4 failing cards. G2 not signed yet:
+  `approvals.yaml` `G2_holdings` left blank.
+- Files: cycles/2026Q4/review/G2_summary.md; infra_tracker/rebalance_2026Q4/report/scorecards_SCTR_0005_Q2FY27.md;
+  ai_dc_theme/rebalance_2026Q4/report/scorecards_SCNM_0027_Q2FY27.md.
