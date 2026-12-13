@@ -1,0 +1,23 @@
+[
+ {
+  "ticker": "ADANIPOWER",
+  "field": "kpi:regulated_equity",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "ADANIPOWER",
+  "field": "kpi:receivable_days",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "ADANIPOWER",
+  "field": "ppt_s3",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in PDF (raw text)"
+ }
+]

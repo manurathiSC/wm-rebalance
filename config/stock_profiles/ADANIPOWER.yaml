@@ -1,5 +1,7 @@
 ticker: ADANIPOWER
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/ADANIPOWER/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (USD basis)", doc_date: 2026-11-17}
@@ -53,7 +55,9 @@ guidance:
   - {item: "Bids", status: given, value: "Uttar Pradesh bids submitted; West Bengal (1,600 MW) and Rajasthan submissions in the first week of next month (subject to holiday delays)", perimeter: "state PPA bids", source: "concall: Plan_ADANIPOWER_Q2FY27 (bid bullets)"}
   - {item: "Hydro in Bhutan", status: given, value: "5,000 MW MoU; shareholders agreement signed for 1,340 MW", perimeter: "Bhutan SPVs (APL 49%)", source: "deck p.25; concall: Plan_ADANIPOWER_Q2FY27 (hydro bullet)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ev_per_mw]

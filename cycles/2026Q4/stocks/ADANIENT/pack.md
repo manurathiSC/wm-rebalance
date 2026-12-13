@@ -1,10 +1,199 @@
 # ADANIENT: evidence pack, Q2FY27 (cycle 2026Q4; verbatim extracts, no synthesis)
 
-**Gaps this cycle:** broker (none this quarter); ppt (not posted)
+**Gaps this cycle:** broker (none this quarter); ppt (missing)
 
-**Adani Enterprises Limited**. Built 2026-12-09 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ADANIENT/`.
+**Adani Enterprises Limited**. Built 2026-12-13 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/ADANIENT/`.
 
 - **ai_dc** (SCNM_0027): universe; sub-sector **dc_platforms** (from universe.csv)
+
+## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/ADANIENT.yaml`)
+
+Profile status: **approved** (approved 2026-12-13); valuation section status: **approved**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+**Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
+
+```yaml
+ticker: ADANIENT
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
+built_on: 2026-12-10
+# No deck and no broker report in the pack (MISSING). Every figure below is from the concall summary files only; treat as unverified against a deck.
+sources_used:
+  - {path: "cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/OverallSummary_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.txt", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json", kind: concall_summary, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Neg_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json", kind: concall_summary, period: "Q2 FY27", doc_date: 2026-11-03}
+  - {path: "cycles/2026Q4/stocks/ADANIENT/concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json", kind: concall_summary, period: "Q2 FY27 / FY27-FY30 outlook", doc_date: 2026-11-03}
+business_type: volume_asset_owner
+template_fit: does_not_fit
+template_fit_reason: "Conglomerate with no single label. Airports (largest disclosed EBITDA share, about 27 per cent of H1 EBITDA) fit volume_asset_owner. Data centres (lease-rental on hyperscaler off-take) fit contracted_cash_flow. Solar and wind manufacturing fit policy_protected_manufacturer. Copper and PVC fit commodity_converter. Roads (toll and annuity) and mining services fit neither cleanly. No revenue split in the pack. Stake structure (AAHL, AdaniConneX ownership) not in the pack, so holding_company is not set."
+template_fit_source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Overall summary"
+segments:
+  - {name: "Airports (Adani Airport Holdings; Navi Mumbai International Airport; Mumbai terminals; Ahmedabad, Jaipur, Trivandrum)", what_it_does: "airport operations, aero and non-aero revenue; Navi Mumbai began international operations; Q2 traffic 21.3 mn passengers", share: "~27% of consolidated H1 FY27 EBITDA (d) 3,275 / 11,958 (airport entity EBITDA, record)", base: "H1 FY27 consolidated EBITDA", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (airport bullets); Overall summary"}
+  - {name: "Airports: city-side development (within airports; Ahmedabad, Mumbai, Navi Mumbai)", what_it_does: "airport city-side assets; Phase 1 at Ahmedabad by Oct 2029, Mumbai and Navi Mumbai by Mar 2030", share: "not_in_this_document", base: "n/a", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (city-side bullet); Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (pipeline bullet)"}
+  - {name: "Data centres (AdaniConneX, per Plan file)", what_it_does: "hyperscale data centre capacity; 94.6 MW operational; contracted capacity above 1.2 GW after a new 240 MW hyperscale contract; most revenue expected from lease-rental backed by hyperscaler off-take", share: "not_in_this_document (no DC financials disclosed yet)", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (data center bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (DC bullets)"}
+  - {name: "Jabil partnership (AI racks and equipment; new business separate from AdaniConneX)", what_it_does: "proposed manufacturing of AI racks and related equipment in an Indian facility; definitive agreements expected in the next few months", share: "not_in_this_document (not yet signed)", base: "n/a", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (Jabil bullet)"}
+  - {name: "Solar manufacturing (Adani Solar; modules, cells, ingot-wafer)", what_it_does: "module capacity expanded to 10 GW; +6 GW cell capacity by year-end; ingot-wafer basic engineering started, remainder by 2028 per ALMM; Plan also cites 'ANIL' module capacity of about 2 GW volumes next quarter (abbreviation not expanded in pack; link to Adani Solar not stated)", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (solar bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (ANIL, ingot-wafer, DCR bullets)"}
+  - {name: "Wind equipment (Adani Wind; turbines)", what_it_does: "wind turbine sales up 25 per cent YoY; solar and wind order books fully booked", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (solar and wind bullet)"}
+  - {name: "Copper business", what_it_does: "copper sales volume 80.6 KT; plant utilisation 64 per cent, to 80-85 per cent by year-end; long-term margin expectation 4-6 per cent", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (copper bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (copper bullet)"}
+  - {name: "Mundra PVC (1 MMTPA plant)", what_it_does: "1 MMTPA plant under construction, capex about INR 26,000 cr, about 60 per cent of spend and work done; commissioning next fiscal year", share: "not_in_this_document (pre-commissioning)", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (PVC bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (PVC bullet)"}
+  - {name: "Roads (toll and annuity; includes Ganga Expressway)", what_it_does: "roads show in reported results through annuity and toll income; toll ramp slightly behind plan due to rain and floods; operational EBITDA for roads to be disclosed in future", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (roads bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (toll bullet)"}
+  - {name: "Mining services and IRM (IRM not expanded in pack)", what_it_does: "mining services volumes; full-year volume guided at least 10-15 per cent above last year", share: "not_in_this_document", base: "n/a", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (roads and mining bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (mining bullet)"}
+  - {name: "Coal trading", what_it_does: "market-driven trading business; management says outlook hard to forecast amid coal shortage in India", share: "not_in_this_document", base: "n/a", source: "concall: Neg_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+company_leads_with:
+  - {fact: "Data-centre contracted capacity lifted above 1.2 GW by a new 240 MW hyperscale contract (implies about 0.96 GW before, d 1.2 - 0.24); operating capacity 94.6 MW, to 120-150 MW by exit FY27 and about 500 MW within 12-18 months ((d) 500 / 94.6 = 5.3x)", period: "Q2 FY27 / FY27 exit; 12-18 months", base: "data centre platform", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (data center bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (DC bullets)"}
+  - {fact: "Record H1 FY27 consolidated EBITDA of INR 11,958 cr, up 56 per cent; total income up 62 per cent to INR 71,569 cr; profit before tax (continuing) up 45 per cent to INR 3,297 cr", period: "H1 FY27 vs H1 FY26", base: "consolidated", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (earnings milestone bullet); Overall summary"}
+  - {fact: "Solar module capacity expanded to 10 GW; domestic module sales up 35 per cent YoY; wind turbine sales up 25 per cent YoY; solar and wind order books fully booked", period: "Q2 FY27 (sales growth period not stated in summary)", base: "new energy manufacturing", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (solar and wind bullet)"}
+  - {fact: "Copper sales volume 80.6 KT; plant utilisation 64 per cent in Q2, guided to 80-85 per cent by year-end (d) +25% to +33% (80 / 64 and 85 / 64); about 50-60 per cent of procurement tied up long term", period: "Q2 FY27 (volume period not stated in summary); year-end FY27", base: "copper business", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (copper bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (copper bullets)"}
+  - {fact: "Airports: record H1 EBITDA of INR 3,275 cr (about 27 per cent of group H1 EBITDA (d) 3,275 / 11,958); Q2 traffic 21.3 mn passengers; Navi Mumbai began international operations", period: "H1 FY27; Q2 FY27", base: "Adani Airport Holdings (entity)", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (airport bullets); Overall summary"}
+  - {fact: "Credit rating upgraded to AA/stable, the highest long-term rating in the company's history (management ties it to capital allocation)", period: "date of upgrade not stated (on or before 3 Nov 2026)", base: "company", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (credit upgrade bullet); Overall summary"}
+  - {fact: "Mundra PVC: 1 MMTPA plant, capex about INR 26,000 cr, about 60 per cent of spend and construction complete; commissioning expected next fiscal year", period: "as of Nov 2026", base: "Mundra PVC project", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (PVC bullet); Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (PVC bullet)"}
+kpis:
+  - {id: ebitda_consolidated, name_in_document: "EBITDA (record half-year)", unit: "INR cr", disclosed: yes, where: "concall: Pos and Overall summary", kind: own, latest: {value: 11958, period: "H1 FY27 (up 56% YoY)", base: "consolidated", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: total_income, name_in_document: "Total income", unit: "INR cr", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 71569, period: "H1 FY27 (up 62% YoY)", base: "consolidated", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: pbt_continuing, name_in_document: "Profit before tax (continuing)", unit: "INR cr", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 3297, period: "H1 FY27 (up 45% YoY)", base: "consolidated, continuing operations", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: airport_ebitda, name_in_document: "Adani Airport Holdings EBITDA (record first half)", unit: "INR cr", disclosed: yes, where: "concall: Overall and Pos", kind: own, latest: {value: 3275, period: "H1 FY27 (record)", base: "Adani Airport Holdings", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: airport_traffic, name_in_document: "Passenger traffic", unit: "mn passengers", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 21.3, period: "Q2 FY27", base: "airport platform", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: dc_operational_mw, name_in_document: "Data-centre operational capacity", unit: "MW", disclosed: yes, where: "concall: Pos and Plan", kind: own, latest: {value: 94.6, period: "as of Nov 2026 (Plan says about 95 MW)", base: "data centre platform", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: dc_contracted_gw, name_in_document: "Cumulative contracted data-centre capacity", unit: "GW", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 1.2, period: "as of Nov 2026 (above 1.2 GW after a new 240 MW contract)", base: "data centre platform", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: copper_volume, name_in_document: "Copper sales volume", unit: "KT", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 80.6, period: "period not stated in summary (Q2 or H1)", base: "copper business", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: copper_utilisation, name_in_document: "Copper plant utilisation", unit: "%", disclosed: yes, where: "concall: Pos and Plan", kind: own, latest: {value: 64, period: "Q2 FY27", base: "copper plant", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: solar_module_capacity, name_in_document: "Solar module capacity", unit: "GW", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 10, period: "Nov 2026 (expansion completed)", base: "Adani Solar", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: domestic_module_sales_growth, name_in_document: "Domestic module sales growth YoY", unit: "%", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 35, period: "Q2 FY27 or H1 (not stated)", base: "Adani Solar", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: wind_turbine_sales_growth, name_in_document: "Wind turbine sales growth YoY", unit: "%", disclosed: yes, where: "concall: Pos", kind: own, latest: {value: 25, period: "Q2 FY27 or H1 (not stated)", base: "wind business", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+  - {id: digital_share_non_aero, name_in_document: "Digital share of airport non-aero transactions", unit: "%", disclosed: yes, where: "concall: Overall and Pos", kind: own, latest: {value: 25, period: "Nov 2026 (nearly 25 per cent)", base: "airport non-aero", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}}
+guidance:
+  - {item: "Data-centre operational capacity", status: given, value: "120-150 MW by end FY27; nearly 500 MW over the following 12-18 months", perimeter: "data centre platform (AdaniConneX per Plan file); Plan also says 125-150 MW once, not flagged as the gap is small", source: "concall: Overall; Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Data-centre capex funding", status: given, value: "equity-debt roughly 20/80 to 30/70", perimeter: "data centre platform", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Navi Mumbai airport traffic", status: given, value: "20 mn passengers at full capacity exit next FY (5 mn international, 15 mn domestic); 5 mn per quarter run rate by Q1 2028; 19 international routes announced including one existing", perimeter: "Navi Mumbai International Airport", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Airport city-side development", status: given, value: "Phase 1 at Ahmedabad by Oct 2029; Mumbai and Navi Mumbai by Mar 2030", perimeter: "airport city-side assets", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Airport terminals", status: given, value: "Terminal 1 Mumbai redevelopment or demolition from April 2027; Ahmedabad integrated terminal complete by Oct 2030; Navi Mumbai Phase 2 construction start stated as November", perimeter: "airport capex programme", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Solar cell capacity", status: given, value: "+6 GW cell capacity by year-end", perimeter: "Adani Solar", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Ingot-wafer capacity", status: given, value: "remaining capacity by 2028, in line with ALMM", perimeter: "solar supply chain (Adani Solar)", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "ANIL module volumes", status: given, value: "about 2 GW volumes next quarter, as the going-forward run rate", perimeter: "ANIL module capacity (entity not expanded in pack)", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Copper utilisation", status: given, value: "80-85 per cent by end FY27; long-term margin 4-6 per cent", perimeter: "copper plant", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Mining services volumes", status: given, value: "full-year volumes at least 10-15 per cent above last year", perimeter: "mining services", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Capex run rate", status: given, value: "about INR 35,000-40,000 cr over the next couple of years, mainly airports, data centres and PVC", perimeter: "perimeter not stated (group wording not given)", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Mundra PVC commissioning", status: given, value: "first phase next fiscal year; full stabilisation 6-9 months later", perimeter: "Mundra PVC project (1 MMTPA)", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {item: "Toll income", status: none_stated_by_company, value: "expected to rise with traffic; no number", perimeter: "roads portfolio", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+valuation:
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
+  set_by: "sonnet, step R7, 2026-12-13"
+  primary: [sotp_by_business]
+  cross_check: [implied_dc_value_vs_mw, ev_ebitda_ttm]
+  not_used: ["pe_ltm and pe_on_5y_avg_eps (one group P/E mixes airports, data centres, plants and services; holding_company overlay rule)", "pb (airports, data centres and plants sit at historic cost; book is not what they earn)"]
+  reason: "A conglomerate of unlike businesses (airports, data centres, solar and wind manufacturing, copper, PVC, roads, mining services); each part needs its own yardstick, so value the parts separately. Group EV/EBITDA is shown as context only, not as a DC or group measure."
+  follows: "differs from the volume_asset_owner default and from the Infra-style single multiple: follows ai_dc/dc_platforms note section 4 (sum of the parts, DC arm on contracted MW, rest on its own yardstick) and applies the holding_company overlay rule by analogy, because holding_company is not set (stake structure not in the pack); airports part follows infra/airports note section 4"
+  sotp_parts:
+    - {part: "Airports (Adani Airport Holdings; Navi Mumbai, Mumbai, Ahmedabad, Jaipur, Trivandrum)", method: "EV/EBITDA built as aero plus non-aero, less airport-level debt; capex stays heavy through 2029-30", input: "AAHL H1 FY27 EBITDA (concall: Pos file, airport bullets); stake in AAHL and airport-level debt not_in_profile"}
+    - {part: "Data centres (AdaniConneX)", method: "DCF of contracted rent, or EV per contracted MW against build cost (dc_platforms note)", input: "operating and contracted MW, capex funding split (concall: Pos and Plan files, DC bullets); DC financials not yet disclosed; AdaniConneX stake not_in_profile"}
+    - {part: "Solar and wind manufacturing (Adani Solar, Adani Wind)", method: "EV/EBITDA, with margin shown with and without ALMM protection (policy_protected_manufacturer default)", input: "module and cell capacity, order books (concall: Pos and Plan files); segment EBITDA not_in_profile"}
+    - {part: "Copper", method: "EV/EBITDA on a utilisation-normalised basis (commodity_converter default)", input: "volume, utilisation and long-term margin guide (concall: Pos and Plan files, copper bullets); segment EBITDA not_in_profile"}
+    - {part: "Mundra PVC (1 MMTPA, pre-commissioning)", method: "capex spent to date at cost until commissioning, then EV/EBITDA (commodity_converter default)", input: "capex and share spent (concall: Pos and Plan files, PVC bullets)"}
+    - {part: "Roads, mining services and coal trading", method: "EV/EBITDA on each segment's own EBITDA", input: "not_in_profile (roads operating EBITDA is to be disclosed in future decks; no segment EBITDA for mining services or coal trading)"}
+  needs_input: ["sotp_by_business: segment EBITDA, revenue and debt by business are not in the profile (pack is concall summaries only; no deck, no broker report); get the Q2 FY27 deck or a broker report", "sotp_by_business: stakes in Adani Airport Holdings and AdaniConneX not in the profile; the manager decides whether holding_company: true is set once stakes are known", "implied_dc_value_vs_mw: not computed by code; needs the market value of the non-DC parts and DC revenue and MW (DC financials promised later in the year)", "ev_ebitda_ttm: group figure uses DB FY-end net debt and screener EBITDA; context only"]
+valuation_inputs:
+  - {fact: "Consolidated H1 FY27: EBITDA INR 11,958 cr, total income INR 71,569 cr, PBT (continuing) INR 3,297 cr", period: "H1 FY27", base: "consolidated", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Adani Airport Holdings H1 FY27 EBITDA INR 3,275 cr (record), entity level; share of group EBITDA (d) 27.4%", period: "H1 FY27", base: "Adani Airport Holdings", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Mundra PVC capex about INR 26,000 cr for 1 MMTPA; about 60 per cent spent and built", period: "Nov 2026", base: "Mundra PVC project", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Group capex run rate about INR 35,000-40,000 cr over the next couple of years (airports, data centres, PVC most of it)", period: "FY27-FY29 (stated as 'next couple of years')", base: "perimeter not stated", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Data-centre: 94.6 MW operational,120-150 MW exit FY27, about 500 MW within 12-18 months; capex per MW higher and priced into new sign-ups to protect ROCE; data-centre financials not yet disclosed (planned later in year)", period: "Nov 2026 and FY27", base: "data centre platform", source: "concall: Pos and Plan files (DC bullets)"}
+  - {fact: "Copper: sales volume 80.6 KT; utilisation 64 per cent; procurement 50-60 per cent long term plus about 20 per cent short term", period: "Q2 FY27 (volume period not stated)", base: "copper business", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Solar: module capacity 10 GW; cell capacity +6 GW by year-end; ALMM-linked ingot-wafer build-out; domestic module sales +35 per cent YoY; wind turbine sales +25 per cent YoY", period: "Nov 2026 to year-end FY27", base: "new energy manufacturing", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json; Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Credit rating AA/stable (upgrade, highest long-term rating in company history)", period: "on or before 3 Nov 2026", base: "company", source: "concall: Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {fact: "Share count, share price, market capitalisation, net debt and balance sheet are not in the pack", share_count: "not_in_this_document", source: "n/a"}
+  - {fact: "Broker target price: none in pack (no broker report)", source: "n/a"}
+break_signals:
+  - {signal: "Coal trading outlook hard to forecast; depends on market conditions amid coal shortage", source: "concall: Neg_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+  - {signal: "Airport capex stays heavy through 2029-30 (Navi Mumbai Phase 2, Terminal 1 redevelopment from April 2027, Ahmedabad and Jaipur terminals)", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (aeronautical capex bullet); Overall summary"}
+  - {signal: "Terminal 1 Mumbai redevelopment: some airlines not participating in transition talks; management says the effect on passenger volumes is almost nil", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (Terminal 1 bullet)"}
+  - {signal: "Toll ramp slightly behind plan after rain and floods in northern India; management expects catch-up over two quarters", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (toll bullet)"}
+  - {signal: "Data-centre financials and managed-services or O&M split not yet disclosed; revenue expected mainly from lease-rental", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (DC disclosure bullet)"}
+  - {signal: "Copper utilisation only 64 per cent in Q2; guided to 80-85 per cent by year-end", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json (copper bullet)"}
+  - {signal: "Capex is funded partly by debt (data centres 20/80 to 30/70 equity to debt); capex run rate INR 35,000-40,000 cr a year", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
+web_facts: []
+flags: []
+```
+
+## B. KPI values for ADANIENT (`cycles/2026Q4/data/kpi/kpi_values.csv`, 46 rows; the fixed quarterly fetch)
+
+Every number on the card must be one of these rows or a cited source. `code` rows come from files by code; `extract` rows were read from the deck / concall at the page shown. **py** = the same period a year ago, **pq** = the previous quarter, **pye** = the last financial year-end (balance-sheet and ratio lines only), each with period and page: use them for the trend mark; an empty py / pq / pye means the fetch found none, so say "not in pack" only then. A KPI with no guidance and no py, pq or pye has no basis: mark it n/d, never G or A. status: ok | not_found | not_disclosed (the company does not give it: `n/d`, not R) | definition_changed (say so) | other. `shared` = a sub-sector KPI that the sub-sector agent will compare across peers (you do not compare). Rows are not re-fetched by you; if a row looks wrong, flag it, do not overwrite it.
+
+| kpi_id | shared | period | value | py (year ago) | pq (prev. quarter) | pye (last year-end) | unit | basis | source: page | source date | method | status | note |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| code_sales |  | Q2 FY27 | 37216 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Sales', Rs crore |
+| code_operating_profit |  | Q2 FY27 | 5509 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Operating Profit', Rs crore |
+| code_opm_pct |  | Q2 FY27 | 15 |  |  |  | % | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'OPM %', Rs crore |
+| code_other_income |  | Q2 FY27 | 807 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Other Income', Rs crore |
+| code_interest |  | Q2 FY27 | 2296 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Interest', Rs crore |
+| code_depreciation |  | Q2 FY27 | 2018 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Depreciation', Rs crore |
+| code_pbt |  | Q2 FY27 | 2002 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Profit before tax', Rs crore |
+| code_net_profit |  | Q2 FY27 | 1221 |  |  |  | Rs cr | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'Net Profit', Rs crore |
+| code_eps_quarter |  | Q2 FY27 | 11.02 |  |  |  | Rs | consolidated | quarterly.csv | 2026-12-09 | code | ok | screener.in column 'EPS in Rs', Rs crore |
+| code_eps_ltm |  | LTM | 20.69 |  |  |  | Rs | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field eps_actvalue_ltm |
+| code_total_debt |  | 2026-03-31 | 106622 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field total_debt_outstanding_2026 (Rs) / 1e7; FY-end, not the results quarter |
+| code_cash_st_investments |  | 2026-09-30 | 25615.2 |  |  |  | Rs cr | not stated | cycles/2026Q4/data/db/rebal_data_bank_valuation_2026-12-04.c | 2026-12-04 | code | ok | DB freeze field cash_and_st_investments_fi0 (Rs) / 1e7 |
+| code_net_income_ltm |  | LTM | 5738.12 |  |  |  | Rs cr | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-12-02 | code | ok | stock_master.csv net_income_ltm / 1e7 |
+| code_promoter_holding_pct |  | latest filing | 71.9671 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv promoter_shareholding_pct_t |
+| code_pledged_pct |  | latest filing | 0.5688 |  |  |  | % | workbook | cycles/2026Q4/data/workbook/stock_master.csv | 2026-11-20 | code | ok | stock_master.csv pledged_shareholding_pct_t |
+| ebitda_consolidated |  | H1 FY27 | 11,958 |  |  |  | INR cr | consolidated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | record half-year EBITDA, up 56% YoY |
+| total_income |  | H1 FY27 | 71,569 |  |  |  | INR cr | consolidated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | up 62% YoY |
+| pbt_continuing |  | H1 FY27 | 3,297 |  |  |  | INR cr | consolidated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | continuing operations; up 45% YoY |
+| airport_ebitda |  | H1 FY27 | 3,275 |  |  |  | INR cr | not stated | concall/Q2FY27/OverallSummary_ADANIENT_Q2FY27_6aeaa91fbf0d3c | 2026-11-03 | extract | ok | Adani Airport Holdings record first-half EBITDA |
+| airport_traffic |  | Q2 FY27 | 21.3 |  |  |  | mn passengers | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | Q2 traffic 21.3 million passengers |
+| dc_operational_mw |  | Nov 2026 | 94.6 |  |  |  | MW | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | current operational capacity; Plan file says about 95 MW |
+| dc_contracted_gw |  | Nov 2026 | 1.2 |  |  |  | GW | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | printed as above 1.2 GW, after new 240 MW hyperscale contract |
+| copper_volume |  | period not stated in summary ( | 80.6 |  |  |  | KT | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | document does not state Q2 or H1 |
+| copper_utilisation |  | Q2 FY27 | 64% |  |  |  | % | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | Plan file also prints 64% in Q2 |
+| solar_module_capacity |  | Nov 2026 | 10 |  |  |  | GW | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | module expansion completed to 10 GW |
+| domestic_module_sales_growth |  | Q2 FY27 or H1 (not stated) | 35% |  |  |  | % | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | YoY growth; period not stated |
+| wind_turbine_sales_growth |  | Q2 FY27 or H1 (not stated) | 25% |  |  |  | % | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | YoY growth; period not stated |
+| digital_share_non_aero |  | Nov 2026 | 25% |  |  |  | % | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | printed as nearly 25% of non-aero transactions |
+| dc_capacity_mw | yes | Q2 FY27 | 94.6 |  |  |  | MW | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | operational as of Nov 2026; Plan file gives 120-150 MW by end FY27 |
+| dc_contracted_mw | yes | Q2 FY27 | 1.2 |  |  |  | GW | not stated | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | extract | ok | cumulative contracted, printed in GW as above 1.2 GW; customers not named |
+| dc_revenue_ebitda | yes | Q2 FY27 |  |  |  |  |  |  |  |  | extract | not_disclosed | searched deck and concall; deck not in pack; Plan says DC financials not yet disclosed |
+| dc_capex_funding | yes | Q2 FY27 | 20/80 to 30/70 |  |  |  | equity-debt spli | not stated | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | extract | ok | funding printed as equity-debt structure; no capex per MW printed |
+
+**Company guidance rows** (the company's own targets; compare the numbers above with these)
+
+| guidance id | guidance | for period | source: page | source date | status | note |
+|---|---|---|---|---|---|---|
+| guidance_data_centre_operational_capacity | 120 to 150 MW of operational capacity by the end of FY27 and nearly 500 MW over the following 12 to 18 months | FY27; following 12 to 18 month | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_data_centre_capex_funding | capex expected to be funded through a roughly 20/80 to 30/70 equity-debt structure | not stated | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_navi_mumbai_airport_traffic | exit the next financial year at full capacity of 20 million passengers; 5 million-per-quarter run rate by Q1 2028 | next financial year; Q1 2028 | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_airport_city_side_development | Phase 1 of the city-side development targeted to go live at Ahmedabad by October 2029 and at Mumbai and Navi Mumbai by March 2030 | Oct 2029; Mar 2030 | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_airport_terminals | Ahmedabad’s terminal planned for completion by October 2030 | Oct 2030 | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok | heavy aero capex work in progress through 2029-30 |
+| guidance_solar_cell_capacity | on track to add 6 GW of solar cell capacity by year-end | by year-end | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | ok |  |
+| guidance_ingot_wafer_capacity | remaining capacity expected to be added by 2028 in line with ALMM policy | by 2028 | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_anil_module_volumes | roughly 2 GW of volumes in the next quarter, with that level serving as the going-forward run rate | next quarter | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_copper_utilisation | about 80% to 85% by the end of the current financial year | end of current financial year | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok | Pos file says 80% to 85% by year-end |
+| guidance_mining_services_volumes | full-year volumes guided to be at least 10% to 15% above last year | full year | concall/Q2FY27/Pos_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4. | 2026-11-03 | ok |  |
+| guidance_capex_run_rate | capex run rate of around INR 35,000 crore to INR 40,000 crore over the next couple of years | next couple of years | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_mundra_pvc_commissioning | first phase expected to commission in the next fiscal year | next fiscal year | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok |  |
+| guidance_toll_income | toll income should rise as traffic increases and roads reach optimal utilization | going forward | concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4 | 2026-11-03 | ok | profile said none stated; qualitative statement only, no number |
+
+**Profile may be stale** (fetch agent, 2026-11-03): Proposed Jabil partnership: new business separate from AdaniConneX, centred on manufacturing AI racks in an Indian facility; definitive agreements expected over the next few months (source concall/Q2FY27/Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json). Say on the card whether it changes the thesis.
+
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **APPROVED**
+
+- primary: ['sotp_by_business']; cross-check: ['implied_dc_value_vs_mw', 'ev_ebitda_ttm']; not used: ['pe_ltm and pe_on_5y_avg_eps (one group P/E mixes airports, data centres, plants and services; holding_company overlay rule)', 'pb (airports, data centres and plants sit at historic cost; book is not what they earn)']
+- reason: A conglomerate of unlike businesses (airports, data centres, solar and wind manufacturing, copper, PVC, roads, mining services); each part needs its own yardstick, so value the parts separately. Group EV/EBITDA is shown as context only, not as a DC or group measure.; follows: differs from the volume_asset_owner default and from the Infra-style single multiple: follows ai_dc/dc_platforms note section 4 (sum of the parts, DC arm on contracted MW, rest on its own yardstick) and applies the holding_company overlay rule by analogy, because holding_company is not set (stake structure not in the pack); airports part follows infra/airports note section 4; needs input: ['sotp_by_business: segment EBITDA, revenue and debt by business are not in the profile (pack is concall summaries only; no deck, no broker report); get the Q2 FY27 deck or a broker report', 'sotp_by_business: stakes in Adani Airport Holdings and AdaniConneX not in the profile; the manager decides whether holding_company: true is set once stakes are known', 'implied_dc_value_vs_mw: not computed by code; needs the market value of the non-DC parts and DC revenue and MW (DC financials promised later in the year)', 'ev_ebitda_ttm: group figure uses DB FY-end net debt and screener EBITDA; context only']
+
+| metric | value | unit | status | basis | source | date | note |
+|---|---|---|---|---|---|---|---|
+| mcap_cr | 357234.3 | Rs cr | ok | workbook | stock_master.csv mcap_scaled_in_cr | 2026-12-02 |  |
+| net_debt_cr | 87057.0 | Rs cr | ok | DB FY-end | stock_master.csv net_debt_fy_cr (DB freeze 2026-12-04) | 2026-03-31 | debt and cash both at 2026-03-31; negative = net cash; latest cash 25615.19 Rs cr at 2026-09-30 not used |
+| ebitda_ttm_cr | 17901.0 | Rs cr | ok | TTM Dec 2025..Sep 2026 | stocks/ADANIENT/quarterly.csv Operating Profit (screener.in, Rs cr) | 2026-09-30 |  |
+| ev_cr | 444291.3 | Rs cr | ok | mcap + FY-end net debt | derived: mcap_cr + net_debt_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| ev_ebitda_ttm | 24.82 | x | ok | TTM Dec 2025..Sep 2026 | derived: ev_cr / ebitda_ttm_cr | 2026-12-02 | mcap at 2026-12-02; net debt at 2026-03-31; EBITDA Dec 2025..Sep 2026 |
+| pe_ltm | 62.2563 | x | ok | workbook | stock_master.csv pe | 2026-12-02 |  |
+| pe_on_5y_avg_eps | 69.07 | x | ok | workbook | stock_master.csv pe_on_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 38.2086 (DB freeze 2026-12-04) |
+| ltm_vs_5y_avg_eps | 0.542 | x | ok | workbook | stock_master.csv ltm_vs_5y_avg_eps | 2026-12-02 | mean EPS FY22-26 = 38.2086 (DB freeze 2026-12-04) |
+| pb | 4.4143 | x | ok | workbook | stock_master.csv pb_derived | 2026-12-02 | mcap / total equity FY26 (31-Mar-26) |
+| dividend_yield | 0.05 | % | ok | screener | stocks/ADANIENT/screener/page.html top ratios Dividend Yield | 2026-12-09 |  |
+
+Net debt is on the date in `basis` (FY-end unless stated); a later company figure is better where the deck gives one (say which you use). Cards do not compare with peers: no industry-group median is shown.
 
 ## 1. Model workbook (input of record)
 
@@ -24,7 +213,7 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 
 - TTM net income 5,738 cr; 1y / 3y TTM NI CAGR -29.118 / 33.047; quality comment: valid data
 - Net debt Rs 87,057 cr at 31-Mar-26 (total debt 106,622 - cash 19,565, same date; DB rebal_data_bank 04-Dec-26); latest cash Rs 25,615 cr at 30-Sep-26; gross debt FY21 16,177, FY22 42,121, FY23 53,200, FY24 65,310, FY25 91,819, FY26 106,622. A later company figure (half-year balance sheet) is better where the deck gives one: say which you use.
-- P/B 4.41; P/E 62.3 vs GICS industry-group (Capital Goods) median 26.0: a peer-group median, NOT the stock's own history; fwd P/E 1y / 2y 68.7 / 49.2
+- P/B 4.41; P/E 62.3; fwd P/E 1y / 2y 68.7 / 49.2
 - Estimates: FY1 revenue growth 48.695; FY1 / FY2 EPS growth 85.743 / 159.095
 - Price: close 2,639.10; change 1m / 3m / 6m / 1y 2.3% / -7.8% / -9.8% / 15.7%; distance from 52-week high -18.7%
 - Shareholding 2026-11-20 vs 2026-08-31: promoter 71.97% (-2.88 pp), MF 6.62% (1.22 pp), FII 10.66% (1.89 pp), pledged 0.57%
@@ -36,6 +225,25 @@ Rupee values as in the workbook (cr = Rs crore where converted). ROE derived = N
 | trading | PTT | ASM | GSM | Liquidity | Pledge | MF-SDP | All pass | PSU (1 = not) |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+**Hard-check thresholds beside this stock's values** (`config/review_triggers.yaml`; the cut-offs are the run's, from the workbook's fail comments). A failing check = dedicated review (holding: HOLD-REVIEW).
+
+| check | this stock | threshold to pass |
+|---|---|---|
+| trading on the price date | 1 | 1 |
+| PTT list | 1 | 1 = not on the list |
+| ASM | 1 | 1 = not under ASM |
+| GSM | 1 | 1 = not under GSM |
+| liquidity: % of days Rs 10 lakh < 25% of the day's traded value | 96.6102 | >= 90 |
+| liquidity: Rs 10 lakh as % of average daily traded value | 0.0208 | < 20 |
+| liquidity: Rs 10 lakh as % of the least-traded day | 0.06 | < 50 |
+| liquidity overall (lookback 2026-08-31 to 2026-11-30) | 1 | 1 |
+| promoter pledge, % of promoter holding | 0.7904 | < 39.4469 (percentile cut-off, recomputed each run) |
+| total pledged, % of shares | 0.5688 | < 17.1442 (same) |
+| MF holding, % | 6.6159 | >= 2.5 |
+| default probability (SDP) | 0.1221 | < 0.2 (cut-off shown for the all-cap check) |
+
+Blank pledge = none reported. The flags in the eligibility table (1 = pass) are the verdict.
 
 Fail comment:     . All checks failing (incl. soft):     net_income_1y_cagr [cutoff: -28.9608, got: -29.1183],   quality_score [cutoff: 0.98185, got: 0.6324], .
 Liquidity: avg Rs 481.14 cr/day; % days 96.6102; one-mil % 0.0208; max 0.06.
@@ -212,12 +420,13 @@ No Q2FY27 PPT in S3 or on screener.in.
 
 none
 
-## 10. Sub-sector KPIs the card must mark (extract from sections 2, 4, 6, 7; cite page / line)
+## 10. Sub-sector KPIs the card marks (values: section B above; the card does not extract)
 
-- **DC capacity** (ai_dc / dc_platforms): MW operational / under construction / planned; additions vs the stated plan. Source: PPT, concall
-- **Contracted / pre-leased capacity** (ai_dc / dc_platforms): MW contracted or leased; named hyperscaler or enterprise customers. Source: PPT, concall, news
-- **DC revenue / EBITDA** (ai_dc / dc_platforms): DC segment revenue and EBITDA where disclosed; rent per MW. Source: PPT
-- **Capex and funding** (ai_dc / dc_platforms): capex per MW; funding (equity, JV, debt). Source: PPT, concall
+- **DC capacity** (`dc_capacity_mw`, shared; ai_dc / dc_platforms): MW operational / under construction / planned; additions vs the stated plan. row in B: 94.6 MW (Q2 FY27, ok)
+- **Contracted / pre-leased capacity** (`dc_contracted_mw`, shared; ai_dc / dc_platforms): MW contracted or leased; named hyperscaler or enterprise customers. row in B: 1.2 GW (Q2 FY27, ok)
+- **DC revenue / EBITDA** (`dc_revenue_ebitda`, shared; ai_dc / dc_platforms): DC segment revenue and EBITDA where disclosed; rent per MW. row in B:   (Q2 FY27, not_disclosed)
+- **Capex and funding** (`dc_capex_funding`, shared; ai_dc / dc_platforms): capex per MW; funding (equity, JV, debt). row in B: 20/80 to 30/70 equity-debt split (Q2 FY27, ok)
+
 
 ## 11. Last cycle
 

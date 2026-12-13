@@ -368,3 +368,31 @@ Template:
   - the other 14 profiles already satisfied B (e.g. RRKABEL FMEG and DIACABS data-centre cables were already first). Judgement calls left as they were: LODHA NCR pilot (JDAs signed, no revenue yet, so tail), ADANIENT copper utilisation guide, NHPC Kamala/Subansiri.
 - Checks: profile_check 132 profiles, 0 parse failures, same 9 old issues; review sheet rebuilt.
 - Still open: POWERINDIA HVDC (separate part or not); S4 approval of each of the 25.
+
+## R7 (closed) | 2026-12-13 | done
+- Manager: "Give HVDC own part" -> POWERINDIA `sotp_parts` now has 2 parts (HVDC projects; rest of the business). The HVDC split is not in the pack, so the HVDC part cannot be run yet (`input: not_in_profile`, `needs_input` says so).
+- Manager: "review_sheet.html approved for all; check further for any correction". The sheet's ticks are not saved on disk, so the approval came by message. Further check (master, no agents) on the 25: metric ids known or in `needs_input`, SOTP parts complete,
+  no verdict words, no TO_BE_SET, `not_used` 1-2, flags. Two corrections made: NHPC `not_used` 3 -> 2 (dropped the group-multiple line, covered by its SOTP parts); HFCL `base_mismatch` flag removed (standalone vs pro-forma are different bases, rule 3(c)).
+  Left open on purpose (source conflicts, not missing parts): HFCL warrants (7.5 crore footnote vs 75 lakh table), KIRLOSENG $2bn vs INR 2bn, JKCEMENT 3,516 vs 3,318 cr (both deck), ELECON / CEMPRO growth-guidance conflicts, NHPC Parbati-II tariff, ADANIENSOL H2 capex, WELENT investor-day deck, INDIACEM parent perimeter.
+- Approved: all 25 profiles `status: approved`, `approved_on: 2026-12-13`, `approved_by: manager (review sheet)`, and the same on each `valuation` block; 25 rows added to `cycles/2026Q4/profiles/approvals.csv`. With APARINDS and GVT&D (approved earlier) all 27 shortlisted names are approved.
+  `profile_check.py .`: 132 profiles, 0 parse failures, same 9 old issues (none of the 27). Review sheet rebuilt.
+- Carried to wave 2 (the cards must show them): ADANIENT has no deck (concall only; Q2 deck still not posted on screener.in); INDIACEM concall is UltraTech's (no India Cements call: its own guidance is missing); MARINE has a deck only, its defence line and concall are skipped for now;
+  net-debt conflicts are settled deck-first and written into each profile's `needs_input`; GMRAIRPORT 35.8x EV/EBITDA basis to check; override banners on TARIL, GMRAIRPORT, LODHA, MARINE, STLTECH, HFCL.
+- Next: R8 (wave 2 data, no agents): `pull`, `gapfill`, `quarterly`, `packs`, `card-pack` for the 27 shortlisted tickers. **Warning:** `gapfill --tickers` re-runs every holding and watchlist name and overwrites the screener_fill summary (see the slip above); use it only if a re-run of all is wanted, or call the function for the listed names. R8 also needs DB access, which timed out in R2 and R6.
+
+## R8 | 2026-12-13 | done
+- Did: no agents. **Only `card-pack` was needed.** All 27 shortlisted tickers already had their S3/DB pull (`stocks/<T>/manifest.json`, pulled 2026-12-08 to 12-11),
+  screener.in Q2FY27 files and `quarterly.csv`, and all 27 already have KPI rows in `data/kpi/kpi_values.csv`. So `pull`, `gapfill`, `quarterly`, `packs`
+  and `kpi-fetch` were NOT run (this also avoids the `gapfill --tickers` and stage-0 `status.yaml` traps in the R7 slip and the runbook).
+  Ran `python -I rebal.py card-pack --cycle 2026Q4 --tickers <the 27>` (once for LODHA as a test, then all 27). **It needs no DB access**, so the DB timeouts of R2/R6 did not
+  matter here. `stage3/gaps.csv` and `status.yaml` untouched (not in `git status`).
+- Found: 27 packs written, `stocks/<T>/pack.md` (10k to 23k tokens each; smallest MARINE ~10k, largest LODHA ~23k, SUZLON ~23k). 24 are new (with `gaps.json`); ADANIENT, APARINDS and GVT&D were rebuilt
+  (older 12-10 packs). Every pack carries the profile's valuation block as **approved** (no `TO_BE_SET`). Checked by text search only, not read in full.
+  Packs for the 27 now sit next to older ones; the 25 holding cards were built from packs that still say "valuation method proposed" (backlog L5).
+- Open: ADANIENT has no Q2 deck (concall only); MARINE has deck only; INDIACEM's concall is UltraTech's (R7 carry-over): the wave-2 cards must show these. R9 needs the manager's go on the agent count.
+  The DB was not used, so its state is unknown; R9 does not need it (the workflow reads packs).
+- Files: cycles/2026Q4/stocks/<27 tickers>/pack.md and gaps.json.
+
+## R9 | 2026-12-13 | in_progress
+- Manager go (27 candidate cards + checks + fix rounds, Sonnet; 2 brief agents on the session model; one run, both portfolios). Action rules: file still says DRAFT for infra/ai_dc, but the manager OK'd those drafts on 2026-12-09 (handoff), so run on them.
+- Started workflow rebal-review wave2, run id `wf_fb4f2940-593` (resume only from the session that started it). APARINDS (infra holding) and GVT&D (ai_dc holding) get a candidate lens added to their existing cards; their check files are overwritten.

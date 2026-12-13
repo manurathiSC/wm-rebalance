@@ -1,5 +1,7 @@
 ticker: SUZLON
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/SUZLON/broker/Q2FY27/Main_SUZLON_Q2FY27_cb62535b74bc374f803a5156.json", kind: broker, period: "Q2 FY27 results with FY27E to FY29E model (Centrum Broking)", doc_date: 2026-10-29}
@@ -62,7 +64,9 @@ guidance:
   - {item: "Dividend", status: none_stated_by_company, value: "DPS nil in FY25A to FY29E (model)", perimeter: "not stated", source: "broker p.6"}
   - {item: "FY28 and FY29 revenue and EBITDA", status: not_in_this_document, value: null, perimeter: "broker estimates only (no company guidance in pack)", source: "broker p.2, p.6 (estimates)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, margin_with_without_protection]

@@ -1,0 +1,51 @@
+[
+ {
+  "ticker": "POWERMECH",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "POWERMECH",
+  "field": "kpi:net_debt",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "POWERMECH",
+  "field": "kpi:dc_order_inflow_book",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "POWERMECH",
+  "field": "kpi:own_dc_assets_mw",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "POWERMECH",
+  "field": "concall_s3",
+  "why_needed": "management narrative",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in transcript (raw text, no S3 summary)"
+ },
+ {
+  "ticker": "POWERMECH",
+  "field": "broker",
+  "why_needed": "street view",
+  "tried": "S3 Q2FY27 + UNKNOWN",
+  "status": "none this quarter"
+ },
+ {
+  "ticker": "POWERMECH",
+  "field": "ppt_s3",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in PDF (raw text)"
+ }
+]

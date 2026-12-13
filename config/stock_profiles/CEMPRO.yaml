@@ -1,5 +1,7 @@
 ticker: CEMPRO
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/CEMPRO/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-05}
@@ -55,7 +57,9 @@ guidance:
   - {item: "Group and external opportunity (pipeline, not guidance)", status: given, value: "about Rs 50,000 Cr from the Adani group's capex plan; about Rs 1.3 lakh Cr outside the group. Perimeter: group and external pipeline, not orders", source: "concall: Plan_CEMPRO_Q2FY27_6af686a5513529a3b5f8e1ac.json (opportunity bullets); concall: Pos_CEMPRO_Q2FY27_6af686a5513529a3b5f8e1ac.json (Strong Long-Term Opportunity bullet)"}
   - {item: "Dividend", status: not_in_this_document, value: null, source: "deck (whole), concall summaries (whole) read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [order_book_cover, pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, working_capital_days]

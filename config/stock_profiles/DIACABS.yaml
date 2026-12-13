@@ -1,5 +1,7 @@
 ticker: DIACABS
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/DIACABS/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-03}
@@ -54,7 +56,9 @@ guidance:
   - {item: "Legacy receivables", status: given, value: "Rs 300 cr recovery viewed as positive; Rs 116 cr confirmed payable; about 24 months. Perimeter: legacy pool of Rs 957 cr", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
   - {item: "Tax", status: given, value: "carry-forward losses Rs 1,432 cr at 31 Mar; normal tax from Q1 2029. Perimeter: company", source: "concall: Plan_DIACABS_Q2FY27_6af5351b513529a3b5fb8155.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ltm_vs_5y_avg_eps]

@@ -1,5 +1,7 @@
 ticker: ADANIENT
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 # No deck and no broker report in the pack (MISSING). Every figure below is from the concall summary files only; treat as unverified against a deck.
 sources_used:
@@ -60,7 +62,9 @@ guidance:
   - {item: "Mundra PVC commissioning", status: given, value: "first phase next fiscal year; full stabilisation 6-9 months later", perimeter: "Mundra PVC project (1 MMTPA)", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
   - {item: "Toll income", status: none_stated_by_company, value: "expected to rise with traffic; no number", perimeter: "roads portfolio", source: "concall: Plan_ADANIENT_Q2FY27_6aeaa91fbf0d3c9c42bc21d4.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [sotp_by_business]
   cross_check: [implied_dc_value_vs_mw, ev_ebitda_ttm]

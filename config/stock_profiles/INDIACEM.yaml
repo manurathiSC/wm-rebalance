@@ -1,5 +1,7 @@
 ticker: INDIACEM
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/INDIACEM/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated after inter-company elimination)", doc_date: 2026-10-17}
@@ -50,7 +52,9 @@ guidance:
   - {item: "Net debt / EBITDA below 1x by March (India Cements)", status: not_in_this_document, value: null, parent_value: "below 1x by March", kind: parent, base: "UltraTech (parent call)", perimeter: "perimeter not stated; concall is the parent call (India Cements deck figures give about 2.6x, d: 1,591 / (307 x 2) = 2.59; see flags)", source: "concall: Plan_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.json (leverage bullet)"}
   - {item: "India Cements capex FY27 (own)", status: not_in_this_document, value: null, parent_value: "about Rs 10,000 cr full year", kind: parent, base: "UltraTech group (parent call), not India Cements", perimeter: "parent group (concall), not India Cements", source: "deck (whole); concall: OverallSummary_INDIACEM_Q2FY27_6ae16e9261c4c8ff4ba32a8d.txt gives the parent figure only"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, runbook step R7, 2026-12-13"
   primary: [ev_ebitda_ttm]
   cross_check: [ev_per_tonne]

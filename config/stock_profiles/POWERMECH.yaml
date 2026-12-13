@@ -1,5 +1,7 @@
 ticker: POWERMECH
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/POWERMECH/screener/Q2FY27/ppt_Dec_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated); some history FY23-FY26", doc_date: 2026-12-08}
@@ -53,7 +55,9 @@ guidance:
   - {item: "Segment EBITDA margins (management statement)", status: given, value: "industrial services 16-18%; industrial construction and infrastructure construction 8-9%. Perimeter: segments as defined since the T&D clubbing", source: "concall: transcript_Dec_2026.txt p.17"}
   - {item: "Pipeline and hit rate", status: not_in_this_document, value: "about Rs 18,000 cr high-probability bids (management); hit rate 30-40% (management), about one-third (on another answer). Not guidance", source: "concall: transcript_Dec_2026.txt p.12, p.15"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [order_book_cover, pe_ltm]
   cross_check: [ev_ebitda_ttm, pe_on_5y_avg_eps, cfo_vs_ebitda]

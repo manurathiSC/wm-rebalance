@@ -1,5 +1,7 @@
 ticker: STLTECH
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/STLTECH/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-23}
@@ -52,7 +54,9 @@ guidance:
   - {item: "Net working capital days", status: given, value: "stay at about 45-50 days; debtor and inventory improvement from next quarter", perimeter: "not stated", source: "concall: Plan bullet 23"}
   - {item: "Full-year FY27 revenue", status: not_in_this_document, value: null, perimeter: "n/a", source: "deck and concall summaries read; Plan bullet 15 says revenue updates will be reassessed on order book"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps, order_book_cover]

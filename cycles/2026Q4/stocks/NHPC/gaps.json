@@ -1,0 +1,30 @@
+[
+ {
+  "ticker": "NHPC",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "NHPC",
+  "field": "kpi:regulated_equity",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "NHPC",
+  "field": "kpi:fuel_cost_passthrough",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "NHPC",
+  "field": "ppt",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "not posted"
+ }
+]

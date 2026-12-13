@@ -1,0 +1,30 @@
+[
+ {
+  "ticker": "KIRLOSENG",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "KIRLOSENG",
+  "field": "kpi:order_inflow_book",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KIRLOSENG",
+  "field": "kpi:dc_share_powergen_orders",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "KIRLOSENG",
+  "field": "ppt_s3",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "filled from screener.in PDF (raw text)"
+ }
+]

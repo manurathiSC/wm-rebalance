@@ -1,5 +1,7 @@
 ticker: RRKABEL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/RRKABEL/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (consolidated; cover letter dated 28-Oct-2026, pack header says 2026-11)", doc_date: 2026-10-28}
@@ -51,7 +53,9 @@ guidance:
   - {item: "FY28 volume outlook", status: none_stated_by_company, value: null, perimeter: "wire and cable volumes", source: "concall: Plan_RRKABEL_Q2FY27 (FY28 bullet): management declined a specific FY28 volume outlook"}
   - {item: "UM Cables FY27 revenue", status: given, value: "no significant revenue contribution in FY27; fuller plan next quarter", perimeter: "UM Cables undertaking", source: "concall: Plan_RRKABEL_Q2FY27 (UM Cables bullets); concall: Neg_RRKABEL_Q2FY27 (UM Cables bullet)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ltm_vs_5y_avg_eps]

@@ -2,14 +2,14 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**GE Vernova T&D India Ltd**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/GVT&D/`.
+**GE Vernova T&D India Ltd**. Built 2026-12-13 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/GVT&D/`.
 
 - **infra** (SCTR_0005): universe; sub-sector **heavy_electrical** (from universe.csv)
 - **ai_dc** (SCNM_0027): held, start weight 6.00%; sub-sector **electrical_infra** (from universe.csv)
 
 ## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/GVT&D.yaml`)
 
-Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+Profile status: **approved** (approved 2026-12-10); valuation section status: **approved**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
 **Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
 
 ```yaml
@@ -76,7 +76,9 @@ guidance:
   - {item: "Use of excess cash / shareholder returns", status: none_stated_by_company, value: null, source: "concall: Plan_GVT&D_Q2FY27 (evaluating uses of excess cash; no decision stated)"}
   - {item: "Data-centre demand", status: given, value: "no current AI/DC demand pressure; stronger traction expected from Q4 or next year", source: "concall: Plan_GVT&D_Q2FY27 (data center)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [pe_on_5y_avg_eps, order_book_cover]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
@@ -174,9 +176,7 @@ Every number on the card must be one of these rows or a cited source. `code` row
 
 **Profile may be stale** (fetch agent, 2026-11-05): Trench acquisition: bushings, coils and controls synergies for HVDC and STATCOM; not in profile lines (source concall/Q2FY27/Pos_GVT&D_Q2FY27_6aecc67cbf0d3c9c424541d4.json). Say on the card whether it changes the thesis.
 
-## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
-
-**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **APPROVED**
 
 - primary: ['pe_on_5y_avg_eps', 'order_book_cover']; cross-check: ['ev_ebitda_ttm', 'ltm_vs_5y_avg_eps']; not used: ['pe_ltm alone (flatters at a cycle peak)', 'pb (equipment maker; book value is not the earning base)']
 - reason: Grid equipment maker on a long order book, so P/E on the 5-year average EPS read with order cover; EV/EBITDA and the LTM vs average EPS gap show how far earnings sit above the cycle.; follows: infra/heavy_electrical note section 4; needs input: ['order_book_cover: backlog in valuation_inputs (deck p.8), metric not computed by code', 'cash-pool lending to LM Wind Power Blades (India) amount not in pack; affects net cash (deck p.4)', 'Trench acquisition perimeter and consideration not in pack', 'related-party export approvals on hold (deck p.9): confirm order backlog is free of them']

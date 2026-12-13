@@ -1,0 +1,23 @@
+[
+ {
+  "ticker": "SUZLON",
+  "field": "kpi:code_pledged_pct",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_found"
+ },
+ {
+  "ticker": "SUZLON",
+  "field": "kpi:dc_green_power_orders",
+  "why_needed": "fetched KPI row",
+  "tried": "kpi-fetch",
+  "status": "not_disclosed"
+ },
+ {
+  "ticker": "SUZLON",
+  "field": "ppt",
+  "why_needed": "segment / KPI tables",
+  "tried": "S3; screener.in",
+  "status": "not posted"
+ }
+]

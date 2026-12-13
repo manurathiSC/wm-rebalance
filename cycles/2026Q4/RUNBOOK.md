@@ -40,9 +40,9 @@ the step, and the `reuse_cards` / `skip_checks` options (step R1) keep finished 
 | R4 | Wave 1c: 11 sub-sector agents (views, ranks, shortlists) | R3 | - | done | 2026-12-12 |
 | R5 | G2 page: one line per holding; `assemble` | R4 | **G2 (S3)** | done | 2026-12-13 |
 | R6 | Funnel + shortlist review | R5 | **shortlist** | done | 2026-12-13 |
-| R7 | S4: upgrade the shortlisted names' profiles | R6 | **S4** | waiting for manager (S4) | 2026-12-13 |
-| R8 | Wave 2 data: pull, gapfill, quarterly, packs for the shortlist | R7 | - | todo | |
-| R9 | Wave 2 agents: candidate cards + checks + portfolio briefs | R8 | **G3 (S5)** | todo | |
+| R7 | S4: upgrade the shortlisted names' profiles | R6 | **S4** | done | 2026-12-13 |
+| R8 | Wave 2 data: pull, gapfill, quarterly, packs for the shortlist | R7 | - | done | 2026-12-13 |
+| R9 | Wave 2 agents: candidate cards + checks + portfolio briefs | R8 | **G3 (S5)** | in_progress (2026-12-13) | 2026-12-13 |
 | R10 | `/rebal-log` per portfolio; Drive copy on OK | R9 | - | todo | |
 
 Backlog (not in the sequence; do only when the manager asks): L1 SIEMENS year-end header in the KPI form (`FY_END_HINT` in

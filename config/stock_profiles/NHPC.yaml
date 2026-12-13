@@ -1,5 +1,7 @@
 ticker: NHPC
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/NHPC/broker/Q2FY27/Main_NHPC_Q2FY27_1d18f36a293dd6c3139aba59.json", kind: broker, period: "Q2 FY27 results (standalone quarterly table); FY25A to FY28E model", doc_date: 2026-11-10}
@@ -59,11 +61,13 @@ guidance:
   - {item: "Funding and dividends", status: given, value: "no fresh equity needed for the capex plan (internal accruals); debt repayment Rs 2,800-3,000 cr and dividends about Rs 1,800 cr in FY28", perimeter: "consolidated (concall wording)", source: "concall: Plan_NHPC_Q2FY27_6af7d81a513529a3b5894986.json (funding bullets)"}
   - {item: "Debt", status: not_in_this_document, value: null, perimeter: "Sep-26 balance sheet not in pack", source: "broker p.5 (FY26A only); concall Pos file (no debt figure)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [pb_vs_regulated_roe]
   cross_check: [pe_on_5y_avg_eps, dividend_yield, ev_ebitda_ttm]
-  not_used: ["ev_ebitda_ttm as the main measure (cost-plus hydro; debt funds a regulated equity base)", "pe_ltm alone (incentive income and Subansiri / Parbati-II revenue booked at 80% of filed tariff move reported PAT between periods)", "one group multiple (standalone hydro, subsidiary hydro, renewables and plants under construction earn on different bases)"]
+  not_used: ["ev_ebitda_ttm as the main measure (cost-plus hydro; debt funds a regulated equity base)", "pe_ltm alone (incentive income and Subansiri / Parbati-II revenue booked at 80% of filed tariff move reported PAT between periods)"]
   reason: "Operating hydro earns an allowed return on regulated equity under CERC tariffs, so P/B against that return is the main measure; subsidiaries, the renewable portfolio and plants still under construction are separate parts."
   follows: "infra/power_generation note section 4 (cost-plus PSU default); sotp_parts added under rule 3 because subsidiaries, renewables and a large hydro capex plan are different earning bases (NHPC is not flagged holding_company)"
   sotp_parts:

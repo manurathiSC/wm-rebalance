@@ -2,14 +2,14 @@
 
 **Gaps this cycle:** ppt_s3 (filled from screener.in PDF (raw text))
 
-**APAR Industries Limited**. Built 2026-12-11 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/APARINDS/`.
+**APAR Industries Limited**. Built 2026-12-13 by `rebal.py packs` from frozen files in `cycles/2026Q4/stocks/APARINDS/`.
 
 - **infra** (SCTR_0005): held, start weight 9.50%; sub-sector **cables_wires** (from universe.csv)
 - **ai_dc** (SCNM_0027): universe; sub-sector **cables** (from universe.csv)
 
 ## A. Stock profile (how to judge this stock; lasting; verbatim from `config/stock_profiles/APARINDS.yaml`)
 
-Profile status: **approved** (approved 2026-12-10); valuation section status: **proposed**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
+Profile status: **approved** (approved 2026-12-10); valuation section status: **approved**. Use `kpis` for what to mark, `guidance` for the company's own targets, `company_leads_with` for what the company stresses, `break_signals` for the triggers, `valuation` for how to value it. A profile fact is a pointer to a document page, not a KPI value: numbers on the card come from section B.
 **Values in this profile are the settled ones. Don't reopen a conflict the profile resolved.**
 
 ```yaml
@@ -77,7 +77,9 @@ guidance:
   - {item: "Full-year FY27 revenue or EBITDA", status: not_in_this_document, value: null, source: "deck and concall do not give a full-year figure"}
   - {item: "Margin level", status: given, value: "management says current margin is not a new normal; target 10-12% EBITDA margin for cable with stable metals (Plan)", source: "concall: Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-12
+  approved_by: manager (S1 sheet)
   set_by: "sonnet, step B3, 2026-12-10"
   primary: [ev_ebitda_ttm]
   cross_check: [pe_on_5y_avg_eps, ex_metal_volume_growth]
@@ -173,9 +175,7 @@ Every number on the card must be one of these rows or a cited source. `code` row
 | guidance_full_year_fy27_revenue_or_ebitda | not given |  |  | 2026-11-04 | not_disclosed | searched deck and concall |
 | guidance_margin_level | reiterated a target of 10% to 12% EBITDA margin |  | concall/Q2FY27/Plan_APARINDS_Q2FY27_6aecc67cbf0d3c9c4245387f | 2026-11-04 | ok | alongside 25% growth and stable metal prices |
 
-## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **PROPOSED**
-
-**The valuation method below is PROPOSED, not approved (the manager approves at stop point S1). The card must print it as 'proposed'. Valuation is context for 'what the price assumes', never a mark and never a reason for a call.**
+## C. Valuation block (computed by code, `data/valuation/valuation_metrics.csv`; method from the profile) -- status of the method: **APPROVED**
 
 - primary: ['ev_ebitda_ttm']; cross-check: ['pe_on_5y_avg_eps', 'ex_metal_volume_growth']; not used: ['pe_ltm alone (flatters at a margin peak)', 'ev_per_tonne (rarely disclosed for cables)']
 - reason: Metal converter spread (conductors, cables, base-oil blending) valued on EV/EBITDA; oil division is about half of H1 EBITDA, so the group multiple blends two margin profiles.; follows: infra/cables_wires note section 4 (EV per tonne replaced by ex-metal volume growth read next to the multiple); ai_dc/cables note adds no DC premium without a DC order figure; needs input: ['ex_metal_volume_growth: conductor and cable tonnes or ex-metal growth not in valuation_inputs, metric not computed by code', 'oil_division_margin_mix: oil division is a large part of EBITDA (deck p.4) at a different margin; manager to confirm one group EV/EBITDA or a split', 'net debt is post-QIP at 30-Sep-26 (deck p.9); code uses FY-end 31-Mar-26, so EV may overstate debt']

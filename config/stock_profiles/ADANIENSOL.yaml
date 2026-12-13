@@ -1,5 +1,7 @@
 ticker: ADANIENSOL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/ADANIENSOL/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / 1H FY27", doc_date: 2026-10-23}
@@ -48,7 +50,9 @@ guidance:
   - {item: "Supply-side PPA spread", status: given, value: "about INR 0.80 to 1 per unit on a consistent basis", perimeter: "Energy Solutions supply-side PPAs", source: "concall: Plan_ADANIENSOL_Q2FY27_6ae5631bbf0d3c9c42a2c56f.json"}
   - {item: "Revenue and EBITDA guidance", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole, read in full) and all four concall files: no revenue or EBITDA guidance found"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3 (runbook R7), 2026-12-13"
   primary: [pb_vs_regulated_roe]
   cross_check: [pe_on_5y_avg_eps, ev_ebitda_ttm]

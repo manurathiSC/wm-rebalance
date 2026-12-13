@@ -1,5 +1,7 @@
 ticker: HFCL
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/HFCL/screener/Q2FY27/ppt_Dec_2026.txt", kind: deck, period: "H1 FY27 (Q2 FY27 results plus demerger announcement)", doc_date: 2026-12-09}
@@ -62,7 +64,9 @@ guidance:
   - {item: "FY28 revenue (formal guidance)", status: none_stated_by_company, value: null, perimeter: "company declined formal FY28 guidance; the deck gives FY28 aspirations (row above)", source: "concall: Plan_HFCL_Q2FY27_6ae01d1261c4c8ff4b3d30fb.json (FY28 bullet)"}
   - {item: "Debt", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole); concall says debt reduction begins this year, no figure"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [pe_on_5y_avg_eps, order_book_cover]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]
@@ -99,4 +103,3 @@ break_signals:
 web_facts: []
 flags:
   - {type: warrants_footnote_vs_table, detail: "Warrants: footnote says 7,50,00,000 (deck p.5) vs table difference 75,00,000 (16,05,60,246 less 15,30,60,246)."}
-  - {type: base_mismatch, detail: "FY26 EPC turnover Rs 1,661.63 cr (deck p.3, scheme perimeter) vs Rs 1,573 cr (deck p.19, pro-forma)."}

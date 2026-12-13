@@ -1,5 +1,7 @@
 ticker: POWERINDIA
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/POWERINDIA/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (analyst presentation, cover letter dated 12-Nov-2026)", doc_date: 2026-11-12}
@@ -51,17 +53,22 @@ guidance:
   - {item: "Order intake target (perimeter: company)", status: not_in_this_document, value: null, source: "deck (whole); concall summaries give no numeric order target"}
   - {item: "Visibility horizon (perimeter: company, grid investment)", status: given, value: "visibility to 2035 on CEA guidelines (qualitative)", source: "concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps, book_to_bill]
   not_used: ["pe_ltm alone (flatters at a cycle peak)", "pb (book value is historic cost, not the earning base)"]
   reason: "Transformer, switchgear, HVDC and automation maker with orders running ahead of revenue: earnings are read against the 5-year average EPS together with order growth and backlog conversion."
-  follows: "infra/heavy_electrical note section 4 (default kept); no sotp_parts because the profile gives no revenue or profit split for HVDC, data centre or services"
+  follows: "infra/heavy_electrical note section 4; differs: HVDC is valued as its own part (manager, 2026-12-13), because HVDC is project-type work inside an equipment business"
+  sotp_parts:
+    - {part: "HVDC projects (project-type orders, inside Transmission)", method: "order_book_cover on the HVDC order book, with ev_ebitda_ttm on HVDC project earnings once a split exists", input: "not_in_profile: no HVDC revenue, profit or backlog split (concall: no backlog by segment); pipeline of four to five projects in 12-24 months (concall: Plan_POWERINDIA_Q2FY27_6afe6f94513529a3b5063745.json)"}
+    - {part: "Rest of the business: transformers, switchgear, GIS, grid automation, services", method: "pe_on_5y_avg_eps with book_to_bill", input: "company total less the HVDC part; company H1 FY27 revenue Rs 5,490.2 cr and Op EBITDA Rs 894.3 cr (deck p.13); HVDC share not disclosed"}
   needs_input:
     - "book_to_bill: orders and revenue are in the profile (deck p.13) but the metric is not computed by code"
     - "ev_ebitda_ttm: CSV EBITDA is the FY26 fallback (no four consecutive quarters) and net cash is dated 31-Mar-26; the company's Operational EBITDA excludes forex and commodity timing items (deck p.13 footnote), so decide which EBITDA the multiple uses"
-    - "HVDC (project-type) orders: share of orders or revenue is not disclosed (concall: no backlog by segment); if the manager wants HVDC valued as a separate part, a split is needed"
+    - "HVDC part (manager, 2026-12-13: HVDC valued as its own part): HVDC order book, revenue and profit are not disclosed (concall: no backlog by segment), so the part cannot be run yet; until a split exists the rest-of-business part is the company total less HVDC"
     - "AI & DC lens (ai_dc/electrical_infra): DC share of orders is not disclosed, only named hyperscaler orders (deck p.7); no DC-implied view possible"
 valuation_inputs:
   - {fact: "Q2 FY27 P&L: revenue Rs 2,996.5 cr; PBT Rs 430.4 cr; tax Rs 111.9 cr (26.0% (d)); PAT Rs 318.5 cr", period: "Q2 FY27", base: "basis not stated in deck", source: "deck p.14"}

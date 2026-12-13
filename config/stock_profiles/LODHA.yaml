@@ -1,5 +1,7 @@
 ticker: LODHA
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/LODHA/ppt/Q2FY27/PPT_LODHA_Q2FY27_b4dfca855c5751c164eac7a9.json", kind: deck, period: "Q2 FY27 / H1 FY27 (FY26 comparatives)", doc_date: "2026-11 (day not in pack)"}
@@ -62,7 +64,9 @@ guidance:
   - {item: "Price and cost growth", status: given, value: "price growth 5-7 per cent a year vs cost about 4 per cent; 100-200 bp margin a year", perimeter: "development business", source: "concall: Plan_LODHA_Q2FY27_6aecc67abf0d3c9c424503d3.json"}
   - {item: "Construction cost inflation impact on COGS", status: given, value: "below 2 per cent a year", perimeter: "portfolio (company's own cost index, Apr-22 to Jun-26)", source: "deck p.56"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [nav, presales_vs_guide]
   cross_check: [pb, net_debt_cr, ev_vs_presales]

@@ -1,5 +1,7 @@
 ticker: KIRLOSENG
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/KIRLOSENG/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-05}
@@ -51,7 +53,9 @@ kpis:
   - {id: industrial_growth, name_in_document: "Industrial sales (standalone)", unit: "Rs cr", disclosed: yes, where: "deck p.7", kind: own, latest: {value: 381, period: "Q2 FY27 (+2% YoY)", base: standalone, source: "deck p.7"}}
   - {id: b2c_sales, name_in_document: "Fluid Dynamics (B2C) segment revenue", unit: "Rs cr", disclosed: yes, where: "deck p.18; deck p.10", kind: own, latest: {value: 330.2, period: "Q2 FY27", base: consolidated, source: "deck p.18"}}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]

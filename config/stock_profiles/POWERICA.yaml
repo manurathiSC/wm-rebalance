@@ -1,5 +1,7 @@
 ticker: POWERICA
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/POWERICA/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (FY26 and FY25 in the financial pages); deck pp.1-18 are the exchange filing and annexures, pp.19-61 the investor release and presentation", doc_date: 2026-11-05}
@@ -60,7 +62,9 @@ guidance:
   - {item: "Timing of genset margin normalisation", status: none_stated_by_company, value: null, perimeter: "generator set business", source: "concall: transcript_Nov_2026.txt p.10 (depends on pass-on lag; no date)"}
   - {item: "DG manufacturing installed capacity (units p.a., FY26; installed capacity, not a plan)", status: given, value: "map slide lists, in text order: Bengaluru 8,956 DG sets; Silvassa 1,320 DG sets, 3,000 PRISMA panels; Khopoli 50 MIL DG sets, 110 EMI-EMC shelters, 1,800 canopies. Plant-to-figure mapping uncertain (labels and values are separate text lines; no stated total, so the sum test cannot confirm it); (d) DG sets 8,956 + 1,320 = 10,276 plus 50 MIL DG sets", perimeter: "three plants, generator set business", source: "deck p.36; no capacity addition plan in the deck or the concall"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3, 2026-12-13"
   primary: [pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps, order_book_cover]

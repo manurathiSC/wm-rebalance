@@ -1,5 +1,7 @@
 ticker: WABAG
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/WABAG/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-11-05}   # deck p.1 letter dated 05 Nov 2026; pack header says 2026-11
@@ -58,7 +60,9 @@ guidance:
   - {item: "Indosol (India) projects", status: given, value: "remaining 100 acres to be secured in about a quarter; 1 GW project near commissioning", source: "concall: Plan_WABAG_Q2FY27; perimeter: Indosol projects"}
   - {item: "Wriddhi 2.0 (next five-year strategy)", status: given, value: "to be unveiled at the investor meet in May 2027", source: "concall: Plan_WABAG_Q2FY27; perimeter: group"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3 (runbook R7), 2026-12-13"
   primary: [order_book_cover, pe_ltm]
   cross_check: [ev_ebitda_ttm, pe_on_5y_avg_eps, working_capital_days]

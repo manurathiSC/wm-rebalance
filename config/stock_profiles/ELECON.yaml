@@ -1,5 +1,7 @@
 ticker: ELECON
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/ELECON/screener/Q2FY27/ppt_Oct_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27", doc_date: 2026-10-14}
@@ -51,7 +53,9 @@ guidance:
   - {item: "Overseas acquisitions. Target size not given", status: none_stated_by_company, value: null, source: "concall: Plan_ELECON_Q2FY27 (inorganic bullets: 'no further detail on target size')"}
   - {item: "P-17 Bravo award timing. Perimeter: defence order to Elecon", status: given, value: "award expected around the start of FY29", source: "concall: Plan_ELECON_Q2FY27 (P-17 Bravo bullets)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [pe_on_5y_avg_eps, open_order_book_growth]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps]

@@ -1,5 +1,7 @@
 ticker: GMRAIRPORT
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/GMRAIRPORT/broker/Q2FY27/Main_GMRAIRPORT_Q2FY27_0c94b9136992cce9d427470a.json", kind: broker, period: "Q2 FY27 / H1 FY27 (Emkay result update; no company deck for Q2 FY27 in pack)", doc_date: 2026-10-29}
@@ -62,7 +64,9 @@ guidance:
   - {item: "GMR Power demerger payment", status: given, value: "about Rs 520 cr due this year; about 2.5 years of balance payments", perimeter: "receivable from GMR Power demerger", source: "concall Plan (demerger payment bullet)"}
   - {item: "Acquiring airports or bidding outside own network", status: none_stated_by_company, value: "not bidding outside own airport network at this stage", perimeter: "n/a", source: "concall Plan (strategy bullet)"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, runbook step R7, 2026-12-13"
   primary: [sotp_ev_ebitda, ev_ebitda_ttm]
   cross_check: [dcf_at_stated_cost_of_capital, ev_per_passenger]

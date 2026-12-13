@@ -1,5 +1,7 @@
 ticker: INDUSTOWER
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/INDUSTOWER/broker/Q2FY27/Main_INDUSTOWER_Q2FY27_3b9cac38121733f23da65b90.json", kind: broker, period: "Q2 FY27 (broker report, no deck for Q2 FY27)", doc_date: 2026-10-28}
@@ -50,7 +52,9 @@ guidance:
   - {item: "Capital allocation and payout policy (perimeter: company, consolidated)", status: not_in_this_document, value: null, source: "concall: Neg_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json (investors ask for policy, buybacks, InvIT); Plan_INDUSTOWER_Q2FY27_6aea2379bf0d3c9c423adcc4.json records no company answer"}
   - {item: "Capex FY27 (perimeter: consolidated)", status: not_in_this_document, value: null, source: "broker p.5 gives an MOFSL estimate only (FY27E capex INR 76.1b); no company capex guidance in the broker or the concall summaries"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step B3 (runbook R7), 2026-12-13"
   primary: [ev_ebitda_pre_ind_as, ev_ebitda_ttm]
   cross_check: [dcf_contracted_rent, remaining_contract_life]

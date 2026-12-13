@@ -1,5 +1,7 @@
 ticker: MARINE
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/MARINE/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Q2 FY27 / H1 FY27 (quarter and half year ended 30-Sep-2026)", doc_date: 2026-11-23}
@@ -49,7 +51,9 @@ guidance:
   - {item: "Capex FY27", status: not_in_this_document, value: null, perimeter: "not stated", source: "deck (whole deck read)"}
   - {item: "Call guidance (any item)", status: not_in_this_document, value: null, perimeter: "not stated", source: "concall MISSING for Q2 FY27 (pack: deck only); not read"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, ltm_vs_5y_avg_eps, order_book_cover]

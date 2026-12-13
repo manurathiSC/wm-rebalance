@@ -1,5 +1,7 @@
 ticker: WELENT
-status: draft_haiku
+status: approved
+approved_on: 2026-12-13
+approved_by: manager (review sheet)
 built_on: 2026-12-10
 sources_used:
   - {path: "cycles/2026Q4/stocks/WELENT/screener/Q2FY27/ppt_Nov_2026.txt", kind: deck, period: "Investor Day 2026 (order book as on 30-Sep-26; no Q2 P&L in deck)", doc_date: 2026-11-23}
@@ -49,7 +51,9 @@ guidance:
   - {item: "Project milestones", status: given, value: "Dharavi 418 MLD commissioning by Jul-27; PST-1 Sep-27; PST-2 and Mithi Jan-28; Aunta-Simaria divestment close Q3 FY27; Pune-Shirur appointed date Q4 FY27", perimeter: "individual projects", source: "concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json"}
   - {item: "AWEL first gas and capex saving", status: given, value: "first gas FY29 (deck p.13; concall: early revenue visibility FY29); capex saving about USD 300 to 400 m", perimeter: "AWEL; deck outlook excludes it", source: "deck p.13; concall: Plan_WELENT_Q2FY27_6af75279513529a3b579cfe4.json"}
 valuation:
-  status: proposed
+  status: approved
+  approved_on: 2026-12-13
+  approved_by: manager (review sheet)
   set_by: "sonnet, step R7, 2026-12-13"
   primary: [order_book_cover, pe_on_5y_avg_eps]
   cross_check: [ev_ebitda_ttm, working_capital_days]
