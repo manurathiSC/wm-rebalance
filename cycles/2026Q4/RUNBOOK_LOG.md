@@ -397,3 +397,22 @@ Template:
 - Manager go (27 candidate cards + checks + fix rounds, Sonnet; 2 brief agents on the session model; one run, both portfolios). Action rules: file still says DRAFT for infra/ai_dc, but the manager OK'd those drafts on 2026-12-09 (handoff), so run on them.
 - Started workflow rebal-review wave2, run id `wf_fb4f2940-593` (resume only from the session that started it). APARINDS (infra holding) and GVT&D (ai_dc holding) get a candidate lens added to their existing cards; their check files are overwritten.
 - First pass stopped by the spend limit (reset 17:40 IST): 1 of 30 agents done (card GVT&D, infra call ADD, written 13:45); 29 refused (26 cards, check GVT&D, 2 briefs), no partial files. ~2.43M subagent tokens used. Manager: "continue where it stopped" -> resumed at 17:40 IST from cache (`resumeFromRunId: wf_fb4f2940-593`).
+
+## R9 | 2026-12-14 | blocked (spend limit; project handed over to other agents)
+- Did: workflow `rebal-review` wave2, run id `wf_fb4f2940-593`, both portfolios, 27 candidates, Sonnet cards/checks, briefs on the session model (manager go 12-13).
+  Pass 1 (12-13 ~13:30-13:45 IST): 1 of 30 agents done (GVT&D card), ~2.43M subagent tokens, limit reset 17:40. Pass 2 (resumed from cache at 17:40): 15 of 44 agents done,
+  ~4.71M subagent tokens, limit reset 22:40 IST; 29 refused. R9 total ~7.1M Sonnet subagent tokens. The run id cannot be resumed from another session.
+  2026-12-14: manager said "don't run anything", handing over; this entry and the runbook R9 state note were written, nothing else ran.
+- Found (calls are UNCHECKED: no check ran for any candidate):
+  - ai_dc: POWERINDIA ADD; WATCH: ADANIENT, LODHA, MARINE, STLTECH, HFCL, APARINDS (rule: REJECT, core KPI sales_volume R; vs KEI), POWERICA (rule: REJECT, ebitda_margin R two quarters);
+    REJECT: POWERMECH, KIRLOSENG. SUZLON: no card.
+  - infra: GVT&D ADD; WATCH: DIACABS, INDIACEM, RRKABEL (rule: REJECT, sales_volume R, FY27 volume guide cut 16-18% -> 14-15%); REJECT: JKCEMENT.
+    TARIL card on disk says ADD (override status; vs SIEMENS) but its agent was refused before returning: unverified.
+    Half-written md only (agent refused, no json; titles only for orientation, not to be used): ACMESOLAR ADD, NHPC ADD, ADANIENSOL WATCH, CEMPRO WATCH, WELENT WATCH, ELECON REJECT.
+    No card: ADANIPOWER, GMRAIRPORT, INDUSTOWER, WABAG.
+  - Checks: 0 of 27. Briefs: 0 of 2 (report folders hold only the R5 scorecards files).
+  - APARINDS and GVT&D cards now carry the holding lens + the new candidate lens; their check files on disk are the 12-12 wave-1 checks (holding lens only).
+  - Commit `6645a4b` ("commit9", 12-13 17:52, made by the manager during pass 2) includes the partial ADANIENSOL/CEMPRO/ELECON/WELENT md; ACMESOLAR.md and NHPC.md are untracked partials.
+- Open: re-run per the runbook R9 "State on 2026-12-14" (reuse_cards = the 16 cards on disk incl. TARIL; 11 cards to write; move the 6 partial md aside first with the manager's OK;
+  split ai_dc then infra; tell the manager the counts: ai_dc 13-35 agents, infra 27-59). Then check the report sets and go to G3 (manager decides each name + rebalance date).
+- Files: cycles/2026Q4/cards/{the 16}.md/.json (+6 partial md); cycles/2026Q4/RUNBOOK.md (R9 row and state note).

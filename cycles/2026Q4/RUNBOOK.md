@@ -42,7 +42,7 @@ the step, and the `reuse_cards` / `skip_checks` options (step R1) keep finished 
 | R6 | Funnel + shortlist review | R5 | **shortlist** | done | 2026-12-13 |
 | R7 | S4: upgrade the shortlisted names' profiles | R6 | **S4** | done | 2026-12-13 |
 | R8 | Wave 2 data: pull, gapfill, quarterly, packs for the shortlist | R7 | - | done | 2026-12-13 |
-| R9 | Wave 2 agents: candidate cards + checks + portfolio briefs | R8 | **G3 (S5)** | in_progress (2026-12-13) | 2026-12-13 |
+| R9 | Wave 2 agents: candidate cards + checks + portfolio briefs | R8 | **G3 (S5)** | blocked (spend limit; 16 of 27 cards on disk, 0 checks, 0 briefs: see "State on 2026-12-14" in R9) | 2026-12-14 |
 | R10 | `/rebal-log` per portfolio; Drive copy on OK | R9 | - | todo | |
 
 Backlog (not in the sequence; do only when the manager asks): L1 SIEMENS year-end header in the KPI form (`FY_END_HINT` in
@@ -176,6 +176,25 @@ block (it did on 2026-12-11): call `pull.pull('2026Q4', extra=<list>)` from Pyth
 **Done when:** every shortlisted ticker has a card pack.
 
 ## R9. Wave 2 agents (gate G3 / S5)
+
+**State on 2026-12-14 (read this first; handover).** Two passes of run `wf_fb4f2940-593` (started 2026-12-13 by the previous session) both stopped at the
+spend limit (~2.43M + ~4.71M Sonnet subagent tokens). That run id **cannot be resumed from a new session**: re-run the step as below. Details: log entry "R9 | 2026-12-14".
+- **Cards done (md + json, json parses; NOT checked):** ADANIENT, LODHA, POWERMECH, APARINDS, MARINE, POWERINDIA, STLTECH, HFCL, KIRLOSENG, POWERICA (ai_dc);
+  RRKABEL, DIACABS, INDIACEM, JKCEMENT, GVT&D (infra). Plus **TARIL** (md + json on disk, but its agent was refused before returning: treat as unverified; the checker decides).
+- **Cards to write (11):** ADANIPOWER, GMRAIRPORT, INDUSTOWER, SUZLON, WABAG (nothing on disk) and ACMESOLAR, ADANIENSOL, CEMPRO, ELECON, NHPC, WELENT
+  (**half-written: md only, no json**; agent refused mid-write). Before re-running, ask the manager to move those 6 md files aside (e.g. to `cycles/2026Q4/review/partial_R9/`)
+  so the card agents start clean (the card prompt keeps an existing card's sections). Note: commit `6645a4b` ("commit9", 17:52 on 12-13) holds the partial
+  ADANIENSOL/CEMPRO/ELECON/WELENT md; ACMESOLAR.md and NHPC.md are untracked.
+- **Checks: none** for any of the 27. **Briefs: none** (report folders hold only the scorecards files from R5).
+- APARINDS (infra holding) and GVT&D (ai_dc holding): the candidate lens was ADDED to their holding cards. Their check files on disk (`checks/APARINDS.json` 12-12,
+  `checks/GVT&D.json` 12-12) are wave-1 checks of the holding card only; the new check overwrites them.
+- **How to finish (needs manager go on the count; split by portfolio recommended, ai_dc first):** `Workflow({name:"rebal-review", args:{plan:<plan.json object>,
+  mode:"wave2", portfolios:["ai_dc"] (then ["infra"]), shortlist:<shortlist_final.json>, reuse_cards:[the 16 done above]}})`. `reuse_cards` works in wave2
+  (`cardAndCheck` reads the global set; only wave1 validates it), so a reused card skips its card agent and goes straight to its check. Check both files exist for
+  every reused ticker first (skill one-liner). Counts: ai_dc run = 1 card (SUZLON) + 11 checks + up to 11 fix/recheck pairs + 1 brief = 13-35 agents;
+  infra run = 10 cards + 16 checks + up to 16 fix/recheck pairs + 1 brief = 27-59 agents. Briefs run on the session model (manager kept the runbook choice on 12-13).
+  Each 5-hour window gave out after ~2.4-4.7M subagent tokens; if the limit is near, split further (e.g. cards + checks with no brief is not possible in wave2 mode:
+  a brief always follows; run `mode:"brief"` alone later if a brief is refused).
 
 **Do:**
 1. Tell the manager: "<n> candidate cards + checks (+ fix rounds) in Sonnet, then 2 portfolio-brief agents on the session's model."
