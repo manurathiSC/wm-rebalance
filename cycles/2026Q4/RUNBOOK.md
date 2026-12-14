@@ -26,7 +26,7 @@ subagents on cheaper models, started by the master:
 - **No Opus subagents.** Portfolio-brief agents use the session's own model (workflow rule).
 Keep the master's context small: read summaries and counts, not whole cards or packs.
 
-**If the spend limit stops a run:** the agents refused produce no files. Set the row to `blocked`, log the run id and the reset time,
+**If the spend limit stops a run:** an agent refused before it starts writes nothing, but one refused mid-write can leave a half-written card (md without json; R9, 2026-12-13): after a stop, list md AND json per card. Set the row to `blocked`, log the run id and the reset time,
 and stop. A workflow can be resumed from cache (`resumeFromRunId`) **only in the session that started it**; a new session re-runs
 the step, and the `reuse_cards` / `skip_checks` options (step R1) keep finished cards from being redone.
 
@@ -183,8 +183,8 @@ spend limit (~2.43M + ~4.71M Sonnet subagent tokens). That run id **cannot be re
   RRKABEL, DIACABS, INDIACEM, JKCEMENT, GVT&D (infra). Plus **TARIL** (md + json on disk, but its agent was refused before returning: treat as unverified; the checker decides).
 - **Cards to write (11):** ADANIPOWER, GMRAIRPORT, INDUSTOWER, SUZLON, WABAG (nothing on disk) and ACMESOLAR, ADANIENSOL, CEMPRO, ELECON, NHPC, WELENT
   (**half-written: md only, no json**; agent refused mid-write). Before re-running, ask the manager to move those 6 md files aside (e.g. to `cycles/2026Q4/review/partial_R9/`)
-  so the card agents start clean (the card prompt keeps an existing card's sections). Note: commit `6645a4b` ("commit9", 17:52 on 12-13) holds the partial
-  ADANIENSOL/CEMPRO/ELECON/WELENT md; ACMESOLAR.md and NHPC.md are untracked.
+  so the card agents start clean (the card prompt keeps an existing card's sections). Note: the partial md files are committed (ADANIENSOL/CEMPRO/ELECON/WELENT in `6645a4b`,
+  ACMESOLAR/NHPC in `e01f1c8`), so git history keeps them even after they are moved aside.
 - **Checks: none** for any of the 27. **Briefs: none** (report folders hold only the scorecards files from R5).
 - APARINDS (infra holding) and GVT&D (ai_dc holding): the candidate lens was ADDED to their holding cards. Their check files on disk (`checks/APARINDS.json` 12-12,
   `checks/GVT&D.json` 12-12) are wave-1 checks of the holding card only; the new check overwrites them.
@@ -193,8 +193,8 @@ spend limit (~2.43M + ~4.71M Sonnet subagent tokens). That run id **cannot be re
   (`cardAndCheck` reads the global set; only wave1 validates it), so a reused card skips its card agent and goes straight to its check. Check both files exist for
   every reused ticker first (skill one-liner). Counts: ai_dc run = 1 card (SUZLON) + 11 checks + up to 11 fix/recheck pairs + 1 brief = 13-35 agents;
   infra run = 10 cards + 16 checks + up to 16 fix/recheck pairs + 1 brief = 27-59 agents. Briefs run on the session model (manager kept the runbook choice on 12-13).
-  Each 5-hour window gave out after ~2.4-4.7M subagent tokens; if the limit is near, split further (e.g. cards + checks with no brief is not possible in wave2 mode:
-  a brief always follows; run `mode:"brief"` alone later if a brief is refused).
+  Each 5-hour window gave out after ~2.4-4.7M subagent tokens; if the limit is near, split further by passing a smaller `shortlist`. Note: wave2 mode always ends with
+  the brief for each portfolio in `portfolios`, even when some cards failed; if a brief is refused or ran on missing cards, re-run it alone later with `mode:"brief"`.
 
 **Do:**
 1. Tell the manager: "<n> candidate cards + checks (+ fix rounds) in Sonnet, then 2 portfolio-brief agents on the session's model."

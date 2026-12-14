@@ -416,3 +416,4 @@ Template:
 - Open: re-run per the runbook R9 "State on 2026-12-14" (reuse_cards = the 16 cards on disk incl. TARIL; 11 cards to write; move the 6 partial md aside first with the manager's OK;
   split ai_dc then infra; tell the manager the counts: ai_dc 13-35 agents, infra 27-59). Then check the report sets and go to G3 (manager decides each name + rebalance date).
 - Files: cycles/2026Q4/cards/{the 16}.md/.json (+6 partial md); cycles/2026Q4/RUNBOOK.md (R9 row and state note).
+- Correction (2026-12-14): ACMESOLAR.md and NHPC.md are no longer untracked: committed in `e01f1c8` ("commit10"). Runbook line on spend-limit stops corrected (refused agents can leave half-written cards).
